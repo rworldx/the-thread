@@ -40,14 +40,22 @@ export type SafeImageProps =
 export function SafeImage(props: SafeImageProps) {
   const { sources, fallback = null, ...rest } = props;
   const [index, setIndex] = useState(0);
+  // Which rung has painted. Drives `data-loaded`, which the card CSS uses to
+  // stop its loading sheen; keyed to the rung so a fallback starts unloaded.
+  const [loadedAt, setLoadedAt] = useState(-1);
   const src = sources[index];
+  const loaded = loadedAt === index;
 
   const next = useCallback(() => setIndex((i) => i + 1), []);
+  const done = useCallback(() => setLoadedAt(index), [index]);
   const check = useCallback(
     (img: HTMLImageElement | null) => {
-      if (img && img.complete && img.naturalWidth === 0 && img.currentSrc) next();
+      if (!img || !img.complete) return;
+      // Loaded before hydration: the `load` event already fired unheard.
+      if (img.naturalWidth > 0) done();
+      else if (img.currentSrc) next();
     },
-    [next],
+    [next, done],
   );
 
   if (!src) return <>{fallback}</>;
@@ -64,6 +72,8 @@ export function SafeImage(props: SafeImageProps) {
         srcSet={index === 0 ? srcSet : undefined}
         referrerPolicy="no-referrer"
         onError={next}
+        onLoad={done}
+        data-loaded={loaded ? "true" : undefined}
       />
     );
   }
@@ -79,6 +89,8 @@ export function SafeImage(props: SafeImageProps) {
       unoptimized
       referrerPolicy="no-referrer"
       onError={next}
+      onLoad={done}
+      data-loaded={loaded ? "true" : undefined}
     />
   );
 }

@@ -7699,3 +7699,52 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   }
 }
 
+
+/* ===========================================================================
+   CARD IMAGES STILL ON THEIR WAY
+   Every card picture is drawn by SafeImage, which marks the <img> with
+   `data-loaded` once it has painted. Until then the frame shows the same
+   soft sheen as the page skeletons (one wave for the whole screen, fixed to
+   the viewport), over the card's own tint so the colour is already right.
+   Only `background-image` changes: the tint underneath stays. The picture
+   paints over the sheen as it arrives; nothing is hidden, so a page that
+   never hydrates still shows every image. A picture that fails for good is
+   replaced by its fallback, which has no <img>, so the sheen stops there too.
+   =========================================================================== */
+@media (prefers-reduced-motion: no-preference) {
+  :is(
+      .poster,
+      .avatar,
+      .portrait,
+      .person-photo,
+      .mosaic-cell,
+      .search-result-thumb,
+      .gallery-thumb,
+      .trailer-thumb,
+      .route-poster
+    ):has(img:not([data-loaded])) {
+    background-image: linear-gradient(
+      100deg,
+      transparent 35%,
+      color-mix(in oklab, var(--color-elevated) 75%, transparent) 50%,
+      transparent 65%
+    );
+    background-size: 200vw 100%;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    animation: sk-sheen 1.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  }
+  :is(
+      .poster,
+      .avatar,
+      .portrait,
+      .person-photo,
+      .mosaic-cell,
+      .search-result-thumb,
+      .gallery-thumb,
+      .trailer-thumb,
+      .route-poster
+    ):has(img:not([data-loaded])):dir(rtl) {
+    animation-direction: reverse;
+  }
+}
