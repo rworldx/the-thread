@@ -141,24 +141,40 @@ const config: NextConfig = {
    */
   async headers() {
     /**
-     * PRODUCTION ONLY, and the omission is the point.
+     * `upgrade-insecure-requests`, GUARDED ON THE ORIGIN'S SCHEME RATHER THAN
+     * ON NODE_ENV.
      *
-     * `upgrade-insecure-requests` rewrites every subresource URL to https. On a
-     * deployed origin that is free protection. On `http://localhost:3000` it is
-     * a self-inflicted outage: Chrome exempts localhost, Safari does NOT, so it
-     * upgrades every chunk to `https://localhost:3000`, finds no TLS there, and
-     * drops the request. The page arrives as unstyled HTML with no JS — no
-     * console error the server can see, and nothing in the dev log, because the
-     * requests are never sent.
+     * The directive rewrites every subresource URL to https. On a deployed
+     * origin that is free protection. On an http origin it is a self-inflicted
+     * outage.
      *
-     * It cost a real "the site has no design" report. The screenshot suite
-     * missed it for the same reason Chrome users would: Playwright drives
-     * Chromium, which exempts localhost. Nothing is weakened in production.
+     * This used to read `process.env.NODE_ENV === "production"`, which does not
+     * mean what it looks like it means here: `next start` sets NODE_ENV to
+     * production, so every local production run sent the directive to itself
+     * over http, upgraded every chunk to `https://localhost:3000`, found no TLS
+     * there, and dropped the request. The page arrived as unstyled HTML with no
+     * JavaScript and nothing in the dev log, because the requests were never
+     * sent.
+     *
+     * Chrome exempts localhost from the upgrade and Safari does not, which is
+     * how this cost a real "the site has no design" report. The screenshot
+     * suite missed it because Playwright drives Chromium.
+     *
+     * What the earlier fix missed is that the exemption is not universal even
+     * in Chromium:
+     * under mobile emulation it does not apply either, so an emulated-device
+     * test run against `next start` fails with eighteen console lines reading
+     * "A TLS error caused the secure connection to fail." That is how this was
+     * finally caught, in MYTHOS, which had copied this exact guard.
+     *
+     * The real condition is whether the origin this build is served from speaks
+     * https. Nothing is weakened in production.
      */
-    const httpsUpgrade =
-      process.env.NODE_ENV === "production"
-        ? ["upgrade-insecure-requests"]
-        : [];
+    const servedOverHttps =
+      process.env.VERCEL_ENV !== undefined ||
+      (process.env.NEXT_PUBLIC_SITE_URL ?? "").startsWith("https://");
+
+    const httpsUpgrade = servedOverHttps ? ["upgrade-insecure-requests"] : [];
 
     /**
      * 'unsafe-eval' in DEV ONLY, and for the same reason it was removed from

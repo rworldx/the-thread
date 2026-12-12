@@ -137,3 +137,52 @@ test.describe("content security policy", () => {
     await expect(page.locator(".spoiler-context p")).toBeVisible();
   });
 });
+
+test.describe("upgrade-insecure-requests", () => {
+  test("is absent on an http origin", async ({ request }) => {
+    /**
+     * The directive rewrites every subresource URL to https. On an http origin
+     * the browser then upgrades every chunk to `https://localhost:3000`, finds
+     * no TLS, and drops the request. The page arrives as unstyled HTML with no
+     * JavaScript, and NOTHING appears in the dev log, because the requests are
+     * never sent.
+     *
+     * The guard used to be `NODE_ENV === "production"`, which is exactly wrong
+     * here: `next start` sets NODE_ENV to production, so every local production
+     * run broke itself. Chrome exempts localhost and Safari does not, so it
+     * only showed up for some people, some of the time.
+     */
+    const response = await request.get("/en");
+    const csp = response.headers()["content-security-policy"] ?? "";
+
+    if (new URL(response.url()).protocol === "http:") {
+      expect(csp).not.toContain("upgrade-insecure-requests");
+    } else {
+      expect(csp).toContain("upgrade-insecure-requests");
+    }
+  });
+
+  test("the stylesheet and the client chunks actually load", async ({ page }) => {
+    /**
+     * The blunt version. A CSP that drops every subresource still returns 200
+     * for the document, so a suite that checks status codes reports a healthy
+     * site that renders as unstyled text.
+     *
+     * Mobile emulation on purpose: Chromium's localhost exemption for the
+     * upgrade does NOT apply under an emulated device, which is the only reason
+     * this class of bug is catchable in a Chromium-driven suite at all.
+     */
+    const loaded: string[] = [];
+    page.on("response", (response) => {
+      const type = response.request().resourceType();
+      if ((type === "stylesheet" || type === "script") && response.status() === 200) {
+        loaded.push(type);
+      }
+    });
+
+    await page.goto("/en", { waitUntil: "networkidle" });
+
+    expect(loaded.filter((t) => t === "stylesheet").length).toBeGreaterThan(0);
+    expect(loaded.filter((t) => t === "script").length).toBeGreaterThan(0);
+  });
+});
