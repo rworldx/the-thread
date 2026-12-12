@@ -51,9 +51,12 @@ export default async function WhatIsMarvel({
 
   return (
     <main id="main" tabIndex={-1} className="what">
-
-      <h1>{t("what.title")}</h1>
-      <p className="what-intro">{t("what.intro")}</p>
+      {/* The same head as every other index page, so the title sits at the
+          same height and has the same air above it. */}
+      <header className="page-head">
+        <h1>{t("what.title")}</h1>
+        <p className="what-intro">{t("what.intro")}</p>
+      </header>
 
       {/* An <ol> because it IS a sequence — the chapters only make sense in
           order, and that has to survive with no stylesheet. */}
