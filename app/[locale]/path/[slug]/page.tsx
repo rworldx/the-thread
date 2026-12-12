@@ -126,7 +126,7 @@ function Row({
           <PanelTitle href={`/${locale}/path/${t.id}`} en={t.titleEn} ar={t.titleAr} index={n} />
       <span className="panel-meta">
         <span className="tabular">{t.releaseDate.slice(0, 4)}</span>
-        <span>{t.universe}</span>
+        <span>{m.universe(t.universe)}</span>
         {/* A collapsed range must carry its size everywhere it appears. Seven
             seasons rendered as one bare line beside Blade misprices the list. */}
         {seasons && <span>{seasons}</span>}
@@ -730,7 +730,7 @@ export default async function PathPage({ params }: Params) {
                         would flip start/end and break in the AR locale. */}
                     <bdi lang="ar">{rec.titleAr}</bdi>{" "}
                     <span className="tabular">{rec.releaseDate.slice(0, 4)}</span>{" "}
-                    <span>{rec.universe}</span>{" "}
+                    <span>{msg.universe(rec.universe)}</span>{" "}
                     {seasonLabel(rec, msg) && <span>{seasonLabel(rec, msg)}</span>}{" "}
                     {rec.optional && <span>{t("title.optional")}</span>}{" "}
                     {via.id !== target.id && (

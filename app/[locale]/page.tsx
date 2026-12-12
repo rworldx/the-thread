@@ -5,6 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { titles, posterOf, ratingsOf, tintOf } from "@/content/build";
 import { pickWall, franchiseOf, type WallItem } from "@/lib/wall";
 import { infinitySaga, mcuOrder } from "@/lib/graph";
+import { orderedMembers } from "@/lib/collections";
 import { localeParams } from "@/lib/locales";
 import { Poster } from "@/app/components/poster";
 import { Avatar } from "@/app/components/avatar";
@@ -42,7 +43,14 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const msg = uiMessages(t);
 
   const spine = infinitySaga(titles);
-  const spineHours = Math.round(spine.reduce((n, x) => n + (x.runtimeMin ?? 0), 0) / 60);
+  /**
+   * THE DOOR COUNTS WHAT IT OPENS. "Start here" leads to the MCU release
+   * timeline, but the count under it was the 23 Infinity Saga films, so a
+   * reader promised 23 titles landed on a page of 69. Counting the very list
+   * the timeline renders keeps the two from drifting apart again.
+   */
+  const door = orderedMembers("mcu", "release");
+  const doorHours = Math.round(door.reduce((n, x) => n + (x.runtimeMin ?? 0), 0) / 60);
   /** The first four of the MCU proper, which is what the door leads to. */
   const slice = mcuOrder(titles).slice(0, 4);
 
@@ -245,7 +253,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <section className="door">
               <h2>{t("home.newTitle")}</h2>
               <p className="door-body door-count">
-                <bdi>{t("home.newBody", { n: spine.length, hours: spineHours })}</bdi>
+                <bdi>{t("home.newBody", { n: door.length, hours: doorHours })}</bdi>
               </p>
               <Link className="cta" href={`/${locale}/universes/mcu/release/timeline`}>
                 {t("home.newCta")}

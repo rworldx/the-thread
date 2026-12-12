@@ -111,6 +111,15 @@
       "marvel-tv": "Marvel Television",
       "legacy": "Before Marvel Studios",
       "animation": "Animation"
+    },
+    "short": {
+      "mcu": "MCU",
+      "sony": "Sony",
+      "fox": "Fox",
+      "defenders": "Defenders",
+      "marvel-tv": "Marvel TV",
+      "legacy": "Pre-MCU",
+      "animation": "Animation"
     }
   },
   "search": {
@@ -629,5 +638,11 @@
     "titlesLeft": "titles left",
     "hoursLeft": "hours left",
     "perWeek": "hrs/week to finish in {weeks}"
+  },
+  "notFound": {
+    "title": "This stop isn’t on the line",
+    "body": "The page you followed doesn’t exist, or it moved. Every path still starts from the same place.",
+    "home": "Back to the start",
+    "mcu": "See the MCU timeline"
   }
 }

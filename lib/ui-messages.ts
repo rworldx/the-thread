@@ -23,6 +23,8 @@ export interface UiMessages extends DescribeMessages {
   upcoming: string;
   /** "BCE" — for the ancient end of a story-ordered timeline. */
   bce: string;
+  /** "Fox", "Sony": the short universe name a row shows, never the raw id. */
+  universe: (id: string) => string;
 }
 
 export function uiMessages(t: Translator): UiMessages {
@@ -45,5 +47,6 @@ export function uiMessages(t: Translator): UiMessages {
     signature: t("editorNote.signature"),
     upcoming: t("saga.upcoming"),
     bce: t("saga.bce"),
+    universe: (id) => t(`universe.short.${id}`),
   };
 }

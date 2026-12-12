@@ -109,6 +109,26 @@
   --dur-sheet: 300ms;
   --dur-hover: 400ms;
   --dur-reveal: 500ms;
+
+  /* --- aliases -------------------------------------------------------------
+     Names later rules reached for that were never defined. An undefined
+     var() makes the whole declaration invalid, so these silently did nothing:
+     the selected sort chip had no fill, the spoiler notice had no background
+     or border, and five transitions jumped instead of moving. Each one points
+     at the token it meant rather than introducing a new value. Because they
+     live on :root next to the theme overrides, they follow the theme.
+     `--color-ink-faint` maps to the soft ink, not something dimmer: it
+     carries text, and anything fainter fails 4.5:1 on the dark ground. */
+  --color-accent: var(--color-red);
+  --color-ground: var(--color-surface);
+  --color-ink-faint: var(--color-ink-soft);
+  --color-muted: var(--color-ink-soft);
+  --color-text: var(--color-ink);
+  --color-line: var(--color-hairline);
+  --radius-card: var(--radius-media);
+  --step--1: 0.875rem;
+  --motion-quick: var(--dur-pop);
+  --ease-standard: var(--ease-out);
 }
 
 /* ===========================================================================
@@ -1121,6 +1141,25 @@ a:has(.poster):focus-visible {
   letter-spacing: 0;
   color: var(--color-ink-soft);
 }
+/* The way to the complete path, under the short one's price. A quiet second
+   option: body size and soft ink, so the essentials stay the answer. */
+.title-answer-alt {
+  display: block;
+  margin-block-start: var(--space-2);
+  font-size: var(--step-body);
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--color-ink-soft);
+  text-decoration: underline;
+  text-decoration-color: var(--color-hairline);
+  text-underline-offset: 0.2em;
+  transition: color var(--dur-hover) var(--ease-out);
+}
+.title-answer-alt:hover,
+.title-answer-alt:focus-visible {
+  color: var(--color-ink);
+  text-decoration-color: currentColor;
+}
 /* Arabic runtimes are words, and the mono has no Arabic coverage. */
 .title-answer-cost:lang(ar) {
   font-family: var(--font-ar-body);
@@ -1727,7 +1766,10 @@ a:has(.poster):focus-visible {
   margin-block-start: auto;
   padding: var(--space-2) var(--space-4);
   min-block-size: 44px;
-  background: var(--color-red);
+  /* Its own red, not the rail's. White on the dark theme's #e23636 is 4.36:1,
+     under the 4.5:1 a button label needs; #dc2626 is 4.83:1 and reads as the
+     same red next to the thread. */
+  background: #dc2626;
   color: #fff;
   border-radius: var(--radius-control);
   font-weight: 600;
@@ -3956,7 +3998,8 @@ a:has(.avatar):focus-visible {
  */
 .site-head {
   display: grid;
-  grid-template-columns: auto 1fr;
+  /* The wordmark column can shrink; the controls column never does. */
+  grid-template-columns: minmax(0, 1fr) auto;
   grid-template-areas:
     "name tools"
     "nav  nav";
@@ -4093,24 +4136,26 @@ a:has(.avatar):focus-visible {
 /**
  * WRAPS, and it has to.
  *
- * Four controls plus a search button do not fit beside the wordmark at 320px,
+ * Four controls plus a search button did not fit beside the wordmark at 320px,
  * and `margin-inline-start: auto` on a nowrap row pushed the cluster 60px past
- * the viewport. The header already wraps; this row has to wrap with it.
+ * the viewport, so this row used to wrap. There are two controls now (search
+ * and the settings disclosure), and wrapping them stacked Search on top of
+ * Menu on every phone: a two-row header for a ~165px cluster that fits. They
+ * stay on one line; the wordmark column gives way instead (see .site-head).
  */
 .head-tools {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   gap: var(--space-2);
   margin-inline-start: auto;
   min-inline-size: 0;
 }
-@media (max-width: 30rem) {
-  /* Below the smallest phone the cluster takes its own line and starts at the
-     edge, rather than being shoved to the end of a row it cannot fit in. */
-  .head-tools {
-    margin-inline-start: 0;
-    inline-size: 100%;
+/* The wordmark gives way on the narrowest phones (320px) so the two controls
+   keep their full 44px targets beside it. */
+@media (max-width: 23rem) {
+  .site-head .site-name {
+    font-size: var(--step-data);
   }
 }
 
@@ -6398,4 +6443,27 @@ html:has(:target) {
    fact, and it earns the red the rest of the row does not get. */
 .pace-target b {
   color: var(--color-red);
+}
+
+/* ===========================================================================
+   404. The stop the line doesn't reach: a large quiet number, the sentence,
+   and two ways back onto the thread.
+   =========================================================================== */
+.not-found {
+  min-block-size: 60svh;
+}
+.not-found-code {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--step-hero);
+  line-height: 1;
+  color: var(--color-red-ink);
+  font-variant-numeric: tabular-nums;
+}
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  margin-block-start: var(--space-5);
 }
