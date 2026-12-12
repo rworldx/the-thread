@@ -243,6 +243,24 @@ export const TitleSource = z.object({
   optional: z.boolean().default(false),
   /** On the spine. Drives the "essentials" order. */
   essential: z.boolean().default(false),
+  /**
+   * THE SHORT PATH, CHOSEN BY HAND.
+   *
+   * `requires` is the honest answer and for a crossover it is a long one:
+   * Avengers: Doomsday stands at the end of ninety-odd titles, because the MCU
+   * is one story and Endgame alone pulls in the whole Infinity Saga. Nobody
+   * watches 369 hours in the week before a premiere, and a list that only
+   * offers everything helps nobody who is short on time.
+   *
+   * No rule over the graph produces a good short list — even `requires` alone
+   * gives 22 titles for Doomsday, most of them set-up for Endgame. So this is
+   * editorial, the way a streaming service's "countdown" row is: the handful
+   * of titles the target leans on hardest, in no particular order (the page
+   * sorts them the way it sorts every path). Empty means "no short path", and
+   * the page then shows only the complete one. Rule E1 in `lib/validate.ts`
+   * keeps every entry real, distinct and released before the target.
+   */
+  essentials: z.array(Id).default([]),
 
   // --- editorial -----------------------------------------------------------
   /**

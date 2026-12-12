@@ -5914,7 +5914,9 @@ details[open] .episode-grid[data-shown="10"] > li:nth-child(n + 11) {
 .title-answer-jump:focus-visible {
   color: var(--color-red-ink);
 }
-#order-heading {
+#order-heading,
+#essentials-heading,
+#complete-path {
   scroll-margin-block-start: var(--space-6);
 }
 

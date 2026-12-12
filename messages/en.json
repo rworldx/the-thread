@@ -32,7 +32,12 @@
     "fullExperience": "The full experience: {n, plural, one {# title} other {# titles}} · {runtime}",
     "needsFirst": "needs {list} first, {cost}",
     "suggestedBy": "suggested by {title}",
-    "noExtra": "no extra"
+    "noExtra": "no extra",
+    "essentialsHeading": "The essentials",
+    "essentialsLead": "Short on time? These are the titles this one leans on hardest. Everything else is on the complete path below.",
+    "completeHeading": "The complete path",
+    "showComplete": "Show the complete path: {n, plural, one {# title} other {# titles}} · {runtime}",
+    "orComplete": "or the complete path: {n, plural, one {# title} other {# titles}} · {runtime}"
   },
   "title": {
     "optional": "optional",
@@ -65,7 +70,8 @@
     "noteMentions": "{n, plural, one {The title this note names} other {The # titles this note names}}",
     "starring": "Starring",
     "stoneHeading": "The Infinity Stone this one introduces",
-    "episodes": "{n} episodes"
+    "episodes": "{n} episodes",
+    "watchEssentials": "Watch {n, plural, one {this essential} other {these # essentials}} first"
   },
   "editorNote": {
     "signature": "- Ed."

@@ -22,7 +22,7 @@ type Node = Pick<
   | "id" | "universe" | "requires" | "enriches" | "essential" | "editorNote"
   | "seasons" | "showId" | "storyRank" | "releaseDate" | "optional"
   | "titleEn" | "titleAr" | "spoilerSafe"
->;
+> & { essentials?: readonly string[] };
 
 export function validateCorpus(titles: readonly Node[]): Violation[] {
   const v: Violation[] = [];
@@ -51,6 +51,38 @@ export function validateCorpus(titles: readonly Node[]): Violation[] {
     for (const e of t.enriches) {
       if (!byId.has(e)) {
         add("dangling-enriches", `"${t.id}" enriches "${e}", which does not exist`, [t.id, e]);
+      }
+    }
+  }
+
+  // --- E1 the short path is real, distinct and comes first ----------------
+  for (const t of titles) {
+    const list = t.essentials ?? [];
+    if (new Set(list).size !== list.length) {
+      add("essentials-duplicate", `"${t.id}" lists the same essential twice`, [t.id]);
+    }
+    for (const e of list) {
+      const other = byId.get(e);
+      if (!other) {
+        add("essentials-dangling", `"${t.id}" lists essential "${e}", which does not exist`, [t.id, e]);
+      } else if (e === t.id) {
+        add("essentials-self", `"${t.id}" lists itself as an essential`, [t.id]);
+      } else if (
+        other.releaseDate > t.releaseDate ||
+        (other.releaseDate === t.releaseDate && t.releaseDate.length === 10)
+      ) {
+        /* A partial date like "2026" compares as a prefix of "2026-12-18",
+           which sorts first, so a same-year bare date is NOT rejected here.
+           Two identical bare years ("2019" and "2019") are not rejected
+           either: Captain Marvel and Endgame are both stored as "2019", and
+           equal years say nothing about which came first. Only an identical
+           full day means "not before". topoSort still orders anything with
+           a real edge between them. */
+        add(
+          "essentials-not-before",
+          `"${t.id}" lists essential "${e}", which is not released before it`,
+          [t.id, e],
+        );
       }
     }
   }

@@ -396,6 +396,19 @@ const phase3: Draft[] = [
     releaseDate: "2019",
     storyYear: 2023,
     essential: true,
+    /* Nine of the twenty-one: the films whose characters and stakes Endgame
+       pays off directly. The rest are good and on the complete path. */
+    essentials: [
+      "iron-man",
+      "the-avengers",
+      "captain-america-the-winter-soldier",
+      "guardians-of-the-galaxy",
+      "captain-america-civil-war",
+      "thor-ragnarok",
+      "black-panther",
+      "avengers-infinity-war",
+      "captain-marvel",
+    ],
     requires: [
       "avengers-infinity-war",
       "ant-man-and-the-wasp",
@@ -1262,6 +1275,28 @@ const phase6: Draft[] = [
     storyYear: 2028,
     requires: ["avengers-endgame", "the-fantastic-four-first-steps"],
     enriches: ["loki-s2", "deadpool-and-wolverine"],
+    /* Fifteen titles, about 35 hours, against a complete path of ninety-two.
+       The returning cast is the rule: the Avengers films for the team and for
+       Doom's actor; the Fox X-Men for the mutants who come back; Loki for the
+       multiverse; then everyone announced on the poster — Shang-Chi, Wakanda,
+       Sam Wilson, the Thunderbolts, the Fantastic Four. */
+    essentials: [
+      "the-avengers",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "x-men",
+      "x2",
+      "loki-s1",
+      "loki-s2",
+      "shang-chi-and-the-legend-of-the-ten-rings",
+      "spider-man-no-way-home",
+      "doctor-strange-in-the-multiverse-of-madness",
+      "black-panther-wakanda-forever",
+      "deadpool-and-wolverine",
+      "captain-america-brave-new-world",
+      "thunderbolts",
+      "the-fantastic-four-first-steps",
+    ],
     context: {
       ar: "أبطال محبوبون من ثلاثة أكوان مختلفة يندفعون نحو صدام قاتل، ويواجهون خطرًا يهدد وجودهم لم يعرفوا له مثيلًا من قبل.",
     },
@@ -1278,6 +1313,25 @@ const phase6: Draft[] = [
     releaseDate: "2027-12-17",
     storyYear: 2028,
     requires: ["avengers-doomsday"],
+    /* Doomsday's short list, then Doomsday: one story in two films. */
+    essentials: [
+      "the-avengers",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "x-men",
+      "x2",
+      "loki-s1",
+      "loki-s2",
+      "shang-chi-and-the-legend-of-the-ten-rings",
+      "spider-man-no-way-home",
+      "doctor-strange-in-the-multiverse-of-madness",
+      "black-panther-wakanda-forever",
+      "deadpool-and-wolverine",
+      "captain-america-brave-new-world",
+      "thunderbolts",
+      "the-fantastic-four-first-steps",
+      "avengers-doomsday",
+    ],
     context: {
       ar: "فيلم قادم ضمن المرحلة السادسة من الكون السينمائي لمارفل، يختتم ملحمة الأكوان المتعددة.",
     },

@@ -100,12 +100,17 @@ function Row({
   target,
   locale,
   m,
+  note = true,
 }: {
   t: TitleSource;
   n: number;
   target?: boolean;
   locale: string;
   m: UiMessages;
+  /** The editor's note explains the COMPLETE path ("before this one: the
+   *  Raimi films"), so the short list leaves it out rather than point at
+   *  titles that list does not contain. */
+  note?: boolean;
 }) {
   const seasons = seasonLabel(t, m);
   return (
@@ -142,7 +147,7 @@ function Row({
           </span>
         </div>
       </div>
-      {t.editorNote && (
+      {note && t.editorNote && (
         <EditorNote
           en={t.editorNote.en}
           ar={t.editorNote.ar}
@@ -216,6 +221,17 @@ export default async function PathPage({ params }: Params) {
   const recommendations = recommendationsFor(titles, slug);
   /** Everything before the destination — the number the answer line quotes. */
   const before = minimum.slice(0, -1);
+  /**
+   * THE SHORT PATH, in the order the complete one would put it.
+   *
+   * Hand-picked (see `essentials` in content/schema.ts), so it is filtered
+   * out of `full` rather than sorted on its own: the essentials then appear
+   * in exactly the sequence the complete path gives them, and a title that
+   * somehow left the graph drops out instead of rendering unordered.
+   */
+  const picked = new Set(target.essentials);
+  const essentials = full.filter((x) => picked.has(x.id) && x.id !== target.id);
+  const hasEssentials = essentials.length > 0 && essentials.length < before.length;
 
   return (
     <main>
@@ -296,10 +312,29 @@ export default async function PathPage({ params }: Params) {
                  * produces is shareable. The smooth scroll is CSS on the
                  * document, so it honours `prefers-reduced-motion` for free.
                  */}
-                <a className="title-answer-jump" href="#order-heading">
-                  <strong>{t("title.watchFirst", { n: before.length })}</strong>
+                <a
+                  className="title-answer-jump"
+                  href={hasEssentials ? "#essentials-heading" : "#order-heading"}
+                >
+                  <strong>
+                    {hasEssentials
+                      ? t("title.watchEssentials", { n: essentials.length })
+                      : t("title.watchFirst", { n: before.length })}
+                  </strong>
                 </a>
-                <bdi className="title-answer-cost">{totalRuntime(before, msg)}</bdi>
+                <bdi className="title-answer-cost">
+                  {totalRuntime(hasEssentials ? essentials : before, msg)}
+                </bdi>
+                {hasEssentials && (
+                  <a className="title-answer-alt" href="#complete-path">
+                    <bdi>
+                      {t("path.orComplete", {
+                        n: before.length,
+                        runtime: totalRuntime(before, msg),
+                      })}
+                    </bdi>
+                  </a>
+                )}
               </>
             )}
           </p>
@@ -328,8 +363,42 @@ export default async function PathPage({ params }: Params) {
        * it. The section keeps `order-heading`, so the answer line's jump link
        * and its scroll margin still work.
        */}
-      <section className="title-section" aria-labelledby="order-heading">
-        <h2 id="order-heading">{t("path.orderHeading")}</h2>
+      {/* THE SHORT PATH, ABOVE THE COMPLETE ONE. Only when an editor picked
+          one and it is actually shorter. Its rows drop the editor's note,
+          which explains the complete path, not this one. */}
+      {hasEssentials && (
+        <section className="title-section" aria-labelledby="essentials-heading">
+          <h2 id="essentials-heading">{t("path.essentialsHeading")}</h2>
+          <p>{t("path.essentialsLead")}</p>
+          <p>
+            <bdi>
+              {t("path.titleCount", { n: essentials.length })} · {totalRuntime(essentials, msg)}
+            </bdi>
+          </p>
+          <Thread>
+            {[...essentials, target].map((item, i) => (
+              <Row
+                key={item.id}
+                t={item}
+                n={i + 1}
+                target={item.id === target.id}
+                locale={locale}
+                m={msg}
+                note={false}
+              />
+            ))}
+          </Thread>
+        </section>
+      )}
+
+      <section
+        id={hasEssentials ? "complete-path" : undefined}
+        className="title-section"
+        aria-labelledby="order-heading"
+      >
+        <h2 id="order-heading">
+          {hasEssentials ? t("path.completeHeading") : t("path.orderHeading")}
+        </h2>
         {/* Bidi-isolated: an unisolated "34 titles · 75h 26m" in an RTL paragraph
             reorders to "titles · 75h 26m 34", because the leading number is a
             weak-direction run pulled to the paragraph's start edge. */}
