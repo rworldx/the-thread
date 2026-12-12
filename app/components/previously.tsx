@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { daysSinceSeen, markSeen, useHydrated, useWatched } from "@/lib/progress";
@@ -79,16 +81,16 @@ export function Previously({
 
       <p className="previously-last">
         {t("youStopped")}{" "}
-        <a href={`/${locale}/path/${last.id}`}>{name(last)}</a>
+        <Link href={`/${locale}/path/${last.id}`}>{name(last)}</Link>
       </p>
       {lines[last.id] && <p className="previously-recap">{lines[last.id]}</p>}
 
       {next && (
         <p className="previously-next">
           {t("nextUp")}{" "}
-          <a href={`/${locale}/path/${next.id}`} className="previously-next-link">
+          <Link href={`/${locale}/path/${next.id}`} className="previously-next-link">
             {name(next)}
-          </a>
+          </Link>
         </p>
       )}
     </aside>

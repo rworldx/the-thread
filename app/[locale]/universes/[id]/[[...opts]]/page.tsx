@@ -1,3 +1,4 @@
+import { IntentLink } from "@/app/components/intent-link";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -338,9 +339,9 @@ function CollectionTimeline({
                 <Poster title={x} posterPath={posterOf(x.id)} size="panel" locale={locale} />
                 <div className="panel-card-body">
                   <span className="panel-title">
-                    <a href={`/${locale}/path/${x.id}`}>
+                    <IntentLink href={`/${locale}/path/${x.id}`}>
                       <bdi lang="en">{x.titleEn}</bdi>
-                    </a>
+                    </IntentLink>
                   </span>
                   <span className="panel-title-ar">
                     <bdi lang="ar">{x.titleAr}</bdi>

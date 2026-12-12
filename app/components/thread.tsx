@@ -1,3 +1,4 @@
+import { IntentLink } from "@/app/components/intent-link";
 import { getTranslations } from "next-intl/server";
 import { imageSources } from "@/image-loader";
 import { SafeImage } from "@/app/components/safe-image";
@@ -135,9 +136,9 @@ export function PanelTitle({
         #{String(index).padStart(3, "0")}
       </span>
       <span className="panel-title">
-        <a href={href}>
+        <IntentLink href={href}>
           <bdi lang="en">{en}</bdi>
-        </a>
+        </IntentLink>
       </span>
       {/* BOTH runs are isolated, not just the Arabic one.
           Putting a direction on the block flips what start/end mean FOR THAT

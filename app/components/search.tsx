@@ -1,5 +1,8 @@
 "use client";
 
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { imageSources } from "@/image-loader";
@@ -32,6 +35,7 @@ function hrefFor(locale: string, item?: Pick<SearchItem, "id" | "kind">): string
 
 export function Search({ locale }: { locale: string }) {
   const t = useTranslations("search");
+  const router = useRouter();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(0);
@@ -96,7 +100,9 @@ export function Search({ locale }: { locale: string }) {
 
   const go = (id: string) => {
     const hit = ITEMS.find((x) => x.id === id);
-    window.location.href = hrefFor(locale, hit);
+    // A client navigation, like the result links: no full reload.
+    close();
+    router.push(hrefFor(locale, hit));
   };
 
   const onKeyDown = (e: React.KeyboardEvent) => {
@@ -174,8 +180,9 @@ export function Search({ locale }: { locale: string }) {
                   className="search-result"
                   data-active={i === active ? "true" : undefined}
                 >
-                  <a
+                  <Link
                     href={hrefFor(locale, item)}
+                    onClick={close}
                     onMouseEnter={() => setActive(i)}
                     data-kind={item.kind ?? "title"}
                   >
@@ -229,7 +236,7 @@ export function Search({ locale }: { locale: string }) {
                       </bdi>
                     )}
                     </span>
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -239,9 +246,9 @@ export function Search({ locale }: { locale: string }) {
             <p className="search-empty">
               {t("empty", { query })}{" "}
               {didYouMean && (
-                <a href={hrefFor(locale, didYouMean)}>
+                <Link href={hrefFor(locale, didYouMean)} onClick={close}>
                   {t("didYouMean", { title: didYouMean.titleEn })}
-                </a>
+                </Link>
               )}
             </p>
           )}

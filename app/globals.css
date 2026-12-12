@@ -6549,20 +6549,59 @@ html:has(:target) {
    is the whole transition, and the page's own colour transitions pause so
    nothing lags behind the edge of it.
    =========================================================================== */
-::view-transition-old(root),
-::view-transition-new(root) {
+html.theme-switching::view-transition-old(root),
+html.theme-switching::view-transition-new(root) {
   animation: none;
   mix-blend-mode: normal;
 }
-::view-transition-old(root) {
+html.theme-switching::view-transition-old(root) {
   z-index: 1;
 }
-::view-transition-new(root) {
+html.theme-switching::view-transition-new(root) {
   z-index: 2;
 }
 ::view-transition {
   pointer-events: none;
 }
+
+/* THE LANGUAGE SWITCH, after StudyNest: the old page leaves quickly and the
+   new one arrives a little slower, each sliding 14px along the reading
+   direction being switched to. The types are set by the language link
+   (locale-switch.tsx); nothing else starts a transition with them. Off for
+   reduced motion: the browser then swaps without animating. */
+@media (prefers-reduced-motion: no-preference) {
+  html:active-view-transition-type(lang-rtl)::view-transition-old(root) {
+    animation: lang-out-rtl 240ms cubic-bezier(0.4, 0, 1, 1) both;
+  }
+  html:active-view-transition-type(lang-rtl)::view-transition-new(root) {
+    animation: lang-in-rtl 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  html:active-view-transition-type(lang-ltr)::view-transition-old(root) {
+    animation: lang-out-ltr 240ms cubic-bezier(0.4, 0, 1, 1) both;
+  }
+  html:active-view-transition-type(lang-ltr)::view-transition-new(root) {
+    animation: lang-in-ltr 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  @keyframes lang-out-rtl {
+    to { opacity: 0; transform: translateX(-14px); }
+  }
+  @keyframes lang-in-rtl {
+    from { opacity: 0; transform: translateX(14px); }
+  }
+  @keyframes lang-out-ltr {
+    to { opacity: 0; transform: translateX(14px); }
+  }
+  @keyframes lang-in-ltr {
+    from { opacity: 0; transform: translateX(-14px); }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
 .theme-switching *,
 .theme-switching *::before,
 .theme-switching *::after {
@@ -7407,3 +7446,256 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
     transition: opacity var(--dur-hover) var(--ease-out);
   }
 }
+
+/* ===========================================================================
+   THE LOADING SKELETONS (app/components/skeletons.tsx)
+   Smooth and clear:
+   - Shapes in the card colour at the real page's sizes, so content drops
+     into place instead of shoving things around.
+   - It fades in after 120ms. A page that arrives faster never flashes a
+     skeleton at all; a slow one gets it before the wait feels like a freeze.
+   - One sheen for the whole screen: the gradient is fixed to the viewport,
+     so every shape lights as a single soft wave passes, rather than each
+     box shimmering on its own clock.
+   - Reduced motion: still shapes, no fade, no sheen.
+   All offsets are logical, so it mirrors in Arabic.
+   =========================================================================== */
+.page-skeleton {
+  padding-block-end: var(--space-8);
+}
+.page-skeleton {
+  /* Mixed from the ink, so the shapes read on either ground: the card
+     colour was 1.09:1 against light paper, and the skeleton vanished. */
+  --sk-fill: color-mix(in oklab, var(--color-ink) 8%, var(--color-surface));
+  --sk-sheen: color-mix(in oklab, var(--color-elevated) 75%, transparent);
+}
+.sk {
+  display: block;
+  border-radius: var(--radius-control);
+  background-color: var(--sk-fill);
+}
+
+/* Head */
+.sk-title {
+  inline-size: min(30rem, 82%);
+  block-size: clamp(2.4rem, 5.5vw, 4.25rem);
+  margin-block-end: var(--space-4);
+}
+.sk-title-2 {
+  inline-size: min(20rem, 60%);
+}
+.sk-line {
+  inline-size: min(36rem, 92%);
+  block-size: 1rem;
+  margin-block-end: var(--space-3);
+}
+.sk-short {
+  inline-size: min(22rem, 58%);
+}
+.sk-button {
+  inline-size: 15rem;
+  max-inline-size: 80%;
+  block-size: 44px;
+  margin-block-end: var(--space-6);
+}
+.sk-back,
+.sk-seg {
+  inline-size: 11rem;
+  block-size: 44px;
+  margin-block: var(--space-5) var(--space-6);
+}
+.sk-seg {
+  inline-size: min(22rem, 90%);
+}
+.sk-section {
+  inline-size: min(16rem, 60%);
+  block-size: 2.25rem;
+  margin-block: var(--space-8) var(--space-5);
+}
+
+/* Filters */
+.sk-search {
+  inline-size: 100%;
+  block-size: 44px;
+  margin-block-end: var(--space-4);
+}
+.sk-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: var(--space-3);
+  margin-block-end: var(--space-4);
+}
+.sk-field {
+  block-size: 44px;
+}
+.sk-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding-block: var(--space-3);
+  border-block-start: 1px solid var(--color-hairline);
+  margin-block-end: var(--space-2);
+  overflow: hidden;
+  max-block-size: 6.5rem;
+}
+.sk-chip {
+  inline-size: 5.5rem;
+  block-size: 36px;
+}
+.sk-chip:nth-child(3n) {
+  inline-size: 7.5rem;
+}
+.sk-chip:nth-child(4n + 1) {
+  inline-size: 4.25rem;
+}
+
+/* Grids */
+.sk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: var(--space-5) var(--space-4);
+  margin-block-start: var(--space-5);
+}
+.sk-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.sk-poster {
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-media);
+}
+.sk-caption {
+  inline-size: 88%;
+  block-size: 0.8rem;
+}
+.sk-caption-short {
+  inline-size: 52%;
+}
+.sk-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  gap: var(--space-4);
+}
+.sk-tile {
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-media);
+}
+
+/* Hero: poster beside text, stacked on a phone */
+.sk-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+  padding-block: var(--space-6) var(--space-4);
+}
+.sk-hero-poster {
+  inline-size: min(11rem, 46%);
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-media);
+}
+.sk-hero-text {
+  display: block;
+}
+.sk-verdict {
+  inline-size: min(18rem, 70%);
+  block-size: 1.75rem;
+  margin-block: var(--space-5) var(--space-3);
+}
+.sk-fact {
+  display: block;
+  margin-block-start: var(--space-4);
+}
+.sk-fact .sk-caption {
+  margin-block-end: var(--space-2);
+}
+@media (min-width: 48rem) {
+  .sk-hero {
+    grid-template-columns: 15rem 1fr;
+    gap: var(--space-7);
+    align-items: start;
+  }
+  .sk-hero-poster {
+    inline-size: 100%;
+  }
+}
+
+/* The line: rail, station rings, a card at each stop */
+.sk-thread {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding-block: var(--space-3);
+}
+.sk-rail {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: calc(var(--thread-inset, 20px) - 2px);
+  inline-size: 4px;
+  border-radius: 2px;
+  background: var(--color-red-200);
+}
+.sk-station {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding-inline-start: calc(var(--thread-inset, 20px) + var(--space-5));
+}
+.sk-ring {
+  position: absolute;
+  inset-inline-start: calc(var(--thread-inset, 20px) - 7px);
+  inset-block-start: var(--space-3);
+  inline-size: 14px;
+  block-size: 14px;
+  border-radius: 50%;
+  border: 3px solid var(--color-red-200);
+  background: var(--color-surface);
+}
+.sk-thumb {
+  flex: none;
+  inline-size: 4rem;
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-badge);
+}
+.sk-station-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-block-start: var(--space-1);
+}
+.sk-station-title {
+  inline-size: min(16rem, 80%);
+  block-size: 1.35rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-skeleton {
+    animation: sk-appear 260ms var(--ease-out) 120ms both;
+  }
+  .sk {
+    background-image: linear-gradient(
+      100deg,
+      transparent 35%,
+      var(--sk-sheen) 50%,
+      transparent 65%
+    );
+    background-size: 200vw 100%;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    animation: sk-sheen 1.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  }
+  .sk:dir(rtl) {
+    animation-direction: reverse;
+  }
+  @keyframes sk-appear {
+    from { opacity: 0; }
+  }
+  @keyframes sk-sheen {
+    from { background-position: 100vw 0; }
+    to { background-position: -200vw 0; }
+  }
+}
+

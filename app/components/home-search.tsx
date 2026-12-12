@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { imageSources } from "@/image-loader";
@@ -83,7 +85,7 @@ export function HomeSearch({ locale }: { locale: string }) {
         <ul className="search-results" role="list">
           {results.map(({ item }) => (
             <li key={item.id} className="search-result">
-              <a href={`/${locale}/path/${item.id}`}>
+              <Link href={`/${locale}/path/${item.id}`}>
                 {item.image && (
                   <SafeImage
                     className="search-result-thumb"
@@ -109,7 +111,7 @@ export function HomeSearch({ locale }: { locale: string }) {
                       : t("cost", { n: item.pathLength })}
                 </bdi>
                 </span>
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
@@ -120,9 +122,9 @@ export function HomeSearch({ locale }: { locale: string }) {
         <p className="search-empty">
           {t("empty", { query })}{" "}
           {didYouMean && (
-            <a href={`/${locale}/path/${didYouMean.id}`}>
+            <Link href={`/${locale}/path/${didYouMean.id}`}>
               {t("didYouMean", { title: didYouMean.titleEn })}
-            </a>
+            </Link>
           )}
         </p>
       )}

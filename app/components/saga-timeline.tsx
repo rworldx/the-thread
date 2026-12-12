@@ -1,3 +1,4 @@
+import { IntentLink } from "@/app/components/intent-link";
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { sagaGroups, isReleased } from "@/lib/saga";
@@ -167,9 +168,9 @@ function TimelineRow({
               count beside it is a second, competing one. `PanelTitle` prints it
               from `index`, so the title block is written out instead. */}
           <span className="panel-title">
-            <a href={`/${locale}/path/${t.id}`}>
+            <IntentLink href={`/${locale}/path/${t.id}`}>
               <bdi lang="en">{t.titleEn}</bdi>
-            </a>
+            </IntentLink>
           </span>
           <span className="panel-title-ar">
             <bdi lang="ar">{t.titleAr}</bdi>
