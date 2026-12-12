@@ -586,6 +586,14 @@ const phase4: Draft[] = [
     seasons: [1],
     showId: "hawkeye",
     requires: ["avengers-endgame", "black-widow"],
+    // Kingpin is the villain behind the Tracksuits; Daredevil season 1 is
+    // where he was introduced.
+    enriches: ["daredevil-s1"],
+    editorNote: {
+      en: "Better with: Daredevil season 1, where Kingpin is introduced.",
+      ar: "يُستحسن قبله: الموسم الأول من ديرديفل، حيث يظهر كينغبين لأول مرة.",
+      mentions: ["daredevil-s1"],
+    },
     // Hand-authored by the Arabic review — replacing the ar-SA seed.
     context: {
       ar: "رامي سهام متمرس يلتقي بشابة تحمل طموحًا كبيرًا، خلال فترة الأعياد في نيويورك.",
@@ -976,7 +984,7 @@ const phase5: Draft[] = [
     },
   },
 
-  // ((( before watch the next show watch all the defenders saga )))
+  // ((( before watch the next show watch hawkeye; the defenders saga is recommended. Born Again is where Daredevil S3 becomes required )))
   {
     id: "echo-s1",
     titleEn: "Echo: Season 1",
@@ -989,40 +997,15 @@ const phase5: Draft[] = [
     storyYear: 2025,
     seasons: [1],
     showId: "echo",
-    requires: [
-      "hawkeye-s1",
-      "daredevil-s1",
-      "jessica-jones-s1",
-      "daredevil-s2",
-      "luke-cage-s1",
-      "iron-fist-s1",
-      "the-defenders-s1",
-      "the-punisher-s1",
-      "jessica-jones-s2",
-      "luke-cage-s2",
-      "iron-fist-s2",
-      "daredevil-s3",
-      "the-punisher-s2",
-      "jessica-jones-s3",
-    ],
+    // Echo stands on Hawkeye. The Netflix seasons are Kingpin's and the
+    // street's backstory, so they are recommended here; the hard Netflix edge
+    // now sits on Born Again, the show that actually continues them.
+    requires: ["hawkeye-s1"],
+    enriches: ["daredevil-s1", "daredevil-s2", "daredevil-s3"],
     editorNote: {
-      en: "Before this one: the whole Defenders saga. Thirteen seasons, Daredevil through Jessica Jones.",
-      ar: "قبل هذا المسلسل: ملحمة الدفاع كاملة. ثلاثة عشر موسمًا، من ديرديفل إلى جيسيكا جونز.",
-      mentions: [
-        "daredevil-s1",
-        "jessica-jones-s1",
-        "daredevil-s2",
-        "luke-cage-s1",
-        "iron-fist-s1",
-        "the-defenders-s1",
-        "the-punisher-s1",
-        "jessica-jones-s2",
-        "luke-cage-s2",
-        "iron-fist-s2",
-        "daredevil-s3",
-        "the-punisher-s2",
-        "jessica-jones-s3",
-      ],
+      en: "Better with: Daredevil's three Netflix seasons, where Kingpin's story starts.",
+      ar: "يُستحسن قبله: مواسم ديرديفل الثلاثة على نتفليكس، حيث تبدأ قصة كينغبين.",
+      mentions: ["daredevil-s1", "daredevil-s2", "daredevil-s3"],
     },
     context: {
       ar: "تطارد إمبراطوريةُ ويلسون فيسك الإجرامية مايا، فتقودها رحلتها إلى موطنها، حيث عليها أن تواجه عائلتها وإرثها.",
@@ -1182,9 +1165,24 @@ const phase5: Draft[] = [
     storyYear: 2026,
     seasons: [1],
     showId: "daredevil-born-again",
-    // Echo already pulls the entire Defenders saga in, so this stays a
-    // same-universe edge and the corpus keeps exactly four editor's notes.
-    requires: ["echo-s1"],
+    // Born Again is Daredevil season 4 in all but name: it continues Netflix's
+    // season 3 directly, and Echo is where Kingpin was last seen. Season 3
+    // pulls in The Defenders and Punisher season 1 (it builds on both), so
+    // the side seasons (Jessica Jones 2-3, Luke Cage 2, Iron Fist 2,
+    // Punisher 2) stay recommended rather than required.
+    requires: ["echo-s1", "daredevil-s3"],
+    enriches: ["the-punisher-s2"],
+    editorNote: {
+      en: "Before this one: Daredevil's three Netflix seasons, and The Defenders and Punisher season 1 that season 3 builds on.",
+      ar: "قبل هذا المسلسل: مواسم ديرديفل الثلاثة على نتفليكس، ومعها المدافعون والموسم الأول من المعاقب اللذان يبني عليهما الموسم الثالث.",
+      mentions: [
+        "daredevil-s1",
+        "daredevil-s2",
+        "daredevil-s3",
+        "the-defenders-s1",
+        "the-punisher-s1",
+      ],
+    },
     context: {
       ar: "يناضل مات ميردوك، المحامي الكفيف ذو الحواس الخارقة، من أجل العدالة عبر مكتب المحاماة المزدحم الذي يديره، بينما يسعى زعيم المافيا السابق ويلسون فيسك وراء طموحاته السياسية في نيويورك. وحين تبدأ هويتاهما القديمتان بالظهور، يصبح الصدام بين الرجلين حتميًا.",
     },
@@ -1331,6 +1329,13 @@ const phase6: Draft[] = [
     releaseDate: "2026",
     storyYear: 2027,
     requires: ["daredevil-born-again-s2"],
+    // Frank's own two Netflix seasons: better with them, not lost without.
+    enriches: ["the-punisher-s2"],
+    editorNote: {
+      en: "Better with: The Punisher's two Netflix seasons, Frank's own story.",
+      ar: "يُستحسن قبله: موسما المعاقب على نتفليكس، قصة فرانك نفسه.",
+      mentions: ["the-punisher-s1", "the-punisher-s2"],
+    },
     context: {
       ar: "بينما يبحث فرانك كاسل عن معنى لحياته أبعد من الانتقام، تجرّه قوة غير متوقعة إلى القتال من جديد.",
     },
@@ -1505,6 +1510,8 @@ const phase6: Draft[] = [
     ],
     storyYear: 2027,
     requires: ["spider-man-no-way-home"],
+    // The Punisher is in it; his special is the latest word on Frank.
+    enriches: ["the-punisher-one-last-kill"],
     context: {
       ar: "يتفرغ بيتر باركر لمكافحة الجريمة بصفته سبايدر مان في عالم لم يعد يتذكره، ومع ضغط رؤية أصدقائه القدامى يمضون في حياتهم من دونه، يبدأ فيه تحوّل قد لا يملك القدرة على كبحه. لكن هذا التحول قد يكون أيضًا الشيء الوحيد القادر على إيقاف تهديد جديد صادم يطال المدينة ومن يحبهم: شرير قوي لا يستطيع أحد حتى أن يراه.",
     },

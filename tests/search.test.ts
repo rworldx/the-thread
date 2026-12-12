@@ -41,10 +41,11 @@ describe("S. search", () => {
     // The cost is the whole differentiator — a search returning only titles is
     // one anyone can build.
     const dw = ITEMS.find((i) => i.id === "deadpool-and-wolverine")!;
-    /* 76, not 33. An MCU path is the whole MCU line behind the target now,
-       and the search index carries that same number — which is the point of
-       carrying it: the cost shown in search is the cost the page will show. */
-    expect(dw.pathLength).toBe(76);
+    /* 63: the whole MCU line behind the target, and the search index carries
+       that same number, which is the point of carrying it: the cost shown in
+       search is the cost the page will show. It was 76 while Echo required
+       all thirteen Defenders seasons; Echo now requires only Hawkeye. */
+    expect(dw.pathLength).toBe(63);
     expect(dw.minutes).toBeGreaterThan(4000);
     expect(ITEMS.find((i) => i.id === "iron-man")!.pathLength).toBe(0);
   });

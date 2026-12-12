@@ -105,11 +105,35 @@ describe("D. pathTo — the product", () => {
     }
   });
 
-  it("D13 Echo pulls in all thirteen Defenders-saga seasons (marker 3)", () => {
-    const min = path("echo-s1");
-    const defenders = titles.filter((t) => t.universe === "defenders").map((t) => t.id);
-    expect(defenders).toHaveLength(13);
-    for (const id of defenders) expect(min).toContain(id);
+  it("D13 Born Again requires the Daredevil line; the side seasons are recommended", () => {
+    /* The street-level decision (2026-12-13). Echo stands on Hawkeye, with the
+       Netflix Daredevil seasons recommended. Born Again continues Daredevil
+       season 3 directly, so that is the hard Netflix edge, and season 3 brings
+       The Defenders and Punisher season 1 with it. The side seasons are better
+       with, not lost without. */
+    const echo = path("echo-s1");
+    expect(echo).toContain("hawkeye-s1");
+    expect(echo).not.toContain("daredevil-s1");
+
+    const ba = path("daredevil-born-again-s1");
+    const ba_full = path("daredevil-born-again-s1", "full");
+    for (const id of [
+      "daredevil-s1",
+      "daredevil-s2",
+      "daredevil-s3",
+      "jessica-jones-s1",
+      "luke-cage-s1",
+      "iron-fist-s1",
+      "the-defenders-s1",
+      "the-punisher-s1",
+    ]) {
+      expect(ba, `${id} must be required`).toContain(id);
+    }
+    for (const id of ["jessica-jones-s2", "jessica-jones-s3", "luke-cage-s2", "iron-fist-s2"]) {
+      expect(ba, `${id} must not be required`).not.toContain(id);
+    }
+    expect(ba).not.toContain("the-punisher-s2");
+    expect(ba_full).toContain("the-punisher-s2");
   });
 
   it("D13b Multiverse of Madness recommends X-Men and Fantastic Four (marker 2)", () => {
@@ -233,7 +257,9 @@ describe("D. pathTo — the product", () => {
      * already on the path is not offered as an extra.
      */
     const dd = recs.find((r) => r.rec.id === "daredevil-s1");
-    expect(dd?.via.id).toBe("spider-man-no-way-home");
+    /* Hawkeye, the first title on the path that recommends it (Kingpin).
+       No Way Home recommends it too, later. */
+    expect(dd?.via.id).toBe("hawkeye-s1");
   });
 
   it("D18b the grouped recommendations cover every title full mode adds", () => {

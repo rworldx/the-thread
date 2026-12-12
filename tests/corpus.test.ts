@@ -92,24 +92,31 @@ describe("F. regression guards on the real corpus", () => {
     expect([...titles.map((t) => t.id)].sort()).toMatchSnapshot();
   });
 
-  it("F4 seven editor's notes: four source markers, She-Hulk, and two from the marvel-tv split", () => {
+  it("F4 ten editor's notes: source markers, She-Hulk, the marvel-tv split, and the street level", () => {
     // Five of these predate the split. The sixth and seventh arrived with it:
     // Agents of S.H.I.E.L.D. requires The Winter Soldier and Agent Carter
     // requires The First Avenger, and both of those edges now cross a universe
     // boundary that did not exist while the shows were filed as `mcu`. B11
     // caught them the moment the enum changed, which is the rule working.
     //
-    // Seven is still few. If every edge produced a box it would become
+    // Three more came with the street-level decision (2026-12-13): Born
+    // Again's hard Daredevil edge, and Hawkeye and the Punisher special
+    // recommending Netflix seasons.
+    //
+    // Ten is still few. If every edge produced a box it would become
     // wallpaper and stop meaning "detour ahead".
     const noted = titles.filter((t) => t.editorNote !== null).map((t) => t.id);
     expect(noted.sort()).toEqual([
       "agent-carter",
       "agents-of-shield",
+      "daredevil-born-again-s1",
       "deadpool-and-wolverine",
       "doctor-strange-in-the-multiverse-of-madness",
       "echo-s1",
+      "hawkeye-s1",
       "she-hulk-attorney-at-law-s1",
       "spider-man-no-way-home",
+      "the-punisher-one-last-kill",
     ]);
   });
 
