@@ -7365,3 +7365,45 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
     to { opacity: 1; transform: none; }
   }
 }
+
+/* ===========================================================================
+   THE PRINT DOT ON HOVER
+   The one thing the brief borrowed from comics: a one-ink halftone, faint,
+   on the poster under the pointer. Not a POW burst, not a pattern on every
+   tile: red dots, low strength, only while hovered or focused. On ::before
+   because .poster-scrim already owns ::after.
+   =========================================================================== */
+.poster::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background-image: radial-gradient(
+    circle at center,
+    rgb(204 59 42 / 0.34) 0.9px,
+    transparent 1.4px
+  );
+  background-size: 5px 5px;
+  mix-blend-mode: multiply;
+  opacity: 0;
+}
+:root[data-theme="dark"] .poster::before {
+  mix-blend-mode: screen;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .poster::before {
+    mix-blend-mode: screen;
+  }
+}
+@media (hover: hover) {
+  a:hover .poster::before,
+  a:focus-visible .poster::before {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .poster::before {
+    transition: opacity var(--dur-hover) var(--ease-out);
+  }
+}
