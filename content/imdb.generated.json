@@ -1,303 +1,415 @@
 {
+  "captain-america-1944": {
+    "score": 5.1,
+    "votes": 1394
+  },
+  "fantastic-four-1967": {
+    "score": 6.6,
+    "votes": 1926
+  },
+  "spider-man-1967": {
+    "score": 7.3,
+    "votes": 4803
+  },
+  "spider-man-1977": {
+    "score": 5.3,
+    "votes": 1379
+  },
+  "the-amazing-spider-man-1977": {
+    "score": 6.2,
+    "votes": 3212
+  },
+  "the-incredible-hulk-1978": {
+    "score": 7,
+    "votes": 18641
+  },
+  "dr-strange-1978": {
+    "score": 5,
+    "votes": 2492
+  },
+  "captain-america-1979": {
+    "score": 3.5,
+    "votes": 2820
+  },
+  "captain-america-ii-1979": {
+    "score": 3.7,
+    "votes": 2098
+  },
+  "spider-man-1981": {
+    "score": 6.8,
+    "votes": 2429
+  },
+  "the-incredible-hulk-1982": {
+    "score": 6.7,
+    "votes": 1853
+  },
+  "spider-man-amazing-friends": {
+    "score": 7.2,
+    "votes": 4778
+  },
   "howard-the-duck": {
     "score": 4.8,
-    "votes": 55043
+    "votes": 55764
+  },
+  "the-incredible-hulk-returns": {
+    "score": 5.7,
+    "votes": 4119
+  },
+  "pryde-of-the-x-men": {
+    "score": 6.6,
+    "votes": 1750
   },
   "the-punisher-1989": {
     "score": 5.7,
-    "votes": 29049
+    "votes": 29620
+  },
+  "the-trial-of-the-incredible-hulk": {
+    "score": 5.8,
+    "votes": 3551
+  },
+  "the-death-of-the-incredible-hulk": {
+    "score": 5.7,
+    "votes": 2962
   },
   "x-men-the-animated-series": {
     "score": 8.4,
-    "votes": 54693
+    "votes": 55709
   },
   "captain-america-1990": {
     "score": 3.3,
-    "votes": 16182
+    "votes": 16374
   },
   "spider-man-1994": {
     "score": 8.4,
-    "votes": 39742
+    "votes": 40663
   },
   "the-incredible-hulk-1996": {
     "score": 6.7,
-    "votes": 4266
+    "votes": 4368
   },
   "iron-man-1994": {
     "score": 6.5,
-    "votes": 4152
+    "votes": 4255
   },
   "generation-x": {
     "score": 4.4,
-    "votes": 2294
+    "votes": 2354
   },
   "nick-fury-agent-of-shield": {
     "score": 3.8,
-    "votes": 3595
+    "votes": 3680
   },
   "blade": {
     "score": 7.1,
-    "votes": 333637
+    "votes": 339476
   },
   "fantastic-four-2005": {
-    "score": 5.7,
-    "votes": 376808
+    "score": 5.8,
+    "votes": 382333
   },
   "x-men": {
     "score": 7.3,
-    "votes": 697173
+    "votes": 714727
   },
   "spider-man": {
-    "score": 7.4,
-    "votes": 983795
+    "score": 7.5,
+    "votes": 1006947
   },
   "fantastic-four-1994": {
     "score": 6.4,
-    "votes": 4526
+    "votes": 4651
   },
   "blade-ii": {
     "score": 6.7,
-    "votes": 254158
+    "votes": 257544
+  },
+  "spider-woman-1979": {
+    "score": 5.7,
+    "votes": 1238
+  },
+  "the-avengers-united-they-stand": {
+    "score": 5.2,
+    "votes": 1357
+  },
+  "the-marvel-super-heroes-1966": {
+    "score": 6.2,
+    "votes": 1161
+  },
+  "spider-man-unlimited": {
+    "score": 6.3,
+    "votes": 4944
+  },
+  "the-new-fantastic-four-1978": {
+    "score": 5.9,
+    "votes": 1142
   },
   "x-men-evolution": {
     "score": 7.8,
-    "votes": 14860
+    "votes": 15237
   },
   "ghost-rider": {
     "score": 5.3,
-    "votes": 272102
+    "votes": 276479
+  },
+  "mutant-x": {
+    "score": 5.8,
+    "votes": 5679
   },
   "hulk-2003": {
     "score": 5.7,
-    "votes": 293783
+    "votes": 297714
   },
   "daredevil-2003": {
     "score": 5.3,
-    "votes": 241163
+    "votes": 244149
   },
   "x2": {
     "score": 7.4,
-    "votes": 614621
+    "votes": 628212
   },
   "man-thing": {
     "score": 4.1,
-    "votes": 7647
+    "votes": 7848
+  },
+  "spider-man-2003": {
+    "score": 6.9,
+    "votes": 6875
   },
   "spider-man-2": {
     "score": 7.5,
-    "votes": 798225
+    "votes": 816579
   },
   "the-punisher-2004": {
     "score": 6.4,
-    "votes": 182181
+    "votes": 184303
   },
   "elektra": {
     "score": 4.7,
-    "votes": 105946
+    "votes": 107451
   },
   "blade-trinity": {
     "score": 5.8,
-    "votes": 202494
+    "votes": 205175
   },
   "iron-man": {
     "score": 7.9,
-    "votes": 1239055
+    "votes": 1262608
   },
   "x-men-the-last-stand": {
     "score": 6.6,
-    "votes": 575867
+    "votes": 586252
   },
   "spider-man-3": {
     "score": 6.3,
-    "votes": 711282
+    "votes": 726758
+  },
+  "punisher-war-zone": {
+    "score": 5.9,
+    "votes": 72529
   },
   "captain-america-the-first-avenger": {
     "score": 6.9,
-    "votes": 978494
+    "votes": 998120
   },
   "x-men-origins-wolverine": {
     "score": 6.5,
-    "votes": 571714
+    "votes": 581215
   },
   "ant-man": {
     "score": 7.2,
-    "votes": 788506
+    "votes": 803137
   },
   "fantastic-four-rise-of-the-silver-surfer": {
     "score": 5.6,
-    "votes": 301334
+    "votes": 305607
   },
   "ultimate-avengers": {
     "score": 6.6,
-    "votes": 13668
+    "votes": 13823
   },
   "wolverine-and-the-x-men": {
     "score": 8,
-    "votes": 13037
+    "votes": 13248
   },
   "the-incredible-hulk": {
     "score": 6.6,
-    "votes": 571548
+    "votes": 583730
   },
   "thor": {
     "score": 7,
-    "votes": 975889
+    "votes": 993470
   },
   "ultimate-avengers-2": {
     "score": 6.5,
-    "votes": 10042
+    "votes": 10153
   },
   "blade-the-series": {
     "score": 6.2,
-    "votes": 6779
+    "votes": 6930
+  },
+  "fantastic-four-worlds-greatest-heroes": {
+    "score": 6.7,
+    "votes": 3102
+  },
+  "iron-man-armored-adventures": {
+    "score": 6.6,
+    "votes": 4937
   },
   "the-avengers": {
     "score": 8,
-    "votes": 1572038
+    "votes": 1596778
   },
   "the-invincible-iron-man": {
     "score": 5.8,
-    "votes": 7943
+    "votes": 8033
   },
   "doctor-strange-2007": {
     "score": 6.6,
-    "votes": 9278
+    "votes": 9386
   },
   "the-amazing-spider-man": {
     "score": 7,
-    "votes": 777933
+    "votes": 795586
   },
   "the-spectacular-spider-man": {
     "score": 8.4,
-    "votes": 23592
+    "votes": 24420
   },
   "hawkeye-s1": {
     "score": 7.4,
-    "votes": 246478
+    "votes": 253585
   },
   "what-if-s3": {
     "score": 7.3,
-    "votes": 161976
+    "votes": 165030
   },
   "moon-knight-s1": {
     "score": 7.3,
-    "votes": 316322
+    "votes": 325127
   },
   "helstrom": {
     "score": 6.7,
-    "votes": 11399
+    "votes": 11685
   },
   "thor-love-and-thunder": {
     "score": 6.1,
-    "votes": 468798
+    "votes": 482782
   },
   "the-marvels": {
     "score": 5.4,
-    "votes": 167991
+    "votes": 175973
   },
   "the-fantastic-four-first-steps": {
     "score": 6.8,
-    "votes": 280183
+    "votes": 305577
   },
   "ghost-rider-spirit-of-vengeance": {
     "score": 4.4,
-    "votes": 135502
+    "votes": 137519
   },
   "she-hulk-attorney-at-law-s1": {
     "score": 5.2,
-    "votes": 211359
+    "votes": 216026
   },
   "ms-marvel-s1": {
     "score": 6.2,
-    "votes": 132864
+    "votes": 136415
+  },
+  "spidey-and-his-amazing-friends": {
+    "score": 5.7,
+    "votes": 1733
   },
   "spider-man-no-way-home": {
     "score": 8.1,
-    "votes": 1051542
+    "votes": 1094512
   },
   "ant-man-and-the-wasp-quantumania": {
     "score": 6,
-    "votes": 275107
+    "votes": 285391
   },
   "madame-web": {
     "score": 4.1,
-    "votes": 117035
+    "votes": 120465
   },
   "doctor-strange": {
     "score": 7.5,
-    "votes": 890026
+    "votes": 907563
   },
   "iron-man-2": {
     "score": 6.9,
-    "votes": 948894
+    "votes": 967410
   },
   "runaways": {
     "score": 6.8,
-    "votes": 30546
+    "votes": 31034
   },
   "next-avengers": {
     "score": 6.2,
-    "votes": 6000
+    "votes": 6145
   },
   "venom": {
     "score": 6.6,
-    "votes": 613036
+    "votes": 622651
   },
   "x-men-first-class": {
     "score": 7.7,
-    "votes": 768704
+    "votes": 780031
   },
   "iron-man-3": {
     "score": 7.1,
-    "votes": 976053
+    "votes": 993370
   },
   "secret-invasion-s1": {
     "score": 5.8,
-    "votes": 91739
+    "votes": 94894
   },
   "hulk-vs": {
     "score": 6.9,
-    "votes": 14047
+    "votes": 14295
   },
   "ironheart-s1": {
     "score": 4.5,
-    "votes": 68807
+    "votes": 72424
   },
   "the-guardians-of-the-galaxy-holiday-special": {
     "score": 6.9,
-    "votes": 110316
+    "votes": 113640
   },
   "i-am-groot-s2": {
     "score": 6.7,
-    "votes": 47221
+    "votes": 48980
+  },
+  "the-super-hero-squad-show": {
+    "score": 6.2,
+    "votes": 2437
   },
   "echo-s1": {
     "score": 5.9,
-    "votes": 50185
+    "votes": 52332
   },
   "eyes-of-wakanda-s1": {
     "score": 6.2,
-    "votes": 10848
+    "votes": 12671
   },
   "the-wolverine": {
     "score": 6.7,
-    "votes": 527184
+    "votes": 535343
   },
   "deadpool": {
     "score": 8,
-    "votes": 1264984
+    "votes": 1282124
   },
   "captain-america-brave-new-world": {
     "score": 5.6,
-    "votes": 188193
+    "votes": 201312
   },
   "planet-hulk": {
     "score": 6.7,
-    "votes": 14481
+    "votes": 14679
   },
   "fantastic-four-2015": {
     "score": 4.3,
-    "votes": 194391
+    "votes": 197492
   },
   "elektra-the-hand-and-the-devil": {
     "score": 4.6,
@@ -305,302 +417,366 @@
   },
   "werewolf-by-night": {
     "score": 7.1,
-    "votes": 80712
+    "votes": 83040
   },
   "agatha-all-along-s1": {
     "score": 7.2,
-    "votes": 90622
+    "votes": 99173
   },
   "x-men-97-s2": {
     "score": 8.7,
-    "votes": 57221
+    "votes": 61707
   },
   "marvel-zombies-s1": {
     "score": 7,
-    "votes": 25024
+    "votes": 27829
   },
   "your-friendly-neighborhood-spider-man": {
     "score": 7.5,
-    "votes": 19448
+    "votes": 20606
   },
   "avengers-earths-mightiest-heroes": {
     "score": 8.3,
-    "votes": 18276
+    "votes": 18695
   },
   "venom-the-last-dance": {
     "score": 6,
-    "votes": 160943
+    "votes": 168936
   },
   "thor-tales-of-asgard": {
     "score": 6.2,
-    "votes": 6143
+    "votes": 6212
+  },
+  "marvel-anime-iron-man": {
+    "score": 6.3,
+    "votes": 1908
   },
   "ultimate-spider-man": {
-    "score": 7.2,
-    "votes": 16901
+    "score": 7.3,
+    "votes": 17558
   },
   "black-panther": {
     "score": 7.3,
-    "votes": 919327
+    "votes": 935706
+  },
+  "spider-man-toei-1978": {
+    "score": 6.2,
+    "votes": 242
   },
   "captain-america-the-winter-soldier": {
     "score": 7.7,
-    "votes": 981806
+    "votes": 999838
+  },
+  "marvel-anime-wolverine": {
+    "score": 6.1,
+    "votes": 2001
+  },
+  "powers": {
+    "score": 6.6,
+    "votes": 7002
   },
   "the-amazing-spider-man-2": {
     "score": 6.6,
-    "votes": 600759
+    "votes": 615080
   },
   "x-men-days-of-future-past": {
     "score": 7.9,
-    "votes": 792794
+    "votes": 804366
   },
   "daredevil-born-again-s2": {
     "score": 8.1,
-    "votes": 113643
+    "votes": 120633
   },
   "thor-the-dark-world": {
     "score": 6.7,
-    "votes": 785686
+    "votes": 800327
+  },
+  "marvel-anime-blade": {
+    "score": 6.5,
+    "votes": 1478
   },
   "a-funny-thing-happened-on-the-way-to-thors-hammer": {
     "score": 7,
-    "votes": 13151
+    "votes": 14133
   },
   "the-consultant": {
     "score": 6.3,
-    "votes": 12167
+    "votes": 13112
   },
   "guardians-of-the-galaxy": {
     "score": 8,
-    "votes": 1375431
+    "votes": 1396128
+  },
+  "marvel-anime-x-men": {
+    "score": 6.7,
+    "votes": 2934
   },
   "thunderbolts": {
     "score": 7.1,
-    "votes": 293638
+    "votes": 319109
   },
   "wonder-man-s1": {
     "score": 7.4,
-    "votes": 37812
+    "votes": 42823
   },
   "spider-man-brand-new-day": {
-    "score": 8.1,
-    "votes": 158311
+    "score": 7.8,
+    "votes": 415507
   },
   "item-47": {
     "score": 6.6,
-    "votes": 14142
+    "votes": 15044
   },
   "spider-man-homecoming": {
     "score": 7.4,
-    "votes": 819787
+    "votes": 850844
+  },
+  "visionquest": {
+    "score": 7.6,
+    "votes": 45427
   },
   "jessica-jones-s3": {
     "score": 7.8,
-    "votes": 241135
+    "votes": 243776
   },
   "agents-of-shield": {
     "score": 7.5,
-    "votes": 236366
+    "votes": 238427
   },
   "avengers-age-of-ultron": {
     "score": 7.3,
-    "votes": 1012538
+    "votes": 1034694
   },
   "hulk-and-the-agents-of-smash": {
     "score": 6.1,
-    "votes": 3800
+    "votes": 3900
   },
   "avengers-assemble": {
     "score": 7,
-    "votes": 9511
+    "votes": 9753
   },
   "iron-man-rise-of-technovore": {
     "score": 5.2,
-    "votes": 4817
+    "votes": 4950
   },
   "spider-noir-s1": {
-    "score": 7.7,
-    "votes": 62861
+    "score": 7.6,
+    "votes": 79497
   },
   "agent-carter-one-shot": {
-    "score": 7.4,
-    "votes": 16687
+    "score": 7.3,
+    "votes": 17997
+  },
+  "iron-man-hulk-heroes-united": {
+    "score": 4.6,
+    "votes": 3873
   },
   "logan": {
     "score": 8.1,
-    "votes": 934659
+    "votes": 950143
   },
   "iron-fist-s2": {
     "score": 6.4,
-    "votes": 150399
+    "votes": 152605
   },
   "daredevil-s3": {
     "score": 8.6,
-    "votes": 538136
+    "votes": 547491
   },
   "luke-cage-s2": {
     "score": 7.2,
-    "votes": 149596
+    "votes": 151677
   },
   "x-men-apocalypse": {
     "score": 6.8,
-    "votes": 495887
+    "votes": 504593
   },
   "all-hail-the-king": {
-    "score": 7.2,
-    "votes": 15121
+    "score": 7.1,
+    "votes": 15967
   },
   "agent-carter": {
     "score": 7.8,
-    "votes": 95740
+    "votes": 97684
   },
   "black-widow": {
     "score": 6.6,
-    "votes": 484145
+    "votes": 497038
   },
   "avengers-confidential": {
     "score": 5.7,
-    "votes": 5101
+    "votes": 5180
   },
   "captain-america-civil-war": {
     "score": 7.8,
-    "votes": 939873
+    "votes": 960877
   },
   "thor-ragnarok": {
     "score": 7.9,
-    "votes": 905382
+    "votes": 923994
   },
   "the-punisher-one-last-kill": {
     "score": 7,
-    "votes": 51365
+    "votes": 61425
+  },
+  "marvel-disk-wars-the-avengers": {
+    "score": 4.6,
+    "votes": 422
   },
   "guardians-of-the-galaxy-vol-2": {
     "score": 7.6,
-    "votes": 838975
+    "votes": 856282
+  },
+  "iron-man-captain-america-heroes-united": {
+    "score": 5.5,
+    "votes": 2264
   },
   "captain-marvel": {
     "score": 6.7,
-    "votes": 666842
+    "votes": 680600
   },
   "avengers-infinity-war": {
     "score": 8.4,
-    "votes": 1394781
+    "votes": 1430617
   },
   "avengers-endgame": {
     "score": 8.4,
-    "votes": 1470340
+    "votes": 1516305
   },
   "marvels-inhumans": {
     "score": 4.9,
-    "votes": 31386
+    "votes": 32071
   },
   "guardians-of-the-galaxy-2015": {
     "score": 7.2,
-    "votes": 3948
+    "votes": 4017
   },
   "the-defenders-s1": {
     "score": 7.2,
-    "votes": 128603
+    "votes": 131088
   },
   "the-gifted": {
     "score": 7.2,
-    "votes": 40983
+    "votes": 41506
   },
   "spider-man-into-the-spider-verse": {
     "score": 8.4,
-    "votes": 805522
+    "votes": 828152
   },
   "the-new-mutants": {
     "score": 5.3,
-    "votes": 102678
+    "votes": 105643
   },
   "ant-man-and-the-wasp": {
     "score": 7,
-    "votes": 501809
+    "votes": 513679
   },
   "morbius": {
     "score": 5.1,
-    "votes": 173557
+    "votes": 176398
   },
   "legion": {
     "score": 8.1,
-    "votes": 104242
+    "votes": 105454
+  },
+  "marvel-super-hero-adventures-frost-fight": {
+    "score": 5.1,
+    "votes": 1177
   },
   "deadpool-2": {
     "score": 7.6,
-    "votes": 752531
+    "votes": 766022
   },
   "cloak-and-dagger": {
     "score": 6.6,
-    "votes": 24668
+    "votes": 25136
   },
   "the-punisher-s2": {
     "score": 8.4,
-    "votes": 309913
+    "votes": 319081
   },
   "spider-man-2017": {
     "score": 6.2,
-    "votes": 4187
+    "votes": 4388
+  },
+  "hulk-where-monsters-dwell": {
+    "score": 5.4,
+    "votes": 1752
   },
   "deadpool-and-wolverine": {
     "score": 7.5,
-    "votes": 583503
+    "votes": 607076
   },
   "spider-man-far-from-home": {
     "score": 7.3,
-    "votes": 659801
+    "votes": 688462
   },
   "x-men-dark-phoenix": {
     "score": 5.7,
-    "votes": 230669
+    "votes": 237560
+  },
+  "marvel-future-avengers": {
+    "score": 5.7,
+    "votes": 512
   },
   "guardians-of-the-galaxy-vol-3": {
     "score": 7.9,
-    "votes": 480836
+    "votes": 497043
   },
   "venom-let-there-be-carnage": {
     "score": 5.9,
-    "votes": 308314
+    "votes": 315460
   },
   "marvel-rising-secret-warriors": {
     "score": 5.5,
-    "votes": 1712
+    "votes": 1752
+  },
+  "moon-girl-and-devil-dinosaur": {
+    "score": 7.4,
+    "votes": 2339
   },
   "kraven-the-hunter": {
     "score": 5.5,
-    "votes": 85212
+    "votes": 90895
   },
   "eternals": {
     "score": 6.2,
-    "votes": 432748
+    "votes": 442907
   },
   "black-panther-wakanda-forever": {
     "score": 6.6,
-    "votes": 396953
+    "votes": 409637
   },
   "loki-s2": {
     "score": 8.2,
-    "votes": 479612
+    "votes": 501687
   },
   "wandavision-s1": {
     "score": 7.9,
-    "votes": 420896
+    "votes": 434474
   },
   "the-falcon-and-the-winter-soldier-s1": {
     "score": 7.1,
-    "votes": 283895
+    "votes": 291191
   },
   "spider-man-across-the-spider-verse": {
     "score": 8.5,
-    "votes": 542120
+    "votes": 566151
   },
   "shang-chi-and-the-legend-of-the-ten-rings": {
     "score": 7.3,
-    "votes": 496023
+    "votes": 512498
   },
   "doctor-strange-in-the-multiverse-of-madness": {
     "score": 6.8,
-    "votes": 553528
+    "votes": 570865
+  },
+  "modok-s1": {
+    "score": 6.4,
+    "votes": 6854
+  },
+  "hit-monkey-s2": {
+    "score": 7.7,
+    "votes": 11369
   }
 }
