@@ -2857,6 +2857,14 @@ a:has(.portrait):focus-visible {
     align-items: start;
   }
 }
+/* On a phone the 2:3 portrait was taller than the screen, so the name sat
+   below the fold. Capped, it crops (the image is `cover`, face-weighted) and
+   the name arrives on the first screen. */
+@media (max-width: 47.99rem) {
+  .char-hero > .avatar {
+    max-block-size: 55svh;
+  }
+}
 .char-hero-alt {
   color: var(--color-ink-soft);
   margin-block: var(--space-1) var(--space-4);
@@ -4407,7 +4415,25 @@ body > footer {
   font-family: var(--font-mono);
   font-size: var(--step-data);
   font-variant-numeric: tabular-nums;
-  color: rgb(255 255 255 / 0.72);
+  color: rgb(255 255 255 / 0.86);
+}
+/* The count sat on poster lettering ("N ORIGIN WOLVERINE") under the shared
+   50% scrim. These tiles are four busy posters wide, so their scrim climbs
+   higher and holds its dark longer before it fades. */
+.universe-slide.poster-scrim::after {
+  block-size: 72%;
+  background: linear-gradient(
+    to top,
+    rgb(0 0 0 / 0.95) 0%,
+    rgb(0 0 0 / 0.85) 35%,
+    rgb(0 0 0 / 0) 100%
+  );
+}
+/* Poster titles are bright white type; a soft shadow keeps the tile's own
+   words ahead of them where the scrim alone does not. */
+.universe-slide-name,
+.universe-slide-count {
+  text-shadow: 0 1px 3px rgb(0 0 0 / 0.8);
 }
 
 /* ===========================================================================
@@ -5717,6 +5743,9 @@ body > footer {
 .universe-slide-band {
   position: absolute;
   inset: 0;
+  /* Lifted off the page while the posters load, so a slow network shows a
+     tile waiting rather than a black hole. */
+  background: var(--color-elevated);
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: 1fr;
