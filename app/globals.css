@@ -6906,3 +6906,77 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
     transition: none;
   }
 }
+
+/* ===========================================================================
+   BUDGET PLANNER. "Short on time?": hour chips, then the picked titles as a
+   plain numbered list. Quiet by design: it sits above the essentials and
+   must not compete with them.
+   =========================================================================== */
+.budget {
+  margin-block: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-control);
+  background: var(--color-surface-2);
+}
+.budget-heading {
+  margin: 0;
+  font-size: var(--text-lg);
+}
+.budget-lead {
+  margin-block: var(--space-1) var(--space-3);
+  font-size: var(--step--1);
+  color: var(--color-ink-soft);
+  max-inline-size: 60ch;
+}
+.budget-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.budget-result {
+  margin-block-start: var(--space-3);
+}
+.budget-result p {
+  margin: 0;
+}
+.budget-summary {
+  font-weight: 600;
+}
+.budget-list {
+  margin-block: var(--space-2) 0;
+  padding-inline-start: 1.5em;
+  display: grid;
+  gap: var(--space-1);
+}
+.budget-runtime {
+  font-size: var(--step--1);
+  color: var(--color-ink-soft);
+}
+
+/* ===========================================================================
+   THE THREAD'S PROGRESS SLOT keeps clear of the rail. The pace line, the
+   calendar button and the hide switch sit inside .thread-wrap, where the rail
+   runs; on a phone the red line went straight through "Add this plan". They
+   take the panels' own indent, and on desktop, where the rail is centred,
+   they keep to the start half.
+   =========================================================================== */
+.thread-wrap > .pace,
+.thread-wrap > .progress-link,
+.thread-wrap > .hide-watched {
+  padding-inline-start: calc(var(--thread-inset) + var(--space-5));
+}
+@media (min-width: 64rem) {
+  .thread-wrap > .pace,
+  .thread-wrap > .progress-link,
+  .thread-wrap > .hide-watched {
+    padding-inline-start: 0;
+    max-inline-size: calc(50% - var(--space-5));
+  }
+}
+/* The MCU timeline's progress controls follow its saga headings' indent,
+   so they sit beside the rail instead of under it at every width. */
+.saga-wrap > .progress-link,
+.saga-wrap > .hide-watched {
+  padding-inline-start: calc(var(--thread-inset) + var(--space-5));
+}

@@ -670,5 +670,14 @@
     "release": "{title} is out",
     "footer": "Your path:",
     "name": "Watch plan: {title}"
+  },
+  "budget": {
+    "heading": "Short on time?",
+    "lead": "Pick the hours you have. You’ll get what matters most for this one, in watch order, leaving out what you’ve ticked.",
+    "option": "{n} hours",
+    "summary": "{n, plural, one {# title} other {# titles}} · {h}h {m}m",
+    "leftOut": "Leaves out {n, plural, one {# essential} other {# essentials}}.",
+    "nothingFits": "Nothing fits in {n} hours. Every essential left is longer than that.",
+    "allWatched": "You’ve watched every essential. You’re ready."
   }
 }
