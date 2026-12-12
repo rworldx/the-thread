@@ -4018,6 +4018,84 @@ a:has(.avatar):focus-visible {
   border-block: 1px solid var(--color-hairline);
   margin-block-end: var(--space-4);
 }
+
+/* THE FILTER FOLD: a toggle on a phone, nothing at all from 48rem. */
+.filter-fold-summary {
+  display: none;
+}
+@media (min-width: 48rem) {
+  .filter-fold::details-content {
+    content-visibility: visible;
+    block-size: auto;
+  }
+  .filter-fold:not([open]) .filter-selects {
+    display: flex;
+  }
+}
+@media (max-width: 47.99rem) {
+  .filter-fold-summary {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-block-size: 44px;
+    padding-inline: var(--space-3);
+    background: var(--color-elevated);
+    border: 1px solid var(--color-hairline);
+    border-radius: var(--radius-control);
+    color: var(--color-ink);
+    cursor: pointer;
+    list-style: none;
+  }
+  .filter-fold-summary::-webkit-details-marker {
+    display: none;
+  }
+  /* The caret, drawn so it flips with the box in RTL. */
+  .filter-fold-summary::after {
+    content: "";
+    margin-inline-start: auto;
+    inline-size: 0.5em;
+    block-size: 0.5em;
+    border-inline-end: 2px solid currentColor;
+    border-block-end: 2px solid currentColor;
+    transform: rotate(45deg) translate(-0.1em, -0.1em);
+    transition: transform 0.15s ease;
+  }
+  .filter-fold[open] .filter-fold-summary::after {
+    transform: rotate(-135deg) translate(-0.15em, -0.15em);
+  }
+  .filter-fold:not([open]) .filter-selects {
+    display: none;
+  }
+  .filter-fold[open] .filter-selects {
+    margin-block-start: var(--space-3);
+  }
+  /* Nine category chips wrapped to three rows. One row that scrolls keeps
+     them a single line above the grid. */
+  .filters + .chip-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+  }
+  .filters + .chip-row::-webkit-scrollbar {
+    display: none;
+  }
+  .filters + .chip-row > .chip {
+    flex: none;
+  }
+}
+.filter-fold-count {
+  display: inline-grid;
+  place-items: center;
+  min-inline-size: 1.5rem;
+  block-size: 1.5rem;
+  padding-inline: var(--space-1);
+  border-radius: 999px;
+  background: #dc2626;
+  color: #fff;
+  font-size: var(--step-data);
+  font-weight: 600;
+}
 .filter-reset {
   background: none;
   border: 0;

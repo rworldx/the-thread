@@ -588,7 +588,8 @@
       "kindOneShot": "One-shots",
       "order": "Order",
       "oldestFirst": "Oldest first",
-      "newestFirst": "Newest first"
+      "newestFirst": "Newest first",
+      "more": "Filter and sort"
     },
     "category": {
       "all": "All",

@@ -188,6 +188,12 @@ export function ProjectBrowser({
     setQuery("");
   };
   const filtered = shown.length !== index.length;
+  /* What the folded summary owes the reader on a phone: how many of the
+     hidden controls are doing something, so a closed fold never hides why the
+     list is short. Category and search stay outside the fold and speak for
+     themselves. */
+  const activeHidden =
+    [kind, studio, genre, decade].filter((v) => v !== "all").length + (newestFirst ? 1 : 0);
 
   return (
     <>
@@ -204,6 +210,21 @@ export function ProjectBrowser({
           />
         </label>
 
+        {/**
+         * FIVE DROPDOWNS WERE THE WHOLE FIRST SCREEN ON A PHONE.
+         *
+         * Same pattern as the character bands: a native <details> that CSS
+         * forces open and summary-less from 48rem, so the desktop row is
+         * unchanged, and below it one row that says how many of the five are
+         * set. No `open` attribute: closed is the point on a phone.
+         */}
+        <details className="filter-fold">
+          <summary className="filter-fold-summary">
+            <span>{t("filter.more")}</span>
+            {activeHidden > 0 && (
+              <span className="filter-fold-count tabular">{activeHidden}</span>
+            )}
+          </summary>
         <div className="filter-selects">
           <label className="filter-select">
             <span className="filter-label">{t("filter.order")}</span>
@@ -263,6 +284,7 @@ export function ProjectBrowser({
             </select>
           </label>
         </div>
+        </details>
       </div>
 
       <div
