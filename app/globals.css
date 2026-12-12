@@ -1375,7 +1375,9 @@ a:has(.poster):focus-visible {
 
 .search-open {
   background: none;
-  border: 1px solid var(--color-hairline);
+  /* Borderless at rest: two outlined boxes made the bar the heaviest thing on
+     a phone. The edge comes back on hover and while open. */
+  border: 1px solid transparent;
   border-radius: var(--radius-control);
   color: inherit;
   font: inherit;
@@ -1976,140 +1978,6 @@ a:has(.poster):focus-visible {
   text-transform: none;
   letter-spacing: normal;
 }
-
-/* --- the marquee --------------------------------------------------------
-   ONE per page. Two reads as filler. It moves so the seam between the hero and
-   the content is not dead, without animating any content. */
-.marquee {
-  margin-inline: calc(-1 * var(--gutter));
-  overflow: hidden;
-  border-block: 1px solid var(--color-hairline);
-  padding-block: var(--space-3);
-}
-.marquee-track {
-  display: flex;
-  inline-size: max-content;
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: var(--text-xl);
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
-  /**
-   * VISIBLE, in both scripts.
-   *
-   * This was `--color-ink-soft` at `opacity: 0.5` — a grey, halved, on a
-   * near-black ground. In English it read as deliberately faint; in Arabic it
-   * disappeared, because Naskh strokes are thinner than Archivo 800 and there
-   * was not enough ink left to see. A strip nobody can see is not a subtle
-   * strip, it is an empty band.
-   *
-   * The colour carries the recession now instead of an opacity multiplier on
-   * top of an already-recessive colour.
-   */
-  color: var(--color-ink-faint);
-}
-/**
- * EACH GROUP IS AT LEAST A FULL VIEWPORT WIDE.
- *
- * This is what stops the empty band. `min-inline-size: 100vw` guarantees one
- * group covers the screen, so the second group is always already on stage when
- * the first leaves; `space-around` spreads the copies to fill whatever width
- * that turns out to be, rather than leaving the surplus at one end.
- *
- * The trailing space is PADDING on the group, not a `gap` between the two
- * groups — a gap between them is not part of either, so translating by exactly
- * -50% would land half a gap out and the strip would jump every cycle.
- */
-.marquee-group {
-  display: flex;
-  flex: 0 0 auto;
-  gap: var(--space-6);
-  padding-inline-end: var(--space-6);
-  /**
-   * ENOUGH COPIES THAT THE CONTENT IS WIDER THAN THE SCREEN, which is what
-   * actually makes this work — the `min-inline-size` below is only a floor.
-   *
-   * The previous version had six copies and leaned on
-   * `justify-content: space-around` to fill the group out to 100vw. On a
-   * 2880px display that put 1,224px of words into a 2,880px box and spaced
-   * them 480px apart: five words adrift in an empty strip, which is the gap
-   * that kept getting reported. `space-around` cannot make a marquee, it can
-   * only make a sparse row.
-   *
-   * With enough copies the content overflows the floor, the floor goes inert,
-   * `space-around` has nothing left to distribute, and the words run at a
-   * fixed gap forever. The floor stays as the graceful failure for a display
-   * wider than the copies cover: sparse, but never a blank band at the end.
-   */
-  min-inline-size: 100vw;
-  justify-content: space-around;
-}
-/**
- * ARABIC RUNS AT ITS OWN OPTICAL SIZE HERE TOO.
- *
- * "الخيط" in Thmanyah at the Latin size renders visibly lighter and shorter
- * than "THE THREAD" in Archivo 800 — the strip read as a different, weaker
- * element on the Arabic page. Naskh needs more size and more weight to carry
- * the same presence, which is the same correction the display clamp makes.
- */
-.marquee-track:lang(ar) {
-  font-family: var(--font-ar-display);
-  font-weight: 900;
-  font-size: var(--text-2xl);
-  text-transform: none;
-  letter-spacing: normal;
-}
-.marquee-track:lang(ar) .marquee-group {
-  gap: var(--space-7);
-  padding-inline-end: var(--space-7);
-}
-/**
- * `translateX` IS PHYSICAL, AND THAT IS WHY THE ARABIC STRIP WAS EMPTY.
- *
- * The track is 8,691px of `max-content` inside a 1,440px box. In LTR it starts
- * at the left edge and `translateX(-50%)` walks it leftward through the clip —
- * correct. In RTL a block places an over-wide child from its INLINE-START,
- * which is the RIGHT edge, so the track already extends leftward: its left edge
- * sits at 1440 − 8691 = −7,251 before any animation. Then −50% of 8,691 pushed
- * it another 4,345px left, to −11,544, and every word was outside the
- * `overflow: hidden` box. Measured: the first three spans at −2,924, −3,060 and
- * −3,196. The band was not faint, it was empty.
- *
- * `animation-direction: reverse` — which is what was here — does NOT fix this.
- * It plays the same timeline backwards, from −50% to 0. The sign never changes,
- * so the strip still spends the whole cycle off to the left.
- *
- * RTL needs the opposite sign, so it gets its own keyframes. Both walk the
- * track by exactly one group, so both loop seamlessly; they just walk it the
- * way their own script reads.
- */
-@media (prefers-reduced-motion: no-preference) {
-  .marquee-track {
-    animation: marquee 48s linear infinite;
-  }
-  @keyframes marquee {
-    from {
-      transform: translateX(0);
-    }
-    to {
-      /* Exactly one group, which is exactly half the track. */
-      transform: translateX(-50%);
-    }
-  }
-  [dir="rtl"] .marquee-track {
-    animation-name: marquee-rtl;
-  }
-  @keyframes marquee-rtl {
-    from {
-      transform: translateX(0);
-    }
-    to {
-      transform: translateX(50%);
-    }
-  }
-}
-/* The direction is carried by the RTL keyframes above, not by reversing the
-   LTR ones — reversing keeps the sign and keeps the strip off-screen. */
 
 /* --- section rhythm ------------------------------------------------------
    One idea per section with real air around it. This is the single thing that
@@ -3947,6 +3815,10 @@ a:has(.avatar):focus-visible {
   line-height: 1.25;
   text-wrap: balance;
 }
+.project-meta .project-rating {
+  color: var(--color-ink);
+  font-variant-numeric: tabular-nums;
+}
 .project-meta {
   display: flex;
   flex-wrap: wrap;
@@ -5486,7 +5358,7 @@ body > footer {
   gap: var(--space-2);
   min-block-size: 44px;
   padding-inline: var(--space-3);
-  border: 1px solid var(--color-hairline);
+  border: 1px solid transparent;
   border-radius: var(--radius-control);
   color: var(--color-ink-soft);
   font-size: var(--step-data);
@@ -5503,6 +5375,10 @@ body > footer {
 .settings[open] > summary {
   color: var(--color-ink);
   border-color: var(--color-ink-faint);
+}
+.search-open:hover,
+.search-open[aria-expanded="true"] {
+  border-color: var(--color-hairline);
 }
 .settings-caret {
   inline-size: 0.5em;

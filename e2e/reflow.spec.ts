@@ -381,44 +381,6 @@ test.describe("what is marvel", () => {
   });
 });
 
-test.describe("the marquee", () => {
-  /**
-   * THE BUG THIS EXISTS FOR: an empty strip on the Arabic homepage.
-   *
-   * `translateX` is a PHYSICAL transform. In LTR the track starts at the left
-   * edge and walking it by -50% is correct. In RTL a block places an over-wide
-   * child from its inline-start — the RIGHT edge — so the track already extends
-   * leftward, and the same -50% pushed all 8,691px of it outside the
-   * `overflow: hidden` box. Every word sat at a negative x and the band
-   * rendered blank.
-   *
-   * Nothing structural could see it. The element existed, the spans existed,
-   * the colour was `rgb(250,250,250)`, and every one of them was off-screen.
-   * The only check that catches it is asking whether any of them INTERSECT the
-   * box they are supposed to fill — which is what this does, in both scripts,
-   * because the failure only ever appeared in one of them.
-   */
-  for (const locale of ["en", "ar"] as const) {
-    test(`${locale}: words actually fill the strip`, async ({ page }) => {
-      await page.setViewportSize({ width: 1440, height: 900 });
-      await page.goto(`/${locale}`, { waitUntil: "networkidle" });
-
-      const visible = await page.evaluate(() => {
-        const box = document.querySelector(".marquee")?.getBoundingClientRect();
-        if (!box) return -1;
-        return [...document.querySelectorAll(".marquee-track span")].filter((s) => {
-          const r = s.getBoundingClientRect();
-          return r.right > box.left && r.left < box.right && r.width > 0;
-        }).length;
-      });
-
-      /* Six is comfortably below what either script fits (12 in Arabic, 8 in
-         English at this width) and comfortably above the zero that shipped. */
-      expect(visible, `${locale}: words inside the marquee box`).toBeGreaterThan(5);
-    });
-  }
-});
-
 /**
  * THE NAV FOLDS INTO THE SETTINGS, AND EXACTLY ONE COPY IS EVER LIVE.
  *

@@ -249,9 +249,6 @@ function PosterGrid({
                 <span className="tile-index tabular" aria-hidden="true">
                   {i + 1}
                 </span>
-                {rating && (
-                  <span className="project-score tabular">{rating.score.toFixed(1)}</span>
-                )}
               </span>
               <span className="project-title">
                 <bdi lang="en">{x.titleEn}</bdi>
@@ -261,6 +258,13 @@ function PosterGrid({
                 {x.runtimeMin !== null && (
                   <span className="runtime">
                     <bdi>{formatRuntimeIntl(x.runtimeMin, m)}</bdi>
+                  </span>
+                )}
+                {/* The rating moved off the poster: with the order number
+                    already in one corner, two badges on every tile was noise. */}
+                {rating && (
+                  <span className="project-rating">
+                    {"★"} {rating.score.toFixed(1)}
                   </span>
                 )}
                 {!isReleased(x) && <span className="saga-soon">{m.upcoming}</span>}

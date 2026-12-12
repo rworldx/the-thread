@@ -284,37 +284,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </div>
       </section>
 
-      {/**
-       * ONE marquee on the page. It gives the seam between the hero and the
-       * content some motion without animating any content.
-       *
-       * TWO IDENTICAL GROUPS, and that is what makes the loop seamless.
-       *
-       * It used to be one flat run of eight spans with a `gap`, animated from
-       * 0 to -50%. That cannot loop cleanly for two separate reasons. With N
-       * items and a gap g the track is Nw + (N-1)g, so half of it is
-       * 4w + 3.5g — half a gap short of where item five actually sits, and the
-       * strip stutters by that much every cycle. Worse, four copies are about
-       * 900px, so on any screen wider than that the second half had not
-       * arrived yet and a band of EMPTY GROUND scrolled through.
-       *
-       * Two groups, each at least a full viewport wide, each carrying its own
-       * trailing space rather than relying on `gap` between them, makes the
-       * track exactly 200% and -50% exactly one group. It never runs out, in
-       * either script, at any width.
-       */}
-      <div className="marquee" aria-hidden="true">
-        <div className="marquee-track">
-          {[0, 1].map((group) => (
-            <div className="marquee-group" key={group}>
-              {Array.from({ length: 32 }, (_, i) => (
-                <span key={i}>{t("site.name")}</span>
-              ))}
-            </div>
-          ))}
-        </div>
-      </div>
-
       <section className="home-section reveal" aria-labelledby="thread-heading">
         <div className="section-head">
           <h2 id="thread-heading">{t("order.mcu")}</h2>
