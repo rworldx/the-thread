@@ -344,10 +344,10 @@ export type Title = z.infer<typeof Title>;
  * whole corpus and live in `lib/validate.ts`, because zod cannot see siblings
  * from inside a refinement.
  */
-export function applyNodeInvariants<S extends z.ZodTypeAny>(schema: S) {
-  return schema.superRefine((t: TitleSource, ctx: z.RefinementCtx) => {
+export function applyNodeInvariants<S extends z.ZodType<TitleSource>>(schema: S) {
+  return schema.superRefine((t, ctx) => {
     const fail = (message: string, path: (string | number)[]) =>
-      ctx.addIssue({ code: z.ZodIssueCode.custom, message, path });
+      ctx.addIssue({ code: "custom", message, path });
 
     if (t.requires.includes(t.id))
       fail("a title cannot be its own prerequisite", ["requires"]);
