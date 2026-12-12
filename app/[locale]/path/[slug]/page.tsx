@@ -317,6 +317,63 @@ export default async function PathPage({ params }: Params) {
         </div>
       </header>
 
+      {/**
+       * THE ANSWER COMES SECOND, RIGHT AFTER THE QUESTION.
+       *
+       * The header names the destination and says how many titles stand before
+       * it; the list of those titles is the page's whole reason to exist. It
+       * used to sit below the trailers, cast, characters, posters and streaming
+       * services, so on a phone the answer was six sections down. Everything
+       * about the destination itself now follows the path rather than burying
+       * it. The section keeps `order-heading`, so the answer line's jump link
+       * and its scroll margin still work.
+       */}
+      <section className="title-section" aria-labelledby="order-heading">
+        <h2 id="order-heading">{t("path.orderHeading")}</h2>
+        {/* Bidi-isolated: an unisolated "34 titles · 75h 26m" in an RTL paragraph
+            reorders to "titles · 75h 26m 34", because the leading number is a
+            weak-direction run pulled to the paragraph's start edge. */}
+        {/* THE SAME NUMBER AS THE ANSWER LINE. This used to count `minimum`,
+            which ends with the destination itself, so the header said "92
+            titles" and this said "93" about the same path. What a reader is
+            being told to watch FIRST is `before`; the destination is the row
+            the thread ends on, not part of the homework. */}
+        {before.length > 0 && (
+          <p>
+            <bdi>
+              {t("path.titleCount", { n: before.length })} · {totalRuntime(before, msg)}
+            </bdi>
+          </p>
+        )}
+
+        {minimum.length === 1 && (
+          <p>{t("path.nothingFirst")}</p>
+        )}
+
+        {/* The pace goes in the Thread's own `progress` slot, which has existed
+            unused since the component was written: "ties progress to the
+            signature element rather than bolting a separate bar onto the page". */}
+        <Thread
+          progress={
+            <Pace
+              path={minimum.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))}
+              releaseDate={target.releaseDate}
+            />
+          }
+        >
+          {minimum.map((item, i) => (
+            <Row
+              key={item.id}
+              t={item}
+              n={i + 1}
+              target={i === minimum.length - 1}
+              locale={locale}
+              m={msg}
+            />
+          ))}
+        </Thread>
+      </section>
+
       {/* EVERY official teaser and trailer, small, in campaign order, each a
           direct link to YouTube. Nothing is embedded, so nothing third-party
           loads unless a reader actually goes there. */}
@@ -540,43 +597,6 @@ export default async function PathPage({ params }: Params) {
       )}
 
       <WhereToWatch providers={providersGlobalOf(target.id)} />
-
-      <h2 id="order-heading">{t("path.orderHeading")}</h2>
-      {/* Bidi-isolated: an unisolated "34 titles · 75h 26m" in an RTL paragraph
-          reorders to "titles · 75h 26m 34", because the leading number is a
-          weak-direction run pulled to the paragraph's start edge. */}
-      <p>
-        <bdi>
-          {t("path.titleCount", { n: minimum.length })} · {totalRuntime(minimum, msg)}
-        </bdi>
-      </p>
-
-      {minimum.length === 1 && (
-        <p>{t("path.nothingFirst")}</p>
-      )}
-
-      {/* The pace goes in the Thread's own `progress` slot, which has existed
-          unused since the component was written: "ties progress to the
-          signature element rather than bolting a separate bar onto the page". */}
-      <Thread
-        progress={
-          <Pace
-            path={minimum.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))}
-            releaseDate={target.releaseDate}
-          />
-        }
-      >
-        {minimum.map((item, i) => (
-          <Row
-            key={item.id}
-            t={item}
-            n={i + 1}
-            target={i === minimum.length - 1}
-            locale={locale}
-            m={msg}
-          />
-        ))}
-      </Thread>
 
       {recommended.length > 0 && (
         <>
