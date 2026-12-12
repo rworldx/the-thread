@@ -919,12 +919,21 @@ img {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-1) var(--space-3);
+  /* Every field carries its hairline, and hangs it, with its padding, out past
+     the start edge. Mid-line the doubled gap pays that back. At the start of a
+     line the rule lands outside the box and the clip removes it, so a wrapped
+     line never opens on a stray divider ("| 2h 32m"). */
+  gap: var(--space-1) calc(var(--space-3) * 2 + 1px);
   margin-block-start: var(--space-2);
   font-size: var(--step-data);
   color: var(--color-ink-soft);
+  clip-path: inset(-1rem -1rem -1rem 0);
 }
-.panel-meta > * + * {
+[dir="rtl"] .panel-meta {
+  clip-path: inset(-1rem 0 -1rem -1rem);
+}
+.panel-meta > * {
+  margin-inline-start: calc(-1 * var(--space-3) - 1px);
   padding-inline-start: var(--space-3);
   border-inline-start: 1px solid var(--color-hairline);
 }
@@ -934,6 +943,37 @@ img {
 @media (min-width: 64rem) {
   .thread-panel .panel-meta {
     justify-content: flex-end;
+  }
+  /* End-aligned rows start their lines mid-box, where the hanging rule would
+     show. They are wide enough not to wrap here, so they go back to plain
+     separators between fields. */
+  .thread-panel:nth-child(odd) .panel-meta,
+  .saga-row:nth-child(odd) .panel-meta {
+    column-gap: var(--space-3);
+    clip-path: none;
+  }
+  .thread-panel:nth-child(odd) .panel-meta > *,
+  .saga-row:nth-child(odd) .panel-meta > * {
+    margin-inline-start: 0;
+  }
+  .thread-panel:nth-child(odd) .panel-meta > :first-child,
+  .saga-row:nth-child(odd) .panel-meta > :first-child {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+  .home-section .thread-panel:nth-child(odd) .panel-meta {
+    column-gap: calc(var(--space-3) * 2 + 1px);
+    clip-path: inset(-1rem -1rem -1rem 0);
+  }
+  [dir="rtl"] .home-section .thread-panel:nth-child(odd) .panel-meta {
+    clip-path: inset(-1rem 0 -1rem -1rem);
+  }
+  .home-section .thread-panel:nth-child(odd) .panel-meta > * {
+    margin-inline-start: calc(-1 * var(--space-3) - 1px);
+  }
+  .home-section .thread-panel:nth-child(odd) .panel-meta > :first-child {
+    padding-inline-start: var(--space-3);
+    border-inline-start: 1px solid var(--color-hairline);
   }
   .thread-panel:nth-child(even) .panel-meta {
     justify-content: flex-start;
@@ -5741,7 +5781,14 @@ body > footer {
 .char-sort {
   display: flex;
   gap: var(--space-2);
-  align-items: center;
+  align-items: stretch;
+}
+/* "A–Z" broke after its dash at 375px. Labels stay on one line, and the four
+   share the row by their own widths, on a tighter inset so they fit at 360. */
+.char-sort .chip {
+  flex: 1 1 auto;
+  white-space: nowrap;
+  padding-inline: var(--space-2);
 }
 .char-sort .chip[aria-checked="true"] {
   /* The button red, not the rail's: white on #e23636 is 4.36:1. */
@@ -6930,9 +6977,14 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   max-inline-size: 60ch;
 }
 .budget-chips {
-  display: flex;
-  flex-wrap: wrap;
+  /* Four equal columns: the hours read as one scale, never three plus one. */
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--space-2);
+}
+.budget-chips > * {
+  white-space: nowrap;
+  padding-inline: var(--space-2);
 }
 .budget-result {
   margin-block-start: var(--space-3);
