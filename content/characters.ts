@@ -1096,7 +1096,10 @@ const avengers: CharacterDraft[] = [
     id: "sylvie",
     nameEn: "Sylvie",
     nameAr: "سيلفي",
-    aliases: ["Sylvie", "Sylvie Laufeydottir"],
+    /* "The Variant" is how TMDB credits her on Loki since December 2026,
+       after years of "Sylvie / The Variant". Only Loki credits anyone as that,
+       so the bare form is safe to match. */
+    aliases: ["Sylvie", "Sylvie Laufeydottir", "The Variant"],
     category: "antihero",
     affiliation: ["Gods", "Magic", "Loki variants"],
     universe: ["mcu"],
