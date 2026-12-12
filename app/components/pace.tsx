@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useHydrated, useWatched } from "@/lib/progress";
+import { daysUntil } from "@/lib/release-day";
 
 /**
  * WHAT IS LEFT, AND WHAT THAT COSTS PER WEEK.
@@ -56,19 +57,29 @@ export function Pace({
   /**
    * A DEADLINE ONLY IF THERE IS ONE. Most targets came out years ago, and
    * inventing urgency about Iron Man would be a lie the rest of the site does
-   * not tell. `releaseDate` is often a bare year, which Date parses as the 1st
-   * of January — fine here, because a year-precision date this far out is only
-   * ever used to answer "is this still coming".
+   * not tell. Days are counted to LOCAL midnight of a full date (see
+   * lib/release-day); a bare year gets no deadline.
+   *
+   * PER DAY UNDER TWO WEEKS. A weekly rate rounded up from five days read
+   * "35 hrs/week to finish in 1 week" when the reader had five evenings, so
+   * close to the date the rate is per day, which is the real question.
    */
-  const ms = new Date(releaseDate).getTime() - Date.now();
-  const weeks = Number.isNaN(ms) ? 0 : Math.ceil(ms / (7 * 24 * 60 * 60 * 1000));
-  const hasDeadline = weeks > 0;
-  const perWeek = hasDeadline ? Math.ceil(minutesLeft / 60 / weeks) : 0;
+  const days = daysUntil(releaseDate);
+  const hasDeadline = days !== null && days > 0 && minutesLeft > 0;
+  const daily = hasDeadline && days < 14;
+  const weeks = hasDeadline ? Math.ceil(days / 7) : 0;
+  const rate = !hasDeadline
+    ? 0
+    : Math.ceil(minutesLeft / 60 / (daily ? days : weeks));
+  /* Unknown runtimes count as nothing, so say when the hours are a floor. */
+  const unknown = left.some((x) => x.runtimeMin === null);
+  /* Bucketed to 5% for the CSS: the CSP allows no inline style attribute. */
+  const bucket = Math.min(100, Math.round(pct / 5) * 5);
 
   return (
     <p className="pace" aria-live="polite">
       <span className="pace-bar" aria-hidden="true">
-        <span className="pace-fill" style={{ inlineSize: `${pct}%` }} />
+        <span className="pace-fill" data-pct={bucket} />
       </span>
       <span className="pace-figures">
         <span>
@@ -78,11 +89,16 @@ export function Pace({
           <b className="tabular">{left.length}</b> {t("titlesLeft")}
         </span>
         <span>
-          <b className="tabular">{hoursLeft}</b> {t("hoursLeft")}
+          <b className="tabular">
+            {hoursLeft}
+            {unknown ? "+" : ""}
+          </b>{" "}
+          {t("hoursLeft")}
         </span>
         {hasDeadline && (
           <span className="pace-target">
-            <b className="tabular">{perWeek}</b> {t("perWeek", { weeks })}
+            <b className="tabular">{rate}</b>{" "}
+            {daily ? t("perDay", { days }) : t("perWeek", { weeks })}
           </span>
         )}
       </span>

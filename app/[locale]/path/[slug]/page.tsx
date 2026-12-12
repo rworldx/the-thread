@@ -18,6 +18,7 @@ import { Poster } from "@/app/components/poster";
 import { SpoilerContext } from "@/app/components/shield";
 import { ThreadProgress, WatchedCheck } from "@/app/components/watched";
 import { ProgressLink } from "@/app/components/progress-link";
+import { Countdown } from "@/app/components/countdown";
 import { Pace } from "@/app/components/pace";
 import { WhereToWatch } from "@/app/components/where-to-watch";
 import { ArrowIcon } from "@/app/components/icons";
@@ -268,6 +269,7 @@ export default async function PathPage({ params }: Params) {
 
           <p className="panel-meta">
             <span className="tabular">{target.releaseDate.slice(0, 4)}</span>
+            <Countdown releaseDate={target.releaseDate} />
             <Link href={`/${locale}/universes/${collectionOf(target)}`}>
               {t(`universe.name.${target.universe}`)}
             </Link>
@@ -388,7 +390,22 @@ export default async function PathPage({ params }: Params) {
               {t("path.titleCount", { n: essentials.length })} · {totalRuntime(essentials, msg)}
             </bdi>
           </p>
-          <Thread progress={<ThreadProgress ids={[...essentials, target].map((x) => x.id)} />}>
+          <Thread
+            progress={
+              <>
+                <ThreadProgress ids={[...essentials, target].map((x) => x.id)} />
+                {/* Pace here too: the reader told to watch these 15 is the
+                    one who most needs to know if they will make it. */}
+                <Pace
+                  path={[...essentials, target].map((x) => ({
+                    id: x.id,
+                    runtimeMin: x.runtimeMin,
+                  }))}
+                  releaseDate={target.releaseDate}
+                />
+              </>
+            }
+          >
             {[...essentials, target].map((item, i) => (
               <Row
                 key={item.id}

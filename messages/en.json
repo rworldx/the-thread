@@ -636,10 +636,15 @@
     "bce": "BCE"
   },
   "pace": {
+    "perDay": "hrs/day to finish in {days, plural, one {# day} other {# days}}",
     "done": "done",
     "titlesLeft": "titles left",
     "hoursLeft": "hours left",
     "perWeek": "hrs/week to finish in {weeks, plural, one {# week} other {# weeks}}"
+  },
+  "countdown": {
+    "today": "Out today",
+    "days": "{days, plural, one {Out tomorrow} other {Out in # days}}"
   },
   "notFound": {
     "title": "This stop isn’t on the line",

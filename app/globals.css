@@ -6795,3 +6795,35 @@ html {
   from { transform: translateY(0); }
   to { transform: translateY(5%); }
 }
+
+/* Pace's bar, bucketed to 5% (no inline styles under the CSP). */
+.pace-fill[data-pct="0"] { inline-size: 0%; }
+.pace-fill[data-pct="5"] { inline-size: 5%; }
+.pace-fill[data-pct="10"] { inline-size: 10%; }
+.pace-fill[data-pct="15"] { inline-size: 15%; }
+.pace-fill[data-pct="20"] { inline-size: 20%; }
+.pace-fill[data-pct="25"] { inline-size: 25%; }
+.pace-fill[data-pct="30"] { inline-size: 30%; }
+.pace-fill[data-pct="35"] { inline-size: 35%; }
+.pace-fill[data-pct="40"] { inline-size: 40%; }
+.pace-fill[data-pct="45"] { inline-size: 45%; }
+.pace-fill[data-pct="50"] { inline-size: 50%; }
+.pace-fill[data-pct="55"] { inline-size: 55%; }
+.pace-fill[data-pct="60"] { inline-size: 60%; }
+.pace-fill[data-pct="65"] { inline-size: 65%; }
+.pace-fill[data-pct="70"] { inline-size: 70%; }
+.pace-fill[data-pct="75"] { inline-size: 75%; }
+.pace-fill[data-pct="80"] { inline-size: 80%; }
+.pace-fill[data-pct="85"] { inline-size: 85%; }
+.pace-fill[data-pct="90"] { inline-size: 90%; }
+.pace-fill[data-pct="95"] { inline-size: 95%; }
+.pace-fill[data-pct="100"] { inline-size: 100%; }
+
+/* The countdown in the title's meta row. Red only on the day itself. */
+.countdown {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+.countdown[data-today="true"] {
+  color: var(--color-red-ink);
+}
