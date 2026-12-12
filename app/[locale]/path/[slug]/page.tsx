@@ -41,6 +41,8 @@ import { Avatar, SplitAvatar } from "@/app/components/avatar";
 import { Collapsible } from "@/app/components/collapsible";
 import { stoneIntroducedBy } from "@/content/stones";
 import { social } from "@/lib/page-meta";
+import { JsonLd } from "@/app/components/json-ld";
+import { absolute } from "@/lib/site-url";
 
 /**
  * THE TITLE PAGE — and the path IS the title page.
@@ -240,8 +242,48 @@ export default async function PathPage({ params }: Params) {
   const essentials = full.filter((x) => picked.has(x.id) && x.id !== target.id);
   const hasEssentials = essentials.length > 0 && essentials.length < before.length;
 
+  /* WHAT GOOGLE READS: the title itself, and the answer as an ordered list.
+     The list is the short path where there is one, since that is the answer
+     the page leads with. A year-only or placeholder date is left out rather
+     than given as a day it is not. */
+  const name = (x: TitleSource) => (locale === "ar" ? x.titleAr : x.titleEn);
+  const poster = posterOf(target.id);
+  const answer = hasEssentials ? essentials : before;
+  const structured = [
+    {
+      "@context": "https://schema.org",
+      "@type": target.type === "film" ? "Movie" : "TVSeries",
+      name: target.titleEn,
+      alternateName: target.titleAr,
+      url: absolute(`/${locale}/path/${target.id}`),
+      ...(/^\d{4}-\d{2}-\d{2}$/.test(target.releaseDate) && !target.releaseDate.endsWith("-01-01")
+        ? { datePublished: target.releaseDate }
+        : {}),
+      ...(poster
+        ? { image: poster.startsWith("http") ? poster : `https://image.tmdb.org/t/p/w500${poster}` }
+        : {}),
+    },
+    ...(answer.length > 0
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            name: t("path.metaTitle", { title: name(target) }),
+            numberOfItems: answer.length,
+            itemListElement: answer.map((x, i) => ({
+              "@type": "ListItem",
+              position: i + 1,
+              name: name(x),
+              url: absolute(`/${locale}/path/${x.id}`),
+            })),
+          },
+        ]
+      : []),
+  ];
+
   return (
     <main id="main" tabIndex={-1}>
+      <JsonLd data={structured} />
 
       <header className="title-hero">
         {/* The ONE priority image on this page — the LCP element (§14.5).

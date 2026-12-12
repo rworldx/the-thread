@@ -18,6 +18,8 @@ import { shownCharacters } from "@/lib/characters";
 import { formatRuntimeIntl } from "@/lib/runtime";
 import { uiMessages } from "@/lib/ui-messages";
 import type { SearchItem } from "@/lib/search";
+import { JsonLd } from "@/app/components/json-ld";
+import { absolute } from "@/lib/site-url";
 import { bandFor, HOME_COLLECTIONS, membersOf } from "@/lib/collections";
 
 /**
@@ -226,6 +228,18 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
   return (
     <main id="main" tabIndex={-1} className="home">
+      {/* Names the site for Google's results ("The Thread" beside the URL)
+          and says which language this copy is in. */}
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: t("site.name"),
+          description: t("site.tagline"),
+          url: absolute(`/${locale}`),
+          inLanguage: locale,
+        }}
+      />
       <Previously index={recapIndex} locale={locale} lines={lines} />
 
       <section className="hero">

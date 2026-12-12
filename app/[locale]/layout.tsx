@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { SITE_URL } from "@/lib/site-url";
 import { notFound } from "next/navigation";
 import { directionOf, isLocale, localeParams } from "@/lib/locales";
 import { arReviewed } from "@/content/copy";
@@ -45,14 +46,7 @@ export async function generateMetadata({
      * localhost fallback keeps dev honest rather than pretending to be
      * production.
      */
-    metadataBase: new URL(
-      process.env.NEXT_PUBLIC_SITE_URL ??
-        (process.env.VERCEL_PROJECT_PRODUCTION_URL
-          ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-          : process.env.VERCEL_URL
-            ? `https://${process.env.VERCEL_URL}`
-            : "http://localhost:3000"),
-    ),
+    metadataBase: new URL(SITE_URL),
     title: { default: t("name"), template: `%s · ${t("name")}` },
     description: t("tagline"),
     /* The image itself is NOT listed here. `app/[locale]/opengraph-image.tsx`
