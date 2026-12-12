@@ -16,6 +16,8 @@ import type { DescribeMessages } from "@/lib/describe";
 import { uiMessages, type UiMessages } from "@/lib/ui-messages";
 import { Poster } from "@/app/components/poster";
 import { SpoilerContext } from "@/app/components/shield";
+import { ThreadProgress, WatchedCheck } from "@/app/components/watched";
+import { ProgressLink } from "@/app/components/progress-link";
 import { Pace } from "@/app/components/pace";
 import { WhereToWatch } from "@/app/components/where-to-watch";
 import { ArrowIcon } from "@/app/components/icons";
@@ -120,6 +122,7 @@ function Row({
       optional={t.optional}
       offUniverse={t.universe !== "mcu"}
     >
+      <WatchedCheck id={t.id} title={locale === "ar" ? t.titleAr : t.titleEn} />
       <div className="panel-card">
         <Poster title={t} posterPath={posterOf(t.id)} size="panel" locale={locale} />
         <div className="panel-card-body">
@@ -234,7 +237,7 @@ export default async function PathPage({ params }: Params) {
   const hasEssentials = essentials.length > 0 && essentials.length < before.length;
 
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
 
       <header className="title-hero">
         {/* The ONE priority image on this page — the LCP element (§14.5).
@@ -339,6 +342,13 @@ export default async function PathPage({ params }: Params) {
             )}
           </p>
 
+          <WatchedCheck
+            id={target.id}
+            title={locale === "ar" ? target.titleAr : target.titleEn}
+            showLabel
+          />
+          <ProgressLink />
+
           {target.spoilerSafe && (
             <p className="spoiler-safe">{target.spoilerSafe[locale === "ar" ? "ar" : "en"]}</p>
           )}
@@ -375,7 +385,7 @@ export default async function PathPage({ params }: Params) {
               {t("path.titleCount", { n: essentials.length })} · {totalRuntime(essentials, msg)}
             </bdi>
           </p>
-          <Thread>
+          <Thread progress={<ThreadProgress ids={[...essentials, target].map((x) => x.id)} />}>
             {[...essentials, target].map((item, i) => (
               <Row
                 key={item.id}
@@ -424,10 +434,13 @@ export default async function PathPage({ params }: Params) {
             signature element rather than bolting a separate bar onto the page". */}
         <Thread
           progress={
-            <Pace
-              path={minimum.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))}
-              releaseDate={target.releaseDate}
-            />
+            <>
+              <ThreadProgress ids={minimum.map((x) => x.id)} />
+              <Pace
+                path={minimum.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))}
+                releaseDate={target.releaseDate}
+              />
+            </>
           }
         >
           {minimum.map((item, i) => (

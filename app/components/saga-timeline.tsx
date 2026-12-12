@@ -9,6 +9,8 @@ import { formatRuntimeIntl } from "@/lib/runtime";
 import type { UiMessages } from "@/lib/ui-messages";
 import { mentionsOf } from "@/lib/mentions";
 import type { TitleSource } from "@/content/schema";
+import { ThreadProgress, WatchedCheck } from "@/app/components/watched";
+import { ProgressLink } from "@/app/components/progress-link";
 
 /**
  * EIGHTEEN YEARS ON ONE LINE.
@@ -60,6 +62,10 @@ export async function SagaTimeline({
         <line className="thread-progress" x1="2" y1="0" x2="2" y2="100" pathLength="1" />
       </svg>
 
+      {/* The watched fill: the line turns solid red up to the furthest title
+          you've ticked. It is the reader's progress, not their scroll. */}
+      <ThreadProgress ids={mcu.map((x) => x.id)} />
+      <ProgressLink />
 
       <ol className="saga-list" role="list">
         {sagas.map((saga) => (
@@ -151,6 +157,7 @@ function TimelineRow({
         </span>
       )}
 
+      <WatchedCheck id={t.id} title={t.titleEn} />
 
       <div className="panel-card">
         <Poster title={t} posterPath={posterOf(t.id)} size="panel" locale={locale} />

@@ -16,6 +16,7 @@ import { SiteNav } from "@/app/components/site-nav";
 import { HeadSettings } from "@/app/components/head-settings";
 import { ThreadMark } from "@/app/components/thread-mark";
 import { SettingsDismiss } from "@/app/components/settings-dismiss";
+import { ProgressRestore } from "@/app/components/progress-link";
 
 /**
  * One export, not two — Next forbids `metadata` and `generateMetadata` in the
@@ -125,6 +126,9 @@ export default async function RootLayout({
       </head>
       <body>
         <NextIntlClientProvider>
+          <a className="skip-link" href="#main">
+            {tn("skipToContent")}
+          </a>
           <OverflowGuard />
           <SettingsDismiss />
           <header className="site-head">
@@ -155,6 +159,7 @@ export default async function RootLayout({
               <HeadSettings locale={locale} />
             </div>
           </header>
+          <ProgressRestore />
           {children}
           <footer>
             {/* Three columns and one legal line, replacing three stacked

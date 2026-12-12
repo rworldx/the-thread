@@ -49,7 +49,7 @@ export default async function WhatIsMarvel({
   const t = await getTranslations();
 
   return (
-    <main className="what">
+    <main id="main" tabIndex={-1} className="what">
 
       <h1>{t("what.title")}</h1>
       <p className="what-intro">{t("what.intro")}</p>

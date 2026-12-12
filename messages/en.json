@@ -6,6 +6,7 @@
     "designedByLead": "Designed by"
   },
   "nav": {
+    "skipToContent": "Skip to content",
     "projects": "Projects",
     "whatIsMarvel": "What is Marvel?",
     "characters": "Characters",
@@ -637,12 +638,20 @@
     "done": "done",
     "titlesLeft": "titles left",
     "hoursLeft": "hours left",
-    "perWeek": "hrs/week to finish in {weeks}"
+    "perWeek": "hrs/week to finish in {weeks, plural, one {# week} other {# weeks}}"
   },
   "notFound": {
     "title": "This stop isn’t on the line",
     "body": "The page you followed doesn’t exist, or it moved. Every path still starts from the same place.",
     "home": "Back to the start",
     "mcu": "See the MCU timeline"
+  },
+  "progressLink": {
+    "copyByHand": "Copy this link and keep it somewhere safe.",
+    "save": "Save my progress",
+    "saved": "Link copied. Open it on any device to bring your ticks back.",
+    "shareTitle": "My progress on The Thread",
+    "restored": "{n, plural, one {Restored # watched title from your link.} other {Restored # watched titles from your link.}}",
+    "explain": "Your ticks live in this browser only. Keep this link to restore them anywhere."
   }
 }

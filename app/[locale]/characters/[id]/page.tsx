@@ -107,7 +107,7 @@ export default async function CharacterPage({ params }: Params) {
   })).filter((g) => g.items.length > 0);
 
   return (
-    <main className="character-page">
+    <main id="main" tabIndex={-1} className="character-page">
       <p className="back-link">
         <BackLink href={`/${locale}/characters`}>
           <ArrowIcon back /> {t("characters.backToAll")}

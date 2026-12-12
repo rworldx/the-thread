@@ -55,10 +55,43 @@ export function Search({ locale }: { locale: string }) {
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key === "Escape") close();
     };
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  /**
+   * CLOSING GIVES FOCUS BACK to the Search button. The sheet unmounts, and
+   * without this focus fell to <body>: a keyboard or screen-reader user was
+   * thrown back to the top of the page.
+   */
+  const triggerRef = useRef<HTMLButtonElement>(null);
+  const sheetRef = useRef<HTMLDivElement>(null);
+  function close() {
+    setOpen(false);
+    requestAnimationFrame(() => triggerRef.current?.focus());
+  }
+
+  /**
+   * ON PHONES THE SHEET IS MODAL. It covers the screen, so everything behind it
+   * goes `inert`: Tab cannot wander into a page nobody can see, and a screen
+   * reader hears only the sheet. Above 48rem it is a popover and stays non-modal.
+   */
+  const [modal, setModal] = useState(false);
+  useEffect(() => {
+    if (!open || !sheetRef.current) return;
+    const phone = window.matchMedia("(max-width: 47.99rem)").matches;
+    setModal(phone);
+    if (!phone) return;
+    const sheet = sheetRef.current;
+    const header = sheet.closest("header");
+    const outside = [
+      ...[...document.body.children].filter((el) => !el.contains(sheet)),
+      ...(header ? [...header.children].filter((el) => !el.contains(sheet)) : []),
+    ] as HTMLElement[];
+    outside.forEach((el) => (el.inert = true));
+    return () => outside.forEach((el) => (el.inert = false));
   }, [open]);
 
   const go = (id: string) => {
@@ -85,6 +118,7 @@ export function Search({ locale }: { locale: string }) {
       <button
         type="button"
         className="search-open"
+        ref={triggerRef}
         onClick={() => setOpen(true)}
         aria-expanded={open}
         aria-haspopup="dialog"
@@ -93,7 +127,13 @@ export function Search({ locale }: { locale: string }) {
       </button>
 
       {open && (
-        <div className="search-sheet" role="dialog" aria-label={t("labelBoth")}>
+        <div
+          ref={sheetRef}
+          className="search-sheet"
+          role="dialog"
+          aria-modal={modal || undefined}
+          aria-label={t("labelBoth")}
+        >
           <div className="search-head">
             <input
               ref={inputRef}
@@ -112,7 +152,7 @@ export function Search({ locale }: { locale: string }) {
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={onKeyDown}
             />
-            <button type="button" className="search-close" onClick={() => setOpen(false)}>
+            <button type="button" className="search-close" onClick={close}>
               {t("close")}
             </button>
           </div>

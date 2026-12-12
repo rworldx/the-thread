@@ -110,6 +110,25 @@ export function applyImport(ids: string[]) {
   window.dispatchEvent(new Event(EVENT));
 }
 
+/**
+ * MERGE, NOT REPLACE, when a progress link is opened. Someone who ticked a
+ * film on their phone and then opens the link from their laptop should end up
+ * with both. Returns how many titles the link added.
+ */
+export function mergeImport(ids: string[]): number {
+  const now = new Set(read());
+  const before = now.size;
+  for (const id of ids) if (/^[a-z0-9-]{1,80}$/.test(id)) now.add(id);
+  window.localStorage.setItem(KEY, JSON.stringify([...now]));
+  cachedRaw = null;
+  window.dispatchEvent(new Event(EVENT));
+  return now.size - before;
+}
+
+/** The URL fragment a progress link carries. A fragment, not a query string,
+ *  so the watched list never reaches a server log or an analytics event. */
+export const LINK_PARAM = "progress";
+
 /** Last-visit stamp, for the "Previously…" recap. */
 const SEEN_KEY = "the-thread:last-seen";
 

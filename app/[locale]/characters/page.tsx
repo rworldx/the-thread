@@ -109,7 +109,7 @@ export default async function CharactersPage({
   }));
 
   return (
-    <main className="characters-page">
+    <main id="main" tabIndex={-1} className="characters-page">
       <header className="page-head">
         <h1>{t("heading")}</h1>
         <p className="page-lede">{t("lede", { count: index.length.toLocaleString("en") })}</p>

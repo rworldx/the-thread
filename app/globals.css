@@ -115,14 +115,15 @@
      var() makes the whole declaration invalid, so these silently did nothing:
      the selected sort chip had no fill, the spoiler notice had no background
      or border, and five transitions jumped instead of moving. Each one points
-     at the token it meant rather than introducing a new value. Because they
+     at the token it meant rather than introducing a new value (`--color-muted`
+     is only ever a background, so it is the raised surface). Because they
      live on :root next to the theme overrides, they follow the theme.
      `--color-ink-faint` maps to the soft ink, not something dimmer: it
      carries text, and anything fainter fails 4.5:1 on the dark ground. */
   --color-accent: var(--color-red);
   --color-ground: var(--color-surface);
   --color-ink-faint: var(--color-ink-soft);
-  --color-muted: var(--color-ink-soft);
+  --color-muted: var(--color-surface-2);
   --color-text: var(--color-ink);
   --color-line: var(--color-hairline);
   --radius-card: var(--radius-media);
@@ -952,7 +953,7 @@ img {
   font-size: var(--text-xl);
 }
 .thread-panel[data-target="true"] .panel-index {
-  color: var(--color-red);
+  color: var(--color-red-ink);
 }
 
 /* ===========================================================================
@@ -1064,7 +1065,7 @@ a:has(.poster):focus-visible {
   color: var(--color-ink);
 }
 .rating-star {
-  color: var(--color-red);
+  color: var(--color-red-ink);
 }
 .rating-votes {
   color: var(--color-ink-soft);
@@ -1556,6 +1557,57 @@ a:has(.poster):focus-visible {
 
 /* The thread's own fill, bucketed to 5% so each step is a rule rather than an
    inline style the CSP would block. */
+
+/* THE LINE IS YOUR PROGRESS. Once anything on a list is ticked, the full red
+   line steps back to the muted track and a solid red fill runs from the first
+   stop to the furthest one watched. Until then the thread stays fully drawn,
+   so a first visit never sees an empty line. The scroll-driven draw stops
+   too: scrolling is reading, not watching, and the two must not look alike. */
+.thread-wrap,
+.saga-wrap {
+  position: relative;
+}
+.thread-wrap:has(> .thread-fill) .thread-progress,
+.saga-wrap:has(> .thread-fill) .thread-progress {
+  opacity: 0;
+  animation: none;
+}
+.thread-fill {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: var(--thread-inset);
+  margin-inline-start: -1px;
+  inline-size: var(--thread-width);
+  background: var(--color-red);
+  z-index: 1;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .thread-fill {
+    transition: block-size var(--dur-reveal) var(--ease-out);
+  }
+}
+.thread-fill[data-pct="0"] { block-size: 0%; }
+.thread-fill[data-pct="5"] { block-size: 5%; }
+.thread-fill[data-pct="10"] { block-size: 10%; }
+.thread-fill[data-pct="15"] { block-size: 15%; }
+.thread-fill[data-pct="20"] { block-size: 20%; }
+.thread-fill[data-pct="25"] { block-size: 25%; }
+.thread-fill[data-pct="30"] { block-size: 30%; }
+.thread-fill[data-pct="35"] { block-size: 35%; }
+.thread-fill[data-pct="40"] { block-size: 40%; }
+.thread-fill[data-pct="45"] { block-size: 45%; }
+.thread-fill[data-pct="50"] { block-size: 50%; }
+.thread-fill[data-pct="55"] { block-size: 55%; }
+.thread-fill[data-pct="60"] { block-size: 60%; }
+.thread-fill[data-pct="65"] { block-size: 65%; }
+.thread-fill[data-pct="70"] { block-size: 70%; }
+.thread-fill[data-pct="75"] { block-size: 75%; }
+.thread-fill[data-pct="80"] { block-size: 80%; }
+.thread-fill[data-pct="85"] { block-size: 85%; }
+.thread-fill[data-pct="90"] { block-size: 90%; }
+.thread-fill[data-pct="95"] { block-size: 95%; }
+.thread-fill[data-pct="100"] { block-size: 100%; }
 
 /* ===========================================================================
    HOMEPAGE — a wall of posters with a choice on it
@@ -5691,8 +5743,9 @@ body > footer {
   align-items: center;
 }
 .char-sort .chip[aria-checked="true"] {
-  background: var(--color-accent);
-  border-color: var(--color-accent);
+  /* The button red, not the rail's: white on #e23636 is 4.36:1. */
+  background: #dc2626;
+  border-color: #dc2626;
   color: #fff;
 }
 
@@ -6442,7 +6495,7 @@ html:has(:target) {
 /* The deadline clause is the only part that is a prediction rather than a
    fact, and it earns the red the rest of the row does not get. */
 .pace-target b {
-  color: var(--color-red);
+  color: var(--color-red-ink);
 }
 
 /* ===========================================================================
@@ -6466,4 +6519,115 @@ html:has(:target) {
   align-items: center;
   gap: var(--space-4);
   margin-block-start: var(--space-5);
+}
+
+/* ===========================================================================
+   THEME REVEAL. The new theme opens as a circle from the option pressed
+   (theme-switch.tsx). The default cross-fade is switched off so the circle
+   is the whole transition, and the page's own colour transitions pause so
+   nothing lags behind the edge of it.
+   =========================================================================== */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) {
+  z-index: 1;
+}
+::view-transition-new(root) {
+  z-index: 2;
+}
+::view-transition {
+  pointer-events: none;
+}
+.theme-switching *,
+.theme-switching *::before,
+.theme-switching *::after {
+  transition: none !important;
+}
+
+/* ===========================================================================
+   PROGRESS LINK. A quiet secondary button with one line under it saying why
+   it exists; the confirmation replaces that line in place.
+   =========================================================================== */
+.progress-link {
+  display: grid;
+  gap: var(--space-1);
+  justify-items: start;
+  margin-block: var(--space-3);
+}
+.progress-link-button {
+  min-block-size: 44px;
+  padding-inline: var(--space-3);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-control);
+  background: var(--color-surface-2);
+  color: var(--color-ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.progress-link-button:hover,
+.progress-link-button:focus-visible {
+  border-color: var(--color-ink-soft);
+}
+.progress-link-note,
+.progress-restored {
+  margin: 0;
+  font-size: var(--step--1);
+  color: var(--color-ink-soft);
+  max-inline-size: 52ch;
+}
+.progress-restored {
+  margin-block: var(--space-3) 0;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-control);
+  background: var(--color-surface-2);
+  color: var(--color-ink);
+}
+.progress-link-field {
+  inline-size: min(100%, 40rem);
+  min-block-size: 44px;
+  padding-inline: var(--space-2);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: var(--step-data);
+  direction: ltr;
+}
+
+/* ===========================================================================
+   SKIP LINK. Off-screen until focused, then the first thing at the top. The
+   scroll padding keeps every #anchor and every focused element clear of the
+   sticky header.
+   =========================================================================== */
+html {
+  scroll-padding-block-start: 5rem;
+}
+.skip-link {
+  position: absolute;
+  inset-inline-start: var(--space-3);
+  inset-block-start: -100px;
+  z-index: 20;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-elevated);
+  color: var(--color-ink);
+  border-radius: var(--radius-control);
+}
+.skip-link:focus-visible {
+  inset-block-start: var(--space-2);
+}
+.sr-only {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }

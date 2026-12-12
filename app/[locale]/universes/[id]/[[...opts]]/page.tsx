@@ -116,7 +116,7 @@ export default async function CollectionPage({ params }: Params) {
   const href = (o: Order, v: View) => (o === "release" && v === "posters" ? base : `${base}/${o}/${v}`);
 
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       {/* NOT ON THE MCU PAGE. The MCU is its own item in the top bar and is
           deliberately not listed on /universes — "the other universes" is what
           that index is — so an arrow back to a page it was never on is a lie

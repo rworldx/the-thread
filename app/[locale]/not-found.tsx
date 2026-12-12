@@ -19,7 +19,7 @@ export default function NotFound() {
   const t = useTranslations("notFound");
   const locale = useLocale();
   return (
-    <main className="not-found">
+    <main id="main" tabIndex={-1} className="not-found">
       <header className="page-head">
         <p className="not-found-code" aria-hidden="true">
           404

@@ -73,7 +73,7 @@ export default async function ProjectsPage({
   }));
 
   return (
-    <main className="projects-page">
+    <main id="main" tabIndex={-1} className="projects-page">
       <header className="page-head">
         <h1>{t("projects.heading")}</h1>
         <p className="page-lede">{t("projects.lede")}</p>

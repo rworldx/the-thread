@@ -42,7 +42,7 @@ export default async function RightsPage({
   const ar = locale === "ar";
 
   return (
-    <main className="rights-page">
+    <main id="main" tabIndex={-1} className="rights-page">
       <header className="page-head">
         <h1>{t("rights.heading")}</h1>
         <p className="page-lede">{t("rights.lede")}</p>

@@ -224,7 +224,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   );
 
   return (
-    <main className="home">
+    <main id="main" tabIndex={-1} className="home">
       <Previously index={recapIndex} locale={locale} lines={lines} />
 
       <section className="hero">

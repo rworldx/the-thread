@@ -74,7 +74,7 @@ export default async function UniversesPage({
   const msg = uiMessages(t);
 
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       <header className="page-head">
         <h1>{t("universes.heading")}</h1>
         <p className="page-lede">{t("universes.lede")}</p>

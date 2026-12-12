@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { flushSync } from "react-dom";
 import { useTranslations } from "next-intl";
 
 /**
@@ -35,6 +36,61 @@ function apply(theme: Theme) {
   else root.setAttribute("data-theme", theme);
 }
 
+/** Which theme a choice actually shows, so the reveal knows if anything changes. */
+function resolved(theme: Theme): "light" | "dark" {
+  if (theme !== "auto") return theme;
+  return window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+}
+
+/**
+ * THE NEW THEME GROWS OUT OF THE BUTTON YOU PRESSED.
+ *
+ * A circle of the new theme opens from the centre of the chosen option until
+ * it covers the farthest corner of the screen: View Transitions snapshot the
+ * old page, and a clip-path on the new snapshot reveals it. The idea is
+ * StudyNest's icon reveal, reduced to a circle because these options are words.
+ *
+ * Applied at once, with no animation, when the browser has no View
+ * Transitions, when the reader asked for reduced motion, or when the choice
+ * does not change what is on screen (Auto that resolves to the current theme).
+ * `.theme-switching` turns off the page's own colour transitions for the
+ * duration, or they would lag behind the sweep. `root.animate()` is the Web
+ * Animations API, not a style attribute, so the CSP is unaffected.
+ */
+function reveal(change: () => void, from: HTMLElement | null, changes: boolean) {
+  const doc = document as Document & {
+    startViewTransition?: (cb: () => void) => { ready: Promise<void>; finished: Promise<void> };
+  };
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!doc.startViewTransition || still || !changes || !from) {
+    change();
+    return;
+  }
+  const box = from.getBoundingClientRect();
+  const x = box.left + box.width / 2;
+  const y = box.top + box.height / 2;
+  const r = Math.hypot(
+    Math.max(x, window.innerWidth - x),
+    Math.max(y, window.innerHeight - y),
+  );
+  const root = document.documentElement;
+  root.classList.add("theme-switching");
+  const vt = doc.startViewTransition(() => flushSync(change));
+  vt.ready
+    .then(() =>
+      root.animate(
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${r}px at ${x}px ${y}px)`] },
+        {
+          duration: 400,
+          easing: "cubic-bezier(0.23, 1, 0.32, 1)",
+          pseudoElement: "::view-transition-new(root)",
+        },
+      ),
+    )
+    .catch(() => {});
+  vt.finished.finally(() => root.classList.remove("theme-switching"));
+}
+
 export function ThemeSwitch() {
   const t = useTranslations("theme");
   const [theme, setTheme] = useState<Theme>("auto");
@@ -49,9 +105,18 @@ export function ThemeSwitch() {
     setReady(true);
   }, []);
 
-  const choose = (next: Theme) => {
-    setTheme(next);
-    apply(next);
+  const group = useRef<HTMLDivElement>(null);
+
+  const choose = (next: Theme, from: HTMLElement | null = null) => {
+    const changes = resolved(next) !== resolved(theme);
+    reveal(
+      () => {
+        setTheme(next);
+        apply(next);
+      },
+      from,
+      changes,
+    );
     try {
       localStorage.setItem(KEY, next);
     } catch {
@@ -60,8 +125,37 @@ export function ThemeSwitch() {
     }
   };
 
+  /**
+   * A RADIO GROUP BEHAVES LIKE ONE. Tab reaches only the selected option, and
+   * the arrow keys move the choice, mirrored in Arabic so "next" is the way
+   * the reader reads. Home and End jump to the ends.
+   */
+  const onKey = (e: KeyboardEvent<HTMLDivElement>) => {
+    const rtl = getComputedStyle(e.currentTarget).direction === "rtl";
+    const i = THEMES.indexOf(theme);
+    let j = i;
+    if (e.key === "ArrowDown" || e.key === (rtl ? "ArrowLeft" : "ArrowRight")) j = i + 1;
+    else if (e.key === "ArrowUp" || e.key === (rtl ? "ArrowRight" : "ArrowLeft")) j = i - 1;
+    else if (e.key === "Home") j = 0;
+    else if (e.key === "End") j = THEMES.length - 1;
+    else return;
+    e.preventDefault();
+    const next = THEMES[(j + THEMES.length) % THEMES.length] as Theme;
+    const el = group.current?.querySelector<HTMLButtonElement>(`[data-theme-option="${next}"]`) ?? null;
+    /* No reveal on arrow keys: a 400ms full-screen sweep on every keypress
+       turns browsing the options into waiting. */
+    choose(next, null);
+    el?.focus();
+  };
+
   return (
-    <div className="theme-switch" role="radiogroup" aria-label={t("label")}>
+    <div
+      className="theme-switch"
+      role="radiogroup"
+      aria-label={t("label")}
+      ref={group}
+      onKeyDown={onKey}
+    >
       {THEMES.map((x) => (
         <button
           key={x}
@@ -73,7 +167,9 @@ export function ThemeSwitch() {
           aria-checked={ready ? theme === x : false}
           className="theme-option"
           data-active={ready && theme === x ? "true" : undefined}
-          onClick={() => choose(x)}
+          data-theme-option={x}
+          tabIndex={(ready ? theme === x : x === "auto") ? 0 : -1}
+          onClick={(e) => choose(x, e.currentTarget)}
         >
           {t(x)}
         </button>
