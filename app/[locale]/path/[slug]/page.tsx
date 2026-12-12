@@ -20,6 +20,7 @@ import { ThreadProgress, WatchedCheck } from "@/app/components/watched";
 import { ProgressLink } from "@/app/components/progress-link";
 import { Countdown } from "@/app/components/countdown";
 import { Pace } from "@/app/components/pace";
+import { CalendarPlan } from "@/app/components/calendar-plan";
 import { WhereToWatch } from "@/app/components/where-to-watch";
 import { ArrowIcon } from "@/app/components/icons";
 import {
@@ -249,6 +250,24 @@ export default async function PathPage({ params }: Params) {
   const name = (x: TitleSource) => (locale === "ar" ? x.titleAr : x.titleEn);
   const poster = posterOf(target.id);
   const answer = hasEssentials ? essentials : before;
+  /* The calendar plan's rows: names in the page's language, runtime as the
+     page prints it. Computed here so the client gets plain strings. */
+  const planOf = (list: TitleSource[]) =>
+    list.map((x) => ({
+      id: x.id,
+      name: name(x),
+      runtimeMin: x.runtimeMin,
+      label: x.runtimeMin === null ? "?" : formatRuntimeIntl(x.runtimeMin, msg),
+    }));
+  const calendar = (list: TitleSource[]) => (
+    <CalendarPlan
+      targetId={target.id}
+      targetName={name(target)}
+      releaseDate={target.releaseDate}
+      items={planOf(list)}
+      locale={locale}
+    />
+  );
   const structured = [
     {
       "@context": "https://schema.org",
@@ -445,6 +464,7 @@ export default async function PathPage({ params }: Params) {
                   }))}
                   releaseDate={target.releaseDate}
                 />
+                {calendar(essentials)}
               </>
             }
           >
@@ -544,6 +564,7 @@ export default async function PathPage({ params }: Params) {
                     path={minimum.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))}
                     releaseDate={target.releaseDate}
                   />
+                  {calendar(before)}
                 </>
               }
             >

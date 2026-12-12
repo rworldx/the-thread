@@ -659,5 +659,14 @@
     "shareTitle": "My progress on The Thread",
     "restored": "{n, plural, one {Restored # watched title from your link.} other {Restored # watched titles from your link.}}",
     "explain": "Your ticks live in this browser only. Keep this link to restore them anywhere."
+  },
+  "calendar": {
+    "add": "Add this plan to my calendar",
+    "note": "{n, plural, one {# title} other {# titles}} spread over {evenings, plural, one {# evening} other {# evenings}}, then release day. Ticked titles are left out.",
+    "onlyRelease": "You’ve watched everything. Add release day to your calendar.",
+    "event": "Watch: {names}",
+    "release": "{title} is out",
+    "footer": "Your path:",
+    "name": "Watch plan: {title}"
   }
 }
