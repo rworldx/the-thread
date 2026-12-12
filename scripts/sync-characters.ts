@@ -2022,13 +2022,16 @@ async function fromShdb(): Promise<Map<string, CharacterArt>> {
 async function fromFandom(
   names: string[],
   api: string,
+  /** Filled with asked name → the article title it actually resolved to. */
+  resolvedTitles?: Map<string, string>,
 ): Promise<Map<string, string>> {
   const out = new Map<string, string>();
   /** 20 titles per call is the API's documented ceiling for anonymous use. */
   for (let i = 0; i < names.length; i += 20) {
     const batch = names.slice(i, i + 20);
     const url =
-      `${api}?action=query&prop=pageimages&piprop=original&format=json` +
+      `${api}?action=query&prop=pageimages|pageprops&piprop=original` +
+      `&ppprop=disambiguation&format=json` +
       `&redirects=1&titles=${encodeURIComponent(batch.join("|"))}`;
     const res = await fetch(url);
     if (!res.ok) {
@@ -2039,7 +2042,11 @@ async function fromFandom(
       query?: {
         pages?: Record<
           string,
-          { title?: string; original?: { source?: string } }
+          {
+            title?: string;
+            original?: { source?: string };
+            pageprops?: { disambiguation?: string };
+          }
         >;
         /** A redirect means we asked for "Wong" and landed on "Wong (Earth-199999)". */
         normalized?: { from: string; to: string }[];
@@ -2055,10 +2062,17 @@ async function fromFandom(
       back.set(r.to, back.get(r.from) ?? r.from);
     }
     for (const page of Object.values(j.query?.pages ?? {})) {
+      /**
+       * A disambiguation page's image is whichever variant the page leads
+       * with: "Yelena Belova" on the comics wiki shows an Earth-72 Spider-Verse
+       * Yelena. It is never the portrait of the person we asked for.
+       */
+      if (page.pageprops && "disambiguation" in page.pageprops) continue;
       const src = page.original?.source;
       if (!src || !page.title) continue;
       const asked = back.get(page.title) ?? page.title;
       out.set(asked, src);
+      resolvedTitles?.set(asked, page.title);
     }
     await new Promise((r) => setTimeout(r, 150));
   }
@@ -2066,6 +2080,50 @@ async function fromFandom(
 }
 
 const fandomErrors: string[] = [];
+
+/**
+ * IS A PINNED URL GONE? Only a 404 or a 410 says so.
+ *
+ * Every portrait in the corpus is pinned, and a pin outranks every automatic
+ * source. That is right while the file exists and a trap once it does not:
+ * when the wiki deleted six infobox files, re-running this sync changed
+ * nothing, because it kept writing the dead URLs back, and the portraits stayed
+ * blank until someone noticed in CI.
+ *
+ * A timeout, a 5xx or a 403 is NOT a deletion. Fandom's CDN has refused whole
+ * classes of request before while every file was fine, and dropping 699 good
+ * pins on a bad night would be far worse than keeping six dead ones a day
+ * longer. So anything other than 404/410, after one retry, counts as alive.
+ */
+async function isGone(url: string): Promise<boolean> {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetch(url, { method: "HEAD", redirect: "follow" });
+      return res.status === 404 || res.status === 410;
+    } catch {
+      await new Promise((r) => setTimeout(r, 500));
+    }
+  }
+  return false;
+}
+
+/** Checks every pin, eight at a time. Returns the ids whose file is gone. */
+async function deadPins(pins: [string, string][]): Promise<string[]> {
+  const dead: string[] = [];
+  let next = 0;
+  const worker = async () => {
+    while (next < pins.length) {
+      const [id, url] = pins[next++]!;
+      if (await isGone(url)) dead.push(id);
+    }
+  };
+  await Promise.all(Array.from({ length: 8 }, worker));
+  return dead.sort();
+}
+
+/** "Miles Morales (Earth-1610)" names Miles Morales. */
+const articleName = (title: string) =>
+  bare(title.replace(/\s*\([^)]*\)\s*$/, ""));
 
 async function main() {
   console.log("  source: public keyless dataset of character artwork\n");
@@ -2114,12 +2172,64 @@ async function main() {
   }
 
   /**
+   * A PIN WHOSE FILE WAS DELETED IS REPLACED, NOT KEPT.
+   *
+   * Its character falls back to the image their wiki article shows today, but
+   * only when the article that answers is about them. A redirect is how the
+   * wrong face gets in: "White Vision" now redirects to "Vision", whose infobox
+   * is the red one, and "Yelena Belova" to "Black Widow", which is her today
+   * and was Natasha for a decade. So the resolved title must be one of the
+   * character's own names. If it is not, they get the designed plate and the
+   * report names them, because an honest gap beats a confident wrong face.
+   *
+   * The dead URL stays in IMAGE_OVERRIDES until someone replaces it by hand;
+   * the report says which. Dead pins are kept out of the gap-fill below, which
+   * trusts any redirect.
+   */
+  const dead = await deadPins(Object.entries(IMAGE_OVERRIDES));
+  const repaired: string[] = [];
+  const unrepaired: string[] = [];
+  for (const id of dead) art.delete(id);
+  if (dead.length) {
+    const deadChars = characters.filter((c) => dead.includes(c.id));
+    for (const api of WIKIS) {
+      const todo = deadChars.filter((c) => !art.get(c.id)?.image);
+      if (todo.length === 0) break;
+      const titles = new Map<string, string>();
+      const found = await fromFandom(
+        todo.flatMap((c) => [c.nameEn, ...(c.aliases ?? [])]),
+        api,
+        titles,
+      );
+      for (const c of todo) {
+        const own = new Set([c.nameEn, ...(c.aliases ?? [])].map(bare));
+        const hit = [c.nameEn, ...(c.aliases ?? [])].find(
+          (n) => found.get(n) && own.has(articleName(titles.get(n) ?? "")),
+        );
+        if (hit)
+          art.set(c.id, {
+            image: found.get(hit)!,
+            source: "mcu-wiki",
+            matchedAs: titles.get(hit)!,
+          });
+      }
+    }
+    for (const c of deadChars) {
+      if (art.get(c.id)?.image)
+        repaired.push(`${c.id} → ${art.get(c.id)!.image}`);
+      else unrepaired.push(c.id);
+    }
+  }
+
+  /**
    * Fill the gaps from the wiki. Comics art wins where both have it: mixing
    * drawn portraits and film stills at random would make the grid look like two
    * sites stitched together.
    */
   for (const api of WIKIS) {
-    const gaps = characters.filter((c) => !art.get(c.id)?.image);
+    const gaps = characters.filter(
+      (c) => !art.get(c.id)?.image && !dead.includes(c.id),
+    );
     if (gaps.length === 0) break;
     /**
      * The canonical name first, then each alias. "Sylvie" is a disambiguation
@@ -2183,6 +2293,14 @@ async function main() {
   for (const [src, n] of [...bySource].sort())
     console.log(`  from ${src.padEnd(10)} ${n}`);
   if (fandomErrors.length) console.log(`  wiki errors ${fandomErrors.length}`);
+  if (dead.length) {
+    console.log(
+      `\n  pinned art deleted at the source: ${dead.length}. Update IMAGE_OVERRIDES.`,
+    );
+    for (const r of repaired) console.log(`    replaced  ${r}`);
+    for (const id of unrepaired)
+      console.log(`    plate     ${id} (no article under their own name)`);
+  }
   console.log("\n  wrote content/character-art.generated.json — commit it.\n");
 }
 
