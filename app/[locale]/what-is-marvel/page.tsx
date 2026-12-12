@@ -7,6 +7,7 @@ import { ArrowIcon } from "@/app/components/icons";
 import { rightsTimeline, logoFor } from "@/content/rights";
 import { People } from "@/app/components/people";
 import { collectionForUniverse } from "@/lib/collections";
+import { social } from "@/lib/page-meta";
 
 /**
  * "First we should understand what is Marvel" — the opening ask.
@@ -33,7 +34,7 @@ export function generateStaticParams() {
 
 const CHAPTERS = [1, 2, 3, 4, 5] as const;
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
+async function baseMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "what" });
   return { title: t("title"), description: t("metaDescription") };
@@ -121,3 +122,5 @@ export default async function WhatIsMarvel({
     </main>
   );
 }
+
+export const generateMetadata = social(baseMetadata, (p) => "/what-is-marvel");

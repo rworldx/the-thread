@@ -223,7 +223,9 @@ export function Search({ locale }: { locale: string }) {
                         {" · "}
                         {item.pathLength === 0
                           ? t("startHere")
-                          : t("cost", { n: item.pathLength })}
+                          : item.essentials
+                            ? t("costEssentials", { n: item.essentials })
+                            : t("cost", { n: item.pathLength })}
                       </bdi>
                     )}
                     </span>

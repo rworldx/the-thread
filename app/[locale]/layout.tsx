@@ -71,6 +71,11 @@ export async function generateMetadata({
       title: t("name"),
       description: t("tagline"),
     },
+    /* The home page's pair; every other page sets its own in lib/page-meta. */
+    alternates: {
+      canonical: `/${locale}`,
+      languages: { en: "/en", ar: "/ar", "x-default": "/en" },
+    },
     ...(locale === "ar" && !arReviewed
       ? { robots: { index: false, follow: false } }
       : {}),

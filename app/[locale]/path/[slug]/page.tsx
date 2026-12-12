@@ -39,6 +39,7 @@ import { Portrait } from "@/app/components/portrait";
 import { Avatar, SplitAvatar } from "@/app/components/avatar";
 import { Collapsible } from "@/app/components/collapsible";
 import { stoneIntroducedBy } from "@/content/stones";
+import { social } from "@/lib/page-meta";
 
 /**
  * THE TITLE PAGE — and the path IS the title page.
@@ -85,14 +86,16 @@ export function generateStaticParams() {
  *  yields undefined, which here means every page quietly renders as notFound(). */
 type Params = { params: Promise<{ locale: string; slug: string }> };
 
-export async function generateMetadata({ params }: Params) {
+async function baseMetadata({ params }: Params) {
   const { locale, slug } = await params;
   const node = byId.get(slug);
   if (!node) return { title: "Not found" };
   const t = await getTranslations({ locale, namespace: "path" });
   return {
-    title: t("metaTitle", { title: node.titleEn }),
-    description: t("metaDescription", { title: node.titleEn }),
+    title: t("metaTitle", { title: locale === "ar" ? node.titleAr : node.titleEn }),
+    description: t("metaDescription", {
+      title: locale === "ar" ? node.titleAr : node.titleEn,
+    }),
   };
 }
 
@@ -417,7 +420,7 @@ export default async function PathPage({ params }: Params) {
             titles" and this said "93" about the same path. What a reader is
             being told to watch FIRST is `before`; the destination is the row
             the thread ends on, not part of the homework. */}
-        {before.length > 0 && (
+        {before.length > 0 && !hasEssentials && (
           <p>
             <bdi>
               {t("path.titleCount", { n: before.length })} · {totalRuntime(before, msg)}
@@ -429,31 +432,75 @@ export default async function PathPage({ params }: Params) {
           <p>{t("path.nothingFirst")}</p>
         )}
 
-        {/* The pace goes in the Thread's own `progress` slot, which has existed
-            unused since the component was written: "ties progress to the
-            signature element rather than bolting a separate bar onto the page". */}
-        <Thread
-          progress={
-            <>
-              <ThreadProgress ids={minimum.map((x) => x.id)} />
-              <Pace
-                path={minimum.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))}
-                releaseDate={target.releaseDate}
-              />
-            </>
-          }
-        >
-          {minimum.map((item, i) => (
-            <Row
-              key={item.id}
-              t={item}
-              n={i + 1}
-              target={i === minimum.length - 1}
-              locale={locale}
-              m={msg}
-            />
-          ))}
-        </Thread>
+        {hasEssentials ? (
+          /* FOLDED BEHIND THE ESSENTIALS. With a short path above, a 92-row list
+             open by default buried everything under it and made the page read
+             as the homework. It is a native <details>: no JS, it opens before
+             hydration, and Chrome opens it by itself for find-in-page. */
+          <details className="complete-fold">
+            <summary>
+              <bdi>
+                {t("path.showComplete", {
+                  n: before.length,
+                  runtime: totalRuntime(before, msg),
+                })}
+              </bdi>
+            </summary>
+            {/* The pace goes in the Thread's own `progress` slot, which has existed
+                unused since the component was written: "ties progress to the
+                signature element rather than bolting a separate bar onto the page". */}
+            <Thread
+              progress={
+                <>
+                  <ThreadProgress ids={minimum.map((x) => x.id)} />
+                  <Pace
+                    path={minimum.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))}
+                    releaseDate={target.releaseDate}
+                  />
+                </>
+              }
+            >
+              {minimum.map((item, i) => (
+                <Row
+                  key={item.id}
+                  t={item}
+                  n={i + 1}
+                  target={i === minimum.length - 1}
+                  locale={locale}
+                  m={msg}
+                />
+              ))}
+            </Thread>
+          </details>
+        ) : (
+          <>
+            {/* The pace goes in the Thread's own `progress` slot, which has existed
+                unused since the component was written: "ties progress to the
+                signature element rather than bolting a separate bar onto the page". */}
+            <Thread
+              progress={
+                <>
+                  <ThreadProgress ids={minimum.map((x) => x.id)} />
+                  <Pace
+                    path={minimum.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))}
+                    releaseDate={target.releaseDate}
+                  />
+                </>
+              }
+            >
+              {minimum.map((item, i) => (
+                <Row
+                  key={item.id}
+                  t={item}
+                  n={i + 1}
+                  target={i === minimum.length - 1}
+                  locale={locale}
+                  m={msg}
+                />
+              ))}
+            </Thread>
+          </>
+        )}
       </section>
 
       {/* EVERY official teaser and trailer, small, in campaign order, each a
@@ -695,8 +742,10 @@ export default async function PathPage({ params }: Params) {
           <p>
             <bdi>
               {t("path.fullExperience", {
-                n: full.length,
-                runtime: totalRuntime(full, msg),
+                /* Everything before the target, like every other count on
+                   this page. `full` ends with the target itself. */
+                n: full.length - 1,
+                runtime: totalRuntime(full.slice(0, -1), msg),
               })}
             </bdi>
           </p>
@@ -780,3 +829,5 @@ export default async function PathPage({ params }: Params) {
     </main>
   );
 }
+
+export const generateMetadata = social(baseMetadata, (p) => `/path/${p.slug}`);

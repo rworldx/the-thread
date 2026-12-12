@@ -11,6 +11,7 @@ import { Collapsible } from "@/app/components/collapsible";
 import { ArrowIcon } from "@/app/components/icons";
 import { BackLink } from "@/app/components/back-link";
 import type { RelationKind } from "@/content/character-schema";
+import { social } from "@/lib/page-meta";
 
 /**
  * ONE CHARACTER.
@@ -34,7 +35,7 @@ export function generateStaticParams() {
 
 type Params = { params: Promise<{ locale: string; id: string }> };
 
-export async function generateMetadata({ params }: Params) {
+async function baseMetadata({ params }: Params) {
   const { locale, id } = await params;
   const c = characterOf(id);
   if (!c) return { title: "Not found" };
@@ -318,3 +319,5 @@ export default async function CharacterPage({ params }: Params) {
     </main>
   );
 }
+
+export const generateMetadata = social(baseMetadata, (p) => `/characters/${p.id}`);

@@ -36,6 +36,11 @@ const titleRows: SearchItem[] = titles
       fame: ratingsOf(t.id)?.tmdb?.votes ?? 0,
       // Everything BEFORE it — the number the row quotes.
       pathLength: path.length - 1,
+      /* The SHORT path, when the title has one, so the result quotes the same
+         number the page leads with ("15 essentials first", not "92 titles"). */
+      ...(t.essentials.length > 0 && t.essentials.length < path.length - 1
+        ? { essentials: t.essentials.length }
+        : {}),
       minutes: known.length === path.length ? known.reduce((n, p) => n + p.runtimeMin!, 0) : null,
     };
   })

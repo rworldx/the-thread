@@ -2687,7 +2687,8 @@ a:has(.poster):focus-visible {
   min-block-size: 44px;
   cursor: pointer;
 }
-.chip[aria-checked="true"] {
+.chip[aria-checked="true"],
+.chip[data-open="true"] {
   background: var(--color-elevated);
   border-color: var(--color-ink);
   color: var(--color-ink);
@@ -6630,4 +6631,44 @@ html {
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
+}
+
+/* The complete path, folded under the essentials. The summary is the same
+   pill as every other "show more" on the site. */
+.complete-fold > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 44px;
+  padding-inline: var(--space-4);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-control);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  cursor: pointer;
+  list-style: none;
+}
+.complete-fold > summary::-webkit-details-marker {
+  display: none;
+}
+.complete-fold > summary::after {
+  content: "";
+  inline-size: 0.6em;
+  block-size: 0.6em;
+  /* Physical sides on purpose: a down-chevron points down in both
+     directions, and logical sides turned it sideways in Arabic. */
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-25%) rotate(45deg);
+}
+.complete-fold[open] > summary {
+  margin-block-end: var(--space-5);
+}
+.complete-fold[open] > summary::after {
+  transform: translateY(25%) rotate(-135deg);
+}
+@media (hover: hover) {
+  .complete-fold > summary:hover {
+    border-color: var(--color-ink-soft);
+  }
 }

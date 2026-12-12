@@ -7,6 +7,7 @@ import { totalRuntime } from "@/lib/describe";
 import { uiMessages } from "@/lib/ui-messages";
 import { localeParams } from "@/lib/locales";
 import { titles } from "@/content/build";
+import { social } from "@/lib/page-meta";
 
 /** First release to last — the corpus is the only authority on both. */
 const SPAN_YEARS = (() => {
@@ -52,7 +53,7 @@ export function generateStaticParams() {
   return localeParams();
 }
 
-export async function generateMetadata({
+async function baseMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
@@ -145,3 +146,5 @@ export default async function UniversesPage({
     </main>
   );
 }
+
+export const generateMetadata = social(baseMetadata, (p) => "/universes");

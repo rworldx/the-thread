@@ -130,6 +130,7 @@
     "placeholder": "Title or character...",
     "hint": "Type a title or a character.",
     "resultCount": "{n, plural, =0 {No results} one {# result} other {# results}}",
+    "costEssentials": "{n, plural, one {# essential first} other {# essentials first}}",
     "cost": "{n, plural, one {# title before it} other {# titles before it}}",
     "startHere": "Start here",
     "empty": "Nothing matches “{query}”.",

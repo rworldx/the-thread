@@ -1,5 +1,6 @@
 "use client";
 
+import { onRadioKeys, tabStop } from "./radio-keys";
 import { useMemo } from "react";
 import { useUrlState } from "@/lib/use-url-state";
 import Link from "next/link";
@@ -718,6 +719,7 @@ export function CharacterBrowser({
           className="char-sort"
           role="radiogroup"
           aria-label={t("sortLabel")}
+          onKeyDown={onRadioKeys}
         >
           {(["fame", "power", "az", "za"] as const).map((mode) => (
             <button
@@ -725,6 +727,7 @@ export function CharacterBrowser({
               type="button"
               role="radio"
               aria-checked={sort === mode}
+              tabIndex={sort === mode ? 0 : -1}
               className="chip"
               onClick={() => setSort(mode)}
             >
@@ -742,7 +745,12 @@ export function CharacterBrowser({
          * is not what the filter does. The band labels are `presentation`
          * headings inside the one group.
          */}
-        <div className="char-chips" role="radiogroup" aria-label={t("heading")}>
+        <div
+          className="char-chips"
+          role="radiogroup"
+          aria-label={t("heading")}
+          onKeyDown={onRadioKeys}
+        >
           {/**
            * BANDS, AND A BAND OF CHILDREN IS ITS OWN BAND.
            *
@@ -825,15 +833,31 @@ export function CharacterBrowser({
                         </span>
                       )}
                     </summary>
-                    <div className="chip-band-row">
-                      {parents.map((c) => (
+                    {/* Each band is its own arrow-key row and a named group,
+                        so a screen reader hears "Teams, group" even above
+                        48rem, where the summary carrying the name is hidden. */}
+                    <div
+                      className="chip-band-row"
+                      role="group"
+                      aria-label={t(`chipGroup.${g.group}`)}
+                      data-radio-scope
+                    >
+                      {parents.map((c, i) => (
                         <button
                           key={c.id}
                           type="button"
                           role="radio"
-                          /* A parent reads as chosen while one of its children
-                             is, because it still is. */
-                          aria-checked={chip === c.id || openParent === c.id}
+                          /* Only the real choice is checked: two checked
+                             radios in one group is invalid. A parent whose
+                             child is chosen keeps the chosen LOOK through
+                             data-open, which the CSS styles the same way. */
+                          aria-checked={chip === c.id}
+                          data-open={openParent === c.id && chip !== c.id ? "true" : undefined}
+                          tabIndex={tabStop(
+                            chip === c.id || openParent === c.id,
+                            i === 0,
+                            parents.some((x) => x.id === chip || x.id === openParent),
+                          )}
                           className="chip"
                           onClick={() => setChip(c.id)}
                         >
@@ -851,13 +875,23 @@ export function CharacterBrowser({
                     <span className="chip-band-label" aria-hidden="true">
                       {t(`chipGroup.${openParent}`)}
                     </span>
-                    <div className="chip-band-row">
-                      {kids.map((c) => (
+                    <div
+                      className="chip-band-row"
+                      role="group"
+                      aria-label={t(`chipGroup.${openParent}`)}
+                      data-radio-scope
+                    >
+                      {kids.map((c, i) => (
                         <button
                           key={c.id}
                           type="button"
                           role="radio"
                           aria-checked={chip === c.id}
+                          tabIndex={tabStop(
+                            chip === c.id,
+                            i === 0,
+                            kids.some((x) => x.id === chip),
+                          )}
                           className="chip chip-child"
                           /* A level nobody carries is shown but not pressable:
                              it teaches the system without offering a dead end. */

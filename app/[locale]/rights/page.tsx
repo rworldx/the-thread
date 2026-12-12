@@ -4,6 +4,7 @@ import { localeParams } from "@/lib/locales";
 import { rightsTimeline } from "@/content/rights";
 import { ArrowIcon } from "@/app/components/icons";
 import { collectionForUniverse } from "@/lib/collections";
+import { social } from "@/lib/page-meta";
 
 /**
  * WHY THE ORDER IS HARD.
@@ -21,7 +22,7 @@ export function generateStaticParams() {
   return localeParams();
 }
 
-export async function generateMetadata({
+async function baseMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
@@ -78,3 +79,5 @@ export default async function RightsPage({
     </main>
   );
 }
+
+export const generateMetadata = social(baseMetadata, (p) => "/rights");

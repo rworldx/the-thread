@@ -111,7 +111,7 @@ describe.skipIf(!built)("R. build output", () => {
      */
     for (const id of ["deadpool-and-wolverine", "spider-man-no-way-home", "echo-s1"]) {
       const d = dom(`path/${id}`);
-      expect(d.querySelectorAll(".thread-panel").length, `${id} panels`).toBe(
+      expect(order(d).querySelectorAll(".thread-panel").length, `${id} panels`).toBe(
         pathTo(titles, id, "minimum").length,
       );
       const recs = recommendationsFor(titles, id);
@@ -388,7 +388,9 @@ describe.skipIf(!built)("R. build output", () => {
     // parity reset so the target always landed in the left column — at exactly
     // the most important row.
     for (const id of ["deadpool-and-wolverine", "iron-man", "echo-s1"]) {
-      const d = dom(`path/${id}`);
+      // A title with an essentials list has a second, shorter thread above
+      // this one by design; the rule is about the complete path's section.
+      const d = order(dom(`path/${id}`));
       expect(d.querySelectorAll(".thread-wrap").length, `${id} thread-wrap`).toBe(1);
       expect(d.querySelectorAll("ol.thread-list").length, `${id} thread-list`).toBe(1);
       expect(d.querySelectorAll(".thread-rail").length, `${id} rail`).toBe(1);
@@ -398,7 +400,7 @@ describe.skipIf(!built)("R. build output", () => {
   it("R18b the whole minimum path is in that one list, target last", () => {
     for (const id of ["deadpool-and-wolverine", "echo-s1"]) {
       const min = pathTo(titles, id, "minimum");
-      const panels = dom(`path/${id}`).querySelectorAll(".thread-panel");
+      const panels = order(dom(`path/${id}`)).querySelectorAll(".thread-panel");
       expect(panels.length, id).toBe(min.length);
 
       const last = panels.at(-1)!;
@@ -464,6 +466,14 @@ describe.skipIf(built)("R. build output (skipped)", () => {
     expect(built).toBe(false);
   });
 });
+
+/** The complete path's own section: the one labelled by #order-heading. */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+function order<T extends { querySelector: (s: string) => any }>(d: T): T {
+  const section = d.querySelector('section[aria-labelledby="order-heading"]');
+  if (!section) throw new Error("no complete-path section");
+  return section;
+}
 
 describe("R. tabular discipline", () => {
   it("R21 no .tabular span contains Arabic — Plex Mono has no Arabic coverage", () => {

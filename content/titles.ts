@@ -341,6 +341,16 @@ const phase3: Draft[] = [
     saga: "infinity",
     phase: 3,
     releaseDate: "2018",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-avengers",
+      "guardians-of-the-galaxy",
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+      "doctor-strange",
+      "thor-ragnarok",
+      "black-panther",
+    ],
     storyYear: 2018,
     essential: true,
     requires: [
@@ -593,6 +603,17 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2021",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "spider-man",
+      "spider-man-2",
+      "the-amazing-spider-man-2",
+      "captain-america-civil-war",
+      "spider-man-homecoming",
+      "avengers-endgame",
+      "spider-man-far-from-home",
+      "doctor-strange",
+    ],
     storyYear: 2024,
     requires: [
       "spider-man-far-from-home",
@@ -641,6 +662,13 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2022",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "doctor-strange",
+      "avengers-endgame",
+      "wandavision-s1",
+      "spider-man-no-way-home",
+    ],
     storyYear: 2025,
     // The source puts the X-Men / Fantastic Four instruction in a parenthetical
     // aside, not in the list — so they are recommendations, not homework.
@@ -911,6 +939,14 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2023",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "captain-marvel",
+      "avengers-endgame",
+      "wandavision-s1",
+      "ms-marvel-s1",
+      "secret-invasion-s1",
+    ],
     storyYear: 2026,
     requires: [
       "captain-marvel",
@@ -1003,6 +1039,15 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2024",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "deadpool",
+      "deadpool-2",
+      "logan",
+      "loki-s1",
+      "loki-s2",
+      "avengers-endgame",
+    ],
     storyYear: 2014,
     requires: [
       "deadpool",
@@ -1097,6 +1142,15 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2025",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-incredible-hulk",
+      "captain-america-the-winter-soldier",
+      "captain-america-civil-war",
+      "avengers-endgame",
+      "the-falcon-and-the-winter-soldier-s1",
+      "eternals",
+    ],
     storyYear: 2027,
     // Hulk is a soft edge here for the same reason it is on the-avengers: it is
     // marked skippable, the thread draws it dashed, and a hard requirement on a
@@ -1116,6 +1170,15 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2025",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "daredevil-s1",
+      "daredevil-s2",
+      "daredevil-s3",
+      "the-punisher-s1",
+      "hawkeye-s1",
+      "echo-s1",
+    ],
     storyYear: 2026,
     seasons: [1],
     showId: "daredevil-born-again",
@@ -1135,6 +1198,16 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2025",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "captain-america-the-winter-soldier",
+      "captain-america-civil-war",
+      "ant-man-and-the-wasp",
+      "avengers-endgame",
+      "black-widow",
+      "the-falcon-and-the-winter-soldier-s1",
+      "hawkeye-s1",
+    ],
     storyYear: 2027,
     requires: [
       "the-falcon-and-the-winter-soldier-s1",
@@ -1353,6 +1426,17 @@ const phase6: Draft[] = [
     saga: "multiverse",
     phase: 6,
     releaseDate: "2028-12-15",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "black-panther",
+      "captain-america-civil-war",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "black-panther-wakanda-forever",
+      "ironheart-s1",
+      "avengers-doomsday",
+      "avengers-secret-wars",
+    ],
     requires: ["black-panther-wakanda-forever"],
   },
   {
@@ -1377,6 +1461,14 @@ const phase6: Draft[] = [
     saga: "multiverse",
     phase: 6,
     releaseDate: "2026-10-14",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+      "avengers-infinity-war",
+      "wandavision-s1",
+      "agatha-all-along-s1",
+    ],
     storyYear: 2027,
     seasons: [1],
     showId: "visionquest",
@@ -1395,6 +1487,17 @@ const phase6: Draft[] = [
     saga: "multiverse",
     phase: 6,
     releaseDate: "2026",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "captain-america-civil-war",
+      "spider-man-homecoming",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "spider-man-far-from-home",
+      "spider-man-no-way-home",
+      "daredevil-born-again-s1",
+      "the-punisher-one-last-kill",
+    ],
     storyYear: 2027,
     requires: ["spider-man-no-way-home"],
     context: {
@@ -2729,9 +2832,13 @@ const widerCanon: Draft[] = [
     /* A SERIES, so it needs a season. Without one the sync treats a
        title as a film — searches the movie endpoint and never sums the
        per-episode runtimes, which is why 24 of these arrived with no
-    /* See the note above: a series needs a season to be synced as one. */
-    seasons: [1],
-    showId: "avengers-black-panthers-quest",
+       runtime. */
+    /* Black Panther's Quest is SEASON 5 of Avengers Assemble on TMDB (show
+       59427), not a show of its own. As `seasons: [1]` it synced Avengers
+       Assemble's first season, dated 2013, and that season was counted
+       twice. Season 5 on the shared show fixes both. */
+    seasons: [5],
+    showId: "avengers-assemble",
     optional: true,
     context: {
       ar: "مغامرات جديدة لأقوى فريق من الأبطال الخارقين في كون مارفل. بتشكيلة من النجوم تضم الرجل الحديدي وكابتن أمريكا وثور وهالك وهوك آي وفالكون، وتنضم إليهم أحيانًا الأرملة السوداء، حين يحلو لها ذلك فقط، يشكّل المنتقمون فريقًا بكل ما للكلمة من معنى، وينقذون العالم من أعظم الأخطار التي يمكن تخيّلها، أخطارٍ لا يقوى بطل خارق وحده على الصمود أمامها.",
@@ -3216,7 +3323,8 @@ const animation: Draft[] = [
     type: "animation",
     universe: "animation",
     releaseDate: "2013",
-    seasons: [1, 2, 3, 4, 5],
+    /* Season 5 is Black Panther's Quest, which has its own node. */
+    seasons: [1, 2, 3, 4],
     showId: "avengers-assemble",
     context: {
       ar: "مغامرات جديدة لأقوى فريق من الأبطال الخارقين في كون مارفل. بتشكيلة من النجوم تضم الرجل الحديدي وكابتن أمريكا وثور وهالك وهوك آي وفالكون، وتنضم إليهم أحيانًا الأرملة السوداء، حين يحلو لها ذلك فقط، يشكّل المنتقمون فريقًا بكل ما للكلمة من معنى، وينقذون العالم من أعظم الأخطار التي يمكن تخيّلها، أخطارٍ لا يقوى بطل خارق وحده على الصمود أمامها.",

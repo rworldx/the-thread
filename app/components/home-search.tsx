@@ -84,7 +84,11 @@ export function HomeSearch({ locale }: { locale: string }) {
                 <bdi className="search-result-cost">
                   <span className="tabular">{item.year}</span>
                   {" · "}
-                  {item.pathLength === 0 ? t("startHere") : t("cost", { n: item.pathLength })}
+                  {item.pathLength === 0
+                    ? t("startHere")
+                    : item.essentials
+                      ? t("costEssentials", { n: item.essentials })
+                      : t("cost", { n: item.pathLength })}
                 </bdi>
                 </span>
               </a>

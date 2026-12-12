@@ -21,8 +21,9 @@ import { Title, type TitleSource } from "./schema";
  * go on saying "runtime not yet synced" forever.
  *
  * Precedence, deliberately asymmetric:
- *   releaseDate  → generated wins. It is strictly more precise; the corpus only
- *                  ever carries the year the source document gave.
+ *   releaseDate  → generated wins, except a typed full date for a title not out
+ *                  yet (see pickReleaseDate: TMDB's date is the earliest
+ *                  premiere, not the opening).
  *   runtimeMin,
  *   tmdbId/Type  → hand-authored wins if present. A human who typed one meant it.
  *   context      → hand-authored wins ALWAYS. The TMDB overview seeds THIS
@@ -189,7 +190,7 @@ function merge(t: TitleSource): TitleSource {
 
   return {
     ...t,
-    releaseDate: g.releaseDate || t.releaseDate,
+    releaseDate: pickReleaseDate(t.releaseDate, g.releaseDate),
     /* Fetched first, always. The fallback only fills a hole the sync left. */
     runtimeMin: t.runtimeMin ?? g.runtimeMin ?? t.runtimeFallbackMin ?? null,
     tmdbId: t.tmdbId ?? g.tmdbId,
@@ -198,6 +199,26 @@ function merge(t: TitleSource): TitleSource {
     // spoilerSafe comes from copy.ts, NEVER from the overview.
     spoilerSafe: line,
   };
+}
+
+/**
+ * WHICH RELEASE DATE, for a title not out yet.
+ *
+ * TMDB's single `release_date` is its EARLIEST worldwide date. For an upcoming
+ * film that is a premiere or an early market: Doomsday is 2026-12-15 there,
+ * three days before the 2026-12-18 opening, and it was flipping "upcoming",
+ * Pace's deadline and the runtime totals early. So while a title is still to
+ * come, a full date someone typed (the opening this site counts down to) wins.
+ *
+ * Once it is out, TMDB wins again, as it always has: for old titles it is
+ * usually the more careful of the two. A bare year, or a 1 January that only
+ * stands in for one, is a placeholder and never beats a real day.
+ */
+function pickReleaseDate(typed: string, fetched: string | null | undefined): string {
+  if (!fetched) return typed;
+  const full = /^\d{4}-\d{2}-\d{2}$/.test(typed) && !typed.endsWith("-01-01");
+  const upcoming = typed > new Date().toISOString().slice(0, 10);
+  return full && upcoming ? typed : fetched;
 }
 
 const merged = authored.map(merge);

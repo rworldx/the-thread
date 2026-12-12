@@ -7,6 +7,7 @@ import { formatRuntimeIntl } from "@/lib/runtime";
 import { uiMessages } from "@/lib/ui-messages";
 import { ProjectBrowser, type ProjectCard } from "@/app/components/project-browser";
 import { ArrowIcon } from "@/app/components/icons";
+import { social } from "@/lib/page-meta";
 
 /**
  * EVERY PROJECT, in release order, with four ways to cut it down.
@@ -27,7 +28,7 @@ export function generateStaticParams() {
   return localeParams();
 }
 
-export async function generateMetadata({
+async function baseMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
@@ -98,3 +99,5 @@ export default async function ProjectsPage({
     </main>
   );
 }
+
+export const generateMetadata = social(baseMetadata, (p) => "/projects");

@@ -1,5 +1,6 @@
 "use client";
 
+import { onRadioKeys, tabStop } from "./radio-keys";
 import { useMemo } from "react";
 import { useUrlState } from "@/lib/use-url-state";
 import Link from "next/link";
@@ -264,13 +265,19 @@ export function ProjectBrowser({
         </div>
       </div>
 
-      <div className="chip-row" role="radiogroup" aria-label={t("filter.category")}>
-        {CATEGORIES.map((c) => (
+      <div
+        className="chip-row"
+        role="radiogroup"
+        aria-label={t("filter.category")}
+        onKeyDown={onRadioKeys}
+      >
+        {CATEGORIES.map((c, i) => (
           <button
             key={c}
             type="button"
             role="radio"
             aria-checked={cat === c}
+            tabIndex={tabStop(cat === c, i === 0, (CATEGORIES as readonly string[]).includes(cat))}
             className="chip"
             onClick={() => setCat(c)}
           >

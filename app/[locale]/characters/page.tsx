@@ -3,6 +3,7 @@ import { localeParams } from "@/lib/locales";
 import { shownCharacters, characterOf } from "@/lib/characters";
 import { powerRankOf, powerTierOf } from "@/lib/power";
 import { CharacterBrowser } from "@/app/components/character-browser";
+import { social } from "@/lib/page-meta";
 
 /**
  * THE SPIDER-VERSE CHIP IS THE RIGHTS TAG, and nothing cleverer.
@@ -34,7 +35,7 @@ export function generateStaticParams() {
   return localeParams();
 }
 
-export async function generateMetadata({
+async function baseMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
@@ -131,3 +132,5 @@ export default async function CharactersPage({
     </main>
   );
 }
+
+export const generateMetadata = social(baseMetadata, (p) => "/characters");

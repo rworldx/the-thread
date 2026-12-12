@@ -22,6 +22,7 @@ import { SagaTimeline } from "@/app/components/saga-timeline";
 import { ArrowIcon } from "@/app/components/icons";
 import { BackLink } from "@/app/components/back-link";
 import type { TitleSource } from "@/content/schema";
+import { social } from "@/lib/page-meta";
 
 /**
  * ONE COLLECTION, TWO ORDERS, TWO VIEWS.
@@ -93,7 +94,7 @@ function readOpts(opts: string[] | undefined): { order: Order; view: View } {
   };
 }
 
-export async function generateMetadata({ params }: Params) {
+async function baseMetadata({ params }: Params) {
   const { locale, id } = await params;
   if (!isCollection(id)) return { title: "Not found" };
   const t = await getTranslations({ locale });
@@ -364,3 +365,5 @@ function CollectionTimeline({
     </div>
   );
 }
+
+export const generateMetadata = social(baseMetadata, (p) => `/universes/${p.id}${p.opts?.length ? `/${p.opts.join("/")}` : ""}`);
