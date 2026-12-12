@@ -1126,7 +1126,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   "erik-selvig":
     "https://static.wikia.nocookie.net/marveldatabase/images/6/6e/Erik_Selvig_%28Earth-616%29_from_Avengers_Standoff_Welcome_to_Pleasant_Hill_Vol_1_1_001.jpg/revision/latest?cb=20160218012151",
   "darcy-lewis":
-    "https://static.wikia.nocookie.net/thor/images/3/31/Darcy_lewis.png/revision/latest?cb=20150507115716",
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c0/Darcy_Lewis_-_WandaVision.jpg/revision/latest?cb=20210209171614",
   "everett-ross":
     "https://static.wikia.nocookie.net/marveldatabase/images/1/1a/Black_Panther_%28film%29_poster_011_Textless.jpg/revision/latest?cb=20180318195759",
   "the-spot":
@@ -1225,7 +1225,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
    * the path, not a signature: a resize instruction the CDN serves forever.
    */
   "shang-chi":
-    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/40/Shang-Chi_Profile.jpg/revision/latest/scale-to-width-down/1200?cb=20250318203001",
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ad/Shang-Chi_Infobox.jpg/revision/latest?cb=20261202114804",
   vision:
     "https://static.wikia.nocookie.net/marveldatabase/images/b/bf/Vision_%28Earth-616%29_from_Vision_and_the_Scarlet_Witch_Vol_3_1_001.jpg/revision/latest?cb=20250919162046",
   /**
@@ -1376,7 +1376,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   crossbones:
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/88/Crossbones_Infobox.jpg/revision/latest?cb=20160229172341",
   "cull-obsidian":
-    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/f5/Cull_Obsidian.JPG/revision/latest?cb=20210525191742",
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/48/Cull_Obsidian_Infobox.jpg/revision/latest?cb=20210525191742",
   cyclops:
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/196-cyclops.jpg",
   "daimon-helstrom":
@@ -1605,7 +1605,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/60/Nico_Minoru_S3_-_Poster.jpg/revision/latest?cb=20231020204233",
   nightcrawler:
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/490-nightcrawler.jpg",
-  nobu: "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1e/NobuResurrected.png/revision/latest?cb=20211016194026",
+  nobu: "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6a/Nobu_Yoshioka_Infobox.png/revision/latest?cb=20211016194026",
   "obadiah-stane":
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/347-iron-monger.jpg",
   odin: "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/498-odin.jpg",
@@ -1739,7 +1739,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   "werewolf-by-night":
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/bb/Werewolf_by_Night.png/revision/latest?cb=20250407225448",
   "white-vision":
-    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/60/White_Vision_Infobox.jpg/revision/latest?cb=20260815234105",
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3b/White_Vision_%28VisionQuest%29.jpg/revision/latest?cb=20260815205827",
   wiccan:
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/83/Wiccan_Infobox.png/revision/latest?cb=20241018202830",
   "william-stryker":
@@ -1754,7 +1754,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   "x-23":
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/723-x-23.jpg",
   "yelena-belova":
-    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/8e/Yelena_Belova_Infobox.jpg/revision/latest?cb=20250425194545",
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3f/Black_Widow_Infobox.jpg/revision/latest?cb=20261121021129",
   yellowjacket:
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/726-yellowjacket.jpg",
   "yon-rogg":
