@@ -30,20 +30,24 @@
      the progress fill, the focus ring, the one primary CTA, and the rating
      star. Under 5% of any screen. Contrast for every pair is computed from
      these values in tests/contrast.test.ts, not asserted from a document. */
-  --color-red: #e23636; /* the dark-ground red. Lighter than #DC2626 */
-  --color-red-ink: #ff6b6b; /* red that can carry text on the dark ground */
-  --color-red-200: #5a1e1e; /* the rail TRACK, subordinate to the progress */
+  --color-red: #cc3b2a; /* a warm cinema red, not Tailwind's red-600. 3.9:1 on the ground */
+  --color-red-ink: #ff8a73; /* red that can carry text on the dark ground */
+  --color-red-200: #4a2420; /* the rail TRACK, subordinate to the progress */
 
   /* Not a second accent: an encoding. It means "not Marvel Studios" and
      touches nothing but the branch node and its connector. */
-  --color-branch: #60a5fa;
+  --color-branch: #6f93c9;
 
-  --color-surface: #0a0a0b; /* near-black. NEVER #000000 */
-  --color-surface-2: #16161a;
-  --color-elevated: #1c1c21; /* cards, sheets, the things that sit on top */
-  --color-ink: #fafafa;
-  --color-ink-soft: #a1a1aa;
-  --color-hairline: rgb(250 250 250 / 0.1);
+  --color-surface: #0f0e0d; /* warm near-black. NEVER #000000 */
+  --color-surface-2: #181614;
+  --color-elevated: #211e1b; /* cards, sheets, the things that sit on top */
+  --color-ink: #f3efe8;
+  --color-ink-soft: #a59f96;
+  --color-hairline: rgb(243 239 232 / 0.1);
+
+  /* The fill behind white button labels. Its own token so a button never
+     borrows the rail's red and has to re-check contrast: 5.0:1 here. */
+  --color-red-fill: #cc3b2a;
 
   /* --- spacing ----------------------------------------------------------- */
   --space-1: 0.25rem;
@@ -169,35 +173,37 @@
    without a third indirection that makes both harder to read. */
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
-    --color-surface: #fafafa;
-    --color-surface-2: #f4f4f5;
-    --color-elevated: #ffffff;
-    --color-ink: #18181b;
-    --color-ink-soft: #52525b;
-    --color-hairline: rgb(24 24 27 / 0.1);
-    --color-red: #dc2626;
-    --color-red-ink: #b91c1c;
-    --color-red-200: #fecaca;
-    --color-branch: #2563eb;
-    --shadow-card: 0 1px 2px rgb(24 24 27 / 0.06), 0 8px 24px rgb(24 24 27 / 0.08);
-    --shadow-lift: 0 2px 4px rgb(24 24 27 / 0.08), 0 16px 48px rgb(24 24 27 / 0.14);
+    --color-surface: #f5f2ec;
+    --color-surface-2: #ece8e0;
+    --color-elevated: #fdfcf9;
+    --color-ink: #1b1916;
+    --color-ink-soft: #5f5951;
+    --color-hairline: rgb(27 25 22 / 0.1);
+    --color-red: #c23a27;
+    --color-red-ink: #a8301f;
+    --color-red-200: #f0cfc7;
+    --color-red-fill: #c23a27;
+    --color-branch: #2f5c9e;
+    --shadow-card: 0 1px 2px rgb(27 25 22 / 0.06), 0 8px 24px rgb(27 25 22 / 0.08);
+    --shadow-lift: 0 2px 4px rgb(27 25 22 / 0.08), 0 16px 48px rgb(27 25 22 / 0.14);
     color-scheme: light;
   }
 }
 
 :root[data-theme="light"] {
-  --color-surface: #fafafa;
-  --color-surface-2: #f4f4f5;
-  --color-elevated: #ffffff;
-  --color-ink: #18181b;
-  --color-ink-soft: #52525b;
-  --color-hairline: rgb(24 24 27 / 0.1);
-  --color-red: #dc2626;
-  --color-red-ink: #b91c1c;
-  --color-red-200: #fecaca;
-  --color-branch: #2563eb;
-  --shadow-card: 0 1px 2px rgb(24 24 27 / 0.06), 0 8px 24px rgb(24 24 27 / 0.08);
-  --shadow-lift: 0 2px 4px rgb(24 24 27 / 0.08), 0 16px 48px rgb(24 24 27 / 0.14);
+  --color-surface: #f5f2ec;
+  --color-surface-2: #ece8e0;
+  --color-elevated: #fdfcf9;
+  --color-ink: #1b1916;
+  --color-ink-soft: #5f5951;
+  --color-hairline: rgb(27 25 22 / 0.1);
+  --color-red: #c23a27;
+  --color-red-ink: #a8301f;
+  --color-red-200: #f0cfc7;
+  --color-red-fill: #c23a27;
+  --color-branch: #2f5c9e;
+  --shadow-card: 0 1px 2px rgb(27 25 22 / 0.06), 0 8px 24px rgb(27 25 22 / 0.08);
+  --shadow-lift: 0 2px 4px rgb(27 25 22 / 0.08), 0 16px 48px rgb(27 25 22 / 0.14);
   color-scheme: light;
 }
 
@@ -1733,9 +1739,9 @@ a:has(.poster):focus-visible {
     linear-gradient(
       to top,
       var(--color-surface) 6%,
-      rgb(0 0 0 / 0.82) 42%,
-      rgb(0 0 0 / 0.55) 78%,
-      rgb(0 0 0 / 0.45) 100%
+      rgb(15 14 13 / 0.82) 42%,
+      rgb(15 14 13 / 0.55) 78%,
+      rgb(15 14 13 / 0.45) 100%
     );
 }
 :root[data-theme="light"] .mosaic-scrim {
@@ -1743,9 +1749,9 @@ a:has(.poster):focus-visible {
     linear-gradient(
       to top,
       var(--color-surface) 6%,
-      rgb(250 250 250 / 0.9) 42%,
-      rgb(250 250 250 / 0.76) 78%,
-      rgb(250 250 250 / 0.66) 100%
+      rgb(245 242 236 / 0.9) 42%,
+      rgb(245 242 236 / 0.76) 78%,
+      rgb(245 242 236 / 0.66) 100%
     );
 }
 @media (prefers-color-scheme: light) {
@@ -1754,9 +1760,9 @@ a:has(.poster):focus-visible {
       linear-gradient(
         to top,
         var(--color-surface) 6%,
-        rgb(250 250 250 / 0.9) 42%,
-        rgb(250 250 250 / 0.76) 78%,
-        rgb(250 250 250 / 0.66) 100%
+        rgb(245 242 236 / 0.9) 42%,
+        rgb(245 242 236 / 0.76) 78%,
+        rgb(245 242 236 / 0.66) 100%
       );
   }
 }
@@ -1860,10 +1866,9 @@ a:has(.poster):focus-visible {
   margin-block-start: auto;
   padding: var(--space-2) var(--space-4);
   min-block-size: 44px;
-  /* Its own red, not the rail's. White on the dark theme's #e23636 is 4.36:1,
-     under the 4.5:1 a button label needs; #dc2626 is 4.83:1 and reads as the
-     same red next to the thread. */
-  background: #dc2626;
+  /* Its own red, not the rail's: --color-red-fill is the token measured
+     against a white label in each theme. */
+  background: var(--color-red-fill);
   color: #fff;
   border-radius: var(--radius-control);
   font-weight: 600;
@@ -3963,7 +3968,7 @@ a:has(.avatar):focus-visible {
   block-size: 1.5rem;
   padding-inline: var(--space-1);
   border-radius: 999px;
-  background: #dc2626;
+  background: var(--color-red-fill);
   color: #fff;
   font-size: var(--step-data);
   font-weight: 600;
@@ -5774,9 +5779,8 @@ body > footer {
   padding-inline: var(--space-2);
 }
 .char-sort .chip[aria-checked="true"] {
-  /* The button red, not the rail's: white on #e23636 is 4.36:1. */
-  background: #dc2626;
-  border-color: #dc2626;
+  background: var(--color-red-fill);
+  border-color: var(--color-red-fill);
   color: #fff;
 }
 
@@ -6722,64 +6726,64 @@ html {
   background:
     linear-gradient(
       to right,
-      rgb(0 0 0 / 0.7) 0%,
-      rgb(0 0 0 / 0.35) 45%,
-      rgb(0 0 0 / 0) 75%
+      rgb(15 14 13 / 0.7) 0%,
+      rgb(15 14 13 / 0.35) 45%,
+      rgb(15 14 13 / 0) 75%
     ),
     linear-gradient(
       to top,
       var(--color-surface) 8%,
-      rgb(0 0 0 / 0.86) 42%,
-      rgb(0 0 0 / 0.5) 78%,
-      rgb(0 0 0 / 0.35) 100%
+      rgb(15 14 13 / 0.86) 42%,
+      rgb(15 14 13 / 0.5) 78%,
+      rgb(15 14 13 / 0.35) 100%
     );
 }
 [dir="rtl"] .mosaic-scrim {
   background:
     linear-gradient(
       to left,
-      rgb(0 0 0 / 0.7) 0%,
-      rgb(0 0 0 / 0.35) 45%,
-      rgb(0 0 0 / 0) 75%
+      rgb(15 14 13 / 0.7) 0%,
+      rgb(15 14 13 / 0.35) 45%,
+      rgb(15 14 13 / 0) 75%
     ),
     linear-gradient(
       to top,
       var(--color-surface) 8%,
-      rgb(0 0 0 / 0.86) 42%,
-      rgb(0 0 0 / 0.5) 78%,
-      rgb(0 0 0 / 0.35) 100%
+      rgb(15 14 13 / 0.86) 42%,
+      rgb(15 14 13 / 0.5) 78%,
+      rgb(15 14 13 / 0.35) 100%
     );
 }
 :root[data-theme="light"] .mosaic-scrim {
   background:
     linear-gradient(
       to right,
-      rgb(250 250 250 / 0.75) 0%,
-      rgb(250 250 250 / 0.35) 45%,
-      rgb(250 250 250 / 0) 75%
+      rgb(245 242 236 / 0.75) 0%,
+      rgb(245 242 236 / 0.35) 45%,
+      rgb(245 242 236 / 0) 75%
     ),
     linear-gradient(
       to top,
       var(--color-surface) 8%,
-      rgb(250 250 250 / 0.9) 42%,
-      rgb(250 250 250 / 0.72) 78%,
-      rgb(250 250 250 / 0.6) 100%
+      rgb(245 242 236 / 0.9) 42%,
+      rgb(245 242 236 / 0.72) 78%,
+      rgb(245 242 236 / 0.6) 100%
     );
 }
 :root[data-theme="light"][dir="rtl"] .mosaic-scrim {
   background:
     linear-gradient(
       to left,
-      rgb(250 250 250 / 0.75) 0%,
-      rgb(250 250 250 / 0.35) 45%,
-      rgb(250 250 250 / 0) 75%
+      rgb(245 242 236 / 0.75) 0%,
+      rgb(245 242 236 / 0.35) 45%,
+      rgb(245 242 236 / 0) 75%
     ),
     linear-gradient(
       to top,
       var(--color-surface) 8%,
-      rgb(250 250 250 / 0.9) 42%,
-      rgb(250 250 250 / 0.72) 78%,
-      rgb(250 250 250 / 0.6) 100%
+      rgb(245 242 236 / 0.9) 42%,
+      rgb(245 242 236 / 0.72) 78%,
+      rgb(245 242 236 / 0.6) 100%
     );
 }
 @media (prefers-color-scheme: light) {
@@ -6787,32 +6791,32 @@ html {
     background:
       linear-gradient(
         to right,
-        rgb(250 250 250 / 0.75) 0%,
-        rgb(250 250 250 / 0.35) 45%,
-        rgb(250 250 250 / 0) 75%
+        rgb(245 242 236 / 0.75) 0%,
+        rgb(245 242 236 / 0.35) 45%,
+        rgb(245 242 236 / 0) 75%
       ),
       linear-gradient(
         to top,
         var(--color-surface) 8%,
-        rgb(250 250 250 / 0.9) 42%,
-        rgb(250 250 250 / 0.72) 78%,
-        rgb(250 250 250 / 0.6) 100%
+        rgb(245 242 236 / 0.9) 42%,
+        rgb(245 242 236 / 0.72) 78%,
+        rgb(245 242 236 / 0.6) 100%
       );
   }
   :root:not([data-theme="dark"])[dir="rtl"] .mosaic-scrim {
     background:
       linear-gradient(
         to left,
-        rgb(250 250 250 / 0.75) 0%,
-        rgb(250 250 250 / 0.35) 45%,
-        rgb(250 250 250 / 0) 75%
+        rgb(245 242 236 / 0.75) 0%,
+        rgb(245 242 236 / 0.35) 45%,
+        rgb(245 242 236 / 0) 75%
       ),
       linear-gradient(
         to top,
         var(--color-surface) 8%,
-        rgb(250 250 250 / 0.9) 42%,
-        rgb(250 250 250 / 0.72) 78%,
-        rgb(250 250 250 / 0.6) 100%
+        rgb(245 242 236 / 0.9) 42%,
+        rgb(245 242 236 / 0.72) 78%,
+        rgb(245 242 236 / 0.6) 100%
       );
   }
 }
@@ -6964,6 +6968,8 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--space-2);
+  /* On a desktop four equal columns stretched into slabs a page wide. */
+  max-inline-size: 32rem;
 }
 .budget-chips > * {
   white-space: nowrap;
