@@ -21,6 +21,7 @@ import { ProgressLink } from "@/app/components/progress-link";
 import { Countdown } from "@/app/components/countdown";
 import { Pace } from "@/app/components/pace";
 import { CalendarPlan } from "@/app/components/calendar-plan";
+import { HideWatched } from "@/app/components/hide-watched";
 import { WhereToWatch } from "@/app/components/where-to-watch";
 import { ArrowIcon } from "@/app/components/icons";
 import {
@@ -465,6 +466,7 @@ export default async function PathPage({ params }: Params) {
                   releaseDate={target.releaseDate}
                 />
                 {calendar(essentials)}
+                <HideWatched ids={essentials.map((x) => x.id)} />
               </>
             }
           >
@@ -536,6 +538,7 @@ export default async function PathPage({ params }: Params) {
                     path={minimum.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))}
                     releaseDate={target.releaseDate}
                   />
+                  <HideWatched ids={before.map((x) => x.id)} />
                 </>
               }
             >
@@ -565,6 +568,7 @@ export default async function PathPage({ params }: Params) {
                     releaseDate={target.releaseDate}
                   />
                   {calendar(before)}
+                  <HideWatched ids={before.map((x) => x.id)} />
                 </>
               }
             >

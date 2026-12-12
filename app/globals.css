@@ -6827,3 +6827,82 @@ html {
 .countdown[data-today="true"] {
   color: var(--color-red-ink);
 }
+
+/* ===========================================================================
+   HIDE WATCHED. The switch sets data-hide-watched on <html>; a row whose own
+   tick is checked folds away. The destination row always stays: it is what
+   the list is for. :has() keeps this in CSS, so no row re-renders.
+   =========================================================================== */
+html[data-hide-watched] .thread-panel:not([data-target]):has(.watched input:checked),
+html[data-hide-watched] .saga-row:has(.watched input:checked) {
+  display: none;
+}
+.hide-watched {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin-block: var(--space-3);
+}
+.hide-watched-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.hide-watched-track {
+  position: relative;
+  flex: none;
+  inline-size: 2.25rem;
+  block-size: 1.25rem;
+  border: 1px solid var(--color-hairline);
+  border-radius: 999px;
+  background: var(--color-surface-2);
+  transition: background-color 160ms ease-out, border-color 160ms ease-out;
+}
+.hide-watched-track::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 2px;
+  inline-size: 0.9rem;
+  block-size: 0.9rem;
+  border-radius: 50%;
+  background: var(--color-ink-soft);
+  translate: 0 -50%;
+  transition: translate 160ms ease-out, background-color 160ms ease-out;
+}
+.hide-watched-switch[aria-checked="true"] .hide-watched-track {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+.hide-watched-switch[aria-checked="true"] .hide-watched-track::after {
+  background: var(--color-surface);
+  translate: 1rem -50%;
+}
+[dir="rtl"] .hide-watched-switch[aria-checked="true"] .hide-watched-track::after {
+  translate: -1rem -50%;
+}
+.hide-watched-switch:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: var(--radius-control);
+}
+.hide-watched-note {
+  font-size: var(--step--1);
+  color: var(--color-ink-soft);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hide-watched-track,
+  .hide-watched-track::after {
+    transition: none;
+  }
+}

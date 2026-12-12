@@ -154,7 +154,9 @@
     "countWatched": "شاهدتَ {done} من {total}",
     "countDone": "شاهدتَ نحو {watchedHours} ساعة",
     "countLeft": "تبقّى نحو {leftHours} ساعة",
-    "watchedShort": "مُشاهَد"
+    "watchedShort": "مُشاهَد",
+    "hideWatched": "إخفاء ما شاهدته",
+    "hiddenCount": "{n, plural, one {عمل واحد مخفي} two {عملان مخفيان} few {# أعمال مخفية} many {# عملًا مخفيًا} other {# عمل مخفي}}"
   },
   "home": {
     "newTitle": "لم أشاهد أيًّا منها",

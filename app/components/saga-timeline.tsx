@@ -11,6 +11,7 @@ import { mentionsOf } from "@/lib/mentions";
 import type { TitleSource } from "@/content/schema";
 import { ThreadProgress, WatchedCheck } from "@/app/components/watched";
 import { ProgressLink } from "@/app/components/progress-link";
+import { HideWatched } from "@/app/components/hide-watched";
 
 /**
  * EIGHTEEN YEARS ON ONE LINE.
@@ -66,6 +67,7 @@ export async function SagaTimeline({
           you've ticked. It is the reader's progress, not their scroll. */}
       <ThreadProgress ids={mcu.map((x) => x.id)} />
       <ProgressLink />
+      <HideWatched ids={mcu.map((x) => x.id)} />
 
       <ol className="saga-list" role="list">
         {sagas.map((saga) => (

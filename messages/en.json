@@ -154,7 +154,9 @@
     "countWatched": "{done} of {total} watched",
     "countDone": "~{watchedHours}h done",
     "countLeft": "~{leftHours}h left",
-    "watchedShort": "Watched"
+    "watchedShort": "Watched",
+    "hideWatched": "Hide what I’ve watched",
+    "hiddenCount": "{n, plural, one {# title hidden} other {# titles hidden}}"
   },
   "home": {
     "newTitle": "I’ve never watched any of it",
