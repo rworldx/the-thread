@@ -27,6 +27,16 @@ export function social<P extends { locale: string }>(
     const description = m.description ?? t("tagline");
     const rest = path(p);
     const url = `/${p.locale}${rest}`;
+    /* THE PICTURE, NAMED. Setting `openGraph` here replaced the layout's
+       whole object, and the locale card from opengraph-image.tsx went with
+       it: every page but the home page shared as text only. */
+    const card = {
+      url: `/${p.locale}/opengraph-image`,
+      width: 1200,
+      height: 630,
+      type: "image/png",
+      alt: name,
+    };
     return {
       ...m,
       openGraph: {
@@ -36,8 +46,9 @@ export function social<P extends { locale: string }>(
         description,
         url,
         locale: p.locale === "ar" ? "ar_SA" : "en_US",
+        images: [card],
       },
-      twitter: { card: "summary_large_image", title, description },
+      twitter: { card: "summary_large_image", title, description, images: [card] },
       alternates: {
         canonical: url,
         languages: { en: `/en${rest}`, ar: `/ar${rest}`, "x-default": `/en${rest}` },
