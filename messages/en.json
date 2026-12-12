@@ -26,6 +26,8 @@
     "metaDescription": "The shortest honest path to {title}.",
     "orderHeading": "In this order",
     "titleCount": "{n, plural, one {# title} other {# titles}}",
+    "keyMcu": "Marvel Studios",
+    "keyOther": "Outside the MCU",
     "nothingFirst": "Nothing to watch first. This is a starting point, so you can watch it tonight.",
     "recommendedHeading": "Also recommended",
     "moreCount": "{n, plural, one {# more} other {# more}}",

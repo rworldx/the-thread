@@ -26,6 +26,8 @@
     "metaDescription": "أقصر مسار صادق إلى {title}.",
     "orderHeading": "ترتيب المشاهدة",
     "titleCount": "{n, plural, zero {لا عناوين} one {عنوان واحد} two {عنوانان} few {# عناوين} many {# عنوانًا} other {# عنوان}}",
+    "keyMcu": "مارفل ستوديوز",
+    "keyOther": "خارج الكون السينمائي",
     "nothingFirst": "لا حاجة لمشاهدة أي شيء قبله. يمكنك البدء به مباشرة.",
     "recommendedHeading": "مقترحات إضافية",
     "moreCount": "{n, plural, zero {لا مزيد} one {واحد إضافي} two {اثنان إضافيان} few {# إضافية} many {# إضافيًا} other {# إضافي}}",

@@ -7075,3 +7075,56 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   ) {
   border-radius: var(--radius-badge);
 }
+
+/* ===========================================================================
+   ONE SECONDARY BUTTON — from the design audit
+   Outlined buttons came in four looks: dashed ("Show context"), filled grey
+   (calendar), soft ink (show more), full ink (complete path). One now:
+   no fill, hairline border, ink text, the border darkens on hover.
+   =========================================================================== */
+:is(
+    .spoiler-reveal,
+    .progress-link-button,
+    .collapsible-more > summary,
+    .complete-fold > summary
+  ) {
+  background: transparent;
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-control);
+  color: var(--color-ink);
+  font-weight: 500;
+  transition: border-color var(--dur-hover) var(--ease-out);
+}
+:is(
+    .spoiler-reveal,
+    .progress-link-button,
+    .collapsible-more > summary,
+    .complete-fold > summary
+  ):is(:hover, :focus-visible) {
+  border-color: var(--color-ink-soft);
+  color: var(--color-ink);
+}
+
+/* The thread key: what a red and a blue node mean. */
+.thread-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin-block: var(--space-2) var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--color-ink-soft);
+}
+.thread-key-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.thread-key-dot {
+  inline-size: var(--node-size);
+  block-size: var(--node-size);
+  border-radius: 50%;
+  background: var(--color-red);
+}
+.thread-key-dot-branch {
+  background: var(--color-branch);
+}

@@ -252,6 +252,9 @@ export default async function PathPage({ params }: Params) {
   const picked = new Set(target.essentials);
   const essentials = full.filter((x) => picked.has(x.id) && x.id !== target.id);
   const hasEssentials = essentials.length > 0 && essentials.length < before.length;
+  // Blue nodes mean "outside the MCU". Nothing said so; the key only shows
+  // when the path actually has one.
+  const hasBranch = before.some((x) => x.universe !== "mcu");
 
   /* WHAT GOOGLE READS: the title itself, and the answer as an ordered list.
      The list is the short path where there is one, since that is the answer
@@ -461,6 +464,9 @@ export default async function PathPage({ params }: Params) {
               {t("path.titleCount", { n: essentials.length })} · {totalRuntime(essentials, msg)}
             </bdi>
           </p>
+          {essentials.some((x) => x.universe !== "mcu") && (
+            <ThreadKey mcu={t("path.keyMcu")} other={t("path.keyOther")} />
+          )}
           <BudgetPlanner
             items={planOf(essentials)}
             ranked={rankForBudget(target, essentials, byId)}
@@ -521,6 +527,9 @@ export default async function PathPage({ params }: Params) {
               {t("path.titleCount", { n: before.length })} · {totalRuntime(before, msg)}
             </bdi>
           </p>
+        )}
+        {!hasEssentials && hasBranch && (
+          <ThreadKey mcu={t("path.keyMcu")} other={t("path.keyOther")} />
         )}
 
         {minimum.length === 1 && (
@@ -929,3 +938,20 @@ export default async function PathPage({ params }: Params) {
 }
 
 export const generateMetadata = social(baseMetadata, (p) => `/path/${p.slug}`);
+
+/** What the two node colours on the thread mean. Decorative dots; the words
+ *  carry it. */
+function ThreadKey({ mcu, other }: { mcu: string; other: string }) {
+  return (
+    <p className="thread-key">
+      <span className="thread-key-item">
+        <span className="thread-key-dot" aria-hidden="true" />
+        {mcu}
+      </span>
+      <span className="thread-key-item">
+        <span className="thread-key-dot thread-key-dot-branch" aria-hidden="true" />
+        {other}
+      </span>
+    </p>
+  );
+}
