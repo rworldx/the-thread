@@ -1,0 +1,108 @@
+name: Sync
+
+# THE DATA REFRESHES ITSELF.
+#
+# Trailers, cast, episodes, posters, runtimes, character art and ratings all
+# come from scripts that write committed JSON. The site never calls TMDB at
+# request time, so nothing changed on the page until someone remembered to run
+# the scripts by hand. A title that is airing, or one that just opened, goes
+# stale within days that way.
+#
+# This runs the same scripts once a day, puts the result through the same gates
+# as CI, and pushes to main only if something changed AND everything passed.
+# The push is what redeploys the site. A failed run pushes nothing and the
+# workflow failure is the alert.
+#
+# Needs two repository secrets (Settings > Secrets and variables > Actions):
+#   TMDB_READ_TOKEN  the v4 bearer token, same as in .env.local
+#   OMDB_API_KEY     optional; without it the Tomatometer is simply not synced
+
+on:
+  schedule:
+    # 06:00 UTC daily.
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Sync TMDB (trailers, cast, episodes, posters, runtimes)
+        run: npm run sync:tmdb
+        env:
+          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
+
+      - name: Sync character artwork
+        run: npm run sync:characters
+
+      - name: Sync IMDb ratings
+        run: npm run sync:ratings
+
+      # Derived from the synced data, so they must follow it. sync:tmdb already
+      # regenerates the tints; the other two read content/build.
+      - name: Regenerate derived files
+        run: |
+          npm run gen:tints
+          npm run gen:search
+          npm run gen:context
+
+      - name: Anything changed?
+        id: diff
+        run: |
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Nothing new upstream."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git diff --stat
+          fi
+
+      # The same gates CI applies before a deploy. Synced data is still data
+      # this site did not write, and a bad record must fail here, not on a page.
+      - name: Typecheck
+        if: steps.diff.outputs.changed == 'true'
+        run: npm run typecheck
+
+      - name: Validate content graph
+        if: steps.diff.outputs.changed == 'true'
+        run: npm run validate
+
+      - name: Verify every external URL resolves
+        if: steps.diff.outputs.changed == 'true'
+        run: npm run verify:assets
+
+      - name: Build
+        if: steps.diff.outputs.changed == 'true'
+        run: npm run build
+
+      - name: Test
+        if: steps.diff.outputs.changed == 'true'
+        run: npm test
+
+      - name: Commit and push
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A content public app/poster-tints.css
+          git commit -m "Daily sync: what TMDB, the wikis and IMDb changed overnight"
+          git push origin HEAD:main

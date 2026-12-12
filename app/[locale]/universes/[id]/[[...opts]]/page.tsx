@@ -59,6 +59,17 @@ const SPAN_YEARS = (() => {
 
 export const dynamicParams = false;
 
+/**
+ * RE-RENDERED HOURLY, because what this page says depends on today's date.
+ *
+ * `isReleased` and `totalRuntime` compare release dates against "now", but a
+ * statically generated page computes "now" once, at build time. So Avengers:
+ * Doomsday would have kept its "upcoming" tag, and the runtime line kept
+ * counting it as not out yet, until someone happened to redeploy. An hour of
+ * staleness on release day is fine; a frozen timeline is not.
+ */
+export const revalidate = 3600;
+
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) =>
     collectionRoutes().flatMap(({ id, order, view }) => {

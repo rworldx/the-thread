@@ -15,8 +15,11 @@ test.describe("pace", () => {
   });
 
   test("counts what is left, and the pace that clears it in time", async ({ page }) => {
-    await page.goto("/en/path/avengers-doomsday");
-    /* Two titles from the front of the Doomsday spine. Written straight to the
+    /* Secret Wars, not Doomsday: the deadline clause only exists for a target
+       that is still ahead, and Doomsday opened on 2026-12-18. When Secret Wars
+       opens too, point this at whatever is next. */
+    await page.goto("/en/path/avengers-secret-wars");
+    /* Two titles from the front of the Secret Wars spine. Written straight to the
        store the app reads, then reloaded, which is the same path a returning
        viewer takes. */
     await page.evaluate(() => {
@@ -30,7 +33,7 @@ test.describe("pace", () => {
     expect(text).toMatch(/\d+% done/);
     expect(text).toMatch(/\d+ titles left/);
     expect(text).toMatch(/\d+ hours left/);
-    /* Doomsday is still ahead, so the deadline clause must be there. */
+    /* Secret Wars is still ahead, so the deadline clause must be there. */
     expect(text).toMatch(/hrs\/week to finish in \d+/);
 
     /* The fill is a real width, not a placeholder. */
