@@ -132,7 +132,6 @@ function Row({
       optional={t.optional}
       offUniverse={t.universe !== "mcu"}
     >
-      <WatchedCheck id={t.id} title={locale === "ar" ? t.titleAr : t.titleEn} />
       <div className="panel-card">
         <Poster title={t} posterPath={posterOf(t.id)} size="panel" locale={locale} />
         <div className="panel-card-body">
@@ -158,6 +157,14 @@ function Row({
         )}
         {t.optional && <span>{m.optional}</span>}
           </span>
+          {/* The tick lives in the card, under the line it describes. It used
+              to float beside the rail node, across the line from its own
+              title on desktop and above the poster on a phone. */}
+          <WatchedCheck
+            id={t.id}
+            title={locale === "ar" ? t.titleAr : t.titleEn}
+            showLabel
+          />
         </div>
       </div>
       {note && t.editorNote && (

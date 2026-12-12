@@ -863,28 +863,6 @@ img {
     padding-inline-start: 0;
   }
 
-  /* THE CHECKBOX BELONGS TO ITS NODE.
-     It lives INSIDE `.panel-body` (ThreadPanel wraps all its children), so it
-     could not be grid-placed as a sibling: it stacked above the title, aligned
-     to whichever text edge the panel used, a hundred pixels up and across from
-     the row it marks. Taking it out of flow and pinning it to `--node-y` puts
-     the tick level with the node, on the far side of the rail from its own
-     panel. Logical offsets, so it mirrors in RTL with everything else.
-
-     `--node-y` is the same variable the node itself centres on, so the two
-     cannot drift apart when the node size changes. */
-  .thread-panel .watched {
-    position: absolute;
-    inset-block-start: var(--node-y);
-    /* Half of the 44px target, so the box centres on the node rather than
-       hanging from it. */
-    margin-block-start: -22px;
-    inset-inline-start: calc(50% + var(--space-4));
-  }
-  .thread-panel:nth-child(even) .watched {
-    inset-inline-start: auto;
-    inset-inline-end: calc(50% + var(--space-4));
-  }
 }
 
 /* --- panel contents ------------------------------------------------------ */
@@ -1594,6 +1572,17 @@ a:has(.poster):focus-visible {
 .watched-labelled .watched-label {
   display: inline;
   font-size: var(--text-sm);
+}
+/* In a thread card: under the meta line, quiet until ticked. The 44px row
+   keeps the tap target; the box sits flush with the text edge. */
+.panel-card-body .watched {
+  justify-content: flex-start;
+  margin-block-start: var(--space-1);
+  padding-inline-end: var(--space-2);
+  color: var(--color-ink-soft);
+}
+.panel-card-body .watched:has(input:checked) {
+  color: var(--color-ink);
 }
 /* Columns with a hairline between them, matching .panel-meta. Not `.tabular`:
    these fields hold Arabic words, and the mono has no Arabic coverage. */
@@ -4862,13 +4851,11 @@ body > footer {
     padding-inline: 0;
   }
   .saga-row > .panel-card,
-  .saga-row > .watched,
   .saga-row > .saga-year,
   .saga-row > .editor-note {
     grid-column: 1;
   }
   .saga-row:nth-child(even) > .panel-card,
-  .saga-row:nth-child(even) > .watched,
   .saga-row:nth-child(even) > .saga-year,
   .saga-row:nth-child(even) > .editor-note {
     grid-column: 2;
@@ -4899,19 +4886,11 @@ body > footer {
   .saga-row:nth-child(even) .panel-meta {
     justify-content: flex-start;
   }
-  /* The tick sits level with its row's meta line rather than floating above
-     the poster, so the row reads as one object. */
-  .saga-row > .saga-year,
-  .saga-row > .watched {
+  .saga-row > .saga-year {
     justify-self: end;
     padding-inline-end: var(--space-5);
   }
-  .saga-row > .watched {
-    align-self: center;
-    grid-row: 2;
-  }
-  .saga-row:nth-child(even) > .saga-year,
-  .saga-row:nth-child(even) > .watched {
+  .saga-row:nth-child(even) > .saga-year {
     justify-self: start;
     padding-inline: var(--space-5) 0;
   }

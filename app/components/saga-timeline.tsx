@@ -159,8 +159,6 @@ function TimelineRow({
         </span>
       )}
 
-      <WatchedCheck id={t.id} title={t.titleEn} />
-
       <div className="panel-card">
         <Poster title={t} posterPath={posterOf(t.id)} size="panel" locale={locale} />
         <div className="panel-card-body">
@@ -191,6 +189,8 @@ function TimelineRow({
             )}
             {!released && <span className="saga-soon">{m.upcoming}</span>}
           </p>
+          {/* In the card, under its own meta line, as on the path pages. */}
+          <WatchedCheck id={t.id} title={t.titleEn} showLabel />
         </div>
       </div>
 
