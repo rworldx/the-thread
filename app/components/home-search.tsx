@@ -36,6 +36,7 @@ export function HomeSearch({ locale }: { locale: string }) {
   const t = useTranslations("search");
   const [query, setQuery] = useState("");
   const results = useMemo(() => search(query, TITLE_ITEMS, 5), [query]);
+  const top = results[0]?.item;
   const didYouMean = useMemo(
     () => (query.trim() && results.length === 0 ? suggestion(query, TITLE_ITEMS) : null),
     [query, results.length],
@@ -61,7 +62,24 @@ export function HomeSearch({ locale }: { locale: string }) {
         autoComplete="off"
       />
 
-      {results.length > 0 && (
+      {top && (
+        <div className="search-results-panel">
+        {/* THE RED LINE, drawn to the top match: one station for every title
+            that comes first, ending on its poster. Keyed on the id so it
+            redraws when the best match changes. Decorative; the cost line in
+            the row below says the same thing in words. */}
+        <RoutePreview
+          key={top.id}
+          item={top}
+          label={
+            stopsOf(top) === 0
+              ? t("routeStart", { title: top.titleEn })
+              : t("routeStops", {
+                  n: stopsOf(top),
+                  title: top.titleEn,
+                })
+          }
+        />
         <ul className="search-results" role="list">
           {results.map(({ item }) => (
             <li key={item.id} className="search-result">
@@ -95,6 +113,7 @@ export function HomeSearch({ locale }: { locale: string }) {
             </li>
           ))}
         </ul>
+        </div>
       )}
 
       {query.trim() && results.length === 0 && (
@@ -107,6 +126,50 @@ export function HomeSearch({ locale }: { locale: string }) {
           )}
         </p>
       )}
+    </div>
+  );
+}
+
+/** The stops a reader is asked to watch first: the essentials when the path
+ *  has a short version, otherwise the whole path. */
+function stopsOf(item: SearchItem): number {
+  return item.essentials || item.pathLength || 0;
+}
+
+/** Past this many the dots would shrink to dust; the label carries the number. */
+const MAX_DOTS = 8;
+
+function RoutePreview({ item, label }: { item: SearchItem; label: string }) {
+  const stops = stopsOf(item);
+  const dots = Math.min(stops, MAX_DOTS);
+  return (
+    <div className="route-preview">
+      <div className="route-line" aria-hidden="true">
+        <span className="route-track" />
+        <span className="route-stops">
+          {Array.from({ length: dots }, (_, i) => (
+            <span key={i} className="route-stop" />
+          ))}
+          {stops > MAX_DOTS && <bdi className="route-more" dir="ltr">+{stops - MAX_DOTS}</bdi>}
+        </span>
+        <span className="route-end">
+          {item.image ? (
+            <SafeImage
+              className="route-poster"
+              sources={imageSources(item.image, 92)}
+              alt=""
+              width={36}
+              height={54}
+              sizes="36px"
+            />
+          ) : (
+            <span className="route-interchange" />
+          )}
+        </span>
+      </div>
+      <p className="route-label">
+        <bdi>{label}</bdi>
+      </p>
     </div>
   );
 }

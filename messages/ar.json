@@ -135,6 +135,8 @@
     "costEssentials": "{n, plural, one {عمل أساسي واحد قبله} two {عملان أساسيان قبله} few {# أعمال أساسية قبله} many {# عملًا أساسيًا قبله} other {# عمل أساسي قبله}}",
     "cost": "{n, plural, zero {لا عناوين قبله} one {عنوان واحد قبله} two {عنوانان قبله} few {# عناوين قبله} many {# عنوانًا قبله} other {# عنوان قبله}}",
     "startHere": "ابدأ من هنا",
+    "routeStops": "{n, plural, one {محطة واحدة قبل {title}} two {محطتان قبل {title}} few {# محطات قبل {title}} many {# محطة قبل {title}} other {# محطة قبل {title}}}",
+    "routeStart": "{title} نقطة بداية",
     "empty": "لا شيء يطابق «{query}».",
     "didYouMean": "هل تقصد {title}؟",
     "kindCharacter": "شخصية",
