@@ -1,5 +1,6 @@
 "use client";
 
+import { storageGet, storageSet } from "@/lib/storage";
 import { useState, useSyncExternalStore } from "react";
 import { useTranslations } from "next-intl";
 
@@ -27,7 +28,7 @@ const EVENT = "the-thread:shield-changed";
 function readShield(): boolean {
   if (typeof window === "undefined") return true;
   // Default ON. Only an explicit "off" turns it off.
-  return window.localStorage.getItem(KEY) !== "off";
+  return storageGet(KEY) !== "off";
 }
 
 function subscribe(onChange: () => void) {
@@ -47,7 +48,7 @@ export function useShield(): boolean {
 }
 
 export function toggleShield() {
-  window.localStorage.setItem(KEY, readShield() ? "off" : "on");
+  storageSet(KEY, readShield() ? "off" : "on");
   window.dispatchEvent(new Event(EVENT));
 }
 

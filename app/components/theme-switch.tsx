@@ -1,5 +1,6 @@
 "use client";
 
+import { storageGet, storageSet } from "@/lib/storage";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { flushSync } from "react-dom";
 import { useTranslations } from "next-intl";
@@ -97,7 +98,7 @@ export function ThemeSwitch() {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    const stored = localStorage.getItem(KEY) as Theme | null;
+    const stored = storageGet(KEY) as Theme | null;
     if (stored && THEMES.includes(stored)) {
       setTheme(stored);
       apply(stored);
@@ -118,7 +119,7 @@ export function ThemeSwitch() {
       changes,
     );
     try {
-      localStorage.setItem(KEY, next);
+      storageSet(KEY, next);
     } catch {
       // Private mode, or storage disabled. The choice still applies for this
       // page; it simply will not survive a reload. Nothing to report.

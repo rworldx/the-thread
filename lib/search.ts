@@ -55,6 +55,8 @@ export interface SearchItem {
   image?: string | null;
   /** How many titles come before this one — the cost, which the row shows. */
   pathLength: number;
+  /** Full release date, where a client-side check needs it ("is it out?"). */
+  releaseDate?: string;
   /** Size of the hand-picked short path, when the title has one. */
   essentials?: number;
   /** Total minutes of that path, or null where a runtime is unknown. */

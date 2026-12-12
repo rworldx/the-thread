@@ -55,7 +55,20 @@ export function Previously({
   if (lastIndex < 0) return null;
 
   const last = index[lastIndex]!;
-  const next = index.slice(lastIndex + 1).find((item) => !watched.has(item.id)) ?? null;
+  /* "Next up" must be something you can watch tonight: a film still to come
+     (Secret Wars while Doomsday is unwatched) is skipped. The date is the
+     reader's own, checked here rather than baked in at build time. */
+  const today = new Date();
+  const local = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+  const out = (item: SearchItem) => !item.releaseDate || item.releaseDate <= local;
+  const next =
+    index.slice(lastIndex + 1).find((item) => !watched.has(item.id) && out(item)) ?? null;
+  const name = (item: SearchItem) =>
+    locale === "ar" ? (
+      <bdi lang="ar">{item.titleAr}</bdi>
+    ) : (
+      <bdi lang="en">{item.titleEn}</bdi>
+    );
 
   return (
     <aside className="previously" aria-labelledby="previously-heading">
@@ -66,9 +79,7 @@ export function Previously({
 
       <p className="previously-last">
         {t("youStopped")}{" "}
-        <a href={`/${locale}/path/${last.id}`}>
-          <bdi lang="en">{last.titleEn}</bdi>
-        </a>
+        <a href={`/${locale}/path/${last.id}`}>{name(last)}</a>
       </p>
       {lines[last.id] && <p className="previously-recap">{lines[last.id]}</p>}
 
@@ -76,7 +87,7 @@ export function Previously({
         <p className="previously-next">
           {t("nextUp")}{" "}
           <a href={`/${locale}/path/${next.id}`} className="previously-next-link">
-            <bdi lang="en">{next.titleEn}</bdi>
+            {name(next)}
           </a>
         </p>
       )}

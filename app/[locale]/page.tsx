@@ -213,6 +213,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     titleEn: x.titleEn,
     titleAr: x.titleAr,
     year: x.releaseDate.slice(0, 4),
+    releaseDate: x.releaseDate,
     universe: x.universe,
     pathLength: 0,
     minutes: x.runtimeMin,

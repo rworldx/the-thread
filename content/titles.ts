@@ -1354,6 +1354,10 @@ const phase6: Draft[] = [
        multiverse; then everyone announced on the poster — Shang-Chi, Wakanda,
        Sam Wilson, the Thunderbolts, the Fantastic Four. */
     essentials: [
+      // Disney+'s "Countdown to Avengers: Doomsday" row on its Marvel page,
+      // as of 2026-12-13, minus its trailer and special look. "Loki" there
+      // is the whole series, so both seasons.
+      "captain-america-the-first-avenger",
       "the-avengers",
       "avengers-infinity-war",
       "avengers-endgame",
@@ -1369,6 +1373,7 @@ const phase6: Draft[] = [
       "captain-america-brave-new-world",
       "thunderbolts",
       "the-fantastic-four-first-steps",
+      "visionquest",
     ],
     context: {
       ar: "أبطال محبوبون من ثلاثة أكوان مختلفة يندفعون نحو صدام قاتل، ويواجهون خطرًا يهدد وجودهم لم يعرفوا له مثيلًا من قبل.",

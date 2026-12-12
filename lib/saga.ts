@@ -91,7 +91,10 @@ export function sagaGroups(all: readonly TitleSource[]): SagaGroup[] {
  * Phase 6 stops being "upcoming" on its own without anyone editing a constant.
  */
 export function isReleased(t: TitleSource, now = new Date()): boolean {
-  // `releaseDate` is ISO and may be year-only; "2026" < "2026-08-08" compares
-  // correctly as a prefix either way.
-  return t.releaseDate <= now.toISOString().slice(0, 10);
+  const today = now.toISOString().slice(0, 10);
+  /* A bare year ("2026") compared as a string is "before" every day of that
+     year, so a title known only by this year counted as out from 1 January.
+     A year-only date is out only once that whole year is in the past. */
+  if (/^\d{4}$/.test(t.releaseDate)) return t.releaseDate < today.slice(0, 4);
+  return t.releaseDate <= today;
 }

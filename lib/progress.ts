@@ -1,5 +1,6 @@
 "use client";
 
+import { storageGet, storageSet, storageRemove } from "@/lib/storage";
 import { useSyncExternalStore } from "react";
 
 /**
@@ -34,7 +35,7 @@ const EMPTY: ReadonlySet<string> = new Set();
 
 function read(): ReadonlySet<string> {
   if (typeof window === "undefined") return EMPTY;
-  const raw = window.localStorage.getItem(KEY);
+  const raw = storageGet(KEY);
   if (raw === cachedRaw && cache) return cache;
   cachedRaw = raw;
   try {
@@ -75,13 +76,13 @@ export function toggleWatched(id: string) {
   const next = new Set(read());
   if (next.has(id)) next.delete(id);
   else next.add(id);
-  window.localStorage.setItem(KEY, JSON.stringify([...next]));
+  storageSet(KEY, JSON.stringify([...next]));
   cachedRaw = null; // force a re-read on the next snapshot
   window.dispatchEvent(new Event(EVENT));
 }
 
 export function clearWatched() {
-  window.localStorage.removeItem(KEY);
+  storageRemove(KEY);
   cachedRaw = null;
   window.dispatchEvent(new Event(EVENT));
 }
@@ -105,7 +106,7 @@ export function importCode(code: string): string[] {
 }
 
 export function applyImport(ids: string[]) {
-  window.localStorage.setItem(KEY, JSON.stringify([...new Set(ids)]));
+  storageSet(KEY, JSON.stringify([...new Set(ids)]));
   cachedRaw = null;
   window.dispatchEvent(new Event(EVENT));
 }
@@ -119,7 +120,7 @@ export function mergeImport(ids: string[]): number {
   const now = new Set(read());
   const before = now.size;
   for (const id of ids) if (/^[a-z0-9-]{1,80}$/.test(id)) now.add(id);
-  window.localStorage.setItem(KEY, JSON.stringify([...now]));
+  storageSet(KEY, JSON.stringify([...now]));
   cachedRaw = null;
   window.dispatchEvent(new Event(EVENT));
   return now.size - before;
@@ -133,12 +134,12 @@ export const LINK_PARAM = "progress";
 const SEEN_KEY = "the-thread:last-seen";
 
 export function markSeen() {
-  window.localStorage.setItem(SEEN_KEY, String(Date.now()));
+  storageSet(SEEN_KEY, String(Date.now()));
 }
 
 export function daysSinceSeen(): number | null {
   if (typeof window === "undefined") return null;
-  const raw = window.localStorage.getItem(SEEN_KEY);
+  const raw = storageGet(SEEN_KEY);
   if (!raw) return null;
   const then = Number(raw);
   if (!Number.isFinite(then)) return null;
