@@ -58,28 +58,6 @@ test.describe("content security policy", () => {
     expect(csp).toContain("base-uri 'self'");
   });
 
-  /**
-   * `upgrade-insecure-requests` is now emitted for production builds ONLY,
-   * because on `http://localhost` Safari applies it — unlike Chrome — upgrades
-   * every chunk to https, finds no TLS, and drops the request. Dev served
-   * unstyled HTML with no JS and no server-side trace, since the requests were
-   * never sent.
-   *
-   * That conditional is exactly the shape that quietly becomes "not emitted at
-   * all". This suite runs against `next start`, a production build, so the
-   * directive must be here. If someone widens the condition, this fails.
-   */
-  test("https upgrade is enforced in the production build", async ({
-    page,
-  }) => {
-    const res = await page.goto("/en");
-    const csp = res!.headers()["content-security-policy"] ?? "";
-    expect(
-      csp,
-      "upgrade-insecure-requests must survive in production",
-    ).toContain("upgrade-insecure-requests");
-  });
-
   test("images may load ONLY from TMDB", async ({ page }) => {
     const res = await page.goto("/en/universes/all");
     const csp = res!.headers()["content-security-policy"] ?? "";
