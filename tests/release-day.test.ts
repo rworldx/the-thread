@@ -14,3 +14,18 @@ describe("daysUntil", () => {
     expect(daysUntil("2028-01-01")).toBeNull();
   });
 });
+
+import { search } from "@/lib/search";
+import index from "@/content/search-index.json";
+import type { SearchItem } from "@/lib/search";
+
+describe("Arabic search", () => {
+  const top = (q: string) => search(q, index as SearchItem[], 3).map((r) => r.item.titleEn);
+  it("reads Arabic-Indic digits", () => {
+    expect(top("سبايدر مان ٣")).toContain("Spider-Man 3");
+  });
+  it("knows the translated names", () => {
+    expect(top("الرجل العنكبوت").some((t) => t.includes("Spider-Man"))).toBe(true);
+    expect(top("آيرون مان")).toContain("Iron Man");
+  });
+});

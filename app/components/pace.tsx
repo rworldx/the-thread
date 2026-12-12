@@ -86,19 +86,19 @@ export function Pace({
           <b className="tabular">{pct}%</b> {t("done")}
         </span>
         <span>
-          <b className="tabular">{left.length}</b> {t("titlesLeft")}
+          <b className="tabular">{left.length}</b> {t("titlesLeft", { n: left.length })}
         </span>
         <span>
           <b className="tabular">
             {hoursLeft}
             {unknown ? "+" : ""}
           </b>{" "}
-          {t("hoursLeft")}
+          {t("hoursLeft", { n: hoursLeft })}
         </span>
         {hasDeadline && (
           <span className="pace-target">
             <b className="tabular">{rate}</b>{" "}
-            {daily ? t("perDay", { days }) : t("perWeek", { weeks })}
+            {daily ? t("perDay", { days, rate }) : t("perWeek", { weeks, rate })}
           </span>
         )}
       </span>

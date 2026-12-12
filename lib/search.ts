@@ -40,7 +40,8 @@ export interface SearchItem {
    * Absent means title, so every existing row keeps working unchanged.
    */
   kind?: "title" | "character";
-  /** Character rows only: aliases, so "Logan" finds Wolverine. */
+  /** Other names a row answers to: "Logan" finds Wolverine, and
+   *  "الرجل العنكبوت" finds every Spider-Man title. */
   aliases?: string[];
   /**
    * A THUMBNAIL, absolute and ready to render.
@@ -92,6 +93,11 @@ const FOLDS: [RegExp, string][] = [
  */
 export function normalise(input: string): string {
   let s = input.normalize("NFKD").toLowerCase();
+  /* Arabic keyboards type ٠-٩ (and Persian ones ۰-۹) by default, so
+     "سبايدر مان ٣" must find Spider-Man 3, which is stored with a 3. */
+  s = s
+    .replace(/[\u0660-\u0669]/gu, (c) => String(c.charCodeAt(0) - 0x660))
+    .replace(/[\u06f0-\u06f9]/gu, (c) => String(c.charCodeAt(0) - 0x6f0));
   s = s.replace(DIACRITICS, "").replace(TATWEEL, "");
   for (const [re, to] of FOLDS) s = s.replace(re, to);
   // Punctuation and separators become spaces; letters and numbers survive.
@@ -220,12 +226,15 @@ export function search(query: string, index: readonly SearchItem[], limit = 8): 
     results.push({ item, score: total + brevity + fame, fuzzy: !exactAll });
   }
 
+  /* A stable order: equal scores fall back to fame, then year, then id, so
+     the same query always lists the same results in the same order. */
   return results
     .sort(
       (a, b) =>
         b.score - a.score ||
         (b.item.fame ?? 0) - (a.item.fame ?? 0) ||
-        (a.item.year < b.item.year ? -1 : 1),
+        (a.item.year < b.item.year ? -1 : a.item.year > b.item.year ? 1 : 0) ||
+        (a.item.id < b.item.id ? -1 : a.item.id > b.item.id ? 1 : 0),
     )
     .slice(0, limit);
 }

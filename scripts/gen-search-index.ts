@@ -16,6 +16,40 @@ import { pathTo } from "../lib/graph";
 import { shownCharacters } from "../lib/characters";
 import type { SearchItem } from "../lib/search";
 
+/**
+ * THE ARABIC NAMES PEOPLE ACTUALLY TYPE.
+ *
+ * The corpus stores one Arabic title per row, usually the transliteration
+ * ("سبايدر مان"). Arabic readers also know these heroes by their translated
+ * names ("الرجل العنكبوت") or other spellings ("آيرون مان"), and search
+ * returned nothing for them. Matched against the id, so every film, season
+ * and character of that name gets them.
+ */
+const ARABIC_NAMES: [RegExp, string[]][] = [
+  [/spider-man|spider-verse/, ["الرجل العنكبوت", "سبايدر مان", "سبايدرمان"]],
+  [/iron-man/, ["آيرون مان", "ايرون مان", "الرجل الحديدي"]],
+  [/black-panther/, ["الفهد الأسود", "النمر الأسود", "بلاك بانثر"]],
+  [/captain-america/, ["كابتن أمريكا", "كابتن امريكا"]],
+  [/captain-marvel|the-marvels/, ["كابتن مارفل"]],
+  [/^thor/, ["ثور"]],
+  [/hulk/, ["هالك", "الرجل الأخضر"]],
+  [/avengers/, ["أفنجرز", "افنجرز", "المنتقمون"]],
+  [/x-men/, ["إكس مين", "اكس مين", "الرجال إكس"]],
+  [/fantastic-four/, ["الرباعي المذهل", "فنتاستك فور"]],
+  [/doctor-strange/, ["دكتور سترينج", "الدكتور سترينج"]],
+  [/guardians-of-the-galaxy/, ["حراس المجرة", "غارديانز"]],
+  [/ant-man/, ["الرجل النملة", "أنت مان", "انت مان"]],
+  [/deadpool/, ["ديدبول", "ديد بول"]],
+  [/venom/, ["فينوم"]],
+  [/daredevil/, ["ديرديفل", "دير ديفل"]],
+  [/wolverine|logan/, ["ولفرين", "وولفرين"]],
+  [/black-widow/, ["الأرملة السوداء", "بلاك ويدو"]],
+  [/punisher/, ["المعاقب", "بنيشر"]],
+  [/ghost-rider/, ["الراكب الشبح", "غوست رايدر"]],
+];
+const arabicNames = (id: string) =>
+  ARABIC_NAMES.flatMap(([re, names]) => (re.test(id) ? names : []));
+
 const titleRows: SearchItem[] = titles
   .map((t) => {
     const path = pathTo(titles, t.id, "minimum");
@@ -31,6 +65,7 @@ const titleRows: SearchItem[] = titles
       })(),
       titleEn: t.titleEn,
       titleAr: t.titleAr,
+      ...(arabicNames(t.id).length > 0 ? { aliases: arabicNames(t.id) } : {}),
       year: t.releaseDate.slice(0, 4),
       universe: t.universe,
       fame: ratingsOf(t.id)?.tmdb?.votes ?? 0,
@@ -62,7 +97,7 @@ const characterRows: SearchItem[] = shownCharacters.map((c) => ({
   universe: c.universe[0] ?? "mcu",
   kind: "character" as const,
   image: c.image,
-  aliases: c.aliases,
+  aliases: [...(c.aliases ?? []), ...arabicNames(c.id)],
   pathLength: c.appearances.length,
   minutes: null,
 }));
