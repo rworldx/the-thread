@@ -6980,3 +6980,7 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
 .saga-wrap > .hide-watched {
   padding-inline-start: calc(var(--thread-inset) + var(--space-5));
 }
+.budget-left {
+  font-size: var(--step--1);
+  color: var(--color-ink-soft);
+}

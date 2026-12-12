@@ -78,13 +78,12 @@ export function BudgetPlanner({
                     m: used % 60,
                   })}
                 </bdi>
-                {open.length > result.picked.length && (
-                  <>
-                    {" "}
-                    {t("leftOut", { n: open.length - result.picked.length })}
-                  </>
-                )}
               </p>
+              {open.length > result.picked.length && (
+                <p className="budget-left">
+                  {t("leftOut", { n: open.length - result.picked.length })}
+                </p>
+              )}
               <ol className="budget-list">
                 {result.picked.map((x) => (
                   <li key={x.id}>
