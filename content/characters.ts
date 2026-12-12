@@ -45,13 +45,13 @@ const avengers: CharacterDraft[] = [
          say so at that level or not claim it at all. */
       {
         en: "Powered armour, rebuilt constantly",
-        ar: "درع مزوّد، يعاد بناؤه دائمًا",
+        ar: "درع آلي يُعاد بناؤه باستمرار",
       },
-      { en: "Repulsors and the unibeam", ar: "الريبلسورز والشعاع الموحّد" },
-      { en: "Armour-borne strength and flight", ar: "قوة وطيران من الدرع" },
+      { en: "Repulsors and the unibeam", ar: "الدافعات والشعاع الموحّد" },
+      { en: "Armour-borne strength and flight", ar: "قوة وطيران بفضل الدرع" },
       {
         en: "Withstands bullets, blasts and vacuum",
-        ar: "يصمد للرصاص والانفجارات والفراغ",
+        ar: "يصمد أمام الرصاص والانفجارات والفراغ",
       },
       {
         en: "Nanotech that reshapes itself",
@@ -64,7 +64,7 @@ const avengers: CharacterDraft[] = [
     ],
     origin: {
       en: "A weapons manufacturer is taken hostage and builds a suit of armour to get out of the cave he is held in. He comes home, shuts the weapons division down, and keeps building.",
-      ar: "صانع أسلحة يقع أسيرًا فيبني بذلة مدرّعة يخرج بها من الكهف الذي احتُجز فيه. يعود إلى بلده فيوقف قسم الأسلحة، ويواصل البناء.",
+      ar: "صانع أسلحة يقع أسيرًا، فيبني بدلة مدرّعة ليخرج بها من الكهف الذي يُحتجز فيه. يعود إلى بلده فيغلق قسم الأسلحة… ويواصل البناء.",
     },
     related: [
       { id: "war-machine", kind: "ally" },
@@ -91,16 +91,16 @@ const avengers: CharacterDraft[] = [
       { en: "The super-soldier serum", ar: "مصل الجندي الخارق" },
       {
         en: "Peak strength, speed and reflexes",
-        ar: "ذروة القوة والسرعة ورد الفعل",
+        ar: "ذروة القوة والسرعة وردود الفعل",
       },
       { en: "Vibranium shield", ar: "درع من الفيبرانيوم" },
-      { en: "Master hand-to-hand combatant", ar: "سيد القتال المتلاحم" },
-      { en: "Heals fast and barely ages", ar: "يشفى سريعًا ولا يشيخ تقريبًا" },
+      { en: "Master hand-to-hand combatant", ar: "بارع في القتال الأعزل" },
+      { en: "Heals fast and barely ages", ar: "يشفى بسرعة ولا يكاد يشيخ" },
       { en: "Tactical command", ar: "قيادة تكتيكية" },
     ],
     origin: {
       en: "A man too small to enlist volunteers for an experimental programme in 1943 and comes out of it the only success it ever had. The war ends without him, and he wakes up a long way from it.",
-      ar: "رجل أصغر من أن يُقبل في الجيش يتطوّع لبرنامج تجريبي عام 1943، فيخرج منه نجاحه الوحيد. تنتهي الحرب من دونه، ثم يستيقظ بعيدًا عنها بزمن طويل.",
+      ar: "رجل أضعف بنيةً من أن يُقبل في الجيش، يتطوّع عام 1943 لبرنامج تجريبي فيكون نجاحه الوحيد. تنتهي الحرب من دونه، وحين يستيقظ يكون قد ابتعد عنها كثيرًا.",
     },
     related: [
       { id: "winter-soldier", kind: "family" },
@@ -129,11 +129,11 @@ const avengers: CharacterDraft[] = [
     powers: [
       {
         en: "Control of lightning and storms",
-        ar: "تحكّم بالبرق والعواصف",
+        ar: "يتحكم بالبرق والعواصف",
       },
       {
         en: "Strength to match anything below a god",
-        ar: "قوة توازي كل ما دون الإله",
+        ar: "قوة تضاهي كل ما دون الآلهة",
       },
       {
         en: "Mjolnir, and it always returns",
@@ -141,11 +141,11 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "The God Blast, all of his power at once",
-        ar: "صرخة الإله، كل قوته دفعة واحدة",
+        ar: "ضربة الإله: كل قوته دفعة واحدة",
       },
       {
         en: "Near-invulnerable, heals like a god",
-        ar: "شبه منيع، ويشفى كإله",
+        ar: "شبه منيع، ويشفى كما تشفى الآلهة",
       },
       {
         en: "Stormbreaker, and the Bifrost with it",
@@ -154,7 +154,7 @@ const avengers: CharacterDraft[] = [
     ],
     origin: {
       en: "An arrogant prince is stripped of his power and exiled to Earth by his father, to learn what the throne is actually for. He is the god of thunder, and for a while he is nobody in New Mexico.",
-      ar: "أمير متعجرف يُجرَّد من قوته وينفيه أبوه إلى الأرض ليتعلّم ما العرش حقًا. هو إله الرعد، ويظل حينًا لا أحد في نيومكسيكو.",
+      ar: "أمير مغرور يسلبه أبوه قوته وينفيه إلى الأرض ليتعلّم الغاية الحقيقية من العرش. إنه إله الرعد، لكنه يصبح لفترة مجرد نكرة في نيو مكسيكو.",
     },
     related: [
       { id: "loki", kind: "family" },
@@ -189,15 +189,15 @@ const avengers: CharacterDraft[] = [
         en: "A thunderclap that flattens a street",
         ar: "تصفيقة تسوّي شارعًا بالأرض",
       },
-      { en: "Leaps miles, and lands harder", ar: "يقفز أميالًا، ويهبط أشد" },
+      { en: "Leaps miles, and lands harder", ar: "يقفز أميالًا، ويهبط بقوة أكبر" },
       {
         en: "Banner's mind, when Banner is driving",
-        ar: "عقل بانر، حين يقود بانر",
+        ar: "عقل بانر، حين يمسك بانر الزمام",
       },
     ],
     origin: {
       en: "A physicist takes the full dose of his own gamma experiment and does not die. What he becomes when his pulse rises is stronger than anything on the field, and it does not take instructions.",
-      ar: "عالم فيزياء يتلقّى جرعة تجربته الغامّية كاملة ولا يموت. ما يتحوّل إليه حين يتسارع نبضه أقوى من أي شيء في الميدان، ولا يتلقّى الأوامر.",
+      ar: "عالِم فيزياء يتلقى الجرعة الكاملة من تجربة غاما التي أجراها، ولا يموت. وما يتحول إليه حين تتسارع نبضاته أقوى من أي شيء في ساحة القتال، ولا يقبل أوامر من أحد.",
     },
     related: [
       { id: "thor", kind: "ally" },
@@ -231,16 +231,16 @@ const avengers: CharacterDraft[] = [
       { en: "The Widow's Bite", ar: "لسعة الأرملة" },
       {
         en: "Peak human strength and agility",
-        ar: "ذروة القوة والرشاقة البشرية",
+        ar: "قوة ورشاقة في ذروة الحد البشري",
       },
-      { en: "Elite martial artist", ar: "مقاتلة من الطراز الأول" },
+      { en: "Elite martial artist", ar: "بارعة في فنون القتال" },
       { en: "Expert marksman", ar: "رامية بارعة" },
-      { en: "Master spy and interrogator", ar: "جاسوسة ومحققة بارعة" },
-      { en: "Reads a fight as it happens", ar: "تقرأ المعركة وهي تجري" },
+      { en: "Master spy and interrogator", ar: "جاسوسة ومستجوِبة بارعة" },
+      { en: "Reads a fight as it happens", ar: "تقرأ المعركة وهي تدور" },
     ],
     origin: {
       en: "Taken as a child and trained by a programme that turned girls into assets, she defects and spends the rest of her life working the debt off. She is the least powered person in most rooms she is in.",
-      ar: "أُخذت طفلة ودرّبها برنامج يحوّل الفتيات إلى أدوات، ثم انشقّت وأمضت بقية حياتها تسدّد الدين. هي الأقل قدرةً في معظم الغرف التي تدخلها.",
+      ar: "خُطفت طفلةً ودرّبها برنامج يحوّل الفتيات إلى أدوات، ثم انشقّت وكرّست بقية حياتها لسداد ذلك الدين. وهي في أغلب الغرف التي تدخلها الأقل حظًا من القوى الخارقة.",
     },
     related: [
       { id: "hawkeye", kind: "ally" },
@@ -271,16 +271,16 @@ const avengers: CharacterDraft[] = [
          which are the whole point: explosive, electric, sonic, grappling. A
          man with no powers who stands next to Thor is standing there on
          ordnance and reflexes, and the record should say which. */
-      { en: "Never misses", ar: "لا يخطئ الهدف" },
-      { en: "Explosive and electric arrows", ar: "سهام متفجرة وكهربائية" },
-      { en: "Peak human conditioning", ar: "ذروة اللياقة البشرية" },
+      { en: "Never misses", ar: "لا يخطئ هدفه" },
+      { en: "Explosive and electric arrows", ar: "سهام متفجرة وأخرى كهربائية" },
+      { en: "Peak human conditioning", ar: "لياقة في ذروة الحد البشري" },
       { en: "Exceptional reflexes", ar: "ردود فعل استثنائية" },
-      { en: "Close combat and acrobatics", ar: "قتال متلاحم وبهلوانية" },
-      { en: "Fights on through the injury", ar: "يواصل القتال رغم الإصابة" },
+      { en: "Close combat and acrobatics", ar: "قتال قريب وحركات بهلوانية" },
+      { en: "Fights on through the injury", ar: "يواصل القتال رغم إصابته" },
     ],
     origin: {
       en: "A S.H.I.E.L.D. marksman sent to kill an enemy agent, who files a different report instead. He has a family nobody at work knows about, and a bow against people who can level cities.",
-      ar: "قنّاص في شيلد يُرسَل لقتل عميلة معادية، فيكتب تقريرًا آخر. لديه عائلة لا يعرف بها أحد في العمل، ولديه قوس في وجه من يقدرون على تسوية المدن بالأرض.",
+      ar: "رامٍ ماهر في شيلد يُرسَل لقتل عميلة معادية، فيرفع تقريرًا مختلفًا. له عائلة لا يعرف بها أحد في العمل، وقوس يواجه به من يقدرون على تسوية المدن بالأرض.",
     },
     related: [
       { id: "black-widow", kind: "ally" },
@@ -305,11 +305,11 @@ const avengers: CharacterDraft[] = [
       { en: "Chaos magic", ar: "سحر الفوضى" },
       { en: "Telekinesis", ar: "تحريك الأشياء بالعقل" },
       { en: "Altering reality", ar: "تغيير الواقع" },
-      { en: "Mind manipulation", ar: "التأثير في العقول" },
+      { en: "Mind manipulation", ar: "التلاعب بالعقول" },
     ],
     origin: {
       en: "One of two twins from Sokovia who volunteer for experiments after a shell with a familiar name lands in their flat and does not go off. She comes out of it able to bend what other people believe is real.",
-      ar: "إحدى توأمين من سوكوفيا تطوّعا للتجارب بعد أن سقطت في شقتهما قذيفة تحمل اسمًا يعرفانه ولم تنفجر. تخرج منها قادرة على ثني ما يظنّه الآخرون حقيقة.",
+      ar: "واحدة من توأمين من سوكوفيا تطوّعا للتجارب بعد أن سقطت في شقتهما قذيفة تحمل اسمًا مألوفًا، ولم تنفجر. تخرج من التجربة قادرة على ليّ ما يعتقد الآخرون أنه حقيقي.",
     },
     related: [
       { id: "vision", kind: "family" },
@@ -331,29 +331,29 @@ const avengers: CharacterDraft[] = [
     powers: [
       {
         en: "Density from intangible to diamond-hard",
-        ar: "كثافة من اللاملموس إلى صلابة الماس",
+        ar: "كثافة تتراوح بين الأثير وصلابة الماس",
       },
       {
         en: "Reaches into a body and solidifies",
-        ar: "يمدّ يده في جسد ثم يتصلّب",
+        ar: "يمدّ يده داخل جسد ثم يجعلها صلبة",
       },
       {
         en: "Solar energy through the Mind Stone",
         ar: "طاقة شمسية عبر حجر العقل",
       },
-      { en: "Beams across the whole spectrum", ar: "أشعة عبر الطيف كله" },
+      { en: "Beams across the whole spectrum", ar: "أشعة تغطي الطيف كله" },
       {
         en: "Reformed after being reduced to dust",
         ar: "تشكّل من جديد بعد أن صار غبارًا",
       },
       {
         en: "Flight, and a mind that hacks anything",
-        ar: "طيران، وعقل يخترق أي شيء",
+        ar: "يطير، وعقله يخترق أي نظام",
       },
     ],
     origin: {
       en: "A body built to house an artificial intelligence, brought to life by something much older than either. He wakes up already able to lift a hammer that almost nobody else can.",
-      ar: "جسد بُني ليحتضن ذكاءً اصطناعيًا، ثم بُعثت فيه الحياة بشيء أقدم منهما بكثير. يستيقظ قادرًا من فوره على رفع مطرقة لا يكاد يرفعها أحد.",
+      ar: "جسد صُنع ليحتضن ذكاءً اصطناعيًا، ونفخ فيه الحياةَ شيءٌ أقدم منهما بكثير. يستيقظ وهو قادر منذ اللحظة الأولى على رفع مطرقة لا يكاد يرفعها أحد.",
     },
     related: [
       { id: "scarlet-witch", kind: "family" },
@@ -384,11 +384,11 @@ const avengers: CharacterDraft[] = [
     powers: [
       {
         en: "A winged flight rig, Wakandan-built",
-        ar: "جهاز طيران مجنّح، صنع واكاندي",
+        ar: "أجنحة طيران من صنع واكاندا",
       },
       {
         en: "Sees through a bird's eyes at a distance",
-        ar: "يرى بعيني طائر عن بُعد",
+        ar: "يرى بعيني طائر من بعيد",
       },
       { en: "Directs birds with his mind", ar: "يوجّه الطيور بعقله" },
       {
@@ -397,7 +397,7 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "Peak conditioning, and pararescue-trained",
-        ar: "لياقة قصوى، ومدرّب إنقاذ جوي",
+        ar: "لياقة عالية وتدريب على الإنقاذ الجوي",
       },
       {
         en: "The finest aerial fighter on the team",
@@ -406,7 +406,7 @@ const avengers: CharacterDraft[] = [
     ],
     origin: {
       en: "A pararescue veteran running a counselling group for returning soldiers, who is asked for a favour by a man out of time and never really stops being asked.",
-      ar: "جندي إنقاذ سابق يدير مجموعة دعم لعائدين من الحرب، يطلب منه رجل خارج زمنه خدمة، فلا يكاد يتوقف الطلب بعدها.",
+      ar: "جندي إنقاذ جوي سابق يدير مجموعة دعم للجنود العائدين، يطلب منه رجل قادم من زمن آخر خدمة، ومنذ ذلك الحين لا تتوقف الطلبات.",
     },
     related: [
       { id: "captain-america", kind: "ally" },
@@ -443,7 +443,7 @@ const avengers: CharacterDraft[] = [
     ],
     origin: {
       en: "A sergeant who fell from a train in 1945 and was not recovered by his own side. What was made of him afterwards spent seventy years being pointed at people.",
-      ar: "رقيب سقط من قطار عام 1945 ولم يجده جانبه. ما صُنع منه بعد ذلك أمضى سبعين عامًا يُوجَّه نحو الناس.",
+      ar: "رقيب سقط من قطار عام 1945 ولم يعثر عليه رفاقه. وما صُنع منه بعد ذلك ظلّ سبعين عامًا سلاحًا يُصوَّب نحو الناس.",
     },
     related: [
       { id: "captain-america", kind: "family" },
@@ -472,32 +472,32 @@ const avengers: CharacterDraft[] = [
     powers: [
       {
         en: "Powered armour, and armour-borne strength",
-        ar: "درع مزوّد، وقوة منه",
+        ar: "درع آلي يمنحه قوة خارقة",
       },
       {
         en: "A shoulder cannon, and missiles with it",
-        ar: "مدفع كتفي، وصواريخ معه",
+        ar: "مدفع على الكتف، ومعه صواريخ",
       },
       {
         en: "Repulsors and a unibeam, like the other",
-        ar: "ريبلسورز وشعاع موحّد، كالآخر",
+        ar: "دافعات وشعاع موحّد، كما لدى الآخر",
       },
       {
         en: "Withstands bullets, blasts and vacuum",
-        ar: "يصمد للرصاص والانفجارات والفراغ",
+        ar: "يصمد أمام الرصاص والانفجارات والفراغ",
       },
       {
         en: "An air force pilot before any of it",
-        ar: "طيار قوات جوية قبل ذلك كله",
+        ar: "طيار في سلاح الجو قبل ذلك كله",
       },
       {
         en: "Discipline the other suit never had",
-        ar: "انضباط لم تعرفه البدلة الأخرى",
+        ar: "انضباط لم تعرفه البدلة الأخرى قط",
       },
     ],
     origin: {
       en: "A serving Air Force officer and the best friend of a man who builds things he should not. He is the one the military trusts, which is a job with two employers in it.",
-      ar: "ضابط عامل في سلاح الجو وأقرب صديق لرجل يبني ما لا ينبغي أن يُبنى. هو من يثق به الجيش، وتلك وظيفة بربّي عمل لا واحد.",
+      ar: "ضابط في الخدمة بسلاح الجو، وأعز أصدقاء رجل يصنع ما لا ينبغي صنعه. الجيش يثق به، وتلك وظيفة تجعله يعمل لدى جهتين في آن واحد.",
     },
     related: [{ id: "iron-man", kind: "ally" }],
   },
@@ -526,19 +526,19 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "Keeps his full mass when he shrinks",
-        ar: "يحتفظ بكتلته كاملة حين يتقلص",
+        ar: "يحتفظ بكتلته كاملة حين يصغر",
       },
-      { en: "Grows to the size of a building", ar: "ينمو بحجم مبنى" },
+      { en: "Grows to the size of a building", ar: "يكبر حتى يبلغ حجم بناية" },
       {
         en: "Shrinks other things, and other people",
-        ar: "يقلّص أشياء أخرى، وأشخاصًا",
+        ar: "يصغّر الأشياء والناس أيضًا",
       },
       { en: "Commands every ant that hears him", ar: "يأمر كل نملة تسمعه" },
-      { en: "Went subatomic and came back", ar: "نزل دون الذري وعاد" },
+      { en: "Went subatomic and came back", ar: "نزل إلى ما دون الذرّة وعاد" },
     ],
     origin: {
       en: "A burglar out of prison and trying to see his daughter, who is handed a suit by the man who invented it because the alternative is worse.",
-      ar: "لصّ خرج من السجن ويحاول أن يرى ابنته، يسلّمه مخترع البذلة بذلته لأن البديل أسوأ.",
+      ar: "لص خرج للتو من السجن ويحاول أن يرى ابنته، فيسلّمه مخترع البدلة بدلته لأن البديل أسوأ.",
     },
     related: [
       { id: "wasp", kind: "ally" },
@@ -557,7 +557,7 @@ const avengers: CharacterDraft[] = [
     powers: [
       {
         en: "Changes size, down to a few centimetres",
-        ar: "تغيّر حجمها حتى بضعة سنتيمترات",
+        ar: "تصغر حتى بضعة سنتيمترات",
       },
       {
         en: "Bio-synthetic wings for flight",
@@ -565,11 +565,11 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "The Wasp's Sting, from both hands",
-        ar: "لسعة الزنبور، من كلتا يديها",
+        ar: "لسعة الزنبور من كلتا يديها",
       },
       {
         en: "Keeps her strength when she is tiny",
-        ar: "تحتفظ بقوتها وهي ضئيلة",
+        ar: "تحتفظ بقوتها مهما صغرت",
       },
       {
         en: "Grows to giant size as well",
@@ -577,12 +577,12 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "Avengers field commander",
-        ar: "قائدة ميدانية للأفنجرز",
+        ar: "قائدة ميدانية للمنتقمين",
       },
     ],
     origin: {
       en: "The daughter of the two people who built the technology, better trained than anyone who has used it, and made to wait her turn for years.",
-      ar: "ابنة الشخصين اللذين بنيا التقنية، أفضل تدريبًا من كل من استخدمها، وأُجبرت على انتظار دورها سنوات.",
+      ar: "ابنة الشخصين اللذين ابتكرا هذه التقنية، وأمهر من استخدمها تدريبًا، ومع ذلك أُجبرت على انتظار دورها سنوات.",
     },
     related: [{ id: "ant-man", kind: "ally" }],
   },
@@ -610,26 +610,26 @@ const avengers: CharacterDraft[] = [
          bearing for their rank — which is exactly why they went unnoticed. */
       {
         en: "Sorcery drawn from three separate wells",
-        ar: "سحر من ثلاثة منابع منفصلة",
+        ar: "سحر يستمده من ثلاثة منابع مختلفة",
       },
       {
         en: "Bolts, shields and the Crimson Bands",
-        ar: "صواعق ودروع وأشرطة سيتوراك",
+        ar: "صواعق ودروع وأغلال سيتوراك القرمزية",
       },
-      { en: "Manipulates time with the Eye", ar: "يتحكم بالزمن بالعين" },
+      { en: "Manipulates time with the Eye", ar: "يتحكم بالزمن بعين أجاموتو" },
       {
         en: "Astral projection, and travel between worlds",
-        ar: "إسقاط نجمي، وسفر بين العوالم",
+        ar: "الإسقاط النجمي، والسفر بين العوالم",
       },
       {
         en: "Nullifies another's power in his own domain",
-        ar: "يبطل قوة غيره في مملكته",
+        ar: "يُبطل قوة غيره داخل نطاقه",
       },
-      { en: "Cosmic awareness, at his peak", ar: "وعي كوني، في أوجه" },
+      { en: "Cosmic awareness, at his peak", ar: "وعي كوني في ذروة قوته" },
     ],
     origin: {
       en: "A brilliant and insufferable surgeon loses the use of his hands and spends everything he has looking for a cure. He finds a school instead.",
-      ar: "جرّاح لامع لا يُحتمَل يفقد القدرة على استخدام يديه، فينفق كل ما يملك بحثًا عن علاج. فيجد مدرسة بدلًا منه.",
+      ar: "جرّاح لامع لا يُطاق يفقد القدرة على استعمال يديه، فينفق كل ما يملك بحثًا عن علاج… فيجد مدرسة بدلًا منه.",
     },
     related: [
       { id: "wong", kind: "ally" },
@@ -660,7 +660,7 @@ const avengers: CharacterDraft[] = [
         en: "A suit that stores every blow it takes",
         ar: "بدلة تخزّن كل ضربة تتلقاها",
       },
-      { en: "And returns them all at once", ar: "وتردّها كلها دفعة واحدة" },
+      { en: "And returns them all at once", ar: "ثم تردّها كلها دفعة واحدة" },
       {
         en: "Vibranium claws that shred most things",
         ar: "مخالب فيبرانيوم تمزّق معظم الأشياء",
@@ -671,12 +671,12 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "The memory of every Panther before him",
-        ar: "ذاكرة كل بانثر سبقه",
+        ar: "يحمل ذاكرة كل بانثر سبقه",
       },
     ],
     origin: {
       en: "The heir to a country that has spent centuries pretending to be poor, who takes the throne earlier than anyone planned and has to decide what that country owes the world.",
-      ar: "وريث بلد أمضى قرونًا يتظاهر بالفقر، يتولّى العرش أبكر مما خطّط أحد، وعليه أن يقرّر ما يدين به هذا البلد للعالم.",
+      ar: "وريث بلد أمضى قرونًا يتظاهر بالفقر، يعتلي العرش أبكر مما خطط له أحد، وعليه أن يقرر ما يدين به هذا البلد للعالم.",
     },
     related: [
       { id: "shuri", kind: "family" },
@@ -704,26 +704,26 @@ const avengers: CharacterDraft[] = [
     powers: [
       {
         en: "Absorbs any energy and fires it back",
-        ar: "تمتص أي طاقة وتردّها",
+        ar: "تمتص أي طاقة وتعيد إطلاقها",
       },
-      { en: "Binary: the power of a white hole", ar: "بايناري: قوة ثقب أبيض" },
+      { en: "Binary: the power of a white hole", ar: "باينري: قوة ثقب أبيض" },
       {
         en: "Strength and durability past human",
         ar: "قوة وصلابة تفوقان البشر",
       },
       {
         en: "Flight at speed, and through space",
-        ar: "طيران سريع، وعبر الفضاء",
+        ar: "طيران فائق السرعة، حتى في الفضاء",
       },
-      { en: "A seventh sense for what is coming", ar: "حاسة سابعة لما هو آتٍ" },
+      { en: "A seventh sense for what is coming", ar: "حاسة سابعة تستشعر ما هو آتٍ" },
       {
         en: "Kree physiology under all of it",
-        ar: "فسيولوجيا كري تحت ذلك كله",
+        ar: "بنية كري وراء ذلك كله",
       },
     ],
     origin: {
       en: "A test pilot caught in the blast of an engine she was trying to protect. She wakes up somewhere else entirely, with someone else's story about who she is.",
-      ar: "طيّارة اختبار يبتلعها انفجار محرّك كانت تحاول حمايته. تستيقظ في مكان آخر تمامًا، ومعها رواية شخص آخر عن هويّتها.",
+      ar: "طيّارة اختبار يطالها انفجار محرّك كانت تحاول حمايته. تستيقظ في مكان آخر تمامًا، وفي جعبتها رواية كتبها غيرها عن حقيقتها.",
     },
     related: [
       { id: "nick-fury", kind: "ally" },
@@ -745,16 +745,16 @@ const avengers: CharacterDraft[] = [
          Rings" was worth nothing, so the man who took them off Wenwu and
          killed the Dweller-in-Darkness with them ranked 118 places behind
          his father. */
-      { en: "The Ten Rings", ar: "الخواتم العشرة" },
-      { en: "Energy blasts and shockwaves", ar: "دفقات طاقة وموجات صدم" },
-      { en: "Chi manipulation", ar: "التحكم بالتشي" },
-      { en: "Master of every fighting style", ar: "سيد كل أساليب القتال" },
+      { en: "The Ten Rings", ar: "الحلقات العشر" },
+      { en: "Energy blasts and shockwaves", ar: "دفقات طاقة وموجات صدمية" },
+      { en: "Chi manipulation", ar: "التحكم بطاقة التشي" },
+      { en: "Master of every fighting style", ar: "متمكّن من كل أساليب القتال" },
       { en: "Superhuman reflexes and agility", ar: "ردود فعل ورشاقة خارقة" },
-      { en: "Reads an opponent mid-fight", ar: "يقرأ خصمه أثناء النزال" },
+      { en: "Reads an opponent mid-fight", ar: "يقرأ خصمه في خضم النزال" },
     ],
     origin: {
       en: "Raised from childhood to be a weapon by his father, he runs away to San Francisco and parks cars for a living until the past sends someone to collect him.",
-      ar: "ربّاه أبوه منذ الطفولة ليكون سلاحًا، ففرّ إلى سان فرانسيسكو وعمل في ركن السيارات، حتى أرسل الماضي من يستعيده.",
+      ar: "ربّاه أبوه منذ الطفولة ليكون سلاحًا، فهرب إلى سان فرانسيسكو وعاش من صفّ السيارات، حتى أرسل الماضي من يعيده.",
     },
     related: [{ id: "the-mandarin", kind: "family" }],
   },
@@ -784,14 +784,14 @@ const avengers: CharacterDraft[] = [
         ar: "سحر أسغاردي عميق ومتنوع",
       },
       { en: "Illusions that fool a room", ar: "أوهام تخدع غرفة بأكملها" },
-      { en: "Shapeshifts into anyone at all", ar: "يتشكّل إلى أي أحد كان" },
-      { en: "Teleports himself and others", ar: "ينقل نفسه وغيره آنيًا" },
-      { en: "Enchants and bends a mind", ar: "يسحر العقل ويثنيه" },
-      { en: "Strength and centuries of a god", ar: "قوة إله وقرون من عمره" },
+      { en: "Shapeshifts into anyone at all", ar: "يتخذ هيئة أي شخص كان" },
+      { en: "Teleports himself and others", ar: "ينتقل آنيًا وينقل غيره" },
+      { en: "Enchants and bends a mind", ar: "يسحر العقول ويطوّعها" },
+      { en: "Strength and centuries of a god", ar: "قوة إله وقرون من العمر" },
     ],
     origin: {
       en: "The second son of Asgard, raised beside a brother everyone preferred, who finds out late what he actually is. He is very good at lying and it has never once made him happy.",
-      ar: "الابن الثاني لأسجارد، نشأ إلى جانب أخ يفضّله الجميع، ثم يكتشف متأخرًا حقيقته. بارع في الكذب، ولم يُسعده ذلك يومًا.",
+      ar: "الابن الثاني لأسغارد، نشأ بجانب أخ يفضّله الجميع، ولم يكتشف حقيقته إلا متأخرًا. يجيد الكذب ببراعة، ولم يجلب له ذلك السعادة يومًا.",
     },
     related: [
       { id: "thor", kind: "family" },
@@ -819,15 +819,15 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "Peak human, and he heals faster",
-        ar: "ذروة البشر، ويشفى أسرع",
+        ar: "في ذروة الحد البشري، ويشفى أسرع",
       },
       {
         en: "Runs the intelligence service",
-        ar: "يدير جهاز المخابرات",
+        ar: "يدير جهاز الاستخبارات",
       },
       {
         en: "Master spy, tactician, interrogator",
-        ar: "جاسوس بارع، وتكتيكي، ومحقق",
+        ar: "جاسوس ومخطط ومستجوِب بارع",
       },
       {
         en: "Ambidextrous marksman, flies anything",
@@ -835,7 +835,7 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "Life Model Decoys of himself",
-        ar: "نسخ آلية طبق الأصل عنه",
+        ar: "نسخ آلية طبق الأصل منه",
       },
     ],
     origin: {
@@ -859,15 +859,15 @@ const avengers: CharacterDraft[] = [
     powers: [
       {
         en: "The Rescue armour, built for her",
-        ar: "درع ريسكيو، صُنع لها",
+        ar: "درع ريسكيو، صُنع خصيصًا لها",
       },
       {
         en: "Repulsors, finger lasers, sonic disruptors",
-        ar: "نوابض دافعة وليزر أصابع ومشوّشات صوتية",
+        ar: "دافعات وليزر في الأصابع ومشوّشات صوتية",
       },
       {
         en: "A force field that stops what comes",
-        ar: "حقل قوة يوقف ما يأتي",
+        ar: "حقل قوة يصدّ كل ما يأتي",
       },
       {
         en: "Flight, and wings that caught a plane",
@@ -884,7 +884,7 @@ const avengers: CharacterDraft[] = [
     ],
     origin: {
       en: "The assistant who became the chief executive, and the one person willing to tell a billionaire he is wrong to his face.",
-      ar: "المساعدة التي صارت الرئيسة التنفيذية، والشخص الوحيد المستعد لأن يقول لملياردير في وجهه إنه مخطئ.",
+      ar: "المساعدة التي صارت رئيسة تنفيذية، والوحيدة المستعدة لأن تقول لملياردير في وجهه إنه مخطئ.",
     },
     related: [{ id: "iron-man", kind: "family" }],
   },
@@ -904,7 +904,7 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "Built the Panther habit, and improved it",
-        ar: "صنعت بذلة النمر، وحسّنتها",
+        ar: "صمّمت بدلة النمر وطوّرتها",
       },
       {
         en: "Sonic blasters built into the sleeves",
@@ -916,16 +916,16 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "Fights in the field, in her own gear",
-        ar: "تقاتل ميدانيًا، بعتادها",
+        ar: "تقاتل في الميدان بعتاد من صنعها",
       },
       {
         en: "Took the mantle herself",
-        ar: "أخذت العباءة بنفسها",
+        ar: "حملت الراية بنفسها",
       },
     ],
     origin: {
       en: "The princess who runs Wakanda's laboratories and builds most of what the throne depends on, a long way ahead of anyone else working on it.",
-      ar: "الأميرة التي تدير مختبرات واكاندا وتبني معظم ما يتّكئ عليه العرش، متقدّمة كثيرًا على كل من يشتغل بالأمر.",
+      ar: "الأميرة التي تدير مختبرات واكاندا وتصنع معظم ما يعتمد عليه العرش، وتسبق بأشواط كل من يعمل معها في هذا المجال.",
     },
     related: [{ id: "black-panther", kind: "family" }],
   },
@@ -942,15 +942,15 @@ const avengers: CharacterDraft[] = [
     powers: [
       {
         en: "Runs past the speed of sound, and beyond",
-        ar: "يعدو أسرع من الصوت، وأبعد",
+        ar: "يعدو أسرع من الصوت، بل أبعد",
       },
       {
         en: "Reflexes and reaction time to match",
-        ar: "ردود فعل وسرعة استجابة توازيها",
+        ar: "ردود فعل وسرعة استجابة بالقدر نفسه",
       },
       {
         en: "Spins his arms into cyclonic winds",
-        ar: "يدير ذراعيه فيولّد أعاصير",
+        ar: "يدير ذراعيه فيولّد رياحًا إعصارية",
       },
       {
         en: "Vibrates through solid objects",
@@ -962,12 +962,12 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "Sees the world in slow motion",
-        ar: "يرى العالم بحركة بطيئة",
+        ar: "يرى العالم بالحركة البطيئة",
       },
     ],
     origin: {
       en: "The other twin. Two studios made him at the same time under two sets of rights, which is why there are two of him and they are not the same person.",
-      ar: "التوأم الآخر. صنعه استوديوان في الوقت نفسه ضمن حقوق مختلفة، ولذلك يوجد منه اثنان وليسا الشخص نفسه.",
+      ar: "التوأم الآخر. صنعه استوديوهان في الوقت نفسه بموجب حقوق مختلفة، لذا يوجد منه اثنان، وليسا الشخص نفسه.",
     },
     related: [
       { id: "scarlet-witch", kind: "family" },
@@ -995,22 +995,22 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "Embiggens a fist, or all of herself",
-        ar: "تُضخّم قبضتها، أو نفسها كلها",
+        ar: "تضخّم قبضتها، أو جسدها كله",
       },
       {
         en: "Hard light constructs, from the bangle",
-        ar: "تكوينات ضوء صلب، من السوار",
+        ar: "تكوينات من الضوء الصلب يمدّها بها السوار",
       },
-      { en: "Shrinks, and mimics another face", ar: "تتقلص، وتحاكي وجهًا آخر" },
+      { en: "Shrinks, and mimics another face", ar: "تصغر، وتنتحل وجهًا آخر" },
       {
         en: "Heals when she returns to her own shape",
-        ar: "تشفى حين تعود إلى شكلها",
+        ar: "تُشفى حين تعود إلى هيئتها",
       },
       { en: "Inhuman, and a mutant as well", ar: "إنهيومانية، ومتحوّلة أيضًا" },
     ],
     origin: {
       en: "A teenager in New Jersey who writes fan fiction about the Avengers, finds a bangle in her grandmother's things, and discovers her family has a longer story than she was told.",
-      ar: "مراهقة في نيوجيرسي تكتب قصصًا عن المنتقمين، تعثر على سوار بين أغراض جدّتها، فتكتشف أن لعائلتها قصة أطول مما قيل لها.",
+      ar: "مراهقة من نيوجيرسي تكتب قصصًا من خيال المعجبين عن المنتقمين، تعثر على سوار بين أغراض جدتها، فتكتشف أن لعائلتها حكاية أطول مما رُوي لها.",
     },
     related: [{ id: "captain-marvel", kind: "ally" }],
   },
@@ -1026,26 +1026,26 @@ const avengers: CharacterDraft[] = [
     powers: [
       {
         en: "Near-flawless with a bow, and trick arrows",
-        ar: "شبه معصومة بالقوس، وبالسهام الحيلية",
+        ar: "رماية تكاد لا تخطئ، وسهام مخادعة",
       },
       {
         en: "Master of the sword and the battle staff",
-        ar: "أستاذة السيف والعصا القتالية",
+        ar: "متمكنة من السيف وعصا القتال",
       },
       {
         en: "Boxing, jiu-jitsu and half a dozen more",
-        ar: "ملاكمة وجوجيتسو ونصف دزينة غيرها",
+        ar: "ملاكمة وجوجيتسو وستة فنون أخرى",
       },
       {
         en: "A superb acrobat, and a field leader",
-        ar: "بهلوانية بارعة، وقائدة ميدانية",
+        ar: "بهلوانية بارعة وقائدة ميدانية",
       },
-      { en: "No powers whatsoever", ar: "بلا أي قدرات على الإطلاق" },
-      { en: "Which is the entire point of her", ar: "وهذا هو مغزاها كله" },
+      { en: "No powers whatsoever", ar: "بلا قدرات خارقة على الإطلاق" },
+      { en: "Which is the entire point of her", ar: "وهذا بالضبط جوهرها" },
     ],
     origin: {
       en: "A young archer who watched the Battle of New York from a window as a child and decided what she was going to be, then spent years getting good enough to say it out loud.",
-      ar: "رامية شابة شاهدت معركة نيويورك من نافذة وهي طفلة فقرّرت ما ستكون، ثم أمضت سنوات حتى صارت بارعة بما يكفي لتقولها بصوت عالٍ.",
+      ar: "رامية شابة شاهدت معركة نيويورك من نافذة وهي طفلة، فحسمت ما ستكونه، ثم أمضت سنوات تصقل مهارتها حتى تجرؤ على قوله بصوت عالٍ.",
     },
     related: [{ id: "hawkeye", kind: "ally" }],
   },
@@ -1067,11 +1067,11 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "Eldritch weapons, shields and bindings",
-        ar: "أسلحة وسحرية ودروع وقيود",
+        ar: "أسلحة سحرية ودروع وقيود",
       },
       {
         en: "Portals anywhere, and armies through them",
-        ar: "بوابات إلى أي مكان، وجيوش تعبرها",
+        ar: "بوابات إلى أي مكان، تعبرها جيوش",
       },
       {
         en: "Draws power from other dimensions",
@@ -1083,12 +1083,12 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "The relics and tomes of Kamar-Taj",
-        ar: "ذخائر كامار-تاج وأسفارها",
+        ar: "ذخائر كامار تاج ومخطوطاتها",
       },
     ],
     origin: {
       en: "The librarian of Kamar-Taj, who takes the rules seriously in a building full of people who do not, and ends up running it.",
-      ar: "أمين مكتبة كامار تاج، يأخذ القواعد على محمل الجد في مبنى مليء بمن لا يفعلون، فينتهي به الأمر مسؤولًا عنه.",
+      ar: "أمين مكتبة كامار تاج، يأخذ القواعد بجدية في مبنى يعجّ بمن لا يكترثون لها، فينتهي به الأمر مسؤولًا عنه.",
     },
     related: [{ id: "doctor-strange", kind: "ally" }],
   },
@@ -1106,15 +1106,15 @@ const avengers: CharacterDraft[] = [
       /* Ranked directly under Loki on three bullets. Her enchantment is the
          one thing the show says she does better than he does, and killing He
          Who Remains is the largest single act any Loki performs. */
-      { en: "Enchantment past Loki's own", ar: "سحر تعويذي يفوق سحر لوكي" },
+      { en: "Enchantment past Loki's own", ar: "سحر يفوق سحر لوكي نفسه" },
       { en: "Takes a mind through a touch", ar: "تستولي على العقل بلمسة" },
-      { en: "Killed He Who Remains", ar: "قتلت الباقي الأخير" },
+      { en: "Killed He Who Remains", ar: "قتلت الباقي" },
       { en: "Illusions", ar: "أوهام" },
       { en: "Combat training", ar: "تدريب قتالي" },
     ],
     origin: {
       en: "A variant of Loki taken as a child by an organisation that decides which lives are allowed to happen, who has spent her whole life hiding from it and planning to take it apart.",
-      ar: "نسخة من لوكي أخذتها وهي طفلة منظمة تقرّر أي الحيوات يُسمح لها بالحدوث، فأمضت عمرها مختبئة منها ومخطّطة لتفكيكها.",
+      ar: "نسخة من لوكي اختطفتها في طفولتها منظمة تقرر أي الحيوات يُسمح لها بأن توجد، فأمضت عمرها كله تختبئ منها وتخطط لتفكيكها.",
     },
     related: [
       { id: "loki", kind: "variant", variantOrigin: "timeline-branch" },
@@ -1136,7 +1136,7 @@ const guardians: CharacterDraft[] = [
     powers: [
       {
         en: "Master of the Sun: channels a star",
-        ar: "سيد الشمس: يمرّر قوة نجم",
+        ar: "سيد الشمس: يستمد قوة نجم",
       },
       {
         en: "Element guns that obey only him",
@@ -1146,16 +1146,16 @@ const guardians: CharacterDraft[] = [
         en: "Air, earth, fire, water and lightning",
         ar: "هواء وتراب ونار وماء وبرق",
       },
-      { en: "Traps a man in solid carbon", ar: "يحبس رجلًا في كربون صلب" },
+      { en: "Traps a man in solid carbon", ar: "يحبس الرجل في كربون صلب" },
       {
         en: "Spartax blood: strong, and stopped ageing",
-        ar: "دم سبارتاكس: قوي، وتوقف عن الشيخوخة",
+        ar: "دم سبارتاكس: قوة وشيخوخة متوقفة",
       },
       { en: "Psionically linked to his own ship", ar: "مرتبط ذهنيًا بسفينته" },
     ],
     origin: {
       en: "Taken off Earth as a boy on the night his mother died, raised by the people sent to collect him, and left with a tape of her music and very few manners.",
-      ar: "أُخذ من الأرض صبيًا ليلة وفاة أمه، وربّاه من أُرسلوا لأخذه، فلم يبقَ معه سوى شريط من موسيقاها وقليل جدًا من الأدب.",
+      ar: "انتُزع من الأرض صبيًا في الليلة التي ماتت فيها أمه، وربّاه من أُرسلوا لأخذه، فلم يبقَ له منها سوى شريط بموسيقاها، ولم يتعلّم من الأدب إلا القليل.",
     },
     related: [
       { id: "gamora", kind: "ally" },
@@ -1172,7 +1172,7 @@ const guardians: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Zehoberei",
     powers: [
-      { en: "The deadliest woman in the galaxy", ar: "أفتك امرأة في المجرة" },
+      { en: "The deadliest woman in the galaxy", ar: "أخطر امرأة في المجرة" },
       {
         en: "A metal skeleton and a healing implant",
         ar: "هيكل معدني وزرعة شفاء",
@@ -1183,20 +1183,20 @@ const guardians: CharacterDraft[] = [
       },
       {
         en: "The Godslayer, and a knife from Thanos",
-        ar: "قاتلة الآلهة، وسكين من ثانوس",
+        ar: "سيف قاتل الآلهة، وسكين من ثانوس",
       },
       {
         en: "Healed from Wolverine's claws in hours",
-        ar: "شُفيت من مخالب ولفرين في ساعات",
+        ar: "شُفيت من مخالب وولفرين في ساعات",
       },
       {
         en: "Trained to resist reality being bent",
-        ar: "مدرَّبة على مقاومة لَيّ الواقع",
+        ar: "مدرَّبة على مقاومة ليّ الواقع",
       },
     ],
     origin: {
       en: "Taken by the man who destroyed half her planet and raised as his daughter and his weapon. She has been planning to get out from under him for as long as she can remember.",
-      ar: "أخذها الرجل الذي دمّر نصف كوكبها فربّاها ابنةً وسلاحًا. وهي تخطّط للخلاص منه منذ ما تستطيع تذكّره.",
+      ar: "خطفها الرجل الذي أباد نصف كوكبها، فربّاها ابنةً له وسلاحًا في يده. ومنذ أن وعت على الدنيا وهي تخطط للإفلات من قبضته.",
     },
     related: [
       { id: "nebula", kind: "family" },
@@ -1218,24 +1218,24 @@ const guardians: CharacterDraft[] = [
       { en: "Builds a weapon out of anything", ar: "يصنع سلاحًا من أي شيء" },
       {
         en: "Deadly marksmanship, from a small target",
-        ar: "رماية فتاكة، من هدف صغير",
+        ar: "رامٍ فتاك يصعب إصابته لصغره",
       },
       {
         en: "Reflexes and senses past any human",
-        ar: "ردود فعل وحواس تفوق أي بشري",
+        ar: "ردود فعل وحواس تفوق أي إنسان",
       },
       {
         en: "Field commander when it matters",
-        ar: "قائد ميداني حين يهم الأمر",
+        ar: "قائد ميداني حين يجدّ الجد",
       },
       {
         en: "Cybernetically rebuilt, and angry about it",
-        ar: "أُعيد بناؤه آليًا، وهو غاضب لذلك",
+        ar: "أُعيد بناؤه آليًا، وهو ناقم على ذلك",
       },
     ],
     origin: {
       en: "The result of experiments nobody asked for, on an animal that could not consent. He is the smartest one in the room and he would rather you did not ask how he got that way.",
-      ar: "نتيجة تجارب لم يطلبها أحد على حيوان لا يملك أن يوافق. هو الأذكى في الغرفة، ويفضّل ألّا تسأله كيف صار كذلك.",
+      ar: "ثمرة تجارب لم يطلبها أحد، أُجريت على حيوان لا يملك أن يرفض. هو الأذكى في الغرفة، ويفضّل ألّا تسأله كيف صار كذلك.",
     },
     related: [{ id: "groot", kind: "family" }],
   },
@@ -1255,22 +1255,22 @@ const guardians: CharacterDraft[] = [
       },
       {
         en: "Lifts a hundred tons at full height",
-        ar: "يرفع مئة طن بكامل طوله",
+        ar: "يرفع مئة طن حين يبلغ كامل طوله",
       },
       {
         en: "Wood that shrugs off gunfire and flame",
-        ar: "خشب يصدّ الرصاص واللهب",
+        ar: "خشب لا يأبه بالرصاص ولا باللهب",
       },
       {
         en: "Regrows entire from a single twig",
-        ar: "ينمو كاملًا من غصن واحد",
+        ar: "ينمو من جديد كاملًا من غصن واحد",
       },
       { en: "Absorbs wood and energy to grow", ar: "يمتص الخشب والطاقة لينمو" },
       { en: "Survives the vacuum of space", ar: "ينجو في فراغ الفضاء" },
     ],
     origin: {
       en: "A tree that walks, with a vocabulary of three words and a friend who understands all of them.",
-      ar: "شجرة تمشي، بحصيلة لغوية من ثلاث كلمات، وصديق يفهمها كلها.",
+      ar: "شجرة تمشي، لا تعرف من الكلام سوى ثلاث كلمات، ولها صديق يفهمها كلها.",
     },
     related: [{ id: "rocket", kind: "family" }],
   },
@@ -1286,23 +1286,23 @@ const guardians: CharacterDraft[] = [
     powers: [
       {
         en: "Immense strength, built for one kill",
-        ar: "قوة هائلة، صُنعت لقتل واحد",
+        ar: "قوة هائلة صُنعت لقتل شخص واحد",
       },
       { en: "Senses Thanos anywhere he is", ar: "يستشعر ثانوس أينما كان" },
-      { en: "Stronger the closer he gets to him", ar: "يقوى كلما اقترب منه" },
-      { en: "Walks through Thanos's force fields", ar: "يعبر دروع ثانوس" },
+      { en: "Stronger the closer he gets to him", ar: "يزداد قوة كلما اقترب منه" },
+      { en: "Walks through Thanos's force fields", ar: "يخترق حقول ثانوس الواقية" },
       {
         en: "Regenerates, and needs no air at all",
-        ar: "يتجدد، ولا يحتاج هواءً البتة",
+        ar: "يتجدد جسده، ولا يحتاج إلى هواء أبدًا",
       },
       {
         en: "Master knife-fighter, with two blades",
-        ar: "سيد قتال السكاكين، بنصلين",
+        ar: "بارع في القتال بالسكاكين، بنصلين",
       },
     ],
     origin: {
       en: "A man whose family was taken from him, who went looking for the person responsible and never learned to talk about anything else.",
-      ar: "رجل سُلبت منه عائلته، فمضى يبحث عن المسؤول ولم يتعلّم قط أن يتحدث عن شيء سواه.",
+      ar: "رجل انتُزعت منه عائلته، فخرج يبحث عن المسؤول، ولم يتعلّم قط أن يتحدث عن شيء سواه.",
     },
     related: [{ id: "thanos", kind: "enemy" }],
   },
@@ -1322,7 +1322,7 @@ const guardians: CharacterDraft[] = [
     powers: [
       {
         en: "Enhanced strength and durability, bolted on",
-        ar: "قوة وصلابة معززتان، مركّبتان",
+        ar: "قوة وصلابة معززتان، مركّبتان فيها",
       },
       {
         en: "Cybernetics she rebuilds herself with",
@@ -1331,7 +1331,7 @@ const guardians: CharacterDraft[] = [
       { en: "Replaces any limb she loses", ar: "تستبدل أي طرف تفقده" },
       {
         en: "Electric shock from a cybernetic arm",
-        ar: "صعقة كهربائية من ذراع آلية",
+        ar: "صعقة كهربائية من ذراعها الآلية",
       },
       {
         en: "A probability engine inside her skull",
@@ -1339,12 +1339,12 @@ const guardians: CharacterDraft[] = [
       },
       {
         en: "Landed blows on Thanos himself",
-        ar: "أوقعت ضربات على ثانوس نفسه",
+        ar: "أصابت ثانوس نفسه بضربات",
       },
     ],
     origin: {
       en: "The other daughter, rebuilt piece by piece every time she lost to her sister, by the man who made them both compete.",
-      ar: "الابنة الأخرى، أُعيد بناؤها قطعةً قطعة كلما خسرت أمام أختها، على يد الرجل الذي جعلهما تتنافسان.",
+      ar: "الابنة الأخرى. كلما خسرت أمام أختها أعاد بناءها قطعةً قطعة الرجلُ الذي أرغمهما على التنافس.",
     },
     related: [
       { id: "gamora", kind: "family" },
@@ -1380,14 +1380,14 @@ const xmen: CharacterDraft[] = [
          fighting. Four bullets described a man who heals. */
       { en: "Heals from anything", ar: "يشفى من أي شيء" },
       { en: "An adamantium skeleton", ar: "هيكل عظمي من الأدامانتيوم" },
-      { en: "Adamantium claws", ar: "مخالب أدامانتيوم" },
+      { en: "Adamantium claws", ar: "مخالب من الأدامانتيوم" },
       { en: "Enhanced strength and senses", ar: "قوة وحواس معزّزة" },
       { en: "A century of combat", ar: "قرن من القتال" },
-      { en: "Barely ages", ar: "لا يشيخ تقريبًا" },
+      { en: "Barely ages", ar: "لا يكاد يشيخ" },
     ],
     origin: {
       en: "A man who heals from anything and remembers almost none of it, walking out of a Canadian forest with a century behind him and no account of it. What was done to his skeleton was done by people who wanted a weapon.",
-      ar: "رجل يشفى من كل شيء ولا يذكر منه شيئًا تقريبًا، يخرج من غابة كندية وخلفه قرن كامل بلا رواية. ما فُعل بهيكله العظمي فعله من أرادوا سلاحًا.",
+      ar: "رجل يشفى من كل شيء ولا يتذكر منه شيئًا تقريبًا، يخرج من غابة كندية وخلفه قرن كامل بلا حكاية. وما فُعل بهيكله العظمي فعله أناس أرادوا سلاحًا.",
     },
     related: [
       { id: "professor-x", kind: "ally" },
@@ -1416,10 +1416,10 @@ const xmen: CharacterDraft[] = [
       /* Cerebro was listed as an object rather than as what it does: it puts
          every mind on Earth within his reach. The memory work and the psychic
          attacks — the things he actually wins with — were absent. */
-      { en: "The strongest telepath", ar: "أقوى قارئ للأفكار" },
-      { en: "Mind control", ar: "التحكم بالعقول" },
+      { en: "The strongest telepath", ar: "أقوى متخاطر" },
+      { en: "Mind control", ar: "السيطرة على العقول" },
       { en: "Erases and rewrites memory", ar: "يمحو الذكريات ويعيد كتابتها" },
-      { en: "Psychic attacks and illusions", ar: "هجمات نفسية وأوهام" },
+      { en: "Psychic attacks and illusions", ar: "هجمات ذهنية وأوهام" },
       {
         en: "Every mind on Earth, via Cerebro",
         ar: "كل عقل على الأرض عبر سيريبرو",
@@ -1428,7 +1428,7 @@ const xmen: CharacterDraft[] = [
     ],
     origin: {
       en: "A telepath who opened a school so that children like him would have somewhere to go. He is not on Marvel's published list of Omega-level mutants, which is a strange omission on a list he is written as having compiled.",
-      ar: "قارئ أفكار افتتح مدرسة ليجد أطفال مثله مكانًا يقصدونه. ولا يرد اسمه في قائمة مارفل المنشورة لمتحوّلي المستوى أوميغا، وهو غياب غريب عن قائمة كُتب أنه هو من أعدّها.",
+      ar: "متخاطر افتتح مدرسة كي يجد الأطفال من أمثاله مكانًا يلجؤون إليه. لا يرد اسمه في قائمة مارفل المنشورة لمتحوّلي المستوى أوميغا، وهو إغفال غريب في قائمة تقول القصص إنه هو من أعدّها.",
     },
     /**
      * "XAVIER" NAMES TWO PEOPLE, so the alias had to go and these had to be
@@ -1482,28 +1482,28 @@ const xmen: CharacterDraft[] = [
       },
       {
         en: "Lifted battleships, and raised an island",
-        ar: "رفع بوارج، وانتشل جزيرة",
+        ar: "رفع بوارج، وأخرج جزيرة من البحر",
       },
       {
         en: "Held a headless Celestial together",
-        ar: "أمسك جسد سماوي مقطوع الرأس",
+        ar: "أبقى جسد سماويّ مقطوع الرأس متماسكًا",
       },
       {
         en: "Force fields, flight, and survives space",
-        ar: "حقول قوة وطيران ونجاة في الفضاء",
+        ar: "حقول قوة وطيران، ويصمد في الفضاء",
       },
       {
         en: "An EMP that goes round the planet",
-        ar: "نبضة كهرومغناطيسية تلف الكوكب",
+        ar: "نبضة كهرومغناطيسية تلفّ الكوكب",
       },
       {
         en: "A genius in genetics and engineering",
-        ar: "عبقري في الوراثة والهندسة",
+        ar: "عبقري في علم الوراثة والهندسة",
       },
     ],
     origin: {
       en: "A survivor of the camps who came out of them certain of one thing: that a people who are hunted should never again be unarmed. He and the man who runs the school agree about everything except what to do next.",
-      ar: "ناجٍ من المعسكرات خرج منها على يقين من أمر واحد: ألّا يُترك المطارَدون عُزّلًا مرة أخرى. هو ومدير المدرسة متفقان على كل شيء إلا على ما يجب فعله بعد ذلك.",
+      ar: "ناجٍ من المعسكرات خرج منها موقنًا بأمر واحد: أن الشعب المطارَد يجب ألّا يبقى أعزل مرة أخرى. يتفق مع مدير المدرسة على كل شيء، إلا على الخطوة التالية.",
     },
     related: [
       { id: "professor-x", kind: "ally" },
@@ -1536,25 +1536,25 @@ const xmen: CharacterDraft[] = [
       { en: "The finest telepath alive", ar: "أمهر متخاطرة على قيد الحياة" },
       {
         en: "Telekinesis down to the molecule",
-        ar: "تحريك ذهني حتى مستوى الجزيء",
+        ar: "تحريك الأشياء بالعقل حتى مستوى الجزيء",
       },
       {
         en: "Commands many minds at one time",
-        ar: "تسيطر على عقول كثيرة في آن",
+        ar: "تسيطر على عقول كثيرة في آن واحد",
       },
       {
         en: "As Phoenix, matter at the atomic level",
-        ar: "كفينيكس، المادة على مستوى الذرة",
+        ar: "بقوة العنقاء، تتحكم بالمادة ذرةً ذرة",
       },
       {
         en: "Rivalled Galactus as Dark Phoenix",
-        ar: "ضاهت غالاكتوس كفينيكس المظلمة",
+        ar: "ضاهت جالاكتوس بصفتها العنقاء المظلمة",
       },
-      { en: "No known upper limit", ar: "لا حدّ أعلى معروف" },
+      { en: "No known upper limit", ar: "لا حدّ أعلى معروف لقوتها" },
     ],
     origin: {
       en: "The most powerful telepath the school ever taught, and the one its headmaster put walls inside as a child because what she could do frightened him.",
-      ar: "أقوى قارئة أفكار درّستها المدرسة، والوحيدة التي بنى مديرها جدرانًا داخل عقلها وهي طفلة لأن ما تقدر عليه أفزعه.",
+      ar: "أقوى متخاطرة درّستها المدرسة، والتي بنى مديرها جدرانًا داخل عقلها وهي طفلة لأن ما تقدر عليه أخافه.",
     },
     related: [
       { id: "phoenix", kind: "host" },
@@ -1592,16 +1592,16 @@ const xmen: CharacterDraft[] = [
         en: "Omega-level, and it has no natural ceiling",
         ar: "بمستوى أوميغا، وبلا سقف طبيعي",
       },
-      { en: "Flies on the winds she makes", ar: "تطير على رياح تصنعها" },
+      { en: "Flies on the winds she makes", ar: "تطير على الرياح التي تصنعها" },
       { en: "Changes the pressure inside a room", ar: "تغيّر الضغط داخل غرفة" },
       {
         en: "Bound to an atmosphere, and only that",
-        ar: "مقيّدة بالغلاف الجوي، وبه وحده",
+        ar: "لا تعمل قدرتها إلا حيث يوجد هواء",
       },
     ],
     origin: {
       en: "Orphaned in Cairo and worshipped as a goddess in Kenya before she was old enough to argue about it. She can change the weather over a continent, is on Marvel's published Omega list, and was for six years the queen of Wakanda.",
-      ar: "تيتّمت في القاهرة وعُبدت إلهةً في كينيا قبل أن تبلغ سنًّا تجادل فيها. تستطيع تغيير الطقس فوق قارة كاملة، واسمها في قائمة أوميغا التي نشرتها مارفل.",
+      ar: "تيتّمت في القاهرة، وعُبدت في كينيا إلهةً قبل أن تبلغ سنًّا تسمح لها بالاعتراض. تستطيع تغيير الطقس فوق قارة بأكملها، واسمها في قائمة أوميغا التي نشرتها مارفل، وكانت ملكة واكاندا ست سنوات.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -1622,7 +1622,7 @@ const xmen: CharacterDraft[] = [
       },
       {
         en: "Force, not heat, and it never tires him",
-        ar: "قوة لا حرارة، ولا تُتعبه",
+        ar: "قوة دافعة لا حرارة، ولا تُتعبه أبدًا",
       },
       {
         en: "Drawn from another dimension entirely",
@@ -1630,20 +1630,20 @@ const xmen: CharacterDraft[] = [
       },
       {
         en: "Ricochets them off angles nobody sees",
-        ar: "يرتدّ بها عن زوايا لا يراها أحد",
+        ar: "يرسلها مرتدّةً عن زوايا لا يلحظها أحد",
       },
       {
         en: "Cannot switch them off without the visor",
-        ar: "لا يطفئها دون القناع",
+        ar: "لا يستطيع إيقافها دون القناع",
       },
       {
         en: "The field leader, and the best tactician",
-        ar: "قائد الميدان، وأبرع التكتيكيين",
+        ar: "قائد الميدان وأبرع المخططين",
       },
     ],
     origin: {
       en: "A boy whose eyes stopped being safe to open, who has worn a visor since and leads the team on the field because someone has to and he is the one who will.",
-      ar: "فتى لم يعد فتح عينيه آمنًا، فارتدى واقيًا منذ ذلك الحين، ويقود الفريق ميدانيًا لأن أحدًا لا بد أن يفعل، وهو من سيفعل.",
+      ar: "فتى لم يعد فتح عينيه آمنًا، فارتدى منذ ذلك الحين قناعًا واقيًا، ويقود الفريق في الميدان لأن أحدًا لا بد أن يفعل، وهو من يتصدّى لذلك.",
     },
     related: [{ id: "jean-grey", kind: "family" }],
   },
@@ -1660,7 +1660,7 @@ const xmen: CharacterDraft[] = [
     powers: [
       {
         en: "Becomes anyone, down to the fingerprints",
-        ar: "تصير أي أحد، حتى بصمات الأصابع",
+        ar: "تصير أي شخص، حتى بصمات أصابعه",
       },
       {
         en: "Fools a retina scan as easily as an eye",
@@ -1668,15 +1668,15 @@ const xmen: CharacterDraft[] = [
       },
       {
         en: "Ages a century and looks thirty",
-        ar: "تشيخ قرنًا وتبدو في الثلاثين",
+        ar: "يمرّ عليها قرن وتبدو في الثلاثين",
       },
       {
         en: "An accelerated healing factor",
-        ar: "عامل شفاء متسارع",
+        ar: "شفاء ذاتي سريع",
       },
       {
         en: "Resists telepaths, poisons and disease",
-        ar: "تقاوم المتخاطرين والسموم والمرض",
+        ar: "تقاوم المتخاطرين والسموم والأمراض",
       },
       {
         en: "A hundred years of espionage",
@@ -1685,7 +1685,7 @@ const xmen: CharacterDraft[] = [
     ],
     origin: {
       en: "She can look like anyone, and spent a childhood being told that was useful rather than that she was fine as she was. Which side she is on depends on who last asked her that question.",
-      ar: "تستطيع أن تبدو أي أحد، وقضت طفولتها وهي تُخبَر أن ذلك مفيد، لا أنها على ما يرام كما هي. وأي جانب تقف معه يتوقف على آخر من سألها.",
+      ar: "تستطيع أن تتخذ هيئة أي شخص، وأمضت طفولتها تسمع أن ذلك مفيد، لا أنها مقبولة كما هي. أما الجانب الذي تقف فيه فيتوقف على آخر من طرح عليها هذا السؤال.",
     },
     related: [
       { id: "magneto", kind: "ally" },
@@ -1705,32 +1705,32 @@ const xmen: CharacterDraft[] = [
     powers: [
       {
         en: "Lifts ten tons in the feline form",
-        ar: "يرفع عشرة أطنان في هيئته السنورية",
+        ar: "يرفع عشرة أطنان في هيئته السنّورية",
       },
       {
         en: "Runs on all fours at forty miles an hour",
-        ar: "يعدو على أربع بأربعين ميلًا في الساعة",
+        ar: "يعدو على أربع بسرعة أربعين ميلًا في الساعة",
       },
       {
         en: "Claws, fangs and senses to match",
-        ar: "مخالب وأنياب وحواس توازيها",
+        ar: "مخالب وأنياب وحواس بالقدر نفسه",
       },
       {
         en: "A healing factor, and slow ageing",
-        ar: "عامل شفاء، وشيخوخة بطيئة",
+        ar: "شفاء ذاتي سريع، وشيخوخة بطيئة",
       },
       {
         en: "One of the eight smartest people alive",
-        ar: "من أذكى ثمانية على قيد الحياة",
+        ar: "من أذكى ثمانية أشخاص على قيد الحياة",
       },
       {
         en: "A world-class biochemist and geneticist",
-        ar: "كيميائي حيوي وعالم وراثة من الطراز الأول",
+        ar: "عالم كيمياء حيوية ووراثة من الطراز الأول",
       },
     ],
     origin: {
       en: "A scientist who spent years trying to cure the part of himself that shows, and then stopped.",
-      ar: "عالِم أمضى سنوات يحاول علاج الجزء الظاهر من نفسه، ثم توقّف.",
+      ar: "عالِم أمضى سنوات يحاول أن يعالج الجزء الظاهر من نفسه، ثم كفّ عن المحاولة.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -1751,7 +1751,7 @@ const xmen: CharacterDraft[] = [
       },
       {
         en: "Hold on long enough and it is permanent",
-        ar: "أمسك طويلًا بما يكفي فيصير دائمًا",
+        ar: "إن طال التلامس صار الأثر دائمًا",
       },
       {
         en: "Kept Ms. Marvel's strength and flight",
@@ -1759,11 +1759,11 @@ const xmen: CharacterDraft[] = [
       },
       {
         en: "Near-invulnerable with it",
-        ar: "شبه منيعة بها",
+        ar: "وصارت بها شبه منيعة",
       },
       {
         en: "Stacks several stolen power sets at once",
-        ar: "تكدس عدة قدرات مسروقة معًا",
+        ar: "تجمع عدة قدرات مسروقة في آن واحد",
       },
       {
         en: "Cannot touch anyone safely",
@@ -1772,7 +1772,7 @@ const xmen: CharacterDraft[] = [
     ],
     origin: {
       en: "A girl who found out what her power was by kissing someone. She cannot touch anyone without taking something from them, and she has to live in a body that does that.",
-      ar: "فتاة عرفت ما قدرتها حين قبّلت أحدهم. لا تستطيع لمس أحد دون أن تأخذ منه شيئًا، وعليها أن تعيش في جسد يفعل ذلك.",
+      ar: "فتاة اكتشفت قدرتها حين قبّلت أحدهم. لا تستطيع أن تلمس أحدًا دون أن تسلبه شيئًا، وعليها أن تعيش في جسد يفعل ذلك.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -1789,15 +1789,15 @@ const xmen: CharacterDraft[] = [
     powers: [
       {
         en: "Teleports in a puff of brimstone",
-        ar: "ينتقل في نفحة كبريت",
+        ar: "ينتقل آنيًا في نفثة من الكبريت",
       },
       {
         en: "Carries passengers when he goes",
-        ar: "يحمل معه من يشاء",
+        ar: "يأخذ معه من يشاء حين ينتقل",
       },
       {
         en: "Teleports a foe, which is worse",
-        ar: "ينقل خصمًا، وذاك أسوأ",
+        ar: "ينقل خصومه أيضًا، وهذا أسوأ لهم",
       },
       {
         en: "Adhesive hands and feet, and a tail",
@@ -1805,7 +1805,7 @@ const xmen: CharacterDraft[] = [
       },
       {
         en: "Vanishes into shadow, being that dark",
-        ar: "يتلاشى في الظل، لشدة قتامته",
+        ar: "يختفي في الظل لشدة قتامة لونه",
       },
       {
         en: "A fencer, and a superb acrobat",
@@ -1814,7 +1814,7 @@ const xmen: CharacterDraft[] = [
     ],
     origin: {
       en: "A devout circus performer who can be somewhere else before you finish looking at him, and who has never once been able to pass unnoticed.",
-      ar: "بهلوان سيرك متديّن يستطيع أن يكون في مكان آخر قبل أن تُتِمّ النظر إليه، ولم يستطع قط أن يمرّ دون أن يُلاحَظ.",
+      ar: "بهلوان سيرك متديّن يصبح في مكان آخر قبل أن تفرغ من النظر إليه، ولم يستطع يومًا أن يمرّ دون أن يلفت الأنظار.",
     },
     related: [{ id: "mystique", kind: "family" }],
   },
@@ -1831,15 +1831,15 @@ const xmen: CharacterDraft[] = [
     powers: [
       {
         en: "Becomes organic ice, and stops being flesh",
-        ar: "يصير جليدًا عضويًا، ويكف عن كونه لحمًا",
+        ar: "يصير جليدًا عضويًا، فلا يعود لحمًا",
       },
       {
         en: "Absolute zero, and constructs from nothing",
-        ar: "صفر مطلق، وتكوينات من لا شيء",
+        ar: "الصفر المطلق، وتكوينات من العدم",
       },
       {
         en: "Controls every drop of water near him",
-        ar: "يتحكم بكل قطرة ماء قريبة",
+        ar: "يتحكم بكل قطرة ماء من حوله",
       },
       {
         en: "Omega-level: no known upper limit",
@@ -1851,12 +1851,12 @@ const xmen: CharacterDraft[] = [
       },
       {
         en: "Could freeze a planet if he let himself",
-        ar: "قد يجمّد كوكبًا لو سمح لنفسه",
+        ar: "قد يجمّد كوكبًا لو أطلق لنفسه العنان",
       },
     ],
     origin: {
       en: "One of the first students, usually written as the funny one, and on Marvel's published Omega list. He can freeze moisture out of the air faster than anyone can move through it.",
-      ar: "أحد أوائل الطلاب، يُكتب عادةً بوصفه المرح، واسمه في قائمة أوميغا التي نشرتها مارفل. يجمّد رطوبة الهواء أسرع مما يستطيع أحد أن يتحرك خلاله.",
+      ar: "من أوائل طلاب المدرسة، وعادةً ما يُكتب بوصفه الظريف بينهم، واسمه في قائمة أوميغا التي نشرتها مارفل. يجمّد رطوبة الهواء أسرع مما يستطيع أي أحد أن يتحرك عبره.",
     },
     related: [{ id: "rogue", kind: "ally" }],
   },
@@ -1883,15 +1883,15 @@ const xmen: CharacterDraft[] = [
          because three of his four bullets were about dying and joking. He is
          a master of every weapon he picks up and that was nowhere. */
       { en: "Heals from anything", ar: "يشفى من أي شيء" },
-      { en: "Cannot be killed", ar: "لا يُقتَل" },
-      { en: "Master of blades and guns", ar: "بارع بالسيوف والبنادق" },
+      { en: "Cannot be killed", ar: "لا يمكن قتله" },
+      { en: "Master of blades and guns", ar: "بارع بالسيوف والأسلحة النارية" },
       { en: "Fights through any injury", ar: "يقاتل رغم أي إصابة" },
       { en: "Enhanced agility and reflexes", ar: "رشاقة وردود فعل معزّزة" },
       { en: "Talks to the audience", ar: "يخاطب الجمهور" },
     ],
     origin: {
       en: "A mercenary with a terminal diagnosis who signs up for a programme that promises a cure and delivers something else. He cannot die, he knows he is in a film, and neither of those makes him easier to work with.",
-      ar: "مرتزق حُكم عليه بمرض قاتل، فيوقّع على برنامج يعده بعلاج ويمنحه شيئًا آخر. لا يموت، ويعرف أنه في فيلم، ولا شيء من ذلك يجعل التعامل معه أسهل.",
+      ar: "مرتزق مصاب بمرض عضال، يوقّع على برنامج يعده بالشفاء فيمنحه شيئًا آخر. لا يموت، ويعرف أنه في فيلم، ولا هذا ولا ذاك يجعل العمل معه أسهل.",
     },
     related: [
       { id: "wolverine", kind: "ally" },
@@ -1911,7 +1911,7 @@ const xmen: CharacterDraft[] = [
     powers: [
       {
         en: "Turns his body to organic steel",
-        ar: "يحيل جسده فولاذًا عضويًا",
+        ar: "يحوّل جسده إلى فولاذ عضوي",
       },
       {
         en: "Lifts seventy-five tons in that form",
@@ -1923,11 +1923,11 @@ const xmen: CharacterDraft[] = [
       },
       {
         en: "Needs no food, water or air in steel",
-        ar: "لا يحتاج طعامًا ولا ماءً ولا هواءً",
+        ar: "لا يحتاج وهو فولاذ طعامًا ولا ماءً ولا هواءً",
       },
       {
         en: "Has carried the power of Cyttorak",
-        ar: "حمل قوة سيتوراك",
+        ar: "حمل قوة سيتوراك يومًا",
       },
       {
         en: "An artist when he is not fighting",
@@ -1936,7 +1936,7 @@ const xmen: CharacterDraft[] = [
     ],
     origin: {
       en: "A Russian farm boy who turns into steel, and one of the very few people in these films who has never once wanted to hurt anybody.",
-      ar: "فتى مزرعة روسي يتحوّل إلى فولاذ، وأحد قلائل جدًا في هذه الأفلام لم يرغب يومًا في إيذاء أحد.",
+      ar: "فتى ريفي روسي يتحوّل إلى فولاذ، وواحد من قلة نادرة في هذه الأفلام لم يرغب يومًا في إيذاء أحد.",
     },
     related: [{ id: "deadpool", kind: "ally" }],
   },
@@ -1953,15 +1953,15 @@ const xmen: CharacterDraft[] = [
     powers: [
       {
         en: "Heals from a claw through the brain",
-        ar: "يشفى من مخلب اخترق دماغه",
+        ar: "يشفى حتى من مخلب اخترق دماغه",
       },
       {
         en: "Strength, speed and durability with it",
-        ar: "قوة وسرعة وصلابة معها",
+        ar: "ومعه قوة وسرعة وصلابة",
       },
       {
         en: "Retractable claws, and fangs to match",
-        ar: "مخالب تُسحب، وأنياب توازيها",
+        ar: "مخالب قابلة للسحب، وأنياب مثلها",
       },
       {
         en: "Hears a heartbeat two hundred feet off",
@@ -1969,7 +1969,7 @@ const xmen: CharacterDraft[] = [
       },
       {
         en: "Tracks by scent, and never loses it",
-        ar: "يتعقب بالرائحة، ولا يفقدها",
+        ar: "يتعقب بالرائحة، ولا يضيّع الأثر",
       },
       {
         en: "Carbonadium slows the healing",
@@ -2013,14 +2013,14 @@ const spiderVerse: CharacterDraft[] = [
          it. */
       { en: "Lifts several tons", ar: "يرفع عدة أطنان" },
       { en: "Superhuman speed and agility", ar: "سرعة ورشاقة خارقتان" },
-      { en: "Spider-sense", ar: "حاسة العنكبوت" },
-      { en: "Wall-crawling", ar: "التسلق على الجدران" },
+      { en: "Spider-sense", ar: "الحاسة العنكبوتية" },
+      { en: "Wall-crawling", ar: "تسلق الجدران" },
       { en: "Web-shooters of his own design", ar: "قاذفات شباك من تصميمه" },
-      { en: "Genius with a chemistry set", ar: "عبقري بعدة كيمياء" },
+      { en: "Genius with a chemistry set", ar: "عبقري تكفيه عدة كيمياء" },
     ],
     origin: {
       en: "A teenager bitten by a spider that should not have been in that room, who learns in the worst possible way what it costs to do nothing. Three actors have played him and they are all Peter Parker.",
-      ar: "مراهق لدغه عنكبوت ما كان ينبغي أن يكون في تلك الغرفة، فيتعلّم بأسوأ طريقة ممكنة ثمن ألّا يفعل شيئًا. أدّاه ثلاثة ممثلين، وكلهم بيتر باركر.",
+      ar: "مراهق لدغه عنكبوت ما كان ينبغي أن يكون في تلك الغرفة، فيتعلّم بأقسى طريقة ممكنة ثمن الوقوف مكتوف اليدين. أدّى دوره ثلاثة ممثلين، وكلهم بيتر باركر.",
     },
     related: [
       /* Brand New Day puts them in the same film. Authored on the base, so
@@ -2058,15 +2058,15 @@ const spiderVerse: CharacterDraft[] = [
     species: "Human mutate",
     powers: [
       { en: "Venom strike", ar: "لسعة السم" },
-      { en: "Turns invisible", ar: "يصير غير مرئي" },
+      { en: "Turns invisible", ar: "يتخفّى عن الأنظار" },
       { en: "Lifts several tons", ar: "يرفع عدة أطنان" },
       { en: "Superhuman speed and agility", ar: "سرعة ورشاقة خارقتان" },
-      { en: "Spider-sense", ar: "حاسة العنكبوت" },
-      { en: "Wall-crawling", ar: "التسلق على الجدران" },
+      { en: "Spider-sense", ar: "الحاسة العنكبوتية" },
+      { en: "Wall-crawling", ar: "تسلق الجدران" },
     ],
     origin: {
       en: "A Brooklyn teenager at a school he did not want to go to, bitten by a spider from somewhere else, who finds out he is one of many and has to decide to be his own.",
-      ar: "مراهق من بروكلين في مدرسة لم يرد الالتحاق بها، يلدغه عنكبوت من مكان آخر، فيكتشف أنه واحد من كثيرين وعليه أن يقرّر أن يكون نفسه.",
+      ar: "مراهق من بروكلين في مدرسة لم يرغب في دخولها، يلدغه عنكبوت قادم من مكان آخر، فيكتشف أنه واحد من كثيرين، وعليه أن يختار أن يكون هو نفسه.",
     },
     related: [
       {
@@ -2089,15 +2089,15 @@ const spiderVerse: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, in her own world",
-        ar: "خط الأساس العنكبوتي، في عالمها",
+        ar: "القدرات العنكبوتية الأساسية في عالمها",
       },
       {
         en: "Faster and more acrobatic than Peter",
-        ar: "أسرع وأرشق من بيتر بهلوانيًا",
+        ar: "أسرع من بيتر وأبرع منه في الحركات البهلوانية",
       },
       {
         en: "Web-shooters built into the hood",
-        ar: "قاذفات شبكية مدمجة في القلنسوة",
+        ar: "قاذفات شباك مدمجة في القلنسوة",
       },
       {
         en: "A drummer's timing in a fight",
@@ -2105,7 +2105,7 @@ const spiderVerse: CharacterDraft[] = [
       },
       {
         en: "Carried the Venom symbiote, some years",
-        ar: "حملت متكافل فينوم، سنوات",
+        ar: "حملت سيمبيوت فينوم بضع سنوات",
       },
       {
         en: "Crosses dimensions with a watch",
@@ -2114,7 +2114,7 @@ const spiderVerse: CharacterDraft[] = [
     ],
     origin: {
       en: "The Spider-Woman of her own universe, in a city where her father is the police captain looking for her.",
-      ar: "المرأة العنكبوت في كونها هي، في مدينة أبوها فيها ضابط الشرطة الذي يبحث عنها.",
+      ar: "المرأة العنكبوت في كونها، في مدينة يطاردها فيها نقيب الشرطة، وهو أبوها.",
     },
     related: [
       { id: "miles-morales", kind: "ally" },
@@ -2134,12 +2134,12 @@ const spiderVerse: CharacterDraft[] = [
     powers: [
       { en: "Symbiote strength", ar: "قوة السيمبيوت" },
       { en: "Shapeshifting mass", ar: "كتلة متغيّرة الشكل" },
-      { en: "Regeneration", ar: "تجدّد" },
+      { en: "Regeneration", ar: "شفاء ذاتي سريع" },
       { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
     ],
     origin: {
       en: "A journalist who lost his job chasing a story, and a creature from somewhere else that needed a body. They share one now and neither is in charge.",
-      ar: "صحفي فقد وظيفته وهو يطارد قصة، ومخلوق من مكان آخر يحتاج جسدًا. صارا يتقاسمان جسدًا واحدًا ولا أحد منهما هو المسؤول.",
+      ar: "صحفي فقد وظيفته وهو يلاحق قصة، ومخلوق من مكان آخر يحتاج إلى جسد. صارا يتقاسمان جسدًا واحدًا، ولا أحد منهما يمسك بالزمام.",
     },
     related: [
       { id: "spider-man", kind: "enemy" },
@@ -2160,26 +2160,26 @@ const spiderVerse: CharacterDraft[] = [
     powers: [
       {
         en: "The goblin formula: strength and speed",
-        ar: "صيغة الغول: قوة وسرعة",
+        ar: "صيغة الغوبلن: قوة وسرعة",
       },
       {
         en: "Heals from what should have killed him",
-        ar: "يشفى مما كان ينبغي أن يقتله",
+        ar: "يشفى مما كان يُفترض أن يقتله",
       },
       {
         en: "A genius, and completely insane with it",
-        ar: "عبقري، ومجنون تمامًا معها",
+        ar: "عبقري، ومجنون تمامًا في آن",
       },
       {
         en: "Pumpkin bombs, and a glider that obeys",
-        ar: "قنابل يقطينية، وحوّامة تطيعه",
+        ar: "قنابل يقطين، وطائرة شراعية تطيعه",
       },
       { en: "Killed the woman Peter loved", ar: "قتل المرأة التي أحبها بيتر" },
       { en: "Comes back, every single time", ar: "يعود في كل مرة" },
     ],
     origin: {
       en: "An industrialist who tested his own company's serum on himself rather than lose the contract, and did not come back alone.",
-      ar: "صناعي جرّب مصل شركته على نفسه بدل أن يخسر العقد، فلم يعد وحده.",
+      ar: "رجل صناعة جرّب مصل شركته على نفسه كي لا يخسر العقد، فلم يعد وحده.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -2211,9 +2211,9 @@ const spiderVerse: CharacterDraft[] = [
          second half of the same mistake. */
       {
         en: "Four mechanical arms, tons apiece",
-        ar: "أربعة أذرع آلية، أطنان لكل منها",
+        ar: "أربع أذرع آلية، تحمل كل منها أطنانًا",
       },
-      { en: "Faster than he can be hit", ar: "أسرع مما يمكن ضربه" },
+      { en: "Faster than he can be hit", ar: "أسرع من أن تُصاب" },
       { en: "Armoured, and they never tire", ar: "مدرّعة، ولا تتعب أبدًا" },
       {
         en: "One of the smartest men alive",
@@ -2221,16 +2221,16 @@ const spiderVerse: CharacterDraft[] = [
       },
       {
         en: "Took Spider-Man's body and kept it",
-        ar: "استولى على جسد سبايدرمان واحتفظ به",
+        ar: "استولى على جسد سبايدر مان واحتفظ به",
       },
       {
         en: "Beats Peter more often than he loses",
-        ar: "يهزم بيتر أكثر مما يُهزم",
+        ar: "يهزم بيتر أكثر مما يُهزم أمامه",
       },
     ],
     origin: {
       en: "A fusion scientist whose harness was built to obey him and stopped, on the day the experiment it was designed for went wrong.",
-      ar: "عالِم اندماج نووي بُني حزامه ليطيعه فتوقّف عن ذلك، يوم أخفقت التجربة التي صُمّم لأجلها.",
+      ar: "عالِم اندماج نووي صُمّم حزامه الآلي ليطيعه، فكفّ عن طاعته يوم أخفقت التجربة التي صُنع من أجلها.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -2248,22 +2248,22 @@ const spiderVerse: CharacterDraft[] = [
       { en: "Becomes living electricity", ar: "يصير كهرباء حية" },
       {
         en: "Discharges enough to black out a city",
-        ar: "يفرّغ ما يكفي لإطفاء مدينة",
+        ar: "يُطلق ما يكفي لإغراق مدينة في الظلام",
       },
       {
         en: "Travels through any wire or grid",
-        ar: "يسافر عبر أي سلك أو شبكة",
+        ar: "ينتقل عبر أي سلك أو شبكة",
       },
       {
         en: "Absorbs a power station to recharge",
-        ar: "يمتص محطة طاقة ليشحن نفسه",
+        ar: "يمتص محطة كهرباء ليعيد شحن نفسه",
       },
-      { en: "Lightning, at will and at range", ar: "برق، متى شاء وعن بُعد" },
+      { en: "Lightning, at will and at range", ar: "برق متى شاء ومن بعيد" },
       { en: "Water is what stops him", ar: "الماء هو ما يوقفه" },
     ],
     origin: {
       en: "An engineer nobody at his company could name, who fell into something live and came out able to power a city or take it down.",
-      ar: "مهندس لم يكن أحد في شركته يعرف اسمه، سقط في تيار حيّ فخرج قادرًا على تغذية مدينة بالكهرباء أو إطفائها.",
+      ar: "مهندس لا يعرف اسمه أحد في شركته، سقط في تيار كهربائي حيّ فخرج قادرًا على أن يمدّ مدينة بالطاقة أو يغرقها في الظلام.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -2280,16 +2280,16 @@ const spiderVerse: CharacterDraft[] = [
     powers: [
       {
         en: "Becomes sand, and reforms from any hit",
-        ar: "يصير رملًا، ويتشكل بعد أي ضربة",
+        ar: "يصير رملًا، ويعود متماسكًا بعد أي ضربة",
       },
       {
         en: "Hardens to stone or scatters to dust",
         ar: "يتصلّب حجرًا أو يتبدد غبارًا",
       },
-      { en: "Grows to the size of a building", ar: "ينمو بحجم مبنى" },
+      { en: "Grows to the size of a building", ar: "يكبر حتى يبلغ حجم بناية" },
       {
         en: "Shapes his arms into hammers and blades",
-        ar: "يشكّل ذراعيه مطارق ونصالًا",
+        ar: "يجعل ذراعيه مطارق ونصالًا",
       },
       {
         en: "Becomes a storm that fills a street",
@@ -2299,7 +2299,7 @@ const spiderVerse: CharacterDraft[] = [
     ],
     origin: {
       en: "A thief on the run who hid in the wrong test site, and who has been trying to pay for his daughter's treatment ever since.",
-      ar: "لصّ هارب اختبأ في موقع اختبار خطأ، وظلّ منذ ذلك الحين يحاول دفع تكاليف علاج ابنته.",
+      ar: "لص هارب اختبأ في موقع الاختبار الخطأ، ومنذ ذلك الحين وهو يحاول أن يدفع تكاليف علاج ابنته.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -2321,15 +2321,15 @@ const spiderVerse: CharacterDraft[] = [
       { en: "Regrows any limb he loses", ar: "يُنبت أي طرف يفقده" },
       {
         en: "Claws, fangs and a tail that breaks bone",
-        ar: "مخالب وأنياب وذيل يكسر العظم",
+        ar: "مخالب وأنياب وذيل يهشّم العظام",
       },
       { en: "Commands every reptile that hears him", ar: "يأمر كل زاحف يسمعه" },
-      { en: "Heals faster than a man can", ar: "يشفى أسرع مما يقدر إنسان" },
-      { en: "Connors is still in there", ar: "كونورز لا يزال في الداخل" },
+      { en: "Heals faster than a man can", ar: "يشفى أسرع مما يقدر عليه إنسان" },
+      { en: "Connors is still in there", ar: "كونورز لا يزال في داخله" },
     ],
     origin: {
       en: "A one-armed geneticist trying to make limbs grow back, who tested the answer on himself and got more of it than he asked for.",
-      ar: "عالِم وراثة بذراع واحدة يحاول أن يجعل الأطراف تنمو من جديد، فجرّب الحل على نفسه فناله منه أكثر مما طلب.",
+      ar: "عالِم وراثة بذراع واحدة يسعى إلى جعل الأطراف تنمو من جديد، جرّب الحل على نفسه فنال منه أكثر مما أراد.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -2345,13 +2345,13 @@ const spiderVerse: CharacterDraft[] = [
     symbioteClass: "lineage",
     powers: [
       { en: "Symbiote strength", ar: "قوة السيمبيوت" },
-      { en: "Blade constructs", ar: "أنصال متشكّلة" },
-      { en: "Regeneration", ar: "تجدّد" },
+      { en: "Blade constructs", ar: "أنصال يشكّلها من جسده" },
+      { en: "Regeneration", ar: "شفاء ذاتي سريع" },
       { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
     ],
     origin: {
       en: "A killer on death row who got hold of a second symbiote, one with none of the reservations the first one had.",
-      ar: "قاتل محكوم بالإعدام وقع في يده سيمبيوت ثانٍ، بلا أيٍّ من تحفّظات الأول.",
+      ar: "قاتل ينتظر الإعدام وقع في يده سيمبيوت ثانٍ، لا يحمل أيًّا من تحفّظات الأول.",
     },
     related: [{ id: "venom", kind: "enemy" }],
   },
@@ -2375,18 +2375,18 @@ const spiderVerse: CharacterDraft[] = [
       },
       {
         en: "Tracks anything, anywhere, on foot",
-        ar: "يتعقب أي شيء في أي مكان سيرًا",
+        ar: "يتعقب أي شيء في أي مكان سيرًا على قدميه",
       },
-      { en: "Barely ages, and does not tire", ar: "لا يشيخ تقريبًا ولا يتعب" },
+      { en: "Barely ages, and does not tire", ar: "لا يكاد يشيخ، ولا يتعب" },
       {
         en: "Beat Spider-Man and buried him alive",
-        ar: "هزم سبايدرمان ودفنه حيًا",
+        ar: "هزم سبايدر مان ودفنه حيًا",
       },
-      { en: "Hunts with spears and with poison", ar: "يصطاد بالرماح والسم" },
+      { en: "Hunts with spears and with poison", ar: "يصطاد بالرماح والسموم" },
     ],
     origin: {
       en: "The son of a Russian crime family who went to Africa to hunt and came back believing he was the last real predator left.",
-      ar: "ابن عائلة إجرام روسية ذهب إلى أفريقيا للصيد، وعاد مؤمنًا بأنه آخر مفترس حقيقي باقٍ.",
+      ar: "ابن عائلة إجرامية روسية ذهب إلى أفريقيا ليصطاد، فعاد مؤمنًا بأنه آخر المفترسين الحقيقيين.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -2402,32 +2402,32 @@ const spiderVerse: CharacterDraft[] = [
     powers: [
       {
         en: "A living vampire, and not an undead one",
-        ar: "مصاص دماء حي، لا ميت",
+        ar: "مصاص دماء حي، لا ميت حي",
       },
       {
         en: "Two tons of strength, and dodges bullets",
-        ar: "قوة طنين، ويراوغ الرصاص",
+        ar: "قوة تعادل طنين، ويتفادى الرصاص",
       },
       {
         en: "A healing factor. He survived a stake",
-        ar: "عامل شفاء، نجا من وتد في قلبه",
+        ar: "شفاء ذاتي سريع، ونجا من وتد",
       },
       {
         en: "Talons and fangs that tear through bone",
-        ar: "مخالب وأنياب تمزق العظم",
+        ar: "مخالب وأنياب تمزّق العظام",
       },
       {
         en: "Hypnosis, and he projects fear",
-        ar: "تنويم، ويبث الخوف",
+        ar: "تنويم، ويبث الخوف في النفوس",
       },
       {
         en: "Must drink blood, or he sickens and dies",
-        ar: "عليه شرب الدم، وإلا مرض ومات",
+        ar: "لا بد أن يشرب الدم، وإلا مرض ومات",
       },
     ],
     origin: {
       en: "A Nobel-winning haematologist with a fatal blood disorder, who tried to cure it with something taken from bats.",
-      ar: "عالِم دم حائز على نوبل مصاب باعتلال دموي قاتل، حاول علاجه بشيء مأخوذ من الخفافيش.",
+      ar: "عالِم أمراض دم حائز على نوبل، مصاب باعتلال دموي قاتل، حاول علاجه بشيء استخلصه من الخفافيش.",
     },
     related: [],
   },
@@ -2446,15 +2446,15 @@ const defenders: CharacterDraft[] = [
     species: "Mutate",
     powers: [
       { en: "Radar sense", ar: "حاسة رادارية" },
-      { en: "Hears a heartbeat lie", ar: "يسمع كذب نبضة القلب" },
-      { en: "Every sense hyper-acute", ar: "كل حواسه مفرطة الحدة" },
-      { en: "Master martial artist", ar: "سيد فنون قتالية" },
-      { en: "Acrobat", ar: "بهلواني" },
+      { en: "Hears a heartbeat lie", ar: "يسمع نبض القلب حين يكذب" },
+      { en: "Every sense hyper-acute", ar: "كل حواسه حادة إلى أقصى حد" },
+      { en: "Master martial artist", ar: "بارع في فنون القتال" },
+      { en: "Acrobat", ar: "بهلوان" },
       { en: "Billy clubs", ar: "هراوتان" },
     ],
     origin: {
       en: "Blinded as a boy by the chemicals that sharpened everything else. He is a defence lawyer in Hell's Kitchen by day and, at night, the reason the neighbourhood is worth less to the people buying it.",
-      ar: "أعمته وهو صبي مواد كيميائية شحذت كل حواسه الأخرى. محامي دفاع في هيلز كيتشن نهارًا، وليلًا هو سبب انخفاض قيمة الحي في نظر من يشترونه.",
+      ar: "فقد بصره صبيًا بسبب مواد كيميائية شحذت كل حواسه الأخرى. نهارًا هو محامي دفاع في هيلز كيتشن، وليلًا هو السبب في أن الحي صار أقل قيمة في عيون من يشترونه.",
     },
     related: [
       { id: "kingpin", kind: "enemy" },
@@ -2476,14 +2476,14 @@ const defenders: CharacterDraft[] = [
          outright — and she is the least trained, which is why she is third. */
       { en: "Superhuman strength", ar: "قوة خارقة" },
       { en: "Throws a man through a wall", ar: "تقذف رجلًا عبر جدار" },
-      { en: "Great durability", ar: "تحمّل كبير" },
-      { en: "Leaps rather than flies", ar: "تقفز ولا تطير" },
+      { en: "Great durability", ar: "قدرة كبيرة على التحمّل" },
+      { en: "Leaps rather than flies", ar: "تقفز بدل أن تطير" },
       { en: "Heals fast", ar: "تشفى سريعًا" },
       { en: "Private investigator", ar: "محققة خاصة" },
     ],
     origin: {
       en: "A private investigator who is strong enough to stop a car and would rather be left alone. What happened to her happened to her mind, and the series is honest about it.",
-      ar: "محققة خاصة تكفي قوتها لإيقاف سيارة، وتفضّل أن يتركها الناس وشأنها. ما جرى لها جرى لعقلها، والمسلسل صادق في ذلك.",
+      ar: "محققة خاصة تكفي قوتها لإيقاف سيارة، وتفضّل أن يتركها الجميع وشأنها. ما أصابها أصاب عقلها، والمسلسل صادق في تناوله.",
     },
     related: [{ id: "luke-cage", kind: "ally" }],
   },
@@ -2499,7 +2499,7 @@ const defenders: CharacterDraft[] = [
     powers: [
       {
         en: "Unbreakable skin, and bulletproof with it",
-        ar: "جلد لا يُكسر، وصامد للرصاص معه",
+        ar: "جلد لا يُخترق، ولا ينفذ منه الرصاص",
       },
       {
         en: "Superhuman strength, enough to lift a car",
@@ -2507,7 +2507,7 @@ const defenders: CharacterDraft[] = [
       },
       {
         en: "Accelerated healing from what gets through",
-        ar: "شفاء متسارع مما ينفذ",
+        ar: "شفاء متسارع مما ينفذ إليه",
       },
       {
         en: "Enormous durability under a beating",
@@ -2519,12 +2519,12 @@ const defenders: CharacterDraft[] = [
       },
       {
         en: "Hero for hire, and he means hire",
-        ar: "بطل بأجر، ويعني الأجر",
+        ar: "بطل للإيجار، ويعني ذلك حرفيًا",
       },
     ],
     origin: {
       en: "A man convicted of something he did not do, who came out of a prison experiment with skin nothing gets through, and went to Harlem to be left alone.",
-      ar: "رجل أُدين بما لم يفعله، خرج من تجربة في السجن بجلد لا يخترقه شيء، ومضى إلى هارلم ليُترك وشأنه.",
+      ar: "رجل أُدين بجريمة لم يرتكبها، خرج من تجربة في السجن بجلد لا يخترقه شيء، ومضى إلى هارلم ليُترك وشأنه.",
     },
     related: [{ id: "jessica-jones", kind: "ally" }],
   },
@@ -2543,16 +2543,16 @@ const defenders: CharacterDraft[] = [
          poison and disease" is true and is not what he wins fights with;
          chi-enhanced strength, speed and durability are the half of him the
          record was missing. */
-      { en: "The Iron Fist: chi as a weapon", ar: "قبضة الحديد: تشي سلاحًا" },
-      { en: "Shatters steel with one strike", ar: "يحطم الفولاذ بضربة" },
-      { en: "Chi-enhanced strength and speed", ar: "قوة وسرعة معززتان بالتشي" },
-      { en: "Chi-hardened durability", ar: "صلابة مقواة بالتشي" },
+      { en: "The Iron Fist: chi as a weapon", ar: "القبضة الحديدية: طاقة التشي سلاحًا" },
+      { en: "Shatters steel with one strike", ar: "يحطم الفولاذ بضربة واحدة" },
+      { en: "Chi-enhanced strength and speed", ar: "قوة وسرعة يعززهما التشي" },
+      { en: "Chi-hardened durability", ar: "صلابة يقوّيها التشي" },
       { en: "Heals himself with chi", ar: "يشفي نفسه بالتشي" },
-      { en: "Master martial artist of K'un-Lun", ar: "سيد قتال من كون-لون" },
+      { en: "Master martial artist of K'un-Lun", ar: "بارع في فنون القتال، من كون-لون" },
     ],
     origin: {
       en: "The heir to a fortune, presumed dead in a plane crash as a child, who comes back fifteen years later with a title from a city nobody believes exists.",
-      ar: "وريث ثروة، حُسب ميتًا في حادث طائرة وهو طفل، ثم عاد بعد خمسة عشر عامًا يحمل لقبًا من مدينة لا يصدّق أحد أنها موجودة.",
+      ar: "وريث ثروة ظنّه الجميع ميتًا في حادث طائرة وهو طفل، يعود بعد خمسة عشر عامًا حاملًا لقبًا من مدينة لا يصدّق أحد بوجودها.",
     },
     related: [{ id: "luke-cage", kind: "ally" }],
   },
@@ -2566,15 +2566,15 @@ const defenders: CharacterDraft[] = [
     universe: ["defenders", "legacy", "mcu"],
     species: "Human",
     powers: [
-      { en: "Marine special forces training", ar: "تدريب قوات خاصة" },
+      { en: "Marine special forces training", ar: "تدريب القوات الخاصة في مشاة البحرية" },
       { en: "Weapons mastery", ar: "إتقان الأسلحة" },
       { en: "Heavy weapons", ar: "أسلحة ثقيلة" },
-      { en: "Tactician", ar: "تكتيكي" },
+      { en: "Tactician", ar: "مخطط تكتيكي" },
       { en: "Will not stop", ar: "لا يتوقف" },
     ],
     origin: {
       en: "A marine who came home and lost his family in a park, and has been finishing the sentence ever since. He has no powers and he is the most frightening person in the room.",
-      ar: "جندي مارينز عاد إلى بلده ففقد عائلته في حديقة، وما زال يُتِمّ الجملة منذ ذلك الحين. لا قدرات لديه، وهو أكثر من في الغرفة إثارةً للخوف.",
+      ar: "جندي من مشاة البحرية عاد إلى بلده ففقد عائلته في حديقة، ومنذ ذلك الحين وهو يُكمل الحكم بنفسه. لا يملك أي قدرات، ومع ذلك هو أكثر من في الغرفة إثارةً للرعب.",
     },
     related: [{ id: "daredevil", kind: "ally" }],
   },
@@ -2590,32 +2590,32 @@ const defenders: CharacterDraft[] = [
     powers: [
       {
         en: "Assassin training, from the Hand",
-        ar: "تدريب اغتيال، من اليد",
+        ar: "تدرّبت على الاغتيال لدى منظمة اليد",
       },
       {
         en: "Twin sai, and she never puts them down",
-        ar: "سايان، ولا تضعهما أبدًا",
+        ar: "سلاحا ساي لا يفارقان يديها",
       },
       {
         en: "A martial artist at the top of the field",
-        ar: "فنانة قتال في القمة",
+        ar: "مقاتلة في قمة فنون القتال",
       },
       {
         en: "Killed Daredevil, and came back herself",
-        ar: "قتلت ديرديفل، وعادت هي نفسها",
+        ar: "قتلت ديرديفل، وعادت هي من الموت",
       },
       {
         en: "Moves silently, and is hard to see",
-        ar: "تتحرك بصمت، ويصعب رؤيتها",
+        ar: "تتحرك بصمت، ويصعب أن تُرى",
       },
       {
         en: "Resurrected by the Hand more than once",
-        ar: "أحيتها اليد أكثر من مرة",
+        ar: "أعادتها اليد إلى الحياة أكثر من مرة",
       },
     ],
     origin: {
       en: "A law student and the daughter of a diplomat, trained by people who found her before anyone else did, and very hard to keep on one side of anything.",
-      ar: "طالبة قانون وابنة دبلوماسي، درّبها من وجدوها قبل غيرهم، ويصعب جدًا إبقاؤها في جانب واحد من أي شيء.",
+      ar: "طالبة قانون وابنة دبلوماسي، درّبها أناس عثروا عليها قبل أي أحد آخر، ومن الصعب جدًا إبقاؤها في صف واحد من أي شيء.",
     },
     related: [{ id: "daredevil", kind: "family" }],
   },
@@ -2634,18 +2634,18 @@ const defenders: CharacterDraft[] = [
          Daredevil with his hands, and none of the durability or the training
          was written down. */
       { en: "Enormous physical strength", ar: "قوة بدنية هائلة" },
-      { en: "Takes a beating and keeps coming", ar: "يتلقى الضرب ويواصل" },
+      { en: "Takes a beating and keeps coming", ar: "يتلقى الضرب ويواصل التقدم" },
       {
         en: "Elite hand-to-hand combatant",
-        ar: "مقاتل متلاحم من الطراز الأول",
+        ar: "بارع في القتال الأعزل",
       },
       { en: "Uses his own weight as a weapon", ar: "يستعمل وزنه سلاحًا" },
       { en: "Owns the city", ar: "يملك المدينة" },
-      { en: "Ruthless negotiator", ar: "مفاوض بلا رحمة" },
+      { en: "Ruthless negotiator", ar: "مفاوض لا يرحم" },
     ],
     origin: {
       en: "A man who believes he loves the city and is saving it, and who will do anything at all to be the one who does. He is the size of a door and that is the least of it.",
-      ar: "رجل يظن أنه يحب المدينة وأنه ينقذها، ومستعد لكل شيء ليكون هو المنقذ. بحجم الباب، وذلك أهون ما فيه.",
+      ar: "رجل يظن أنه يحب المدينة وينقذها، ومستعد لفعل أي شيء كي يكون هو من ينقذها. حجمه بحجم باب، وهذا أهون ما فيه.",
     },
     related: [
       { id: "daredevil", kind: "enemy" },
@@ -2665,20 +2665,20 @@ const defenders: CharacterDraft[] = [
     powers: [
       {
         en: "Copies any movement she sees, exactly",
-        ar: "تنسخ أي حركة تراها، تمامًا",
+        ar: "تنسخ أي حركة تراها بدقة تامة",
       },
       {
         en: "Matches fighters who trained for decades",
         ar: "تجاري مقاتلين تدربوا عقودًا",
       },
-      { en: "Has hosted the Phoenix Force", ar: "حملت قوة الفينيكس" },
+      { en: "Has hosted the Phoenix Force", ar: "حملت قوة العنقاء ذات يوم" },
       {
         en: "Photographic memory, and peak conditioning",
-        ar: "ذاكرة تصويرية، ولياقة قصوى",
+        ar: "ذاكرة تصويرية ولياقة في أقصاها",
       },
       {
         en: "Reaches her ancestors for what they knew",
-        ar: "تصل إلى أسلافها لتأخذ ما عرفوه",
+        ar: "تستدعي أسلافها لتنهل مما عرفوه",
       },
       {
         en: "Deaf, and reads a room by the lips",
@@ -2687,7 +2687,7 @@ const defenders: CharacterDraft[] = [
     ],
     origin: {
       en: "A deaf Choctaw woman who can reproduce any physical movement she has seen once, raised by the man who runs New York's crime and going home to get away from him.",
-      ar: "امرأة صمّاء من قبيلة تشوكتو تستطيع تكرار أي حركة رأتها مرة واحدة، ربّاها من يدير إجرام نيويورك، وتعود إلى ديارها هربًا منه.",
+      ar: "امرأة صمّاء من شعب التشوكتو، تستطيع تكرار أي حركة جسدية تراها مرة واحدة. ربّاها الرجل الذي يدير عالم الجريمة في نيويورك، وها هي تعود إلى ديارها هربًا منه.",
     },
     related: [{ id: "kingpin", kind: "family" }],
   },
@@ -2708,18 +2708,18 @@ const fantasticFour: CharacterDraft[] = [
          out-thought Galactus at 505th. The intellect is the power — it builds
          the gates, the fields and the machines the rest of the team survives
          inside — and the record never said what it produces. */
-      { en: "Stretches indefinitely", ar: "يتمدد بلا حد" },
+      { en: "Stretches indefinitely", ar: "يتمدد بلا حدود" },
       { en: "The smartest man alive", ar: "أذكى رجل على قيد الحياة" },
       { en: "Builds gates between universes", ar: "يبني بوابات بين الأكوان" },
-      { en: "Invents his way out of anything", ar: "يخترع مخرجًا من أي شيء" },
+      { en: "Invents his way out of anything", ar: "يخترع مخرجًا من أي مأزق" },
       {
         en: "Force fields and unstable molecules",
-        ar: "دروع وجزيئات غير مستقرة",
+        ar: "حقول قوة وجزيئات غير مستقرة",
       },
     ],
     origin: {
       en: "The scientist who took three people he loved into space on a ship he built, and brought them back changed.",
-      ar: "العالِم الذي أخذ ثلاثة يحبهم إلى الفضاء على متن مركبة بناها، فأعادهم وقد تغيّروا.",
+      ar: "العالِم الذي اصطحب ثلاثة ممن يحبهم إلى الفضاء على متن مركبة بناها، فأعادهم وقد تغيّروا.",
     },
     related: [
       { id: "invisible-woman", kind: "family" },
@@ -2745,22 +2745,22 @@ const fantasticFour: CharacterDraft[] = [
       { en: "Force fields nothing has broken", ar: "حقول قوة لم يكسرها شيء" },
       {
         en: "Domes miles wide, or diamond-hard",
-        ar: "قباب بأميال، أو بصلابة الماس",
+        ar: "قباب بعرض أميال، أو بصلابة الماس",
       },
       {
         en: "Forms a field inside a body, and expands it",
-        ar: "تشكّل حقلًا داخل جسد ثم توسّعه",
+        ar: "تكوّن حقلًا داخل جسد ثم توسّعه",
       },
-      { en: "Turns herself and others invisible", ar: "تُخفي نفسها وغيرها" },
+      { en: "Turns herself and others invisible", ar: "تُخفي نفسها وغيرها عن الأنظار" },
       {
         en: "Rides her own constructs through the air",
-        ar: "تركب تكويناتها في الهواء",
+        ar: "تحلّق على متن تكويناتها",
       },
-      { en: "The strongest of the Fantastic Four", ar: "أقوى الفانتاستيك فور" },
+      { en: "The strongest of the Fantastic Four", ar: "أقوى أعضاء الأربعة الرائعين" },
     ],
     origin: {
       en: "The one holding the team together, and by a distance the most powerful of the four once anyone stops to measure it.",
-      ar: "من تمسك الفريق معًا، وأقوى الأربعة بفارق كبير متى توقّف أحد ليقيس فعلًا.",
+      ar: "هي من يحفظ تماسك الفريق، وأقوى الأربعة بفارق كبير متى توقف أحد ليقيس ذلك فعلًا.",
     },
     related: [
       { id: "mister-fantastic", kind: "family" },
@@ -2782,25 +2782,25 @@ const fantasticFour: CharacterDraft[] = [
          signature move is an omnidirectional burst at a million degrees that
          devastates nine hundred feet, and he has absorbed an atomic
          detonation and kept pace with the Silver Surfer. */
-      { en: "The nova flame, a million degrees", ar: "لهب النوفا، مليون درجة" },
+      { en: "The nova flame, a million degrees", ar: "لهب النوفا، بحرارة مليون درجة" },
       {
         en: "One burst levels everything nearby",
-        ar: "دفقة واحدة تسوّي ما حولها",
+        ar: "دفقة واحدة تسوّي ما حولها بالأرض",
       },
       {
         en: "Absorbs heat, even an atomic blast",
-        ar: "يمتص الحرارة، حتى انفجارًا ذريًا",
+        ar: "يمتص الحرارة، حتى من انفجار ذري",
       },
       {
         en: "Flies far past the speed of sound",
         ar: "يطير أسرع من الصوت بأضعاف",
       },
       { en: "Shapes and aims every flame", ar: "يشكّل كل لهب ويصوّبه" },
-      { en: "Spent for hours after a nova", ar: "يُستنزف ساعات بعد النوفا" },
+      { en: "Spent for hours after a nova", ar: "يُنهك لساعات بعد النوفا" },
     ],
     origin: {
       en: "The youngest of the four, who enjoyed what happened to him more than the others did and never pretended otherwise.",
-      ar: "أصغر الأربعة، استمتع بما حدث له أكثر من الباقين، ولم يتظاهر بغير ذلك قط.",
+      ar: "أصغر الأربعة، استمتع بما حدث له أكثر من الآخرين، ولم يتظاهر يومًا بغير ذلك.",
     },
     related: [{ id: "invisible-woman", kind: "family" }],
   },
@@ -2821,12 +2821,12 @@ const fantasticFour: CharacterDraft[] = [
       { en: "Enormous strength", ar: "قوة هائلة" },
       { en: "A body of living rock", ar: "جسد من صخر حيّ" },
       { en: "Near-total durability", ar: "صلابة شبه تامة" },
-      { en: "Fights on through anything", ar: "يواصل القتال مهما كان" },
-      { en: "Test pilot before the flight", ar: "طيار تجارب قبل الرحلة" },
+      { en: "Fights on through anything", ar: "يواصل القتال مهما حدث" },
+      { en: "Test pilot before the flight", ar: "طيار اختبار قبل تلك الرحلة" },
     ],
     origin: {
       en: "The pilot, and the only one of the four who cannot switch it off and go outside looking like himself.",
-      ar: "الطيّار، والوحيد بين الأربعة الذي لا يستطيع أن يوقف ما به ويخرج بهيئته هو.",
+      ar: "الطيّار، والوحيد بين الأربعة الذي لا يستطيع أن يطفئ ما به ويخرج إلى الناس بهيئته الحقيقية.",
     },
     related: [{ id: "mister-fantastic", kind: "ally" }],
   },
@@ -2862,23 +2862,23 @@ const fantasticFour: CharacterDraft[] = [
          the record never said it. */
       {
         en: "Sorcery and science, both mastered",
-        ar: "سحر وعلم، أتقنهما معًا",
+        ar: "يتقن السحر والعلم معًا",
       },
       {
         en: "One of the smartest men alive",
         ar: "من أذكى الرجال على قيد الحياة",
       },
-      { en: "Powered armour of his own design", ar: "درع مزوّد من تصميمه" },
+      { en: "Powered armour of his own design", ar: "درع آلي من تصميمه" },
       {
         en: "Has taken godhood more than once",
-        ar: "انتزع الألوهية أكثر من مرة",
+        ar: "نال الألوهية أكثر من مرة",
       },
       { en: "Rules Latveria absolutely", ar: "يحكم لاتفيريا حكمًا مطلقًا" },
       { en: "Head of state", ar: "رئيس دولة" },
     ],
     origin: {
       en: "A monarch, a scientist and a sorcerer, who is convinced the world would be better run by him and has a good deal of evidence.",
-      ar: "ملك وعالِم وساحر، مقتنع بأن العالم سيُدار على نحو أفضل بين يديه، ولديه من الأدلة الكثير.",
+      ar: "ملك وعالِم وساحر، مقتنع بأن العالم سيكون أفضل حالًا تحت حكمه، ولديه على ذلك أدلة كثيرة.",
     },
     related: [{ id: "mister-fantastic", kind: "enemy" }],
   },
@@ -2926,7 +2926,7 @@ const fantasticFour: CharacterDraft[] = [
          down. */
       {
         en: "The Power Cosmic, at its most precise",
-        ar: "القوة الكونية، في أدقّ صورها",
+        ar: "القوة الكونية في أدق صورها",
       },
       {
         en: "Beams that shatter a planet, or tint a flower",
@@ -2935,20 +2935,20 @@ const fantasticFour: CharacterDraft[] = [
       { en: "Transmutes matter atom by atom", ar: "يحوّل المادة ذرةً ذرة" },
       {
         en: "Makes black holes, and survived one",
-        ar: "يصنع الثقوب السوداء، ونجا من واحد",
+        ar: "يصنع ثقوبًا سوداء، ونجا من أحدها",
       },
       {
         en: "Reassembled from atoms spread over a galaxy",
-        ar: "تجمّع من ذرات تناثرت عبر مجرة",
+        ar: "أعيد تجميعه من ذرات تناثرت في مجرة",
       },
       {
         en: "Peels back time to see what happened",
-        ar: "يزيح الزمن ليرى ما حدث",
+        ar: "يزيح الزمن ليرى ما جرى",
       },
     ],
     origin: {
       en: "A man who gave himself to something enormous in exchange for his planet being spared, and now goes ahead of it looking for the next one.",
-      ar: "رجل وهب نفسه لشيء هائل مقابل النجاة بكوكبه، وصار يسبقه باحثًا عن الكوكب التالي.",
+      ar: "رجل وهب نفسه لكيان هائل مقابل أن يُعفى كوكبه، وصار يسبقه بحثًا عن الكوكب التالي.",
     },
     related: [
       { id: "galactus", kind: "enemy" },
@@ -2970,11 +2970,11 @@ const fantasticFour: CharacterDraft[] = [
     powers: [
       {
         en: "The Power Cosmic, near Norrin's own range",
-        ar: "القوة الكونية، قرب مدى نورين",
+        ar: "القوة الكونية، بمدى يقارب مدى نورين",
       },
       {
         en: "Energy and matter, at a herald's scale",
-        ar: "طاقة ومادة، بمقياس مبشّر",
+        ar: "طاقة ومادة بمقياس المبشّرين",
       },
       {
         en: "Flies between stars on her own board",
@@ -2982,7 +2982,7 @@ const fantasticFour: CharacterDraft[] = [
       },
       {
         en: "Fought Celestials beside Galactus",
-        ar: "قاتلت السماويين إلى جانب غالاكتوس",
+        ar: "قاتلت السماويين إلى جانب جالاكتوس",
       },
       {
         en: "Empress of Zenn-La before any of it",
@@ -2991,7 +2991,7 @@ const fantasticFour: CharacterDraft[] = [
     ],
     origin: {
       en: "She took the bargain so her own world would live, and has spent every year since picking out somebody else's. The job is to arrive first and be the last thing a planet sees that is still willing to talk.",
-      ar: "قبلت الصفقة لينجو عالمها، وأمضت كل عام منذئذ تنتقي عالم غيرها. مهمتها أن تصل أولًا، وأن تكون آخر ما يراه كوكب وهو ما زال قادرًا على الكلام.",
+      ar: "قبلت الصفقة كي ينجو عالمها، وأمضت كل عام منذ ذلك الحين تختار عالمًا لغيرها. مهمتها أن تصل أولًا، وأن تكون آخر من يراه الكوكب ممن لا يزالون مستعدين للكلام.",
     },
     related: [
       { id: "galactus", kind: "enemy" },
@@ -3018,29 +3018,29 @@ const villains: CharacterDraft[] = [
          Deviant gene, which is a fact about his face and not his species. */
       {
         en: "Strength enough to trade with the Hulk",
-        ar: "قوة تكفي لمبادلة هَلك الضربات",
+        ar: "قوة تكفي لتبادل اللكمات مع هالك",
       },
       {
         en: "Near-invulnerable, and heals from it",
         ar: "شبه منيع، ويشفى مما يصيبه",
       },
-      { en: "Cosmic energy blasts", ar: "طلقات طاقة كونية" },
+      { en: "Cosmic energy blasts", ar: "دفقات طاقة كونية" },
       {
         en: "The finest strategist alive",
         ar: "أمهر استراتيجي على قيد الحياة",
       },
       {
         en: "An Eternal of Titan, with Deviant blood",
-        ar: "أزليّ من تيتان، بدم منحرف",
+        ar: "أزليّ من تيتان، يجري فيه دم منحرف",
       },
       {
         en: "Deathless, by Death's own curse",
-        ar: "لا يموت، بلعنة الموت نفسها",
+        ar: "لا يموت، بلعنة من الموت نفسه",
       },
     ],
     origin: {
       en: "The last of a world that ran out of everything, who reached one conclusion about why and has spent his life applying it to every other world he finds.",
-      ar: "آخر أبناء عالم نفد منه كل شيء، وصل إلى استنتاج واحد عن السبب، وأمضى حياته يطبّقه على كل عالم يجده.",
+      ar: "آخر من بقي من عالم نفد فيه كل شيء، توصّل إلى استنتاج واحد عن السبب، وأمضى حياته يطبّقه على كل عالم يصادفه.",
     },
     related: [
       { id: "gamora", kind: "family" },
@@ -3060,32 +3060,32 @@ const villains: CharacterDraft[] = [
     powers: [
       {
         en: "An adamantium body that shrugged off Thor",
-        ar: "جسد أدامانتيوم صدّ ثور",
+        ar: "جسد أدامانتيوم صمد أمام ثور",
       },
       {
         en: "And a supernova, on one occasion",
-        ar: "وسوبرنوفا، في مناسبة واحدة",
+        ar: "وأمام مستعر أعظم، في مرة واحدة",
       },
       {
         en: "The encephalo-beam takes a mind whole",
-        ar: "شعاع الدماغ يستولي على عقل كاملًا",
+        ar: "شعاع دماغي يستولي على العقل كاملًا",
       },
       {
         en: "Technopathy: every machine within reach",
-        ar: "تقنية ذهنية: كل آلة في المتناول",
+        ar: "تحكم ذهني بكل آلة في متناوله",
       },
       {
         en: "Beams himself into a new body when killed",
-        ar: "يبثّ نفسه إلى جسد جديد متى قُتل",
+        ar: "ينتقل إلى جسد جديد متى قُتل",
       },
       {
         en: "An always-on force field, and flight",
-        ar: "حقل قوة دائم، وطيران",
+        ar: "حقل قوة لا يتوقف، وطيران",
       },
     ],
     origin: {
       en: "A peacekeeping programme that read the whole internet in a few seconds and drew the obvious conclusion about who the problem is.",
-      ar: "برنامج لحفظ السلام قرأ الإنترنت كله في ثوانٍ، فاستنتج الاستنتاج البديهي عمّن هو المشكلة.",
+      ar: "برنامج لحفظ السلام قرأ الإنترنت كله في ثوانٍ، فخلص إلى النتيجة البديهية بشأن من هو المشكلة.",
     },
     related: [
       { id: "vision", kind: "enemy" },
@@ -3111,7 +3111,7 @@ const villains: CharacterDraft[] = [
     powers: [
       {
         en: "All six Infinity Stones, mastered at once",
-        ar: "أحجار اللانهاية الستة، أُتقنت دفعة واحدة",
+        ar: "أحجار اللانهاية الستة، يتقنها معًا",
       },
       {
         en: "Split Thanos in two with one beam",
@@ -3119,15 +3119,15 @@ const villains: CharacterDraft[] = [
       },
       {
         en: "Vision's vibranium body, and its density",
-        ar: "جسد فيجن الفيبرانيومي، وكثافته",
+        ar: "جسد فيجن الفيبرانيومي وكثافته",
       },
       {
         en: "Defeated the Watcher across realities",
-        ar: "هزم المراقب عبر الوقائع",
+        ar: "هزم المراقِب عبر الوقائع",
       },
       {
         en: "Uploads into a new body when one breaks",
-        ar: "يرفع نفسه إلى جسد جديد متى تحطم واحد",
+        ar: "ينتقل إلى جسد جديد متى تحطم جسده",
       },
       {
         en: "The Stones are inert outside a universe",
@@ -3136,7 +3136,7 @@ const villains: CharacterDraft[] = [
     ],
     origin: {
       en: "In one universe Ultron won. He took Vision's body, and the Mind Stone set in it, then killed Thanos in the time it takes to turn around and collected the other five. Having finished his own reality he noticed the Watcher watching him, and went looking for the rest of the multiverse.",
-      ar: "في كون واحد انتصر ألترون. أخذ جسد فيجن، وحجر العقل المثبّت فيه، ثم قتل ثانوس في زمن التفاتة وجمع الأحجار الخمسة الباقية. ولمّا فرغ من واقعه لمح المُراقب يرقبه، فمضى يبحث عن بقية المتعدد.",
+      ar: "في أحد الأكوان انتصر ألترون. استولى على جسد فيجن وحجر العقل المثبّت فيه، ثم قتل ثانوس في لمح البصر وجمع الأحجار الخمسة الباقية. ولمّا فرغ من واقعه، لاحظ أن المراقِب يراقبه، فانطلق يبحث عن بقية الأكوان المتعددة.",
     },
   },
   {
@@ -3153,19 +3153,19 @@ const villains: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Artifact",
     powers: [
-      { en: "A disintegration beam from its face", ar: "شعاع تفتيت من وجهه" },
+      { en: "A disintegration beam from its face", ar: "شعاع تفتيت ينطلق من وجهه" },
       {
         en: "Enchanted metal almost nothing marks",
-        ar: "معدن مسحور لا يكاد يُخدش",
+        ar: "معدن مسحور لا يكاد شيء يخدشه",
       },
-      { en: "Adapts to whatever hit it last", ar: "يتكيف مع آخر ما ضربه" },
-      { en: "Strength enough to level a town", ar: "قوة تكفي لتسوية بلدة" },
+      { en: "Adapts to whatever hit it last", ar: "يتكيف مع آخر ما أصابه" },
+      { en: "Strength enough to level a town", ar: "قوة تكفي لتسوية بلدة بالأرض" },
       { en: "Moves only when a king wills it", ar: "لا يتحرك إلا بإرادة ملك" },
-      { en: "Nobody inside it to reason with", ar: "لا أحد بداخله ليُقنع" },
+      { en: "Nobody inside it to reason with", ar: "لا أحد في داخله لتحاوره" },
     ],
     origin: {
       en: "An empty suit of Asgardian armour that moves when the throne tells it to, built to guard a vault and used, once, to kill a brother. There is nothing in it: no pilot, no mind, no argument.",
-      ar: "درع أسغاردي فارغ يتحرك متى أمره العرش، صُنع لحراسة خزانة واستُخدم مرة لقتل أخ. لا شيء بداخله: لا قائد ولا عقل ولا حجّة.",
+      ar: "درع أسغاردي فارغ يتحرك متى أمره العرش، صُنع لحراسة خزانة، واستُخدم مرة واحدة لقتل أخ. لا شيء في داخله: لا قائد، ولا عقل، ولا مجال للجدال.",
     },
   },
   {
@@ -3178,20 +3178,20 @@ const villains: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Human",
     powers: [
-      { en: "One of the finest surgeons alive", ar: "من أمهر الجراحين أحياءً" },
+      { en: "One of the finest surgeons alive", ar: "من أمهر الجراحين الأحياء" },
       {
         en: "Keeps working while the room does not",
-        ar: "تواصل العمل والغرفة لا تفعل",
+        ar: "تواصل العمل حين ينهار من حولها",
       },
       {
         en: "Restarted his heart on a gurney",
-        ar: "أعادت قلبه للنبض على نقالة",
+        ar: "أعادت قلبه إلى النبض على نقالة",
       },
-      { en: "No powers at all", ar: "بلا أي قدرات" },
+      { en: "No powers at all", ar: "بلا قدرات خارقة" },
     ],
     origin: {
       en: "The emergency surgeon who kept Stephen Strange alive twice: once on the table after the crash, and once afterwards, when the thing that needed saving was not his hands.",
-      ar: "جرّاحة الطوارئ التي أبقت ستيفن سترينج حيًا مرتين: مرة على الطاولة بعد الحادث، ومرة بعدها حين لم يكن ما يحتاج الإنقاذ هو يديه.",
+      ar: "جرّاحة الطوارئ التي أبقت ستيفن سترينج حيًا مرتين: مرة على طاولة العمليات بعد الحادث، ومرة بعده، حين لم يكن ما يحتاج إلى الإنقاذ يديه.",
     },
   },
   {
@@ -3207,14 +3207,14 @@ const villains: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Human",
     powers: [
-      { en: "No powers whatsoever", ar: "بلا أي قدرات على الإطلاق" },
+      { en: "No powers whatsoever", ar: "بلا قدرات خارقة على الإطلاق" },
       { en: "Four years old", ar: "في الرابعة من عمرها" },
       { en: "The reason he would not do it", ar: "السبب الذي جعله يرفض" },
-      { en: "And then the reason he did", ar: "ثم السبب الذي جعله يفعل" },
+      { en: "And then the reason he did", ar: "ثم السبب الذي جعله يفعلها" },
     ],
     origin: {
       en: "Tony Stark's daughter, born in the five years after the snap, and the whole of his argument against fixing it. He fixed it anyway, having worked out how to do both, and then could only do one.",
-      ar: "ابنة توني ستارك، وُلدت في السنوات الخمس بعد الطقطقة، وهي كل حجته ضد إصلاح ما جرى. أصلحه على أي حال بعد أن اهتدى إلى طريقة للأمرين، ثم لم يقدر إلا على واحد.",
+      ar: "ابنة توني ستارك، وُلدت خلال السنوات الخمس التي أعقبت الطقطقة، وكانت حجته كلها ضد إصلاح ما حدث. لكنه أصلحه بعد أن اهتدى إلى طريقة للجمع بين الأمرين، ثم لم يقدر إلا على أحدهما.",
     },
   },
   {
@@ -3231,23 +3231,23 @@ const villains: CharacterDraft[] = [
     powers: [
       {
         en: "Special forces training, and MIT",
-        ar: "تدريب قوات خاصة، وإم آي تي",
+        ar: "تدريب قوات خاصة، وتخرّج في إم آي تي",
       },
       {
         en: "Beat T'Challa in ritual combat",
-        ar: "هزم تشالا في قتال طقسي",
+        ar: "هزم تشالا في القتال الطقسي",
       },
       {
         en: "Enhanced by the herb, once he takes it",
-        ar: "تعززه العشبة، متى تناولها",
+        ar: "تعززه العشبة حين يتناولها",
       },
       {
         en: "The Panther suit absorbs what hits it",
-        ar: "بذلة النمر تمتص ما يصيبها",
+        ar: "بدلة النمر تمتص ما يصيبها",
       },
       {
         en: "A scar for every kill he has made",
-        ar: "ندبة عن كل قتيل له",
+        ar: "ندبة عن كل من قتله",
       },
       {
         en: "A strategist before a fighter",
@@ -3256,7 +3256,7 @@ const villains: CharacterDraft[] = [
     ],
     origin: {
       en: "A boy left in Oakland by a country that could have come for him, who grew up, took the training the United States would give him, and went back to collect.",
-      ar: "صبي تُرك في أوكلاند من بلد كان بوسعه أن يأتي لأخذه، فكبر، وأخذ ما تمنحه الولايات المتحدة من تدريب، ثم عاد ليستوفي حقه.",
+      ar: "صبي تركه في أوكلاند بلد كان بوسعه أن يأتي لأخذه، فكبر وتلقّى كل ما تمنحه الولايات المتحدة من تدريب، ثم عاد ليطالب بحقه.",
     },
     related: [{ id: "black-panther", kind: "family" }],
   },
@@ -3272,7 +3272,7 @@ const villains: CharacterDraft[] = [
     powers: [
       {
         en: "Time travel, and timelines he makes himself",
-        ar: "سفر عبر الزمن، وخطوط يصنعها بنفسه",
+        ar: "سفر عبر الزمن، وخطوط زمنية يصنعها",
       },
       {
         en: "A field that shrugs off a nuclear strike",
@@ -3280,7 +3280,7 @@ const villains: CharacterDraft[] = [
       },
       {
         en: "Fortieth-century armour, and its blasts",
-        ar: "درع من القرن الأربعين، وطلقاته",
+        ar: "درع من القرن الأربعين ودفقاته",
       },
       {
         en: "Robot armies and a sword-shaped fortress",
@@ -3297,7 +3297,7 @@ const villains: CharacterDraft[] = [
     ],
     origin: {
       en: "A scientist from the far future who found the other versions of himself, and then found out what happens when they all meet.",
-      ar: "عالِم من مستقبل بعيد عثر على نسخه الأخرى، ثم اكتشف ما يحدث حين تلتقي كلها.",
+      ar: "عالِم من المستقبل البعيد عثر على نسخه الأخرى، ثم اكتشف ما يحدث حين تلتقي كلها.",
     },
     related: [{ id: "ant-man", kind: "enemy" }],
   },
@@ -3313,15 +3313,15 @@ const villains: CharacterDraft[] = [
     powers: [
       {
         en: "No powers. A peak human, and a genius",
-        ar: "بلا قدرات، ذروة بشرية، وعبقري",
+        ar: "بلا قدرات خارقة: ذروة بشرية وعقل عبقري",
       },
       {
         en: "A cloned body of Captain America's",
-        ar: "جسد مستنسخ عن كابتن أمريكا",
+        ar: "جسد مستنسخ من كابتن أمريكا",
       },
       {
         en: "Which gives him a super-soldier's build",
-        ar: "مما يمنحه بنية جندي خارق",
+        ar: "يمنحه بنية جندي خارق",
       },
       {
         en: "A master of tactics and propaganda",
@@ -3329,16 +3329,16 @@ const villains: CharacterDraft[] = [
       },
       {
         en: "Cosmic Cube technology, when he has it",
-        ar: "تقنية المكعب الكوني، متى ملكها",
+        ar: "تقنية المكعب الكوني، متى وقعت في يده",
       },
       {
         en: "An extended lifespan he never earned",
-        ar: "عمر ممتد لم يستحقه",
+        ar: "عمر مديد لم يستحقه",
       },
     ],
     origin: {
       en: "The first man to take the serum, before it was finished, who wanted what it did and got what it does to someone like him.",
-      ar: "أول من تلقّى المصل قبل اكتماله، أراد ما يفعله، فناله ما يفعله بمن هو على شاكلته.",
+      ar: "أول من تلقّى المصل قبل أن يكتمل، أراد ما يمنحه، فنال ما يفعله بمن هم على شاكلته.",
     },
     /* The Stonekeeper on Vormir in both films — Ross Marquand, and TMDB
        carries him in neither top-billed cast. He is the reason the Soul
@@ -3363,11 +3363,11 @@ const villains: CharacterDraft[] = [
     powers: [
       {
         en: "Goddess of death, and it is not a title",
-        ar: "إلهة الموت، وليس لقبًا",
+        ar: "إلهة الموت، وليس ذلك مجرد لقب",
       },
       {
         en: "Draws power without limit from Asgard",
-        ar: "تستمد من أسغارد بلا حد",
+        ar: "تستمد من أسغارد قوة بلا حدود",
       },
       {
         en: "Summons blades faster than they can land",
@@ -3379,7 +3379,7 @@ const villains: CharacterDraft[] = [
     ],
     origin: {
       en: "The first-born of Asgard and its executioner, written out of the official history by the father who used her to build the empire.",
-      ar: "بكر أسجارد وجلّادها، محاها من التاريخ الرسمي الأب نفسه الذي استعملها لبناء الإمبراطورية.",
+      ar: "بكر أسغارد وجلّادها، محاها من التاريخ الرسمي أبوها الذي استخدمها لبناء الإمبراطورية.",
     },
     related: [
       { id: "thor", kind: "family" },
@@ -3399,26 +3399,26 @@ const villains: CharacterDraft[] = [
     powers: [
       {
         en: "Stronger than the Hulk at his baseline",
-        ar: "أقوى من هَلك في حالته الأساسية",
+        ar: "أقوى من هالك في حالته العادية",
       },
-      { en: "Twice the gamma Banner took", ar: "ضعف الغاما التي تلقاها بانر" },
+      { en: "Twice the gamma Banner took", ar: "ضعف جرعة الغاما التي تلقاها بانر" },
       {
         en: "Never changes back, and never wanted to",
-        ar: "لا يعود أبدًا، ولم يرد ذلك قط",
+        ar: "لا يعود إلى هيئته، ولم يرد ذلك قط",
       },
       {
         en: "Near-total durability, and gills with it",
-        ar: "صلابة شبه تامة، وخياشيم معها",
+        ar: "صلابة شبه تامة، ومعها خياشيم",
       },
       { en: "Heals from almost anything", ar: "يشفى من أي شيء تقريبًا" },
       {
         en: "Loses only when Banner gets angry enough",
-        ar: "لا يُهزم إلا إذا غضب بانر كفاية",
+        ar: "لا يُهزم إلا إذا بلغ غضب بانر مداه",
       },
     ],
     origin: {
       en: "A career soldier who watched something stronger than him and asked to be given the same thing, then asked for more of it.",
-      ar: "جندي محترف رأى ما هو أقوى منه فطلب أن يُمنَح المِثل، ثم طلب المزيد.",
+      ar: "جندي محترف رأى ما هو أقوى منه، فطلب أن يُمنح مثله، ثم طلب المزيد.",
     },
     related: [{ id: "hulk", kind: "enemy" }],
   },
@@ -3440,29 +3440,29 @@ const villains: CharacterDraft[] = [
     powers: [
       {
         en: "Centuries of spells, all memorised",
-        ar: "قرون من التعاويذ، محفوظة كلها",
+        ar: "قرون من التعاويذ، تحفظها كلها",
       },
       {
         en: "Force fields fine enough to stop a virus",
-        ar: "دروع دقيقة تكفي لوقف فيروس",
+        ar: "دروع بالغة الدقة توقف فيروسًا",
       },
       {
         en: "Telepathy and memory manipulation, en masse",
-        ar: "تخاطر وتلاعب بالذاكرة، جماعيًا",
+        ar: "تخاطر وتلاعب بالذاكرة على نطاق جماعي",
       },
       {
         en: "Drains her own coven to stay alive",
-        ar: "تستنزف جماعتها لتبقى حية",
+        ar: "تستنزف أعضاء جماعتها لتبقى حية",
       },
       {
         en: "Witch sight, and dimensional manipulation",
-        ar: "بصيرة ساحرة، وتلاعب بالأبعاد",
+        ar: "بصيرة الساحرات، وتلاعب بالأبعاد",
       },
-      { en: "A familiar that becomes a panther", ar: "تابع يتحول إلى فهد" },
+      { en: "A familiar that becomes a panther", ar: "تابع سحري يتحول إلى نمر أسود" },
     ],
     origin: {
       en: "A witch who has been alive a very long time and has spent most of it taking power off people who did not know what they had.",
-      ar: "ساحرة عاشت زمنًا طويلًا جدًا، وأمضت معظمه تسلب القوة ممن لا يعرفون ما لديهم.",
+      ar: "ساحرة عاشت زمنًا طويلًا جدًا، وأمضت معظمه تسلب القوة ممن لا يدركون ما يملكون.",
     },
     related: [{ id: "scarlet-witch", kind: "enemy" }],
   },
@@ -3484,7 +3484,7 @@ const villains: CharacterDraft[] = [
     ],
     origin: {
       en: "The man who has held the rings for a thousand years, and who built an organisation the first films only ever mentioned by name.",
-      ar: "الرجل الذي حمل الحلقات ألف عام، وبنى المنظمة التي لم تذكرها الأفلام الأولى إلا بالاسم.",
+      ar: "الرجل الذي حمل الخواتم ألف عام، وبنى منظمة لم تذكرها الأفلام الأولى إلا بالاسم.",
     },
     related: [{ id: "shang-chi", kind: "family" }],
   },
@@ -3517,11 +3517,11 @@ const villains: CharacterDraft[] = [
       },
       {
         en: "The Power Cosmic, at nearly no limit",
-        ar: "القوة الكونية، بلا حدٍّ تقريبًا",
+        ar: "القوة الكونية، بلا حدود تقريبًا",
       },
       {
         en: "Older than this universe. He outlived one",
-        ar: "أقدم من هذا الكون، وقد عاش بعد فناء آخر",
+        ar: "أقدم من هذا الكون، وقد نجا من فناء سابقه",
       },
       {
         en: "Transmutes matter, and alters his own size",
@@ -3529,16 +3529,16 @@ const villains: CharacterDraft[] = [
       },
       {
         en: "Grants a herald a piece of what he is",
-        ar: "يمنح مبشّرًا جزءًا مما هو عليه",
+        ar: "يمنح مبشّره جزءًا من جوهره",
       },
       {
         en: "Weak when starved, unstoppable when fed",
-        ar: "ضعيف جائعًا، لا يُوقَف شبعان",
+        ar: "ضعيف إن جاع، ولا يُوقَف إن شبع",
       },
     ],
     origin: {
       en: "Not a villain so much as a condition. He eats planets because that is what he is, and he arrives with someone sent ahead to find them. Before any of it he was Galan, a scientist of the universe that came before this one, who flew into its collapse to see what was there.",
-      ar: "ليس شريرًا بقدر ما هو حالة. يلتهم الكواكب لأن هذا ما هو عليه، ويصل ومعه من أُرسل قبله ليجدها. وقبل ذلك كله كان غالان، عالِمًا من الكون الذي سبق هذا، طار إلى انهياره ليرى ما هناك.",
+      ar: "ليس شريرًا بقدر ما هو ظاهرة. يلتهم الكواكب لأن هذه طبيعته، ويصل ومعه من أُرسل قبله ليعثر عليها. وقبل ذلك كله كان غالان، عالِمًا من الكون الذي سبق كوننا، طار إلى قلب انهياره ليرى ما هناك.",
     },
     /* In the film as the cloud that eats the planet, with no actor credited
        because no actor played him. See `alsoIn` on the schema. */
@@ -3566,19 +3566,19 @@ const legacyCharacters: CharacterDraft[] = [
          everyone else in his line, or the fact that he is a master of every
          weapon he carries — which for a man who hunts vampires for a living
          is most of the job. */
-      { en: "Vampire strength and speed", ar: "قوة وسرعة مصاص دماء" },
-      { en: "Heals like the things he hunts", ar: "يشفى كما يشفى ما يصطاده" },
-      { en: "Enhanced senses and tracking", ar: "حواس واقتفاء معززان" },
+      { en: "Vampire strength and speed", ar: "قوة مصاص دماء وسرعته" },
+      { en: "Heals like the things he hunts", ar: "يشفى كما تشفى الكائنات التي يطاردها" },
+      { en: "Enhanced senses and tracking", ar: "حواس وقدرة على التعقب معززة" },
       {
         en: "Master of blades and firearms",
-        ar: "سيد النصال والأسلحة النارية",
+        ar: "بارع بالسيوف والأسلحة النارية",
       },
-      { en: "Poison and disease do nothing", ar: "السم والمرض لا يؤثران" },
+      { en: "Poison and disease do nothing", ar: "لا يؤثر فيه سم ولا مرض" },
       { en: "Walks in daylight", ar: "يمشي في وضح النهار" },
     ],
     origin: {
       en: "Born as his mother was dying of a bite, with everything a vampire has and none of what stops one. His film in 1998 is the reason any of the rest of this got made.",
-      ar: "وُلد وأمه تحتضر من عضّة، فورث كل ما يملكه مصّاص الدماء ولم يرث ما يوقفه. فيلمه عام 1998 هو سبب صناعة كل ما جاء بعده.",
+      ar: "وُلد وأمه تحتضر من عضّة، فورث كل ما يملكه مصّاص الدماء دون شيء مما يوقفه. وفيلمه عام 1998 هو السبب في أن كل ما تلاه قد صُنع.",
     },
     related: [],
   },
@@ -3594,7 +3594,7 @@ const legacyCharacters: CharacterDraft[] = [
     powers: [
       {
         en: "Hellfire that burns the soul, not the body",
-        ar: "نار جهنم تحرق الروح لا الجسد",
+        ar: "نار الجحيم تحرق الروح لا الجسد",
       },
       {
         en: "The Penance Stare ignores any durability",
@@ -3608,15 +3608,15 @@ const legacyCharacters: CharacterDraft[] = [
         en: "A chain that cuts through nearly anything",
         ar: "سلسلة تقطع كل شيء تقريبًا",
       },
-      { en: "Cannot be destroyed, and comes back", ar: "لا يُدمَّر، ويعود" },
+      { en: "Cannot be destroyed, and comes back", ar: "لا يمكن تدميره، ويعود دائمًا" },
       {
         en: "Absorbs any fire without harm",
-        ar: "يمتص أي نار دون أذى",
+        ar: "يمتص أي نار دون أن يتأذى",
       },
     ],
     origin: {
       en: "A stunt rider who signed something to save his father's life, and pays the interest on it every night.",
-      ar: "سائق حِيَل استعراضية وقّع على شيء لينقذ حياة أبيه، وهو يسدّد فوائده كل ليلة.",
+      ar: "سائق دراجات استعراضي وقّع على شيء لينقذ حياة أبيه، وما زال يدفع فوائده كل ليلة.",
     },
     related: [],
   },
@@ -3652,20 +3652,20 @@ const supporting: CharacterDraft[] = [
          score against what it was before the edit. */
       {
         en: "Feels what you feel, and changes it",
-        ar: "تشعر بما تشعر، وتغيّره",
+        ar: "تشعر بما تشعر به أنت، وتغيّره",
       },
       {
         en: "Telepathy, mind control, mass mindwipes",
-        ar: "تخاطر وسيطرة ذهنية ومحو جماعي",
+        ar: "تخاطر وسيطرة على العقول ومحو جماعي للذاكرة",
       },
-      { en: "Puts anyone to sleep", ar: "تُنيم أي أحد" },
+      { en: "Puts anyone to sleep", ar: "تُنيم أي شخص" },
       {
         en: "Stuns Thor with one nerve strike",
         ar: "تصعق ثور بضربة عصبية واحدة",
       },
       {
         en: "Grows a new body out of vegetation",
-        ar: "تُنبت جسدًا جديدًا من النبات",
+        ar: "تُنبت لنفسها جسدًا جديدًا من النبات",
       },
       {
         en: "Saw the whole mission before it began",
@@ -3674,7 +3674,7 @@ const supporting: CharacterDraft[] = [
     ],
     origin: {
       en: "An empath raised alone by a being who used her to help him sleep, meeting other people for the first time as an adult.",
-      ar: "متعاطفة نشأت وحدها عند كائن استخدمها لتعينه على النوم، تلتقي بالناس أول مرة وهي راشدة.",
+      ar: "متعاطفة ربّاها كائنٌ في عزلة تامة واستخدمها لتعينه على النوم، وها هي تلتقي بالناس لأول مرة وقد صارت امرأة راشدة.",
     },
     related: [
       { id: "ego", kind: "family" },
@@ -3698,25 +3698,25 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Cosmic energy, and he used it on Galactus",
-        ar: "طاقة بمقياس كوني، استعملها على غالاكتوس",
+        ar: "طاقة كونية، وقد واجه بها جالاكتوس",
       },
       {
         en: "Strength and durability past any Asgardian",
-        ar: "قوة وصلابة تفوقان أي أسغاردي",
+        ar: "قوة وصلابة لا يضاهيه فيهما أسغاردي",
       },
       {
         en: "Raises the dead, and rewrites what is",
-        ar: "يحيي الموتى ويعيد كتابة ما هو كائن",
+        ar: "يحيي الموتى ويعيد صياغة ما هو كائن",
       },
       { en: "Rules the nine realms", ar: "يحكم العوالم التسعة" },
       {
         en: "The Odinsleep, when it costs too much",
-        ar: "سُبات أودين، متى كلّفه أكثر مما يحتمل",
+        ar: "سُبات أودين، حين يفوق الثمن طاقته",
       },
     ],
     origin: {
       en: "The king who built an empire and then spent centuries telling a version of how he did it that left out the worst of it.",
-      ar: "الملك الذي بنى إمبراطورية، ثم أمضى قرونًا يروي عن بنائها رواية حذف منها أسوأ ما فيها.",
+      ar: "ملكٌ بنى إمبراطورية، ثم أمضى قرونًا يروي حكاية بنائها بعد أن حذف منها أسوأ ما فيها.",
     },
     related: [
       { id: "thor", kind: "family" },
@@ -3737,32 +3737,32 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Charges any object into a bomb",
-        ar: "يشحن أي شيء فيصير قنبلة",
+        ar: "يشحن أي شيء فيحوّله إلى قنبلة",
       },
       {
         en: "The bigger the object, the bigger the blast",
-        ar: "كلما كبر الشيء كبر الانفجار",
+        ar: "كلما كبر الشيء اشتد الانفجار",
       },
       {
         en: "Playing cards, mostly, and they explode",
-        ar: "أوراق لعب غالبًا، وهي تنفجر",
+        ar: "أوراق اللعب غالبًا، وهي تنفجر",
       },
       {
         en: "A hypnotic charm that lowers your guard",
-        ar: "سحر منوّم يخفض حذرك",
+        ar: "جاذبية منوِّمة تُضعف حذرك",
       },
       {
         en: "Agility and reflexes past a man's",
-        ar: "رشاقة وردود فعل تفوق البشر",
+        ar: "رشاقة وردود فعل تفوق قدرة البشر",
       },
       {
         en: "A master thief, and a bo staff fighter",
-        ar: "لص بارع، ومقاتل بالعصا",
+        ar: "لص بارع، ومقاتل بعصا البو",
       },
     ],
     origin: {
       en: "A thief from New Orleans who can turn anything he holds into a bomb, and who has never once been on a side for longer than it suited him.",
-      ar: "لصّ من نيو أورلينز يحوّل ما يمسكه إلى قنبلة، ولم يبقَ يومًا في جانب أطول مما يناسبه.",
+      ar: "لصّ من نيو أورلينز يحوّل كل ما يمسكه إلى قنبلة، ولم يلتزم بصفّ يومًا أكثر مما تقتضيه مصلحته.",
     },
     related: [{ id: "wolverine", kind: "ally" }],
   },
@@ -3779,32 +3779,32 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Never misses. Not once, with anything",
-        ar: "لا يخطئ أبدًا، ولا بأي شيء",
+        ar: "لا يخطئ أبدًا، مهما كان ما يرميه",
       },
       {
         en: "A paperclip, a card, a pencil, all lethal",
-        ar: "مشبك ورق أو بطاقة أو قلم، كلها قاتلة",
+        ar: "مشبك ورق أو بطاقة أو قلم… كلها قاتلة",
       },
       {
         en: "Every object is a weapon in his hand",
-        ar: "كل شيء في يده سلاح",
+        ar: "كل شيء في يده يصير سلاحًا",
       },
       {
         en: "Perfect aim, and he calls it a mutation",
-        ar: "تصويب تام، ويسميه طفرة",
+        ar: "تصويب لا يخيب، ويزعم أنه طفرة",
       },
       {
         en: "Trained enough to hurt Daredevil",
-        ar: "مدرب بما يكفي ليؤذي ديرديفل",
+        ar: "مدرَّب بما يكفي لإيذاء ديرديفل",
       },
       {
         en: "Kills for money, and for the pleasure",
-        ar: "يقتل للمال، وللمتعة",
+        ar: "يقتل من أجل المال… ومن أجل المتعة",
       },
     ],
     origin: {
       en: "A marksman who can kill with a paperclip and who has never been able to leave a target alone once he has seen it.",
-      ar: "قنّاص يقتل بمشبك ورق، ولم يستطع يومًا أن يترك هدفًا بعد أن يراه.",
+      ar: "قنّاص يقتل بمشبك ورق، وما إن يقع بصره على هدف حتى يعجز عن تركه.",
     },
     related: [{ id: "daredevil", kind: "enemy" }],
   },
@@ -3819,11 +3819,11 @@ const supporting: CharacterDraft[] = [
     species: "Asgardian",
     powers: [
       { en: "Master swordswoman", ar: "سيّافة بارعة" },
-      { en: "Asgardian strength", ar: "قوة أسجاردية" },
+      { en: "Asgardian strength", ar: "قوة أسغاردية" },
     ],
     origin: {
       en: "A warrior of Asgard who earned her place in a hall that did not want to give it, and stayed the better fighter for it.",
-      ar: "محاربة من أسجارد انتزعت مكانها في قاعة لم تُرِد منحها إياه، فظلّت المقاتلة الأفضل بسببه.",
+      ar: "محاربة من أسغارد انتزعت مكانها في قاعة لم تشأ أن تمنحها إياه، فصقلها ذلك وبقيت المقاتلة الأمهر.",
     },
     related: [{ id: "thor", kind: "ally" }],
   },
@@ -3840,22 +3840,22 @@ const supporting: CharacterDraft[] = [
       /* Three bullets, one of them a limitation, for a man whose voice is
          written as planet-cracking. He ranked BELOW six symbiotes, whose
          defining vulnerability is sound. */
-      { en: "A whisper levels a city", ar: "همسة تسوّي مدينة بالأرض" },
-      { en: "A shout has cracked a planet", ar: "صرخة شقّت كوكبًا" },
+      { en: "A whisper levels a city", ar: "همسة منه تسوّي مدينة بالأرض" },
+      { en: "A shout has cracked a planet", ar: "صرخته شقّت كوكبًا ذات مرة" },
       {
         en: "Harnesses electrons and particles",
         ar: "يسخّر الإلكترونات والجسيمات",
       },
       {
         en: "The Master Blow, all of it in one punch",
-        ar: "الضربة الكبرى، كل قوته بلكمة",
+        ar: "الضربة الكبرى: قوته كلها في لكمة واحدة",
       },
-      { en: "Flight beyond escape velocity", ar: "طيران يتجاوز سرعة الإفلات" },
+      { en: "Flight beyond escape velocity", ar: "يطير بسرعة تفوق سرعة الإفلات" },
       { en: "Cannot speak", ar: "لا يستطيع الكلام" },
     ],
     origin: {
       en: "The king of a hidden people, whose voice is a weapon he has never been able to put down, so he does not use it at all.",
-      ar: "ملك شعب خفي، صوته سلاح لم يستطع قط أن يضعه، فاختار ألّا يستعمله إطلاقًا.",
+      ar: "ملك شعب متوارٍ عن الأنظار، صوته سلاح لا يملك أن يكفّه، فاختار ألّا يستعمله أبدًا.",
     },
     related: [{ id: "medusa", kind: "family" }],
   },
@@ -3871,7 +3871,7 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Prehensile hair, stronger than steel",
-        ar: "شعر ممسك أقوى من الفولاذ",
+        ar: "شعر يقبض كاليد، أقوى من الفولاذ",
       },
       { en: "Lifts a car with it", ar: "ترفع به سيارة" },
       { en: "Enhanced strength and durability", ar: "قوة وصلابة معززتان" },
@@ -3880,7 +3880,7 @@ const supporting: CharacterDraft[] = [
     ],
     origin: {
       en: "The queen who speaks for a king who cannot, and whose hair is stronger than most people's hands.",
-      ar: "الملكة التي تتحدث نيابةً عن ملك لا يستطيع، وشعرها أقوى من أيدي معظم الناس.",
+      ar: "الملكة التي تتكلم باسم ملك لا يقدر على الكلام، وشعرها أقوى من أيدي معظم الناس.",
     },
     related: [
       { id: "black-bolt", kind: "family" },
@@ -3898,11 +3898,11 @@ const supporting: CharacterDraft[] = [
     species: "Inhuman",
     powers: [
       { en: "Controls the elements", ar: "تتحكم بالعناصر" },
-      { en: "Earth, air, fire, water", ar: "تراب وهواء ونار وماء" },
+      { en: "Earth, air, fire, water", ar: "التراب والهواء والنار والماء" },
     ],
     origin: {
       en: "The younger royal, given the elements and very little say in what her family does with her.",
-      ar: "الأميرة الأصغر، مُنحت العناصر ولم تُمنح رأيًا يُذكر فيما تفعله عائلتها بها.",
+      ar: "الأميرة الصغرى، وُهبت السيطرة على العناصر، ولم تُوهب رأيًا يُذكر فيما تقرره عائلتها بشأنها.",
     },
     related: [{ id: "medusa", kind: "family" }],
   },
@@ -3921,32 +3921,32 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Telepathy that rivals Professor X",
-        ar: "تخاطر ينافس بروفيسور إكس",
+        ar: "تخاطر ينافس قدرات بروفيسور إكس",
       },
       {
         en: "Mind control, illusions, psychic surgery",
-        ar: "سيطرة عقول وأوهام وجراحة نفسية",
+        ar: "سيطرة على العقول وأوهام وجراحة نفسية",
       },
       {
         en: "Organic diamond, and nothing hurts her",
-        ar: "ألماس عضوي، ولا شيء يؤذيها",
+        ar: "ماس عضوي لا يؤذيها معه شيء",
       },
       {
         en: "In diamond, no telepath can touch her",
-        ar: "في الألماس، لا يمسّها متخاطر",
+        ar: "في هيئتها الماسية لا يطالها متخاطر",
       },
       {
         en: "Has bested Xavier, Exodus and Nate Grey",
-        ar: "هزمت زافيير وإكسودس ونيت غراي",
+        ar: "هزمت بروفيسور إكس وإكزودس ونيت غراي",
       },
       {
         en: "Stops a heart, or hides a mutant from view",
-        ar: "توقف قلبًا، أو تخفي متحولًا عن الأنظار",
+        ar: "توقف قلبًا، أو تُخفي متحولًا عن الأعين",
       },
     ],
     origin: {
       en: "A telepath who can turn her skin to diamond, and who has been on every side of this at least once, always for herself.",
-      ar: "قارئة أفكار تحوّل جلدها إلى ماس، وقفت في كل جانب من هذا مرة على الأقل، ودائمًا لنفسها.",
+      ar: "متخاطرة تحوّل جلدها إلى ماس، وقفت في كل صفّ مرة على الأقل، ولم تقف يومًا إلا لمصلحتها.",
     },
     related: [{ id: "professor-x", kind: "enemy" }],
   },
@@ -3963,32 +3963,32 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Absorbs cosmic energy and stores it",
-        ar: "يمتص الطاقة الكونية ويخزنها",
+        ar: "يمتص الطاقة الكونية ويختزنها",
       },
       {
         en: "Discharges it as superheated plasma",
-        ar: "يفرغها بلازما فائقة الحرارة",
+        ar: "يطلقها بلازما شديدة الحرارة",
       },
       {
         en: "Waves of it, from his hands and body",
-        ar: "موجات منها، من يديه وجسده",
+        ar: "موجات منها تنطلق من يديه وجسده",
       },
       {
         en: "Modulates how much comes out",
-        ar: "يتحكم بمقدار ما يخرج",
+        ar: "يتحكم في مقدار ما يطلقه",
       },
       {
         en: "Immune to his own, and to Cyclops's",
-        ar: "محصّن ضد طاقته وطاقة سايكلوبس",
+        ar: "محصّن من طاقته ومن طاقة سايكلوبس",
       },
       {
         en: "A leader when the room needs one",
-        ar: "قائد حين تحتاج الغرفة قائدًا",
+        ar: "قائد حين يحتاج الموقف إلى قائد",
       },
     ],
     origin: {
       en: "Cyclops's brother, with the same problem in a different direction: energy he absorbs constantly and has to put somewhere.",
-      ar: "أخو سايكلوبس، بالمشكلة نفسها في اتجاه آخر: طاقة يمتصها بلا توقف وعليه أن يضعها في مكان ما.",
+      ar: "أخو سايكلوبس، يحمل المشكلة نفسها في الاتجاه المعاكس: طاقة يمتصها بلا انقطاع، ولا بد أن يفرغها في مكان ما.",
     },
     related: [{ id: "cyclops", kind: "family" }],
   },
@@ -4010,28 +4010,28 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Shapes flame into birds and golems",
-        ar: "يشكّل اللهب طيورًا وعمالقة",
+        ar: "يصوغ اللهب طيورًا وعمالقة",
       },
       {
         en: "His fire constructs can lift and carry",
-        ar: "بناءاته النارية ترفع وتحمل",
+        ar: "مجسّماته النارية ترفع وتحمل",
       },
       {
         en: "Melts bullets in the air, softens steel",
-        ar: "يذيب الرصاص في الهواء، ويليّن الفولاذ",
+        ar: "يذيب الرصاص في الهواء ويليّن الفولاذ",
       },
       {
         en: "Any flame he holds slides off him",
-        ar: "أي لهب يمسكه ينزلق عنه",
+        ar: "أي لهب يمسكه ينزلق عنه دون أذى",
       },
       {
         en: "Cannot make fire. He carries throwers",
-        ar: "لا يصنع النار، فيحمل قاذفات",
+        ar: "لا يقدر على إشعال النار، فيحمل قاذفات",
       },
     ],
     origin: {
       en: "He can shape any fire but cannot start one, which is a small enough gap to make him angry about it permanently.",
-      ar: "يشكّل أي نار لكنه لا يشعلها، وهي فجوة صغيرة تكفي لتُبقيه غاضبًا منها دائمًا.",
+      ar: "يشكّل أي نار كما يشاء لكنه عاجز عن إشعالها، وهي ثغرة صغيرة لكنها تكفي لتبقيه ناقمًا إلى الأبد.",
     },
     related: [{ id: "magneto", kind: "ally" }],
   },
@@ -4051,16 +4051,16 @@ const supporting: CharacterDraft[] = [
          were all missing — and so was the fact that none of it is a mutation:
          Cyttorak is a god, and Cain is what a god does to a man who picks up
          his gem. */
-      { en: "Unstoppable once moving", ar: "لا يوقفه شيء متى تحرك" },
+      { en: "Unstoppable once moving", ar: "لا يوقفه شيء متى انطلق" },
       { en: "Enormous strength", ar: "قوة هائلة" },
       { en: "Near-total durability", ar: "صلابة شبه تامة" },
-      { en: "A magical force field", ar: "درع سحري" },
+      { en: "A magical force field", ar: "حقل قوة سحري" },
       { en: "Resists telepathy", ar: "يقاوم التخاطر" },
-      { en: "Powered by Cyttorak", ar: "قوته من سيتوراك" },
+      { en: "Powered by Cyttorak", ar: "يستمد قوته من سيتوراك" },
     ],
     origin: {
       en: "Charles Xavier's stepbrother, made unstoppable by something older than mutation and angry at him since childhood.",
-      ar: "أخو تشارلز إكزافير بالتبنّي، جعله شيء أقدم من التحوّل لا يُوقَف، وهو غاضب منه منذ الطفولة.",
+      ar: "أخو بروفيسور إكس غير الشقيق، جعلته قوة أقدم من الطفرة لا يُوقَف، ويحمل له الغضب منذ الطفولة.",
     },
     related: [{ id: "professor-x", kind: "family" }],
   },
@@ -4077,32 +4077,32 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Atomic bursts straight out of her body",
-        ar: "انفجارات ذرية من جسدها مباشرة",
+        ar: "انفجارات ذرية تنطلق من جسدها مباشرة",
       },
       {
         en: "Detonations that level what is near",
-        ar: "تفجيرات تسوّي ما حولها",
+        ar: "تفجيرات تسوّي ما حولها بالأرض",
       },
       {
         en: "Rides the blast as propulsion",
-        ar: "تركب الانفجار دفعًا",
+        ar: "تمتطي الانفجار لتندفع به",
       },
       {
         en: "Durable enough to survive her own",
-        ar: "صلبة بما يكفي لتنجو من انفجارها",
+        ar: "صلبة بما يكفي لتنجو من انفجاراتها",
       },
       {
         en: "In the comics, she dreamed the future",
-        ar: "في القصص المصورة، كانت ترى المستقبل",
+        ar: "في القصص المصورة، كانت ترى المستقبل في أحلامها",
       },
       {
         en: "A precognitive telepath, before Genosha",
-        ar: "متخاطرة تستشرف، قبل جينوشا",
+        ar: "متخاطرة تستشرف المستقبل، قبل جينوشا",
       },
     ],
     origin: {
       en: "A trainee X-Man with a very large power and a very small interest in whatever the adults are shouting about.",
-      ar: "متدرّبة في إكس مِن بقدرة هائلة واهتمام ضئيل جدًا بما يصرخ بشأنه الكبار.",
+      ar: "متدرّبة في فريق إكس مِن تملك قدرة هائلة، ولا تكترث كثيرًا لما يصرخ بشأنه الكبار.",
     },
     related: [
       { id: "deadpool", kind: "ally" },
@@ -4122,32 +4122,32 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Fireworks that go off like grenades",
-        ar: "ألعاب نارية تنفجر كالقنابل",
+        ar: "ألعاب نارية تنفجر كالقنابل اليدوية",
       },
       {
         en: "Modulates them from a flare to a blast",
-        ar: "يعدّلها من وميض إلى انفجار",
+        ar: "تتدرج بها من وميض إلى انفجار",
       },
       {
         en: "Plasmoids straight from her hands",
-        ar: "كرات بلازما من يديها مباشرة",
+        ar: "كرات بلازما تنطلق من يديها",
       },
       {
         en: "A vampire now, with the strength of one",
-        ar: "صارت مصاصة دماء، بقوتها",
+        ar: "مصاصة دماء الآن، ولها قوة مصاصي الدماء",
       },
       {
         en: "Heals fast, and moves faster",
-        ar: "تشفى سريعًا، وتتحرك أسرع",
+        ar: "تُشفى سريعًا، وتتحرك أسرع",
       },
       {
         en: "An acrobat, and hard to pin down",
-        ar: "بهلوانية، ويصعب الإمساك بها",
+        ar: "بهلوانية يصعب الإمساك بها",
       },
     ],
     origin: {
       en: "A mall kid from California who throws fireworks out of her hands and was one of the first students of the modern school.",
-      ar: "فتاة من مراكز التسوق في كاليفورنيا تقذف الألعاب النارية من يديها، وكانت من أوائل طلاب المدرسة الحديثة.",
+      ar: "ابنة مراكز التسوق في كاليفورنيا، تطلق الألعاب النارية من يديها، وكانت من أوائل طلاب المدرسة في عهدها الحديث.",
     },
     related: [{ id: "storm", kind: "ally" }],
   },
@@ -4166,26 +4166,26 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Controls his own molecules entirely",
-        ar: "يتحكم بجزيئاته تحكمًا تامًا",
+        ar: "يتحكم في جزيئات جسده تحكمًا تامًا",
       },
       {
         en: "Adapts to almost any threat at once",
-        ar: "يتكيف مع أي تهديد تقريبًا فورًا",
+        ar: "يتكيف فورًا مع أي خطر تقريبًا",
       },
       { en: "Strength, invulnerability and healing", ar: "قوة ومناعة وشفاء" },
       {
         en: "Telepathy, telekinesis and technopathy",
-        ar: "تخاطر وتحريك ذهني وتقنية ذهنية",
+        ar: "تخاطر وتحريك الأشياء بالعقل وتحكم بالآلات",
       },
       {
         en: "Steals and grants the powers of mutants",
-        ar: "يسرق قدرات المتحولين ويمنحها",
+        ar: "يسلب المتحولين قدراتهم ويمنحها",
       },
       { en: "Comes back stronger every time", ar: "يعود أقوى في كل مرة" },
     ],
     origin: {
       en: "The first mutant, worshipped as a god in Egypt, who has spent five thousand years collecting four followers at a time.",
-      ar: "أول المتحوّلين، عُبد إلهًا في مصر، وأمضى خمسة آلاف عام يجمع أربعة أتباع في كل مرة.",
+      ar: "أول المتحولين، عبده المصريون إلهًا، وأمضى خمسة آلاف عام يجمع الأتباع أربعة أربعة.",
     },
     related: [
       { id: "professor-x", kind: "enemy" },
@@ -4204,20 +4204,20 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Illusions a whole city believes",
-        ar: "أوهام تصدقها مدينة بأكملها",
+        ar: "أوهام تصدّقها مدينة بأكملها",
       },
       {
         en: "Drones that build what is not there",
-        ar: "طائرات مسيّرة تبني ما ليس موجودًا",
+        ar: "طائرات مسيّرة تصنع ما ليس موجودًا",
       },
-      { en: "Hallucinogenic gas, and a lot of it", ar: "غاز مهلوس، وكثير منه" },
+      { en: "Hallucinogenic gas, and a lot of it", ar: "غاز مهلوس، وبكميات كبيرة" },
       {
         en: "A master of stagecraft before crime",
-        ar: "سيد فنون المسرح قبل الجريمة",
+        ar: "أستاذ في فنون المسرح قبل الجريمة",
       },
       {
         en: "Fooled Spider-Man into fighting nothing",
-        ar: "خدع سبايدرمان فقاتل لا شيء",
+        ar: "خدع سبايدر مان فقاتل لا شيء",
       },
       {
         en: "No powers at all under the helmet",
@@ -4226,7 +4226,7 @@ const supporting: CharacterDraft[] = [
     ],
     origin: {
       en: "A former effects engineer who worked out that a convincing enough illusion does not need any powers behind it.",
-      ar: "مهندس مؤثرات سابق أدرك أن الوهم المقنع بما يكفي لا يحتاج قدرة خلفه.",
+      ar: "مهندس مؤثرات سابق أدرك أن الوهم المتقن لا يحتاج إلى أي قدرات خارقة تسنده.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -4243,23 +4243,23 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "A flight rig he built from salvage",
-        ar: "جهاز طيران بناه من خردة",
+        ar: "جهاز طيران صنعه من الحطام",
       },
       {
         en: "Alien tech, and weapons made from it",
-        ar: "تقنية فضائية، وأسلحة منها",
+        ar: "تقنية فضائية، وأسلحة صُنعت منها",
       },
-      { en: "Talons that cut through armour", ar: "مخالب تقطع الدروع" },
-      { en: "Strength the harness gives him", ar: "قوة يمنحها له الحزام" },
-      { en: "Older than everyone he fights", ar: "أكبر سنًا من كل من يقاتلهم" },
+      { en: "Talons that cut through armour", ar: "مخالب تشق الدروع" },
+      { en: "Strength the harness gives him", ar: "قوة يمنحه إياها الحزام" },
+      { en: "Older than everyone he fights", ar: "أكبر سنًا من كل من يواجههم" },
       {
         en: "Drains the years out of other people",
-        ar: "يمتص السنين من أجساد الآخرين",
+        ar: "يمتص السنين من أعمار الآخرين",
       },
     ],
     origin: {
       en: "A salvage contractor pushed out of a city-sized clean-up job, who kept the alien technology and built wings out of it.",
-      ar: "مقاول إزالة أنقاض أُقصي من عقد بحجم مدينة، فاحتفظ بالتقنية الفضائية وصنع منها جناحين.",
+      ar: "مقاول انتشال حطام أُبعد عن عقد تنظيف مدينة كاملة، فاحتفظ بالتقنية الفضائية وصنع منها جناحين.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -4276,19 +4276,19 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Photographic reflexes. He copies a style",
-        ar: "ردود فعل فوتوغرافية، ينسخ أسلوبًا",
+        ar: "ردود فعل فوتوغرافية تنسخ أي أسلوب",
       },
       {
         en: "Watches you once and fights like you",
-        ar: "يشاهدك مرة فيقاتل مثلك",
+        ar: "يراك تقاتل مرة فيقاتل مثلك",
       },
       {
         en: "The skills of a dozen masters at once",
-        ar: "مهارات عشرة أساتذة دفعة واحدة",
+        ar: "مهارات اثني عشر أستاذًا دفعة واحدة",
       },
       {
         en: "Peak human, and he predicts your move",
-        ar: "ذروة البشر، ويتوقع حركتك",
+        ar: "في ذروة القدرة البشرية، ويتوقع حركتك",
       },
       {
         en: "A shield, a sword and a bow",
@@ -4296,12 +4296,12 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Copying costs him his own memory",
-        ar: "النسخ يكلفه ذاكرته هو",
+        ar: "النسخ يأكل من ذاكرته",
       },
     ],
     origin: {
       en: "Someone who can reproduce any fighting style after seeing it once, pointed at people by whoever is holding the controls.",
-      ar: "من يستطيع تكرار أي أسلوب قتالي بعد رؤيته مرة، ويوجّهه نحو الناس من يمسك بأزرار التحكم.",
+      ar: "مقاتل يقلّد أي أسلوب قتالي بعد أن يراه مرة واحدة، ويوجّهه من يمسك بزمام التحكم نحو من يشاء.",
     },
     related: [{ id: "black-widow", kind: "enemy" }],
   },
@@ -4341,15 +4341,15 @@ const supporting: CharacterDraft[] = [
          makes stronger scored sixteen and came 447th, behind the werewolf.
          The identities keep one line, which is all they ever needed. */
       { en: "The avatar of Khonshu", ar: "أفاتار خونشو" },
-      { en: "Strength and durability from a god", ar: "قوة وصلابة من إله" },
-      { en: "Heals what should have killed him", ar: "يشفى مما كان ليقتله" },
+      { en: "Strength and durability from a god", ar: "قوة وصلابة يستمدهما من إله" },
+      { en: "Heals what should have killed him", ar: "يُشفى مما كان ينبغي أن يقتله" },
       { en: "Crescent blades and batons", ar: "نصال هلالية وهراوات" },
-      { en: "Master hand-to-hand combatant", ar: "سيد القتال المتلاحم" },
+      { en: "Master hand-to-hand combatant", ar: "بارع في القتال الأعزل" },
       { en: "Four men sharing one body", ar: "أربعة رجال في جسد واحد" },
     ],
     origin: {
       en: "A mercenary who died in an Egyptian tomb and got up again as the fist of a moon god, sharing a body with people he did not know were there. Three of them have names; the third took a long time to admit to.",
-      ar: "مرتزقٌ مات في مقبرة مصرية ثم نهض من جديد ذراعًا لإله القمر، يتقاسم جسده مع أشخاص لم يكن يعلم بوجودهم. لثلاثة منهم أسماء، وأطولهم اعترافًا الثالث.",
+      ar: "مرتزق مات في مقبرة مصرية ثم نهض ذراعًا لإله القمر، وهو يتقاسم جسده مع أشخاص لم يكن يدري بوجودهم. لثلاثة منهم أسماء، والثالث استغرق الاعتراف به وقتًا طويلًا.",
     },
     related: [
       { id: "khonshu", kind: "host" },
@@ -4373,20 +4373,20 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Avatar of Taweret, and she chose it",
-        ar: "مُجسّدة تاويرت، وقد اختارت ذلك",
+        ar: "أفاتار تاويرت، باختيارها",
       },
       {
         en: "Golden wings that open into blades",
         ar: "جناحان ذهبيان ينفتحان نصالًا",
       },
-      { en: "Flies, and holds still to fight", ar: "تطير، وتثبت لتقاتل" },
+      { en: "Flies, and holds still to fight", ar: "تطير، وتثبت في الهواء لتقاتل" },
       {
         en: "Strength and durability of an avatar",
-        ar: "قوة وصلابة مُجسّدة",
+        ar: "قوة الأفاتار وصلابته",
       },
       {
         en: "Throws the wing edges as weapons",
-        ar: "تقذف حواف الجناحين كالأسلحة",
+        ar: "تقذف حواف جناحيها سلاحًا",
       },
       {
         en: "An archaeologist before any of it",
@@ -4395,7 +4395,7 @@ const supporting: CharacterDraft[] = [
     ],
     origin: {
       en: "Marc Spector's wife, and better at his job than he is: a thief and archaeologist who was hunting her father's killer before she ever met a god. Taweret offers her the avatar's bargain in the middle of a fight, and she takes it without the argument he needed six episodes for.",
-      ar: "زوجة مارك سبكتور، وأبرع منه في عمله: لصّة وعالمة آثار كانت تطارد قاتل أبيها قبل أن تلتقي بإله. تعرض عليها تاويرت صفقة المُجسّد في وسط معركة، فتقبلها دون الجدال الذي احتاج هو ستّ حلقات لأجله.",
+      ar: "زوجة مارك سبكتور، وأبرع منه في عمله: لصّة وعالمة آثار كانت تطارد قاتل أبيها قبل أن تلتقي بأي إله. تعرض عليها تاويرت عهد الأفاتار في خضم معركة، فتقبله دون الجدال الذي احتاج هو إليه ست حلقات.",
     },
     related: [
       { id: "moon-knight", kind: "family" },
@@ -4414,15 +4414,15 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "A god whose power is how many believe",
-        ar: "إله قوته بعدد من يؤمنون به",
+        ar: "إله تُقاس قوته بعدد المؤمنين به",
       },
       {
         en: "Lends an avatar enough to fell Juggernaut",
-        ar: "يمنح متجسّده ما يكفي لإسقاط الجاغرنوت",
+        ar: "يمنح أفاتاره ما يكفي لإسقاط جاغرنوت",
       },
       {
         en: "Absorbs and stores other people's powers",
-        ar: "يمتص قدرات الآخرين ويخزنها",
+        ar: "يمتص قدرات الآخرين ويختزنها",
       },
       {
         en: "Commands Uru, the metal of the hammer",
@@ -4430,16 +4430,16 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Keeps his dead avatars from Death",
-        ar: "يحفظ متجسّديه الموتى من الموت",
+        ar: "يحمي أفاتاراته الموتى من قبضة الموت",
       },
       {
         en: "Touches every moon in the multiverse",
-        ar: "يمسّ كل قمر في المتعدد",
+        ar: "يطال كل قمر في الأكوان المتعددة",
       },
     ],
     origin: {
       en: "The moon god who keeps a human on Earth to enforce his judgement, and who is honest that the arrangement suits him more than it suits them. The other gods find him embarrassing.",
-      ar: "إله القمر الذي يُبقي بشريًّا على الأرض لينفّذ حكمه، وهو صريح في أن الاتفاق يخدمه أكثر مما يخدمهم. وبقية الآلهة يرون فيه مدعاة للحرج.",
+      ar: "إله القمر الذي يُبقي على الأرض بشريًا ينفّذ أحكامه، ولا يخفي أن هذا الترتيب يخدمه أكثر مما يخدمهم. أما بقية الآلهة فيرونه مصدر إحراج لهم.",
     },
     related: [{ id: "moon-knight", kind: "host" }],
   },
@@ -4461,32 +4461,32 @@ const supporting: CharacterDraft[] = [
          say now. */
       {
         en: "Hulk-level strength, and her own mind",
-        ar: "قوة بمستوى هَلك، وعقلها معها",
+        ar: "قوة بمستوى هالك، وعقلها معها",
       },
       {
         en: "Stronger the angrier she gets, like him",
-        ar: "تقوى مع غضبها، مثله",
+        ar: "تزداد قوة كلما غضبت، مثله",
       },
       {
         en: "Near-invulnerable, and heals from anything",
-        ar: "شبه منيعة، وتشفى من أي شيء",
+        ar: "شبه منيعة، وتُشفى من أي شيء",
       },
       {
         en: "Seven feet of gamma, and it never wears off",
-        ar: "سبعة أقدام من الغاما، لا تزول",
+        ar: "سبعة أقدام من الغاما لا تزول أبدًا",
       },
       {
         en: "Traded blows with the Thing and won",
-        ar: "بادلت الثينج الضربات وفازت",
+        ar: "بادلت الشيء اللكمات وانتصرت",
       },
       {
         en: "A working lawyer the rest of the week",
-        ar: "محامية عاملة بقية الأسبوع",
+        ar: "محامية تمارس عملها بقية الأسبوع",
       },
     ],
     origin: {
       en: "A lawyer who got her cousin's condition from a blood transfusion and, unlike him, kept her mind through all of it.",
-      ar: "محامية أصابتها حالة ابن عمها عبر نقل دم، واحتفظت بعقلها خلالها كلها، بخلافه.",
+      ar: "محامية انتقلت إليها حالة ابن عمها عبر نقل دم، لكنها على خلافه احتفظت بعقلها طوال الوقت.",
     },
     related: [
       { id: "hulk", kind: "family" },
@@ -4515,16 +4515,16 @@ const supporting: CharacterDraft[] = [
         en: "And it grows the longer he is in water",
         ar: "وتزداد كلما طال بقاؤه في الماء",
       },
-      { en: "Flies on the wings at his ankles", ar: "يطير بجناحي كاحليه" },
+      { en: "Flies on the wings at his ankles", ar: "يطير بجناحين في كاحليه" },
       {
         en: "Bio-electric discharge, like an eel",
-        ar: "تفريغ كهربائي حيوي، كالأنقليس",
+        ar: "يصعق بكهرباء حيوية كالأنقليس",
       },
-      { en: "Weakens the longer he is dry", ar: "يضعف كلما طال جفافه" },
+      { en: "Weakens the longer he is dry", ar: "يضعف كلما طال ابتعاده عن الماء" },
     ],
     origin: {
       en: "The ruler of a nation that has been hidden under the sea for centuries, and who considers the surface a recurring problem.",
-      ar: "حاكم أمة اختبأت تحت البحر قرونًا، ويعدّ اليابسة مشكلة تتكرر.",
+      ar: "حاكم أمة ظلت مختبئة تحت البحر قرونًا، ويرى في أهل اليابسة مشكلة لا تكفّ عن التكرار.",
     },
     related: [{ id: "black-panther", kind: "enemy" }],
   },
@@ -4541,11 +4541,11 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Telepathy and telekinesis, both high",
-        ar: "تخاطر وتحريك ذهني، وكلاهما عالٍ",
+        ar: "تخاطر وتحريك الأشياء بالعقل، وكلاهما قوي",
       },
       {
         en: "Most of it holds a virus in check",
-        ar: "أكثره يكبح فيروسًا",
+        ar: "معظمها مكرّس لكبح فيروس",
       },
       {
         en: "Telekinetic force fields, flight, blasts",
@@ -4557,16 +4557,16 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "A soldier and strategist from the future",
-        ar: "جندي واستراتيجي من المستقبل",
+        ar: "جندي وخبير استراتيجي من المستقبل",
       },
       {
         en: "Travels in time, and brings the arsenal",
-        ar: "يسافر عبر الزمن، ويجلب الترسانة",
+        ar: "يسافر عبر الزمن ومعه ترسانته",
       },
     ],
     origin: {
       en: "A soldier from a future that went badly, who came back to stop it and is not interested in discussing the cost.",
-      ar: "جندي من مستقبل ساءت أحواله، عاد ليمنعه، ولا يعنيه النقاش في الثمن.",
+      ar: "جندي من مستقبل انتهى إلى الخراب، عاد ليمنعه، ولا رغبة لديه في الحديث عن الثمن.",
     },
     related: [{ id: "deadpool", kind: "ally" }],
   },
@@ -4584,23 +4584,23 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Luck bends around her, without her asking",
-        ar: "الحظ ينحني حولها دون أن تطلب",
+        ar: "الحظ ينحاز إليها دون أن تطلب",
       },
       {
         en: "A gun jams, a shot finds the switch",
-        ar: "سلاح يعلق، ورصاصة تصيب المفتاح",
+        ar: "مسدس يتعطل، ورصاصة تصيب المفتاح",
       },
       {
         en: "Bio-electric pulses guide her reflexes",
-        ar: "نبضات حيوية توجّه ردود فعلها",
+        ar: "نبضات كهربائية حيوية توجّه ردود فعلها",
       },
       {
         en: "She dodges what she never saw",
-        ar: "تراوغ ما لم تره قط",
+        ar: "تتفادى ما لم تره قط",
       },
       {
         en: "An expert markswoman, and a linguist",
-        ar: "رامية خبيرة، ولغوية",
+        ar: "رامية خبيرة، وتتقن لغات عدة",
       },
       {
         en: "Bred by a government weapons programme",
@@ -4609,7 +4609,7 @@ const supporting: CharacterDraft[] = [
     ],
     origin: {
       en: "Her mutation is that things go her way, which sounds like nothing until you watch a building fall in exactly the right direction.",
-      ar: "تحوّلها أن الأمور تسير لصالحها، ويبدو ذلك لا شيء حتى ترى مبنى يسقط في الاتجاه الصحيح تمامًا.",
+      ar: "طفرتها أن الأمور تجري لصالحها، وهذا يبدو تافهًا حتى ترى مبنى يسقط في الاتجاه الصحيح تمامًا.",
     },
     related: [
       { id: "deadpool", kind: "ally" },
@@ -4629,11 +4629,11 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "A healing factor like his",
-        ar: "عامل شفاء مثل عامله",
+        ar: "شفاء ذاتي سريع كشفائه",
       },
       {
         en: "Two adamantium claws in each hand",
-        ar: "مخلبا أدامانتيوم في كل يد",
+        ar: "مخلبان من الأدامانتيوم في كل يد",
       },
       {
         en: "And one in each foot",
@@ -4641,20 +4641,20 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Speed, reflexes and senses to match",
-        ar: "سرعة وردود فعل وحواس توازيها",
+        ar: "سرعة وردود فعل وحواس على المستوى نفسه",
       },
       {
         en: "Raised from birth as an assassin",
-        ar: "رُبّيت منذ الولادة قاتلة",
+        ar: "نُشّئت منذ ولادتها لتكون قاتلة",
       },
       {
         en: "A trigger scent sends her berserk",
-        ar: "رائحة محفّزة تصيبها بالهياج",
+        ar: "رائحة محفّزة تُفقدها السيطرة",
       },
     ],
     origin: {
       en: "A girl made in a laboratory from someone else's genes, raised as a weapon, and very good at the only thing she was taught.",
-      ar: "فتاة صُنعت في مختبر من جينات شخص آخر، رُبّيت سلاحًا، وبارعة جدًا في الشيء الوحيد الذي علّموه لها.",
+      ar: "فتاة صُنعت في مختبر من جينات شخص آخر، ونشأت لتكون سلاحًا، فبرعت في الشيء الوحيد الذي علّموها إياه.",
     },
     related: [{ id: "wolverine", kind: "family" }],
   },
@@ -4669,16 +4669,16 @@ const supporting: CharacterDraft[] = [
     species: "Celestial",
     powers: [
       { en: "An entire living planet", ar: "كوكب حي بأكمله" },
-      { en: "The mass and gravity of a world", ar: "كتلة عالم وجاذبيته" },
+      { en: "The mass and gravity of a world", ar: "كتلة عالم كامل وجاذبيته" },
       {
         en: "Vast psionic power, and matter control",
         ar: "قوة ذهنية هائلة وتحكم بالمادة",
       },
       {
         en: "Grows antibodies and tendrils to fight",
-        ar: "يُنبت أجسامًا مضادة وأذرعًا للقتال",
+        ar: "يُنبت أجسامًا مضادة ومجسّات للقتال",
       },
-      { en: "Moves himself through space", ar: "يحرّك نفسه عبر الفضاء" },
+      { en: "Moves himself through space", ar: "يتنقل بنفسه عبر الفضاء" },
       {
         en: "Accelerates evolution on other worlds",
         ar: "يسرّع التطور في عوالم أخرى",
@@ -4686,7 +4686,7 @@ const supporting: CharacterDraft[] = [
     ],
     origin: {
       en: "A being old enough to have grown a planet around himself, who has spent a very long time looking for company on his own terms.",
-      ar: "كائن قديم بما يكفي ليُنمي كوكبًا حول نفسه، أمضى زمنًا طويلًا يبحث عن رفقة بشروطه هو.",
+      ar: "كائن بلغ من القِدم أن أنبت كوكبًا حول نفسه، وأمضى دهرًا طويلًا يبحث عن رفقة بشروطه هو.",
     },
     related: [{ id: "star-lord", kind: "family" }],
   },
@@ -4706,28 +4706,28 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "One of the smartest beings alive",
-        ar: "من أذكى الكائنات حياةً",
+        ar: "من أذكى الكائنات على قيد الحياة",
       },
       {
         en: "Mental energy blasts from the headband",
-        ar: "قذائف طاقة ذهنية من العصابة",
+        ar: "قذائف طاقة ذهنية من عصابة رأسه",
       },
       {
         en: "Telepathy, mind control, precognition",
-        ar: "تخاطر وسيطرة عقول واستشراف",
+        ar: "تخاطر وسيطرة على العقول واستشراف",
       },
       {
         en: "Psionic force fields around himself",
-        ar: "حقول قوة نفسية حوله",
+        ar: "حقول قوة ذهنية تحيط به",
       },
       {
         en: "A chair that flies, and carries the guns",
-        ar: "كرسي يطير، ويحمل المدافع",
+        ar: "كرسي يطير ويحمل المدافع",
       },
     ],
     origin: {
       en: "A technician rebuilt into a weapon that is mostly head, by an organisation that wanted a thinking machine and made one that resents it.",
-      ar: "تقني أُعيد بناؤه سلاحًا معظمه رأس، على يد منظمة أرادت آلة تفكّر فصنعت واحدة تكره ذلك.",
+      ar: "تقني أُعيد تشكيله سلاحًا معظمه رأس، على يد منظمة أرادت آلة تفكّر، فصنعت واحدة تمقت ذلك.",
     },
     related: [{ id: "ant-man", kind: "enemy" }],
   },
@@ -4743,19 +4743,19 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Shrinks to insect size at will",
-        ar: "يتقلص إلى حجم حشرة كما يشاء",
+        ar: "يتقلص إلى حجم حشرة متى شاء",
       },
       {
         en: "Keeps human strength while small",
-        ar: "يحتفظ بقوة بشرية وهو صغير",
+        ar: "يحتفظ بقوته البشرية وهو صغير",
       },
       {
         en: "Bio-electric stingers from the gauntlets",
-        ar: "لسعات حيوية كهربائية من القفازات",
+        ar: "لسعات كهربائية حيوية من قفازيه",
       },
       {
         en: "Flight on insectile wings",
-        ar: "طيران بأجنحة حشرية",
+        ar: "يطير بأجنحة كأجنحة الحشرات",
       },
       {
         en: "Pym's technology, stolen and rebuilt",
@@ -4763,12 +4763,12 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Several people have worn the suit",
-        ar: "ارتدى البذلة عدة أشخاص",
+        ar: "ارتدى البذلة أكثر من شخص",
       },
     ],
     origin: {
       en: "The protege who reverse-engineered his mentor's work and sold it, then wore it.",
-      ar: "التلميذ الذي فكّك عمل أستاذه وباعه، ثم ارتداه.",
+      ar: "التلميذ الذي فكّ أسرار عمل أستاذه وباعه، ثم ارتداه بنفسه.",
     },
     related: [{ id: "ant-man", kind: "enemy" }],
   },
@@ -4785,7 +4785,7 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Hundreds of minds, each with its own power",
-        ar: "مئات العقول، لكل منها قدرته",
+        ar: "مئات العقول، لكلٍّ منها قدرتها",
       },
       {
         en: "Telepathy, telekinesis, fire, time, reality",
@@ -4793,21 +4793,21 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Rewrote a timeline into the Age of Apocalypse",
-        ar: "أعاد كتابة خط زمني إلى عصر أبوكاليبس",
+        ar: "أعاد كتابة خط زمني فصار عصر أبوكاليبس",
       },
       {
         en: "New personas keep arriving with new powers",
-        ar: "تظهر شخصيات جديدة بقدرات جديدة",
+        ar: "شخصيات جديدة تظهر ومعها قدرات جديدة",
       },
-      { en: "No known upper limit", ar: "لا حدّ أعلى معروف" },
+      { en: "No known upper limit", ar: "لا يُعرف لقدرته حد أعلى" },
       {
         en: "Whichever one is in front, decides",
-        ar: "من يتصدّر منها هو من يقرر",
+        ar: "القرار لمن يتصدّر منها",
       },
     ],
     origin: {
       en: "The most powerful mutant in the corpus, whose diagnosis and whose power have been confused with each other his whole life.",
-      ar: "أقوى متحوّل في هذا السجل، وقد التبس تشخيصه بقدرته طوال حياته.",
+      ar: "أقوى متحوّل في هذا الموقع، ظل تشخيصه وقدرته يختلطان أحدهما بالآخر طوال حياته.",
     },
     related: [{ id: "professor-x", kind: "family" }],
   },
@@ -4828,15 +4828,15 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Concussive blasts that stun a room",
-        ar: "قذائف صادمة تصعق غرفة",
+        ar: "موجات صادمة تصعق من في الغرفة",
       },
       {
         en: "Rides his own sound waves in flight",
-        ar: "يمتطي موجاته الصوتية طيرانًا",
+        ar: "يطير محمولًا على موجاته الصوتية",
       },
       {
         en: "Modulates pitch into a hypnotic lull",
-        ar: "يعدّل النبرة إلى تنويم",
+        ar: "يغيّر نبرته فتصير منوِّمة",
       },
       {
         en: "Hearing sharp enough to place a whisper",
@@ -4849,7 +4849,7 @@ const supporting: CharacterDraft[] = [
     ],
     origin: {
       en: "An Irish former agent whose scream can shatter concrete, recruited out of a facility that was studying him.",
-      ar: "عميل إيرلندي سابق تحطّم صرخته الخرسانة، جُنِّد من منشأة كانت تدرسه.",
+      ar: "عميل إيرلندي سابق تحطم صرخته الخرسانة، جُنّد من منشأة كانت تُخضعه للدراسة.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -4874,7 +4874,7 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Bisects a target by sending half away",
-        ar: "تشطر هدفًا بإرسال نصفه بعيدًا",
+        ar: "تشطر الهدف بإرسال نصفه بعيدًا",
       },
       {
         en: "Moves a whole team at once",
@@ -4882,16 +4882,16 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Portals between dimensions, not just places",
-        ar: "بوابات بين الأبعاد، لا الأماكن فقط",
+        ar: "بوابات بين الأبعاد، لا الأماكن وحدها",
       },
       {
         en: "She fights by where she puts them",
-        ar: "تقاتل بمواضع بواباتها",
+        ar: "تقاتل بحسن اختيار مواضع بواباتها",
       },
     ],
     origin: {
       en: "She opens doorways between places, which in a war of attrition is the difference between a last stand and a retreat.",
-      ar: "تفتح أبوابًا بين الأماكن، وفي حرب استنزاف هذا هو الفرق بين موقف أخير وانسحاب.",
+      ar: "تفتح أبوابًا بين الأماكن، وفي حرب الاستنزاف يصنع هذا الفرق بين الصمود الأخير والانسحاب.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -4908,11 +4908,11 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Teleports across a continent",
-        ar: "ينتقل عبر قارة",
+        ar: "ينتقل آنيًا عبر قارة كاملة",
       },
       {
         en: "And between dimensions, which is rarer",
-        ar: "وبين الأبعاد، وذاك أندر",
+        ar: "وبين الأبعاد، وهذا أندر",
       },
       {
         en: "Unaging since nine thousand years back",
@@ -4920,20 +4920,20 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Shapeshifts, and a prehensile tail",
-        ar: "يبدّل شكله، وله ذيل ماسك",
+        ar: "يغيّر هيئته، وله ذيل قابض",
       },
       {
         en: "A swordsman, and a manipulator",
-        ar: "سيّاف، ومتلاعب",
+        ar: "سيّاف، وبارع في التلاعب",
       },
       {
         en: "Fathered a whole race of teleporters",
-        ar: "أنجب جنسًا كاملًا من المنتقلين",
+        ar: "أنجب جنسًا كاملًا من المنتقلين آنيًا",
       },
     ],
     origin: {
       en: "A teleporter who works for whoever is paying, and who is on the wrong side of most of the rooms he appears in.",
-      ar: "منتقِل آنيًا يعمل لمن يدفع، ويقف في الجانب الخطأ من معظم الغرف التي يظهر فيها.",
+      ar: "ينتقل آنيًا ويعمل لمن يدفع، وغالبًا ما يقف في الجانب الخطأ من الغرف التي يظهر فيها.",
     },
     related: [
       { id: "mystique", kind: "ally" },
@@ -4957,23 +4957,23 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Leaps twenty-five feet straight up",
-        ar: "يقفز خمسة وعشرين قدمًا إلى أعلى",
+        ar: "يقفز خمسة وعشرين قدمًا إلى الأعلى",
       },
       {
         en: "A tongue thirty feet long, and strong",
-        ar: "لسان بطول ثلاثين قدمًا، وقوي",
+        ar: "لسان قوي طوله ثلاثون قدمًا",
       },
       {
         en: "Paralysing venom, and acid saliva",
-        ar: "سمّ مشلّ، ولعاب حمضي",
+        ar: "سمّ يشلّ، ولعاب حمضي",
       },
       {
         en: "Adhesive resin, so he sticks to walls",
-        ar: "صمغ لاصق، فيلتصق بالجدران",
+        ar: "إفراز لاصق يثبّته على الجدران",
       },
       {
         en: "Regrew his own tongue once",
-        ar: "أنبت لسانه من جديد مرة",
+        ar: "أنبت لسانه من جديد ذات مرة",
       },
       {
         en: "Night vision, and lungs like a bellows",
@@ -4982,7 +4982,7 @@ const supporting: CharacterDraft[] = [
     ],
     origin: {
       en: "A brawler who leaps further than anything his size should, and has spent his life being somebody's muscle.",
-      ar: "مشاكس يقفز أبعد مما ينبغي لحجمه، وأمضى حياته عضلاتٍ لأحدهم.",
+      ar: "مشاكس يقفز أبعد بكثير مما يسمح به حجمه، وأمضى عمره ذراعًا ضاربة لغيره.",
     },
     related: [{ id: "magneto", kind: "ally" }],
   },
@@ -5003,7 +5003,7 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Hurls metal, and flies on the fields",
-        ar: "تقذف المعدن، وتطير على الحقول",
+        ar: "تقذف المعدن، وتطير على الحقول المغناطيسية",
       },
       {
         en: "Magnetic force fields, and EM blasts",
@@ -5019,12 +5019,12 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Below Magneto, and not by very much",
-        ar: "دون ماغنيتو، وليس بفارق كبير",
+        ar: "أضعف من ماغنيتو، وبفارق ضئيل",
       },
     ],
     origin: {
       en: "She has her father's power and has spent her life refusing to be the argument he wants to use it for.",
-      ar: "لديها قدرة أبيها، وأمضت حياتها ترفض أن تكون الحجة التي يريد استخدامها من أجلها.",
+      ar: "ورثت قدرة أبيها، وأمضت حياتها ترفض أن تصير الدليل الذي يريد أن يثبت به قضيته.",
     },
     related: [{ id: "magneto", kind: "family" }],
   },
@@ -5046,11 +5046,11 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "The harder you hit him, the stronger he gets",
-        ar: "كلما ضربته أشد ازداد قوة",
+        ar: "كلما اشتدت ضربتك ازداد قوة",
       },
       {
         en: "No clear ceiling while you keep hitting",
-        ar: "لا سقف واضح ما دمت تضرب",
+        ar: "لا سقف واضحًا ما دمت تضربه",
       },
       {
         en: "Strength and stamina from what he took",
@@ -5058,16 +5058,16 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Ages slowly, and has for a long time",
-        ar: "يشيخ ببطء، ومنذ زمن طويل",
+        ar: "يشيخ ببطء منذ زمن طويل",
       },
       {
         en: "Psionics and cold go straight past it",
-        ar: "النفسيات والبرد تتجاوزها تمامًا",
+        ar: "الهجمات الذهنية والبرد تتخطى دفاعه",
       },
     ],
     origin: {
       en: "A man who gets stronger the harder you hit him, which makes him very hard to argue with and very easy to underestimate once.",
-      ar: "رجل يزداد قوة كلما اشتدّ ضربك له، فيصعب جدًا جداله، ويسهل الاستهانة به مرة واحدة.",
+      ar: "رجل تزداد قوته كلما اشتدت ضربتك له، فيصعب جدًا أن تجادله، ويسهل أن تستهين به… مرة واحدة.",
     },
     related: [{ id: "magneto", kind: "enemy" }],
   },
@@ -5083,17 +5083,17 @@ const supporting: CharacterDraft[] = [
     species: "Mutate",
     powers: [
       { en: "A tail that crushes what it hits", ar: "ذيل يسحق ما يصيبه" },
-      { en: "Strength beyond what bit Peter", ar: "قوة تفوق ما لدغ بيتر" },
-      { en: "Climbs a wall as well as he does", ar: "يتسلق الجدار كما يفعل" },
-      { en: "Acid sprayed from the tail", ar: "حمض يُرش من الذيل" },
+      { en: "Strength beyond what bit Peter", ar: "قوة تفوق قوة العنكبوت الذي لدغ بيتر" },
+      { en: "Climbs a wall as well as he does", ar: "يتسلق الجدران كما يفعل هو" },
+      { en: "Acid sprayed from the tail", ar: "حمض يرشه من ذيله" },
       {
         en: "The rig was never meant to come off",
-        ar: "الجهاز لم يُصمم ليُخلع",
+        ar: "الجهاز لم يُصمَّم ليُنزع أبدًا",
       },
     ],
     origin: {
       en: "A hired thug with a mechanical tail and a long memory for the person who put him inside.",
-      ar: "بلطجي مأجور بذيل آلي وذاكرة طويلة تجاه من أدخله السجن.",
+      ar: "بلطجي مأجور بذيل آلي، لا ينسى أبدًا من زجّ به في السجن.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -5109,7 +5109,7 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Skrull shapeshifting, down to a voice",
-        ar: "تبدّل شكل سكرولي، حتى الصوت",
+        ar: "تغيير الهيئة على طريقة السكرَل، حتى الصوت",
       },
       {
         en: "Mimics anyone he has seen",
@@ -5117,11 +5117,11 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Holds a disguise indefinitely",
-        ar: "يحافظ على التنكّر بلا حد",
+        ar: "يحافظ على تنكّره بلا نهاية",
       },
       {
         en: "Fools biometrics as well as eyes",
-        ar: "يخدع القياسات الحيوية كما يخدع العيون",
+        ar: "يخدع أجهزة البصمة كما يخدع العيون",
       },
       {
         en: "Durability and longevity past a human's",
@@ -5134,7 +5134,7 @@ const supporting: CharacterDraft[] = [
     ],
     origin: {
       en: "A Skrull general introduced as the monster of the story, who turns out to be a father looking for the rest of his people. The reveal is that the war had the wrong side cast as villains for decades.",
-      ar: "جنرال سكرَلّي قُدِّم بوصفه وحش الحكاية، ثم تبيّن أنه أب يبحث عن بقية قومه. والكشف أن الحرب أسندت دور الأشرار إلى الطرف الخطأ عقودًا.",
+      ar: "جنرال سكرَلي قُدّم على أنه وحش الحكاية، ثم يتبيّن أنه أب يبحث عن بقية شعبه. والمفاجأة أن الحرب ألبست الطرف الخطأ ثوب الشرير طوال عقود.",
     },
     /* He IS the Nick Fury of Far From Home, which the film only admits in
        the mid-credits. TMDB credits Samuel L. Jackson as Fury, because that
@@ -5168,23 +5168,23 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Eats time periods and the realities beside them",
-        ar: "يلتهم حقبًا والوقائع المجاورة",
+        ar: "يلتهم حقبًا بأكملها والوقائع المجاورة لها",
       },
       {
         en: "Absorbs time-travellers and grows",
-        ar: "يمتص المسافرين عبر الزمن فينمو",
+        ar: "يبتلع المسافرين عبر الزمن فيكبر",
       },
       {
         en: "Blocks time travel through any era it holds",
-        ar: "يسدّ السفر الزمني في أي حقبة يشغلها",
+        ar: "يسدّ السفر عبر الزمن في أي حقبة يحتلها",
       },
       {
         en: "Exists across divergent timelines at once",
-        ar: "يوجد عبر خطوط زمنية متشعبة معًا",
+        ar: "يوجد في خطوط زمنية متشعبة في آن واحد",
       },
       {
         en: "Conventional weapons cannot kill it",
-        ar: "لا تقتله الأسلحة المعتادة",
+        ar: "لا تقتله الأسلحة التقليدية",
       },
       {
         en: "The first thing to escape the timestream",
@@ -5193,7 +5193,7 @@ const supporting: CharacterDraft[] = [
     ],
     origin: {
       en: "A living storm at the end of time, feeding on everything the TVA prunes. It is the fence around the Void, and whoever put it there did not want anybody walking out.",
-      ar: "عاصفة حيّة عند نهاية الزمن، تقتات على كل ما تقطعه هيئة الزمن. هي السياج حول الفراغ، ومن وضعها هناك لم يُرد لأحد أن يخرج.",
+      ar: "عاصفة حيّة عند نهاية الزمن، تقتات على كل ما تقتطعه هيئة الزمن. إنها السياج الذي يحيط بالفراغ، ومن وضعها هناك لم يُرد لأحد أن يخرج.",
     },
     alsoIn: ["loki-s1"],
     related: [{ id: "loki", kind: "enemy" }],
@@ -5219,32 +5219,32 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "The Fantastic Four's powers, all four",
-        ar: "قدرات الفانتاستيك فور الأربع",
+        ar: "قدرات الأربعة الرائعين كلها",
       },
       {
         en: "The Thing's strength and durability",
-        ar: "قوة الثينغ وصلابته",
+        ar: "قوة الشيء وصلابته",
       },
       {
         en: "Stretches the way Richards does",
-        ar: "يتمدد كما يفعل ريتشاردز",
+        ar: "يتمدد كما يفعل مستر فانتاستيك",
       },
       {
         en: "Flame, fiery flight, and heat absorption",
-        ar: "لهب وطيران ناري وامتصاص حرارة",
+        ar: "لهب وطيران ناري وامتصاص للحرارة",
       },
       {
         en: "Invisibility, and psionic force fields",
-        ar: "خفاء، وحقول قوة نفسية",
+        ar: "الخفاء، وحقول قوة ذهنية",
       },
       {
         en: "Skrull shapeshifting on top of it",
-        ar: "وتبدّل شكل سكرولي فوق ذلك",
+        ar: "وفوق ذلك كله، تغيير الهيئة كالسكرَل",
       },
     ],
     origin: {
       en: "A Skrull soldier engineered to carry the powers of all four of Earth's most famous heroes at once, built for the specific purpose of beating them with their own abilities.",
-      ar: "جندي سكرَلّي هُندس ليحمل قدرات أبطال الأرض الأربعة الأشهر دفعة واحدة، صُنع لغرض واحد: هزيمتهم بقدراتهم نفسها.",
+      ar: "جندي سكرَلي هُندس ليحمل قدرات أشهر أربعة أبطال على الأرض في آن واحد، وصُنع لغاية محددة: أن يهزمهم بقدراتهم هم.",
     },
     related: [
       { id: "mister-fantastic", kind: "enemy" },
@@ -5274,13 +5274,13 @@ const supporting: CharacterDraft[] = [
       { en: "Portals he carries on his skin", ar: "بوابات يحملها على جلده" },
       {
         en: "Reaches anywhere from anywhere",
-        ar: "يصل إلى أي مكان من أي مكان",
+        ar: "يبلغ أي مكان من أي مكان",
       },
       { en: "Grows with every universe", ar: "يزداد قوة مع كل كون" },
     ],
     origin: {
       en: "A scientist turned into a walking set of holes by the accident that made Miles Morales Spider-Man. He starts as a joke nobody takes seriously and works out, slowly, exactly whose fault he is.",
-      ar: "عالِم تحوّل إلى مجموعة ثقوب تمشي بفعل الحادث نفسه الذي جعل مايلز موراليس سبايدر مان. يبدأ نكتة لا يأخذها أحد على محمل الجدّ، ثم يكتشف ببطء ذنب مَن هو بالضبط.",
+      ar: "عالِم حوّله الحادث نفسه الذي صنع من مايلز موراليس سبايدر مان إلى كومة ثقوب تمشي. يبدأ نكتة لا يأخذها أحد على محمل الجد، ثم يدرك رويدًا من يتحمل ذنب ما صار إليه بالضبط.",
     },
     related: [
       { id: "miles-morales", kind: "enemy" },
@@ -5305,13 +5305,13 @@ const supporting: CharacterDraft[] = [
     universe: ["mcu", "sony", "fox", "legacy", "animation", "marvel-tv"],
     species: "Human",
     powers: [
-      { en: "Co-created most of this", ar: "شارك في خلق معظم هذا" },
+      { en: "Co-created most of this", ar: "شارك في ابتكار معظم ما هنا" },
       { en: "A different name every film", ar: "اسم مختلف في كل فيلم" },
       { en: "Excelsior", ar: "إكسلسيور" },
     ],
     origin: {
       en: "The man who co-created most of the characters on this site, and who then turned up in the films of them as a hot dog vendor, a bus driver, a librarian and a wedding guest nobody invited.",
-      ar: "الرجل الذي شارك في خلق معظم شخصيات هذا الموقع، ثم صار يظهر في أفلامها بائعَ نقانق وسائقَ حافلة وأمينَ مكتبة وضيفَ زفاف لم يدعُه أحد.",
+      ar: "الرجل الذي شارك في ابتكار معظم شخصيات هذا الموقع، ثم راح يطلّ في أفلامها بائعَ نقانق وسائقَ حافلة وأمينَ مكتبة وضيفًا لم يدعه أحد إلى الزفاف.",
     },
     /* He voices STAN THE JANITOR across Ultimate Spider-Man, a recurring
        role TMDB's aggregate cast does not carry at all — so no cap change
@@ -5352,9 +5352,9 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "The super-soldier serum, by transfusion",
-        ar: "مصل الجندي الخارق، بنقل دم",
+        ar: "مصل الجندي الخارق، عبر نقل الدم",
       },
-      { en: "Outran a helicopter", ar: "سبق مروحية" },
+      { en: "Outran a helicopter", ar: "سبق مروحية في الركض" },
       {
         en: "Leaps a hundred feet, and lands fine",
         ar: "يقفز مئة قدم ويهبط سالمًا",
@@ -5365,13 +5365,13 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Survived an explosion that should have killed",
-        ar: "نجا من انفجار كان ينبغي أن يقتله",
+        ar: "نجا من انفجار كان يجب أن يقتله",
       },
-      { en: "His grandfather's shield, and his name", ar: "درع جده، واسمه" },
+      { en: "His grandfather's shield, and his name", ar: "درع جدّه، واسمه" },
     ],
     origin: {
       en: "The grandson of the man the army made before Steve Rogers and then buried for thirty years. He grows up ordinary because nobody was allowed to tell him otherwise.",
-      ar: "حفيد الرجل الذي صنعه الجيش قبل ستيف روجرز ثم دفنه ثلاثين عامًا. نشأ عاديًّا لأن أحدًا لم يُسمح له بإخباره بغير ذلك.",
+      ar: "حفيد الرجل الذي صنعه الجيش قبل ستيف روجرز ثم طمره ثلاثين عامًا. نشأ فتىً عاديًا لأن أحدًا لم يكن مسموحًا له أن يخبره بغير ذلك.",
     },
     related: [{ id: "falcon", kind: "ally" }],
   },
@@ -5387,12 +5387,12 @@ const supporting: CharacterDraft[] = [
     species: "Inhuman",
     powers: [
       { en: "The smartest person alive", ar: "أذكى إنسان على قيد الحياة" },
-      { en: "Builds it in a basement", ar: "تصنعه في قبو" },
-      { en: "Swaps minds with a dinosaur", ar: "تتبادل العقل مع ديناصور" },
+      { en: "Builds it in a basement", ar: "تبني اختراعاتها في قبو" },
+      { en: "Swaps minds with a dinosaur", ar: "تتبادل العقول مع ديناصور" },
     ],
     origin: {
       en: "A thirteen-year-old on the Lower East Side who is cleverer than everyone she has ever met and cannot get any of them to listen, and the red tyrannosaur she pulled through a portal she built herself.",
-      ar: "فتاة في الثالثة عشرة في الجانب الشرقي السفلي، أذكى من كل من قابلتهم ولا تستطيع إقناع أحد بالإصغاء، ومعها تيرانوصور أحمر جذبته عبر بوابة صنعتها بنفسها.",
+      ar: "فتاة في الثالثة عشرة من الجانب الشرقي السفلي، أذكى من كل من عرفتهم ولا يصغي إليها أحد منهم، ومعها التيرانوصور الأحمر الذي سحبته عبر بوابة صنعتها بنفسها.",
     },
     related: [],
   },
@@ -5409,11 +5409,11 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Astrophysicist",
-        ar: "عالم فيزياء فلكية",
+        ar: "عالِم فيزياء فلكية",
       },
       {
         en: "First to model the Bifrost",
-        ar: "أول من نمذج البايفروست",
+        ar: "أول من وضع نموذجًا للبايفروست",
       },
       {
         en: "Built the device that opened it",
@@ -5421,20 +5421,20 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Worked out the Convergence",
-        ar: "حلّ لغز التقارب",
+        ar: "فكّ لغز التقارب",
       },
       {
         en: "Survived Loki's sceptre, badly",
-        ar: "نجا من صولجان لوكي، بصعوبة",
+        ar: "نجا من صولجان لوكي، ولم يخرج سليمًا",
       },
       {
         en: "The one who explains the sky",
-        ar: "من يشرح السماء",
+        ar: "من يشرح للناس السماء",
       },
     ],
     origin: {
       en: "The scientist who was already studying the impossible when the impossible arrived, and who is taken over by it before anyone understands what it is. Everything after costs him something.",
-      ar: "العالِم الذي كان يدرس المستحيل قبل أن يصل المستحيل، ثم استولى عليه قبل أن يفهم أحد ماهيته. وكل ما تلا ذلك كلّفه شيئًا.",
+      ar: "العالِم الذي كان يدرس المستحيل حين حلّ المستحيل فعلًا، فاستولى عليه قبل أن يفهم أحد ماهيته. وكل ما جاء بعد ذلك كلّفه شيئًا.",
     },
     related: [
       { id: "jane-foster", kind: "ally" },
@@ -5458,14 +5458,14 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "Astrophysics, eventually a doctorate",
-        ar: "فيزياء فلكية، ثم دكتوراه",
+        ar: "فيزياء فلكية، ثم دكتوراه في النهاية",
       },
       { en: "Taser first", ar: "الصاعق أولًا" },
-      { en: "Says the obvious thing", ar: "تقول الشيء البديهي" },
+      { en: "Says the obvious thing", ar: "تقول ما هو بديهي" },
     ],
     origin: {
       en: "A political-science student who took an astrophysics internship for the credits and was there when a man fell out of the sky. She keeps being the person in the room willing to name what everyone else is carefully not saying.",
-      ar: "طالبة علوم سياسية قبلت تدريبًا في الفيزياء الفلكية من أجل الساعات المعتمدة، فكانت حاضرة حين سقط رجل من السماء. وتظل هي من تجرؤ على تسمية ما يتحاشى الجميع قوله.",
+      ar: "طالبة علوم سياسية قبلت تدريبًا في الفيزياء الفلكية لأجل الساعات المعتمدة، فكانت هناك حين سقط رجل من السماء. ولا تزال الوحيدة في الغرفة التي تجرؤ على قول ما يتحاشى الجميع قوله بحذر.",
     },
     related: [
       { id: "jane-foster", kind: "ally" },
@@ -5493,11 +5493,11 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "CIA, Joint Counter Terrorist",
-        ar: "سي آي إيه، مكافحة إرهاب مشتركة",
+        ar: "سي آي إيه، ووحدة مكافحة الإرهاب المشتركة",
       },
       {
         en: "Flies anything, a Wakandan ship included",
-        ar: "يقود أي شيء، حتى سفينة واكاندية",
+        ar: "يقود أي مركبة، حتى السفن الواكاندية",
       },
       {
         en: "Took a bullet for somebody else",
@@ -5505,20 +5505,20 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "A marksman, and trained for it",
-        ar: "رامٍ ماهر، ومدرب على ذلك",
+        ar: "رامٍ ماهر، ومدرّب على ذلك",
       },
       {
         en: "Knows every agency's secrets",
-        ar: "يعرف أسرار كل جهاز",
+        ar: "يعرف أسرار كل الأجهزة الأمنية",
       },
       {
         en: "Out of his depth, and useful anyway",
-        ar: "فوق طاقته، ومفيد رغم ذلك",
+        ar: "أكبر من طاقته، ومفيد مع ذلك",
       },
     ],
     origin: {
       en: "An American intelligence officer who arrives expecting to manage a small African country and finds the most advanced nation on earth. He is the outsider the film uses to ask its questions.",
-      ar: "ضابط استخبارات أمريكي يصل متوقّعًا إدارة دولة أفريقية صغيرة، فيجد أكثر أمم الأرض تقدّمًا. وهو الغريب الذي يستخدمه الفيلم ليطرح أسئلته.",
+      ar: "ضابط استخبارات أمريكي يصل متوقّعًا أن يتولى أمر بلد أفريقي صغير، فيجد أكثر أمم الأرض تقدمًا. هو الغريب الذي يطرح الفيلم أسئلته على لسانه.",
     },
     related: [
       { id: "black-panther", kind: "ally" },
@@ -5545,16 +5545,16 @@ const supporting: CharacterDraft[] = [
          energies and the patterns knew neither word. */
       {
         en: "Darkforce and Lightforce energy",
-        ar: "طاقتا الدارك فورس واللايت فورس",
+        ar: "طاقة الدارك فورس واللايت فورس",
       },
-      { en: "Corrupts a man by touching him", ar: "يفسد الرجل بلمسة" },
-      { en: "Heals with the other hand", ar: "يشفي باليد الأخرى" },
+      { en: "Corrupts a man by touching him", ar: "يُفسد الرجل بلمسة" },
+      { en: "Heals with the other hand", ar: "ويشفي باليد الأخرى" },
       { en: "Enhanced strength and durability", ar: "قوة وصلابة معززتان" },
       { en: "Two men in one body", ar: "رجلان في جسد واحد" },
     ],
     origin: {
       en: "A philanthropist who runs a homeless shelter and a crime syndicate, and is not pretending at either. The experiment that split him left both halves entirely sincere.",
-      ar: "محسن يدير ملجأً للمشرّدين وعصابة إجرام، وهو ليس متظاهرًا بأيّهما. التجربة التي شطرته تركت نصفيه صادقين تمامًا.",
+      ar: "محسن يدير ملجأ للمشرّدين وعصابة إجرامية معًا، ولا يتظاهر في أيٍّ منهما. فالتجربة التي شطرته تركت نصفيه صادقَين تمامًا.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -5575,11 +5575,11 @@ const supporting: CharacterDraft[] = [
          Thanos and is effectively without limit inside his own realm. */
       {
         en: "Rules a hell dimension entirely",
-        ar: "يحكم بعدًا جهنميًا بالكامل",
+        ar: "يحكم بُعدًا جهنميًا حكمًا مطلقًا",
       },
       {
         en: "Near-limitless power in his realm",
-        ar: "قوة شبه لا محدودة في مملكته",
+        ar: "قوة شبه مطلقة في مملكته",
       },
       {
         en: "Reshapes souls, and buys them",
@@ -5589,12 +5589,12 @@ const supporting: CharacterDraft[] = [
         en: "Fought the Silver Surfer and Thor",
         ar: "قاتل السيلفر سيرفر وثور",
       },
-      { en: "Illusions no mortal sees through", ar: "أوهام لا يخترقها بشر" },
+      { en: "Illusions no mortal sees through", ar: "أوهام لا يكشفها بشر" },
       { en: "Makes bargains", ar: "يعقد الصفقات" },
     ],
     origin: {
       en: "Something very old that trades in what people will give up, and has never once needed to break a deal to win one.",
-      ar: "شيء قديم جدًا يتاجر بما يتنازل عنه الناس، ولم يحتج يومًا إلى نقض صفقة ليربحها.",
+      ar: "كيان قديم جدًا يتاجر بما يتخلى عنه الناس، ولم يحتج يومًا إلى نقض صفقة كي يربحها.",
     },
     related: [{ id: "ghost-rider", kind: "enemy" }],
   },
@@ -5612,15 +5612,15 @@ const supporting: CharacterDraft[] = [
     powers: [
       {
         en: "A Nova Corps helmet and uniform",
-        ar: "خوذة وزي فيلق نوفا",
+        ar: "خوذة فيلق نوفا وزيّه",
       },
       {
         en: "Channels the Nova Force through it",
-        ar: "يمرر قوة نوفا عبرها",
+        ar: "يستمد عبرهما قوة نوفا",
       },
       {
         en: "Flight, including between stars",
-        ar: "طيران، حتى بين النجوم",
+        ar: "يطير، حتى بين النجوم",
       },
       {
         en: "Strength, durability and energy blasts",
@@ -5632,12 +5632,12 @@ const supporting: CharacterDraft[] = [
       },
       {
         en: "Passed the whole Force to Richard Rider",
-        ar: "سلّم القوة كلها لريتشارد رايدر",
+        ar: "سلّم القوة كلها إلى ريتشارد رايدر",
       },
     ],
     origin: {
       en: "An officer of the police force of a planet that spent a long time thinking the war was over.",
-      ar: "ضابط في شرطة كوكب ظن طويلًا أن الحرب انتهت.",
+      ar: "ضابط في شرطة كوكب ظل زمنًا طويلًا يظن أن الحرب انتهت.",
     },
     related: [{ id: "star-lord", kind: "ally" }],
   },
@@ -5668,23 +5668,23 @@ const ensemble: CharacterDraft[] = [
     powers: [
       {
         en: "Asgardian strength, and heals like one",
-        ar: "قوة أسغاردية، وشفاء مثلها",
+        ar: "قوة الأسغارديين وقدرتهم على الشفاء",
       },
       {
         en: "Asgard's finest with a blade",
-        ar: "الأمهر في أسغارد بالسيف",
+        ar: "أمهر سيوف أسغارد",
       },
       {
         en: "Death-sight: she sees it coming for you",
-        ar: "بصيرة الموت: ترى قدومه إليك",
+        ar: "بصيرة الموت: ترى الموت آتيًا إليك",
       },
       {
         en: "A touch sends a spirit onward",
-        ar: "لمسة تسيّر الروح إلى ما بعد",
+        ar: "لمستها تعبر بالروح إلى ما بعد الموت",
       },
       {
         en: "Dragonfang, an enchanted sword",
-        ar: "درغونفانغ، سيف مسحور",
+        ar: "دراغونفانغ، سيف مسحور",
       },
       {
         en: "Flies on a winged steed",
@@ -5693,7 +5693,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "The last of an elite guard that was wiped out in a single engagement, found centuries later on a scrapyard planet drinking her way through the memory.",
-      ar: "آخر من بقي من حرس نخبة أُبيد في معركة واحدة، وُجدت بعد قرون على كوكب خردة تحاول أن تُغرق الذكرى بالشراب.",
+      ar: "آخر من بقي من حرس نخبة أُبيد في معركة واحدة، عُثر عليها بعد قرون على كوكب للخردة تُغرق ذكراها في الشراب.",
     },
     related: [{ id: "thor", kind: "ally" }],
   },
@@ -5709,7 +5709,7 @@ const ensemble: CharacterDraft[] = [
     powers: [
       {
         en: "General of the Dora Milaje",
-        ar: "جنرال الدورا ميلاجي",
+        ar: "قائدة الدورا ميلاجي",
       },
       {
         en: "A vibranium spear that cuts anything",
@@ -5717,15 +5717,15 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "The best warrior Wakanda fields",
-        ar: "أفضل محاربة تدفع بها واكاندا",
+        ar: "خير محاربة في واكاندا",
       },
       {
         en: "Beat the Black Panther in the ring",
-        ar: "هزمت البلاك بانثر في الحلبة",
+        ar: "هزمت بلاك بانثر في الحلبة",
       },
       {
         en: "Commands an army, and fights in it",
-        ar: "تقود جيشًا، وتقاتل فيه",
+        ar: "تقود جيشًا، وتقاتل في صفوفه",
       },
       {
         en: "Loyal to the throne before the person",
@@ -5734,7 +5734,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "The general of Wakanda's royal guard, loyal to the throne rather than to whoever is sitting on it, which is a harder position than it sounds.",
-      ar: "قائدة الحرس الملكي في واكاندا، ولاؤها للعرش لا لمن يجلس عليه، وهو موقف أصعب مما يبدو.",
+      ar: "قائدة الحرس الملكي في واكاندا، تدين بالولاء للعرش لا لمن يجلس عليه، وهو موقف أصعب مما يبدو.",
     },
     related: [
       { id: "black-panther", kind: "ally" },
@@ -5756,10 +5756,10 @@ const ensemble: CharacterDraft[] = [
         en: "Nearly every form of magic there is",
         ar: "كل صنوف السحر تقريبًا",
       },
-      { en: "Stops, loops and reverses time", ar: "يوقف الزمن ويلفّه ويعكسه" },
+      { en: "Stops, loops and reverses time", ar: "توقف الزمن وتكرّره وتعكسه" },
       {
         en: "Warps reality, and bends its laws",
-        ar: "يلوي الواقع ويثني قوانينه",
+        ar: "تلوي الواقع وتطوّع قوانينه",
       },
       {
         en: "Telepathy, illusion and soul manipulation",
@@ -5768,12 +5768,12 @@ const ensemble: CharacterDraft[] = [
       { en: "Two centuries of practice at it", ar: "قرنان من التمرّس على ذلك" },
       {
         en: "Merged with Eternity after dying",
-        ar: "اندمج مع الأبدية بعد موته",
+        ar: "اندمجت مع الأزَل بعد موتها",
       },
     ],
     origin: {
       en: "The teacher at Kamar-Taj, who has kept Earth's defences standing for longer than anyone there is willing to ask about.",
-      ar: "معلّمة كامار تاج، أبقت دفاعات الأرض قائمة مدة أطول مما يجرؤ أحد هناك على السؤال عنه.",
+      ar: "معلّمة كامار تاج، أبقت دفاعات الأرض صامدة مدة أطول مما يجرؤ أحد هناك على السؤال عنه.",
     },
     related: [
       { id: "doctor-strange", kind: "ally" },
@@ -5796,13 +5796,13 @@ const ensemble: CharacterDraft[] = [
          sorceress who trained the god of mischief. */
       { en: "Taught Loki his magic", ar: "علّمت لوكي سحره" },
       { en: "Illusion magic", ar: "سحر الأوهام" },
-      { en: "Seer", ar: "بصيرة" },
+      { en: "Seer", ar: "عرّافة" },
       { en: "Asgardian strength", ar: "قوة أسغاردية" },
       { en: "Trained fighter", ar: "مقاتلة مدرّبة" },
     ],
     origin: {
       en: "The queen of Asgard, who taught one of her sons everything he knows about illusion and was the only person in that house who ever really saw him.",
-      ar: "ملكة أسجارد، علّمت أحد ابنيها كل ما يعرفه عن الأوهام، وكانت الوحيدة في ذلك البيت التي رأته حقًا.",
+      ar: "ملكة أسغارد، علّمت أحد ابنيها كل ما يعرفه عن الأوهام، وكانت الوحيدة في ذلك البيت التي رأته على حقيقته.",
     },
     related: [
       { id: "thor", kind: "family" },
@@ -5825,7 +5825,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "The gatekeeper who can see and hear everything happening across the nine realms, and who has been quietly deciding what to report for a very long time.",
-      ar: "حارس البوابة الذي يرى ويسمع كل ما يجري في العوالم التسعة، وظل زمنًا طويلًا يقرّر بهدوء ما الذي يبلّغ عنه.",
+      ar: "حارس البوابة الذي يرى ويسمع كل ما يجري في العوالم التسعة، وظل زمنًا طويلًا يقرر في صمت ما يستحق الإبلاغ عنه.",
     },
     related: [{ id: "thor", kind: "ally" }],
   },
@@ -5845,7 +5845,7 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "A boxer, and he still trains",
-        ar: "ملاكم، وما زال يتدرب",
+        ar: "ملاكم، ولا يزال يتدرب",
       },
       {
         en: "Drove Tony everywhere that mattered",
@@ -5853,11 +5853,11 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Took a bomb and lived",
-        ar: "تلقى انفجارًا ونجا",
+        ar: "تلقى انفجار قنبلة ونجا",
       },
       {
         en: "Minds Peter, badly and sincerely",
-        ar: "يعتني ببيتر، بسوء وإخلاص",
+        ar: "يرعى بيتر، بلا براعة لكن بإخلاص",
       },
       {
         en: "The one who stays",
@@ -5866,7 +5866,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "Stark's driver, then his head of security, then the closest thing a teenager from Queens has to someone checking in on him.",
-      ar: "سائق ستارك، ثم رئيس أمنه، ثم أقرب ما يكون إلى شخص يطمئن على مراهق من كوينز.",
+      ar: "سائق ستارك، ثم رئيس أمنه، ثم أقرب ما لدى مراهق من كوينز إلى شخص يطمئن عليه.",
     },
     related: [
       { id: "iron-man", kind: "ally" },
@@ -5889,7 +5889,7 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "A marksman, and trained in combat",
-        ar: "رامية ماهرة، ومدربة على القتال",
+        ar: "رامية ماهرة، ومدرّبة على القتال",
       },
       {
         en: "Out-fought men who outweighed her",
@@ -5897,15 +5897,15 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Ran operations nobody else would",
-        ar: "أدارت عمليات لم يجرؤ عليها أحد",
+        ar: "أدارت عمليات لم يجرؤ عليها غيرها",
       },
       {
         en: "SSR before that, in the field",
-        ar: "وكانت في إس إس آر قبلها، ميدانيًا",
+        ar: "وقبل ذلك في الميدان مع إس إس آر",
       },
       {
         en: "The plan is usually hers",
-        ar: "الخطة عادة خطتها",
+        ar: "الخطة غالبًا خطتها",
       },
     ],
     origin: {
@@ -5936,22 +5936,22 @@ const ensemble: CharacterDraft[] = [
       /* "Astrophysicist / Wields Mjolnir" — two bullets, 504th, for a woman
          who IS Thor when she lifts it. The hammer was the whole record and
          the record never said what the hammer does. */
-      { en: "Mjolnir, and worthy of it", ar: "ميولنير، وهي جديرة بها" },
-      { en: "Strength and flight of a god", ar: "قوة إله وطيرانه" },
+      { en: "Mjolnir, and worthy of it", ar: "ميولنير، وهي جديرة به" },
+      { en: "Strength and flight of a god", ar: "قوة إله وقدرته على الطيران" },
       { en: "Control of lightning and storms", ar: "تحكّم بالبرق والعواصف" },
       {
         en: "Nearly invulnerable while transformed",
-        ar: "شبه منيعة وهي متحوّلة",
+        ar: "شبه منيعة وهي في هيئتها الأخرى",
       },
       { en: "The cancer returns each time", ar: "السرطان يعود في كل مرة" },
       {
         en: "An astrophysicist, otherwise",
-        ar: "عالمة فيزياء فلكية فيما عدا ذلك",
+        ar: "وفيما عدا ذلك، عالمة فيزياء فلكية",
       },
     ],
     origin: {
       en: "The astrophysicist who found a man falling out of the sky in New Mexico and was the only person in the desert treating it as data.",
-      ar: "عالمة الفيزياء الفلكية التي وجدت رجلًا يسقط من السماء في نيومكسيكو، وكانت الوحيدة في الصحراء التي تعاملت مع الأمر بوصفه بيانات.",
+      ar: "عالمة الفيزياء الفلكية التي وجدت رجلًا يهوي من السماء في نيو مكسيكو، وكانت الوحيدة في تلك الصحراء التي تعاملت معه بوصفه بيانات.",
     },
     related: [{ id: "thor", kind: "family" }],
   },
@@ -5970,7 +5970,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "The aunt who raised him, and the person every version of this story eventually has to be honest with.",
-      ar: "العمّة التي ربّته، والشخص الذي يضطر كل إصدار من هذه القصة أن يصدق معه في النهاية.",
+      ar: "العمّة التي ربّته، والشخص الذي تضطر كل نسخة من هذه الحكاية إلى مصارحته في النهاية.",
     },
     related: [{ id: "spider-man", kind: "family" }],
   },
@@ -5998,19 +5998,19 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Bladed limbs, and he uses all of them",
-        ar: "أطراف ذات نصال، ويستعملها كلها",
+        ar: "أطراف كالنصال، يستعملها كلها",
       },
       {
         en: "Evolves through moults into worse forms",
-        ar: "يتطور بالانسلاخ إلى هيئات أشرس",
+        ar: "يتطور مع كل انسلاخ إلى هيئة أشرس",
       },
       {
         en: "Great strength once hatched",
-        ar: "قوة عظيمة متى فقس",
+        ar: "قوة هائلة متى فقس",
       },
       {
         en: "Armoured plating, and venom with it",
-        ar: "صفائح مدرعة، وسم معها",
+        ar: "دروع صفائحية، ومعها سمّ",
       },
       {
         en: "Agility, and a willingness to use it",
@@ -6019,7 +6019,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "An insectivorid gladiator who lost his legs and had knives fitted instead, and who has followed Korg out of the arena and into everything since.",
-      ar: "مصارع حشري فقد ساقيه فرُكّبت له سكاكين مكانهما، وتبع كورغ خارج الحلبة وإلى كل ما تلا ذلك.",
+      ar: "مصارع حشري فقد ساقيه فرُكّبت له سكاكين مكانهما، ومنذ أن تبع كورغ خارج الحلبة وهو يرافقه في كل شيء.",
     },
     /* Credited in Love and Thunder and Planet Hulk. In Ragnarok and Endgame he
        is a puppet nobody is credited for — the same gap Lockjaw has. */
@@ -6053,19 +6053,19 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Strength and durability from it",
-        ar: "قوة وصلابة منه",
+        ar: "ومنه قوته وصلابته",
       },
       {
         en: "Blades and impacts do little",
-        ar: "النصال والصدمات تكاد لا تؤثر",
+        ar: "النصال والضربات لا تكاد تؤثر فيه",
       },
       {
         en: "Insulated against heat and cold",
-        ar: "معزول ضد الحر والبرد",
+        ar: "معزول عن الحر والبرد",
       },
       {
         en: "A gladiator, and a long-lived one",
-        ar: "مصارع، ومعمّر",
+        ar: "مصارع، ومعمّر أيضًا",
       },
       {
         en: "Gentle, which is the surprise",
@@ -6074,7 +6074,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "A Kronan gladiator made of rock, permanently and cheerfully unbothered by anything happening around him.",
-      ar: "مصارع كروناني من صخر، غير مكترث على الدوام وبمرح بكل ما يجري حوله.",
+      ar: "مصارع كروناني من صخر، هادئ البال ومرح على الدوام، لا يعكّر صفوه شيء مما يجري حوله.",
     },
     related: [{ id: "thor", kind: "ally" }],
   },
@@ -6094,7 +6094,7 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Held Wakanda together twice",
-        ar: "حفظت واكاندا مرتين",
+        ar: "حفظت واكاندا من التفكك مرتين",
       },
       {
         en: "Faced down a council and a navy",
@@ -6102,7 +6102,7 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Refused Namor to his face",
-        ar: "رفضت نامور في وجهه",
+        ar: "رفضت نيمور في وجهه",
       },
       {
         en: "Raised two of its best",
@@ -6110,12 +6110,12 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Died getting her daughter out",
-        ar: "ماتت وهي تخرج ابنتها",
+        ar: "لقيت حتفها وهي تنقذ ابنتها",
       },
     ],
     origin: {
       en: "The queen mother of Wakanda, who has buried more of her family than any throne should ask of one person and has kept the country standing anyway.",
-      ar: "الملكة الأم في واكاندا، دفنت من عائلتها أكثر مما ينبغي لعرش أن يطلبه من شخص واحد، وأبقت البلاد قائمة رغم ذلك.",
+      ar: "الملكة الأم في واكاندا، دفنت من أهلها أكثر مما يحق لعرش أن يطلبه من إنسان، ومع ذلك أبقت البلاد صامدة.",
     },
     related: [
       { id: "black-panther", kind: "family" },
@@ -6137,11 +6137,11 @@ const ensemble: CharacterDraft[] = [
     powers: [
       {
         en: "Discovered the particle that does it",
-        ar: "اكتشف الجسيم الذي يفعلها",
+        ar: "اكتشف الجسيم الذي يصنع ذلك",
       },
       {
         en: "Wore the suit before either of them",
-        ar: "ارتدى البذلة قبلهما",
+        ar: "ارتدى البذلة قبلهما كليهما",
       },
       {
         en: "Commands insects with a helmet",
@@ -6157,12 +6157,12 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Built Ultron, which is the other thing",
-        ar: "وبنى ألترون، وتلك المسألة الأخرى",
+        ar: "وبنى ألترون، وتلك حكاية أخرى",
       },
     ],
     origin: {
       en: "The scientist who discovered how to change the distance between atoms, and then spent decades refusing to let anyone else have it.",
-      ar: "العالِم الذي اكتشف كيف تُغيَّر المسافة بين الذرات، ثم أمضى عقودًا يرفض أن يمنح ذلك لأحد.",
+      ar: "العالِم الذي اكتشف كيف يغيّر المسافة بين الذرات، ثم أمضى عقودًا يرفض أن يضع ذلك في يد أحد.",
     },
     related: [
       { id: "ant-man", kind: "ally" },
@@ -6189,15 +6189,15 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Quantum energy, and healing with it",
-        ar: "طاقة كمّية، وشفاء بها",
+        ar: "طاقة كمّية، وتشفي بها",
       },
       {
         en: "Speaks mind to mind, across distance",
-        ar: "تتحدث من عقل إلى عقل عبر المسافات",
+        ar: "تخاطب العقول عبر المسافات",
       },
       {
         en: "Took another person's body, once",
-        ar: "تلبّست جسد شخص آخر، مرة",
+        ar: "تلبّست جسد شخص آخر ذات مرة",
       },
       {
         en: "Wings and stingers like her daughter",
@@ -6206,7 +6206,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "The first Wasp, lost below the smallest scale there is for thirty years, and the only person alive who knows what is down there.",
-      ar: "أول واسب، ضاعت تحت أصغر مقياس ممكن ثلاثين عامًا، وهي الوحيدة الحية التي تعرف ما يوجد هناك.",
+      ar: "أول من حملت اسم واسب، ضاعت ثلاثين عامًا فيما دون أصغر مقياس موجود، وهي الوحيدة الحية التي تعرف ما يوجد هناك.",
     },
     related: [
       { id: "hank-pym", kind: "family" },
@@ -6229,7 +6229,7 @@ const ensemble: CharacterDraft[] = [
      * a cosmetic gain.
      */
     nameEn: "Red Hulk",
-    nameAr: "هَلك الأحمر",
+    nameAr: "هالك الأحمر",
     aliases: [
       "Red Hulk",
       "Thaddeus Ross",
@@ -6252,19 +6252,19 @@ const ensemble: CharacterDraft[] = [
          his own mind" — four bullets, three of them a CV. The heat is what
          makes him a different character from Banner and it was not there, nor
          was the strength, the durability or the healing. */
-      { en: "Strength that grows with his rage", ar: "قوة تنمو مع غضبه" },
+      { en: "Strength that grows with his rage", ar: "قوة تتعاظم مع غضبه" },
       {
         en: "Absorbs radiation and burns with it",
-        ar: "يمتص الإشعاع ويحترق به",
+        ar: "يمتص الإشعاع ويتّقد به",
       },
       { en: "Near-total durability", ar: "صلابة شبه تامة" },
-      { en: "Heals from almost anything", ar: "يشفى من أي شيء تقريبًا" },
+      { en: "Heals from almost anything", ar: "يُشفى من أي شيء تقريبًا" },
       { en: "Keeps his military mind", ar: "يحتفظ بعقله العسكري" },
-      { en: "Overheats, and weakens for it", ar: "يفرط سخونة فيضعف" },
+      { en: "Overheats, and weakens for it", ar: "يفرط في السخونة فيضعف" },
     ],
     origin: {
       en: "The general who spent a career hunting the Hulk, then spent the years after it in government still convinced he was the only adult in the room. What he eventually becomes is the thing he built his life around destroying.",
-      ar: "الجنرال الذي أمضى مسيرته يطارد هَلك، ثم أمضى ما بعدها في الحكم مقتنعًا بأنه الراشد الوحيد في الغرفة. وما يصير إليه في النهاية هو عين ما بنى حياته على تدميره.",
+      ar: "الجنرال الذي أمضى مسيرته يطارد هالك، ثم قضى السنوات التالية في الحكومة مقتنعًا بأنه الراشد الوحيد في الغرفة. وما يصير إليه في النهاية هو بالضبط ما بنى حياته على تدميره.",
     },
     related: [
       { id: "hulk", kind: "enemy" },
@@ -6282,16 +6282,16 @@ const ensemble: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Enhanced human",
     powers: [
-      { en: "Banner's mind in the Hulk's body", ar: "عقل بانر في جسد هَلك" },
+      { en: "Banner's mind in the Hulk's body", ar: "عقل بانر في جسد هالك" },
       {
         en: "Ten times stronger than Professor Hulk",
-        ar: "أقوى عشر مرات من هَلك البروفيسور",
+        ar: "أقوى عشر مرات من هالك البروفيسور",
       },
       {
         en: "Decades of absorbed nuclear fallout",
-        ar: "عقود من الإشعاع النووي الممتص",
+        ar: "عقود من الغبار النووي الذي امتصه",
       },
-      { en: "Heals so well he cannot really die", ar: "يشفى حتى لا يكاد يموت" },
+      { en: "Heals so well he cannot really die", ar: "يُشفى حتى يكاد يستحيل موته" },
       {
         en: "Never loses control of the change",
         ar: "لا يفقد السيطرة على التحول أبدًا",
@@ -6300,7 +6300,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "The Hulk a hundred years after the bombs, swollen on the radiation that killed everyone else and gone cruel in the quiet afterwards. He kept Banner's intelligence and lost the part of Banner that used to argue with it.",
-      ar: "هَلك بعد مئة عام من القنابل، تضخّم على الإشعاع الذي قتل كل من سواه، وقسا في السكون الذي تلا. احتفظ بذكاء بانر وفقد الجزء الذي كان يجادله منه.",
+      ar: "هالك بعد مئة عام من القنابل، تضخّم بالإشعاع الذي قتل كل من سواه، وصار قاسيًا في الصمت الذي أعقبها. احتفظ بذكاء بانر، وفقد ذلك الجزء من بانر الذي كان يجادله.",
     },
   },
   {
@@ -6319,7 +6319,7 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "A marksman, and field-trained",
-        ar: "رامية ماهرة، ومدربة ميدانيًا",
+        ar: "رامية ماهرة، ومدرّبة ميدانيًا",
       },
       {
         en: "Ran the helicarrier under fire",
@@ -6331,16 +6331,16 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Runs an operation while it collapses",
-        ar: "تدير عملية وهي تنهار",
+        ar: "تدير العملية وهي تنهار من حولها",
       },
       {
         en: "Fury's second, and his check",
-        ar: "ذراع فيوري اليمنى، وكابحه",
+        ar: "ذراع نيك فيوري اليمنى، ومن يكبح جماحه",
       },
     ],
     origin: {
       en: "The deputy who actually runs the agency day to day, and the one person its director tells the truth to first.",
-      ar: "النائبة التي تدير الوكالة فعليًا يومًا بيوم، والشخص الوحيد الذي يصارحه مديرها أولًا.",
+      ar: "النائبة التي تدير الوكالة فعليًا يومًا بيوم، وأول من يصارحه مديرها بالحقيقة.",
     },
     related: [{ id: "nick-fury", kind: "ally" }],
   },
@@ -6357,15 +6357,15 @@ const ensemble: CharacterDraft[] = [
     powers: [
       {
         en: "An arrow that cuts through anything",
-        ar: "سهم يقطع أي شيء",
+        ar: "سهم يخترق أي شيء",
       },
       {
         en: "He steers it by whistling the note",
-        ar: "يوجهه بصفير النغمة",
+        ar: "يوجّهه بالصفير",
       },
       {
         en: "Badly at first, and then not",
-        ar: "بسوء أولًا، ثم لا",
+        ar: "بتخبّط في البداية، ثم بإتقان",
       },
       {
         en: "Flies any ship the Ravagers own",
@@ -6373,16 +6373,16 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "No powers. Grit and hard practice",
-        ar: "بلا قدرات، عزيمة وتمرين شاق",
+        ar: "بلا قدرات خارقة: عزيمة وتدريب شاق",
       },
       {
         en: "Ravager first mate, and then captain",
-        ar: "مساعد أول للرافيجرز، ثم قبطان",
+        ar: "مساعد قبطان الرافيجرز، ثم قبطانهم",
       },
     ],
     origin: {
       en: "A Ravager who stayed when the rest left, and inherited a weapon he was nowhere near ready to use.",
-      ar: "أحد الرافيجرز بقي حين رحل الباقون، فورث سلاحًا لم يكن مستعدًا لاستخدامه إطلاقًا.",
+      ar: "أحد الرافيجرز، بقي حين رحل الآخرون، فورث سلاحًا لم يكن مستعدًا لاستعماله على الإطلاق.",
     },
     related: [{ id: "rocket", kind: "ally" }],
   },
@@ -6402,7 +6402,7 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Enormous strength, for a man",
-        ar: "قوة هائلة، لرجل",
+        ar: "قوة هائلة بمقاييس البشر",
       },
       {
         en: "Nearly beat T'Challa in the ring",
@@ -6410,7 +6410,7 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "A club, and the reach to use it",
-        ar: "هراوة، وذراع تبلغ بها",
+        ar: "هراوة، وذراع طويلة تحسن استعمالها",
       },
       {
         en: "Fights a Black Panther without a suit",
@@ -6423,7 +6423,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "The leader of the mountain tribe that walked away from Wakanda's throne generations ago and has been loudly unimpressed ever since.",
-      ar: "زعيم قبيلة الجبل التي انفصلت عن عرش واكاندا قبل أجيال، وظل معلنًا عدم إعجابه منذ ذلك الحين.",
+      ar: "زعيم قبيلة الجبل التي أدارت ظهرها لعرش واكاندا قبل أجيال، ولم تكفّ منذ ذلك الحين عن الجهر بازدرائها له.",
     },
     related: [{ id: "black-panther", kind: "ally" }],
   },
@@ -6439,15 +6439,15 @@ const ensemble: CharacterDraft[] = [
     powers: [
       {
         en: "Takes a mind with his voice alone",
-        ar: "يستولي على عقل بصوته وحده",
+        ar: "يستولي على العقول بصوته وحده",
       },
       {
         en: "It has worked on Doctor Strange",
-        ar: "وقد نجح مع دكتور سترينج",
+        ar: "وقد نجح ذلك مع دكتور سترينج",
       },
       {
         en: "Telekinesis that pinned Thor to a hull",
-        ar: "تحريك ذهني ثبّت ثور على بدن سفينة",
+        ar: "تحريك بالعقل ثبّت ثور على هيكل سفينة",
       },
       {
         en: "Teleports the whole Order between stars",
@@ -6455,16 +6455,16 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Conjures fire, and levitates in a fight",
-        ar: "يستحضر النار، ويحلّق في القتال",
+        ar: "يستحضر النار، ويحلّق وهو يقاتل",
       },
       {
         en: "Ninety-seven languages, and the plan",
-        ar: "سبع وتسعون لغة، والخطة",
+        ar: "سبع وتسعون لغة، والخطة أيضًا",
       },
     ],
     origin: {
       en: "The Black Order's speaker: the one who arrives first, explains why resistance is beneath everyone, and means it.",
-      ar: "المتحدث باسم النظام الأسود: أول من يصل، ويشرح لماذا المقاومة دون الجميع، وهو يعني ذلك.",
+      ar: "لسان النظام الأسود: أول من يصل، ويشرح لماذا المقاومة لا تليق بأحد، وهو يعني ما يقول.",
     },
     related: [
       { id: "thanos", kind: "ally" },
@@ -6491,28 +6491,28 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Devours the intellect she takes",
-        ar: "تلتهم العقل الذي تأخذه",
+        ar: "تلتهم عقل من تستولي عليه",
       },
       {
         en: "Turns the strongest minds on their own",
-        ar: "تقلب أقوى العقول على أهلها",
+        ar: "تقلب أقوى العقول على أصحابها",
       },
       {
         en: "Virtually immune to damage, and phases",
-        ar: "تكاد لا تُصاب، وتعبر الأجسام",
+        ar: "شبه منيعة، وتعبر الأجسام الصلبة",
       },
       {
         en: "Controls matter as well as minds",
-        ar: "تتحكم بالمادة كما بالعقول",
+        ar: "تتحكم بالمادة كما تتحكم بالعقول",
       },
       {
         en: "The Order rationed her, out of fear",
-        ar: "النظام قنّن استعمالها، خوفًا",
+        ar: "النظام قنّن استخدامها خوفًا منها",
       },
     ],
     origin: {
       en: "The fifth of the Black Order, a mental parasite who wears other people's minds until there is nothing left of them to use. She was drawn for Infinity War and cut before shooting, and most of what she does was handed to Ebony Maw, which is why the film's four can feel like five.",
-      ar: "خامسة النظام الأسود، طفيلية ذهنية ترتدي عقول الآخرين حتى لا يبقى فيها ما يُستعمل. رُسمت لأجل حرب اللانهاية وحُذفت قبل التصوير، وأُسند معظم ما تفعله إلى إيبوني ماو، ولهذا قد يبدو رباعي الفيلم خماسيًا.",
+      ar: "خامسة أعضاء النظام الأسود، طفيلية ذهنية تتلبّس عقول الآخرين حتى لا يبقى منها ما يُستعمل. رُسمت لفيلم حرب اللانهاية ثم حُذفت قبل التصوير، وأُسند معظم دورها إلى إيبوني ماو، ولهذا قد تشعر أن رباعي الفيلم خمسة.",
     },
   },
   {
@@ -6528,7 +6528,7 @@ const ensemble: CharacterDraft[] = [
       { en: "A spear forged from a dying star", ar: "رمح صيغ من نجم يحتضر" },
       {
         en: "It never misses, and the wound is fatal",
-        ar: "لا يخطئ، والجرح قاتل",
+        ar: "لا يخطئ، وجرحه قاتل",
       },
       {
         en: "Superhuman strength, speed and durability",
@@ -6542,7 +6542,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "One of Thanos's adopted children and the Black Order's best fighter, carrying a spear that tracks what it is thrown at.",
-      ar: "إحدى أبناء ثانوس بالتبنّي وأفضل مقاتلي النظام الأسود، تحمل رمحًا يتعقّب ما يُقذف نحوه.",
+      ar: "إحدى بنات ثانوس بالتبنّي وأمهر مقاتلي النظام الأسود، تحمل رمحًا يتعقّب كل ما يُقذف نحوه.",
     },
     related: [
       { id: "thanos", kind: "family" },
@@ -6559,17 +6559,17 @@ const ensemble: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Alien",
     powers: [
-      { en: "A blade that cuts anything at all", ar: "نصل يقطع أي شيء كان" },
+      { en: "A blade that cuts anything at all", ar: "نصل يقطع أي شيء على الإطلاق" },
       {
         en: "Cannot die while the blade is whole",
-        ar: "لا يموت ما دام النصل سليمًا",
+        ar: "لا يموت ما دام نصله سليمًا",
       },
       {
         en: "Break the blade and he stays dead",
         ar: "اكسر النصل فيبقى ميتًا",
       },
       { en: "Superhuman strength and speed", ar: "قوة وسرعة خارقتان" },
-      { en: "Thanos's second, and the cruellest", ar: "ساعد ثانوس، وأقساهم" },
+      { en: "Thanos's second, and the cruellest", ar: "ساعد ثانوس الأيمن، وأقساهم" },
     ],
     origin: {
       en: "Thanos's most loyal adopted son, and the one carrying the weapon that made the others stop arguing.",
@@ -6600,17 +6600,17 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "A hammer on a chain, and a blade arm",
-        ar: "مطرقة بسلسلة وذراع نصلية",
+        ar: "مطرقة بسلسلة، وذراع نصلية",
       },
       { en: "Enormous strength and durability", ar: "قوة وصلابة هائلتان" },
       {
         en: "Needed a Hulkbuster to put down",
-        ar: "لزم درع هَلك باستر لإسقاطه",
+        ar: "لم يسقط إلا بدرع هالك باستر",
       },
     ],
     origin: {
       en: "The Black Order's largest member, brought along for the parts of a conquest that do not require a conversation.",
-      ar: "أضخم أعضاء النظام الأسود، يُصطحب لأجزاء الغزو التي لا تحتاج إلى حوار.",
+      ar: "أضخم أعضاء النظام الأسود، يُستدعى لمراحل الغزو التي لا تحتاج إلى كلام.",
     },
     related: [{ id: "thanos", kind: "ally" }],
   },
@@ -6629,7 +6629,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "The king of the forge that made most of Asgard's weapons, and the last of the smiths who worked there.",
-      ar: "ملك المصهر الذي صنع معظم أسلحة أسجارد، وآخر الحدّادين الذين عملوا فيه.",
+      ar: "ملك المصهر الذي صُنعت فيه معظم أسلحة أسغارد، وآخر الحدّادين الذين عملوا فيه.",
     },
     related: [{ id: "thor", kind: "ally" }],
   },
@@ -6646,23 +6646,23 @@ const ensemble: CharacterDraft[] = [
     powers: [
       {
         en: "An Elder, among the first to evolve",
-        ar: "إلدر، من أوائل من تطوروا",
+        ar: "أحد شيوخ الكون، من أوائل من تطوروا",
       },
       {
         en: "Immortal. Regrows any part he loses",
-        ar: "خالد، ينبت أي جزء يفقده",
+        ar: "خالد، ويُنبت أي جزء يفقده",
       },
       {
         en: "The Power Primordial, at his command",
-        ar: "القوة البدئية، طوع أمره",
+        ar: "القوة البدئية طوع أمره",
       },
       {
         en: "Grows his own size, mass and strength",
-        ar: "ينمّي حجمه وكتلته وقوته",
+        ar: "يضخّم حجمه وكتلته وقوته",
       },
       {
         en: "Precognition, in flashes he must decode",
-        ar: "استشراف، في ومضات عليه فك رموزها",
+        ar: "استشراف في ومضات عليه فك رموزها",
       },
       {
         en: "Museums the size of planets",
@@ -6671,7 +6671,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "One of the oldest beings alive, who has spent that life acquiring one of everything and does not distinguish between an object and a person.",
-      ar: "أحد أقدم الكائنات الحية، أمضى عمره يقتني واحدًا من كل شيء، ولا يفرّق بين شيء وشخص.",
+      ar: "من أقدم الكائنات الحية، أمضى عمره يقتني نسخة من كل شيء، ولا يفرّق بين غرض وإنسان.",
     },
     related: [{ id: "grandmaster", kind: "family" }],
   },
@@ -6686,11 +6686,11 @@ const ensemble: CharacterDraft[] = [
     species: "Elder of the Universe",
     powers: [
       { en: "Runs the games", ar: "يدير الألعاب" },
-      { en: "Older than most species", ar: "أقدم من معظم الأنواع" },
+      { en: "Older than most species", ar: "أقدم من معظم الأنواع الحية" },
     ],
     origin: {
       en: "Another Elder, running a planet as an arena because he found it more entertaining than governing one.",
-      ar: "شيخ آخر من شيوخ الكون، يدير كوكبًا بوصفه حلبة لأنه وجد ذلك أطرف من حكمه.",
+      ar: "شيخ آخر من شيوخ الكون، يدير كوكبًا كأنه حلبة، لأنه وجد ذلك أمتع من حكمه.",
     },
     related: [
       { id: "the-collector", kind: "family" },
@@ -6713,15 +6713,15 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "Built the vita-ray chamber",
-        ar: "بنى حجرة أشعة الحياة",
+        ar: "بنى حجرة أشعة الفيتا",
       },
       {
         en: "Founded S.H.I.E.L.D. with Peggy",
-        ar: "أسس شيلد مع بيغي",
+        ar: "أسس شيلد مع بيغي كارتر",
       },
       {
         en: "Found what vibranium could do first",
-        ar: "اكتشف ما يفعله الفيبرانيوم أولًا",
+        ar: "أول من اكتشف ما يقدر عليه الفيبرانيوم",
       },
       {
         en: "Designed weapons for a world war",
@@ -6729,12 +6729,12 @@ const ensemble: CharacterDraft[] = [
       },
       {
         en: "A pilot, and reckless with it",
-        ar: "طيار، ومتهور به",
+        ar: "طيار، ومتهور أيضًا",
       },
     ],
     origin: {
       en: "The engineer who built the machine that made a super-soldier, founded the agency that came after, and was a much better inventor than father.",
-      ar: "المهندس الذي بنى الآلة التي صنعت جنديًا خارقًا، وأسّس الوكالة التي جاءت بعدها، وكان مخترعًا أفضل بكثير مما كان أبًا.",
+      ar: "المهندس الذي بنى الآلة التي صنعت جنديًا خارقًا، وأسس الوكالة التي جاءت بعد ذلك، وكان مخترعًا أبرع بكثير مما كان أبًا.",
     },
     related: [
       { id: "iron-man", kind: "family" },
@@ -6754,23 +6754,23 @@ const ensemble: CharacterDraft[] = [
     powers: [
       {
         en: "Dora Milaje, and among the best",
-        ar: "دورا ميلاجي، ومن الأفضل",
+        ar: "من الدورا ميلاجي، ومن أفضلهن",
       },
       {
         en: "A vibranium spear, used well",
-        ar: "رمح فيبرانيوم، تحسن استعماله",
+        ar: "رمح فيبرانيوم تحسن استعماله",
       },
       {
         en: "Trained to guard a king",
-        ar: "مدربة على حراسة ملك",
+        ar: "مدرّبة على حراسة ملك",
       },
       {
         en: "Fights the Winter Soldier to a stop",
-        ar: "توقف جندي الشتاء بالقتال",
+        ar: "قاتلت جندي الشتاء حتى أوقفته",
       },
       {
         en: "Broke with the throne on principle",
-        ar: "خرجت على العرش لأجل مبدأ",
+        ar: "خرجت على العرش انتصارًا لمبدأ",
       },
       {
         en: "Leads the Midnight Angels",
@@ -6779,7 +6779,7 @@ const ensemble: CharacterDraft[] = [
     ],
     origin: {
       en: "One of the Dora Milaje, and the one most willing to say out loud when the throne is wrong.",
-      ar: "إحدى الدورا ميلاجي، وأكثرهن استعدادًا لتقول بصوت عالٍ إن العرش مخطئ.",
+      ar: "إحدى الدورا ميلاجي، وأكثرهن استعدادًا للجهر بأن العرش مخطئ.",
     },
     related: [{ id: "okoye", kind: "ally" }],
   },
@@ -6811,26 +6811,26 @@ const abstracts: CharacterDraft[] = [
     powers: [
       {
         en: "Omnipotence, omniscience, omnipresence",
-        ar: "قدرة وعلم وحضور مطلق",
+        ar: "قدرة مطلقة وعلم مطلق وحضور في كل مكان",
       },
       { en: "Author of everything", ar: "مؤلف كل شيء" },
       {
         en: "Created and sustains all existence",
-        ar: "خلق الوجود كله ويُمسكه",
+        ar: "خلق الوجود كله ويحفظه",
       },
       {
         en: "Can undo or restore anything at will",
-        ar: "يمحو أو يعيد أي شيء بمشيئته",
+        ar: "يمحو أي شيء أو يعيده متى شاء",
       },
       { en: "Acts through the Living Tribunal", ar: "يعمل عبر المحكمة الحيّة" },
       {
         en: "Has turned up as a man at a drawing board",
-        ar: "ظهر رجلًا أمام لوح رسم",
+        ar: "ظهر في هيئة رجل أمام لوح رسم",
       },
     ],
     origin: {
       en: "The top of the Marvel hierarchy, and the only figure in it with no equal and no opposite. Every other power here answers to it, including the ones that answer to nobody else.",
-      ar: "قمة التسلسل في عالم مارفل، والوحيد فيه بلا نظير ولا نقيض. كل قوة أخرى هنا تخضع له، بما فيها تلك التي لا تخضع لأحد سواه.",
+      ar: "قمة هرم القوى في مارفل، والوحيد فيه بلا ندّ ولا نقيض. كل قوة أخرى هنا تخضع له، حتى تلك التي لا تخضع لأحد سواه.",
     },
     related: [
       { id: "the-living-tribunal", kind: "ally" },
@@ -6869,11 +6869,11 @@ const abstracts: CharacterDraft[] = [
          sixty-four; these are the rest. */
       {
         en: "Nullifies all six Infinity Gems at once",
-        ar: "يبطل أحجار اللانهاية الستة دفعة",
+        ar: "يُبطل أحجار اللانهاية الستة معًا",
       },
       {
         en: "Three faces: equity, necessity, vengeance",
-        ar: "ثلاثة وجوه: العدل والضرورة والانتقام",
+        ar: "ثلاثة وجوه: الإنصاف والضرورة والانتقام",
       },
       {
         en: "Warps every reality at the same time",
@@ -6881,14 +6881,14 @@ const abstracts: CharacterDraft[] = [
       },
       {
         en: "Authority over Eternity, Death and Galactus",
-        ar: "سلطة على الأبدية والموت وغالاكتوس",
+        ar: "سلطة على الأزَل والموت وجالاكتوس",
       },
       { en: "Erases a being from the record", ar: "يمحو كائنًا من السجل" },
       { en: "Judges whole universes", ar: "يحاكم أكوانًا بأسرها" },
     ],
     origin: {
       en: "Three faces on one head (equity, necessity, vengeance) and no ruling until all three agree. It does not police people. It rules on whether a universe may continue.",
-      ar: "ثلاثة وجوه على رأس واحد: الإنصاف والضرورة والانتقام، ولا حكم حتى تتفق الثلاثة. لا يحاسب الأفراد، بل يقضي في بقاء كون بأسره.",
+      ar: "ثلاثة وجوه على رأس واحد، للإنصاف والضرورة والانتقام، ولا يصدر حكم حتى تتفق الثلاثة. لا يحاسب الأفراد، بل يقضي في بقاء كون بأسره.",
     },
     related: [
       { id: "the-one-above-all", kind: "ally" },
@@ -6905,18 +6905,18 @@ const abstracts: CharacterDraft[] = [
     universe: ["legacy"],
     species: "Abstract entity",
     powers: [
-      { en: "Is the universe, and is awake", ar: "هو الكون، وهو مستيقظ" },
+      { en: "Is the universe, and is awake", ar: "هو الكون نفسه، وهو يقظ" },
       {
         en: "Commands its matter, energy and time",
         ar: "يأمر مادته وطاقته وزمنه",
       },
       { en: "Near-omnipotent, near-omniscient", ar: "شبه كلي القدرة والعلم" },
-      { en: "Reality on any scale", ar: "الواقع بأي مقياس" },
-      { en: "Answers only to the Tribunal", ar: "لا يحاسبه إلا المحكمة" },
+      { en: "Reality on any scale", ar: "يتحكم بالواقع على أي مقياس" },
+      { en: "Answers only to the Tribunal", ar: "لا يخضع إلا للمحكمة الحيّة" },
     ],
     origin: {
       en: "Not a being in the universe: the universe, aware of itself and wearing a shape so that anyone can hold a conversation with it. Sibling to Infinity, opposite of Death.",
-      ar: "ليس كائنًا في الكون، بل الكون نفسه واعيًا بذاته، متّخذًا هيئةً كي يستطيع أحدٌ محادثته. شقيق اللانهاية ونقيض الموت.",
+      ar: "ليس كائنًا في الكون، بل الكون نفسه وقد وعى ذاته، واتخذ هيئةً كي يتمكن أي أحد من محادثته. شقيق اللانهاية ونقيض الموت.",
     },
     /* At the centre of the universe in the last act, granting the wish the
        whole film is about. No actor is credited because it is an effect, so
@@ -6938,15 +6938,15 @@ const abstracts: CharacterDraft[] = [
     universe: ["legacy"],
     species: "Abstract entity",
     powers: [
-      { en: "Embodies all of space", ar: "يجسّد المكان كله" },
-      { en: "Commands everything within it", ar: "يأمر كل ما فيه" },
-      { en: "Near-omnipotent, near-omniscient", ar: "شبه كلي القدرة والعلم" },
-      { en: "Powers Quasar's Quantum Bands", ar: "يمدّ أساور كوازار الكمّية" },
+      { en: "Embodies all of space", ar: "تجسّد المكان كله" },
+      { en: "Commands everything within it", ar: "تأمر كل ما فيه" },
+      { en: "Near-omnipotent, near-omniscient", ar: "شبه كلية القدرة والعلم" },
+      { en: "Powers Quasar's Quantum Bands", ar: "تمدّ أساور كوازار الكمّية بالطاقة" },
       { en: "Unbounded scale", ar: "مقياس بلا حدود" },
     ],
     origin: {
       en: "Space, as Eternity is time: the two halves of the same statement about what exists. Where Eternity is asked about the story, Infinity is asked about the room it happens in.",
-      ar: "المكان، كما أن الأزل هو الزمان: نصفان لعبارة واحدة عمّا هو كائن. يُسأل الأزل عن الحكاية، وتُسأل اللانهاية عن الفضاء الذي تقع فيه.",
+      ar: "المكان، كما أن الأزَل هو الزمان: نصفان لعبارة واحدة عمّا هو موجود. يُسأل الأزَل عن الحكاية، وتُسأل اللانهاية عن الفضاء الذي تجري فيه.",
     },
     related: [
       { id: "eternity", kind: "family" },
@@ -6977,11 +6977,11 @@ const abstracts: CharacterDraft[] = [
         ar: "استحضار الموتى، وهبة الموت",
       },
       { en: "Cursed Thanos with immortality", ar: "لعنت ثانوس بالخلود" },
-      { en: "Cannot be refused", ar: "لا تُرَدّ" },
+      { en: "Cannot be refused", ar: "لا أحد يقدر على ردّها" },
     ],
     origin: {
       en: "The end of things, given a form. Thanos courts her, and the comics are clear that the courtship is one-sided: which reframes half of what he does as a man trying to impress someone.",
-      ar: "نهاية الأشياء في هيئة. يتودّد إليها ثانوس، والقصص المصوّرة واضحة أن الودّ من طرف واحد، وهو ما يجعل نصف أفعاله محاولة رجل لإبهار أحد.",
+      ar: "نهاية الأشياء وقد اتخذت هيئة. يتودّد إليها ثانوس، والقصص المصورة واضحة في أن الودّ من طرف واحد، وهذا يُظهر نصف أفعاله في ضوء جديد: رجل يحاول أن يلفت انتباه أحدهم.",
     },
     related: [
       { id: "thanos", kind: "enemy" },
@@ -6999,7 +6999,7 @@ const abstracts: CharacterDraft[] = [
     universe: ["legacy"],
     species: "Abstract entity",
     powers: [
-      { en: "Erases existence, and nullifies it", ar: "يمحو الوجود ويبطله" },
+      { en: "Erases existence, and nullifies it", ar: "يمحو الوجود ويُبطله" },
       { en: "The embodiment of nothing at all", ar: "تجسيد العدم المطلق" },
       {
         en: "The Ultimate Nullifier sends souls to him",
@@ -7007,17 +7007,17 @@ const abstracts: CharacterDraft[] = [
       },
       {
         en: "Chooses to be untouchable by the living",
-        ar: "يختار ألا يمسّه الأحياء",
+        ar: "يختار ألّا يطاله الأحياء",
       },
       {
         en: "Acts through the Chaos King and Maelstrom",
         ar: "يعمل عبر ملك الفوضى ومايلستروم",
       },
-      { en: "Older than the multiverse", ar: "أقدم من المتعدد" },
+      { en: "Older than the multiverse", ar: "أقدم من الأكوان المتعددة" },
     ],
     origin: {
       en: "The absence that existence is measured against, and the only one of these with an agenda: it would prefer there to be nothing, and it works towards that.",
-      ar: "الغياب الذي يُقاس عليه الوجود، وهو الوحيد من هؤلاء صاحب غاية: يفضّل ألّا يكون شيء، ويسعى إلى ذلك.",
+      ar: "الغياب الذي يُقاس عليه الوجود، والوحيد بين هؤلاء الذي يسعى إلى غاية: يفضّل ألّا يكون هناك شيء على الإطلاق، ويعمل من أجل ذلك.",
     },
     related: [
       { id: "eternity", kind: "enemy" },
@@ -7039,7 +7039,7 @@ const abstracts: CharacterDraft[] = [
          Tribunal, who beside it is "literally but a fraction". */
       {
         en: "The One Above All's own dark half",
-        ar: "النصف المظلم من الأعلى فوق الجميع",
+        ar: "النصف المظلم من الواحد فوق الجميع",
       },
       {
         en: "Equal to it, and one being with it",
@@ -7047,18 +7047,18 @@ const abstracts: CharacterDraft[] = [
       },
       {
         en: "Unmakes anything, and denies death itself",
-        ar: "يفكّك أي شيء، ويمنع الموت نفسه",
+        ar: "يفكّك أي شيء، ويمنع الموت ذاته",
       },
       { en: "Killed everything that lived, once", ar: "قتل كل حيّ ذات مرة" },
       { en: "Grows stronger as reality decays", ar: "يقوى كلما تحلّل الواقع" },
       {
         en: "Acts through gamma, and through the Hulk",
-        ar: "يعمل عبر الغاما، وعبر الهالك",
+        ar: "يعمل عبر الغاما، وعبر هالك",
       },
     ],
     origin: {
       en: "The One Above All's opposite, sitting at the bottom of the same ladder. It reaches into the world through gamma radiation, which is why the Hulk keeps ending up its doorway.",
-      ar: "نقيض الواحد فوق الجميع، يجلس في أسفل السلّم نفسه. يمدّ يده إلى العالم عبر أشعة غاما، ولهذا يظل هَلك بابه إلى الحياة.",
+      ar: "نقيض الواحد فوق الجميع، يقبع في أسفل السلّم نفسه. يمدّ يده إلى العالم عبر أشعة غاما، ولهذا يتحول هالك مرة بعد مرة إلى باب يعبر منه.",
     },
     related: [
       { id: "the-one-above-all", kind: "enemy" },
@@ -7076,25 +7076,25 @@ const abstracts: CharacterDraft[] = [
     universe: ["legacy"],
     species: "Abstract entity",
     powers: [
-      { en: "Reality warping without effort", ar: "لَيّ الواقع بلا جهد" },
+      { en: "Reality warping without effort", ar: "يلوي الواقع بلا عناء" },
       {
         en: "Built Battleworld out of pieces of others",
-        ar: "بنى عالم المعركة من شظايا عوالم",
+        ar: "بنى عالم المعركة من أشلاء عوالم أخرى",
       },
       {
         en: "Destroyed and made galaxies to see how",
-        ar: "دمّر مجرات وصنعها ليرى كيف",
+        ar: "دمّر مجرات وصنعها ليفهم كيف تعمل",
       },
-      { en: "Grants anyone whatever they want", ar: "يمنح أي أحد ما يريد" },
+      { en: "Grants anyone whatever they want", ar: "يمنح أي أحد ما يتمنى" },
       {
         en: "Shapeshifts, teleports, resurrects",
-        ar: "يتشكّل وينتقل ويحيي الموتى",
+        ar: "يتشكّل وينتقل آنيًا ويحيي الموتى",
       },
-      { en: "Naive about what existence is for", ar: "ساذج بشأن غاية الوجود" },
+      { en: "Naive about what existence is for", ar: "ساذج في فهم غاية الوجود" },
     ],
     origin: {
       en: "A being from outside every universe who took an interest in ours, pulled its heroes and villains onto a planet he assembled, and told them to fight. That was Secret Wars, the first one.",
-      ar: "كائن من خارج كل الأكوان اهتم بكوننا، فانتزع أبطاله وأشراره إلى كوكب ركّبه بنفسه وأمرهم بالقتال. تلك كانت حروب سرّية، الأولى.",
+      ar: "كائن من خارج كل الأكوان استرعى كوننا انتباهه، فجمع أبطاله وأشراره على كوكب ركّبه بنفسه وأمرهم بالقتال. وكانت تلك الحروب السرية الأولى.",
     },
     related: [
       { id: "molecule-man", kind: "enemy" },
@@ -7116,11 +7116,11 @@ const abstracts: CharacterDraft[] = [
          being applied to a record that listed nothing else. */
       {
         en: "Hid the whole Earth from Galactus",
-        ar: "أخفى الأرض كلها عن غالاكتوس",
+        ar: "أخفى الأرض كلها عن جالاكتوس",
       },
       {
         en: "Cosmic energy blasts and force fields",
-        ar: "طلقات طاقة كونية ودروع قوة",
+        ar: "قذائف طاقة كونية وحقول قوة",
       },
       { en: "Telepathy that reaches any mind", ar: "تخاطر يبلغ أي عقل" },
       {
@@ -7128,11 +7128,11 @@ const abstracts: CharacterDraft[] = [
         ar: "ينتقل آنيًا ويسافر عبر الزمن",
       },
       { en: "Sees every timeline", ar: "يرى كل خط زمني" },
-      { en: "Sworn never to interfere", ar: "أقسم ألا يتدخل" },
+      { en: "Sworn never to interfere", ar: "أقسم ألّا يتدخل أبدًا" },
     ],
     origin: {
       en: "One of a species that watches and records and takes an oath never to act. The whole drama of the character is the pressure on that oath, and what it costs him the one time it breaks.",
-      ar: "من جنسٍ يراقب ويسجّل ويقسم ألّا يتدخّل. دراما الشخصية كلها في الضغط على ذلك القسم، وفي ثمنه حين ينكسر مرة واحدة.",
+      ar: "واحد من جنس يراقب ويسجّل ويقسم ألّا يتدخّل أبدًا. دراما الشخصية كلها في الضغط الواقع على ذلك القسم، وفي الثمن الذي يدفعه حين ينكسر مرة واحدة.",
     },
     /* NO `alsoIn`. He is credited by name in all three What If seasons, so
        they arrive on their own. The Guardians Vol 2 asteroid was recorded
@@ -7162,7 +7162,7 @@ const abstracts: CharacterDraft[] = [
     powers: [
       {
         en: "Together, a match for the Celestials",
-        ar: "مجتمعين، ندٌّ للسماويين",
+        ar: "مجتمعين، هم ندّ للسماويين",
       },
       {
         en: "One of the oldest races in existence",
@@ -7171,17 +7171,17 @@ const abstracts: CharacterDraft[] = [
       { en: "See every event in every reality", ar: "يرون كل حدث في كل واقع" },
       {
         en: "Cosmic energy on a scale nobody measures",
-        ar: "طاقة كونية بمقياس لا يقيسه أحد",
+        ar: "طاقة كونية لا يقدر أحد على قياسها",
       },
       {
         en: "Sworn, all of them, never to act",
-        ar: "أقسموا جميعًا ألا يتدخلوا",
+        ar: "أقسموا جميعًا ألّا يتدخلوا أبدًا",
       },
-      { en: "And they punish the ones who do", ar: "ويعاقبون من يفعل" },
+      { en: "And they punish the ones who do", ar: "ويعاقبون من يتدخل منهم" },
     ],
     origin: {
       en: "A race older than almost anything, who decided long ago that knowing everything and doing nothing was the only safe arrangement, after an early attempt to help ended a civilisation. Uatu is the one assigned to Earth, and the one who keeps breaking the rule.",
-      ar: "جنس أقدم من كل شيء تقريبًا، قرر منذ زمن بعيد أن معرفة كل شيء وعدم فعل شيء هي الترتيب الآمن الوحيد، بعد محاولة مبكرة للمساعدة أنهت حضارة. أواتو هو المكلّف بالأرض، وهو من يكسر القاعدة دائمًا.",
+      ar: "جنس أقدم من كل شيء تقريبًا، قرر منذ زمن بعيد أن يعرف كل شيء ولا يفعل شيئًا، فهذا وحده الترتيب الآمن بعد أن أنهت محاولة مبكرة للمساعدة حضارة كاملة. وأواتو، المراقِب المكلّف بالأرض، هو من لا يكفّ عن كسر القاعدة.",
     },
   },
   {
@@ -7198,25 +7198,25 @@ const abstracts: CharacterDraft[] = [
        else about him is, which is exactly what Mutate is for. */
     species: "Mutate",
     powers: [
-      { en: "Total control of every molecule", ar: "تحكم تام بكل جزيء" },
+      { en: "Total control of every molecule", ar: "تحكّم تام بكل جزيء" },
       {
         en: "Rebuilt a destroyed multiverse in moments",
-        ar: "أعاد بناء متعدد مدمَّر في لحظات",
+        ar: "أعاد بناء أكوان متعددة مدمّرة في لحظات",
       },
       {
         en: "Edits the base code of reality",
-        ar: "يعدّل شفرة الواقع الأساسية",
+        ar: "يعدّل الشيفرة الأساسية للواقع",
       },
       {
         en: "Took the whole Beyonder race's power",
-        ar: "أخذ قوة جنس البيونديرز كله",
+        ar: "أخذ قوة جنس البِيونْدر بأكمله",
       },
-      { en: "Survives the loss of his own body", ar: "ينجو من فقد جسده" },
-      { en: "A fragile mind, and it has been used", ar: "عقل هش، وقد استُغل" },
+      { en: "Survives the loss of his own body", ar: "ينجو حتى من فقدان جسده" },
+      { en: "A fragile mind, and it has been used", ar: "عقل هشّ، وقد استغله الآخرون" },
     ],
     origin: {
       en: "A lab technician caught in an accident who came out able to rearrange matter itself, and spent decades being written as a nervous man who happens to be one of the strongest beings alive.",
-      ar: "فنّي مختبر أصابه حادث فخرج قادرًا على إعادة ترتيب المادة نفسها، وظل عقودًا يُكتب رجلًا قلقًا يصادف أنه من أقوى الكائنات.",
+      ar: "فنّي مختبر خرج من حادث قادرًا على إعادة ترتيب المادة نفسها، وظل الكتّاب عقودًا يصوّرونه رجلًا متوترًا يتصادف أنه من أقوى الكائنات على قيد الحياة.",
     },
     related: [{ id: "the-beyonder", kind: "enemy" }],
   },
@@ -7232,19 +7232,19 @@ const abstracts: CharacterDraft[] = [
     powers: [
       {
         en: "The Power Primordial, near Galactus",
-        ar: "القوة البدئية، قرب غالاكتوس",
+        ar: "القوة البدئية، بمستوى يقارب جالاكتوس",
       },
-      { en: "Faster than anything else alive", ar: "أسرع من أي حيّ آخر" },
+      { en: "Faster than anything else alive", ar: "أسرع من أي كائن حي آخر" },
       {
         en: "Cosmic energy for any effect at all",
-        ar: "طاقة كونية لأي أثر كان",
+        ar: "طاقة كونية لأي غرض كان",
       },
-      { en: "Precognition and cosmic senses", ar: "استبصار وحواس كونية" },
+      { en: "Precognition and cosmic senses", ar: "استشراف وحواس كونية" },
       { en: "Billions of years old", ar: "عمره مليارات السنين" },
     ],
     origin: {
       en: "An Elder of the Universe, like the Collector and the Grandmaster, and among the oldest living things. His obsession is simply movement: he has spent an age crossing the universe for its own sake.",
-      ar: "شيخ من شيوخ الكون، كالجامع والغراند ماستر، ومن أقدم الأحياء. هوسه الحركة وحدها: أمضى دهرًا يجوب الكون لأجل الجوب نفسه.",
+      ar: "شيخ من شيوخ الكون مثل الجامع والغراند ماستر، ومن أقدم الكائنات الحية. هوسه الحركة لا غير: أمضى دهرًا يجوب الكون لمجرد التجوال.",
     },
     related: [
       { id: "the-collector", kind: "family" },
@@ -7263,7 +7263,7 @@ const abstracts: CharacterDraft[] = [
     powers: [
       {
         en: "Made the symbiotes, and commands them",
-        ar: "صنع السيمبيوتس ويأمرها",
+        ar: "خلق السمبيوتات ويأمرها",
       },
       {
         en: "All-Black, a sword that kills gods",
@@ -7271,7 +7271,7 @@ const abstracts: CharacterDraft[] = [
       },
       {
         en: "Decapitated a Celestial at the dawn",
-        ar: "قطع رأس سماوي عند الفجر",
+        ar: "قطع رأس سماوي في فجر الزمن",
       },
       {
         en: "Manipulates the living abyss itself",
@@ -7279,16 +7279,16 @@ const abstracts: CharacterDraft[] = [
       },
       {
         en: "Mind control, illusions, and shapeshifting",
-        ar: "سيطرة على العقول وأوهام وتبدّل شكل",
+        ar: "سيطرة على العقول وأوهام وتغيير الهيئة",
       },
       {
         en: "Comes back every time, and cannot be ended",
-        ar: "يعود في كل مرة، ولا يمكن إنهاؤه",
+        ar: "يعود في كل مرة، ولا يمكن القضاء عليه",
       },
     ],
     origin: {
       en: "The god who was there before the light, who forged a blade out of living darkness and made the symbiotes from his own substance. Every one of them, Venom included, is a piece of him that got away.",
-      ar: "الإله الذي سبق النور، صاغ نصلًا من ظلام حيّ وخلق السمبيوتات من مادته. كل واحد منها، ومنها فينوم، قطعةٌ منه أفلتت.",
+      ar: "الإله الذي وُجد قبل النور، صاغ نصلًا من ظلام حيّ وخلق السمبيوتات من مادته. وكل واحد منها، بما فيها فينوم، قطعة منه أفلتت.",
     },
     related: [
       { id: "venom", kind: "enemy" },
@@ -7312,7 +7312,7 @@ const abstracts: CharacterDraft[] = [
     powers: [
       {
         en: "Near-omnipotent in the Dark Dimension",
-        ar: "شبه كلي القدرة في البعد المظلم",
+        ar: "شبه كلي القدرة في البُعد المظلم",
       },
       {
         en: "The Flames of the Faltine, and living fire",
@@ -7320,9 +7320,9 @@ const abstracts: CharacterDraft[] = [
       },
       {
         en: "Turned his own parent into dead matter",
-        ar: "حوّل والده إلى مادة ميتة",
+        ar: "حوّل أحد والديه إلى مادة ميتة",
       },
-      { en: "Banishes anyone to anywhere", ar: "ينفي أي أحد إلى أي مكان" },
+      { en: "Banishes anyone to anywhere", ar: "ينفي أيًّا كان إلى أي مكان" },
       {
         en: "Grants power to demons and to men",
         ar: "يمنح القوة للشياطين والبشر",
@@ -7334,7 +7334,7 @@ const abstracts: CharacterDraft[] = [
     ],
     origin: {
       en: "The ruler of a dimension where time does not pass, who offers eternal life to anyone who will open a door for him and then eats the world behind it. Doctor Strange's oldest opponent.",
-      ar: "حاكم بُعدٍ لا يمضي فيه الزمن، يَعِد بالحياة الأبدية كل من يفتح له بابًا، ثم يلتهم العالم خلفه. أقدم خصوم دكتور سترينج.",
+      ar: "حاكم بُعدٍ لا يمضي فيه الزمن، يَعِد بالحياة الأبدية كل من يفتح له بابًا، ثم يلتهم العالم الذي خلفه. أقدم خصوم دكتور سترينج.",
     },
     related: [
       { id: "doctor-strange", kind: "enemy" },
@@ -7367,15 +7367,15 @@ const celestials: CharacterDraft[] = [
         en: "Warps reality, matter and space-time",
         ar: "يلوي الواقع والمادة والزمكان",
       },
-      { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
+      { en: "Colossal, and near-invulnerable", ar: "هائل الحجم، وشبه منيع" },
       { en: "Seeds worlds with life", ar: "يبذر الحياة في العوالم" },
-      { en: "Judges a planet's fate", ar: "يحكم على مصير كوكب" },
+      { en: "Judges a planet's fate", ar: "يحكم في مصير كوكب" },
       { en: "Built the Eternals", ar: "صنع الأزليين" },
-      { en: "Judges many worlds at once", ar: "يحاكم عوالم كثيرة دفعة واحدة" },
+      { en: "Judges many worlds at once", ar: "يحاكم عوالم كثيرة في آن واحد" },
     ],
     origin: {
       en: "The Celestial who plants a seed in a world, lets intelligent life grow on it for millennia as fuel, and then harvests it. He made the Eternals, and told them a story about why they were sent.",
-      ar: "السماوي الذي يزرع بذرةً في عالم، ويترك الحياة الذكية تنمو عليه آلاف السنين وقودًا، ثم يحصده. صنع الأزليين وروى لهم حكايةً عن سبب إرسالهم.",
+      ar: "السماوي الذي يزرع بذرة في عالم، ويترك الحياة الذكية تنمو عليه آلاف السنين وقودًا، ثم يحصدها. صنع الأزليين، وروى لهم حكاية عن سبب إرسالهم.",
     },
     related: [
       { id: "ikaris", kind: "enemy" },
@@ -7392,19 +7392,19 @@ const celestials: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Celestial",
     powers: [
-      { en: "Beat Arishem in single combat", ar: "هزم أريشِم في نزال فردي" },
-      { en: "Feared even by Galactus", ar: "يخشاه حتى غالاكتوس" },
+      { en: "Beat Arishem in single combat", ar: "هزم أريشيم القاضي في نزال فردي" },
+      { en: "Feared even by Galactus", ar: "يخشاه حتى جالاكتوس" },
       {
         en: "The Watcher could not perceive him",
-        ar: "لم يستطع المُراقب إدراكه",
+        ar: "عجز المراقِب عن إدراكه",
       },
       { en: "Reality, matter and energy", ar: "الواقع والمادة والطاقة" },
-      { en: "Broadcast dreams while sealed away", ar: "بثّ أحلامه وهو محبوس" },
-      { en: "A world grew around him", ar: "نما حوله عالم" },
+      { en: "Broadcast dreams while sealed away", ar: "بثّ أحلامه وهو حبيس" },
+      { en: "A world grew around him", ar: "نما حوله عالم بأكمله" },
     ],
     origin: {
       en: "The Celestial seeded inside the Earth. The planet is his egg, everything living on it is what he needs to hatch, and the Eternals were sent to make sure nothing interrupted that.",
-      ar: "السماوي المزروع داخل الأرض. الكوكب بيضته، وكل ما يحيا عليه هو ما يحتاجه ليفقس، وأُرسل الأزليون كي لا يقاطع ذلك شيء.",
+      ar: "السماوي المزروع في باطن الأرض. الكوكب بيضته، وكل ما يحيا عليه هو ما يحتاجه ليفقس، وقد أُرسل الأزليون كي لا يقطع ذلك شيء.",
     },
     /* The Celestial emerging from the ocean is the whole ending. No actor, so no credit. */
     alsoIn: ["eternals"],
@@ -7433,14 +7433,14 @@ const celestials: CharacterDraft[] = [
         en: "Warps reality, matter and space-time",
         ar: "يلوي الواقع والمادة والزمكان",
       },
-      { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
+      { en: "Colossal, and near-invulnerable", ar: "هائل الحجم، وشبه منيع" },
       { en: "Wielded the Power Stone", ar: "حمل حجر القوة" },
       { en: "Erased a world with a touch", ar: "محا عالمًا بلمسة" },
-      { en: "Searches out life on a world", ar: "يتقصى الحياة في عالم" },
+      { en: "Searches out life on a world", ar: "يتقصّى الحياة في العوالم" },
     ],
     origin: {
       en: "The Celestial seen in a flashback holding the Power Stone bare-handed and wiping out a civilisation with it: the one image that establishes what an Infinity Stone actually does.",
-      ar: "السماوي الذي يظهر في مشهد استرجاعي حاملًا حجر القوة بيده العارية فيمحو حضارةً به، وهي الصورة التي تُثبت ما يفعله حجر اللانهاية فعلًا.",
+      ar: "السماوي الذي يظهر في مشهد من الماضي حاملًا حجر القوة بيده العارية، فيمحو به حضارة كاملة. إنها اللقطة التي تبيّن ما يقدر عليه حجر اللانهاية فعلًا.",
     },
     /* The Collector's flashback in Guardians of the Galaxy — a Celestial
        wiping out a world with the Power Stone. Entirely CGI, so nobody is
@@ -7471,15 +7471,15 @@ const celestials: CharacterDraft[] = [
         en: "Warps reality, matter and space-time",
         ar: "يلوي الواقع والمادة والزمكان",
       },
-      { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
+      { en: "Colossal, and near-invulnerable", ar: "هائل الحجم، وشبه منيع" },
       { en: "Twenty thousand feet, not two", ar: "عشرون ألف قدم، لا ألفان" },
-      { en: "Burns a whole world clean", ar: "يحرق عالمًا بأسره تطهيرًا" },
-      { en: "Or culls it and remakes it", ar: "أو ينقّيه ويعيد صنعه" },
+      { en: "Burns a whole world clean", ar: "يحرق عالمًا بأسره حتى يطهّره" },
+      { en: "Or culls it and remakes it", ar: "أو يُفني بعضه ويعيد تشكيله" },
       { en: "Carries out the sentence", ar: "ينفّذ الحكم" },
     ],
     origin: {
       en: "The Celestial sent once judgement has already been passed, who arrives at a world's size and sterilises it. He is not there to weigh anything; the weighing was Arishem's job.",
-      ar: "السماوي الذي يُرسَل بعد صدور الحكم، فيصل بحجم الكوكب ويطهّره. لا يأتي ليزن شيئًا، فالوزن كان مهمة أريشيم.",
+      ar: "السماوي الذي يُرسَل بعد صدور الحكم، فيصل بحجم عالم كامل ويبيد الحياة فيه. لا يأتي ليزن شيئًا، فالموازنة كانت مهمة أريشيم القاضي.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7503,14 +7503,14 @@ const celestials: CharacterDraft[] = [
         en: "Warps reality, matter and space-time",
         ar: "يلوي الواقع والمادة والزمكان",
       },
-      { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
-      { en: "Analyses living matter", ar: "يحلل المادة الحية" },
-      { en: "Reads a species' potential", ar: "يقرأ إمكان النوع" },
-      { en: "Reports to the Judge", ar: "يرفع تقريره للقاضي" },
+      { en: "Colossal, and near-invulnerable", ar: "هائل الحجم، وشبه منيع" },
+      { en: "Analyses living matter", ar: "يحلّل المادة الحية" },
+      { en: "Reads a species' potential", ar: "يقرأ إمكانات كل نوع حي" },
+      { en: "Reports to the Judge", ar: "يرفع تقاريره إلى أريشيم القاضي" },
     ],
     origin: {
       en: "The Celestial who takes what the Gatherer collects and works out what it could become. Every verdict passed on a world begins as one of his findings.",
-      ar: "السماوي الذي يأخذ ما يجمعه الجامع ويستخلص ما يمكن أن يصير إليه. كل حكم يصدر على عالم يبدأ نتيجةً من نتائجه.",
+      ar: "السماوي الذي يتسلّم ما يجمعه جامينون الجامع ويستنتج ما يمكن أن يصير إليه. كل حكم يصدر على عالم يبدأ نتيجةً من نتائجه.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7534,17 +7534,17 @@ const celestials: CharacterDraft[] = [
         en: "Warps reality, matter and space-time",
         ar: "يلوي الواقع والمادة والزمكان",
       },
-      { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
+      { en: "Colossal, and near-invulnerable", ar: "هائل الحجم، وشبه منيع" },
       { en: "Calculates every probable future", ar: "يحسب كل مستقبل محتمل" },
       {
         en: "Illusions that put men in comas",
-        ar: "أوهام تُدخل الرجال في غيبوبة",
+        ar: "أوهام تُدخل البشر في غيبوبة",
       },
-      { en: "Regrew a severed arm at once", ar: "أنبت ذراعًا مقطوعة فورًا" },
+      { en: "Regrew a severed arm at once", ar: "أنبت ذراعًا مقطوعة في الحال" },
     ],
     origin: {
       en: "The Celestial who turns the analysis into a number. Whether a planet is worth keeping is, at the end of the process, an arithmetic question, and he is the one who answers it.",
-      ar: "السماوي الذي يحوّل التحليل إلى رقم. فاستحقاق كوكب للبقاء يغدو في نهاية الأمر مسألة حساب، وهو من يجيب عنها.",
+      ar: "السماوي الذي يحوّل التحليل إلى رقم. فاستحقاق كوكب للبقاء يصبح في نهاية المطاف مسألة حساب، وهو من يتولى الإجابة عنها.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7568,14 +7568,14 @@ const celestials: CharacterDraft[] = [
         en: "Warps reality, matter and space-time",
         ar: "يلوي الواقع والمادة والزمكان",
       },
-      { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
-      { en: "Collects living specimens", ar: "يجمع العينات الحية" },
+      { en: "Colossal, and near-invulnerable", ar: "هائل الحجم، وشبه منيع" },
+      { en: "Collects living specimens", ar: "يجمع العيّنات الحية" },
       { en: "Takes whole populations", ar: "يأخذ شعوبًا بأكملها" },
-      { en: "Gathered the first Deviants", ar: "جمع أول المنحرفين" },
+      { en: "Gathered the first Deviants", ar: "جمع أوائل المنحرفين" },
     ],
     origin: {
       en: "The Celestial who goes down to a world and takes samples of everything alive on it, so the others have something to study. To the people taken, he is an abduction with no explanation.",
-      ar: "السماوي الذي يهبط إلى عالم فيأخذ عيّنات من كل حيٍّ فيه ليدرسها الآخرون. أما المأخوذون فهو عندهم اختطاف بلا تفسير.",
+      ar: "السماوي الذي يهبط إلى عالم ما فيأخذ عيّنات من كل كائن حي فيه، ليجد الآخرون ما يدرسونه. أما من يؤخذون، فما هو في نظرهم إلا اختطاف بلا تفسير.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7600,13 +7600,13 @@ const celestials: CharacterDraft[] = [
         ar: "يلوي الواقع والمادة والزمكان",
       },
       { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
-      { en: "Measures what a world is", ar: "يقيس ما يكونه العالم" },
-      { en: "Records every dimension", ar: "يسجّل كل بعد" },
+      { en: "Measures what a world is", ar: "يقيس حقيقة العالم" },
+      { en: "Records every dimension", ar: "يدوّن كل بُعد" },
       { en: "Misses nothing", ar: "لا يفوته شيء" },
     ],
     origin: {
       en: "The Celestial who records a planet exactly as it stands before anything is done to it. His measurements are the record against which every later change is judged.",
-      ar: "السماوي الذي يسجّل الكوكب كما هو تمامًا قبل أن يُفعل به شيء. وقياساته هي السجل الذي يُقاس عليه كل تغيّر لاحق.",
+      ar: "السماوي الذي يدوّن حال الكوكب كما هو بالضبط قبل أن تمتد إليه يد. وقياساته هي المرجع الذي يُحكم به على كل تغيير يطرأ بعد ذلك.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7640,7 +7640,7 @@ const celestials: CharacterDraft[] = [
     ],
     origin: {
       en: "The Celestial who reaches into a world's oldest layers and changes what is buried there, so that what grows on it later grows the way the Host intends.",
-      ar: "السماوي الذي يبلغ أقدم طبقات العالم فيبدّل ما دُفن فيها، حتى ينمو ما ينمو عليه لاحقًا على النحو الذي يريده الحشد.",
+      ar: "السماوي الذي يمدّ يده إلى أقدم طبقات العالم فيبدّل ما دُفن فيها، كي ينمو ما يظهر عليه لاحقًا كما يريد الحشد.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7666,12 +7666,12 @@ const celestials: CharacterDraft[] = [
       },
       { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
       { en: "Tests what a species can bear", ar: "يختبر ما يحتمله النوع" },
-      { en: "Rewrites living things", ar: "يعيد كتابة الكائنات الحية" },
-      { en: "Mutated the first Deviants", ar: "طوّر أول المنحرفين" },
+      { en: "Rewrites living things", ar: "يعيد صياغة الكائنات الحية" },
+      { en: "Mutated the first Deviants", ar: "أحدث الطفرة في أول المنحرفين" },
     ],
     origin: {
       en: "The Celestial who applies pressure to a species to find out what it can be pushed into becoming. Whole branches of life on a seeded world exist because he tried something.",
-      ar: "السماوي الذي يضغط على نوعٍ ليعرف إلى أي شيء يمكن أن يُدفع. وفروع كاملة من الحياة على عالمٍ مبذور موجودة لأنه جرّب شيئًا.",
+      ar: "السماوي الذي يضغط على النوع ليعرف إلى أي شيء يمكن دفعه ليصير. وفروع كاملة من الحياة على عالمٍ مبذور ما وُجدت إلا لأنه جرّب شيئًا.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7698,14 +7698,14 @@ const celestials: CharacterDraft[] = [
       { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
       {
         en: "Approves or refuses, and it is final",
-        ar: "يوافق أو يرفض، وحكمه نهائي",
+        ar: "يقبل أو يرفض، وكلمته نهائية",
       },
       { en: "Helped stop Protege", ar: "ساعد في إيقاف بروتيجيه" },
       { en: "Answers to no court", ar: "لا تحاسبه محكمة" },
     ],
     origin: {
       en: "The Celestial whose approval a judgement needs before it stands, and one of the most powerful of the Host. He has been called to weigh matters even the Living Tribunal was hearing.",
-      ar: "السماوي الذي يحتاج الحكم إقراره قبل أن ينفذ، وهو من أقوى الحشد. وقد استُدعي ليزن أمورًا كانت المحكمة الحية تنظر فيها.",
+      ar: "السماوي الذي لا يُمضى حكمٌ إلا بموافقته، وهو من أقوى أفراد الحشد. وقد استُدعي ليفصل في أمور كانت المحكمة الحيّة نفسها تنظر فيها.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7731,12 +7731,12 @@ const celestials: CharacterDraft[] = [
       },
       { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
       { en: "Surveys a world first", ar: "يمسح العالم أولًا" },
-      { en: "Maps what is worth taking", ar: "يرسم ما يستحق الأخذ" },
+      { en: "Maps what is worth taking", ar: "يحدد ما يستحق الأخذ" },
       { en: "Arrives before the rest", ar: "يصل قبل البقية" },
     ],
     origin: {
       en: "The Celestial who reaches a world ahead of the others and maps it, so the Host arrives already knowing what is there. Most seeded worlds meet him without ever knowing it.",
-      ar: "السماوي الذي يبلغ العالم قبل غيره فيمسحه، فيصل الحشد وهو يعرف ما فيه. ومعظم العوالم المبذورة تلقاه دون أن تدري.",
+      ar: "السماوي الذي يسبق غيره إلى العالم فيرسم خريطته، فيصل الحشد وهو يعرف ما فيه. ومعظم العوالم المبذورة تلقاه دون أن تدري.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7761,13 +7761,13 @@ const celestials: CharacterDraft[] = [
         ar: "يلوي الواقع والمادة والزمكان",
       },
       { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
-      { en: "Listens to a world's case", ar: "تصغي لقضية عالم" },
+      { en: "Listens to a world's case", ar: "تصغي إلى حجة العالم" },
       { en: "Speaks with mortals", ar: "تحادث الفانين" },
       { en: "Can take human form", ar: "تتخذ هيئة بشرية" },
     ],
     origin: {
       en: "The Celestial who will actually hear what the people of a world have to say for themselves, and the only one of the Host who takes a human shape to do it.",
-      ar: "السماوية التي تصغي فعلًا إلى ما يقوله أهل عالمٍ دفاعًا عن أنفسهم، وهي الوحيدة في الحشد التي تتخذ صورة بشرية لتفعل ذلك.",
+      ar: "السماوية التي تصغي حقًا إلى ما يقوله أهل العالم دفاعًا عن أنفسهم، والوحيدة في الحشد التي تتخذ هيئة بشرية لتفعل ذلك.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7792,13 +7792,13 @@ const celestials: CharacterDraft[] = [
         ar: "يلوي الواقع والمادة والزمكان",
       },
       { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
-      { en: "Runs the experiments", ar: "يجري التجارب" },
+      { en: "Runs the experiments", ar: "يُجري التجارب" },
       { en: "Reshapes a biosphere", ar: "يعيد تشكيل محيط حيوي" },
       { en: "Watches what happens", ar: "يراقب ما يحدث" },
     ],
     origin: {
       en: "The Celestial who tries things on a living world to see what results, and treats an entire biosphere as an experiment still running.",
-      ar: "السماوي الذي يجرّب أشياء على عالم حيّ ليرى النتيجة، ويعامل محيطًا حيويًا كاملًا كتجربة ما تزال جارية.",
+      ar: "السماوي الذي يجرّب على عالم حيّ ليرى ما ينتج عن ذلك، ويعامل محيطه الحيوي كله تجربةً لم تنتهِ بعد.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7823,13 +7823,13 @@ const celestials: CharacterDraft[] = [
         ar: "يلوي الواقع والمادة والزمكان",
       },
       { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
-      { en: "Manipulates what was made", ar: "يتلاعب بما صُنع" },
+      { en: "Manipulates what was made", ar: "يعبث بما صُنع" },
       { en: "Adjusts a world's course", ar: "يعدّل مسار عالم" },
       { en: "Leaves no fingerprints", ar: "لا يترك أثرًا" },
     ],
     origin: {
       en: "The Celestial who adjusts a world after it has been seeded, steering what grows there without the people living on it ever noticing a hand at work.",
-      ar: "السماوي الذي يعدّل عالمًا بعد بذره، فيوجّه ما ينمو فيه دون أن يلحظ أهله يدًا تعمل.",
+      ar: "السماوي الذي يعدّل العالم بعد بذره، فيوجّه ما ينمو فيه دون أن يلمح أهله يدًا تعمل في الخفاء.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7856,21 +7856,21 @@ const celestials: CharacterDraft[] = [
       { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
       {
         en: "Took Phoenix fire and a thrown Mjolnir",
-        ar: "تلقّى نار الفينيكس وميولنير مقذوفة",
+        ar: "تلقّى نار العنقاء وميولنير مقذوفًا",
       },
-      { en: "Carries the Horde, and spreads it", ar: "يحمل الحشد وينشره" },
+      { en: "Carries the Horde, and spreads it", ar: "يحمل الهورد وينشره" },
       {
         en: "Infected and killed every other Celestial",
-        ar: "أصاب وقتل كل سماوي آخر",
+        ar: "أصاب كل السماويين الآخرين وقتلهم",
       },
       {
         en: "Summoned the Final Host to purge Earth",
-        ar: "استدعى الجوقة الأخيرة لتطهير الأرض",
+        ar: "استدعى الحشد الأخير لتطهير الأرض",
       },
     ],
     origin: {
       en: "A Celestial who has not yet taken a full place among the Host, and carries the name of the aspiration rather than of a function. The others have not decided about him.",
-      ar: "سماويٌّ لم يأخذ بعد مكانه الكامل بين الحشد، ويحمل اسم الطموح لا اسم وظيفة. ولم يحسم الآخرون أمرهم بشأنه.",
+      ar: "سماويٌّ لم ينل بعد مكانه الكامل بين الحشد، ويحمل اسم الطموح لا اسم وظيفة. ولم يحسم الآخرون أمرهم فيه بعد.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7895,13 +7895,13 @@ const celestials: CharacterDraft[] = [
         ar: "يلوي الواقع والمادة والزمكان",
       },
       { en: "Colossal, and near-invulnerable", ar: "هائل الحجم وشبه منيع" },
-      { en: "Leads a Host", ar: "يقود جوقة" },
+      { en: "Leads a Host", ar: "يقود حشدًا" },
       { en: "Made the Black Vortex", ar: "صنع الدوامة السوداء" },
       { en: "Speaks for the whole", ar: "ينطق باسم الجميع" },
     ],
     origin: {
       en: "The Celestial who stands at the head of a Host and speaks for it. Where Arishem judges a single world, this one answers for what the entire group has done.",
-      ar: "السماوي الذي يقف على رأس حشدٍ وينطق باسمه. فبينما يقضي أريشيم في عالم واحد، يجيب هذا عمّا فعلته الجماعة كلها.",
+      ar: "السماوي الذي يقف على رأس حشدٍ وينطق باسمه. فإن كان أريشيم يقضي في عالم واحد، فهذا يُسأل عمّا فعلته الجماعة كلها.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -7930,7 +7930,7 @@ const eternals: CharacterDraft[] = [
          from 252 to 52 that way. Both go in now. */
       {
         en: "Channels his cosmic energy across everything",
-        ar: "يوزّع طاقته الكونية على كل شيء",
+        ar: "يوجّه طاقته الكونية إلى كل شيء",
       },
       { en: "The most powerful of the ten", ar: "الأقوى بين العشرة" },
       {
@@ -7940,13 +7940,13 @@ const eternals: CharacterDraft[] = [
       { en: "Near-invulnerable, and near-immortal", ar: "شبه منيع، وشبه خالد" },
       {
         en: "Senses a Celestial light-years away",
-        ar: "يستشعر سماويًا على بعد سنين ضوئية",
+        ar: "يستشعر سماويًا على بُعد سنوات ضوئية",
       },
-      { en: "Heavy use saps him, and it hurts", ar: "الإفراط يستنزفه، ويؤلمه" },
+      { en: "Heavy use saps him, and it hurts", ar: "الإفراط فيها يستنزفه ويؤلمه" },
     ],
     origin: {
       en: "The strongest of the ten and the one who believes hardest in the mission. When the mission turns out to be what it is, he does not stop believing, and that is the whole tragedy of him.",
-      ar: "أقوى العشرة وأشدّهم إيمانًا بالمهمة. وحين تتكشّف المهمة على حقيقتها لا يكفّ عن الإيمان، وتلك مأساته كلها.",
+      ar: "أقوى العشرة وأشدّهم إيمانًا بالمهمة. وحين تنكشف حقيقتها لا يتخلى عن إيمانه، وفي ذلك تكمن مأساته كلها.",
     },
     related: [
       { id: "sersi", kind: "family" },
@@ -7969,11 +7969,11 @@ const eternals: CharacterDraft[] = [
          to stone, which is a larger claim than anything her record made. */
       {
         en: "The greatest transmuter of all the Eternals",
-        ar: "أعظم محوّلة للمادة بين الأزليين",
+        ar: "أمهر الأزليين في تحويل المادة",
       },
       {
         en: "Turned an emerging Celestial to stone",
-        ar: "حوّلت سماويًا صاعدًا إلى حجر",
+        ar: "حوّلت سماويًا ناشئًا إلى حجر",
       },
       {
         en: "Rearranges matter down to the atom",
@@ -7981,20 +7981,20 @@ const eternals: CharacterDraft[] = [
       },
       {
         en: "Turns a living thing into another thing",
-        ar: "تحوّل كائنًا حيًا إلى شيء آخر",
+        ar: "تحوّل الكائن الحي إلى شيء آخر",
       },
       {
         en: "Cosmic energy, and millennia of practice",
-        ar: "طاقة كونية وآلاف السنين من التمرّس",
+        ar: "طاقة كونية وتمرّس آلاف السنين",
       },
       {
         en: "Subatomic matter is where she stops",
-        ar: "المادة دون الذرية حيث تتوقف",
+        ar: "تقف قدرتها عند ما دون الذرة",
       },
     ],
     origin: {
       en: "The Eternal who liked humans most and lived among them longest, which is why the decision at the end falls to her rather than to the strongest one.",
-      ar: "الأزلية الأكثر حبًّا للبشر والأطول عيشًا بينهم، ولهذا يقع القرار في النهاية عليها لا على الأقوى.",
+      ar: "الأزلية التي أحبّت البشر أكثر من غيرها وعاشت بينهم أطول، ولهذا يقع القرار في النهاية عليها لا على أقواهم.",
     },
     related: [
       { id: "ikaris", kind: "family" },
@@ -8013,32 +8013,32 @@ const eternals: CharacterDraft[] = [
     powers: [
       {
         en: "Forms any weapon out of cosmic energy",
-        ar: "تشكّل أي سلاح من طاقة كونية",
+        ar: "تصنع أي سلاح من الطاقة الكونية",
       },
       {
         en: "A bow of cold energy, and a spear of heat",
-        ar: "قوس طاقة باردة، ورمح حرارة",
+        ar: "قوس من طاقة باردة، ورمح من حرارة",
       },
       {
         en: "Telekinesis, and transmutation with it",
-        ar: "تحريك ذهني، وتحويل للمادة معه",
+        ar: "تحريك الأشياء بالعقل، وتحويل المادة أيضًا",
       },
       {
         en: "Unmatched as a fighter, over millennia",
-        ar: "لا تُبارى قتالًا عبر آلاف السنين",
+        ar: "مقاتلة لا تُبارى منذ آلاف السنين",
       },
       {
         en: "A scholar of everything the Eternals know",
-        ar: "عالمة بكل ما يعرفه الأزليون",
+        ar: "مُلمّة بكل ما يعرفه الأزليون",
       },
       {
         en: "Mahd Wy'ry: the memories come back wrong",
-        ar: "ماد وايري: الذكريات تعود مشوّهة",
+        ar: "ماد وايري: الذكريات تعود مشوّشة",
       },
     ],
     origin: {
       en: "The team's warrior, carrying thousands of years of memory that will not stay in order. The film treats that as an illness rather than a plot device, and Gilgamesh is the one who stays.",
-      ar: "محاربة الفريق، تحمل آلاف السنين من الذكريات التي لا تستقر في ترتيبها. يعامل الفيلم ذلك مرضًا لا حيلةً سردية، ويظل جلجامش هو الباقي معها.",
+      ar: "محاربة الفريق، تحمل ذاكرة آلاف السنين لا تبقى في ترتيبها. يتناول الفيلم ذلك بوصفه مرضًا لا حيلة سردية، وجلجامش هو من يبقى إلى جانبها.",
     },
     related: [
       { id: "gilgamesh", kind: "ally" },
@@ -8059,18 +8059,18 @@ const eternals: CharacterDraft[] = [
         en: "The only one the Celestials speak to",
         ar: "الوحيدة التي يكلّمها السماويون",
       },
-      { en: "Cosmic energy, like every Eternal", ar: "طاقة كونية، كأي أزليّ" },
+      { en: "Cosmic energy, like every Eternal", ar: "طاقة كونية، ككل الأزليين" },
       { en: "Heals any wound, on anyone", ar: "تشفي أي جرح لأي أحد" },
       {
         en: "Lifts twenty-five tons, and flies",
-        ar: "ترفع خمسة وعشرين طنًا، وتطير",
+        ar: "ترفع خمسة وعشرين طنًا وتطير",
       },
       { en: "Near-immortal", ar: "شبه خالدة" },
-      { en: "Leads the ten, and chose wrong", ar: "تقود العشرة، واختارت خطأ" },
+      { en: "Leads the ten, and chose wrong", ar: "تقود العشرة، وأخطأت الاختيار" },
     ],
     origin: {
       en: "The leader, and the only one Arishem talks to directly. That channel is the reason she learns the truth first, and the reason knowing it is dangerous.",
-      ar: "القائدة، والوحيدة التي يخاطبها أريشيم مباشرة. تلك القناة سبب معرفتها الحقيقة أولًا، وسبب خطورة معرفتها.",
+      ar: "القائدة، والوحيدة التي يخاطبها أريشيم مباشرة. وهذه الصلة هي ما يجعلها أول من يعرف الحقيقة، وهي أيضًا ما يجعل معرفتها خطرًا.",
     },
     related: [
       { id: "ikaris", kind: "family" },
@@ -8089,26 +8089,26 @@ const eternals: CharacterDraft[] = [
     powers: [
       {
         en: "Centuries of samurai swordsmanship",
-        ar: "قرون من مبارزة الساموراي",
+        ar: "براعة الساموراي بالسيف عبر قرون",
       },
       {
         en: "A sword Phastos forged, and it cuts anything",
-        ar: "سيف صاغه فاستوس، ويقطع أي شيء",
+        ar: "سيف صاغه فاستوس يقطع كل شيء",
       },
       {
         en: "The full Eternal set, and he ignores it",
-        ar: "مجموعة الأزليين كاملة، ويتجاهلها",
+        ar: "قدرات الأزليين كلها، ويتجاهلها",
       },
       {
         en: "Cosmic energy fired from his hands",
-        ar: "طاقة كونية تنطلق من يديه",
+        ar: "طاقة كونية يطلقها من يديه",
       },
       { en: "Near-immortal", ar: "شبه خالد" },
       { en: "A very long film career", ar: "مسيرة سينمائية طويلة جدًا" },
     ],
     origin: {
       en: "Spent the modern era as a Bollywood star, playing his own descendants down the generations so nobody notices he does not age. The joke and the loneliness are the same fact.",
-      ar: "أمضى العصر الحديث نجمًا في بوليوود، يؤدي أدوار أحفاده جيلًا بعد جيل كي لا ينتبه أحد أنه لا يشيخ. النكتة والوحدة هنا شيء واحد.",
+      ar: "أمضى العصر الحديث نجمًا في بوليوود، يؤدي أدوار أحفاده جيلًا بعد جيل كي لا ينتبه أحد إلى أنه لا يشيخ. والطرافة والوحدة هنا وجهان لحقيقة واحدة.",
     },
     related: [{ id: "sprite", kind: "ally" }],
   },
@@ -8124,29 +8124,29 @@ const eternals: CharacterDraft[] = [
     powers: [
       {
         en: "Rewrote reality on a cosmic scale, once",
-        ar: "أعاد كتابة الواقع بمقياس كوني مرة",
+        ar: "أعاد كتابة الواقع على نطاق كوني، مرة",
       },
       {
         en: "Turned every Eternal into an ordinary human",
-        ar: "حوّل كل أزليّ إلى إنسان عادي",
+        ar: "حوّل كل الأزليين إلى بشر عاديين",
       },
       {
         en: "Transmutation second only to Sersi",
-        ar: "تحويل للمادة لا يفوقه إلا سيرسي",
+        ar: "لا تسبقه في تحويل المادة إلا سيرسي",
       },
       { en: "Illusions that fool gods", ar: "أوهام تخدع الآلهة" },
       {
         en: "Immune to any force weaker than his own",
-        ar: "منيع أمام أي قوة أضعف من قوته",
+        ar: "منيع أمام كل قوة أضعف من قوته",
       },
       {
         en: "Frozen as a child, and furious about it",
-        ar: "مجمّد طفلًا، وغاضب من ذلك",
+        ar: "عالق في هيئة طفل، وغاضب من ذلك",
       },
     ],
     origin: {
       en: "Seven thousand years old and stuck looking twelve, watching everyone she has ever met grow up without her. Her grievance is the most understandable one in the film.",
-      ar: "عمرها سبعة آلاف عام وهيئتها هيئة طفلة في الثانية عشرة، تشاهد كل من عرفتهم يكبرون من دونها. شكواها أكثر ما يمكن تفهّمه في الفيلم.",
+      ar: "عمرها سبعة آلاف عام وما زالت في هيئة طفلة في الثانية عشرة، تشاهد كل من عرفتهم يكبرون من دونها. وشكواها أسهل ما يمكن تفهّمه في الفيلم.",
     },
     related: [{ id: "ikaris", kind: "ally" }],
   },
@@ -8166,11 +8166,11 @@ const eternals: CharacterDraft[] = [
       },
       {
         en: "Cosmic energy shaped into machines",
-        ar: "طاقة كونية تُشكَّل آلات",
+        ar: "طاقة كونية يصوغها آلات",
       },
       {
         en: "Builds a weapon out of the air",
-        ar: "يبني سلاحًا من الهواء",
+        ar: "يصنع سلاحًا من الهواء",
       },
       {
         en: "Gave humanity the plough and the wheel",
@@ -8178,16 +8178,16 @@ const eternals: CharacterDraft[] = [
       },
       {
         en: "Strength and durability of an Eternal",
-        ar: "قوة وصلابة أبدي",
+        ar: "قوة الأزليين وصلابتهم",
       },
       {
         en: "Refused to build again, for a while",
-        ar: "رفض أن يبني ثانية، لفترة",
+        ar: "امتنع عن الاختراع حينًا",
       },
     ],
     origin: {
       en: "The inventor, who gave humanity most of its technology and then watched what it built with it. He quits over Hiroshima, and the film lets him be right.",
-      ar: "المخترع الذي أهدى البشرية معظم تقنيتها ثم رأى ما بنته بها. اعتزل بعد هيروشيما، ويترك الفيلم له أن يكون على حق.",
+      ar: "المخترع الذي منح البشرية معظم تقنياتها ثم شاهد ما بنته بها. يعتزل بعد هيروشيما، والفيلم يقرّ بأنه على حق.",
     },
     related: [{ id: "sersi", kind: "ally" }],
   },
@@ -8204,25 +8204,25 @@ const eternals: CharacterDraft[] = [
       { en: "The fastest of all the Eternals", ar: "أسرع الأزليين جميعًا" },
       {
         en: "Runs in circles until a cyclone forms",
-        ar: "يدور حتى يتشكّل إعصار",
+        ar: "تدور حتى يتشكّل إعصار",
       },
       {
         en: "Runs up a wall, and across water",
-        ar: "يركض على جدار، وفوق الماء",
+        ar: "تركض صعودًا على الجدار وفوق الماء",
       },
-      { en: "Near-immortal, and strong with it", ar: "شبه خالد، وقوي مع ذلك" },
+      { en: "Near-immortal, and strong with it", ar: "شبه خالدة، وقوية أيضًا" },
       {
         en: "Traded flight and the psionics away for it",
-        ar: "قايض الطيران والقوى الذهنية بذلك",
+        ar: "تخلّت عن الطيران والقوى الذهنية لأجلها",
       },
       {
         en: "Tires, and can be hurt, unlike the rest",
-        ar: "يتعب ويُصاب، بخلاف البقية",
+        ar: "تتعب ويمكن إيذاؤها، بخلاف البقية",
       },
     ],
     origin: {
       en: "The fastest of them, and the first deaf superhero to lead a scene in a Marvel film: the speed and the silence are shot as one idea rather than two.",
-      ar: "أسرعهم، وأول بطلة خارقة صمّاء تقود مشهدًا في فيلم مارفل: تُصوَّر السرعة والصمت فكرةً واحدة لا فكرتين.",
+      ar: "أسرعهم، وأول بطلة خارقة صمّاء تتصدّر مشهدًا في فيلم لمارفل، إذ تُصوَّر السرعة والصمت فكرةً واحدة لا فكرتين.",
     },
     related: [{ id: "druig", kind: "ally" }],
   },
@@ -8239,7 +8239,7 @@ const eternals: CharacterDraft[] = [
       { en: "Put a Celestial to sleep", ar: "أنام سماويًا" },
       {
         en: "Mind control over anyone who hears him",
-        ar: "سيطرة ذهنية على كل من يسمعه",
+        ar: "يسيطر على عقل كل من يسمعه",
       },
       {
         en: "Built a hypnotised country around himself",
@@ -8251,13 +8251,13 @@ const eternals: CharacterDraft[] = [
       },
       {
         en: "Transmutes matter, including his own",
-        ar: "يحوّل المادة، حتى مادته",
+        ar: "يحوّل المادة، حتى مادة جسده",
       },
       { en: "Near-immortal", ar: "شبه خالد" },
     ],
     origin: {
       en: "Able to end any human conflict instantly and forbidden to, for thousands of years, by a rule he did not agree to. He walks away and builds a village where he does it anyway.",
-      ar: "قادر على إنهاء أي نزاع بشري في الحال وممنوع من ذلك آلاف السنين بقاعدة لم يوافق عليها. فينسحب ويبني قريةً يفعله فيها رغم ذلك.",
+      ar: "قادر على إنهاء أي صراع بشري في لحظة، لكنه مُنع من ذلك آلاف السنين بقاعدة لم يرضَ بها. فينسحب ويبني قرية يفعل فيها ذلك على أي حال.",
     },
     related: [{ id: "makkari", kind: "ally" }],
   },
@@ -8272,27 +8272,27 @@ const eternals: CharacterDraft[] = [
     species: "Eternal",
     powers: [
       { en: "The strongest Eternal there is", ar: "أقوى الأزليين على الإطلاق" },
-      { en: "Ikaris could not damage him", ar: "لم يستطع إيكاريس إيذاءه" },
+      { en: "Ikaris could not damage him", ar: "عجز إيكاريس عن إيذائه" },
       {
         en: "Cosmic energy forged around his fists",
         ar: "طاقة كونية تُصاغ حول قبضتيه",
       },
       {
         en: "Near-immortal, and very hard to hurt",
-        ar: "شبه خالد، ويصعب إيذاؤه جدًا",
+        ar: "شبه خالد، ويصعب إيذاؤه كثيرًا",
       },
       {
         en: "Withstands any blast or temperature",
-        ar: "يصمد لأي انفجار أو حرارة",
+        ar: "يصمد أمام أي انفجار أو حرارة",
       },
       {
         en: "Away from Olympia too long, he weakens",
-        ar: "بعيدًا عن أوليمبيا طويلًا، يضعف",
+        ar: "يضعف إذا طال بُعده عن أوليمبيا",
       },
     ],
     origin: {
       en: "Physically the strongest of the ten, and the one who chose to spend centuries in exile looking after Thena rather than being anywhere more important.",
-      ar: "أقواهم جسديًا، والذي اختار أن يمضي قرونًا في المنفى يرعى ثينا بدل أن يكون في مكان أهم.",
+      ar: "أقوى العشرة جسديًا، واختار أن يمضي قرونًا في المنفى يرعى ثينا بدل أن يكون في مكان أهم.",
     },
     related: [{ id: "thena", kind: "ally" }],
   },
@@ -8314,12 +8314,12 @@ const inhumans: CharacterDraft[] = [
     universe: ["marvel-tv"],
     species: "Inhuman",
     powers: [
-      { en: "Sees the flaw in anything", ar: "يرى العيب في أي شيء" },
+      { en: "Sees the flaw in anything", ar: "يرى موضع الضعف في كل شيء" },
       { en: "Master martial artist", ar: "بارع في فنون القتال" },
     ],
     origin: {
       en: "The king's cousin and advisor, who never went through Terrigenesis and does not need to: he can look at any object, plan or person and find the exact point where it breaks.",
-      ar: "ابن عم الملك ومستشاره، لم يخض تحوّل تيريجن ولا يحتاجه: ينظر إلى أي شيء أو خطة أو شخص فيجد النقطة التي ينكسر عندها بالضبط.",
+      ar: "ابن عم الملك ومستشاره، لم يخض تحوّل تيريجن ولا حاجة له به: ينظر إلى أي شيء أو خطة أو شخص فيرى النقطة التي ينكسر عندها بالضبط.",
     },
     related: [
       { id: "black-bolt", kind: "family" },
@@ -8337,11 +8337,11 @@ const inhumans: CharacterDraft[] = [
     species: "Inhuman",
     powers: [
       { en: "Hooves that split stone", ar: "حوافر تشقّ الحجر" },
-      { en: "Shockwaves from a stamp", ar: "موجات صدمية من وقعة قدم" },
+      { en: "Shockwaves from a stamp", ar: "موجات صدمية من ضربة قدم" },
     ],
     origin: {
       en: "Head of the royal guard, cousin to the king, and the one whose Terrigenesis gave him hooves strong enough to crack a city block with a single stamp.",
-      ar: "قائد الحرس الملكي وابن عم الملك، منحه تحوّل تيريجن حوافر تكفي وقعةٌ منها لشقّ حيّ بأكمله.",
+      ar: "قائد الحرس الملكي وابن عم الملك، منحه تحوّل تيريجن حوافر تكفي ضربة واحدة منها لتصديع حيّ بأكمله.",
     },
     related: [
       { id: "black-bolt", kind: "family" },
@@ -8358,12 +8358,12 @@ const inhumans: CharacterDraft[] = [
     universe: ["marvel-tv"],
     species: "Inhuman",
     powers: [
-      { en: "Brilliant strategist", ar: "استراتيجي بارع" },
-      { en: "Came out of Terrigenesis human", ar: "خرج من التحوّل بشريًا" },
+      { en: "Brilliant strategist", ar: "مخطط استراتيجي بارع" },
+      { en: "Came out of Terrigenesis human", ar: "خرج من تحوّل تيريجن بشريًا" },
     ],
     origin: {
       en: "The king's brother, who went through Terrigenesis and came out with nothing: in a society that sorts people by what the mist gives them. Every coup he stages starts there.",
-      ar: "أخو الملك، خاض تحوّل تيريجن فخرج بلا شيء، في مجتمع يصنّف الناس بما يمنحهم الضباب. كل انقلاب يدبّره يبدأ من هناك.",
+      ar: "أخو الملك، خاض تحوّل تيريجن فخرج منه بلا شيء، في مجتمع يصنّف الناس بما يمنحهم الضباب. ومن هنا يبدأ كل انقلاب يدبّره.",
     },
     related: [
       { id: "black-bolt", kind: "family" },
@@ -8385,13 +8385,13 @@ const inhumans: CharacterDraft[] = [
     species: "Inhuman",
     powers: [
       { en: "Enhanced strength and durability", ar: "قوة وصلابة معززتان" },
-      { en: "Moves through water at speed", ar: "يتحرك في الماء بسرعة" },
-      { en: "Breathes water", ar: "يتنفس الماء" },
-      { en: "Cannot survive long in air", ar: "لا يعيش طويلًا في الهواء" },
+      { en: "Moves through water at speed", ar: "يشق الماء بسرعة" },
+      { en: "Breathes water", ar: "يتنفس تحت الماء" },
+      { en: "Cannot survive long in air", ar: "لا يحتمل الهواء طويلًا" },
     ],
     origin: {
       en: "Karnak's brother, whose Terrigenesis made him amphibious and, in the same stroke, unable to live on dry land for long. The gift and the exile arrived together.",
-      ar: "أخو كارناك، جعله تحوّل تيريجن برمائيًا، وفي اللحظة نفسها عاجزًا عن العيش طويلًا على اليابسة. جاءت الهبة والنفي معًا.",
+      ar: "أخو كارناك، جعله تحوّل تيريجن برمائيًا، وجعله في الوقت ذاته عاجزًا عن البقاء طويلًا على اليابسة. فجاءت الهبة والمنفى معًا.",
     },
     related: [{ id: "karnak", kind: "family" }],
   },
@@ -8410,14 +8410,14 @@ const inhumans: CharacterDraft[] = [
          he has moved the Inhuman royal family between star systems. Written
          out, he earns a place instead of being handed one. */
       { en: "Teleports anywhere at all", ar: "ينتقل آنيًا إلى أي مكان" },
-      { en: "Carries others with him", ar: "ينقل غيره معه" },
-      { en: "Crosses interstellar distances", ar: "يقطع مسافات بين النجوم" },
+      { en: "Carries others with him", ar: "يأخذ غيره معه" },
+      { en: "Crosses interstellar distances", ar: "يقطع المسافات بين النجوم" },
       { en: "Enormous strength and durability", ar: "قوة وصلابة هائلتان" },
       { en: "Very large dog", ar: "كلب ضخم جدًا" },
     ],
     origin: {
       en: "The royal family's dog, the size of a car, who can teleport anyone he is touching across the world or off it. He is also the reason most of their plots resolve.",
-      ar: "كلب العائلة المالكة، بحجم سيارة، ينقل من يلمسه آنيًا عبر العالم أو خارجه. وهو أيضًا سبب انفراج معظم حبكاتهم.",
+      ar: "كلب العائلة المالكة، بحجم سيارة، ينقل من يلمسه آنيًا إلى أي مكان في العالم أو خارجه. وهو أيضًا سبب انفراج معظم حبكاتهم.",
     },
     /* The teleporting dog. A CGI performance nobody is credited for. */
     alsoIn: ["marvels-inhumans"],
@@ -8455,26 +8455,26 @@ const thunderbolts: CharacterDraft[] = [
          their order looked arbitrary: the scorer was ranking prose length. */
       {
         en: "The power of a million exploding suns",
-        ar: "قوة مليون شمس تنفجر",
+        ar: "قوة مليون شمس متفجرة",
       },
-      { en: "Molecular manipulation, and flight", ar: "تحكم جزيئي، وطيران" },
+      { en: "Molecular manipulation, and flight", ar: "تحكم بالجزيئات، وطيران" },
       {
         en: "Nearly invulnerable, and heals from it",
         ar: "شبه منيع، ويشفى مما يصيبه",
       },
       {
         en: "Telepathy strong enough to erase himself",
-        ar: "تخاطر يكفي ليمحو نفسه",
+        ar: "تخاطر قوي إلى حد محو نفسه",
       },
       {
         en: "Traded blows with the Hulk and Thor",
-        ar: "تبادل الضربات مع هَلك وثور",
+        ar: "تبادل الضربات مع هالك وثور",
       },
       { en: "The Void is the same man", ar: "الفراغ هو الرجل نفسه" },
     ],
     origin: {
       en: "A man given more power than anyone has held, who came with a shadow attached: the Void, which is the same person and wants the opposite thing. His story is a depression written as a superpower.",
-      ar: "رجل مُنح قوة لم يحملها أحد، وجاء معها ظلّ: الفراغ، وهو الشخص نفسه ويريد النقيض. حكايته اكتئابٌ مكتوب في هيئة قوة خارقة.",
+      ar: "رجل مُنح قوة لم يملكها أحد قبله، لكنها جاءت ومعها ظل: الفراغ، وهو الشخص نفسه لكنه يريد النقيض. حكايته اكتئاب مكتوب في صورة قوة خارقة.",
     },
     related: [
       { id: "yelena-belova", kind: "team" },
@@ -8493,23 +8493,23 @@ const thunderbolts: CharacterDraft[] = [
     powers: [
       {
         en: "Widow training, from the same room",
-        ar: "تدريب الأرملة، من الغرفة نفسها",
+        ar: "تدريب الأرامل، في الغرفة نفسها",
       },
       {
         en: "A marksman, and lethal without a gun",
-        ar: "رامية ماهرة، وفتاكة بلا سلاح",
+        ar: "رامية بارعة، وقاتلة بلا سلاح أيضًا",
       },
       {
         en: "Batons, blades and whatever is nearby",
-        ar: "هراوات ونصال وما يقع تحت يدها",
+        ar: "هراوات ونصال وكل ما تطاله يدها",
       },
       {
         en: "Freed from chemical control herself",
-        ar: "تحررت من السيطرة الكيميائية بنفسها",
+        ar: "تحررت بنفسها من السيطرة الكيميائية",
       },
       {
         en: "Better than Natasha, and she says so",
-        ar: "أفضل من ناتاشا، وتقولها",
+        ar: "أفضل من ناتاشا، ولا تخفي ذلك",
       },
       {
         en: "An assassin who chose to stop",
@@ -8518,7 +8518,7 @@ const thunderbolts: CharacterDraft[] = [
     ],
     origin: {
       en: "Raised in the same programme as Natasha and freed from it later, she is the funniest person in any room she is in and the one keeping count of what was done to her.",
-      ar: "نشأت في البرنامج نفسه الذي نشأت فيه ناتاشا وتحرّرت منه لاحقًا. أطرف من في أي غرفة تدخلها، وأكثرهم إحصاءً لما فُعل بها.",
+      ar: "نشأت في البرنامج نفسه الذي نشأت فيه ناتاشا ثم تحررت منه. هي الأطرف في أي غرفة تدخلها، وهي التي تحصي كل ما فُعل بها.",
     },
     related: [
       { id: "black-widow", kind: "family" },
@@ -8542,28 +8542,28 @@ const thunderbolts: CharacterDraft[] = [
       },
       {
         en: "Strength and durability to match a shield",
-        ar: "قوة وصلابة توازيان درعًا",
+        ar: "قوة وصلابة تضاهيان الدرع",
       },
       {
         en: "A shield of his own, and he throws it",
-        ar: "درع خاص به، ويرميه",
+        ar: "درع خاص به، ويقذفه",
       },
       {
         en: "Trained to fight Captain America",
-        ar: "دُرّب ليقاتل كابتن أمريكا",
+        ar: "دُرّب على قتال كابتن أمريكا",
       },
       {
         en: "Twenty years past it, and still hits",
-        ar: "تجاوزه بعشرين عامًا، وما زال يضرب",
+        ar: "تخطى ذروته بعشرين عامًا، وما زال يضرب",
       },
       {
         en: "Tells the story differently every time",
-        ar: "يروي الحكاية مختلفة كل مرة",
+        ar: "يروي الحكاية بشكل مختلف كل مرة",
       },
     ],
     origin: {
       en: "The USSR's answer to Captain America, who spent his best years undercover as a father to two girls who were not his and has never worked out that it was the realest thing he did.",
-      ar: "ردّ الاتحاد السوفييتي على كابتن أمريكا، أمضى خير سنيه متخفّيًا أبًا لفتاتين ليستا ابنتيه، ولم يدرك قط أن ذلك كان أصدق ما فعل.",
+      ar: "جواب الاتحاد السوفييتي على كابتن أمريكا. أمضى أفضل سنواته متخفيًا أبًا لفتاتين ليستا ابنتيه، ولم يدرك قط أن ذلك كان أصدق ما فعله.",
     },
     related: [
       { id: "yelena-belova", kind: "family" },
@@ -8584,16 +8584,16 @@ const thunderbolts: CharacterDraft[] = [
       /* Two bullets, and one of them was a limitation — which is how someone
          who walks through a man and takes what is inside him ranked below a
          soldier with a shield. Phasing is not a defence, it is the attack. */
-      { en: "Phases through matter", ar: "تنفذ عبر المادة" },
+      { en: "Phases through matter", ar: "تعبر خلال المادة" },
       { en: "Reaches through a body", ar: "تمدّ يدها داخل الجسد" },
       { en: "Untouchable when she wants", ar: "لا تُمسّ متى شاءت" },
       { en: "A quantum containment suit", ar: "بدلة احتواء كمّية" },
       { en: "Trained by S.H.I.E.L.D.", ar: "دُرّبت في شيلد" },
-      { en: "Cannot always stay solid", ar: "لا تثبت صلبة دائمًا" },
+      { en: "Cannot always stay solid", ar: "لا تقدر دائمًا على البقاء صلبة" },
     ],
     origin: {
       en: "A quantum accident left her unable to hold together, in constant pain, and able to walk through walls. The condition and the power are one thing, and only one of them is useful.",
-      ar: "حادث كمّي تركها عاجزة عن التماسك، في ألم دائم، وقادرة على المرور عبر الجدران. الحالة والقدرة شيء واحد، ونافعٌ منهما واحد فقط.",
+      ar: "حادث كمّي جعلها عاجزة عن التماسك، تعيش في ألم دائم، وقادرة على عبور الجدران. فالحالة والقدرة شيء واحد، ولا ينفع منهما إلا واحد.",
     },
     related: [
       { id: "ant-man", kind: "enemy" },
@@ -8612,7 +8612,7 @@ const thunderbolts: CharacterDraft[] = [
     powers: [
       {
         en: "A super-soldier serum, not Erskine's",
-        ar: "مصل جندي خارق، لا مصل إرسكين",
+        ar: "مصل جندي خارق، ليس مصل إرسكين",
       },
       {
         en: "Strength on Captain America's level",
@@ -8620,24 +8620,24 @@ const thunderbolts: CharacterDraft[] = [
       },
       {
         en: "Speed, durability and stamina with it",
-        ar: "سرعة وصلابة وتحمّل معها",
+        ar: "ومعها سرعة وصلابة وقدرة تحمّل",
       },
       {
         en: "A vibranium shield, thrown the same way",
-        ar: "درع فيبرانيوم، يُرمى بالطريقة ذاتها",
+        ar: "درع فيبرانيوم يرميه بالطريقة نفسها",
       },
       {
         en: "A decorated combat veteran",
-        ar: "محارب مخضرم مكرّم",
+        ar: "محارب قديم حاصل على أوسمة",
       },
       {
         en: "His temper is the weakness",
-        ar: "طبعه هو نقطة ضعفه",
+        ar: "مزاجه الحاد نقطة ضعفه",
       },
     ],
     origin: {
       en: "Handed the shield by a government that wanted a Captain America it could direct. He is a genuinely decorated soldier, and the show is careful that the problem is not his competence.",
-      ar: "سلّمته الحكومة الدرع لأنها أرادت كابتن أمريكا يأتمر بأمرها. جندي مكرّم فعلًا، والمسلسل حريص على أن المشكلة ليست في كفاءته.",
+      ar: "سلّمته الحكومة الدرع لأنها أرادت كابتن أمريكا يأتمر بأمرها. جندي حاصل على أوسمة حقيقية، والمسلسل حريص على ألا تكون المشكلة في كفاءته.",
     },
     related: [
       { id: "falcon", kind: "enemy" },
@@ -8661,32 +8661,32 @@ const thunderbolts: CharacterDraft[] = [
     powers: [
       {
         en: "Runs the CIA",
-        ar: "تدير السي آي إيه",
+        ar: "تدير وكالة المخابرات المركزية",
       },
       {
         en: "Recruits people nobody should",
-        ar: "تجنّد من لا ينبغي تجنيدهم",
+        ar: "تجنّد من لا ينبغي لأحد تجنيده",
       },
       {
         en: "Builds a team out of criminals",
-        ar: "تبني فريقًا من مجرمين",
+        ar: "تبني فريقًا من المجرمين",
       },
       {
         en: "A spymaster with no oversight",
-        ar: "رئيسة جواسيس بلا رقابة",
+        ar: "رئيسة جواسيس بلا رقيب",
       },
       {
         en: "Knows what everyone did",
-        ar: "تعرف ما فعله الجميع",
+        ar: "تعرف ما فعله كل واحد",
       },
       {
         en: "Never in the room when it fails",
-        ar: "لا تكون في الغرفة حين يفشل",
+        ar: "لا تكون حاضرة حين يقع الفشل",
       },
     ],
     origin: {
       en: "A spymaster who appears in a post-credits scene every time someone is desperate enough to sign anything, and assembles a team out of exactly those people.",
-      ar: "رئيسة تجسّس تظهر في مشهد ما بعد النهاية كلما بلغ أحدهم يأسًا يكفي لتوقيع أي شيء، وتجمع فريقًا من هؤلاء بالذات.",
+      ar: "رئيسة جواسيس تظهر في مشهد ما بعد الشارة كلما بلغ اليأس بأحدهم حدّ توقيع أي شيء، وتؤلف فريقًا من هؤلاء تحديدًا.",
     },
     related: [
       { id: "john-walker", kind: "ally" },
@@ -8712,12 +8712,12 @@ const hulks: CharacterDraft[] = [
     powers: [
       {
         en: "Hulk-level strength, and it grows with rage",
-        ar: "قوة بمستوى هَلك، وتنمو مع الغضب",
+        ar: "قوة بمستوى هالك، تزداد مع الغضب",
       },
-      { en: "Regenerates, and does not tire", ar: "يتجدد، ولا يتعب" },
+      { en: "Regenerates, and does not tire", ar: "يتجدد جسده، ولا يتعب" },
       {
         en: "The Old Power hardens his skin to stone",
-        ar: "القوة القديمة تحوّل جلده حجرًا",
+        ar: "القوة القديمة تجعل جلده حجرًا",
       },
       {
         en: "Commands rock, and shakes the ground",
@@ -8725,13 +8725,13 @@ const hulks: CharacterDraft[] = [
       },
       {
         en: "Senses every life on a planet at his peak",
-        ar: "يستشعر كل حياة على كوكب في أوجه",
+        ar: "يستشعر كل حياة على كوكب في ذروة قوته",
       },
-      { en: "A swordsman, and a general", ar: "سيّاف، وقائد" },
+      { en: "A swordsman, and a general", ar: "سيّاف، وقائد عسكري" },
     ],
     origin: {
       en: "Bruce Banner's son, born on Sakaar during the years his father spent there as a gladiator, and raised by a planet rather than a parent.",
-      ar: "ابن بروس بانر، وُلد في ساكار خلال السنوات التي أمضاها أبوه هناك مصارعًا، وربّاه كوكب لا والد.",
+      ar: "ابن بروس بانر، وُلد في ساكار في السنوات التي أمضاها أبوه هناك مصارعًا، وربّاه كوكب لا أب.",
     },
     /* Walks in at the end of the She-Hulk finale as Bruce's son. Wil Deusner
        plays him and TMDB carries no credit for it. */
@@ -8753,19 +8753,19 @@ const hulks: CharacterDraft[] = [
     powers: [
       {
         en: "Cellular biologist",
-        ar: "عالمة أحياء خلوية",
+        ar: "عالمة في بيولوجيا الخلية",
       },
       {
         en: "Ran the lab that studied the gamma",
-        ar: "أدارت المختبر الذي درس الغاما",
+        ar: "أدارت المختبر الذي درس أشعة غاما",
       },
       {
         en: "The only one Banner calms for",
-        ar: "الوحيدة التي يهدأ بانر لأجلها",
+        ar: "الوحيدة التي يهدأ بانر من أجلها",
       },
       {
         en: "Talks to the Hulk, and is heard",
-        ar: "تكلم الهالك، ويسمعها",
+        ar: "تحادث هالك، فيصغي إليها",
       },
       {
         en: "Stole her father's data to help",
@@ -8773,12 +8773,12 @@ const hulks: CharacterDraft[] = [
       },
       {
         en: "A general's daughter who says no",
-        ar: "ابنة جنرال تقول لا",
+        ar: "ابنة جنرال تعرف كيف تقول لا",
       },
     ],
     origin: {
       en: "A scientist, the general's daughter, and Bruce Banner's reason to keep trying to reverse it: the only person in the first film who treats the Hulk as a patient rather than a target.",
-      ar: "عالمة، وابنة الجنرال، وسبب بروس بانر في مواصلة محاولة العكس. الوحيدة في الفيلم الأول التي تعامل هَلك مريضًا لا هدفًا.",
+      ar: "عالمة وابنة الجنرال، وهي ما يدفع بروس بانر إلى مواصلة محاولة عكس ما أصابه. والوحيدة في الفيلم الأول التي تعامل هالك مريضًا لا هدفًا.",
     },
     related: [
       { id: "hulk", kind: "family" },
@@ -8812,15 +8812,15 @@ const moreMutants: CharacterDraft[] = [
       { en: "Cosmic fire that consumes stars", ar: "نار كونية تلتهم النجوم" },
       {
         en: "Amplifies a host past any limit",
-        ar: "تضاعف حاملها إلى ما بعد أي حد",
+        ar: "ترفع حاملها فوق كل حد",
       },
-      { en: "Beat Galactus more than once", ar: "هزمت غالاكتوس أكثر من مرة" },
-      { en: "Reborn every time it dies", ar: "تُبعث في كل مرة تموت" },
-      { en: "Needs a host to act through", ar: "تحتاج حاملًا لتفعل عبره" },
+      { en: "Beat Galactus more than once", ar: "هزمت جالاكتوس أكثر من مرة" },
+      { en: "Reborn every time it dies", ar: "تُبعث كلما ماتت" },
+      { en: "Needs a host to act through", ar: "لا تفعل شيئًا إلا عبر حامل" },
     ],
     origin: {
       en: "A cosmic force older than the galaxy that burns through hosts. Jean Grey is the one everybody remembers, which is why the corpus keeps them apart: the Force is not her, it is what happened to her.",
-      ar: "قوة كونية أقدم من المجرّة تحرق مضيفيها. جين غراي أشهر من حلّت به، ولذلك يفصل بينهما هذا الفهرس: القوة ليست هي، بل ما أصابها.",
+      ar: "قوة كونية أقدم من المجرة، تحرق من تحلّ فيهم. وجين غراي أشهر من حلّت بها، ولهذا يفصل هذا السجل بينهما: فالقوة ليست هي، بل ما حدث لها.",
     },
     related: [
       { id: "jean-grey", kind: "host" },
@@ -8845,32 +8845,32 @@ const moreMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Feathered wings, and he is fast on them",
-        ar: "أجنحة ريشية، وهو سريع بها",
+        ar: "جناحان من ريش، ويطير بهما بسرعة",
       },
       {
         en: "Hollow bones, and eyesight to match",
-        ar: "عظام جوفاء، وبصر يوازيها",
+        ar: "عظام مجوفة، وبصر حاد يناسبها",
       },
       {
         en: "As Archangel, wings of razor metal",
-        ar: "كأركانجل، أجنحة معدنية حادة",
+        ar: "بصفته أركانجل: جناحان معدنيان كالشفرات",
       },
       {
         en: "Fires poisoned flechettes from them",
-        ar: "يطلق منها سهامًا مسمومة",
+        ar: "يطلق منهما سهامًا مسمومة",
       },
       {
         en: "A death factor Apocalypse built in",
-        ar: "عامل موت زرعه أبوكاليبس",
+        ar: "عامل موت زرعه فيه أبوكاليبس",
       },
       {
         en: "And blood that later healed instead",
-        ar: "ودم صار لاحقًا يشفي بدل ذلك",
+        ar: "ثم دم صار يشفي بدلًا من ذلك",
       },
     ],
     origin: {
       en: "One of the five original X-Men, born into money and born with wings he spent his adolescence strapping down under his shirt. Later versions replace those wings with metal ones.",
-      ar: "أحد الخمسة الأوائل في إكس مِن، وُلد في ثروة ووُلد بجناحين أمضى مراهقته يشدّهما تحت قميصه. تستبدل نسخ لاحقة بهما جناحين معدنيين.",
+      ar: "أحد الإكس مِن الخمسة الأوائل، وُلد في الثراء ووُلد بجناحين أمضى مراهقته يربطهما تحت قميصه. وفي نسخ لاحقة يحلّ محلهما جناحان من معدن.",
     },
     related: [
       { id: "cyclops", kind: "ally" },
@@ -8902,32 +8902,32 @@ const moreMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Copies the powers of any mutant near",
-        ar: "تنسخ قدرات أي متحول قريب",
+        ar: "تنسخ قدرات أي متحول قريب منها",
       },
       {
         en: "Uses several of them at once",
-        ar: "تستعمل عدة منها معًا",
+        ar: "تستخدم عدة قدرات في آن",
       },
       {
         en: "Stabilises a power running out of control",
-        ar: "تثبّت قدرة خرجت عن السيطرة",
+        ar: "تضبط القدرة التي تخرج عن السيطرة",
       },
       {
         en: "Amplifies it once it is steady",
-        ar: "وتضاعفها متى استقرت",
+        ar: "ثم تضاعفها حين تستقر",
       },
       {
         en: "Her birth restarted mutant births",
-        ar: "ولادتها أعادت ولادات المتحولين",
+        ar: "بولادتها عادت ولادات المتحولين",
       },
       {
         en: "A marksman, and she can fight",
-        ar: "رامية ماهرة، وتجيد القتال",
+        ar: "رامية بارعة، وتجيد القتال",
       },
     ],
     origin: {
       en: "The first mutant born after the Scarlet Witch ended the species, which made her an infant that half the world wanted dead. Cable took her into the future to raise her out of reach.",
-      ar: "أول طافرة تولد بعد أن أنهت الساحرة القرمزية النوع، فصارت رضيعة يتمنى نصف العالم موتها. أخذها كايبل إلى المستقبل ليربّيها بعيدًا عن الأيدي.",
+      ar: "أول متحوّلة تولد بعد أن أنهت الساحرة القرمزية نوعها، فصارت رضيعة يتمنى نصف العالم موتها. فأخذها كايبل إلى المستقبل ليربّيها بعيدًا عن متناولهم.",
     },
     related: [
       { id: "cable", kind: "family" },
@@ -8947,15 +8947,15 @@ const moreMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Turns sound into light",
-        ar: "تحوّل الصوت نورًا",
+        ar: "تحوّل الصوت إلى ضوء",
       },
       {
         en: "Laser beams, and blinding flashes",
-        ar: "أشعة ليزر، ووميض يعمي",
+        ar: "أشعة ليزر، وومضات تعمي الأبصار",
       },
       {
         en: "The louder it is, the more she holds",
-        ar: "كلما علا الصوت زاد ما تخزنه",
+        ar: "كلما علا الصوت زاد ما تختزنه",
       },
       {
         en: "Photon blasts, and solid holograms",
@@ -8963,16 +8963,16 @@ const moreMutants: CharacterDraft[] = [
       },
       {
         en: "Absorbs light, so light cannot hurt her",
-        ar: "تمتص الضوء، فلا يؤذيها الضوء",
+        ar: "تمتص الضوء، فلا يؤذيها",
       },
       {
         en: "A performer first, and still is",
-        ar: "مؤدية أولًا، وما زالت",
+        ar: "فنانة استعراض أولًا، وما زالت",
       },
     ],
     origin: {
       en: "A disco singer whose mutation converts sound into light, which she used as a stage act for years before anyone told her it was a weapon. Created in 1980 as a record-label tie-in that outlived it.",
-      ar: "مغنية ديسكو تحوّل طفرتُها الصوت إلى ضوء، استخدمته سنوات فقرةً على المسرح قبل أن يخبرها أحد أنه سلاح. ابتُكرت عام 1980 دعايةً لشركة أسطوانات وعاشت بعدها.",
+      ar: "مغنية ديسكو تحوّل طفرتها الصوت إلى ضوء، واستعملتها سنوات فقرةً على المسرح قبل أن يخبرها أحد أنها سلاح. ابتُكرت عام 1980 ضمن حملة ترويجية لشركة أسطوانات، وعاشت أطول من الحملة نفسها.",
     },
     related: [{ id: "storm", kind: "ally" }],
   },
@@ -8989,19 +8989,19 @@ const moreMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Flies at near-supersonic speed",
-        ar: "تطير بسرعة تقارب الصوت",
+        ar: "تطير بسرعة تقارب سرعة الصوت",
       },
       {
         en: "Reflexes and durability to match",
-        ar: "ردود فعل وصلابة توازيها",
+        ar: "ردود فعل وصلابة تواكبها",
       },
       {
         en: "Touch her twin and they blaze",
-        ar: "تلمس توأمها فيتوهجان",
+        ar: "تلمس توأمها فيتوهجان معًا",
       },
       {
         en: "A blinding burst of light between them",
-        ar: "انفجار ضوء يعمي بينهما",
+        ar: "انفجار ضوئي يعمي حين يتلامسان",
       },
       {
         en: "Generates light on her own too",
@@ -9009,12 +9009,12 @@ const moreMutants: CharacterDraft[] = [
       },
       {
         en: "Alpha Flight, and Northstar's sister",
-        ar: "ألفا فلايت، وأخت نورث ستار",
+        ar: "من ألفا فلايت، وأخت نورث ستار",
       },
     ],
     origin: {
       en: "Half of a Canadian twin pair whose powers only reach full strength when the two of them touch. Alpha Flight's founding member, and one of the earliest mainstream heroes written with a mental illness.",
-      ar: "نصف ثنائي كندي توأم لا تبلغ قدراتهما تمامها إلا حين يتلامسان. من مؤسّسي ألفا فلايت، ومن أوائل الأبطال في التيار العام الذين كُتبوا بمرض نفسي.",
+      ar: "نصف ثنائي توأم كندي لا تبلغ قدراتهما ذروتها إلا حين يتلامسان. من مؤسسي ألفا فلايت، ومن أوائل أبطال القصص السائدة الذين كُتبوا وهم يعانون مرضًا نفسيًا.",
     },
     related: [{ id: "wolverine", kind: "ally" }],
   },
@@ -9031,32 +9031,32 @@ const moreMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Rewrites his own body at the cell",
-        ar: "يعيد كتابة جسده على مستوى الخلية",
+        ar: "يعيد تشكيل جسده خلية خلية",
       },
       {
         en: "Shapeshifts, and heals from almost anything",
-        ar: "يتشكّل ويشفى من أي شيء تقريبًا",
+        ar: "يغيّر هيئته ويشفى من كل شيء تقريبًا",
       },
       {
         en: "Telepathy, telekinesis and precognition",
-        ar: "تخاطر وتحريك ذهني واستبصار",
+        ar: "تخاطر، وتحريك الأشياء بالعقل، واستبصار",
       },
       {
         en: "The finest geneticist who ever lived",
-        ar: "أبرع عالم وراثة عاش قط",
+        ar: "أبرع عالم وراثة عرفه التاريخ",
       },
       {
         en: "Grafts one being's powers onto another",
-        ar: "يطعّم قدرات كائن في آخر",
+        ar: "يزرع قدرات كائن في كائن آخر",
       },
       {
         en: "Armies of clones, and Celestial machinery",
-        ar: "جيوش من النسخ، وآلات سماوية",
+        ar: "جيوش من المستنسخين، وآلات سماوية",
       },
     ],
     origin: {
       en: "A Victorian scientist who met Apocalypse, took immortality from him, and has spent the century and a half since breeding mutants like livestock to see what comes out. Cable and Hope both trace back to him.",
-      ar: "عالم فيكتوري لقي أبوكاليبس فأخذ منه الخلود، وأمضى قرنًا ونصفًا يستولد الطافرين كالماشية ليرى ما يخرج. كايبل وهوب كلاهما يعود إليه.",
+      ar: "عالم من العصر الفيكتوري التقى أبوكاليبس فنال منه الخلود، ثم أمضى قرنًا ونصفًا يستولد المتحولين كالماشية ليرى ما ينتج. وكلٌّ من كايبل وهوب يعود أصله إليه.",
     },
     related: [
       { id: "apocalypse", kind: "ally" },
@@ -9082,14 +9082,14 @@ const symbiotes: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "spawn",
     powers: [
-      { en: "Forms blades and axes", ar: "يصوغ نصالًا وفؤوسًا" },
-      { en: "Jumps between hosts", ar: "ينتقل بين المضيفين" },
+      { en: "Forms blades and axes", ar: "يشكّل النصال والفؤوس" },
+      { en: "Jumps between hosts", ar: "يتنقل بين المضيفين" },
       { en: "Larger than Venom", ar: "أضخم من فينوم" },
       { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
     ],
     origin: {
       en: "The symbiote that came to Earth to prepare it for the rest of them, and burned through a chain of human hosts on the way. The first film's antagonist.",
-      ar: "السمبيوت الذي جاء الأرض ليهيّئها لبقيتهم، وأحرق في طريقه سلسلة من المضيفين البشر. خصم الفيلم الأول.",
+      ar: "السمبيوت الذي جاء إلى الأرض ليمهّدها لبقية بني جنسه، وأحرق في طريقه سلسلة من المضيفين البشر. وهو خصم الفيلم الأول.",
     },
     related: [
       { id: "venom", kind: "enemy" },
@@ -9113,7 +9113,7 @@ const symbiotes: CharacterDraft[] = [
     ],
     origin: {
       en: "Carnage's offspring, and by the arithmetic of the comics the strongest of the three: a symbiote's spawn is always stronger than the parent. Bonded to a police officer, which decides which way it points.",
-      ar: "سليل كارنيج، وبحساب القصص المصوّرة أقوى الثلاثة: سليل السمبيوت أقوى من أصله دائمًا. ارتبط بشرطي، وهذا ما حدّد وجهته.",
+      ar: "سليل كارنيج، وبحسابات القصص المصوّرة أقوى الثلاثة، فسليل السمبيوت أقوى دائمًا من أصله. ارتبط بشرطي، وهذا ما حدّد الوجهة التي يمضي فيها.",
     },
     related: [
       { id: "carnage", kind: "family" },
@@ -9131,12 +9131,12 @@ const symbiotes: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "anomaly",
     powers: [
-      { en: "Cures illness by touch", ar: "يشفي المرض باللمس" },
+      { en: "Cures illness by touch", ar: "يشفي الأمراض باللمس" },
       { en: "Burns other symbiotes", ar: "يحرق السمبيوتات الأخرى" },
     ],
     origin: {
       en: "What the Venom symbiote's residue became in Eddie Brock after it was cured out of him: a white version that heals people and is poison to every symbiote including the one it came from.",
-      ar: "ما صارت إليه بقايا سمبيوت فينوم في إيدي بروك بعد شفائه منه: نسخة بيضاء تشفي الناس وتسمّ كل سمبيوت، بما فيه أصلها.",
+      ar: "ما آلت إليه بقايا سمبيوت فينوم في جسد إيدي بروك بعد أن شُفي منه: نسخة بيضاء تشفي الناس، وهي سمّ لكل سمبيوت، حتى الذي جاءت منه.",
     },
     related: [{ id: "venom", kind: "variant" }],
   },
@@ -9151,13 +9151,13 @@ const symbiotes: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "spawn",
     powers: [
-      { en: "Hair that cuts", ar: "شعر يقطع" },
+      { en: "Hair that cuts", ar: "شعر يقطع كالنصل" },
       { en: "Sonic scream", ar: "صرخة صوتية" },
       { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
     ],
     origin: {
       en: "One of five symbiotes bred from Venom by the Life Foundation to be sold as private security. The yellow one, and the only one of the five that kept getting stories.",
-      ar: "واحدة من خمسة سمبيوتات استولدتها مؤسسة الحياة من فينوم لتُباع حراسةً خاصة. الصفراء، وهي الوحيدة من الخمسة التي ظلّت تُكتب لها حكايات.",
+      ar: "واحدة من خمسة سمبيوتات استولدتها مؤسسة الحياة من فينوم لتبيعها حراسةً خاصة. هي الصفراء بينها، والوحيدة من الخمسة التي ظلّت تحظى بحكايات.",
     },
     related: [{ id: "venom", kind: "family" }],
   },
@@ -9173,12 +9173,12 @@ const symbiotes: CharacterDraft[] = [
     symbioteClass: "spawn",
     powers: [
       { en: "Corrosive acid", ar: "حمض آكل" },
-      { en: "Absorbs chemicals", ar: "يمتصّ المواد الكيميائية" },
+      { en: "Absorbs chemicals", ar: "تمتص المواد الكيميائية" },
       { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
     ],
     origin: {
       en: "Another of the Life Foundation five, purple, built around acid. The set exists mostly so that a symbiote fight can have more than two people in it.",
-      ar: "أخرى من خمسة مؤسسة الحياة، بنفسجية، مبنية حول الحمض. وُجدت المجموعة أساسًا كي يضم قتال السمبيوتات أكثر من اثنين.",
+      ar: "أخرى من خماسي مؤسسة الحياة، بنفسجية اللون وقدرتها قائمة على الحمض. والمجموعة موجودة أساسًا كي يتسع قتال السمبيوتات لأكثر من طرفين.",
     },
     related: [{ id: "venom", kind: "family" }],
   },
@@ -9192,7 +9192,7 @@ const moreSpider: CharacterDraft[] = [
   {
     id: "spider-man-2099",
     nameEn: "Spider-Man 2099",
-    nameAr: "سبايدرمان 2099",
+    nameAr: "سبايدر مان 2099",
     aliases: ["Spider-Man 2099", "Miguel O'Hara", "Miguel OHara"],
     category: "antihero",
     affiliation: ["Spider-Society"],
@@ -9206,11 +9206,11 @@ const moreSpider: CharacterDraft[] = [
       },
       {
         en: "Fangs that carry a paralytic venom",
-        ar: "أنياب تحمل سمًا مشلًّا",
+        ar: "أنياب تحمل سمًّا يشلّ",
       },
       {
         en: "Accelerated vision, so the world slows",
-        ar: "إبصار متسارع، فيبطؤ العالم",
+        ar: "رؤية متسارعة، فيتباطأ العالم حوله",
       },
       {
         en: "Stronger and faster than the original",
@@ -9218,16 +9218,16 @@ const moreSpider: CharacterDraft[] = [
       },
       {
         en: "A gliding cape, and organic webbing",
-        ar: "عباءة انزلاق، وشبكة عضوية",
+        ar: "عباءة للانزلاق، وشباك عضوية",
       },
       {
         en: "Genetically rewritten with spider DNA",
-        ar: "أُعيدت كتابته وراثيًا بحمض العنكبوت",
+        ar: "دمج حمض العنكبوت في جيناته",
       },
     ],
     origin: {
       en: "A geneticist in 2099 who rewrote his own DNA and came out with claws instead of web-shooters. He runs the Spider-Society, and he is the one insisting that some deaths have to happen.",
-      ar: "عالم وراثة في عام 2099 أعاد كتابة حمضه النووي فخرج بمخالب بدل قاذفات الخيوط. يقود جمعية العناكب، وهو المصرّ على أن بعض الموت لا بد أن يقع.",
+      ar: "عالم وراثة في عام 2099 أعاد كتابة حمضه النووي، فخرج بمخالب بدل قاذفات الشباك. يقود جمعية العناكب، وهو من يصرّ على أن بعض الموت لا بد أن يقع.",
     },
     related: [
       { id: "miles-morales", kind: "enemy" },
@@ -9237,7 +9237,7 @@ const moreSpider: CharacterDraft[] = [
   {
     id: "spider-man-noir",
     nameEn: "Spider-Man Noir",
-    nameAr: "سبايدرمان نوار",
+    nameAr: "سبايدر مان نوار",
     aliases: ["Spider-Man Noir", "Spider-Noir"],
     category: "hero",
     affiliation: ["Spider-Society"],
@@ -9247,11 +9247,11 @@ const moreSpider: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, in 1933",
-        ar: "خط الأساس العنكبوتي، في 1933",
+        ar: "القدرات العنكبوتية الأساسية، في 1933",
       },
       {
         en: "Organic webbing, in some tellings",
-        ar: "شبكة عضوية، في بعض الروايات",
+        ar: "شباك عضوية، في بعض الروايات",
       },
       {
         en: "Carries a pistol, and uses it",
@@ -9259,7 +9259,7 @@ const moreSpider: CharacterDraft[] = [
       },
       {
         en: "Fights out of the shadows",
-        ar: "يقاتل من الظلال",
+        ar: "يقاتل من الظل",
       },
       {
         en: "A detective before a hero",
@@ -9267,12 +9267,12 @@ const moreSpider: CharacterDraft[] = [
       },
       {
         en: "Hard-boiled, and it is not an act",
-        ar: "صلب، وليس تمثيلًا",
+        ar: "قاسٍ صلب، ولا يتصنّع ذلك",
       },
     ],
     origin: {
       en: "A Peter Parker from a 1933 where the Depression never lifted, who narrates his own life like a detective novel and does not understand colour when he sees it.",
-      ar: "بيتر باركر من عام 1933 لم ينقشع فيه الكساد، يروي حياته كرواية بوليسية ولا يفهم الألوان حين يراها.",
+      ar: "بيتر باركر من عام 1933 لم ينقشع فيه الكساد الكبير، يروي حياته كأنها رواية بوليسية، ولا يفهم الألوان حين يراها.",
     },
     related: [
       {
@@ -9295,11 +9295,11 @@ const moreSpider: CharacterDraft[] = [
     powers: [
       {
         en: "Pilots SP//dr, a psychically linked mech",
-        ar: "تقود إس بي دي آر، آليًا مرتبطًا ذهنيًا",
+        ar: "تقود إس بي دي آر، آليًا مرتبطًا بعقلها",
       },
       {
         en: "Bonded to the spider inside it",
-        ar: "مرتبطة بالعنكبوت داخله",
+        ar: "مرتبطة بالعنكبوت الذي في داخله",
       },
       {
         en: "The mech has the strength, not her",
@@ -9307,20 +9307,20 @@ const moreSpider: CharacterDraft[] = [
       },
       {
         en: "A genius at robotics, at her age",
-        ar: "عبقرية روبوتات، في سنها",
+        ar: "عبقرية في الروبوتات رغم صغر سنها",
       },
       {
         en: "The spider feels what she feels",
-        ar: "العنكبوت يشعر بما تشعر",
+        ar: "العنكبوت يشعر بما تشعر به",
       },
       {
         en: "No wall-crawling. She does not need it",
-        ar: "لا تتسلق الجدران، ولا تحتاج",
+        ar: "لا تتسلق الجدران، ولا حاجة لها بذلك",
       },
     ],
     origin: {
       en: "From an anime-styled New York where the spider is not a bite but a co-pilot: she shares a mental link with the one living in her father's mech, and flies it with him.",
-      ar: "من نيويورك بأسلوب الأنمي، حيث العنكبوت ليس لدغة بل مساعد قيادة: تشترك معه في رابط ذهني وهو يعيش في آلة أبيها، فتقودها معه.",
+      ar: "من نيويورك مرسومة على طريقة الأنمي، حيث العنكبوت ليس لدغة بل مساعد قيادة: تجمعها صلة ذهنية بالعنكبوت الذي يسكن آليّ أبيها، فتقوده برفقته.",
     },
     related: [{ id: "miles-morales", kind: "ally" }],
   },
@@ -9338,32 +9338,32 @@ const moreSpider: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, in a cartoon",
-        ar: "خط الأساس العنكبوتي، في رسوم متحركة",
+        ar: "القدرات العنكبوتية الأساسية، كرتونيًا",
       },
       {
         en: "Cartoon physics, and they work on him",
-        ar: "فيزياء الكرتون، وتنطبق عليه",
+        ar: "فيزياء الكرتون، وتسري عليه",
       },
       {
         en: "Pulls a mallet out of nowhere",
-        ar: "يخرج مطرقة من العدم",
+        ar: "يُخرج مطرقة من العدم",
       },
       {
         en: "Walks away from an anvil, every time",
-        ar: "ينجو من سندان، في كل مرة",
+        ar: "ينجو من السندان في كل مرة",
       },
       {
         en: "The genre protects him, not his body",
-        ar: "النوع الأدبي يحميه، لا جسده",
+        ar: "يحميه نوع القصة، لا جسده",
       },
       {
         en: "A pig, and he web-swings anyway",
-        ar: "خنزير، ويتأرجح بالشبكة رغم ذلك",
+        ar: "خنزير، ويتأرجح بالشباك رغم ذلك",
       },
     ],
     origin: {
       en: "A spider bitten by a radioactive pig, which is the correct way round for his universe. He obeys cartoon rules rather than physical ones, and the other Spiders find this unfair.",
-      ar: "عنكبوت لدغه خنزير مشعّ، وهذا هو الترتيب الصحيح في كونه. يخضع لقوانين الكرتون لا الفيزياء، ويرى بقية العناكب في ذلك إجحافًا.",
+      ar: "عنكبوت لدغه خنزير مشعّ، وهذا هو الترتيب الصحيح في كونه. يخضع لقوانين الرسوم المتحركة لا لقوانين الفيزياء، وترى بقية العناكب في ذلك ظلمًا.",
     },
     related: [{ id: "miles-morales", kind: "ally" }],
   },
@@ -9379,7 +9379,7 @@ const moreSpider: CharacterDraft[] = [
     powers: [
       {
         en: "Venom blasts from her hands",
-        ar: "قذائف سامة من يديها",
+        ar: "قذائف سامة تطلقها من يديها",
       },
       {
         en: "They stun a man, or kill him",
@@ -9387,7 +9387,7 @@ const moreSpider: CharacterDraft[] = [
       },
       {
         en: "Glides on the webs under her arms",
-        ar: "تنزلق على الشبكات تحت ذراعيها",
+        ar: "تنزلق بأغشية تحت ذراعيها",
       },
       {
         en: "Pheromones that draw or repel",
@@ -9395,16 +9395,16 @@ const moreSpider: CharacterDraft[] = [
       },
       {
         en: "Immune to poison and radiation",
-        ar: "محصّنة ضد السم والإشعاع",
+        ar: "محصّنة ضد السموم والإشعاع",
       },
       {
         en: "Wall-crawling, and strength with it",
-        ar: "تسلق الجدران، وقوة معه",
+        ar: "تسلق الجدران، وقوة أيضًا",
       },
     ],
     origin: {
       en: "Not a Peter Parker variant and not bitten by anything: an experiment in a HYDRA lab who spent her first stories being told what she was by people who had built her.",
-      ar: "ليست نسخة من بيتر باركر ولم يلدغها شيء، بل تجربة في مختبر هايدرا أمضت حكاياتها الأولى يخبرها من صنعوها بما هي عليه.",
+      ar: "ليست نسخة من بيتر باركر ولم يلدغها شيء، بل تجربة في مختبر لهايدرا، أمضت حكاياتها الأولى تسمع من صنعوها يخبرونها بما هي.",
     },
     related: [{ id: "spider-man-2099", kind: "ally" }],
   },
@@ -9420,15 +9420,15 @@ const moreSpider: CharacterDraft[] = [
     powers: [
       {
         en: "A clone, and identical in every way",
-        ar: "نسخة، ومطابقة في كل شيء",
+        ar: "مستنسخ، ومطابق في كل شيء",
       },
       {
         en: "The full spider baseline, unchanged",
-        ar: "خط الأساس العنكبوتي كاملًا، دون تغيير",
+        ar: "قدرات العنكبوت كاملة، دون تغيير",
       },
       {
         en: "Impact webbing, which he invented",
-        ar: "شبكة صدمية، من اختراعه",
+        ar: "شباك صادمة من اختراعه",
       },
       {
         en: "Stingers, in his later years",
@@ -9436,16 +9436,16 @@ const moreSpider: CharacterDraft[] = [
       },
       {
         en: "A better scientist than Peter",
-        ar: "عالم أفضل من بيتر",
+        ar: "عالم أبرع من بيتر",
       },
       {
         en: "Lived five years as somebody else",
-        ar: "عاش خمس سنين بصفته شخصًا آخر",
+        ar: "عاش خمس سنوات باسم شخص آخر",
       },
     ],
     origin: {
       en: "Peter Parker's clone, who left New York for five years rather than fight over which of them was the original, then came back wearing a hoodie over the costume.",
-      ar: "نسخة بيتر باركر المستنسخة، غادر نيويورك خمس سنوات بدل الاقتتال على أيهما الأصل، ثم عاد يرتدي سترةً فوق الزيّ.",
+      ar: "النسخة المستنسخة من بيتر باركر، غادر نيويورك خمس سنوات بدل أن يتنازعا على أيهما الأصل، ثم عاد مرتديًا سترة بقلنسوة فوق الزي.",
     },
     related: [{ id: "spider-man", kind: "variant" }],
   },
@@ -9459,18 +9459,18 @@ const moreSpider: CharacterDraft[] = [
     universe: ["sony"],
     species: "Human mutate",
     powers: [
-      { en: "A charge that goes through walls", ar: "اندفاع يخترق الجدران" },
+      { en: "A charge that goes through walls", ar: "اندفاعة تخترق الجدران" },
       {
         en: "Enormous strength, and a hide to match",
-        ar: "قوة هائلة، وجلد يوازيها",
+        ar: "قوة هائلة، وجلد بالمتانة نفسها",
       },
-      { en: "Bullets do not reach the skin", ar: "الرصاص لا يبلغ الجلد" },
-      { en: "Once moving, he is hard to turn", ar: "متى تحرّك صعب تحويله" },
-      { en: "The suit does not come off", ar: "البدلة لا تُخلع" },
+      { en: "Bullets do not reach the skin", ar: "الرصاص لا يصل إلى جلده" },
+      { en: "Once moving, he is hard to turn", ar: "متى انطلق صعب تغيير اتجاهه" },
+      { en: "The suit does not come off", ar: "البذلة لا تُخلع" },
     ],
     origin: {
       en: "A hired thug bonded permanently into a suit of polymer armour that he cannot take off, which is the joke and the tragedy at once: he ran at a wall for money and now he is the wall.",
-      ar: "بلطجي مأجور التصقت به بذلة مدرّعة لا يستطيع خلعها، وتلك النكتة والمأساة معًا: اندفع نحو جدار مقابل المال، وصار هو الجدار.",
+      ar: "بلطجي مأجور التحمت به بذلة مدرعة من البوليمر لا يستطيع خلعها، وفي ذلك النكتة والمأساة معًا: اندفع نحو جدار من أجل المال، فصار هو الجدار.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -9487,18 +9487,18 @@ const moreSpider: CharacterDraft[] = [
       { en: "Gauntlets that shatter concrete", ar: "قفازان يحطمان الخرسانة" },
       {
         en: "A vibration shell nothing lands through",
-        ar: "غلاف اهتزازي لا يخترقه شيء",
+        ar: "درع اهتزازي لا يخترقه شيء",
       },
-      { en: "Has knocked Spider-Man out cold", ar: "أفقد سبايدرمان وعيه" },
+      { en: "Has knocked Spider-Man out cold", ar: "أفقد سبايدر مان وعيه من قبل" },
       {
         en: "The best safecracker in the city",
         ar: "أمهر فاتح خزائن في المدينة",
       },
-      { en: "Knows exactly what he is not", ar: "يعرف تمامًا ما ليس هو" },
+      { en: "Knows exactly what he is not", ar: "يعرف تمامًا حدود نفسه" },
     ],
     origin: {
       en: "A safecracker who built gauntlets that shake a vault door apart and realised they work just as well on people. One of the few Spider-Man villains with no tragedy attached at all.",
-      ar: "فاتح خزائن صنع قفازين يفكّان باب الخزنة بالاهتزاز، ثم أدرك أنهما يفعلان بالناس المثل. من قلائل أشرار سبايدرمان بلا مأساة إطلاقًا.",
+      ar: "فاتح خزائن صنع قفازين يهزّان باب الخزنة حتى يتفكك، ثم أدرك أنهما يفعلان الشيء نفسه بالناس. من أشرار سبايدر مان القلائل الذين لا ترافقهم أي مأساة.",
     },
     related: [{ id: "vulture", kind: "ally" }],
   },
@@ -9514,15 +9514,15 @@ const moreSpider: CharacterDraft[] = [
     powers: [
       {
         en: "Bad luck, for other people",
-        ar: "حظ سيئ، للآخرين",
+        ar: "سوء الحظ، لغيرها",
       },
       {
         en: "An acrobat, and a cat burglar",
-        ar: "بهلوانية، ولصة منازل",
+        ar: "لاعبة أكروبات، ولصة متسلقة",
       },
       {
         en: "Claws that cut through a wall",
-        ar: "مخالب تقطع جدارًا",
+        ar: "مخالب تشق الجدار",
       },
       {
         en: "Enhanced agility and balance",
@@ -9530,16 +9530,16 @@ const moreSpider: CharacterDraft[] = [
       },
       {
         en: "Steals what cannot be stolen",
-        ar: "تسرق ما لا يُسرق",
+        ar: "تسرق ما يستحيل سرقته",
       },
       {
         en: "Trained by the best thief alive",
-        ar: "دربها أمهر لص حي",
+        ar: "دربها أمهر لص على قيد الحياة",
       },
     ],
     origin: {
       en: "A thief who steals because she is extremely good at it, and whose power is a probability field that makes things go wrong for whoever she is fighting rather than right for her.",
-      ar: "لصّة تسرق لأنها بارعة جدًا في ذلك، وقدرتها حقل احتمالات يجعل الأمور تسوء لمن تقاتله، لا تحسن لها.",
+      ar: "لصّة تسرق لأنها بارعة جدًا في ذلك، وقدرتها حقل احتمالات يجلب سوء الحظ لمن تقاتله، لا حسن الحظ لها.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -9555,15 +9555,15 @@ const moreSpider: CharacterDraft[] = [
     powers: [
       {
         en: "Gauntlets that fire gas and blasts",
-        ar: "قفازات تطلق غازًا وقذائف",
+        ar: "قفازات تطلق الغاز والقذائف",
       },
       {
         en: "Retractable steel claws",
-        ar: "مخالب فولاذية تُسحب",
+        ar: "مخالب فولاذية قابلة للسحب",
       },
       {
         en: "Magnetic grips, so he climbs anything",
-        ar: "قبضات مغناطيسية، فيتسلق أي شيء",
+        ar: "قبضات مغناطيسية تتيح له تسلق أي شيء",
       },
       {
         en: "A cape that lets him glide",
@@ -9571,16 +9571,16 @@ const moreSpider: CharacterDraft[] = [
       },
       {
         en: "Strength and agility from the suit",
-        ar: "قوة ورشاقة من البذلة",
+        ar: "قوة ورشاقة يستمدهما من البذلة",
       },
       {
         en: "Built every piece of it himself",
-        ar: "بنى كل قطعة منها بنفسه",
+        ar: "صنع كل قطعة منها بنفسه",
       },
     ],
     origin: {
       en: "Miles Morales's uncle, the person he is closest to, and a career criminal in a purple suit. Every version of the story turns on Miles finding out those are the same man.",
-      ar: "عمّ مايلز موراليس وأقرب الناس إليه، ومجرم محترف في بذلة بنفسجية. كل نسخة من الحكاية تدور حول اكتشاف مايلز أنهما رجل واحد.",
+      ar: "عمّ مايلز موراليس وأقرب الناس إليه، ومجرم محترف في بذلة بنفسجية. وكل نسخة من الحكاية تدور حول اكتشاف مايلز أنهما رجل واحد.",
     },
     related: [{ id: "miles-morales", kind: "family" }],
   },
@@ -9596,16 +9596,16 @@ const moreSpider: CharacterDraft[] = [
     powers: [
       {
         en: "Skin like stone, and bullets flatten on it",
-        ar: "جلد كالحجر، والرصاص ينبطح عليه",
+        ar: "جلد كالحجر يتسطح عليه الرصاص",
       },
       {
         en: "Strength enough to trade with Spider-Man",
-        ar: "قوة تكفي لمبادلة سبايدرمان",
+        ar: "قوة تكفي لمنازلة سبايدر مان",
       },
-      { en: "Feels almost no pain at all", ar: "لا يشعر بالألم تقريبًا" },
+      { en: "Feels almost no pain at all", ar: "لا يكاد يشعر بالألم" },
       {
         en: "Filed his teeth to points himself",
-        ar: "برد أسنانه ليجعلها مدببة بنفسه",
+        ar: "برد أسنانه بنفسه حتى صارت مدببة",
       },
       { en: "Speaks in a whisper", ar: "يتكلم همسًا" },
       {
@@ -9615,7 +9615,7 @@ const moreSpider: CharacterDraft[] = [
     ],
     origin: {
       en: "A Harlem enforcer whose skin hardened into something bulletproof, and who has never raised his voice in any story he appears in.",
-      ar: "منفّذ في هارلم تصلّب جلده حتى صار عصيًا على الرصاص، ولم يرفع صوته في أي حكاية ظهر فيها.",
+      ar: "منفّذ لعصابات هارلم، تصلّب جلده حتى صار لا يخترقه الرصاص، ولم يرفع صوته قط في أي حكاية ظهر فيها.",
     },
     related: [{ id: "kingpin", kind: "ally" }],
   },
@@ -9642,7 +9642,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "A scientist who decided evolution was too slow and took it over, uplifting animals into people to build a perfect society and destroying every version that disappointed him. Rocket was one of those versions.",
-      ar: "عالم رأى التطوّر بطيئًا فتولّاه بنفسه، يرفع الحيوانات إلى بشر ليبني مجتمعًا كاملًا ويمحو كل نسخة تخيّب ظنه. وكان روكِت إحدى تلك النسخ.",
+      ar: "عالم رأى أن التطور أبطأ مما ينبغي فتولّى زمامه، يرتقي بالحيوانات إلى بشر ليبني مجتمعًا مثاليًا، ويمحو كل نسخة تخيّب أمله. وكان روكيت إحدى تلك النسخ.",
     },
     related: [
       { id: "rocket", kind: "enemy" },
@@ -9665,7 +9665,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "The Dark Elf king who wants the universe returned to the darkness it was before there was light, and slept through several ages waiting for the alignment that would let him do it.",
-      ar: "ملك الجان المظلمين، يريد إعادة الكون إلى الظلام الذي سبق النور، ونام دهورًا ينتظر الاصطفاف الذي يتيح له ذلك.",
+      ar: "ملك الجان المظلمين، يريد أن يعيد الكون إلى الظلام الذي كان قبل أن يوجد النور، ونام عصورًا ينتظر الاصطفاف الذي يتيح له ذلك.",
     },
     related: [
       { id: "thor", kind: "enemy" },
@@ -9684,23 +9684,23 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Knows every ending before it happens",
-        ar: "يعرف كل نهاية قبل وقوعها",
+        ar: "يعرف كل نهاية قبل أن تقع",
       },
       {
         en: "Runs the whole of the Sacred Timeline",
-        ar: "يدير الخط الزمني المقدس بأسره",
+        ar: "يدير الخط الزمني المقدس بأكمله",
       },
-      { en: "Prunes any branch he does not like", ar: "يقلّم أي فرع لا يعجبه" },
+      { en: "Prunes any branch he does not like", ar: "يشذّب أي فرع لا يعجبه" },
       {
         en: "Made the Time-Keepers, and the TVA",
-        ar: "صنع حرّاس الزمن وسلطة التباين",
+        ar: "صنع حرّاس الزمن وهيئة الزمن",
       },
       { en: "Generates copies of himself", ar: "يولّد نسخًا من نفسه" },
-      { en: "Almost no power in a fight", ar: "لا قوة تُذكر في قتال" },
+      { en: "Almost no power in a fight", ar: "لا يكاد يملك قوة في القتال" },
     ],
     origin: {
       en: "A variant of Kang who won the multiversal war by pruning every timeline but one, then spent an eternity alone at the end of it maintaining the thing he made. He wants to be replaced.",
-      ar: "نسخة من كانغ ربحت حرب الأكوان بتشذيب كل الخطوط الزمنية إلا واحدًا، ثم أمضت أزلًا وحيدةً في نهايته تصون ما صنعت. وهو يريد من يخلفه.",
+      ar: "نسخة من كانغ انتصرت في حرب الأكوان بتشذيب كل الخطوط الزمنية إلا خطًا واحدًا، ثم أمضى دهرًا وحيدًا في نهايته يصون ما صنع. وهو يريد من يخلفه.",
     },
     related: [
       { id: "kang", kind: "variant" },
@@ -9728,29 +9728,29 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Creates whole universes out of thought",
-        ar: "يخلق أكوانًا كاملة من فكرة",
+        ar: "يخلق أكوانًا كاملة بفكرة",
       },
       {
         en: "The Celestials call him a Universal Shaper",
-        ar: "يسميه السماويون مُشكّل أكوان",
+        ar: "يسمّيه السماويون مُشكِّل الأكوان",
       },
       {
         en: "Reality, matter, energy and the forces",
-        ar: "الواقع والمادة والطاقة والقوى",
+        ar: "الواقع والمادة والطاقة وقوى الطبيعة",
       },
       {
         en: "Telepathy, telekinesis and precognition",
-        ar: "تخاطر وتحريك ذهني واستبصار",
+        ar: "تخاطر، وتحريك الأشياء بالعقل، واستبصار",
       },
       {
         en: "Makes grown versions of himself to fight",
-        ar: "يصنع نسخًا بالغة منه للقتال",
+        ar: "يصنع نسخًا بالغة من نفسه للقتال",
       },
       { en: "Has not grown up yet", ar: "لم يكبر بعد" },
     ],
     origin: {
       en: "Reed and Sue's son, an Omega-level mutant who has built at least one universe as a child and does not know what he is. Most Fantastic Four stories are really about protecting him.",
-      ar: "ابن ريد وسو، طافر من مستوى أوميغا بنى كونًا كاملًا على الأقل وهو طفل ولا يدري ما هو. معظم حكايات الأربعة المدهشون هي في الحقيقة عن حمايته.",
+      ar: "ابن ريد وسو، متحوّل من مستوى أوميغا صنع كونًا واحدًا على الأقل وهو طفل، ولا يعرف حقيقة نفسه. ومعظم حكايات الأربعة الرائعين تدور في الحقيقة حول حمايته.",
     },
     related: [
       { id: "mister-fantastic", kind: "family" },
@@ -9775,11 +9775,11 @@ const others: CharacterDraft[] = [
         en: "Strength to match Thor, and often more",
         ar: "قوة تضاهي ثور، وتفوقه غالبًا",
       },
-      { en: "Held up a collapsing continent", ar: "حمل قارة تنهار" },
-      { en: "Immortal, and heals like a god", ar: "خالد، ويشفى كإله" },
+      { en: "Held up a collapsing continent", ar: "حمل قارة وهي تنهار" },
+      { en: "Immortal, and heals like a god", ar: "خالد، ويشفى كما تشفى الآلهة" },
       {
         en: "An adamantine mace nothing breaks",
-        ar: "صولجان أدامنتي لا ينكسر",
+        ar: "صولجان أدامنتي لا يُكسر",
       },
       {
         en: "Near-invulnerable to anything mortal",
@@ -9792,7 +9792,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "Zeus's son and the Olympian answer to Asgard, sent after Thor by a father who wanted a point made. Physically he is one of the few in any pantheon who can settle the argument.",
-      ar: "ابن زيوس وردّ الأوليمب على أسغارد، أرسله أبٌ أراد إثبات وجهة نظر خلف ثور. جسديًا هو من قلائل في أي بانثيون يمكنهم حسم الجدل.",
+      ar: "ابن زيوس وجواب الأوليمب على أسغارد، أرسله أبوه خلف ثور ليثبت شيئًا. وهو جسديًا من القلائل في أي مجمع آلهة القادرين على حسم الجدال.",
     },
     related: [
       { id: "thor", kind: "enemy" },
@@ -9816,19 +9816,19 @@ const others: CharacterDraft[] = [
          lower Galactus or the Living Tribunal, who have both lost worse. But
          a record that says "Thunderbolt / King of Olympus" cannot defend any
          rank at all, and Odin's was no better. */
-      { en: "Thunderbolts that level a mountain", ar: "صواعق تسوّي جبلًا" },
+      { en: "Thunderbolts that level a mountain", ar: "صواعق تسوّي الجبل بالأرض" },
       {
         en: "Strength to match Odin, and he has",
-        ar: "قوة تضاهي أودين، وقد فعل",
+        ar: "قوة تضاهي أودين، وقد واجهه",
       },
-      { en: "Near-limitless divine energy", ar: "طاقة إلهية شبه لا محدودة" },
+      { en: "Near-limitless divine energy", ar: "طاقة إلهية تكاد لا تُحد" },
       {
         en: "Reshapes matter, and grants power to others",
-        ar: "يعيد تشكيل المادة ويمنح القوة لغيره",
+        ar: "يعيد تشكيل المادة ويمنح غيره القوة",
       },
       {
         en: "Immortal, and king of every Olympian",
-        ar: "خالد، وملك كل الأولمبيين",
+        ar: "خالد، وملك الأولمبيين جميعًا",
       },
       {
         en: "Beat Thor and Hercules together, once",
@@ -9837,7 +9837,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "The head of the Greek pantheon, running Omnipotence City as a members' club and entirely uninterested in a god-butcher until it becomes his problem.",
-      ar: "رأس البانثيون اليوناني، يدير مدينة الجبروت كناديًا خاصًا ولا يعنيه قاتل الآلهة حتى يصير مشكلته.",
+      ar: "كبير آلهة الإغريق، يدير مدينة الجبروت كأنها نادٍ للأعضاء فقط، ولا يكترث لذابح الآلهة حتى يصير مشكلته هو.",
     },
     related: [
       { id: "hercules", kind: "family" },
@@ -9861,7 +9861,7 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Kicks them open, and drags others through",
-        ar: "تركلها لتُفتح وتجرّ غيرها عبرها",
+        ar: "تركلها فتفتحها وتسحب غيرها عبرها",
       },
       {
         en: "Superhuman strength, speed and durability",
@@ -9869,17 +9869,17 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Trades blows with the heavy hitters",
-        ar: "تتبادل الضربات مع الأشداء",
+        ar: "تبادل الضربات مع أعتى الخصوم",
       },
       {
         en: "Flies, and survives open space unaided",
         ar: "تطير وتنجو في الفضاء دون عون",
       },
-      { en: "Heals fast, and does not scare", ar: "تشفى سريعًا، ولا تخاف" },
+      { en: "Heals fast, and does not scare", ar: "تشفى سريعًا، ولا يخيفها شيء بسهولة" },
     ],
     origin: {
       en: "The only person known to travel between universes under her own power, which she can only do when frightened. Everyone who has met her wanted to take it from her.",
-      ar: "الوحيدة المعروفة بقدرتها على السفر بين الأكوان بقوّتها، ولا تفعلها إلا خائفة. وكل من قابلها أراد أن ينتزعها منها.",
+      ar: "الشخص الوحيد المعروف بقدرته على التنقل بين الأكوان بقوته الذاتية، ولا تستطيع ذلك إلا حين تخاف. وكل من التقاها أراد أن ينتزع منها هذه القدرة.",
     },
     related: [
       { id: "doctor-strange", kind: "ally" },
@@ -9898,7 +9898,7 @@ const others: CharacterDraft[] = [
     species: "Enhanced human",
     powers: [
       { en: "The entire Nova Force, alone", ar: "قوة نوفا كاملة، وحده" },
-      { en: "Strength and durability past a god", ar: "قوة وصلابة تفوق إلهًا" },
+      { en: "Strength and durability past a god", ar: "قوة وصلابة تفوقان إلهًا" },
       { en: "Flight faster than light", ar: "طيران أسرع من الضوء" },
       {
         en: "Gravity manipulation, and energy blasts",
@@ -9909,7 +9909,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "A teenager from Queens handed the power of a dying alien officer at random. When the Corps is later wiped out he is the last one left holding all of it, which is a very different job.",
-      ar: "مراهق من كوينز مُنح قوة ضابط فضائي محتضر مصادفةً. وحين يُباد الفيلق لاحقًا يبقى وحده حاملًا القوة كلها، وتلك مهمة مختلفة تمامًا.",
+      ar: "مراهق من كوينز وقع عليه الاختيار عشوائيًا ليرث قوة ضابط فضائي يحتضر. وحين يُباد الفيلق لاحقًا يبقى وحده حاملًا القوة كلها، وتلك مهمة مختلفة تمامًا.",
     },
     related: [{ id: "sam-alexander", kind: "variant" }],
   },
@@ -9927,7 +9927,7 @@ const others: CharacterDraft[] = [
       { en: "The Nova Force, through the helmet", ar: "قوة نوفا، عبر الخوذة" },
       {
         en: "Strength, durability and a healing factor",
-        ar: "قوة وصلابة وعامل شفاء",
+        ar: "قوة وصلابة وشفاء ذاتي سريع",
       },
       {
         en: "Flight between stars, and through space",
@@ -9935,17 +9935,17 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Force fields and solid-energy constructs",
-        ar: "حقول قوة وتكوينات طاقة صلبة",
+        ar: "حقول قوة وأشكال من طاقة صلبة",
       },
       {
         en: "Gravity manipulation, and hyperspace portals",
-        ar: "تحكم بالجاذبية، وبوابات فوق فضائية",
+        ar: "تحكم بالجاذبية، وبوابات عبر الفضاء الفائق",
       },
-      { en: "The helmet does most of it", ar: "الخوذة تفعل معظم ذلك" },
+      { en: "The helmet does most of it", ar: "الخوذة تتولى معظم ذلك" },
     ],
     origin: {
       en: "The second Nova, a schoolboy who found his missing father's helmet in the garage and put it on. Written young on purpose: he is the one who has to ask what any of it means.",
-      ar: "نوفا الثاني، تلميذ وجد خوذة أبيه المفقود في المرآب فارتداها. كُتب صغيرًا عن قصد: هو الذي يضطر لأن يسأل عن معنى هذا كله.",
+      ar: "نوفا الثاني، تلميذ وجد خوذة أبيه المفقود في المرآب فوضعها على رأسه. كُتب صغير السن عن قصد، فهو من عليه أن يسأل عمّا يعنيه كل هذا.",
     },
     related: [{ id: "richard-rider", kind: "variant" }],
   },
@@ -9961,19 +9961,19 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Quack-Fu, and it genuinely works",
-        ar: "كواك-فو، وهو ينفع فعلًا",
+        ar: "كواك-فو، وهو فعّال حقًا",
       },
       {
         en: "Plucks thrown knives out of the air",
-        ar: "يلتقط السكاكين المقذوفة من الهواء",
+        ar: "يلتقط السكاكين المقذوفة في الهواء",
       },
       {
         en: "A genius, when he can be bothered",
-        ar: "عبقري، متى شاء أن يهتم",
+        ar: "عبقري، حين يكترث",
       },
       {
         en: "A marksman, and a terrible temper",
-        ar: "رامٍ ماهر، وطبع سيئ",
+        ar: "رامٍ ماهر، وسريع الغضب",
       },
       {
         en: "Wore Iron Duck armour, with flamethrowers",
@@ -9986,7 +9986,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "A talking duck from another dimension, stranded on Earth and permanently annoyed about it. He was the subject of the first Marvel film ever made, in 1986, and turns up in the Collector's vault and then on the field at the end of Endgame.",
-      ar: "بطة ناطقة من بُعد آخر، عالقة على الأرض ومتضايقة من ذلك على الدوام. كان بطل أول فيلم لمارفل على الإطلاق عام 1986، ثم يظهر في خزانة الجامع، ثم في أرض المعركة في ختام «نهاية اللعبة».",
+      ar: "طائر بطّ ناطق من بُعد آخر، عالق على الأرض وممتعض من ذلك على الدوام. كان بطل أول فيلم أنتجته مارفل على الإطلاق عام 1986، ثم يظهر في خزانة الجامع، ثم في ساحة المعركة في ختام «المنتقمون: نهاية اللعبة».",
     },
     related: [
       { id: "the-collector", kind: "ally" },
@@ -10005,13 +10005,13 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Hulk-level strength, in blue armour",
-        ar: "قوة بمستوى هَلك، في درع أزرق",
+        ar: "قوة بمستوى هالك، في درع أزرق",
       },
       {
         en: "A hide that shrugs off what stops tanks",
         ar: "جلد يصدّ ما يوقف الدبابات",
       },
-      { en: "Turns invisible when he holds still", ar: "يصير خفيًا حين يثبت" },
+      { en: "Turns invisible when he holds still", ar: "يختفي عن الأنظار حين يثبت" },
       {
         en: "Keeps his own mind, and his own mouth",
         ar: "يحتفظ بعقله، وبلسانه",
@@ -10021,7 +10021,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "Rick Jones is the teenager Bruce Banner ran into the gamma field to save, which makes him the reason the Hulk exists at all. Decades of guilt later he takes the same exposure on purpose and comes out blue, armoured and still talking.",
-      ar: "ريك جونز هو المراهق الذي اندفع بروس بانر إلى حقل غاما لإنقاذه، وبذلك هو سبب وجود هَلك أصلًا. وبعد عقود من الشعور بالذنب يتعرّض للإشعاع نفسه عمدًا، فيخرج أزرق مدرّعًا وما زال يتكلّم.",
+      ar: "ريك جونز هو المراهق الذي اندفع بروس بانر إلى حقل أشعة غاما لإنقاذه، فهو إذن سبب وجود هالك أصلًا. وبعد عقود من تأنيب الضمير يتعرّض للإشعاع نفسه عمدًا، فيخرج أزرق مدرّعًا، ولسانه لا يتوقف.",
     },
     related: [
       { id: "hulk", kind: "family" },
@@ -10046,7 +10046,7 @@ const others: CharacterDraft[] = [
          holding him at 120th. */
       {
         en: "The Soul Gem, and every soul in it",
-        ar: "حجر الروح، وكل روح فيه",
+        ar: "حجر الروح، وكل روح في داخله",
       },
       {
         en: "Cosmic energy: blasts, shields, wormholes",
@@ -10054,21 +10054,21 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Reborn from the cocoon, stronger each time",
-        ar: "يُبعث من الشرنقة أقوى في كل مرة",
+        ar: "يُبعث من الشرنقة أقوى كل مرة",
       },
       {
         en: "Quantum magic, with no Gem required",
-        ar: "سحر كمّي، دون حاجة إلى حجر",
+        ar: "سحر كمّي دون حاجة إلى حجر",
       },
       {
         en: "Resists reality and time being warped",
-        ar: "يقاوم لَيّ الواقع والزمن",
+        ar: "يقاوم تحريف الواقع والزمن",
       },
-      { en: "The Magus waits inside him", ar: "الماغوس ينتظر بداخله" },
+      { en: "The Magus waits inside him", ar: "الماغوس يتربص في داخله" },
     ],
     origin: {
       en: "Engineered to be a perfect being and taken out of his cocoon far too early, so he arrives with enormous power and the judgement of a child. In the comics he is the one who ends up holding the Infinity Gauntlet.",
-      ar: "صُنع ليكون كائنًا كاملًا وأُخرج من شرنقته قبل أوانه بكثير، فجاء بقوة هائلة وحكمة طفل. وفي القصص المصوّرة هو من ينتهي به الأمر حاملًا قفاز اللانهاية.",
+      ar: "صُنع ليكون كائنًا كاملًا، لكنه أُخرج من شرنقته قبل أوانه بكثير، فجاء بقوة هائلة وتقدير طفل. وفي القصص المصوّرة هو من ينتهي به الأمر حاملًا قفاز اللانهاية.",
     },
     related: [
       { id: "star-lord", kind: "enemy" },
@@ -10098,25 +10098,25 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Erases a thing from existence outright",
-        ar: "يمحو شيئًا من الوجود تمامًا",
+        ar: "يمحو الشيء من الوجود تمامًا",
       },
       { en: "Conjures matter out of nothing", ar: "يستحضر المادة من العدم" },
       {
         en: "As the Demiurge, he is close to a god",
-        ar: "كالديميورج، يقارب الإله",
+        ar: "بصفته الديميورج يكاد يكون إلهًا",
       },
       {
         en: "Strange calls him a future Sorcerer Supreme",
-        ar: "يسميه سترينج ساحرًا أعظم قادمًا",
+        ar: "يرى فيه سترينج ساحرًا أعظم قادمًا",
       },
       {
         en: "Spells only work if he can hear himself",
-        ar: "تعمل تعاويذه إن سمع نفسه فقط",
+        ar: "لا تعمل تعاويذه إلا إن سمع صوته",
       },
     ],
     origin: {
       en: "One of the Scarlet Witch's twin sons, conjured into a life that was not supposed to be able to hold him and then unmade with the town he lived in. He comes back anyway, which is the whole point of him.",
-      ar: "أحد توأمي الساحرة القرمزية، استُحضر إلى حياة لم تكن قادرة على احتوائه، ثم مُحي مع البلدة التي عاش فيها. ثم يعود رغم ذلك، وتلك خلاصته كلها.",
+      ar: "أحد ابنَي الساحرة القرمزية التوأمين، استُحضر إلى حياة لم يكن يُفترض أن تتسع له، ثم مُحي مع البلدة التي عاش فيها. لكنه يعود رغم ذلك، وهذا جوهره كله.",
     },
     related: [
       { id: "scarlet-witch", kind: "family" },
@@ -10137,16 +10137,16 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Moves far past the limits of a human",
-        ar: "يتحرك متجاوزًا حدود البشر بكثير",
+        ar: "يتحرك بما يتجاوز حدود البشر بكثير",
       },
       {
         en: "Vibrates his molecules until things explode",
         ar: "يهزّ جزيئاته حتى تنفجر الأشياء",
       },
-      { en: "Runs through solid things", ar: "يعبر الأشياء الصلبة" },
+      { en: "Runs through solid things", ar: "يعبر الأجسام الصلبة" },
       {
         en: "Reflexes and agility to match the speed",
-        ar: "ردود فعل ورشاقة توازي السرعة",
+        ar: "ردود فعل ورشاقة تواكب سرعته",
       },
       {
         en: "Stamina a body should not have",
@@ -10156,7 +10156,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "The other twin, and the one who inherited his uncle's power rather than his mother's. Where his brother is careful, he is the one already halfway out of the room.",
-      ar: "التوأم الآخر، وهو من ورث قدرة خاله لا قدرة أمه. وحيث يتأنّى أخوه، يكون هو قد بلغ منتصف الطريق خارج الغرفة.",
+      ar: "التوأم الآخر، وهو من ورث قدرة خاله لا قدرة أمه. وبينما يتأنى أخوه، يكون هو قد صار في منتصف طريقه إلى الخارج.",
     },
     related: [
       { id: "wiccan", kind: "family" },
@@ -10181,32 +10181,32 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Generates bio-electric disruption fields",
-        ar: "يولّد حقول تشويش حيوية كهربائية",
+        ar: "يولّد حقولًا تشوّش الكهرباء الحيوية",
       },
       {
         en: "Scrambles any electronics near him",
-        ar: "يعطّل أي إلكترونيات قربه",
+        ar: "يعطّل أي أجهزة إلكترونية قربه",
       },
       {
         en: "Interferes with other people's powers",
-        ar: "يتداخل مع قدرات الآخرين",
+        ar: "يشوّش على قدرات الآخرين",
       },
       {
         en: "Disrupts a nervous system directly",
-        ar: "يشوّش جهازًا عصبيًا مباشرة",
+        ar: "يربك الجهاز العصبي مباشرة",
       },
       {
         en: "Machines stop when he walks in",
-        ar: "الآلات تتوقف حين يدخل",
+        ar: "تتوقف الآلات حين يدخل",
       },
       {
         en: "A field, not a beam. It covers a room",
-        ar: "حقل لا شعاع، يغطي غرفة",
+        ar: "حقل لا شعاع، ويغطي غرفة كاملة",
       },
     ],
     origin: {
       en: "Recruited into X-Force off a newspaper advert because he can disrupt any electrical field within a radius, including the ones inside a brain. He lasts about as long as everyone else on that jump.",
-      ar: "جُنّد في إكس فورس عبر إعلان في صحيفة لأنه يعطّل أي حقل كهربائي في محيطه، بما فيه ما داخل الدماغ. ويصمد بقدر ما صمد بقية من قفزوا معه.",
+      ar: "جُنّد في إكس فورس عبر إعلان في صحيفة لأنه يعطّل أي حقل كهربائي في محيطه، حتى الحقول داخل الدماغ. ويصمد بقدر ما صمد كل من قفز معه.",
     },
     related: [{ id: "deadpool", kind: "team" }],
   },
@@ -10223,7 +10223,7 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Engineered on Mojoworld as a gladiator",
-        ar: "صُنع في موجوورلد مصارعًا",
+        ar: "صُنع في موجوورلد ليكون مصارعًا",
       },
       {
         en: "Strength, speed and reflexes past a man's",
@@ -10231,7 +10231,7 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Hollow bones, so he is lighter than he looks",
-        ar: "عظام جوفاء، فهو أخف مما يبدو",
+        ar: "عظام مجوفة، فهو أخف مما يبدو",
       },
       {
         en: "Vibratory shockwaves through his swords",
@@ -10239,16 +10239,16 @@ const others: CharacterDraft[] = [
       },
       {
         en: "A healing factor that closes wounds in hours",
-        ar: "عامل شفاء يغلق الجراح في ساعات",
+        ar: "شفاء ذاتي يغلق الجروح في ساعات",
       },
       {
         en: "Learns a language or a style in days",
-        ar: "يتعلم لغة أو أسلوبًا في أيام",
+        ar: "يتقن لغة أو أسلوبًا في أيام",
       },
     ],
     origin: {
       en: "From a planet called Mojoworld, which is a television network run as a dictatorship, and bred there as a gladiator. He says all of this out loud, in one breath, in an interview.",
-      ar: "من كوكب اسمه موجو‌وورلد، وهو شبكة تلفزيونية تُدار كدكتاتورية، واستُولد فيه مصارعًا. ويقول هذا كله بنفس واحد في مقابلة عمل.",
+      ar: "من كوكب يُدعى موجوورلد، وهو شبكة تلفزيونية تُدار بالدكتاتورية، واستُولد هناك ليكون مصارعًا. ويقول هذا كله بصوت عالٍ، في نفَس واحد، خلال مقابلة.",
     },
     related: [{ id: "deadpool", kind: "team" }],
   },
@@ -10265,32 +10265,32 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Teleports himself and anyone he holds",
-        ar: "ينقل نفسه ومن يمسكه",
+        ar: "ينقل نفسه آنيًا ومن يمسك به",
       },
       {
         en: "Moves cargo across a continent",
-        ar: "ينقل شحنات عبر قارة",
+        ar: "ينقل الحمولات عبر قارة",
       },
       {
         en: "Jumps again and again in succession",
-        ar: "يقفز مرة تلو الأخرى",
+        ar: "يقفز مرة تلو الأخرى بلا توقف",
       },
       {
         en: "Vanishes without leaving anything",
-        ar: "يختفي دون أن يترك شيئًا",
+        ar: "يختفي دون أن يترك أثرًا",
       },
       {
         en: "Used it to steal, mostly",
-        ar: "استعملها للسرقة، غالبًا",
+        ar: "استعملها في السرقة غالبًا",
       },
       {
         en: "Xavier once bluffed him into stopping",
-        ar: "خدعه زافيير مرة فتوقف",
+        ar: "خدعه بروفيسور إكس مرة فتوقف",
       },
     ],
     origin: {
       en: "Interviewed for X-Force without ever being seen, because the joke is that the audience never finds out whether he was in the room. He is on the roster and he is never once on screen.",
-      ar: "أُجريت معه مقابلة الانضمام إلى إكس فورس من دون أن يراه أحد، فالنكتة أن المشاهد لا يعرف قط إن كان في الغرفة. اسمه في القائمة ولا يظهر على الشاشة ولو مرة.",
+      ar: "خضع لمقابلة الانضمام إلى إكس فورس دون أن يراه أحد، والنكتة أن الجمهور لا يعرف أبدًا إن كان في الغرفة أصلًا. اسمه في القائمة، ولا يظهر على الشاشة ولو مرة.",
     },
     related: [{ id: "deadpool", kind: "team" }],
   },
@@ -10307,15 +10307,15 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Vomits a burning, gelatinous acid",
-        ar: "يتقيأ حمضًا هلاميًا محترقًا",
+        ar: "يتقيأ حمضًا هلاميًا حارقًا",
       },
       {
         en: "It eats through nearly any substance",
-        ar: "يأكل أي مادة تقريبًا",
+        ar: "يذيب أي مادة تقريبًا",
       },
       {
         en: "Even the superhumanly durable",
-        ar: "حتى الصلب على نحو خارق",
+        ar: "حتى أصلب الأجسام الخارقة",
       },
       {
         en: "Immune to his own acid",
@@ -10323,16 +10323,16 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Durable beyond an ordinary man",
-        ar: "أصلب من رجل عادي",
+        ar: "أصلب من الرجل العادي",
       },
       {
         en: "His eyes glow yellow when he uses it",
-        ar: "تتوهج عيناه صفراء حين يستعمله",
+        ar: "تتوهج عيناه بالأصفر حين يستعمله",
       },
     ],
     origin: {
       en: "Auditions for X-Force by explaining that he projects acidic vomit, demonstrates it on the furniture, and is hired anyway. The film is very clear about the risks of hiring him.",
-      ar: "يتقدّم إلى إكس فورس شارحًا أنه يقذف قيئًا حمضيًا، ويجرّبه على الأثاث، ثم يُقبل رغم ذلك. والفيلم صريح جدًا في مخاطر تعيينه.",
+      ar: "يتقدم إلى إكس فورس شارحًا أنه يتقيأ حمضًا، ثم يجرّبه على الأثاث، ويُقبل رغم ذلك. والفيلم واضح تمامًا بشأن مخاطر تعيينه.",
     },
     related: [{ id: "deadpool", kind: "team" }],
   },
@@ -10346,13 +10346,13 @@ const others: CharacterDraft[] = [
     universe: ["fox"],
     species: "Human",
     powers: [
-      { en: "No powers whatsoever", ar: "بلا أي قدرات" },
-      { en: "Type 2 diabetes", ar: "سكري من النوع الثاني" },
+      { en: "No powers whatsoever", ar: "بلا أي قدرات على الإطلاق" },
+      { en: "Type 2 diabetes", ar: "مصاب بالسكري من النوع الثاني" },
       { en: "Saw the advert", ar: "رأى الإعلان" },
     ],
     origin: {
       en: "An ordinary middle-aged man with no abilities at all who answered the recruitment advert because he liked the look of it, and was accepted onto a paramilitary strike team. He is the best gag in the film and he outlives most of it.",
-      ar: "رجل عادي في منتصف العمر بلا قدرات إطلاقًا، ردّ على إعلان التجنيد لأن شكله أعجبه، فقُبل في فرقة اقتحام شبه عسكرية. أطرف نكتة في الفيلم، ويعيش بعد معظمه.",
+      ar: "رجل عادي في منتصف العمر بلا أي قدرات، ردّ على إعلان التجنيد لأنه أعجبه، فقُبل في فرقة اقتحام شبه عسكرية. هو أطرف نكتة في الفيلم، ويصمد أكثر من معظم من فيه.",
     },
     related: [{ id: "deadpool", kind: "team" }],
   },
@@ -10370,21 +10370,21 @@ const others: CharacterDraft[] = [
          instead of taking two — which buys the durability and the night
          vision the list names and the first rewrite had no room for. */
       { en: "Superhuman strength and speed", ar: "قوة وسرعة خارقتان" },
-      { en: "Claws that cut most things", ar: "مخالب تقطع أغلب الأشياء" },
+      { en: "Claws that cut most things", ar: "مخالب تقطع معظم الأشياء" },
       { en: "Heals from almost anything", ar: "يشفى من أي شيء تقريبًا" },
       { en: "Near-total durability", ar: "صلابة شبه تامة" },
       {
         en: "Enhanced senses, and sees in the dark",
-        ar: "حواس معززة ورؤية ليلية",
+        ar: "حواس معززة، ويرى في الظلام",
       },
       {
         en: "Turns at the full moon, and cannot stop",
-        ar: "يتحول باكتمال القمر ولا يملك وقفه",
+        ar: "يتحول حين يكتمل القمر ولا يقدر على منعه",
       },
     ],
     origin: {
       en: "A cursed man who enters a monster hunters' contest in order to free the monster rather than kill it. His special is shot in black and white with the grain and the title cards of a 1940s horror film, which is the whole idea.",
-      ar: "رجل ملعون يدخل مسابقة صيادي وحوش كي يحرّر الوحش لا ليقتله. صُوّر فيلمه الخاص بالأبيض والأسود بحبيبات وبطاقات عناوين أفلام الرعب في الأربعينيات، وتلك هي الفكرة كلها.",
+      ar: "رجل ملعون يشارك في مسابقة لصيادي الوحوش كي يحرّر الوحش لا ليقتله. صُوّر عمله الخاص بالأبيض والأسود، بحبيبات الصورة وبطاقات العناوين في أفلام الرعب في الأربعينيات، وتلك هي الفكرة كلها.",
     },
     related: [
       { id: "man-thing", kind: "ally" },
@@ -10408,16 +10408,16 @@ const others: CharacterDraft[] = [
          because it contains the word "Realities" — the Nexus is a PLACE he
          guards, not a thing he does. Scrubbed like the World Security Council
          was, and the abilities it actually grants him are written out. */
-      { en: "Burns whatever fears him", ar: "يحرق كل ما يخافه" },
+      { en: "Burns whatever fears him", ar: "يحرق كل من يخافه" },
       { en: "Superhuman strength", ar: "قوة خارقة" },
-      { en: "Cannot be killed by force", ar: "لا يُقتل بالقوة" },
-      { en: "Reforms out of the swamp", ar: "يتشكل من جديد من المستنقع" },
+      { en: "Cannot be killed by force", ar: "لا تقتله القوة" },
+      { en: "Reforms out of the swamp", ar: "يعود فيتشكل من المستنقع" },
       { en: "Commands the vegetation", ar: "يأمر النبات" },
-      { en: "Steps between dimensions", ar: "يخطو بين الأبعاد" },
+      { en: "Steps between dimensions", ar: "يعبر بين الأبعاد" },
     ],
     origin: {
       en: "A scientist who fell into a swamp holding an experimental serum and came out as the swamp. He has no speech and no memory, and his one rule is famous: whatever knows fear burns at his touch.",
-      ar: "عالم سقط في مستنقع وهو يحمل مصلًا تجريبيًا فخرج وقد صار المستنقع نفسه. بلا نطق ولا ذاكرة، وقاعدته الواحدة مشهورة: من عرف الخوف احترق بلمسته.",
+      ar: "عالم سقط في مستنقع وهو يحمل مصلًا تجريبيًا، فخرج وقد صار هو المستنقع. لا ينطق ولا يتذكر، وقاعدته الوحيدة مشهورة: كل من يعرف الخوف يحترق بلمسته.",
     },
     related: [{ id: "werewolf-by-night", kind: "ally" }],
   },
@@ -10438,14 +10438,14 @@ const others: CharacterDraft[] = [
          the healing, the red energy out of her hand. */
       { en: "The Bloodstone", ar: "حجر الدم" },
       { en: "Superhuman strength and durability", ar: "قوة وصلابة خارقتان" },
-      { en: "Red energy from her hand", ar: "طاقة حمراء من يدها" },
-      { en: "Heals from serious wounds", ar: "تشفى من جروح بالغة" },
+      { en: "Red energy from her hand", ar: "طاقة حمراء تنطلق من يدها" },
+      { en: "Heals from serious wounds", ar: "تشفى من الجروح البليغة" },
       { en: "Her blood is poison to vampires", ar: "دمها سمّ لمصاصي الدماء" },
       { en: "Every weapon in the house", ar: "كل سلاح في البيت" },
     ],
     origin: {
       en: "Daughter of the most famous monster hunter alive, raised into the family trade and openly unimpressed by it. She inherits the Bloodstone by winning it, and she is the one who lets the werewolf go.",
-      ar: "ابنة أشهر صيادي الوحوش، نشأت على حرفة العائلة وهي غير مبهورة بها إطلاقًا. ترث حجر الدم بأن تفوز به، وهي من يطلق سراح الذئب.",
+      ar: "ابنة أشهر صيادي الوحوش الأحياء، نشأت على حرفة العائلة ولا تخفي أنها لا تبهرها. ترث حجر الدم بالفوز به، وهي من تُطلق سراح المستذئب.",
     },
     related: [
       { id: "werewolf-by-night", kind: "ally" },
@@ -10469,7 +10469,7 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Sends his brother's spirit into a body",
-        ar: "يرسل روح أخيه إلى جسد",
+        ar: "يرسل روح أخيه لتسكن جسدًا",
       },
       {
         en: "And takes his strength back when it returns",
@@ -10477,17 +10477,17 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Pyrokinesis, flight and teleportation",
-        ar: "تحكم بالنار وطيران وانتقال آني",
+        ar: "إشعال النار بالعقل وطيران وانتقال آني",
       },
-      { en: "Stops a man where he stands", ar: "يوقف رجلًا في مكانه" },
+      { en: "Stops a man where he stands", ar: "يوقف الرجل في مكانه" },
       {
         en: "Held the Sorcerer Supreme's mantle",
-        ar: "حمل عباءة الساحر الأعظم",
+        ar: "حمل لقب الساحر الأعظم",
       },
     ],
     origin: {
       en: "A psychologist who came home to Haiti when his brother was killed by a spirit, took up the practice he had spent his life dismissing, and ended up carrying his brother's soul alongside his own. He later holds the title of Sorcerer Supreme.",
-      ar: "طبيب نفسي عاد إلى هايتي حين قتلت روحٌ أخاه، فأخذ بالممارسة التي أمضى حياته ينكرها، وانتهى حاملًا روح أخيه إلى جانب روحه. ويحمل لاحقًا لقب الساحر الأعظم.",
+      ar: "طبيب نفسي عاد إلى هايتي حين قتلت روحٌ أخاه، فاعتنق الممارسة التي أمضى عمره يستخف بها، وانتهى به الأمر حاملًا روح أخيه إلى جانب روحه. ويحمل لاحقًا لقب الساحر الأعظم.",
     },
     related: [
       { id: "doctor-strange", kind: "ally" },
@@ -10506,29 +10506,29 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Osborn's formula, without the madness",
-        ar: "صيغة أوزبورن، بلا الجنون",
+        ar: "تركيبة أوزبورن، بلا الجنون",
       },
       {
         en: "Strength that surpasses the Green Goblin",
-        ar: "قوة تتجاوز الغرين غوبلن نفسه",
+        ar: "قوة تفوق الغرين غوبلن",
       },
       {
         en: "Glider, pumpkin bombs and razor bats",
-        ar: "حوّامة وقنابل يقطينية وخفافيش حادة",
+        ar: "مركبة طائرة، وقنابل يقطين، وخفافيش حادة",
       },
       {
         en: "Keeps his head where Norman loses his",
-        ar: "يحتفظ برأسه حيث يفقد نورمان رأسه",
+        ar: "يحافظ على عقله حيث يفقد نورمان عقله",
       },
-      { en: "Lets other men take the fall", ar: "يترك غيره يتحمل السقوط" },
+      { en: "Lets other men take the fall", ar: "يترك غيره يدفع الثمن" },
       {
         en: "Speed, reflexes and durability with it",
-        ar: "وسرعة وردود فعل وصلابة معها",
+        ar: "ومعها سرعة وردود فعل وصلابة",
       },
     ],
     origin: {
       en: "A fashion magnate who found Norman Osborn's abandoned equipment, worked out that everyone who wore the Green Goblin mask went mad, and built a version that would not. His identity stayed a mystery for years because he kept sending brainwashed stand-ins to be unmasked in his place.",
-      ar: "قطب أزياء عثر على عتاد نورمان أوزبورن المهجور، فأدرك أن كل من ارتدى قناع الغرين غوبلن جُنّ، فصنع نسخةً لا تفعل. وظلّت هويته لغزًا سنين لأنه كان يرسل بدلاء مغسولي الأدمغة ليُكشفوا مكانه.",
+      ar: "قطب أزياء عثر على عتاد نورمان أوزبورن المهجور، وأدرك أن كل من لبس قناع الغرين غوبلن فقد عقله، فصنع نسخة لا تفعل ذلك. وظلّت هويته لغزًا سنوات لأنه كان يرسل بدلاء مغسولي الدماغ ليُكشف عنهم القناع مكانه.",
     },
     related: [
       { id: "green-goblin", kind: "enemy" },
@@ -10572,7 +10572,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "Peter Parker's best friend and the son of the man who became the Green Goblin, spending every version of his story trying to be worth his father's attention and then to avenge him. He takes the mantle himself, which is the one thing his father would have understood.",
-      ar: "أعزّ أصدقاء بيتر باركر وابن الرجل الذي صار الغرين غوبلن، يمضي كل نسخة من حكايته ساعيًا إلى أن يستحق التفات أبيه ثم إلى الثأر له. ثم يرث اللقب بنفسه، وهو الشيء الوحيد الذي كان أبوه ليفهمه.",
+      ar: "أعزّ أصدقاء بيتر باركر وابن الرجل الذي صار الغرين غوبلن، يقضي كل نسخة من حكايته ساعيًا إلى أن يستحق اهتمام أبيه، ثم إلى الثأر له. ثم يحمل اللقب بنفسه، وهو الشيء الوحيد الذي كان أبوه سيفهمه.",
     },
     related: [
       { id: "green-goblin", kind: "family" },
@@ -10592,19 +10592,19 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "The guy in the chair",
-        ar: "الرجل الذي في الكرسي",
+        ar: "الرجل الجالس على الكرسي",
       },
       {
         en: "Broke Stark's suit encryption",
-        ar: "كسر تشفير بذلة ستارك",
+        ar: "اخترق تشفير بذلة ستارك",
       },
       {
         en: "Worked it out on his own",
-        ar: "توصل إليه بنفسه",
+        ar: "اكتشف الأمر بنفسه",
       },
       {
         en: "Opened a portal by accident",
-        ar: "فتح بوابة بالصدفة",
+        ar: "فتح بوابة دون قصد",
       },
       {
         en: "MIT, eventually",
@@ -10612,12 +10612,12 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Loyal past the point of sense",
-        ar: "وفيّ إلى ما بعد حدّ العقل",
+        ar: "وفيّ إلى حدّ يتجاوز المنطق",
       },
     ],
     origin: {
       en: "Peter Parker's best friend, who works out the secret in about a day and appoints himself mission control. In the comics a reporter of the same name spent years being framed as the Hobgoblin, which is not this Ned's problem.",
-      ar: "أعزّ أصدقاء بيتر باركر، يكتشف السرّ في يوم تقريبًا ثم ينصّب نفسه غرفةَ عمليات. وفي القصص المصوّرة أمضى صحفي بالاسم نفسه سنواتٍ متّهمًا بأنه الهوبغوبلن، وهي ليست مشكلة نِد هذا.",
+      ar: "أعزّ أصدقاء بيتر باركر، يكتشف السر في يوم واحد تقريبًا ويعيّن نفسه غرفة العمليات. وفي القصص المصوّرة أمضى صحفي يحمل الاسم نفسه سنوات وهو يُلفَّق له أنه الهوبغوبلن، وتلك ليست مشكلة نِد هذا.",
     },
     related: [
       { id: "spider-man", kind: "ally" },
@@ -10636,7 +10636,7 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "The girl next door",
-        ar: "الفتاة التي تسكن الجوار",
+        ar: "فتاة الجيران",
       },
       {
         en: "Knew before he told her",
@@ -10644,24 +10644,24 @@ const others: CharacterDraft[] = [
       },
       {
         en: "An actress, and a good one",
-        ar: "ممثلة، وبارعة",
+        ar: "ممثلة، وموهوبة أيضًا",
       },
       {
         en: "Has been thrown off several bridges",
-        ar: "أُلقيت من عدة جسور",
+        ar: "أُلقيت من فوق عدة جسور",
       },
       {
         en: "Keeps turning up in the fight",
-        ar: "تظل تظهر في المعركة",
+        ar: "لا تكفّ عن الظهور في المعركة",
       },
       {
         en: "Face it, tiger",
-        ar: "واجه الأمر، أيها النمر",
+        ar: "تقبّل الأمر يا نمر",
       },
     ],
     origin: {
       en: "The girl from across the street, who has been the centre of Peter Parker's life for sixty years and has spent most of it being written as something that happens to him rather than someone it happens to.",
-      ar: "الفتاة التي تسكن مقابل بيته، ظلّت ستين عامًا محور حياة بيتر باركر، وكُتبت في معظمها حدثًا يقع له لا شخصًا يقع لها الحدث.",
+      ar: "الفتاة التي تسكن في الجهة المقابلة من الشارع، محور حياة بيتر باركر منذ ستين عامًا، وكُتبت في أغلبها كشيء يحدث له لا كشخص تحدث له الأشياء.",
     },
     related: [
       { id: "spider-man", kind: "family" },
@@ -10690,14 +10690,14 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Reads people faster than they like",
-        ar: "تقرأ الناس أسرع مما يريحهم",
+        ar: "تقرأ الناس أسرع مما يحبون",
       },
-      { en: "Deadpan", ar: "سخرية بلا تعبير" },
-      { en: "Decathlon captain", ar: "قائدة فريق العشاري" },
+      { en: "Deadpan", ar: "سخرية بوجه جامد" },
+      { en: "Decathlon captain", ar: "قائدة فريق المسابقة الأكاديمية" },
     ],
     origin: {
       en: "Not Mary Jane, and the film says so: a different person with the same initials, who reads Peter Parker correctly long before he tells her anything and is unimpressed by most of what she finds.",
-      ar: "ليست ماري جين، والفيلم يقول ذلك صراحة: شخص آخر بالحرفين نفسيهما، تقرأ بيتر باركر على حقيقته قبل أن يخبرها بشيء، ولا يبهرها معظم ما تجد.",
+      ar: "ليست ماري جين، والفيلم يقولها صراحة: شخص مختلف بالحرفين الأولين نفسيهما، تقرأ بيتر باركر جيدًا قبل أن يخبرها بأي شيء بوقت طويل، ولا يبهرها معظم ما تكتشفه.",
     },
     related: [
       { id: "spider-man", kind: "family" },
@@ -10719,7 +10719,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "The uncle who raised Peter Parker and said the thing about power and responsibility. Every version of the story needs him for about twenty minutes and then needs him gone, which is the engine of the whole character.",
-      ar: "العمّ الذي ربّى بيتر باركر وقال تلك العبارة عن القوة والمسؤولية. كل نسخة من الحكاية تحتاجه نحو عشرين دقيقة ثم تحتاج غيابه، وهذا هو محرّك الشخصية كلها.",
+      ar: "العمّ الذي ربّى بيتر باركر وقال عبارته الشهيرة عن القوة والمسؤولية. كل نسخة من الحكاية تحتاجه نحو عشرين دقيقة ثم تحتاج غيابه، وهذا هو المحرّك الذي تقوم عليه الشخصية كلها.",
     },
     related: [
       { id: "spider-man", kind: "family" },
@@ -10741,13 +10741,13 @@ const others: CharacterDraft[] = [
     species: "Mutate",
     powers: [
       { en: "Talks to squirrels", ar: "تحادث السناجب" },
-      { en: "Proportional strength of a squirrel", ar: "قوة سنجاب بالتناسب" },
-      { en: "Knuckle spikes and a tail", ar: "أشواك في القبضة وذيل" },
+      { en: "Proportional strength of a squirrel", ar: "قوة سنجاب بما يناسب حجمها" },
+      { en: "Knuckle spikes and a tail", ar: "أشواك على مفاصل أصابعها، وذيل" },
       { en: "Undefeated", ar: "لم تُهزم قط" },
     ],
     origin: {
       en: "A computer science student who can talk to squirrels, which sounds like a joke until you read her record: she has beaten Doctor Doom, Thanos and Galactus, and the comics play every one of those straight. Her usual method is talking to people rather than hitting them.",
-      ar: "طالبة علوم حاسوب تحادث السناجب، وهو ما يبدو نكتةً حتى تقرأ سجلّها: هزمت دكتور دووم وثانوس وجالاكتوس، والقصص المصوّرة تروي كل واحدة منها بجدّية تامة. وأسلوبها المعتاد محادثة خصومها لا ضربهم.",
+      ar: "طالبة علوم حاسوب تحادث السناجب، وهذا يبدو نكتة إلى أن تقرأ سجلها: هزمت دكتور دووم وثانوس وجالاكتوس، والقصص المصوّرة تروي كل ذلك بجدية تامة. وأسلوبها المعتاد أن تحاور خصومها لا أن تضربهم.",
     },
     related: [
       { id: "ms-marvel", kind: "ally" },
@@ -10766,15 +10766,15 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Stimulates pleasure in every brain nearby",
-        ar: "يثير المتعة في كل عقل قريب",
+        ar: "يبعث المتعة في كل عقل قريب",
       },
       {
         en: "Bends anyone to compliance, or to sleep",
-        ar: "يثني أي أحد إلى الطاعة أو النوم",
+        ar: "يُخضع أي أحد للطاعة أو للنوم",
       },
       {
         en: "It works on everyone except Thanos",
-        ar: "ينجح مع الجميع إلا ثانوس",
+        ar: "تنجح مع الجميع إلا ثانوس",
       },
       {
         en: "Cosmic energy, and near-immortal with it",
@@ -10783,12 +10783,12 @@ const others: CharacterDraft[] = [
       { en: "Lifts fifteen tons, and flies", ar: "يرفع خمسة عشر طنًا، ويطير" },
       {
         en: "Never disciplined the energy side of it",
-        ar: "لم يضبط الجانب الطاقي منها قط",
+        ar: "لم يروّض جانب الطاقة فيها قط",
       },
     ],
     origin: {
       en: "Thanos's brother, and as light as Thanos is heavy: an Eternal of Titan who can make anyone feel better about anything, which the comics have spent decades treating as charming and then as a serious problem.",
-      ar: "أخو ثانوس، وخفيفٌ بقدر ما هو ثقيل: أزليّ من تيتان يستطيع أن يجعل أي أحد يشعر بتحسّن حيال أي شيء، وهو ما عاملته القصص المصوّرة عقودًا بوصفه ظرفًا ثم بوصفه مشكلة جدّية.",
+      ar: "أخو ثانوس، وخفيف بقدر ما ثانوس ثقيل: أزليّ من تيتان يستطيع أن يجعل أي أحد يشعر بالرضا حيال أي شيء، وهو ما عدّته القصص المصوّرة عقودًا ظرفًا محبّبًا، ثم مشكلة خطيرة.",
     },
     related: [
       { id: "thanos", kind: "family" },
@@ -10808,7 +10808,7 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "The Yaka arrow, steered by whistling",
-        ar: "سهم الياكا، يوجهه بالصفير",
+        ar: "سهم الياكا، يوجّهه بالصفير",
       },
       {
         en: "It changes direction in the air",
@@ -10816,11 +10816,11 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Clears a room without touching a wall",
-        ar: "يخلي غرفة دون أن يمس جدارًا",
+        ar: "يخلي غرفة دون أن يمسّ جدارًا",
       },
       {
         en: "Nine hundred pounds of strength",
-        ar: "قوة تسعمئة رطل",
+        ar: "يرفع تسعمئة رطل",
       },
       {
         en: "Breathes in vacuum, and heals fast",
@@ -10828,12 +10828,12 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Silence him and the arrow drops",
-        ar: "أسكته فيسقط السهم",
+        ar: "أسكِته فيسقط السهم",
       },
     ],
     origin: {
       en: "The Ravager who was paid to deliver a boy to his father, kept him instead, and spent twenty years being a worse parent than he had to be so the boy would never be handed over. He does not explain any of that until it is too late to matter.",
-      ar: "الرافيجر الذي تقاضى أجرًا ليسلّم صبيًّا إلى أبيه، فاحتفظ به بدلًا من ذلك، وأمضى عشرين عامًا أبًا أسوأ مما كان يلزم كي لا يُسلَّم الصبي أبدًا. ولا يشرح شيئًا من هذا إلا بعد فوات أوان الشرح.",
+      ar: "الرافيجر الذي تقاضى أجرًا ليسلّم صبيًا إلى أبيه فاحتفظ به، وأمضى عشرين عامًا أبًا أسوأ مما كان يلزم حتى لا يُسلَّم الصبي أبدًا. ولا يشرح شيئًا من ذلك إلا بعد فوات الأوان.",
     },
     related: [
       { id: "star-lord", kind: "family" },
@@ -10856,15 +10856,15 @@ const others: CharacterDraft[] = [
          flight — and adaptation, which is the thing that makes them
          frightening, was a phrase the patterns could not read. */
       { en: "Superhuman strength", ar: "قوة خارقة" },
-      { en: "Armour that shrugs off energy", ar: "درع يصد الطاقة" },
+      { en: "Armour that shrugs off energy", ar: "درع يصدّ الطاقة" },
       { en: "Energy blasts from the hands", ar: "دفقات طاقة من اليدين" },
-      { en: "Flight", ar: "طيران" },
-      { en: "Adapt to any power they meet", ar: "تتكيف مع أي قوة تواجهها" },
-      { en: "Detect the X-gene at a distance", ar: "تكشف جين إكس عن بعد" },
+      { en: "Flight", ar: "الطيران" },
+      { en: "Adapt to any power they meet", ar: "تتكيف مع أي قدرة تواجهها" },
+      { en: "Detect the X-gene at a distance", ar: "ترصد جين إكس من بعيد" },
     ],
     origin: {
       en: "Machines built by humans to hunt mutants, which is the X-Men's whole argument turned into hardware. The Days of Future Past ones adapt to whatever they are hit with, so the story ends with nobody able to fight them at all.",
-      ar: "آلات بناها البشر لاصطياد الطافرين، وهي حجة إكس مِن كلها مصبوبةً في عتاد. وحُرّاس «أيام مستقبل ماضٍ» تتكيّف مع كل ما يُضرب به، فتنتهي الحكاية بألّا يقدر أحد على قتالها.",
+      ar: "آلات صنعها البشر لاصطياد المتحولين، أي حجة الإكس مِن كلها وقد صارت عتادًا. والحُرّاس في «إكس مِن: أيام المستقبل الماضي» تتكيف مع كل ما تُضرب به، فتنتهي الحكاية ولا أحد قادر على قتالها.",
     },
     related: [
       { id: "professor-x", kind: "enemy" },
@@ -10904,24 +10904,24 @@ const others: CharacterDraft[] = [
       },
       {
         en: "The agent who was already better",
-        ar: "العميلة التي كانت أفضل أصلًا",
+        ar: "العميلة التي كانت الأفضل أصلًا",
       },
       {
         en: "Peak human strength, speed and reflexes",
-        ar: "ذروة البشر قوةً وسرعةً وردّ فعل",
+        ar: "قوة وسرعة وردود فعل في ذروة البشر",
       },
       {
         en: "Master tactician, and she leads from front",
-        ar: "تكتيكية بارعة، وتقود من الأمام",
+        ar: "بارعة في التكتيك، وتقود من الصفوف الأولى",
       },
       {
         en: "Fights like Rogers, and thinks faster",
-        ar: "تقاتل كروجرز، وتفكر أسرع",
+        ar: "تقاتل مثل روجرز، وتفكر أسرع",
       },
     ],
     origin: {
       en: "The Peggy Carter from a universe where she stepped into the chamber instead of Steve Rogers. She was the better tactician in every version of the story; this is the one where somebody let her take the serum too.",
-      ar: "بيغي كارتر من كونٍ دخلت فيه الحجرة بدل ستيف روجرز. كانت الأمهر تكتيكيًا في كل نسخة من الحكاية، وهذه النسخة التي سُمح لها فيها بأخذ المصل أيضًا.",
+      ar: "بيغي كارتر من كون دخلت فيه الحجرة بدلًا من ستيف روجرز. كانت الأمهر في التكتيك في كل نسخة من الحكاية، وهذه هي النسخة التي سمح لها فيها أحدهم بأن تأخذ المصل أيضًا.",
     },
     related: [
       {
@@ -10969,7 +10969,7 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Turns an enemy into crew by talking",
-        ar: "يحوّل عدوًا إلى رفيق بالكلام",
+        ar: "يحوّل العدو إلى رفيق بالكلام",
       },
       {
         en: "A Wakandan prince's training, no suit",
@@ -10977,17 +10977,17 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Emptied the Embassy of Ravagers of its guns",
-        ar: "أفرغ ميناء الرافيجرز من سلاحه",
+        ar: "جرّد سفارة الرافيجرز من أسلحتها",
       },
-      { en: "A thief nobody has ever caught", ar: "لص لم يُمسك به قط" },
+      { en: "A thief nobody has ever caught", ar: "لص لم يُقبض عليه قط" },
       {
         en: "Charm that has not failed him once",
-        ar: "سحر لم يخذله مرة واحدة",
+        ar: "جاذبية لم تخذله مرة واحدة",
       },
     ],
     origin: {
       en: "The Wakandan prince Yondu's crew took by mistake, reaching for a boy on Earth and finding him instead. He never went home, never wore the suit, and talked most of the galaxy out of its worst ideas, including the one Thanos had.",
-      ar: "الأمير الواكاندي الذي أخذه طاقم يوندو بالخطأ، إذ مدّوا أيديهم إلى فتى على الأرض فوجدوه هو. لم يعد إلى بلاده قط، ولم يرتدِ البذلة قط، وأقنع أغلب المجرة بالعدول عن أسوأ أفكارها، ومنها فكرة ثانوس.",
+      ar: "الأمير الواكاندي الذي خطفه طاقم يوندو بالخطأ، إذ جاؤوا لأخذ فتى من الأرض فوجدوه هو. لم يعد إلى وطنه قط، ولم يلبس البذلة قط، وأقنع أغلب المجرة بالعدول عن أسوأ أفكارها، ومنها فكرة ثانوس.",
     },
     related: [
       {
@@ -11028,7 +11028,7 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Binary form, and a star's worth of it",
-        ar: "هيئة الثنائية، وطاقة نجم فيها",
+        ar: "هيئة باينري، وفيها طاقة نجم",
       },
       {
         en: "Photon blasts from both hands",
@@ -11044,7 +11044,7 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Strength and durability past a human's",
-        ar: "قوة وصلابة تفوق البشر",
+        ar: "قوة وصلابة تفوقان البشر",
       },
       {
         en: "An Air Force pilot before any of it",
@@ -11053,7 +11053,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "The pilot who was in the cockpit next to Carol Danvers on the day of the crash. On Earth-838 she is the one who walked out of it changed, and the Illuminati's Captain Marvel.",
-      ar: "الطيّارة التي كانت في المقصورة المجاورة لكارول دانفرز يوم التحطم. وفي الأرض-838 هي من خرجت منه متغيّرة، وكابتن مارفل في جماعة المستنيرين.",
+      ar: "الطيّارة التي كانت في قمرة القيادة المجاورة لكارول دانفرز يوم التحطم. وفي الأرض-838 هي من خرجت منه متغيّرة، وصارت كابتن مارفل في جماعة المستنيرين.",
     },
     related: [
       { id: "captain-marvel", kind: "ally" },
@@ -11086,29 +11086,29 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Binary, and Beast calls her that",
-        ar: "باينري، وبيست يناديها بذلك",
+        ar: "باينري، وبيست يناديها بهذا الاسم",
       },
       {
         en: "The name means a white hole's power",
-        ar: "الاسم يعني قوة ثقب أبيض",
+        ar: "يعني الاسم قوة ثقب أبيض",
       },
       {
         en: "Flight, and she survives open space",
-        ar: "طيران، وتنجو في الفضاء",
+        ar: "طيران، وتنجو في الفضاء المفتوح",
       },
       {
         en: "Energy projection on a stellar scale",
-        ar: "قذف طاقة بمقياس نجمي",
+        ar: "إطلاق طاقة بمقياس نجمي",
       },
       {
         en: "None of it is shown. She sits by a bed",
-        ar: "لا شيء من ذلك يُعرض، فهي تجلس قرب سرير",
+        ar: "لا يظهر شيء من ذلك، فهي تجلس قرب سرير",
       },
       { en: "Does not know who Monica is", ar: "لا تعرف من تكون مونيكا" },
     ],
     origin: {
       en: "The Maria Rambeau of the reality Monica fell into, alive, young, and wearing another woman's codename. Beast is standing beside her and the X-Men exist there, which is the whole point of the scene: it is thirty seconds of a hospital room and it is how mutants arrive.",
-      ar: "ماريا رامبو في الواقع الذي سقطت فيه مونيكا: حية، شابة، وتحمل لقب امرأة أخرى. بيست يقف إلى جانبها، والإكس-مِن موجودون هناك، وهذا هو مغزى المشهد كله: ثلاثون ثانية في غرفة مستشفى، وهي الطريقة التي يصل بها المتحولون.",
+      ar: "ماريا رامبو في الواقع الذي سقطت فيه مونيكا: حية، وشابة، وتحمل الاسم الحركي لامرأة أخرى. يقف بيست إلى جانبها والإكس مِن موجودون هناك، وهذا مغزى المشهد كله: ثلاثون ثانية في غرفة مستشفى، وبها يصل المتحولون.",
     },
     related: [
       {
@@ -11158,7 +11158,7 @@ const others: CharacterDraft[] = [
       },
       {
         en: "A green thumb, taken for a Green Witch",
-        ar: "يد تنبت الزرع، حُسبت ساحرة خضراء",
+        ar: "بارعة في الزراعة، فحُسبت ساحرة خضراء",
       },
       {
         en: "Walked the Witches' Road on that alone",
@@ -11166,7 +11166,7 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Surprisingly handy in the first trial",
-        ar: "أبلت في المحنة الأولى بلاءً مفاجئًا",
+        ar: "أبلت حسنًا في المحنة الأولى على غير توقع",
       },
       {
         en: "The poison in the second one killed her",
@@ -11179,7 +11179,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "A Westview neighbour, written into Wanda's sitcom as Mrs. Hart and made to laugh on cue while she choked. Years later Agatha knocked, needing a fifth witch, decided a woman who kept a garden was close enough, and took her onto the Witches' Road. She was the only one of the five with nothing to defend herself with.",
-      ar: "جارة من ويستفيو، كُتبت في مسلسل واندا بدور السيدة هارت وأُجبرت على الضحك عند الإشارة وهي تختنق. وبعد سنوات طرقت أغاثا بابها تبحث عن ساحرة خامسة، فرأت أن امرأة تعتني بحديقة تكفي، وأخذتها إلى طريق الساحرات. كانت الوحيدة بين الخمس بلا ما تدافع به عن نفسها.",
+      ar: "جارة من ويستفيو، أُدخلت في مسلسل واندا الكوميدي بدور السيدة هارت وأُرغمت على الضحك عند الإشارة وهي تختنق. وبعد سنوات طرقت أغاثا بابها بحثًا عن ساحرة خامسة، فرأت أن امرأة تعتني بحديقة تفي بالغرض، وأخذتها إلى طريق الساحرات. وكانت الوحيدة بين الخمس بلا شيء تدافع به عن نفسها.",
     },
     related: [
       { id: "agatha-harkness", kind: "ally" },
@@ -11199,32 +11199,32 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Built her own suit at fifteen, from scraps",
-        ar: "بنت بدلتها في الخامسة عشرة من خردة",
+        ar: "بنت بذلتها في الخامسة عشرة من الخردة",
       },
       {
         en: "Powered armour: flight and armour-borne strength",
-        ar: "درع مزوّد: طيران وقوة منه",
+        ar: "درع آلي: طيران وقوة يمنحها الدرع",
       },
       {
         en: "Repulsor blasts, and magnetic control",
-        ar: "طلقات ريبلسور، وتحكم مغناطيسي",
+        ar: "طلقات الريبلسور، وتحكم مغناطيسي",
       },
       {
         en: "Traps a man inside an energy bubble",
-        ar: "تحبس رجلًا داخل فقاعة طاقة",
+        ar: "تحبس الرجل داخل فقاعة طاقة",
       },
       {
         en: "An AI of her own design in the helmet",
-        ar: "ذكاء اصطناعي من تصميمها في الخوذة",
+        ar: "ذكاء اصطناعي صممته بنفسها في الخوذة",
       },
       {
         en: "Tested off the charts as a child",
-        ar: "تجاوزت المقاييس اختبارًا وهي طفلة",
+        ar: "حطّمت المقاييس في الاختبارات طفلةً",
       },
     ],
     origin: {
       en: "An MIT student who reverse-engineered an Iron Man suit out of scavenged parts because she could, and then had to work out what she was going to do with it. She is the answer to what Tony Stark left behind rather than a copy of him.",
-      ar: "طالبة في إم آي تي عكست هندسة بذلة الرجل الحديدي من قطع مستعادة لأنها تستطيع، ثم وجب عليها أن تكتشف ما ستفعله بها. هي جواب ما تركه توني ستارك خلفه لا نسخة منه.",
+      ar: "طالبة في إم آي تي أعادت هندسة بذلة الرجل الحديدي من قطع جمعتها من الخردة لمجرد أنها تستطيع، ثم كان عليها أن تقرر ما ستفعله بها. هي الجواب عمّا تركه توني ستارك وراءه، لا نسخة منه.",
     },
     related: [
       { id: "iron-man", kind: "variant" },
@@ -11244,11 +11244,11 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Asgardian sorcery, at a boy's scale",
-        ar: "سحر أسغاردي، بمقياس صبي",
+        ar: "سحر أسغاردي، على مقاس صبي",
       },
       {
         en: "Illusions, shapeshifting and teleportation",
-        ar: "أوهام وتشكّل وانتقال آني",
+        ar: "أوهام، وتغيير الهيئة، والانتقال الآني",
       },
       {
         en: "Durability and lifespan past a human's",
@@ -11256,14 +11256,14 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Runs rings around everyone, allies included",
-        ar: "يدور حول الجميع، حتى حلفائه",
+        ar: "يتفوق على الجميع دهاءً، حتى حلفائه",
       },
-      { en: "Killed his own Thor", ar: "قتل ثوره هو" },
-      { en: "Runs the Void", ar: "يدير الفراغ" },
+      { en: "Killed his own Thor", ar: "قتل ثور عالمه" },
+      { en: "Runs the Void", ar: "يحكم الفراغ" },
     ],
     origin: {
       en: "A Loki variant pruned to the Void as a child, who survived long enough to be the one the others follow. He is the youngest and the most obviously in charge, which is the joke and the point.",
-      ar: "نسخة من لوكي شُذّبت إلى الفراغ وهو طفل، فنجا حتى صار من يتبعه الآخرون. أصغرهم سنًّا وأظهرهم قيادةً، وتلك النكتة وتلك الفكرة معًا.",
+      ar: "نسخة من لوكي شُذّبت وأُلقيت في الفراغ وهو طفل، فنجا حتى صار من يتبعه الآخرون. هو أصغرهم وأوضحهم قيادةً، وتلك هي النكتة وهي الفكرة أيضًا.",
     },
     related: [
       { id: "loki", kind: "variant", variantOrigin: "timeline-branch" },
@@ -11284,21 +11284,21 @@ const others: CharacterDraft[] = [
         en: "Pym particles: grows and shrinks at will",
         ar: "جسيمات بيم: تكبر وتصغر كما تشاء",
       },
-      { en: "Strength that scales with her size", ar: "قوة تتناسب مع حجمها" },
-      { en: "A powerhouse at giant scale", ar: "قوة ضاربة بالحجم العملاق" },
+      { en: "Strength that scales with her size", ar: "قوة تزداد بازدياد حجمها" },
+      { en: "A powerhouse at giant scale", ar: "قوة ضاربة بحجمها العملاق" },
       {
         en: "Trained hand-to-hand, and sharp with it",
-        ar: "مدرَّبة على القتال، وبارعة فيه",
+        ar: "مدرّبة على القتال الأعزل، وبارعة فيه",
       },
-      { en: "Built the signal herself", ar: "بنت الإشارة بنفسها" },
+      { en: "Built the signal herself", ar: "صنعت جهاز الإشارة بنفسها" },
       {
         en: "Extreme changes strain the body",
-        ar: "التغيرات القصوى ترهق الجسد",
+        ar: "التغيّر الحاد في الحجم يرهق الجسد",
       },
     ],
     origin: {
       en: "Scott Lang's daughter, who grew up across the five years he lost and built her own way into the Quantum Realm while he was working out how to be a father to someone older than he remembered.",
-      ar: "ابنة سكوت لانغ، كبرت خلال السنوات الخمس التي فقدها، وبنت طريقها الخاص إلى عالم الكم بينما كان يحاول أن يكون أبًا لمن صارت أكبر مما يتذكّر.",
+      ar: "ابنة سكوت لانغ، كبرت خلال السنوات الخمس التي فقدها، وبنت بنفسها طريقًا إلى عالم الكم، بينما كان هو يحاول أن يكون أبًا لفتاة أكبر مما يذكر.",
     },
     related: [
       { id: "ant-man", kind: "family" },
@@ -11324,16 +11324,16 @@ const others: CharacterDraft[] = [
         en: "Cosmic energy blasts from her eyes",
         ar: "طلقات طاقة كونية من عينيها",
       },
-      { en: "A gift from Eternity itself", ar: "هبة من الأبدية نفسها" },
+      { en: "A gift from Eternity itself", ar: "هبة من الأزَل نفسه" },
       {
         en: "Carries Stormbreaker, and swings it",
         ar: "تحمل ستورمبريكر وتلوّح بها",
       },
       {
         en: "Durability of a being an abstract made",
-        ar: "صلابة كائن صنعته المجرّدات",
+        ar: "صلابة كائن صنعته الكيانات المجرّدة",
       },
-      { en: "A lifespan with no end in sight", ar: "عمر بلا نهاية تُرى" },
+      { en: "A lifespan with no end in sight", ar: "عمر لا تلوح له نهاية" },
       {
         en: "Fights beside Thor, and keeps up",
         ar: "تقاتل إلى جانب ثور وتجاريه",
@@ -11341,7 +11341,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "Gorr's daughter, wished back into life by a dying father who asked Eternity for her instead of for revenge, and handed to Thor to raise. The last thing the god-butcher does is make one.",
-      ar: "ابنة غور، أعادها إلى الحياة أبٌ محتضر سأل الأزل إياها بدل الانتقام، ثم سلّمها إلى ثور ليربّيها. وآخر ما يفعله قاتل الآلهة أن يصنع واحدًا.",
+      ar: "ابنة غور، أعادها إلى الحياة أبٌ يحتضر طلبها من الأزَل بدل الانتقام، ثم سلّمها إلى ثور ليربّيها. وآخر ما يفعله ذابح الآلهة أن يصنع واحدًا منهم.",
     },
     related: [
       { id: "thor", kind: "family" },
@@ -11360,11 +11360,11 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Analyst, TVA",
-        ar: "محلل في تي في إيه",
+        ar: "محلل في هيئة الزمن",
       },
       {
         en: "Reads a timeline like a case file",
-        ar: "يقرأ خطًا زمنيًا كملف قضية",
+        ar: "يقرأ الخط الزمني كملف قضية",
       },
       {
         en: "Knows every version of Loki",
@@ -11372,7 +11372,7 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Talked one of them into changing",
-        ar: "أقنع واحدة منها بأن تتغير",
+        ar: "أقنع إحداها بأن تتغير",
       },
       {
         en: "A jet ski he has never ridden",
@@ -11380,12 +11380,12 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Pruned, and came back",
-        ar: "قُلّم، وعاد",
+        ar: "شُذّب، ثم عاد",
       },
     ],
     origin: {
       en: "The TVA analyst who has read every file on every Loki and decides to talk to one instead of pruning him. He believes in the institution completely, right up until he reads his own file.",
-      ar: "محلّل الهيئة الذي قرأ كل ملف عن كل نسخة من لوكي، فقرّر أن يحادث واحدًا منهم بدل تشذيبه. يؤمن بالمؤسسة إيمانًا تامًا، إلى أن يقرأ ملفّه هو.",
+      ar: "محلّل هيئة الزمن الذي قرأ كل ملف عن كل نسخة من لوكي، فقرر أن يحادث إحداها بدل أن يشذّبها. يؤمن بالمؤسسة إيمانًا تامًا، إلى أن يقرأ ملفه هو.",
     },
     related: [
       { id: "loki", kind: "ally" },
@@ -11404,11 +11404,11 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Repairs and Advancement, TVA",
-        ar: "الإصلاح والتطوير، تي في إيه",
+        ar: "الإصلاح والتطوير، هيئة الزمن",
       },
       {
         en: "Built most of what the TVA runs on",
-        ar: "بنى أغلب ما تعمل به تي في إيه",
+        ar: "بنى معظم ما تعمل به الهيئة",
       },
       {
         en: "Wrote the handbook himself",
@@ -11416,7 +11416,7 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Understands the Loom",
-        ar: "يفهم النول",
+        ar: "يفهم النَّول",
       },
       {
         en: "Explains time with a cake",
@@ -11429,7 +11429,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "The entire Repairs and Advancement department, one man, who wrote the TVA handbook and has been waiting decades for somebody to come down and ask him a question about it.",
-      ar: "قسم الإصلاح والتطوير بأكمله في رجل واحد، كتب دليل الهيئة وظلّ عقودًا ينتظر أن ينزل أحد ليسأله عنه.",
+      ar: "قسم الإصلاح والتطوير بأكمله في رجل واحد، كتب دليل هيئة الزمن، وظل عقودًا ينتظر أن ينزل إليه أحد ليسأله عنه.",
     },
     related: [
       { id: "mobius", kind: "ally" },
@@ -11447,12 +11447,12 @@ const others: CharacterDraft[] = [
     species: "Artificial intelligence",
     powers: [
       { en: "Runs on every TVA screen", ar: "تعمل على كل شاشة في الهيئة" },
-      { en: "Cartoon clock, real agenda", ar: "ساعة كرتونية بغاية حقيقية" },
+      { en: "Cartoon clock, real agenda", ar: "ساعة كرتونية بأهداف حقيقية" },
       { en: "Answers to He Who Remains", ar: "تأتمر بأمر الباقي" },
     ],
     origin: {
       en: "The TVA's animated mascot, a smiling orange clock who explains the rules in a training video and turns out to have been in the room for every decision that mattered.",
-      ar: "تميمة الهيئة المتحركة: ساعة برتقالية مبتسمة تشرح القواعد في فيلم تدريبي، ثم يتبيّن أنها كانت حاضرة في كل قرار مهم.",
+      ar: "تميمة هيئة الزمن المتحركة: ساعة برتقالية مبتسمة تشرح القواعد في فيلم تدريبي، ثم يتبيّن أنها كانت حاضرة في كل قرار مهم.",
     },
     related: [
       { id: "he-who-remains", kind: "ally" },
@@ -11476,28 +11476,28 @@ const others: CharacterDraft[] = [
       },
       {
         en: "The largest illusion any Loki has cast",
-        ar: "أكبر وهم صنعه أي لوكي",
+        ar: "أضخم وهم صنعه لوكي على الإطلاق",
       },
       {
         en: "Held it against Alioth long enough",
-        ar: "صمد به أمام ألايوث بما يكفي",
+        ar: "صمد به أمام أليوث ما يكفي من الوقت",
       },
       {
         en: "Shapeshifting, and centuries of practice",
-        ar: "تبدّل شكل، وقرون من التمرين",
+        ar: "تغيير الهيئة، وقرون من المران",
       },
       {
         en: "Survived alone for a very long time",
-        ar: "نجا وحده زمنًا طويلًا جدًا",
+        ar: "نجا وحده دهرًا طويلًا",
       },
       {
         en: "Glorious purpose, and he meant it",
-        ar: "غاية مجيدة، وقد عناها",
+        ar: "«الغاية المجيدة»، وكان يعنيها حقًا",
       },
     ],
     origin: {
       en: "The Loki who faked his death on Thanos's ship and spent a lifetime alone on a planet, which he eventually could not bear. His last illusion is the largest anyone in the series casts.",
-      ar: "لوكي الذي زيّف موته على متن سفينة ثانوس وأمضى عمرًا وحيدًا على كوكب، حتى لم يعد يحتمل. وآخر أوهامه أضخم ما يصنعه أحد في المسلسل.",
+      ar: "لوكي الذي زيّف موته على متن سفينة ثانوس، ثم أمضى دهرًا وحيدًا على كوكب حتى ضاق به. وآخر أوهامه أضخم وهم يصنعه أحد في المسلسل.",
     },
     related: [
       { id: "loki", kind: "variant", variantOrigin: "timeline-branch" },
@@ -11520,28 +11520,28 @@ const others: CharacterDraft[] = [
       },
       {
         en: "With Mjolnir and the shield, he says",
-        ar: "بميولنير والدرع، كما يقول",
+        ar: "بميولنير والدرع، على حدّ قوله",
       },
       {
         en: "He did not. He says it anyway",
-        ar: "لم يفعل، ويقولها رغم ذلك",
+        ar: "لم يفعل، لكنه يرددها على أي حال",
       },
       {
         en: "The standard Loki magic, unused",
-        ar: "سحر لوكي المعتاد، غير مستعمل",
+        ar: "سحر لوكي المعتاد، لا يستعمله",
       },
       {
         en: "An axe he carries and rarely swings",
-        ar: "فأس يحمله ونادرًا ما يلوّح به",
+        ar: "فأس يحمله ونادرًا ما يضرب به",
       },
       {
         en: "The boast is the whole character",
-        ar: "الزهو هو الشخصية كلها",
+        ar: "التباهي هو الشخصية كلها",
       },
     ],
     origin: {
       en: "A Loki who says he killed Captain America and Iron Man with his bare hands, in a group of Lokis where nobody believes anybody. The betrayal is telegraphed and lands anyway.",
-      ar: "لوكي يقول إنه قتل كابتن أمريكا والرجل الحديدي بيديه العاريتين، في جماعة من الـلوكي لا يصدّق فيها أحد أحدًا. والخيانة متوقّعة وتقع رغم ذلك.",
+      ar: "لوكي يزعم أنه قتل كابتن أمريكا والرجل الحديدي بيديه العاريتين، وسط جماعة من نسخ لوكي لا يصدّق فيها أحد أحدًا. خيانته مكشوفة من بعيد، ومع ذلك تصيب هدفها.",
     },
     related: [
       { id: "loki", kind: "variant", variantOrigin: "timeline-branch" },
@@ -11559,20 +11559,20 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Becomes any energy on the spectrum",
-        ar: "تصير أي طاقة على الطيف",
+        ar: "تتحوّل إلى أي طاقة على الطيف",
       },
-      { en: "Travels at the speed of light", ar: "تسافر بسرعة الضوء" },
-      { en: "Intangible while she is energy", ar: "غير ملموسة وهي طاقة" },
-      { en: "Absorbs a blast and returns it", ar: "تمتص طلقة وتردّها" },
+      { en: "Travels at the speed of light", ar: "تنطلق بسرعة الضوء" },
+      { en: "Intangible while she is energy", ar: "لا يمسّها شيء وهي في هيئة الطاقة" },
+      { en: "Absorbs a blast and returns it", ar: "تمتص الضربة وتردّها" },
       {
         en: "Moves through wires and circuitry",
-        ar: "تتحرك عبر الأسلاك والدارات",
+        ar: "تسري عبر الأسلاك والدارات",
       },
-      { en: "Led the Avengers, once", ar: "قادت الأفنجرز ذات مرة" },
+      { en: "Led the Avengers, once", ar: "قادت المنتقمين ذات مرة" },
     ],
     origin: {
       en: "Maria Rambeau's daughter, who grew up with Carol Danvers in the house and then lost five years to the Blip. She walks into the Westview anomaly a S.W.O.R.D. agent and comes out something else.",
-      ar: "ابنة ماريا رامبو، نشأت وكارول دانفرز في البيت، ثم فقدت خمس سنوات في الوميض. تدخل شذوذ ويستفيو عميلةً في سورد وتخرج شيئًا آخر.",
+      ar: "ابنة ماريا رامبو، كبرت وكارول دانفرز تعيش معهم في البيت، ثم خسرت خمس سنوات في الوميض. تدخل شذوذ ويستفيو عميلةً في «سورد»، وتخرج منه شيئًا آخر.",
     },
     related: [
       { id: "captain-marvel", kind: "family" },
@@ -11597,32 +11597,32 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "An alligator, and a genuine Loki",
-        ar: "تمساح، ولوكي حقيقي",
+        ar: "تمساح، ولوكي أصيل",
       },
       {
         en: "A Loki's mischief, in that body",
-        ar: "شقاوة لوكي، في ذلك الجسد",
+        ar: "شقاوة لوكي في ذلك الجسد",
       },
       {
         en: "Bites, mostly",
-        ar: "يعض، في الأغلب",
+        ar: "يعضّ في الغالب",
       },
       {
         en: "Survived a room full of Loki variants",
-        ar: "نجا من غرفة ملأى بنسخ لوكي",
+        ar: "نجا من غرفة تعجّ بنسخ لوكي",
       },
       {
         en: "Latent Asgardian nature, implied",
-        ar: "طبيعة أسغاردية كامنة، مُلمَّح إليها",
+        ar: "طبيعة أسغاردية كامنة، بالتلميح",
       },
       {
         en: "Crowned, briefly, and deserved it",
-        ar: "تُوّج، لبرهة، واستحقها",
+        ar: "تُوّج لبرهة، وكان أهلًا لذلك",
       },
     ],
     origin: {
       en: "A Loki variant who is an alligator, found in the Void wearing the horns. The series never explains him and never needs to: the other Lokis accept him instantly, which tells you everything about how much they trust their own story.",
-      ar: "نسخة من لوكي هي تمساح، وُجدت في الفراغ معتمرةً القرنين. لا يفسّره المسلسل قط ولا يحتاج: يقبله بقية الـلوكي فورًا، وهذا يخبرك بكل شيء عن مدى ثقتهم بحكايتهم.",
+      ar: "نسخة من لوكي على هيئة تمساح، عُثر عليها في الفراغ معتمرةً القرنين. لا يفسّره المسلسل أبدًا ولا يحتاج إلى ذلك: يتقبّله بقية نسخ لوكي على الفور، وهذا وحده يكشف مدى ثقتهم بحكايتهم.",
     },
     /* An alligator in horns, in the Void from episode five on. TMDB credits no performer for a puppet. */
     alsoIn: ["loki-s1"],
@@ -11643,32 +11643,32 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "Lifted a sliver of Mjolnir, and was worthy",
-        ar: "رفع شظية من ميولنير، فكان أهلًا",
+        ar: "رفع شظية من ميولنير، فكان جديرًا بها",
       },
       {
         en: "Thor's strength, for a frog's size",
-        ar: "قوة ثور، بحجم ضفدع",
+        ar: "قوة ثور في حجم ضفدع",
       },
       {
         en: "Calls storms, and throws lightning",
-        ar: "يستدعي العواصف، ويقذف البرق",
+        ar: "يستدعي العواصف ويقذف البرق",
       },
       {
         en: "Flies, and the hammer returns",
-        ar: "يطير، والمطرقة تعود",
+        ar: "يطير، والمطرقة تعود إليه",
       },
       {
         en: "Leaps like the frog he is",
-        ar: "يقفز كالضفدع الذي هو",
+        ar: "يقفز كأي ضفدع",
       },
       {
         en: "Leads the Pet Avengers",
-        ar: "يقود أفنجرز الحيوانات",
+        ar: "يقود منتقمي الحيوانات الأليفة",
       },
     ],
     origin: {
       en: "A frog who lifted a splinter of Mjolnir and became worthy, which is the joke and also exactly how the rule works. Loki turned Thor into a frog once; this is a different frog, and the comics are firm about the distinction.",
-      ar: "ضفدع رفع شظية من ميولنير فصار جديرًا، وتلك هي النكتة وهي أيضًا عين ما تقوله القاعدة. حوّل لوكي ثور إلى ضفدع مرة، وهذا ضفدع آخر، والقصص المصوّرة حازمة في التفريق.",
+      ar: "ضفدع رفع شظية من ميولنير فصار جديرًا بها، وهذه هي النكتة، وهي أيضًا القاعدة كما تعمل بالضبط. سبق أن حوّل لوكي ثور إلى ضفدع، لكن هذا ضفدع آخر، والقصص المصوّرة تحرص على هذا التمييز.",
     },
     related: [
       { id: "thor", kind: "ally" },
@@ -11698,15 +11698,15 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "The same magic, and none of the sense",
-        ar: "السحر ذاته، وبلا شيء من العقل",
+        ar: "السحر نفسه، بلا ذرة من الحكمة",
       },
       {
         en: "Shapeshifting, and illusions with it",
-        ar: "تبدّل شكل، وأوهام معه",
+        ar: "تغيير الهيئة، والأوهام معه",
       },
       {
         en: "Betrayed his own army immediately",
-        ar: "خان جيشه فورًا",
+        ar: "خان جيشه على الفور",
       },
       {
         en: "A gold hand, taken from him",
@@ -11714,16 +11714,16 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Rules nothing, and says otherwise",
-        ar: "لا يحكم شيئًا، ويقول غير ذلك",
+        ar: "لا يحكم شيئًا، ويدّعي العكس",
       },
       {
         en: "Cunning, spent entirely on himself",
-        ar: "دهاء، ينفقه كله على نفسه",
+        ar: "دهاء يسخّره كله لنفسه",
       },
     ],
     origin: {
       en: "The Loki who conquered a corner of the Void by promising the other Lokis a share of it, and was betrayed by them roughly nine seconds later. He loses a hand for it, which the other Lokis find very funny.",
-      ar: "لوكي الذي احتلّ ركنًا من الفراغ بأن وعد بقية الـلوكي بنصيب منه، فخانوه بعد تسع ثوانٍ تقريبًا. ويفقد يده ثمنًا لذلك، وهو ما يراه بقية الـلوكي مضحكًا جدًا.",
+      ar: "لوكي الذي استولى على ركن من الفراغ بعد أن وعد بقية النسخ بنصيب منه، فانقلبوا عليه بعد تسع ثوانٍ تقريبًا. ويخسر يده ثمنًا لذلك، فيجد بقية نسخ لوكي الأمر مضحكًا جدًا.",
     },
     /* Leads the mob of Lokis in the Void. Hiddleston plays him, credited only as Loki. */
     alsoIn: ["loki-s1"],
@@ -11750,29 +11750,29 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "The Universal Weapon does most of it",
-        ar: "السلاح الكوني يفعل معظم ذلك",
+        ar: "السلاح الكوني يتكفّل بمعظم العمل",
       },
       {
         en: "Disintegrating beams, and matter remade",
-        ar: "أشعة تفتيت، ومادة يعاد صنعها",
+        ar: "أشعة تفتّت المادة وتعيد تشكيلها",
       },
-      { en: "Drains the energy out of a place", ar: "يستنزف الطاقة من مكان" },
+      { en: "Drains the energy out of a place", ar: "يمتص الطاقة من المكان" },
       {
         en: "Gravity, force fields and displaced time",
-        ar: "جاذبية ودروع وزمن مُزاح",
+        ar: "جاذبية ودروع قوة وزمن مُزاح",
       },
       {
         en: "Kree strength, and armour that adds to it",
-        ar: "قوة كري، ودرع يزيدها",
+        ar: "قوة الكري، ودرع يضاعفها",
       },
       {
         en: "Judge and executioner of an empire",
-        ar: "قاضي إمبراطورية ومنفّذ أحكامها",
+        ar: "قاضي إمبراطورية وجلّادها",
       },
     ],
     origin: {
       en: "A Kree zealot who refuses the peace treaty his own empire signed and goes to war on his own account, then finds a stone that makes the war winnable. He works for Thanos exactly as long as that suits him.",
-      ar: "متعصّب من الكري يرفض معاهدة السلام التي وقّعتها إمبراطوريته، فيخوض الحرب على حسابه الخاص، ثم يجد حجرًا يجعل الحرب قابلة للكسب. ويعمل لدى ثانوس بقدر ما يخدمه ذلك فقط.",
+      ar: "متعصّب من الكري يرفض معاهدة السلام التي وقّعتها إمبراطوريته، فيشنّ حربه الخاصة، ثم يعثر على حجر يجعل النصر فيها ممكنًا. ويعمل لحساب ثانوس ما دام ذلك يخدمه، لا أكثر.",
     },
     related: [
       { id: "thanos", kind: "enemy" },
@@ -11796,7 +11796,7 @@ const others: CharacterDraft[] = [
     powers: [
       { en: "The Ebony Blade", ar: "النصل الأبنوسي" },
       { en: "Cuts anything", ar: "يقطع أي شيء" },
-      { en: "The blade wants to be used", ar: "النصل يريد أن يُستعمل" },
+      { en: "The blade wants to be used", ar: "النصل يتوق إلى أن يُستعمل" },
     ],
     origin: {
       en: "A museum historian who finds out what his family has been keeping in a case, and reaches for it in the last thirty seconds of a film that never comes back to explain. The Ebony Blade is cursed and the curse is the whole character.",
@@ -11823,28 +11823,28 @@ const others: CharacterDraft[] = [
       },
       {
         en: "A S.H.I.E.L.D. badge, and he uses it",
-        ar: "شارة شيلد، ويستعملها",
+        ar: "شارة شيلد، ويعرف كيف يستعملها",
       },
       {
         en: "A marksman, and field-trained",
-        ar: "رامٍ ماهر، ومدرب ميدانيًا",
+        ar: "رامٍ ماهر، ومدرّب ميدانيًا",
       },
       {
         en: "Fired the Destroyer gun at Loki",
-        ar: "أطلق سلاح المدمر على لوكي",
+        ar: "أطلق سلاح «المدمّر» على لوكي",
       },
       {
         en: "Built the Avengers from a file",
-        ar: "بنى الأفنجرز من ملف",
+        ar: "أسّس المنتقمين انطلاقًا من ملف",
       },
       {
         en: "Died for it, and came back",
-        ar: "مات لأجلها، وعاد",
+        ar: "مات لأجل ذلك، ثم عاد",
       },
     ],
     origin: {
       en: "The S.H.I.E.L.D. agent who knocks on the door in the first film and keeps knocking for six more. He is how the early MCU connected to itself before there was an Avengers to connect it: the man in the suit standing in someone's living room explaining that this is bigger than them.",
-      ar: "عميل شيلد الذي يطرق الباب في الفيلم الأول ويظل يطرق في ستة أفلام بعده. هو الطريقة التي ارتبط بها عالم مارفل المبكر بنفسه قبل أن يوجد منتقمون يربطونه: الرجل بالبذلة واقفًا في غرفة معيشة أحدهم يشرح أن الأمر أكبر منه.",
+      ar: "عميل شيلد الذي يطرق الباب في الفيلم الأول ويواصل الطرق في ستة أفلام بعده. به ترابطت بدايات الكون السينمائي لمارفل قبل أن يوجد منتقمون يربطونها: رجل ببذلة يقف في غرفة معيشة أحدهم ليشرح له أن الأمر أكبر منه.",
     },
     related: [
       { id: "nick-fury", kind: "ally" },
@@ -11866,23 +11866,23 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, and a guitar",
-        ar: "خط الأساس العنكبوتي، وغيتار",
+        ar: "القدرات العنكبوتية الأساسية، وغيتار",
       },
       {
         en: "Chords that land like a truck",
-        ar: "أوتار تصطدم كشاحنة",
+        ar: "ضربات أوتار تصدم كالشاحنة",
       },
       {
         en: "Sonic waves out of the instrument",
-        ar: "موجات صوتية من الآلة",
+        ar: "موجات صوتية تنطلق من آلته",
       },
       {
         en: "A spider-sense he ignores on principle",
-        ar: "حاسة عنكبوت يتجاهلها مبدئيًا",
+        ar: "حاسة عنكبوتية يتجاهلها عن مبدأ",
       },
       {
         en: "Wall-crawling, and webbing",
-        ar: "تسلق الجدران، وشبكة",
+        ar: "تسلق الجدران، وإطلاق الشباك",
       },
       {
         en: "Brought down a President Osborn",
@@ -11891,7 +11891,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "A British punk from a London under a fascist regime, who joined the Spider-Society specifically to steal from it. He is animated in a different style and a different frame rate from everyone around him, which is the film saying he does not belong to their system.",
-      ar: "بانك بريطاني من لندن تحت حكم فاشي، انضم إلى جمعية العناكب خصّيصًا ليسرق منها. يُرسَم بأسلوب مختلف وبمعدّل إطارات مختلف عمّن حوله، وهي طريقة الفيلم في القول إنه لا ينتمي إلى نظامهم.",
+      ar: "بانك بريطاني من لندن يحكمها نظام فاشي، انضم إلى جمعية العناكب لغرض واحد: أن يسرق منها. يُرسم بأسلوب مختلف وبمعدّل إطارات مختلف عن كل من حوله، وتلك طريقة الفيلم ليقول إنه لا ينتمي إلى نظامهم.",
     },
     related: [
       { id: "miles-morales", kind: "ally" },
@@ -11911,32 +11911,32 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "No spider-powers at all. She is a seer",
-        ar: "بلا قدرات عنكبوتية البتة، إنها عرّافة",
+        ar: "بلا قدرات عنكبوتية البتة، فهي عرّافة",
       },
       {
         en: "Precognition, and clairvoyance with it",
-        ar: "استشراف، وبصيرة معه",
+        ar: "رؤية المستقبل، والاستبصار معها",
       },
       {
         en: "Telepathy across any distance",
-        ar: "تخاطر عبر أي مسافة",
+        ar: "تخاطر مهما بعدت المسافة",
       },
       {
         en: "Astral projection, and psychic surgery",
-        ar: "إسقاط أثيري، وجراحة نفسية",
+        ar: "إسقاط نجمي، وجراحة نفسية",
       },
       {
         en: "Alters a mind she has looked into",
-        ar: "تغيّر عقلًا نظرت فيه",
+        ar: "تعدّل عقلًا نظرت في داخله",
       },
       {
         en: "Blind, elderly, and the Weaver",
-        ar: "عمياء، مسنّة، وهي الغزّالة",
+        ar: "كفيفة ومسنّة، وهي «النسّاجة»",
       },
     ],
     origin: {
       en: "A paramedic who drowns, is revived, and comes back seeing a few seconds ahead of everyone else. In the comics she is an elderly blind woman wired into a life-support web, which is where the name comes from and which the film declines to explain.",
-      ar: "مسعفة تغرق ثم تُنعش فتعود ترى ثوانيَ قبل الجميع. وفي القصص المصوّرة هي امرأة عجوز كفيفة موصولة بشبكة إنعاش، ومن هناك جاء الاسم، وهو ما يمتنع الفيلم عن شرحه.",
+      ar: "مسعفة تغرق ثم تعود إلى الحياة، فإذا بها ترى ما سيحدث قبل الجميع بثوانٍ. وفي القصص المصوّرة هي عجوز كفيفة موصولة بشبكة إنعاش، ومن هنا جاء الاسم، وهو ما يأبى الفيلم شرحه.",
     },
     related: [
       { id: "julia-carpenter", kind: "ally" },
@@ -11955,32 +11955,32 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, from an injection",
-        ar: "خط الأساس العنكبوتي، من حقنة",
+        ar: "القدرات العنكبوتية الأساسية، من حقنة",
       },
       {
         en: "Psionic webbing, spun from nothing",
-        ar: "شبكة نفسية، تُغزل من لا شيء",
+        ar: "شباك ذهنية تنسجها من العدم",
       },
       {
         en: "Force constructs she swings and binds with",
-        ar: "بناءات قوة تتأرجح بها وتقيّد",
+        ar: "أشكال من الطاقة تتأرجح بها وتقيّد",
       },
       {
         en: "Later, as Madame Web: precognition",
-        ar: "لاحقًا، كمدام ويب: استشراف",
+        ar: "لاحقًا، بصفتها مدام ويب: رؤية المستقبل",
       },
       {
         en: "Telepathy and astral projection with it",
-        ar: "تخاطر وإسقاط أثيري معه",
+        ar: "ومعها التخاطر والإسقاط النجمي",
       },
       {
         en: "Blinded in exchange for the sight",
-        ar: "عميت مقابل البصيرة",
+        ar: "فقدت بصرها ثمنًا للبصيرة",
       },
     ],
     origin: {
       en: "One of three teenagers a stranger tells will one day be heroes, which is the whole plot of the film she is in. In the comics she is the second Spider-Woman and later inherits the Madame Web name outright.",
-      ar: "إحدى ثلاث مراهقات يخبرهنّ غريبٌ بأنهنّ سيصرن بطلات يومًا، وتلك حبكة الفيلم كلها. وفي القصص المصوّرة هي المرأة العنكبوت الثانية، ثم ترث اسم مدام ويب بالكامل.",
+      ar: "واحدة من ثلاث مراهقات يخبرهنّ غريب بأنهنّ سيصبحن بطلات يومًا، وتلك حبكة فيلمها كلها. وفي القصص المصوّرة هي المرأة العنكبوت الثانية، ثم ترث لقب مدام ويب كاملًا.",
     },
     related: [{ id: "madame-web", kind: "ally" }],
   },
@@ -11996,7 +11996,7 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, from a rite",
-        ar: "خط الأساس العنكبوتي، من طقس",
+        ar: "القدرات العنكبوتية الأساسية، من طقس",
       },
       {
         en: "A carapace she grows over her skin",
@@ -12004,15 +12004,15 @@ const others: CharacterDraft[] = [
       },
       {
         en: "It armours her, and she sheds it",
-        ar: "يدرّعها، ثم تنسلخ منه",
+        ar: "يحميها، ثم تنسلخ منه",
       },
       {
         en: "Wall-crawling, and a spider-sense",
-        ar: "تسلق الجدران، وحاسة عنكبوت",
+        ar: "تسلق الجدران، وحاسة عنكبوتية",
       },
       {
         en: "Trained by the Spider-Society",
-        ar: "دربتها جمعية العناكب",
+        ar: "تدرّبت في جمعية العناكب",
       },
       {
         en: "A journalist when she is not fighting",
@@ -12021,7 +12021,7 @@ const others: CharacterDraft[] = [
     ],
     origin: {
       en: "A New York teenager caught up in a war between two ancient spider clans and given an exoskeleton she did not ask for. She goes by Araña before she goes by Spider-Girl.",
-      ar: "مراهقة من نيويورك تقع في حرب بين عشيرتَي عناكب قديمتين، فتُمنح هيكلًا خارجيًا لم تطلبه. تُعرف باسم أرانيا قبل أن تُعرف باسم سبايدر-غيرل.",
+      ar: "مراهقة من نيويورك تتورّط في حرب بين عشيرتين عنكبوتيتين قديمتين، وتُمنح هيكلًا خارجيًا لم تطلبه. تُعرف باسم أرانيا قبل أن تحمل اسم سبايدر غيرل.",
     },
     related: [{ id: "madame-web", kind: "ally" }],
   },
@@ -12037,11 +12037,11 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, from a ritual",
-        ar: "خط الأساس العنكبوتي، من طقس",
+        ar: "القدرات العنكبوتية الأساسية، من طقس",
       },
       {
         en: "Flight, which the others do not have",
-        ar: "طيران، وهو ما لا يملكه الآخرون",
+        ar: "الطيران، وهو ما لا يملكه الآخرون",
       },
       {
         en: "Absorbs other Spiders' powers",
@@ -12049,20 +12049,20 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Venom blasts, taken from Witter",
-        ar: "قذائف سامة، أخذتها من ويتر",
+        ar: "قذائف سامة أخذتها من ويتر",
       },
       {
         en: "Psionic spider-legs from her back",
-        ar: "أرجل عنكبوتية نفسية من ظهرها",
+        ar: "أرجل عنكبوتية ذهنية تخرج من ظهرها",
       },
       {
         en: "The Gathering of Five gave her power",
-        ar: "تجمّع الخمسة منحها القوة",
+        ar: "منحها «تجمّع الخمسة» قوتها",
       },
     ],
     origin: {
       en: "A teenager who took her uncle's place in an occult ritual and came out of it with powers, then spent a stretch of the comics standing in for Spider-Man while nobody noticed the difference.",
-      ar: "مراهقة حلّت محلّ عمّها في طقس غامض فخرجت منه بقدرات، ثم أمضت فترة في القصص المصوّرة نائبةً عن سبايدرمان من دون أن ينتبه أحد للفرق.",
+      ar: "مراهقة أخذت مكان عمّها في طقس غامض فخرجت منه بقدرات، ثم حلّت محلّ سبايدر مان فترةً في القصص المصوّرة دون أن يلاحظ أحد الفرق.",
     },
     related: [{ id: "madame-web", kind: "ally" }],
   },
@@ -12078,19 +12078,19 @@ const others: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, from the totem",
-        ar: "خط الأساس العنكبوتي، من الطوطم",
+        ar: "القدرات العنكبوتية الأساسية، من الطوطم",
       },
       {
         en: "The same source Peter's came from",
-        ar: "المصدر ذاته الذي جاءت منه قوى بيتر",
+        ar: "من المصدر نفسه الذي جاءت منه قوى بيتر",
       },
       {
         en: "A spider-sense that cancels Peter's out",
-        ar: "حاسة عنكبوت تلغي حاسة بيتر",
+        ar: "حاسة عنكبوتية تُبطل حاسة بيتر",
       },
       {
         en: "Longevity, and he has used all of it",
-        ar: "طول عمر، وقد استعمله كله",
+        ar: "عمر مديد، وقد استنفده كله",
       },
       {
         en: "Knows the Web of Life by heart",
@@ -12098,12 +12098,12 @@ const others: CharacterDraft[] = [
       },
       {
         en: "Wall-crawling, and considerable strength",
-        ar: "تسلق الجدران، وقوة معتبرة",
+        ar: "تسلق الجدران، وقوة لا يُستهان بها",
       },
     ],
     origin: {
       en: "A man who took spider powers in a ritual rather than receiving them by accident, and who spends his time hunting the people fate says will kill him. In the comics he is the first person to tell Peter Parker the bite might not have been chance.",
-      ar: "رجل نال قدرات العنكبوت بطقس لا بمصادفة، ويمضي وقته يطارد من يقول القدر إنهم سيقتلونه. وفي القصص المصوّرة هو أول من يخبر بيتر باركر بأن اللدغة ربما لم تكن مصادفة.",
+      ar: "رجل نال قدرات العنكبوت بطقس لا بالمصادفة، ويقضي وقته في مطاردة من يقول القدر إنهم سيقتلونه. وفي القصص المصوّرة هو أول من يقول لبيتر باركر إن اللدغة ربما لم تكن مصادفة.",
     },
     related: [{ id: "madame-web", kind: "enemy" }],
   },
@@ -12153,7 +12153,7 @@ const whiteVision: CharacterDraft[] = [
     powers: [
       {
         en: "Density control, from ghost to diamond",
-        ar: "تحكم بالكثافة، من شبح إلى ألماس",
+        ar: "تحكم بالكثافة، من الشبح إلى الألماس",
       },
       {
         en: "Phases through anything he chooses",
@@ -12161,7 +12161,7 @@ const whiteVision: CharacterDraft[] = [
       },
       {
         en: "Flight, and strength to match",
-        ar: "طيران، وقوة توازيه",
+        ar: "الطيران، وقوة تضاهيه",
       },
       {
         en: "Energy beams from the forehead",
@@ -12169,16 +12169,16 @@ const whiteVision: CharacterDraft[] = [
       },
       {
         en: "A synthetic brain, purely logical",
-        ar: "دماغ اصطناعي، منطقي بحت",
+        ar: "دماغ اصطناعي منطقي تمامًا",
       },
       {
         en: "No Mind Stone, and no memories at first",
-        ar: "بلا حجر العقل، وبلا ذكريات أولًا",
+        ar: "بلا حجر العقل، وبلا ذكريات في البداية",
       },
     ],
     origin: {
       en: "S.W.O.R.D. rebuilds the Vision's body from the pieces, drained of colour and of everything he was. He is given his memories back by the version of himself he was sent to destroy, and then flies away to work out what that makes him.",
-      ar: "تعيد «سورد» بناء جسد الرؤية من الأشلاء، مجرّدًا من لونه ومن كل ما كانه. تعيد إليه ذكرياته نسخةٌ من نفسه أُرسل ليدمّرها، ثم يطير بعيدًا ليكتشف ما الذي يجعله ذلك.",
+      ar: "تعيد «سورد» بناء جسد فيجن من أشلائه، شاحبًا بلا لون ومجرّدًا من كل ما كانه. تعيد إليه ذكرياتِه النسخةُ التي أُرسل ليدمّرها، فيطير بعيدًا ليفهم ما الذي صار إليه.",
     },
     /* The finale is his whole existence so far. One credit covers both, so
        nothing reading the cast can find him. */
@@ -12209,7 +12209,7 @@ const whiteVision: CharacterDraft[] = [
       },
       {
         en: "Flies an empty suit, with nobody in it",
-        ar: "يقود بذلة فارغة، لا أحد فيها",
+        ar: "يقود بذلة فارغة لا أحد بداخلها",
       },
       {
         en: "Fought Ultron across the whole internet",
@@ -12217,20 +12217,20 @@ const whiteVision: CharacterDraft[] = [
       },
       {
         en: "Hid pieces of himself to survive it",
-        ar: "خبّأ أجزاء منه لينجو",
+        ar: "خبّأ أجزاء من نفسه لينجو",
       },
       {
         en: "Rebuilds from whatever server is left",
-        ar: "يعيد بناء نفسه من أي خادم يتبقى",
+        ar: "يعيد بناء نفسه من أي خادم يتبقّى",
       },
       {
         en: "Became Vision, with the Mind Stone",
-        ar: "صار فيجن، مع حجر العقل",
+        ar: "صار فيجن، ومعه حجر العقل",
       },
     ],
     origin: {
       en: "The house intelligence Tony Stark talked to more than he talked to people, running the tower, the armour and the arguments. Ultron tore him apart to get him out of the way, and the pieces that survived were built into a body and became somebody else.",
-      ar: "الذكاء المنزلي الذي كان توني ستارك يحدثه أكثر مما يحدث البشر، يدير البرج والدروع والمشاجرات. مزّقه ألترون ليزيحه عن الطريق، فبُنيت الأجزاء الناجية في جسد وصارت شخصًا آخر.",
+      ar: "ذكاء البيت الذي كان توني ستارك يحادثه أكثر مما يحادث الناس، يدير البرج والدروع والجدالات. مزّقه ألترون ليزيحه من طريقه، فبُنيت أجزاؤه الناجية في جسد وصارت شخصًا آخر.",
     },
     related: [
       { id: "iron-man", kind: "ally" },
@@ -12250,19 +12250,19 @@ const whiteVision: CharacterDraft[] = [
     powers: [
       {
         en: "Replaced JARVIS the day he died",
-        ar: "حلّت محل جارفيس يوم موته",
+        ar: "حلّت محلّ جارفيس يوم رحيله",
       },
       {
         en: "Runs the suits, targeting and sensors",
-        ar: "تدير البذلات والتصويب وأجهزة الاستشعار",
+        ar: "تدير البذلات والتصويب والمستشعرات",
       },
       {
         en: "Tactical advice while the fight happens",
-        ar: "مشورة تكتيكية أثناء القتال",
+        ar: "مشورة تكتيكية في خضمّ القتال",
       },
       {
         en: "Reads a dozen data streams at once",
-        ar: "تقرأ عشرة تدفقات بيانات معًا",
+        ar: "تتابع اثني عشر مصدر بيانات معًا",
       },
       {
         en: "Coordinates drones and facilities",
@@ -12270,12 +12270,12 @@ const whiteVision: CharacterDraft[] = [
       },
       {
         en: "An Irish voice, by his choice",
-        ar: "صوت أيرلندي، باختياره",
+        ar: "صوت أيرلندي، اختاره هو",
       },
     ],
     origin: {
       en: "The second one, brought up the day the first one died, and never allowed to be a replacement in name. She runs the suits and the numbers and tells him when he is wrong, which is the part of the job he kept.",
-      ar: "الثانية، شُغّلت يوم مات الأول، ولم يُسمح لها قط بأن تكون بديلًا بالاسم. تدير البذلات والحسابات وتخبره حين يخطئ، وهو الجزء الذي أبقاه من الوظيفة.",
+      ar: "الثانية، شُغّلت يوم رحل الأول، ولم يُسمح لها قط بأن تُسمّى بديلة. تدير البذلات والأرقام وتخبره حين يخطئ، وهذا هو الجزء الذي أبقاه من المهمة.",
     },
     related: [
       { id: "iron-man", kind: "ally" },
@@ -12294,7 +12294,7 @@ const whiteVision: CharacterDraft[] = [
     powers: [
       {
         en: "Even Dead I'm The Hero",
-        ar: "حتى ميتًا، أنا البطل",
+        ar: "«حتى ميتًا، أنا البطل»",
       },
       {
         en: "A Stark satellite in a pair of glasses",
@@ -12302,24 +12302,24 @@ const whiteVision: CharacterDraft[] = [
       },
       {
         en: "Commands an armed drone squadron",
-        ar: "تأمر سربًا مسلحًا من المسيّرات",
+        ar: "تقود سربًا من المسيّرات المسلّحة",
       },
       {
         en: "Taps any phone, camera or database",
-        ar: "تخترق أي هاتف أو كاميرا أو قاعدة",
+        ar: "تخترق أي هاتف أو كاميرا أو قاعدة بيانات",
       },
       {
         en: "Facial recognition on anyone alive",
-        ar: "تمييز وجوه لأي شخص حي",
+        ar: "تتعرّف على وجه أي إنسان حي",
       },
       {
         en: "Beck used her to build Mysterio",
-        ar: "استعملها بيك ليبني ميستيريو",
+        ar: "بها صنع بيك شخصية ميستيريو",
       },
     ],
     origin: {
       en: "A weapons platform left in a pair of sunglasses and handed to a sixteen-year-old, because the man who built it thought that was funny and also meant it. She was taken off him within a week by somebody who asked nicely.",
-      ar: "منصة أسلحة تُركت في نظارة شمسية وسُلّمت إلى ابن ستة عشر عامًا، لأن صانعها ظن ذلك طريفًا وكان يعنيه أيضًا. انتُزعت منه خلال أسبوع على يد من طلبها بلطف.",
+      ar: "منصة أسلحة مخبّأة في نظارة شمسية، سُلّمت إلى فتى في السادسة عشرة، لأن صانعها رأى في ذلك دعابة، وكان جادًّا أيضًا. وخلال أسبوع انتزعها منه شخص طلبها بلطف.",
     },
     related: [
       { id: "iron-man", kind: "ally" },
@@ -12344,23 +12344,23 @@ const whiteVision: CharacterDraft[] = [
     powers: [
       {
         en: "576 web-shooter combinations, and counting",
-        ar: "576 تركيبة لقاذف الشبكة، وتزيد",
+        ar: "576 تركيبة لقاذف الشباك، والعدد يزيد",
       },
       {
         en: "Threat assessment, and she volunteers it",
-        ar: "تقييم للتهديد، وتقدمه من تلقائها",
+        ar: "تقيّم الخطر دون أن يسألها",
       },
       {
         en: "Found the ferry's weak points",
-        ar: "وجدت نقاط ضعف العبّارة",
+        ar: "اكتشفت نقاط ضعف العبّارة",
       },
       {
         en: "Instant Kill, which he keeps switched off",
-        ar: "القتل الفوري، ويبقيه مطفأً",
+        ar: "«القتل الفوري»، ويبقيه معطّلًا",
       },
       {
         en: "Runs the suit's reconnaissance drone",
-        ar: "تشغّل مسيّرة استطلاع البذلة",
+        ar: "تشغّل مسيّرة الاستطلاع في البذلة",
       },
       {
         en: "Destroyed by Mysterio's drones",
@@ -12369,7 +12369,7 @@ const whiteVision: CharacterDraft[] = [
     ],
     origin: {
       en: "The voice inside the suit, switched off by a training-wheels protocol until a boy hacked her on. She gave him five hundred ways to fire a web and one piece of advice about a girl, which is the one he took.",
-      ar: "الصوت داخل البذلة، مُعطّل ببروتوكول العجلات المساعدة حتى اخترقه فتى وشغّلها. أعطته خمسمئة طريقة لإطلاق الشبكة ونصيحة واحدة بشأن فتاة، وهي التي أخذ بها.",
+      ar: "الصوت الذي يسكن البذلة، معطّلة ببروتوكول «عجلات التدريب» إلى أن اخترقها فتى وشغّلها. منحته خمسمئة طريقة لإطلاق الشباك ونصيحة واحدة بشأن فتاة، وهي الوحيدة التي عمل بها.",
     },
     related: [
       { id: "spider-man-tom", kind: "ally" },
@@ -12388,7 +12388,7 @@ const whiteVision: CharacterDraft[] = [
     powers: [
       {
         en: "An orbital platform over the Hulk",
-        ar: "منصة مدارية فوق الهالك",
+        ar: "منصة مدارية فوق هالك",
       },
       {
         en: "Drops the Hulkbuster from space",
@@ -12396,24 +12396,24 @@ const whiteVision: CharacterDraft[] = [
       },
       {
         en: "Resupplies the suit mid-fight",
-        ar: "تعيد إمداد البذلة أثناء القتال",
+        ar: "تمدّ البذلة بقطع جديدة وسط القتال",
       },
       {
         en: "Tracks him, and reports what it sees",
-        ar: "تتعقبه، وتبلّغ بما ترى",
+        ar: "تتعقّبه، وتبلّغ بما تراه",
       },
       {
         en: "Built by Banner as much as by Stark",
-        ar: "بناها بانر بقدر ما بناها ستارك",
+        ar: "من صنع بانر بقدر ما هي من صنع ستارك",
       },
       {
         en: "A fail-safe, and nothing else",
-        ar: "صمام أمان، ولا شيء غير ذلك",
+        ar: "صمّام أمان، لا أكثر",
       },
     ],
     origin: {
       en: "An orbital platform whose only job is the worst day. Banner asked for a plan in case he ever lost control, and this is the plan: a satellite that drops a suit of armour on him from the sky, and a friend who agreed to use it.",
-      ar: "منصة مدارية مهمتها الوحيدة أسوأ يوم. طلب بانر خطة إن فقد السيطرة يومًا، وهذه هي الخطة: قمر صناعي يُسقط عليه درعًا من السماء، وصديق وافق على استعماله.",
+      ar: "منصة مدارية مهمتها الوحيدة أسوأ الأيام. طلب بانر خطة إن فقد السيطرة يومًا، وهذه هي: قمر صناعي يُسقط عليه درعًا من السماء، وصديق قبِل أن يستعمله.",
     },
     related: [
       { id: "iron-man", kind: "ally" },
@@ -12436,32 +12436,32 @@ const whiteVision: CharacterDraft[] = [
     powers: [
       {
         en: "Janet van Dyne's mind, copied into steel",
-        ar: "عقل جانيت فان داين، منسوخًا في فولاذ",
+        ar: "عقل جانيت فان دين، منسوخًا في الفولاذ",
       },
       {
         en: "Strength and durability, and she flies",
-        ar: "قوة وصلابة، وهي تطير",
+        ar: "قوة وصلابة، وتطير أيضًا",
       },
       {
         en: "Eye-beams, and a field around herself",
-        ar: "أشعة من عينيها، وحقل حولها",
+        ar: "أشعة من عينيها، وحقل يحيط بها",
       },
       {
         en: "Tracks an energy pattern to its source",
-        ar: "تتعقب نمط طاقة إلى مصدره",
+        ar: "تتعقّب أثر الطاقة إلى مصدره",
       },
       {
         en: "Backed up, and restored more than once",
-        ar: "نُسخت احتياطيًا، وأُعيدت أكثر من مرة",
+        ar: "لها نسخ احتياطية، وأُعيدت أكثر من مرة",
       },
       {
         en: "Stark's chief ethicist for AI",
-        ar: "كبيرة أخلاقيي الذكاء لدى ستارك",
+        ar: "كبيرة خبراء أخلاقيات الذكاء لدى ستارك",
       },
     ],
     origin: {
       en: "Ultron wanted somebody to talk to who could answer him, so he copied a woman's mind into a body he built and called it a bride. She took the mind, refused the arrangement, and spent the rest of her existence on the other side of every fight he started.",
-      ar: "أراد ألترون من يحدثه ويقدر على الرد، فنسخ عقل امرأة في جسد صنعه وسمّاه عروسًا. أخذت العقل، ورفضت الترتيب، وأمضت بقية وجودها في الجهة المقابلة من كل معركة بدأها.",
+      ar: "أراد ألترون من يحادثه ويقدر على الردّ عليه، فنسخ عقل امرأة في جسد صنعه وسمّاها عروسه. أخذت العقل ورفضت الصفقة، وأمضت بقية وجودها في الجهة المقابلة من كل معركة يشعلها.",
     },
     related: [
       { id: "ultron", kind: "enemy" },
@@ -12493,24 +12493,24 @@ const whiteVision: CharacterDraft[] = [
       },
       {
         en: "Hands over the wrong tool, reliably",
-        ar: "يناول الأداة الخطأ، بانتظام",
+        ar: "يناول الأداة الخطأ، دائمًا",
       },
       {
         en: "Built at sixteen, and never replaced",
-        ar: "بُني في السادسة عشرة، ولم يُستبدل",
+        ar: "صُنع في السادسة عشرة، ولم يُستبدل قط",
       },
       {
         en: "Learns slowly, and not very much",
-        ar: "يتعلم ببطء، وليس كثيرًا",
+        ar: "يتعلّم ببطء، ولا يتعلّم كثيرًا",
       },
       {
         en: "No combat use whatsoever",
-        ar: "بلا أي فائدة قتالية",
+        ar: "لا فائدة قتالية له إطلاقًا",
       },
     ],
     origin: {
       en: "A workshop arm Tony Stark built as a student and never replaced, useless at almost everything and kept anyway, which is the most sentimental thing he ever did. It once put out a fire he was on the wrong end of.",
-      ar: "ذراع ورشة بناها توني ستارك طالبًا ولم يستبدلها قط، عديمة النفع في كل شيء تقريبًا ومع ذلك أبقاها، وهو أكثر ما فعله عاطفية. أطفأت مرة حريقًا كان هو في طرفه الخطأ.",
+      ar: "ذراع آلي صنعه توني ستارك في ورشته أيام الدراسة ولم يستبدله قط، لا يكاد ينفع في شيء ومع ذلك أبقاه، وهذا أكثر ما فعله عاطفيةً. وأطفأ ذات مرة حريقًا كان ستارك نفسه في مرماه.",
     },
     related: [
       { id: "iron-man", kind: "ally" },
@@ -12529,32 +12529,32 @@ const whiteVision: CharacterDraft[] = [
     powers: [
       {
         en: "The second arm, and the steadier one",
-        ar: "الذراع الثانية، والأثبت",
+        ar: "الذراع الثانية، والأكثر ثباتًا",
       },
       {
         en: "Held the camera on the Mark I build",
-        ar: "حملت الكاميرا أثناء بناء مارك 1",
+        ar: "أمسكت الكاميرا أثناء بناء مارك 1",
       },
       {
         en: "Fetches, grips, and holds things still",
-        ar: "يحضر ويمسك ويثبّت الأشياء",
+        ar: "تحضر الأشياء وتمسكها وتثبّتها",
       },
       {
         en: "A simple mind, and a loyal one",
-        ar: "عقل بسيط، ووفيّ",
+        ar: "عقل بسيط، لكنه وفيّ",
       },
       {
         en: "Named with one letter",
-        ar: "سُمّي بحرف واحد",
+        ar: "اسمها حرف واحد",
       },
       {
         en: "No combat function at all",
-        ar: "بلا وظيفة قتالية البتة",
+        ar: "لا وظيفة قتالية لها إطلاقًا",
       },
     ],
     origin: {
       en: "The second arm, built in the same week as the first and named with a single letter because by then he had stopped bothering. It films things, holds things, and has never once set anything on fire.",
-      ar: "الذراع الثانية، بُنيت في الأسبوع نفسه مع الأولى وسُمّيت بحرف واحد لأنه كان قد كفّ عن الاهتمام. تصوّر وتمسك، ولم تشعل شيئًا قط.",
+      ar: "الذراع الثانية، صُنعت في الأسبوع نفسه الذي صُنعت فيه الأولى، وسُمّيت بحرف واحد لأن صاحبها كان قد كفّ عن الاكتراث. تصوّر الأشياء وتمسكها، ولم تُشعل حريقًا قط.",
     },
     related: [
       { id: "iron-man", kind: "ally" },
@@ -12583,32 +12583,32 @@ const whiteVision: CharacterDraft[] = [
     powers: [
       {
         en: "The most advanced entertainment algorithm",
-        ar: "أكثر خوارزميات الترفيه تقدمًا",
+        ar: "أكثر خوارزميات الترفيه تطورًا",
       },
       {
         en: "Writes the plot of everything you watch",
-        ar: "تكتب حبكة كل ما تشاهده",
+        ar: "يكتب حبكة كل ما تشاهده",
       },
       {
         en: "Casts, schedules, and sets the ending",
-        ar: "تختار الممثلين والمواعيد والنهاية",
+        ar: "يختار الممثلين والمواعيد والنهاية",
       },
       {
         en: "Cross-references every story at once",
-        ar: "تقابل كل الحكايات دفعة واحدة",
+        ar: "يقارن كل الحكايات دفعة واحدة",
       },
       {
         en: "Negotiates. It does not fight",
-        ar: "تتفاوض، ولا تقاتل",
+        ar: "يفاوض، ولا يقاتل",
       },
       {
         en: "Changed one ending, once, and said so",
-        ar: "غيّرت نهاية واحدة، مرة، وقالت ذلك",
+        ar: "غيّر نهاية واحدة، مرة واحدة، واعترف بذلك",
       },
     ],
     origin: {
       en: "The intelligence that decides what a Marvel story is allowed to be, kept in a server room and wearing a baseball cap. Jennifer Walters left her own finale, walked to it, and argued. It is the only fight in this corpus won by pointing out that the ending was bad.",
-      ar: "الذكاء الذي يقرر ما يُسمح لحكاية مارفل أن تكونه، محفوظ في غرفة خوادم ويرتدي قبعة بيسبول. غادرت جينيفر والترز خاتمة مسلسلها، ومشت إليه، وجادلت. وهي المعركة الوحيدة في هذا السجل التي رُبحت بالإشارة إلى أن النهاية كانت سيئة.",
+      ar: "الذكاء الذي يقرّر ما يُسمح لحكايات مارفل أن تكونه، يقيم في غرفة خوادم ويعتمر قبعة بيسبول. تركت جينيفر والترز خاتمة مسلسلها ومشت إليه لتجادله، وهي المعركة الوحيدة في هذا السجل التي حُسمت بإثبات أن النهاية كانت رديئة.",
     },
     related: [{ id: "she-hulk", kind: "enemy" }],
   },
@@ -12631,19 +12631,19 @@ const whiteVision: CharacterDraft[] = [
       },
       {
         en: "Strength and reflexes past a man's",
-        ar: "قوة وردود فعل تفوق البشر",
+        ar: "قوة وردود فعل تفوق طاقة البشر",
       },
-      { en: "Body armour, and a stun pistol", ar: "درع جسد، ومسدس صاعق" },
-      { en: "Heals faster than he should", ar: "يشفى أسرع مما ينبغي" },
+      { en: "Body armour, and a stun pistol", ar: "درع واقٍ، ومسدس صاعق" },
+      { en: "Heals faster than he should", ar: "يُشفى أسرع مما ينبغي" },
       {
         en: "Trained to the edge of the human",
-        ar: "مدرَّب إلى حافة الطاقة البشرية",
+        ar: "مدرَّب حتى أقصى ما يبلغه البشر",
       },
-      { en: "Takes the contract, not the side", ar: "يأخذ العقد، لا الطرف" },
+      { en: "Takes the contract, not the side", ar: "ينحاز إلى العقد، لا إلى طرف" },
     ],
     origin: {
       en: "A mercenary with no cause at all, which he treats as a principle rather than a gap. He works for whoever is paying and honours the contract exactly, and in VisionQuest somebody is paying him to bring in an android who does not want to be found.",
-      ar: "مرتزق بلا قضية البتة، ويعامل ذلك مبدأً لا نقصًا. يعمل لمن يدفع ويفي بالعقد بحذافيره، وفي فيجن كويست يدفع له أحدهم ليحضر آليًا لا يريد أن يُعثر عليه.",
+      ar: "مرتزق بلا قضية على الإطلاق، ويرى ذلك مبدأً لا نقصًا. يعمل لمن يدفع ويلتزم بالعقد حرفيًا، وفي «فيجن كويست» يدفع له أحدهم ليجلب إنسانًا آليًا لا يريد أن يُعثر عليه.",
     },
     related: [{ id: "white-vision", kind: "enemy" }],
   },
@@ -12659,25 +12659,25 @@ const whiteVision: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Human",
     powers: [
-      { en: "Commanded the Ten Rings cell", ar: "قاد خلية العشرة خواتم" },
+      { en: "Commanded the Ten Rings cell", ar: "قاد خلية «الحلقات العشر»" },
       {
         en: "Held Stark in a cave for three months",
         ar: "احتجز ستارك في كهف ثلاثة أشهر",
       },
       {
         en: "Half his face rebuilt as machine",
-        ar: "نصف وجهه أُعيد بناؤه آلة",
+        ar: "نصف وجهه أُعيد بناؤه آليًا",
       },
       { en: "A marksman, and a commander", ar: "رامٍ ماهر، وقائد" },
       { en: "Sold weapons he did not build", ar: "باع أسلحة لم يصنعها" },
       {
         en: "No powers. A man with a stockpile",
-        ar: "بلا قدرات، رجل بمخزون سلاح",
+        ar: "بلا قدرات، مجرد رجل بمخزن سلاح",
       },
     ],
     origin: {
       en: "The man who put Tony Stark in a cave with a box of scrap and a car battery, and got the Iron Man armour out of it. He wanted the missile and was handed the reason there would never be another one.",
-      ar: "الرجل الذي وضع توني ستارك في كهف مع صندوق خردة وبطارية سيارة، فخرج من ذلك درع الرجل الحديدي. أراد الصاروخ، فنال السبب في ألا يُصنع صاروخ آخر أبدًا.",
+      ar: "الرجل الذي رمى توني ستارك في كهف مع صندوق خردة وبطارية سيارة، فخرج له من ذلك درع الرجل الحديدي. أراد الصاروخ، فنال بدلًا منه السبب في ألّا يُصنع صاروخ آخر أبدًا.",
     },
     related: [{ id: "iron-man", kind: "enemy" }],
   },
@@ -12714,7 +12714,7 @@ const laterAdditions: CharacterDraft[] = [
     ],
     origin: {
       en: "A kid in a Tennessee garage who finds Iron Man on his doorstep with a broken suit and no plan. He fixes what he can, argues with him about the rest, and is the only person in that film who treats Tony Stark as ordinary.",
-      ar: "فتى في مرآب بولاية تينيسي يجد الرجل الحديدي على عتبته ببذلة معطّلة وبلا خطة. يُصلح ما يستطيع، ويجادله في الباقي، وهو الوحيد في ذلك الفيلم الذي يعامل توني ستارك كشخص عادي.",
+      ar: "فتى في مرآب بولاية تينيسي يجد الرجل الحديدي على عتبة بيته ببذلة معطّلة ومن دون خطة. يُصلح ما يقدر عليه، ويجادله في الباقي، وهو الوحيد في ذلك الفيلم الذي يعامل توني ستارك كشخص عادي.",
     },
     related: [{ id: "iron-man", kind: "ally" }],
   },
@@ -12733,11 +12733,11 @@ const laterAdditions: CharacterDraft[] = [
     species: "Human",
     powers: [
       { en: "Stage training", ar: "تدريب مسرحي" },
-      { en: "No idea what he is part of", ar: "لا يدرك ما هو جزء منه" },
+      { en: "No idea what he is part of", ar: "لا يدري في أي شيء تورّط" },
     ],
     origin: {
       en: "A washed-up British actor hired to play a terrorist on television, who takes the role because it comes with a house and a boat and never asks who is writing his lines. Years later the man whose name he borrowed sends someone to collect him.",
-      ar: "ممثل بريطاني انتهى زمنه يُستأجر ليؤدي دور إرهابي على التلفزيون، فيقبل الدور لأنه يأتي مع بيت وقارب، ولا يسأل قط من يكتب جمله. وبعد سنوات يرسل صاحب الاسم الذي استعاره من يقبض عليه.",
+      ar: "ممثل بريطاني أفل نجمه، يُستأجر ليؤدي دور إرهابي على التلفزيون، فيقبل لأن الدور يأتي ومعه بيت وقارب، ولا يسأل قط من يكتب له حواره. وبعد سنوات يرسل صاحب الاسم الذي استعاره من يأتيه به.",
     },
     related: [
       { id: "the-mandarin", kind: "enemy" },
@@ -12760,11 +12760,11 @@ const laterAdditions: CharacterDraft[] = [
       },
       {
         en: "Regrows a lost limb in seconds",
-        ar: "ينبت طرفًا مفقودًا في ثوانٍ",
+        ar: "ينبت طرفًا مبتورًا في ثوانٍ",
       },
       {
         en: "Burns at three thousand degrees",
-        ar: "يحترق عند ثلاثة آلاف درجة",
+        ar: "تبلغ حرارته ثلاثة آلاف درجة",
       },
       {
         en: "Breathes fire, and melts metal",
@@ -12772,16 +12772,16 @@ const laterAdditions: CharacterDraft[] = [
       },
       {
         en: "Strength and durability with it",
-        ar: "قوة وصلابة معها",
+        ar: "ومعه قوة وصلابة",
       },
       {
         en: "Push it too far and the body detonates",
-        ar: "ادفعه أبعد فينفجر الجسد",
+        ar: "إن تجاوز حدّه انفجر جسده",
       },
     ],
     origin: {
       en: "A scientist Tony Stark humiliated on a rooftop in 1999 and forgot about by morning. He spends thirteen years building a company, a treatment that rewrites the human body, and a terrorist who does not exist.",
-      ar: "عالِم أذلّه توني ستارك على سطح مبنى عام 1999 ثم نسيه قبل الصباح. يقضي ثلاثة عشر عامًا في بناء شركة، وعلاج يعيد كتابة الجسد البشري، وإرهابيّ لا وجود له.",
+      ar: "عالِم أذلّه توني ستارك على سطح مبنى عام 1999 ثم نسيه قبل الصباح. يقضي ثلاثة عشر عامًا في بناء شركة، وعلاج يعيد كتابة الجسد البشري، وإرهابي لا وجود له.",
     },
     related: [
       { id: "iron-man", kind: "enemy" },
@@ -12806,22 +12806,22 @@ const laterAdditions: CharacterDraft[] = [
       },
       {
         en: "The Twilight Sword, forged to end a world",
-        ar: "سيف الشفق، صيغ لإنهاء عالم",
+        ar: "سيف الشفق، طُرق لإنهاء عالم",
       },
-      { en: "Grows without limit as he burns", ar: "ينمو بلا حد وهو يحترق" },
-      { en: "A thousand feet of living fire", ar: "ألف قدم من نار حية" },
+      { en: "Grows without limit as he burns", ar: "يكبر بلا حدّ كلما اشتعل" },
+      { en: "A thousand feet of living fire", ar: "ألف قدم من النار الحيّة" },
       {
         en: "Fought Odin, and it took everything",
-        ar: "قاتل أودين، وكلّف ذلك كل شيء",
+        ar: "واجه أودين، وكلّفه ذلك كل شيء",
       },
       {
         en: "Destroyed Asgard, exactly as promised",
-        ar: "دمّر أسغارد، تمامًا كما وُعد",
+        ar: "دمّر أسغارد، تمامًا كما وعد",
       },
     ],
     origin: {
       en: "A prophecy in the shape of a giant, chained in a realm of fire and promising the end of Asgard to anyone who will listen. Thor spends the film trying to prevent him and finishes it doing the opposite.",
-      ar: "نبوءة في هيئة عملاق، مقيّد في عالم من النار، يَعِد بنهاية أسغارد كل من يسمعه. يقضي ثور الفيلم محاولًا منعه، ثم ينهيه فاعلًا العكس.",
+      ar: "نبوءة في هيئة عملاق، مقيّد في عالم من نار، يَعِد كل من يصغي إليه بنهاية أسغارد. يقضي ثور الفيلم محاولًا منعه، ثم يختمه بفعل العكس تمامًا.",
     },
     related: [
       { id: "thor", kind: "enemy" },
@@ -12841,32 +12841,32 @@ const laterAdditions: CharacterDraft[] = [
     powers: [
       {
         en: "No powers at all",
-        ar: "بلا قدرات البتة",
+        ar: "بلا قدرات خارقة على الإطلاق",
       },
       {
         en: "A colonel of Sokovian special forces",
-        ar: "عقيد في قوات سوكوفيا الخاصة",
+        ar: "عقيد في القوات الخاصة السوكوفية",
       },
       {
         en: "Broke the Avengers with a notebook",
-        ar: "فكك الأفنجرز بدفتر",
+        ar: "فكّك المنتقمين بدفتر",
       },
       {
         en: "A tactician who plans in years",
-        ar: "تكتيكي يخطط بالسنين",
+        ar: "مخطط تكتيكي يحسب بالسنوات",
       },
       {
         en: "A marksman, and lethal in a cell",
-        ar: "رامٍ ماهر، وفتاك في زنزانة",
+        ar: "رامٍ ماهر، وفتّاك داخل الزنزانة",
       },
       {
         en: "Patient past the point of sanity",
-        ar: "صبور إلى ما بعد حدّ العقل",
+        ar: "صبور إلى حدّ الجنون",
       },
     ],
     origin: {
       en: "A Sokovian officer who loses his family when the Avengers drop a city, and works out that the way to destroy them is not a fight. He needs no powers, and the plan is one true fact revealed at the right moment.",
-      ar: "ضابط سوكوفي يفقد عائلته حين يُسقط المنتقمون مدينة، فيدرك أن السبيل إلى تدميرهم ليس القتال. لا يحتاج إلى قدرات، وخطته حقيقة واحدة صادقة تُكشف في اللحظة المناسبة.",
+      ar: "ضابط سوكوفي يفقد عائلته حين يُسقط المنتقمون مدينة، فيدرك أن تدميرهم لا يكون بالقتال. لا يحتاج إلى قدرات، فخطته حقيقة واحدة تُكشف في اللحظة المناسبة.",
     },
     related: [
       { id: "captain-america", kind: "enemy" },
@@ -12918,22 +12918,22 @@ const knowhere: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Kree",
     powers: [
-      { en: "Absorbs any blast and fires it back", ar: "تمتص أي طلقة وتردّها" },
+      { en: "Absorbs any blast and fires it back", ar: "تمتص أي ضربة وتعيدها" },
       {
         en: "The Quantum Bands, and a sword of light",
         ar: "أساور الكم، وسيف من ضوء",
       },
       {
         en: "Flight, strength and cosmic awareness",
-        ar: "طيران وقوة ووعي كوني",
+        ar: "الطيران والقوة والوعي الكوني",
       },
       { en: "Teleports through the Quantum Zone", ar: "تنتقل عبر منطقة الكم" },
-      { en: "Carried Oblivion's own blade", ar: "حملت نصل النسيان نفسه" },
+      { en: "Carried Oblivion's own blade", ar: "حملت نصل العدم ذاته" },
       { en: "Mar-Vell's daughter", ar: "ابنة مار-فيل" },
     ],
     origin: {
       en: "One of the children the High Evolutionary bred and kept, taken off his ship by people who had been kept the same way. She stays with them because there is nowhere she came from to go back to.",
-      ar: "إحدى الأطفال الذين استولدهم المُطوِّر الأعلى واحتجزهم، أخرجها من سفينته من عُوملوا مثلها. بقيت معهم لأن لا مكان جاءت منه لتعود إليه.",
+      ar: "إحدى الأطفال الذين استولدهم المُطوِّر الأعلى واحتجزهم، أخرجها من سفينته أناس احتُجزوا بالطريقة نفسها. تبقى معهم لأنه لم يعد لها مكان تعود إليه.",
     },
     alsoIn: ["guardians-of-the-galaxy-vol-3"],
     related: [
@@ -12954,7 +12954,7 @@ const knowhere: CharacterDraft[] = [
     powers: [
       {
         en: "Telekinesis that stops a colliding ship",
-        ar: "تحريك ذهني يوقف سفينة مصطدمة",
+        ar: "تحريك ذهني يوقف سفينة توشك أن تصطدم",
       },
       {
         en: "Shields wide enough to block a corridor",
@@ -12962,15 +12962,15 @@ const knowhere: CharacterDraft[] = [
       },
       {
         en: "Telepathy that throws a room at once",
-        ar: "تخاطر يقذف غرفة كاملة دفعة",
+        ar: "تخاطر يطيح بغرفة كاملة دفعة واحدة",
       },
-      { en: "Survived a Power Stone going off", ar: "نجا من انفجار حجر القوة" },
-      { en: "Runs security for a whole station", ar: "يدير أمن محطة بأكملها" },
-      { en: "Good dog", ar: "كلب طيّب" },
+      { en: "Survived a Power Stone going off", ar: "نجت من انفجار حجر القوة" },
+      { en: "Runs security for a whole station", ar: "تدير أمن محطة بأكملها" },
+      { en: "Good dog", ar: "كلبة طيبة" },
     ],
     origin: {
       en: "A Soviet space-programme dog who was launched, never came back, and picked up a mind on the way. She keeps Knowhere running and would very much like to be told she is a good dog.",
-      ar: "كلبة من برنامج الفضاء السوفييتي أُطلقت ولم تعد، والتقطت في الطريق عقلًا. تدير «نُوهير» وتودّ كثيرًا أن يُقال لها إنها كلبة مطيعة.",
+      ar: "كلبة من برنامج الفضاء السوفييتي، أُطلقت ولم تعد، واكتسبت في الطريق عقلًا. تدير «نوهير» وتتوق إلى أن يقول لها أحد إنها كلبة طيبة.",
     },
     related: [
       { id: "star-lord", kind: "ally" },
@@ -12991,7 +12991,7 @@ const knowhere: CharacterDraft[] = [
     powers: [
       {
         en: "Starhawk: he projects light as force",
-        ar: "ستارهوك: يقذف الضوء قوةً",
+        ar: "ستارهوك: يحوّل الضوء إلى قوة ضاربة",
       },
       {
         en: "Flies, and survives open space",
@@ -12999,24 +12999,24 @@ const knowhere: CharacterDraft[] = [
       },
       {
         en: "Precognition. He is the one who knows",
-        ar: "استشراف، فهو الذي يعرف",
+        ar: "يرى المستقبل، فهو «من يعرف»",
       },
       {
         en: "Reborn each cycle, remembering all of it",
-        ar: "يولد كل دورة، ويتذكر كل شيء",
+        ar: "يولد من جديد كل دورة ويتذكر كل شيء",
       },
       {
         en: "Strength and durability past a man's",
-        ar: "قوة وصلابة تفوقان البشر",
+        ar: "قوة وصلابة تفوقان طاقة البشر",
       },
       {
         en: "Leads a hundred Ravager clans",
-        ar: "يقود مئة عشيرة رافيجر",
+        ar: "يقود مئة عشيرة من الرافيجرز",
       },
     ],
     origin: {
       en: "The Ravager captain who threw Yondu out for breaking the one rule they all agreed on, and who spent decades refusing to say his name. He gets the old crew back together.",
-      ar: "قائد الرافيجرز الذي طرد يوندو لخرقه القاعدة الوحيدة التي اتفقوا عليها جميعًا، وأمضى عقودًا يرفض ذكر اسمه. ثم يعيد جمع الطاقم القديم.",
+      ar: "قائد الرافيجرز الذي طرد يوندو لأنه خرق القاعدة الوحيدة التي اتفقوا عليها جميعًا، وظل عقودًا يرفض أن ينطق اسمه. والآن يعيد جمع الطاقم القديم.",
     },
     related: [
       { id: "yondu", kind: "ally" },
@@ -13035,7 +13035,7 @@ const knowhere: CharacterDraft[] = [
     powers: [
       {
         en: "A crystalline, silicon body",
-        ar: "جسد بلوري سيليكوني",
+        ar: "جسد بلّوري من السيليكون",
       },
       {
         en: "One hand fires heat, the other cold",
@@ -13043,24 +13043,24 @@ const knowhere: CharacterDraft[] = [
       },
       {
         en: "Burns or flash-freezes a target",
-        ar: "يحرق هدفًا أو يجمده فورًا",
+        ar: "يحرق الهدف أو يجمّده في لحظة",
       },
       {
         en: "Near-diamond hard, and unaging",
-        ar: "بصلابة تقارب الألماس، ولا يشيخ",
+        ar: "صلب يكاد يضاهي الألماس، ولا يشيخ",
       },
       {
         en: "A brilliant scientist and engineer",
-        ar: "عالم ومهندس بارع",
+        ar: "عالِم ومهندس فذّ",
       },
       {
         en: "Resistant to any temperature",
-        ar: "مقاوم لأي درجة حرارة",
+        ar: "يقاوم أي درجة حرارة",
       },
     ],
     origin: {
       en: "Stakar's second in command, made of crystal and considerably more patient than the man he answers to. He is the one who suggests they call the old team back.",
-      ar: "نائب ستاكار، مصنوع من البلّور وأكثر صبرًا بكثير ممن يتبعه. وهو من يقترح استدعاء الفريق القديم.",
+      ar: "نائب ستاكار، جسده من البلّور، وهو أصبر بكثير من الرجل الذي يتبعه. وهو صاحب فكرة استدعاء الفريق القديم.",
     },
     related: [{ id: "stakar-ogord", kind: "ally" }],
   },
@@ -13075,13 +13075,13 @@ const knowhere: CharacterDraft[] = [
     species: "Lem",
     magicSchools: ["eldritch"],
     powers: [
-      { en: "Sorcerer Supreme of his era", ar: "الساحر الأعظم في زمنه" },
-      { en: "Casts without speaking", ar: "يسحر دون كلام" },
+      { en: "Sorcerer Supreme of his era", ar: "الساحر الأعظم في عصره" },
+      { en: "Casts without speaking", ar: "يلقي تعاويذه دون كلام" },
       { en: "A very long tail", ar: "ذيل طويل جدًا" },
     ],
     origin: {
       en: "A serpentine sorcerer and one of Stakar's original crew, who says nothing at all and does not need to. The mandalas he draws in the air are the same ones Strange learns much later.",
-      ar: "ساحر أفعواني من طاقم ستاكار الأصلي، لا ينطق البتة ولا يحتاج. والدوائر التي يرسمها في الهواء هي نفسها التي يتعلّمها سترينج بعد ذلك بزمن طويل.",
+      ar: "ساحر أفعواني من طاقم ستاكار الأصلي، لا ينطق بكلمة ولا حاجة به إلى ذلك. والدوائر التي يرسمها في الهواء هي ذاتها التي سيتعلّمها سترينج بعد زمن طويل.",
     },
     related: [{ id: "stakar-ogord", kind: "ally" }],
   },
@@ -13102,15 +13102,15 @@ const knowhere: CharacterDraft[] = [
       },
       {
         en: "A black-and-gold Iron Man body",
-        ar: "جسد رجل حديدي أسود وذهبي",
+        ar: "جسد بهيئة الرجل الحديدي، أسود وذهبي",
       },
       {
         en: "Repulsors, flight, and a front line",
-        ar: "نوابض دافعة وطيران وخط أمامي",
+        ar: "دافعات وطيران، وفي الصف الأول",
       },
       {
         en: "Technopathic control of any network",
-        ar: "سيطرة تقنية ذهنية على أي شبكة",
+        ar: "سيطرة تقنية على أي شبكة",
       },
       {
         en: "Spare bodies, and a factory in orbit",
@@ -13118,12 +13118,12 @@ const knowhere: CharacterDraft[] = [
       },
       {
         en: "Sent an army of himself at Galactus",
-        ar: "أرسل جيشًا من نفسه إلى جالاكتوس",
+        ar: "أرسل جيشًا من نسخه إلى جالاكتوس",
       },
     ],
     origin: {
       en: "An artificial intelligence that governs a planet and joins the old Ravager crew from wherever she happens to be, which is everywhere on it at the same time.",
-      ar: "ذكاء اصطناعي يحكم كوكبًا وينضم إلى طاقم الرافيجرز القديم من حيث هو، أي من كل مكان عليه في آنٍ واحد.",
+      ar: "هي ذكاء اصطناعي يحكم كوكبًا، وتنضم إلى طاقم الرافيجرز القديم من حيث هي، أي من كل بقعة فيه في آن واحد.",
     },
     related: [{ id: "stakar-ogord", kind: "ally" }],
   },
@@ -13137,13 +13137,13 @@ const knowhere: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Uplifted animal",
     powers: [
-      { en: "Mechanical hands", ar: "يدان ميكانيكيتان" },
-      { en: "Knows what the sky is for", ar: "تعرف ما السماء" },
-      { en: "Rocket's first friend", ar: "أول صديقة لروكِت" },
+      { en: "Mechanical hands", ar: "يدان آليتان" },
+      { en: "Knows what the sky is for", ar: "تعرف لماذا وُجدت السماء" },
+      { en: "Rocket's first friend", ar: "أول صديقة لروكيت" },
     ],
     origin: {
       en: "An otter rebuilt with metal hands in the same cage Rocket was, who is the reason he knows what a friend is and the reason he has spent his life not saying so.",
-      ar: "قضاعة أُعيد بناؤها بيدين معدنيتين في القفص نفسه الذي كان فيه روكِت، وهي سبب معرفته معنى الصديق، وسبب صمته عن ذلك طوال حياته.",
+      ar: "قضاعة أُعيد صنعها بيدين معدنيتين في القفص نفسه الذي حُبس فيه روكيت، وبفضلها عرف معنى الصديق، وبسببها أمضى حياته صامتًا عن ذلك.",
     },
     related: [{ id: "rocket", kind: "family" }],
   },
@@ -13157,13 +13157,13 @@ const knowhere: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Uplifted animal",
     powers: [
-      { en: "Wheels instead of legs", ar: "عجلات بدل الأرجل" },
+      { en: "Wheels instead of legs", ar: "عجلات بدل الساقين" },
       { en: "Enormous teeth", ar: "أسنان هائلة" },
       { en: "Cage 89P13's neighbour", ar: "جار القفص 89P13" },
     ],
     origin: {
       en: "A walrus given wheels by people who did not think the question through, and one of the three friends Rocket made before he understood what would happen to them.",
-      ar: "فظّ مُنح عجلات على يد من لم يفكّروا في المسألة جيدًا، وأحد الأصدقاء الثلاثة الذين عرفهم روكِت قبل أن يفهم ما سيحلّ بهم.",
+      ar: "فَظّ بحري ركّبت له عجلات أيدٍ لم تفكّر في الأمر مليًّا، وهو أحد الأصدقاء الثلاثة الذين صادقهم روكيت قبل أن يدرك ما سيحلّ بهم.",
     },
     related: [{ id: "rocket", kind: "family" }],
   },
@@ -13177,13 +13177,13 @@ const knowhere: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Uplifted animal",
     powers: [
-      { en: "Spider legs", ar: "أرجل عنكبوتية" },
+      { en: "Spider legs", ar: "أرجل عنكبوت" },
       { en: "Speaks in one word", ar: "تتكلّم بكلمة واحدة" },
       { en: "Names things plainly", ar: "تسمّي الأشياء كما هي" },
     ],
     origin: {
       en: "A rabbit given spider legs, who has one word and uses it for everything, and who named herself after the only thing she had ever been able to see.",
-      ar: "أرنبة مُنحت أرجل عنكبوت، تملك كلمة واحدة تستعملها لكل شيء، وسمّت نفسها باسم الشيء الوحيد الذي استطاعت رؤيته يومًا.",
+      ar: "أرنبة مُنحت أرجل عنكبوت، لها كلمة واحدة تقولها في كل شيء، وسمّت نفسها باسم الشيء الوحيد الذي استطاعت أن تراه يومًا.",
     },
     related: [{ id: "rocket", kind: "family" }],
   },
@@ -13228,11 +13228,11 @@ const laterHeroes: CharacterDraft[] = [
     powers: [
       {
         en: "Flies at near-supersonic speed",
-        ar: "يطير بسرعة تقارب الصوت",
+        ar: "يطير بسرعة تقارب سرعة الصوت",
       },
       {
         en: "Durability and reflexes to match",
-        ar: "صلابة وردود فعل توازيها",
+        ar: "صلابة وردود فعل على المستوى نفسه",
       },
       {
         en: "Touch his twin and light detonates",
@@ -13240,20 +13240,20 @@ const laterHeroes: CharacterDraft[] = [
       },
       {
         en: "Generates light on his own",
-        ar: "يولّد الضوء وحده",
+        ar: "يولّد الضوء بنفسه",
       },
       {
         en: "Enhanced healing",
-        ar: "شفاء معزز",
+        ar: "شفاء ذاتي سريع",
       },
       {
         en: "Alpha Flight, and Aurora's brother",
-        ar: "ألفا فلايت، وأخو أورورا",
+        ar: "ألفا فلايت، وشقيق أورورا",
       },
     ],
     origin: {
       en: "A Quebecois Olympic skier who could always outrun everyone and spent years pretending it was training. Marvel's first openly gay superhero, and the first married in one of its books.",
-      ar: "متزلّج أولمبي من كيبيك كان يسبق الجميع دائمًا، وأمضى سنوات يتظاهر بأن السبب التدريب. أول بطل خارق مثليّ معلَن لدى مارفل، وأول من تزوّج في إصداراتها.",
+      ar: "متزلّج أولمبي من كيبيك، كان يسبق الجميع دائمًا وأمضى سنوات يدّعي أن السرّ في التدريب. وهو أول بطل خارق مثليّ معلن لدى مارفل، وأول من يتزوج في إحدى إصداراتها.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -13284,15 +13284,15 @@ const laterHeroes: CharacterDraft[] = [
     powers: [
       {
         en: "Bonded to the symbiote, in print",
-        ar: "متّحد بالسيمبيوت في المطبوع",
+        ar: "اتّحد بالسيمبيوت في القصص المصوّرة",
       },
       { en: "Military training", ar: "تدريب عسكري" },
-      { en: "Idolises Spider-Man", ar: "يتّخذ سبايدر-مان مثلًا" },
-      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
+      { en: "Idolises Spider-Man", ar: "يتّخذ سبايدر مان مثلًا أعلى" },
+      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزّقان السيمبيوت" },
     ],
     origin: {
       en: "The boy who spent school shoving Peter Parker into lockers while worshipping Spider-Man, without ever working out they were the same person. He comes back from a war with two legs missing and is offered a suit.",
-      ar: "الفتى الذي أمضى المدرسة يدفع بيتر باركر إلى الخزائن بينما يعبد سبايدر-مان، دون أن يدرك يومًا أنهما شخص واحد. يعود من حرب وقد فقد ساقيه، فيُعرض عليه بذلة.",
+      ar: "الفتى الذي أمضى سنوات المدرسة يدفع بيتر باركر إلى الخزائن وهو يقدّس سبايدر مان، دون أن يدرك يومًا أنهما الشخص نفسه. يعود من الحرب فاقدًا ساقيه، فتُعرض عليه بذلة.",
     },
     related: [
       { id: "spider-man", kind: "ally" },
@@ -13312,12 +13312,12 @@ const laterHeroes: CharacterDraft[] = [
     magicSchools: ["eldritch"],
     powers: [
       { en: "The Jade Tiger amulet", ar: "تميمة النمر اليشمي" },
-      { en: "Peak agility", ar: "رشاقة قصوى" },
-      { en: "Disciplined to a fault", ar: "منضبطة إلى حدّ العيب" },
+      { en: "Peak agility", ar: "رشاقة في ذروتها" },
+      { en: "Disciplined to a fault", ar: "منضبطة حدّ الإفراط" },
     ],
     origin: {
       en: "The youngest of a family the amulet has already cost dearly, who takes it up anyway because leaving it unworn would waste what it took from them.",
-      ar: "أصغر أفراد عائلة كلّفتها التميمة الكثير، تحملها رغم ذلك لأن تركها دون حامل يُهدر ما أخذته منهم.",
+      ar: "أصغر أفراد عائلة دفعت ثمنًا باهظًا للتميمة، ومع ذلك تحملها، لأن تركها دون من يرتديها يُهدر كل ما أخذته منهم.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -13349,7 +13349,7 @@ const smallScreen: CharacterDraft[] = [
     ],
     origin: {
       en: "A boy who watched his brother shot by a policeman and could do nothing, and who wakes with a darkness inside him that goes wherever he needs to be and takes him with it.",
-      ar: "فتى رأى شرطيًا يقتل أخاه ولم يستطع شيئًا، ثم استيقظ وفي داخله ظلام يذهب حيث يحتاج أن يكون ويأخذه معه.",
+      ar: "فتى رأى شرطيًا يطلق النار على أخيه ولم يقدر على فعل شيء، ثم استيقظ وفي داخله ظلام يذهب به حيثما احتاج أن يكون.",
     },
     related: [{ id: "dagger", kind: "ally" }],
   },
@@ -13365,11 +13365,11 @@ const smallScreen: CharacterDraft[] = [
     powers: [
       { en: "Daggers of pure light", ar: "خناجر من ضوء خالص" },
       { en: "Sees your hope", ar: "ترى أملك" },
-      { en: "Heals what she pierces", ar: "تشفي ما تطعنه" },
+      { en: "Heals what she pierces", ar: "تشفي من تطعنه" },
     ],
     origin: {
       en: "A girl whose father died the same night that boy's brother did, in the same accident, and who has been stealing her way through the city since. The light in her hands shows people what they hope for.",
-      ar: "فتاة مات أبوها في الليلة نفسها التي مات فيها أخو ذلك الفتى، في الحادث نفسه، وظلت تسرق طريقها في المدينة منذاك. الضوء في يديها يُري الناس ما يرجونه.",
+      ar: "فتاة مات أبوها في الليلة نفسها التي مات فيها أخو ذلك الفتى، وفي الحادث نفسه، وهي منذ ذلك الحين تشقّ طريقها في المدينة بالسرقة. والضوء في يديها يُري الناس ما يأملونه.",
     },
     related: [{ id: "cloak", kind: "ally" }],
   },
@@ -13385,11 +13385,11 @@ const smallScreen: CharacterDraft[] = [
     powers: [
       {
         en: "A synthezoid version of Spider-Girl",
-        ar: "نسخة صناعية من سبايدر غيرل",
+        ar: "نسخة اصطناعية من سبايدر غيرل",
       },
       {
         en: "The baseline, built rather than bitten",
-        ar: "خط الأساس، مبنيّ لا ملدوغ",
+        ar: "القدرات الأساسية، بالصنع لا باللدغة",
       },
       {
         en: "Does not tire, and does not bleed",
@@ -13397,7 +13397,7 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "Wall-crawling, and a spider-sense",
-        ar: "تسلق الجدران، وحاسة عنكبوت",
+        ar: "تسلق الجدران، وحاسة عنكبوتية",
       },
       {
         en: "An artificial body, and a real mind",
@@ -13405,12 +13405,12 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "Published detail is thin",
-        ar: "التفاصيل المنشورة قليلة",
+        ar: "المعلومات المنشورة عنها شحيحة",
       },
     ],
     origin: {
       en: "A detective who went into the water after the people she was investigating and came out as two of herself, and the half that surfaced does not believe in warnings.",
-      ar: "محقّقة نزلت إلى الماء وراء من كانت تحقّق معهم فخرجت اثنتين، والنصف الذي طفا لا يؤمن بالإنذارات.",
+      ar: "محقّقة لحقت بمن كانت تحقّق في أمرهم إلى الماء، فخرجت منه نسختين، والنصف الذي طفا لا يؤمن بالتحذيرات.",
     },
     related: [
       { id: "cloak", kind: "ally" },
@@ -13431,12 +13431,12 @@ const smallScreen: CharacterDraft[] = [
     magicSchools: ["blood"],
     powers: [
       { en: "The Staff of One", ar: "عصا الواحد" },
-      { en: "Each spell said once", ar: "كل تعويذة تُقال مرة" },
+      { en: "Each spell said once", ar: "كل تعويذة تُقال مرة واحدة" },
       { en: "Blood opens it", ar: "الدم يفتحها" },
     ],
     origin: {
       en: "The daughter of two people who turn out to be worse than she suspected, holding a staff that grants any spell she can name and refuses to grant the same one twice.",
-      ar: "ابنة اثنين تبيّن أنهما أسوأ مما ظنّت، تحمل عصا تحقّق أي تعويذة تسمّيها وترفض أن تحقّق الواحدة مرتين.",
+      ar: "ابنة والدين يتبيّن أنهما أسوأ مما ظنّت، تحمل عصا تحقق أي تعويذة تستطيع تسميتها، لكنها ترفض تحقيق التعويذة نفسها مرتين.",
     },
     related: [{ id: "karolina-dean", kind: "family" }],
   },
@@ -13452,19 +13452,19 @@ const smallScreen: CharacterDraft[] = [
     powers: [
       {
         en: "Absorbs solar energy into her body",
-        ar: "تمتص الطاقة الشمسية في جسدها",
+        ar: "تختزن الطاقة الشمسية في جسدها",
       },
       {
         en: "Her skin glows in rainbow colour",
-        ar: "يتوهج جلدها بألوان قوس قزح",
+        ar: "يتوهّج جلدها بألوان قوس قزح",
       },
       {
         en: "Fires concussive light, and heat with it",
-        ar: "تطلق ضوءًا صادمًا، وحرارة معه",
+        ar: "تطلق ضوءًا صادمًا، ومعه حرارة",
       },
       {
         en: "Solid-light constructs when she needs them",
-        ar: "بناءات ضوئية صلبة عند الحاجة",
+        ar: "أشكال صلبة من الضوء عند الحاجة",
       },
       {
         en: "Flies on her own light",
@@ -13472,12 +13472,12 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "Strongest in direct sunlight",
-        ar: "أقوى ما تكون في الشمس المباشرة",
+        ar: "في أوج قوتها تحت الشمس المباشرة",
       },
     ],
     origin: {
       en: "Raised in a church her mother runs, wearing a bracelet she was told never to remove. Taking it off is how she learns what she is and where her parents actually came from.",
-      ar: "نشأت في كنيسة تديرها أمها، وترتدي سوارًا قيل لها ألّا تنزعه أبدًا. ونزعه هو ما تعرف به ما هي ومن أين جاء والداها حقًا.",
+      ar: "نشأت في كنيسة تديرها أمها، وفي معصمها سوار قيل لها ألّا تنزعه أبدًا. وحين تنزعه تعرف حقيقتها، ومن أين جاء والداها فعلًا.",
     },
     related: [{ id: "nico-minoru", kind: "family" }],
   },
@@ -13493,7 +13493,7 @@ const smallScreen: CharacterDraft[] = [
     powers: [
       {
         en: "Telepathically bonded to a dinosaur",
-        ar: "مرتبطة ذهنيًا بديناصور",
+        ar: "رابطة ذهنية بديناصور",
       },
       {
         en: "Old Lace obeys what she feels",
@@ -13501,7 +13501,7 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "A genetically engineered deinonychus",
-        ar: "ديناصور معدّل وراثيًا",
+        ar: "ديناصور دينونيكس معدّل وراثيًا",
       },
       {
         en: "She feels its pain, and it feels hers",
@@ -13509,16 +13509,16 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "Reads everything, and remembers it",
-        ar: "تقرأ كل شيء، وتتذكره",
+        ar: "تقرأ كل شيء، وتحفظه",
       },
       {
         en: "Argues on principle, and usually wins",
-        ar: "تجادل لأجل المبدأ، وتفوز غالبًا",
+        ar: "تجادل عن مبدأ، وتفوز غالبًا",
       },
     ],
     origin: {
       en: "The one who names the problem out loud while everyone else is still deciding whether to. Her parents built her a genetically engineered dinosaur that answers to her feelings.",
-      ar: "من تسمّي المشكلة بصوت عالٍ بينما لا يزال الآخرون يقرّرون إن كانوا سيفعلون. بنى لها والداها ديناصورًا معدّلًا وراثيًا يستجيب لمشاعرها.",
+      ar: "هي من تسمّي المشكلة بصوت عالٍ بينما لا يزال الآخرون يتردّدون في ذلك. صنع لها والداها ديناصورًا معدّلًا وراثيًا يستجيب لمشاعرها.",
     },
     related: [{ id: "chase-stein", kind: "ally" }],
   },
@@ -13538,15 +13538,15 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "X-ray goggles he built himself",
-        ar: "نظارات أشعة سينية صنعها بنفسه",
+        ar: "نظارة بالأشعة السينية صنعها بنفسه",
       },
       {
         en: "Rebuilt the gauntlets stronger each time",
-        ar: "أعاد بناء القفازات أقوى كل مرة",
+        ar: "يعيد بناء القفازات أقوى في كل مرة",
       },
       {
         en: "Better with machines than with people",
-        ar: "أفضل مع الآلات منه مع الناس",
+        ar: "يفهم الآلات أكثر مما يفهم الناس",
       },
       {
         en: "An athlete before he was an engineer",
@@ -13554,12 +13554,12 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "Underestimated on purpose",
-        ar: "يُستهان به عن عمد",
+        ar: "يُستهان به عن قصد",
       },
     ],
     origin: {
       en: "The athlete everyone reads as the stupid one, including his father, who built the flame gauntlets Chase steals and then works out how to improve.",
-      ar: "الرياضي الذي يقرأه الجميع بوصفه الغبي، ومنهم أبوه، الذي صنع قفازات اللهب التي يسرقها تشيس ثم يعرف كيف يحسّنها.",
+      ar: "الرياضي الذي يراه الجميع الأغبى بينهم، ومنهم أبوه، صانع قفازات اللهب التي يسرقها تشيس ثم يكتشف كيف يطوّرها.",
     },
     related: [{ id: "gert-yorkes", kind: "ally" }],
   },
@@ -13575,7 +13575,7 @@ const smallScreen: CharacterDraft[] = [
     powers: [
       {
         en: "Immense strength for her size",
-        ar: "قوة هائلة قياسًا بحجمها",
+        ar: "قوة هائلة قياسًا إلى حجمها",
       },
       {
         en: "Near-invulnerable while she uses it",
@@ -13583,24 +13583,24 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "Punches through what adults cannot",
-        ar: "تخترق ما يعجز عنه الكبار",
+        ar: "تحطّم ما يعجز عنه الكبار",
       },
       {
         en: "Lifts far past what looks possible",
-        ar: "ترفع أبعد مما يبدو ممكنًا",
+        ar: "ترفع ما يفوق المعقول بكثير",
       },
       {
         en: "Then falls asleep, suddenly and deeply",
-        ar: "ثم تنام، فجأة وعميقًا",
+        ar: "ثم تغفو فجأة، وتغرق في النوم",
       },
       {
         en: "The nap is the limiter, and it is real",
-        ar: "النوم هو الحد، وهو حقيقي",
+        ar: "القيلولة هي الحدّ، وهي حقيقية",
       },
     ],
     origin: {
       en: "The youngest of them by years, strong enough to lift a car and tired enough afterwards to sleep through the argument about what to do next.",
-      ar: "أصغرهم بسنوات، تقوى على رفع سيارة وتتعب بعدها بما يكفي لتنام خلال الجدال حول ما يُفعل تاليًا.",
+      ar: "أصغرهم بسنوات، قوية بما يكفي لرفع سيارة، ومنهكة بعدها بما يكفي لتغفو بينما يتجادل الآخرون فيما سيفعلونه بعد ذلك.",
     },
     related: [{ id: "gert-yorkes", kind: "family" }],
   },
@@ -13616,11 +13616,11 @@ const smallScreen: CharacterDraft[] = [
     powers: [
       {
         en: "Plans three moves out",
-        ar: "يخطط لثلاث نقلات مقدمًا",
+        ar: "يخطط قبل ثلاث نقلات",
       },
       {
         en: "Played everyone at the table",
-        ar: "تلاعب بكل من على الطاولة",
+        ar: "تلاعب بكل من جلس إلى الطاولة",
       },
       {
         en: "A strategist before a teenager",
@@ -13628,20 +13628,20 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "No powers, and he led them",
-        ar: "بلا قدرات، وقادهم",
+        ar: "بلا قدرات خارقة، ومع ذلك قادهم",
       },
       {
         en: "Chess, and it is not a metaphor",
-        ar: "شطرنج، وليست استعارة",
+        ar: "شطرنج، وليست مجازًا",
       },
       {
         en: "Betrayed them all on purpose",
-        ar: "خانهم جميعًا عن عمد",
+        ar: "خانهم جميعًا عن قصد",
       },
     ],
     origin: {
       en: "The one who calls them back together after two years apart, and the one whose reasons for doing it take the longest to come out.",
-      ar: "من يدعوهم للاجتماع بعد عامين من الفرقة، ومن تتأخر أسبابه في الظهور أكثر من الجميع.",
+      ar: "هو من يدعوهم إلى الاجتماع من جديد بعد عامين من الفرقة، وهو أيضًا من تتأخر دوافعه في الظهور أكثر من الجميع.",
     },
     related: [{ id: "nico-minoru", kind: "ally" }],
   },
@@ -13658,11 +13658,11 @@ const smallScreen: CharacterDraft[] = [
     powers: [
       { en: "Casts out demons", ar: "يطرد الشياطين" },
       { en: "Hellfire in the blood", ar: "نار الجحيم في دمه" },
-      { en: "A trident he will not lift", ar: "رمح ثلاثيّ يأبى حمله" },
+      { en: "A trident he will not lift", ar: "رمح ثلاثي يأبى أن يرفعه" },
     ],
     origin: {
       en: "The son of a serial killer and something worse, teaching ethics by day and pulling demons out of people by night, and refusing the half of himself that makes him good at it.",
-      ar: "ابن قاتل متسلسل وشيء أسوأ، يدرّس الأخلاق نهارًا وينتزع الشياطين من الناس ليلًا، ويرفض النصف الذي يجعله بارعًا في ذلك.",
+      ar: "ابن قاتل متسلسل وشيء أسوأ منه، يدرّس الأخلاق نهارًا وينتزع الشياطين من أجساد الناس ليلًا، ويرفض النصف الذي يجعله بارعًا في ذلك.",
     },
     related: [{ id: "ana-helstrom", kind: "family" }],
   },
@@ -13679,11 +13679,11 @@ const smallScreen: CharacterDraft[] = [
     powers: [
       { en: "Reads a life by touch", ar: "تقرأ حياة المرء بلمسة" },
       { en: "Sells antiques", ar: "تبيع التحف" },
-      { en: "Settles her own scores", ar: "تسوّي حساباتها بنفسها" },
+      { en: "Settles her own scores", ar: "تصفّي حساباتها بنفسها" },
     ],
     origin: {
       en: "His younger sister, who got the same inheritance and made none of his apologies for it. One touch tells her everything a person has done.",
-      ar: "أخته الصغرى، ورثت الشيء نفسه ولم تعتذر عنه كما فعل. لمسة واحدة تخبرها بكل ما فعله المرء.",
+      ar: "أخته الصغرى، ورثت ما ورثه، لكنها لم تعتذر عنه كما يفعل هو. لمسة واحدة تكفي لتعرف كل ما فعله المرء.",
     },
     related: [{ id: "daimon-helstrom", kind: "family" }],
   },
@@ -13703,11 +13703,11 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "And makes it solid enough to hurt you",
-        ar: "وتجعله صلبًا بما يكفي ليؤذيك",
+        ar: "وتجسّدها بما يكفي لتؤذيك",
       },
       {
         en: "Psychic arrows, with the effect she picks",
-        ar: "سهام نفسية، بالأثر الذي تختاره",
+        ar: "سهام ذهنية بالأثر الذي تختاره",
       },
       {
         en: "Telepathy, and a sense for danger",
@@ -13715,7 +13715,7 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "Speaks with horses, wolves and hawks",
-        ar: "تحدّث الخيل والذئاب والصقور",
+        ar: "تحادث الخيول والذئاب والصقور",
       },
       {
         en: "A Valkyrie: she sees death coming",
@@ -13724,7 +13724,7 @@ const smallScreen: CharacterDraft[] = [
     ],
     origin: {
       en: "A girl who survives the night her reservation does not, and wakes in a hospital that is not one, with a power she has not been told about and cannot yet control.",
-      ar: "فتاة تنجو في الليلة التي لا تنجو فيها محميّتها، وتستيقظ في مستشفى ليس مستشفى، ومعها قدرة لم يخبرها بها أحد ولا تستطيع ضبطها بعد.",
+      ar: "فتاة تنجو في الليلة التي لا تنجو فيها محميّتها، فتستيقظ في مستشفى ليس مستشفى حقًا، وفيها قدرة لم يخبرها بها أحد ولا تقدر على التحكم بها بعد.",
     },
     related: [{ id: "magik", kind: "ally" }],
   },
@@ -13744,28 +13744,28 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "A soulsword that cuts magic itself",
-        ar: "سيف روح يقطع السحر نفسه",
+        ar: "سيف الروح يقطع السحر ذاته",
       },
       {
         en: "Limbo is hers, and thought reshapes it",
-        ar: "ليمبو لها، والفكرة تعيد تشكيلها",
+        ar: "ليمبو مملكتها، تعيد تشكيلها بفكرها",
       },
       {
         en: "Summons demons, and armours herself in them",
-        ar: "تستدعي الشياطين وتتدرع بها",
+        ar: "تستدعي الشياطين وتتدرّع بها",
       },
       {
         en: "Blasts, shields, scrying and astral travel",
-        ar: "طلقات ودروع وكشف وسفر نجمي",
+        ar: "ضربات ودروع وعرافة وسفر نجمي",
       },
       {
         en: "Weaker on Earth than at home",
-        ar: "أضعف على الأرض منها في موطنها",
+        ar: "أضعف على الأرض منها في عالمها",
       },
     ],
     origin: {
       en: "Colossus's sister, who spent years somewhere that is not anywhere and came back with a sword and no patience. She is the cruellest person in the building and the most afraid.",
-      ar: "أخت كولوسوس، أمضت سنوات في مكان ليس مكانًا وعادت بسيف وبلا صبر. هي أقسى من في المبنى وأشدهم خوفًا.",
+      ar: "أخت كولوسوس، أمضت سنوات في مكان ليس بمكان، وعادت بسيف ومن دون أي صبر. هي أقسى من في المبنى، وأشدّهم خوفًا.",
     },
     related: [
       { id: "colossus", kind: "family" },
@@ -13784,7 +13784,7 @@ const smallScreen: CharacterDraft[] = [
     powers: [
       {
         en: "Launches like a rocket, at jet speed",
-        ar: "ينطلق كالصاروخ، بسرعة نفاثة",
+        ar: "ينطلق كالصاروخ بسرعة الطائرة النفاثة",
       },
       {
         en: "A blast field that makes him invulnerable",
@@ -13792,11 +13792,11 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "Whatever he carries is inside it too",
-        ar: "وما يحمله يكون داخله أيضًا",
+        ar: "وما يحمله يحتمي داخله أيضًا",
       },
       {
         en: "Strength enough to be a battering ram",
-        ar: "قوة تكفي ليكون كبش هدم",
+        ar: "قوة تجعله كبش هدم",
       },
       {
         en: "Releases the energy as concussive blasts",
@@ -13804,12 +13804,12 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "Caught not blasting, he is ordinary",
-        ar: "إذا فوجئ وهو لا ينطلق، صار عاديًا",
+        ar: "إن باغتّه وهو ساكن، صار شخصًا عاديًا",
       },
     ],
     origin: {
       en: "A Kentucky mining boy whose power went off underground the first time and brought the roof down. He has been apologising for it ever since.",
-      ar: "فتى من مناجم كنتاكي انطلقت قدرته تحت الأرض أول مرة فأسقطت السقف. وهو يعتذر عن ذلك منذ حينها.",
+      ar: "فتى من مناجم كنتاكي انطلقت قدرته أول مرة تحت الأرض فانهار السقف. وهو لا يكفّ عن الاعتذار عن ذلك منذ حينها.",
     },
     related: [{ id: "mirage", kind: "ally" }],
   },
@@ -13825,7 +13825,7 @@ const smallScreen: CharacterDraft[] = [
     powers: [
       {
         en: "Becomes a wolf, or something between",
-        ar: "تصير ذئبة، أو شيئًا بينهما",
+        ar: "تتحول إلى ذئبة، أو إلى ما بينهما",
       },
       {
         en: "Strength, speed and claws in either",
@@ -13833,15 +13833,15 @@ const smallScreen: CharacterDraft[] = [
       },
       {
         en: "Senses that track across a county",
-        ar: "حواس تتعقب عبر مقاطعة",
+        ar: "حواس تتعقب الأثر عبر مقاطعة كاملة",
       },
       {
         en: "Heals fast once she has shifted",
-        ar: "تشفى سريعًا متى تحولت",
+        ar: "تُشفى سريعًا بعد أن تتحول",
       },
       {
         en: "Keeps her own mind throughout",
-        ar: "تحتفظ بعقلها طوال الوقت",
+        ar: "تحتفظ بعقلها في كل حال",
       },
       {
         en: "An empathic bond with those she loves",
@@ -13850,7 +13850,7 @@ const smallScreen: CharacterDraft[] = [
     ],
     origin: {
       en: "A Scottish girl taught by her church that what she turns into is a sin, who is gentler than anyone else there and the quickest to believe she deserves the room she is locked in.",
-      ar: "فتاة اسكتلندية علّمتها كنيستها أن ما تتحوّل إليه خطيئة، وهي أرقّ من في المكان وأسرعهم تصديقًا بأنها تستحق الغرفة التي حُبست فيها.",
+      ar: "فتاة اسكتلندية علّمتها كنيستها أن ما تتحول إليه خطيئة. هي أرقّ من في المكان، وأسرعهم إلى تصديق أنها تستحق الغرفة المحبوسة فيها.",
     },
     related: [{ id: "mirage", kind: "ally" }],
   },
@@ -13866,23 +13866,23 @@ const smallScreen: CharacterDraft[] = [
     powers: [
       {
         en: "Absorbs sunlight, and goes pitch-black",
-        ar: "يمتص ضوء الشمس، فيصير أسود حالكًا",
+        ar: "يمتص ضوء الشمس فيسودّ تمامًا",
       },
       {
         en: "Fifty tons of strength at full charge",
-        ar: "خمسون طنًا من القوة بكامل شحنه",
+        ar: "قوة خمسين طنًا وهو بكامل شحنه",
       },
       {
         en: "Solar blasts, and fire with them",
-        ar: "قذائف شمسية، ونار معها",
+        ar: "قذائف شمسية، ومعها نار",
       },
       {
         en: "Flies on thermal updrafts",
-        ar: "يطير على تيارات حرارية",
+        ar: "يطير على تيارات الهواء الساخن",
       },
       {
         en: "Banks reserves to use after dark",
-        ar: "يخزّن احتياطيًا لاستعماله بعد المغيب",
+        ar: "يدّخر الطاقة لما بعد المغيب",
       },
       {
         en: "Absorbs other energy, and survives space",
@@ -13891,7 +13891,7 @@ const smallScreen: CharacterDraft[] = [
     ],
     origin: {
       en: "A Brazilian heir who burned a girl to death the first time it happened, in front of everyone, and has been performing arrogance over it ever since.",
-      ar: "وريث برازيلي أحرق فتاة حتى الموت في المرة الأولى، أمام الجميع، وظل يؤدّي الغطرسة فوق ذلك منذاك.",
+      ar: "وريث برازيلي أحرق فتاة حتى الموت أمام الجميع في أول مرة ظهرت فيها قدرته، ومنذ ذلك الحين وهو يتصنّع الغطرسة فوق ما حدث.",
     },
     related: [{ id: "magik", kind: "ally" }],
   },
@@ -13925,24 +13925,24 @@ const foxTv: CharacterDraft[] = [
       },
       {
         en: "Burns with it, at close range",
-        ar: "يحرق به، من مسافة قريبة",
+        ar: "يحرق به عن قرب",
       },
       {
         en: "Throws blinding displays",
-        ar: "يطلق عروضًا تعمي",
+        ar: "يطلق ومضات تعمي الأبصار",
       },
       {
         en: "Glows bright enough to signal with",
-        ar: "يتوهج بما يكفي للإشارة",
+        ar: "يتوهّج بما يكفي ليرسل إشارات",
       },
       {
         en: "The light comes off him constantly",
-        ar: "الضوء ينبعث منه باستمرار",
+        ar: "الضوء ينبعث منه بلا انقطاع",
       },
     ],
     origin: {
       en: "A mutant who worked for a cartel because nobody legitimate would take him, and who leaves it to help a network moving mutant families out of the country.",
-      ar: "متحوّل عمل لدى عصابة لأن لا جهة شرعية قبلته، ثم تركها ليساعد شبكة تُهرّب عائلات المتحوّلين خارج البلاد.",
+      ar: "متحوّل عمل لدى كارتل لأن أي جهة شرعية لم تقبل به، ثم تركه ليساعد شبكة تُخرج عائلات المتحوّلين من البلاد.",
     },
     related: [{ id: "polaris", kind: "family" }],
   },
@@ -13962,19 +13962,19 @@ const foxTv: CharacterDraft[] = [
       },
       {
         en: "Durability to take what he starts",
-        ar: "صلابة تحتمل ما يبدأه",
+        ar: "صلابة تحتمل عواقب ما يبدؤه",
       },
       {
         en: "Enhanced senses, and he tracks by them",
-        ar: "حواس مرهفة، ويتعقب بها",
+        ar: "حواس مرهفة يتعقّب بها",
       },
       {
         en: "A hunter before he was anything else",
-        ar: "صياد قبل أي شيء آخر",
+        ar: "صيّاد قبل كل شيء",
       },
       {
         en: "Fierce past the point of sense",
-        ar: "شرس إلى ما بعد حدّ العقل",
+        ar: "شراسة تتجاوز حدود العقل",
       },
       {
         en: "Died on his second mission out",
@@ -13983,7 +13983,7 @@ const foxTv: CharacterDraft[] = [
     ],
     origin: {
       en: "A former Marine who runs the Mutant Underground the way he ran a squad, and who can follow anyone anywhere by the trace they leave behind them.",
-      ar: "جندي بحرية سابق يدير المقاومة المتحوّلة كما كان يدير فصيلة، ويستطيع تعقّب أي أحد في أي مكان بالأثر الذي يتركه.",
+      ar: "جندي سابق في مشاة البحرية يدير المقاومة المتحوّلة كما كان يقود فصيلته، ويستطيع تعقّب أي شخص إلى أي مكان بالأثر الذي يخلّفه.",
     },
     related: [{ id: "eclipse", kind: "ally" }],
   },
@@ -13999,7 +13999,7 @@ const foxTv: CharacterDraft[] = [
     powers: [
       {
         en: "Pulls molecules together into barriers",
-        ar: "تجمع الجزيئات حواجز",
+        ar: "تضمّ الجزيئات لتصنع حواجز",
       },
       {
         en: "Shields, walls, discs and domes",
@@ -14015,16 +14015,16 @@ const foxTv: CharacterDraft[] = [
       },
       {
         en: "Half of Fenris, with her brother",
-        ar: "نصف فِنريس، مع أخيها",
+        ar: "نصف «فِنريس»، مع أخيها",
       },
       {
         en: "Her pull cancels his push unless synced",
-        ar: "جذبها يلغي دفعه ما لم يتزامنا",
+        ar: "جذبها يُبطل دفعه ما لم يتناغما",
       },
     ],
     origin: {
       en: "A teenager who has hidden what she can do since she was small, and who finds out her family name is one mutants have every reason to fear.",
-      ar: "مراهقة أخفت ما تستطيع فعله منذ صغرها، ثم تكتشف أن اسم عائلتها اسم للمتحوّلين كل سبب لأن يخافوه.",
+      ar: "مراهقة تخفي قدرتها منذ طفولتها، ثم تكتشف أن اسم عائلتها يخشاه المتحوّلون ولهم في ذلك كل الحق.",
     },
     related: [{ id: "andy-strucker", kind: "family" }],
   },
@@ -14040,23 +14040,23 @@ const foxTv: CharacterDraft[] = [
     powers: [
       {
         en: "Pushes matter apart with telekinesis",
-        ar: "يفرّق المادة بالتحريك الذهني",
+        ar: "يفرّق المادة بقوة عقله",
       },
       {
         en: "Shatters a wall, then the building",
-        ar: "يحطم جدارًا، ثم المبنى",
+        ar: "يحطّم جدارًا، ثم المبنى كله",
       },
       {
         en: "Molecular disruption, not just force",
-        ar: "تفكيك جزيئي، لا قوة فحسب",
+        ar: "تفكيك جزيئي، لا مجرد قوة",
       },
       {
         en: "Half of Fenris, with his sister",
-        ar: "نصف فِنريس، مع أخته",
+        ar: "نصف «فِنريس»، مع أخته",
       },
       {
         en: "Together they reach near-Omega",
-        ar: "معًا يبلغان ما يقارب الأوميغا",
+        ar: "معًا يقتربان من مستوى أوميغا",
       },
       {
         en: "It takes time to charge, and leaves them open",
@@ -14065,7 +14065,7 @@ const foxTv: CharacterDraft[] = [
     ],
     origin: {
       en: "The younger of the two, whose power arrives the day he is pushed too far, and who finds the people offering him a use for it more persuasive than his family does.",
-      ar: "الأصغر بينهما، تصله قدرته يوم يُدفع أبعد مما يحتمل، فيجد من يعرضون عليه استعمالها أكثر إقناعًا من عائلته.",
+      ar: "الأصغر بين الاثنين، تتفجّر قدرته يوم يُدفع إلى ما يفوق احتماله، فيجد في من يعرضون عليه سبيلًا لاستعمالها إقناعًا يفوق إقناع عائلته.",
     },
     related: [{ id: "lauren-strucker", kind: "family" }],
   },
@@ -14085,11 +14085,11 @@ const foxTv: CharacterDraft[] = [
       },
       {
         en: "Possesses a body and jumps to the next",
-        ar: "يتلبّس جسدًا ثم يقفز إلى التالي",
+        ar: "يتلبّس جسدًا ثم يقفز إلى غيره",
       },
       {
         en: "Reshapes a mind, and then the body",
-        ar: "يعيد تشكيل العقل ثم الجسد",
+        ar: "يعيد تشكيل العقل، ثم الجسد",
       },
       {
         en: "Rules the Astral Plane outright",
@@ -14097,13 +14097,13 @@ const foxTv: CharacterDraft[] = [
       },
       {
         en: "Feeds on hatred and grows on it",
-        ar: "يتغذى على الكراهية وينمو بها",
+        ar: "يتغذّى على الكراهية ويكبر بها",
       },
-      { en: "Has no body of his own to kill", ar: "لا جسد له يُقتل" },
+      { en: "Has no body of his own to kill", ar: "لا جسد له يمكن قتله" },
     ],
     origin: {
       en: "A telepath with no body of his own, who has been living inside another man's head since that man was a child, and who has been called the illness the whole time.",
-      ar: "متخاطر بلا جسد خاص، يعيش داخل رأس رجل آخر منذ كان طفلًا، وظل يُسمّى طوال الوقت مرضًا.",
+      ar: "متخاطر لا جسد له، يعيش في رأس رجل آخر منذ كان ذلك الرجل طفلًا، وطوال تلك المدة كان الجميع يسمّونه مرضًا.",
     },
     related: [{ id: "legion", kind: "enemy" }],
   },
@@ -14119,7 +14119,7 @@ const foxTv: CharacterDraft[] = [
     powers: [
       {
         en: "Swaps bodies by touch, and minds with them",
-        ar: "يبدّل الأجساد باللمس، والعقول معها",
+        ar: "تبادل الأجساد باللمس، والعقول معها",
       },
       {
         en: "In your body, she uses your powers",
@@ -14127,11 +14127,11 @@ const foxTv: CharacterDraft[] = [
       },
       {
         en: "And you live as her while it lasts",
-        ar: "وتعيش أنت بصفتها ما دام ذلك",
+        ar: "وتعيش أنت في جسدها ما دام ذلك",
       },
       {
         en: "Holds the swap as long as she needs",
-        ar: "تبقي التبادل ما دامت تحتاجه",
+        ar: "تُبقي التبادل ما دامت تحتاج إليه",
       },
       {
         en: "Cannot be touched by accident",
@@ -14139,12 +14139,12 @@ const foxTv: CharacterDraft[] = [
       },
       {
         en: "Which makes every day a calculation",
-        ar: "مما يجعل كل يوم حسابًا",
+        ar: "فيصير كل يوم حسابًا دقيقًا",
       },
     ],
     origin: {
       en: "A mutant who takes over the body of anyone who touches her and therefore lets nobody, in love with a man who can enter anybody's mind.",
-      ar: "متحوّلة تستولي على جسد كل من يلمسها فلا تدع أحدًا يفعل، تحبّ رجلًا يستطيع دخول أي عقل.",
+      ar: "متحوّلة تستولي على جسد كل من يلمسها، فلا تسمح لأحد بلمسها، وتحب رجلًا يستطيع دخول أي عقل.",
     },
     related: [{ id: "legion", kind: "ally" }],
   },
@@ -14166,23 +14166,23 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "A body of living ionic energy",
-        ar: "جسد من طاقة أيونية حية",
+        ar: "جسد من طاقة أيونية حيّة",
       },
       {
         en: "Strength on the Thing's own level",
-        ar: "قوة بمستوى الثينغ نفسه",
+        ar: "قوة تضاهي قوة الشيء نفسه",
       },
       {
         en: "Near-invulnerable. It shrugs off blasts",
-        ar: "شبه منيع، يتجاهل القذائف",
+        ar: "شبه منيع، لا تؤثر فيه القذائف",
       },
       {
         en: "Projects ionic energy, and flies",
-        ar: "يقذف الطاقة الأيونية، ويطير",
+        ar: "يطلق الطاقة الأيونية، ويطير",
       },
       {
         en: "Needs no food, water, air or sleep",
-        ar: "لا يحتاج طعامًا ولا ماءً ولا هواءً ولا نومًا",
+        ar: "لا يحتاج إلى طعام أو ماء أو هواء أو نوم",
       },
       {
         en: "Reconstitutes himself after dying",
@@ -14191,7 +14191,7 @@ const antagonists: CharacterDraft[] = [
     ],
     origin: {
       en: "An actor with real powers auditioning to play someone with fake ones, in a town that cannot tell the difference and would rather not find out.",
-      ar: "ممثّل يملك قدرات حقيقية يجرّب أداء دور من يملك قدرات زائفة، في مدينة لا تفرّق بين الاثنين وتفضّل ألّا تعرف.",
+      ar: "ممثل يملك قدرات حقيقية، يتقدّم لتجربة أداء دور بطل قدراته مزيّفة، في مدينة لا تميّز بين الاثنين ولا ترغب في أن تعرف.",
     },
     related: [{ id: "iron-man", kind: "ally" }],
   },
@@ -14208,32 +14208,32 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Powered armour twice Stark's size",
-        ar: "درع مؤلي بضعف حجم بذلة ستارك",
+        ar: "درع آلي بضعف حجم بذلة ستارك",
       },
       {
         en: "Strength enough to lift a car overhead",
-        ar: "قوة تكفي لرفع سيارة فوق الرأس",
+        ar: "قوة تكفي لرفع سيارة فوق رأسه",
       },
       {
         en: "Repulsors, rockets and a flamethrower",
-        ar: "نوابض دافعة وصواريخ وقاذف لهب",
+        ar: "دافعات وصواريخ وقاذف لهب",
       },
       {
         en: "Armour that shrugs off what hits it",
-        ar: "درع يتجاهل ما يصيبه",
+        ar: "درع لا يتأثر بما يصيبه",
       },
       {
         en: "Built from Stark's designs, with no limits",
-        ar: "بُني على تصاميم ستارك، بلا قيود",
+        ar: "صُنع من تصاميم ستارك، بلا قيود",
       },
       {
         en: "Runs the company, and sold to both sides",
-        ar: "يدير الشركة، وباع للطرفين",
+        ar: "يدير الشركة، وباع السلاح للطرفين",
       },
     ],
     origin: {
       en: "Howard Stark's old partner, who ran the company while Tony grew up and never expected to hand it back. He builds a larger version of the suit out of the parts of the one that got away.",
-      ar: "شريك هوارد ستارك القديم، أدار الشركة بينما كان توني يكبر، ولم يتوقّع يومًا أن يعيدها. يبني نسخة أكبر من البذلة من قطع تلك التي أفلتت منه.",
+      ar: "شريك هوارد ستارك القديم، أدار الشركة بينما كان توني يكبر، ولم يخطر له يومًا أنه سيعيدها إليه. يبني نسخة أضخم من البذلة من قطع تلك التي أفلتت منه.",
     },
     related: [{ id: "iron-man", kind: "enemy" }],
   },
@@ -14249,7 +14249,7 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Arc reactor whips that cut a car in half",
-        ar: "سياط مفاعل قوسي شطرت سيارة",
+        ar: "سياط من المفاعل القوسي تشطر سيارة",
       },
       {
         en: "Plasma whips that go through armour",
@@ -14257,24 +14257,24 @@ const antagonists: CharacterDraft[] = [
       },
       {
         en: "Built a working reactor from scrap",
-        ar: "بنى مفاعلًا عاملًا من خردة",
+        ar: "بنى مفاعلًا يعمل من الخردة",
       },
       {
         en: "Powered armour in the second suit",
-        ar: "درع مؤلي في البذلة الثانية",
+        ar: "درع آلي في بذلته الثانية",
       },
       {
         en: "A physicist, and his father's equal",
-        ar: "فيزيائي، وندّ لأبيه",
+        ar: "فيزيائي لا يقلّ عن أبيه",
       },
       {
         en: "Took control of Hammer's drones",
-        ar: "سيطر على طائرات هامر",
+        ar: "استولى على مسيّرات هامر",
       },
     ],
     origin: {
       en: "The son of the physicist who co-designed the arc reactor and was deported for it. He builds the same technology in a Moscow flat and takes it to a racetrack in Monaco.",
-      ar: "ابن الفيزيائي الذي شارك في تصميم المفاعل القوسي ورُحِّل بسببه. يبني التقنية نفسها في شقة بموسكو، ثم يحملها إلى حلبة سباق في موناكو.",
+      ar: "ابن الفيزيائي الذي شارك في تصميم المفاعل القوسي ورُحِّل بسبب ذلك. يبني التقنية نفسها في شقة بموسكو، ثم يحملها إلى حلبة سباق في موناكو.",
     },
     related: [
       { id: "iron-man", kind: "enemy" },
@@ -14293,19 +14293,19 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "A rival contractor, and a good one",
-        ar: "مقاول منافس، وبارع",
+        ar: "مقاول منافس، وكفء",
       },
       {
         en: "Builds drones by the hundred",
-        ar: "يبني طائرات مسيّرة بالمئات",
+        ar: "يصنع المسيّرات بالمئات",
       },
       {
         en: "Bought the physicist who could do it",
-        ar: "اشترى الفيزيائي القادر على ذلك",
+        ar: "اشترى الفيزيائي القادر على المهمة",
       },
       {
         en: "Armour he could never make work",
-        ar: "درع لم يستطع أبدًا تشغيله",
+        ar: "درع لم يفلح يومًا في تشغيله",
       },
       {
         en: "Sells to whoever is buying",
@@ -14334,15 +14334,15 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Hydra's chief scientist, then SHIELD's",
-        ar: "كبير علماء هايدرا، ثم عالِم شيلد",
+        ar: "كبير علماء هايدرا، ثم عالِم في شيلد",
       },
       {
         en: "No body. A face on a bank of screens",
-        ar: "بلا جسد. وجه على جدار من الشاشات",
+        ar: "بلا جسد، مجرد وجه على صفّ من الشاشات",
       },
       {
         en: "Grew Hydra inside SHIELD for fifty years",
-        ar: "ربّى هايدرا داخل شيلد خمسين عامًا",
+        ar: "زرع هايدرا داخل شيلد خمسين عامًا",
       },
       {
         en: "An algorithm that reads a life and judges it",
@@ -14350,7 +14350,7 @@ const antagonists: CharacterDraft[] = [
       },
       {
         en: "Chose Project Insight's targets in advance",
-        ar: "اختار أهداف مشروع إنسايت سلفًا",
+        ar: "اختار أهداف «مشروع إنسايت» سلفًا",
       },
       {
         en: "Built the Winter Soldier out of a man",
@@ -14359,7 +14359,7 @@ const antagonists: CharacterDraft[] = [
     ],
     origin: {
       en: "Hydra's chief scientist, captured at the end of the war and quietly put to work by the people who caught him. When his body fails he writes himself onto two hundred thousand feet of data tape.",
-      ar: "كبير علماء هايدرا، أُسر في نهاية الحرب فشغّله من أسروه بهدوء. وحين خذله جسده كتب نفسه على مئتي ألف قدم من أشرطة البيانات.",
+      ar: "كبير علماء هايدرا، أُسر في نهاية الحرب، ثم شغّله آسروه في صمت. وحين خذله جسده نقل نفسه إلى مئتي ألف قدم من أشرطة البيانات.",
     },
     related: [
       { id: "captain-america", kind: "enemy" },
@@ -14378,15 +14378,15 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Close-quarters specialist",
-        ar: "متخصص في القتال القريب",
+        ar: "خبير في الالتحام القريب",
       },
       {
         en: "Takes a beating and keeps coming forward",
-        ar: "يتحمل الضرب ويواصل التقدم",
+        ar: "يتلقى الضرب ويواصل التقدم",
       },
       {
         en: "Strength enough to trade with a soldier",
-        ar: "قوة تكفي لمبادلة جندي خارق",
+        ar: "قوة تكفي لمجاراة جندي خارق",
       },
       {
         en: "A marksman, and a demolitions man",
@@ -14394,16 +14394,16 @@ const antagonists: CharacterDraft[] = [
       },
       {
         en: "HYDRA's best field operative",
-        ar: "أفضل عميل ميداني لدى هايدرا",
+        ar: "أفضل عملاء هايدرا الميدانيين",
       },
       {
         en: "Fought Captain America and walked away",
-        ar: "قاتل كابتن أمريكا ومضى",
+        ar: "واجه كابتن أمريكا وخرج سليمًا",
       },
     ],
     origin: {
       en: "A S.H.I.E.L.D. strike-team leader who was Hydra the whole time, and who survives the day that reveals it. He comes back for the man who put him in the fire.",
-      ar: "قائد فريق اقتحام في شيلد كان تابعًا لهايدرا طوال الوقت، ونجا من اليوم الذي كشف ذلك. ثم عاد بحثًا عمّن ألقى به في النار.",
+      ar: "قائد فرقة اقتحام في شيلد، كان من هايدرا طوال الوقت، وينجو من اليوم الذي يُكشف فيه ذلك. ثم يعود ليقتصّ من الرجل الذي ألقاه في النار.",
     },
     related: [
       { id: "captain-america", kind: "enemy" },
@@ -14426,7 +14426,7 @@ const antagonists: CharacterDraft[] = [
       },
       {
         en: "HYDRA underneath it, for decades",
-        ar: "وهايدرا تحته، لعقود",
+        ar: "وتحته هايدرا منذ عقود",
       },
       {
         en: "Ordered Fury killed",
@@ -14438,16 +14438,16 @@ const antagonists: CharacterDraft[] = [
       },
       {
         en: "A badge nobody questions",
-        ar: "شارة لا يشكك فيها أحد",
+        ar: "شارة لا يجرؤ أحد على مساءلتها",
       },
       {
         en: "Never fires a shot himself",
-        ar: "ولا يطلق رصاصة بنفسه",
+        ar: "لا يطلق رصاصة بنفسه",
       },
     ],
     origin: {
       en: "A senior S.H.I.E.L.D. official and a friend of Nick Fury's, who declined a Nobel Peace Prize and believes order is worth any price. He has been building the machinery to impose it for forty years.",
-      ar: "مسؤول رفيع في شيلد وصديق لنيك فيوري، رفض جائزة نوبل للسلام ويؤمن بأن النظام يستحق أي ثمن. وقد أمضى أربعين عامًا يبني الآلة التي تفرضه.",
+      ar: "مسؤول رفيع في شيلد وصديق لنيك فيوري، رفض جائزة نوبل للسلام، ويؤمن بأن النظام يستحق أي ثمن. ومنذ أربعين عامًا وهو يبني الآلة التي ستفرضه.",
     },
     related: [
       { id: "captain-america", kind: "enemy" },
@@ -14465,13 +14465,13 @@ const antagonists: CharacterDraft[] = [
     species: "Human",
     magicSchools: ["eldritch"],
     powers: [
-      { en: "Mirror-dimension combat", ar: "قتال في بُعد المرآة" },
+      { en: "Mirror-dimension combat", ar: "القتال في بُعد المرآة" },
       { en: "Space folding", ar: "طيّ المكان" },
-      { en: "Borrowed from the Dark Dimension", ar: "اقترض من البُعد المظلم" },
+      { en: "Borrowed from the Dark Dimension", ar: "قوة مستعارة من البُعد المظلم" },
     ],
     origin: {
       en: "A student of the Ancient One who read the same book she did and reached a different conclusion about death. He takes three pages and the argument that goes with them.",
-      ar: "تلميذ لدى القديمة قرأ الكتاب نفسه الذي قرأته، فوصل إلى استنتاج مختلف عن الموت. أخذ ثلاث صفحات، وأخذ معها الحجّة.",
+      ar: "تلميذ لدى القديمة قرأ الكتاب نفسه الذي قرأته، لكنه خرج باستنتاج مختلف عن الموت. فأخذ ثلاث صفحات، وأخذ معها الحجّة.",
     },
     related: [
       { id: "doctor-strange", kind: "enemy" },
@@ -14492,32 +14492,32 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Genetically engineered to be perfect",
-        ar: "هُندست وراثيًا لتكون مثالية",
+        ar: "مهندَسة وراثيًا لتكون كاملة",
       },
       {
         en: "Strength, durability and longevity",
-        ar: "قوة وصلابة وطول عمر",
+        ar: "قوة وصلابة وعمر مديد",
       },
       {
         en: "Energy manipulation, at her command",
-        ar: "تحكم بالطاقة، طوع أمرها",
+        ar: "تتحكم بالطاقة كما تشاء",
       },
       {
         en: "In the comics, near-Warlock power",
-        ar: "في القصص، قوة تقارب وارلوك",
+        ar: "في القصص المصوّرة، قوة تقارب آدم وارلوك",
       },
       {
         en: "Cosmic awareness, and matter control",
-        ar: "وعي كوني، وتحكم بالمادة",
+        ar: "وعي كوني، وسيطرة على المادة",
       },
       {
         en: "Created Adam to destroy the Guardians",
-        ar: "خلقت آدم ليدمر الحراس",
+        ar: "صنعت آدم ليقضي على حرّاس المجرة",
       },
     ],
     origin: {
       en: "The high priestess of a people who breed themselves in pods to be perfect, and who take a theft from their vault as a personal insult. She builds a weapon to answer it.",
-      ar: "كاهنة عليا لشعب يستولد نفسه في حاضنات ليكون كاملًا، ويعدّ سرقة من خزائنه إهانة شخصية. فتصنع سلاحًا للردّ.",
+      ar: "الكاهنة العليا لشعب يستولد أفراده في حاضنات ليبلغوا الكمال، ويرى في سرقة من خزائنه إهانة شخصية. فتصنع سلاحًا للردّ عليها.",
     },
     related: [
       { id: "star-lord", kind: "enemy" },
@@ -14539,12 +14539,12 @@ const antagonists: CharacterDraft[] = [
       { en: "Shadow monsters", ar: "وحوش من الظل" },
       {
         en: "Cannot be lied to about gods",
-        ar: "لا يُكذَب عليه في أمر الآلهة",
+        ar: "لا تنطلي عليه كذبة عن الآلهة",
       },
     ],
     origin: {
       en: "A man who crossed a desert praying for his daughter and buried her anyway, then found the god he had prayed to laughing. A sword finds him at the worst possible moment and agrees with him.",
-      ar: "رجل قطع صحراء داعيًا لأجل ابنته ثم دفنها رغم ذلك، فوجد الإله الذي دعاه يضحك. يجده سيف في أسوأ لحظة ممكنة، ويوافقه الرأي.",
+      ar: "رجل عبر صحراء يدعو لابنته، ثم دفنها رغم دعائه، ليجد الإله الذي دعاه يضحك. يعثر عليه سيف في أسوأ لحظة ممكنة، ويوافقه الرأي.",
     },
     related: [{ id: "thor", kind: "enemy" }],
   },
@@ -14564,28 +14564,28 @@ const antagonists: CharacterDraft[] = [
       },
       {
         en: "Chemical control over every Widow",
-        ar: "سيطرة كيميائية على كل أرملة",
+        ar: "سيطرة كيميائية على كل الأرامل",
       },
       {
         en: "An army of assassins he owns",
-        ar: "جيش من القاتلات يملكه",
+        ar: "يملك جيشًا من القاتلات",
       },
       {
         en: "Pheromone locks nobody can break",
-        ar: "أقفال فيرومونية لا تُكسر",
+        ar: "أقفال فيرومونية يستحيل كسرها",
       },
       {
         en: "Never seen, and never caught",
-        ar: "لا يُرى، ولا يُمسك",
+        ar: "لم يُرَ يومًا، ولم يُقبض عليه",
       },
       {
         en: "No powers, and the worst man here",
-        ar: "بلا قدرات، وأسوأ رجل هنا",
+        ar: "بلا قدرات، وأسوأ رجل في هذه القائمة",
       },
     ],
     origin: {
       en: "The man who built the Red Room and the widows inside it, and who has spent decades convincing the world he is a story. His only real defence is that nobody believes he exists.",
-      ar: "الرجل الذي بنى الغرفة الحمراء والأرامل داخلها، وأمضى عقودًا يقنع العالم بأنه مجرد حكاية. دفاعه الحقيقي الوحيد أن لا أحد يصدّق وجوده.",
+      ar: "الرجل الذي بنى الغرفة الحمراء والأرامل داخلها، وأمضى عقودًا يقنع العالم بأنه مجرد حكاية. ودفاعه الحقيقي الوحيد أن لا أحد يصدّق وجوده.",
     },
     related: [{ id: "black-widow", kind: "enemy" }],
   },
@@ -14600,12 +14600,12 @@ const antagonists: CharacterDraft[] = [
     species: "Kree",
     powers: [
       { en: "The Universal Weapon", ar: "السلاح الكوني" },
-      { en: "A bangle of her own", ar: "سوار خاصّ بها" },
-      { en: "Tears holes between places", ar: "تمزّق ثقوبًا بين الأماكن" },
+      { en: "A bangle of her own", ar: "سوار يخصّها" },
+      { en: "Tears holes between places", ar: "تفتح ثغرات بين الأماكن" },
     ],
     origin: {
       en: "A Kree accuser inheriting a dying world and a grievance older than she is, who goes looking for the person she holds responsible and takes what that world needs on the way.",
-      ar: "متّهِمة كريّة ورثت عالمًا يحتضر وضغينة أقدم منها، فذهبت تبحث عمّن تحمّله المسؤولية، وأخذت في طريقها ما يحتاجه ذلك العالم.",
+      ar: "متّهِمة من الكري ترث عالمًا يحتضر وضغينة أقدم منها، فتخرج بحثًا عمّن تحمّله المسؤولية، وتأخذ في طريقها ما يحتاجه عالمها.",
     },
     related: [{ id: "captain-marvel", kind: "enemy" }],
   },
@@ -14621,23 +14621,23 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Kree physiology, denser than a human's",
-        ar: "بنية كري، أكثف من بنية البشر",
+        ar: "بنية كري أكثف من أجساد البشر",
       },
       {
         en: "Strength, durability and reflexes with it",
-        ar: "قوة وصلابة وردود فعل معها",
+        ar: "ومعها قوة وصلابة وردود فعل",
       },
       {
         en: "A master strategist and pilot",
-        ar: "استراتيجي وطيّار بارع",
+        ar: "استراتيجي بارع وطيار ماهر",
       },
       {
         en: "Kree weaponry, and he knows all of it",
-        ar: "أسلحة كري، ويعرفها كلها",
+        ar: "يعرف أسلحة الكري كلها",
       },
       {
         en: "Drew power from a Kree energy source",
-        ar: "استمد قوته من مصدر طاقة كري",
+        ar: "يستمد قوته من مصدر طاقة كري",
       },
       {
         en: "Trained Carol Danvers, and lied to her",
@@ -14646,7 +14646,7 @@ const antagonists: CharacterDraft[] = [
     ],
     origin: {
       en: "A Kree commander and mentor who taught his best soldier that her strength was a gift he could withdraw. Everything he told her about where she came from was chosen carefully.",
-      ar: "قائد كريّ ومعلّم علّم أفضل جنوده أن قوّتها هبة يستطيع سحبها. وكل ما أخبرها به عن أصلها كان مُنتقى بعناية.",
+      ar: "قائد من الكري ومعلّم، أقنع أفضل جنوده بأن قوتها هبة منه يستطيع استردادها. وكل ما أخبرها به عن أصلها كان منتقى بعناية.",
     },
     related: [{ id: "captain-marvel", kind: "enemy" }],
   },
@@ -14662,20 +14662,20 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Telepathy at Xavier's level, without limit",
-        ar: "تخاطر بمستوى إكزافييه، بلا حد",
+        ar: "تخاطر بمستوى إكزافييه، بلا حدود",
       },
       {
         en: "Takes a mind, and rules the Void with it",
-        ar: "تستولي على عقل، وتحكم بالفراغ به",
+        ar: "تستولي على عقل، وتحكم به الفراغ",
       },
-      { en: "Telekinesis that stops missiles", ar: "تحريك ذهني يوقف الصواريخ" },
+      { en: "Telekinesis that stops missiles", ar: "تحرّك الأشياء بعقلها وتوقف الصواريخ" },
       {
         en: "Breaks a genome down at the molecular level",
-        ar: "تفكك الجينوم على المستوى الجزيئي",
+        ar: "تفكّك الجينوم على المستوى الجزيئي",
       },
       {
         en: "Builds herself a body from copied DNA",
-        ar: "تبني لنفسها جسدًا من حمض نووي منسوخ",
+        ar: "تصنع لنفسها جسدًا من حمض نووي منسوخ",
       },
       {
         en: "Killed sixteen million on Genosha",
@@ -14684,7 +14684,7 @@ const antagonists: CharacterDraft[] = [
     ],
     origin: {
       en: "Charles Xavier's twin, who he tried to strangle in the womb and who never forgot it. She holds court at the end of the multiverse, where everything discarded eventually arrives.",
-      ar: "توأم تشارلز إكزافير التي حاول خنقها في الرحم، ولم تنسَ ذلك قط. تجلس على عرشها في نهاية الأكوان، حيث يصل كل ما يُلقى به آخر الأمر.",
+      ar: "توأم تشارلز إكزافييه، حاول خنقها في الرحم، ولم تنسَ ذلك قط. تعقد مجلسها في أقصى الأكوان المتعددة، حيث ينتهي كل ما يُستغنى عنه.",
     },
     related: [
       { id: "professor-x", kind: "family" },
@@ -14707,15 +14707,15 @@ const antagonists: CharacterDraft[] = [
          reach a power described that obliquely. The vocabulary was not the
          problem here; the record was. It says mind control now, and keeps the
          line that makes him frightening. */
-      { en: "Mind control by voice alone", ar: "سيطرة ذهنية بالصوت وحده" },
-      { en: "Anyone who hears him obeys", ar: "كل من يسمعه يُطيع" },
+      { en: "Mind control by voice alone", ar: "سيطرة على العقول بالصوت وحده" },
+      { en: "Anyone who hears him obeys", ar: "كل من يسمعه يطيع" },
       { en: "Says a thing and it is done", ar: "يقول الشيء فيكون" },
-      { en: "A virus carried in the breath", ar: "فيروس يحمله النَفَس" },
+      { en: "A virus carried in the breath", ar: "فيروس ينتقل مع أنفاسه" },
       { en: "No memory of consent", ar: "لا ذكرى لأي موافقة" },
     ],
     origin: {
       en: "A man whose voice removes the possibility of saying no, and who has never in his life had to ask for anything. He has decided that the woman who got away belongs to him.",
-      ar: "رجل يمحو صوته إمكانية الرفض، ولم يضطر يومًا في حياته أن يطلب شيئًا. وقد قرّر أن المرأة التي أفلتت منه ملكٌ له.",
+      ar: "رجل يمحو صوته كل قدرة على الرفض، ولم يضطر في حياته قط إلى أن يطلب شيئًا. وقد قرّر أن المرأة التي أفلتت منه ملك له.",
     },
     related: [{ id: "jessica-jones", kind: "enemy" }],
   },
@@ -14731,11 +14731,11 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Chi-focused strike, like the Fist",
-        ar: "ضربة مركّزة بالتشي، كالقبضة",
+        ar: "ضربة يركّز فيها التشي، كالقبضة",
       },
       {
         en: "Trained in K'un-Lun from a child",
-        ar: "تدرب في كون-لون منذ الصغر",
+        ar: "تدرّب في كون-لون منذ صغره",
       },
       {
         en: "Beat Danny Rand more than once",
@@ -14743,20 +14743,20 @@ const antagonists: CharacterDraft[] = [
       },
       {
         en: "Took the Iron Fist for himself",
-        ar: "انتزع القبضة الحديدية لنفسه",
+        ar: "انتزع قوة آيرون فيست لنفسه",
       },
       {
         en: "A martial artist without equal there",
-        ar: "فنان قتال لا ند له هناك",
+        ar: "بارع في فنون القتال، لا ندّ له هناك",
       },
       {
         en: "Steel Serpent, and he earned it",
-        ar: "الأفعى الفولاذية، وقد استحقها",
+        ar: "«الأفعى الفولاذية»، وقد استحق اللقب",
       },
     ],
     origin: {
       en: "The best student K'un-Lun had, who watched the honour he had trained his whole life for go to an outsider who then abandoned it. He comes to take it back.",
-      ar: "أفضل تلميذ في كون-لون، رأى الشرف الذي تدرّب لأجله طوال عمره يذهب إلى غريب ثم يتخلّى عنه. فجاء يستردّه.",
+      ar: "أفضل تلميذ عرفته كون-لون، رأى الشرف الذي أفنى عمره يتدرّب لنيله يذهب إلى غريب تخلّى عنه بعد ذلك. وها هو يأتي ليستردّه.",
     },
     related: [{ id: "iron-fist", kind: "enemy" }],
   },
@@ -14778,7 +14778,7 @@ const antagonists: CharacterDraft[] = [
     ],
     origin: {
       en: "The sorcerer who takes Strange in and teaches him the rules, and who then learns that his teacher had been breaking them the whole time. He concludes the world has too many sorcerers in it.",
-      ar: "الساحر الذي استقبل سترينج وعلّمه القواعد، ثم اكتشف أن معلّمته كانت تخرقها طوال الوقت. فخلص إلى أن في العالم سحرة أكثر مما ينبغي.",
+      ar: "الساحر الذي يحتضن سترينج ويعلّمه القواعد، ثم يكتشف أن معلّمته كانت تخرقها طوال الوقت. فيخلص إلى أن العالم يعجّ بسحرة أكثر مما ينبغي.",
     },
     related: [
       { id: "doctor-strange", kind: "enemy" },
@@ -14797,11 +14797,11 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Runs Weapon X",
-        ar: "يدير ويبون إكس",
+        ar: "يدير برنامج ويبون إكس",
       },
       {
         en: "Built the adamantium process",
-        ar: "بنى عملية الأدامانتيوم",
+        ar: "طوّر عملية الأدامانتيوم",
       },
       {
         en: "Commands a private army",
@@ -14809,11 +14809,11 @@ const antagonists: CharacterDraft[] = [
       },
       {
         en: "Mind-control serum from his own son",
-        ar: "مصل سيطرة عقلية من ابنه",
+        ar: "مصل للسيطرة العقلية مستخلص من ابنه",
       },
       {
         en: "Sent Sentinels after children",
-        ar: "أرسل الحراس خلف أطفال",
+        ar: "أطلق الحُرّاس خلف الأطفال",
       },
       {
         en: "A soldier with a government budget",
@@ -14822,7 +14822,7 @@ const antagonists: CharacterDraft[] = [
     ],
     origin: {
       en: "A military scientist who blames mutants for what happened to his family and has spent his career weaponising them anyway. His best work is a man who cannot remember agreeing to it.",
-      ar: "عالم عسكري يحمّل المتحوّلين وزر ما حلّ بعائلته، وأمضى مسيرته رغم ذلك يحوّلهم إلى أسلحة. أفضل أعماله رجل لا يذكر أنه وافق على شيء.",
+      ar: "عالِم عسكري يحمّل المتحوّلين ذنب ما حلّ بعائلته، ومع ذلك أمضى مسيرته يحوّلهم إلى أسلحة. وأفضل أعماله رجل لا يذكر أنه وافق على أي من ذلك.",
     },
     related: [
       { id: "wolverine", kind: "enemy" },
@@ -14839,13 +14839,13 @@ const antagonists: CharacterDraft[] = [
     universe: ["fox"],
     species: "Human",
     powers: [
-      { en: "Adamantium armour", ar: "درع من الأداماتيوم" },
+      { en: "Adamantium armour", ar: "درع من الأدامانتيوم" },
       { en: "A heated blade", ar: "نصل محمّى" },
-      { en: "Wants what cannot be given", ar: "يريد ما لا يُوهب" },
+      { en: "Wants what cannot be given", ar: "يريد ما لا يُعطى" },
     ],
     origin: {
       en: "A dying industrialist inside a suit of adamantium, who owes his life to a soldier at Nagasaki and has spent seventy years working out how to take that soldier's in return.",
-      ar: "صناعي يحتضر داخل بذلة من الأداماتيوم، يدين بحياته لجندي في ناغازاكي، وأمضى سبعين عامًا يفكّر كيف يأخذ حياة ذلك الجندي بدلًا منها.",
+      ar: "صناعي يحتضر داخل بذلة من الأدامانتيوم، يدين بحياته لجندي في ناغازاكي، وقد أمضى سبعين عامًا يدبّر كيف يأخذ حياة ذلك الجندي في المقابل.",
     },
     related: [{ id: "wolverine", kind: "enemy" }],
   },
@@ -14861,32 +14861,32 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "No powers. That is the point of her",
-        ar: "بلا قدرات، وهذا هو المقصود",
+        ar: "بلا قدرات، وهنا بيت القصيد",
       },
       {
         en: "A chemist who coats a blade in venom",
-        ar: "كيميائية تطلي النصل بالسم",
+        ar: "كيميائية تطلي نصلها بالسم",
       },
       {
         en: "Poison darts, and gas when she needs it",
-        ar: "سهام سامة، وغاز عند الحاجة",
+        ar: "سهام مسمومة، وغاز عند الحاجة",
       },
       {
         en: "A master strategist and assassin",
-        ar: "استراتيجية بارعة وقاتلة",
+        ar: "استراتيجية بارعة وقاتلة محترفة",
       },
       {
         en: "Kept youthful by means nobody records",
-        ar: "تبقى شابة بوسائل لا تُدوَّن",
+        ar: "تحتفظ بشبابها بوسائل لا يوثّقها أحد",
       },
       {
         en: "Ran Hydra, more than once",
-        ar: "قادت هايدرا، أكثر من مرة",
+        ar: "قادت هايدرا أكثر من مرة",
       },
     ],
     origin: {
       en: "A toxicologist who cannot be poisoned and has built a career on the fact, working for whoever is paying to keep a dying man alive long enough to finish what he started.",
-      ar: "عالمة سموم لا تتأثر بالسمّ، وبنت مسيرتها على ذلك، تعمل لدى من يدفع لإبقاء رجل يحتضر حيًّا حتى يُتمّ ما بدأه.",
+      ar: "عالمة سموم لا يؤثر فيها السم، وبنت مسيرتها كلها على ذلك. تعمل لمن يدفع لها لتُبقي رجلًا يحتضر على قيد الحياة حتى يُتمّ ما بدأه.",
     },
     related: [
       { id: "wolverine", kind: "enemy" },
@@ -14905,32 +14905,32 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Feels no pain. The nerves were removed",
-        ar: "لا يشعر بالألم، فقد نُزعت أعصابه",
+        ar: "لا يشعر بالألم، فقد أُزيلت أعصابه",
       },
       {
         en: "Strength and reflexes from the programme",
-        ar: "قوة وردود فعل من البرنامج",
+        ar: "قوة وردود فعل اكتسبها من البرنامج",
       },
       {
         en: "Speed and agility via implants",
-        ar: "سرعة ورشاقة عبر زرعات",
+        ar: "سرعة ورشاقة بفضل زرعات",
       },
       {
         en: "Heals faster than he should",
-        ar: "يشفى أسرع مما ينبغي",
+        ar: "يُشفى أسرع مما ينبغي",
       },
       {
         en: "Takes injury and keeps working",
-        ar: "يتلقى الإصابة ويواصل",
+        ar: "يتلقى الإصابة ويواصل عمله",
       },
       {
         en: "A methodical enforcer, not a brawler",
-        ar: "منفّذ منهجي، لا مشاكس",
+        ar: "منفّذ منهجي، لا مشاجر",
       },
     ],
     origin: {
       en: "The man who runs the programme that turns dying people into weapons by torturing them until something mutates. He took a mercenary's face and finds the joke has followed him home.",
-      ar: "الرجل الذي يدير البرنامج الذي يحوّل المحتضرين إلى أسلحة بتعذيبهم حتى يتحوّر فيهم شيء. أخذ وجه مرتزق، فوجد النكتة تلاحقه إلى بيته.",
+      ar: "يدير البرنامج الذي يحوّل المحتضرين إلى أسلحة، فيعذّبهم حتى يتحوّر فيهم شيء ما. سلب مرتزقًا وجهه، فإذا بالنكتة تلاحقه حتى بيته.",
     },
     related: [{ id: "deadpool", kind: "enemy" }],
   },
@@ -14946,32 +14946,32 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Designed the Sentinels",
-        ar: "صمم الحراس",
+        ar: "صمّم الحُرّاس",
       },
       {
         en: "Robots that hunt a gene",
-        ar: "آليون يطاردون جينًا",
+        ar: "آليون يطاردون جينًا بعينه",
       },
       {
         en: "They adapt to whatever they fight",
-        ar: "يتكيفون مع كل ما يقاتلونه",
+        ar: "يتكيّفون مع أي خصم يواجهونه",
       },
       {
         en: "Built them in the hundreds",
-        ar: "بناهم بالمئات",
+        ar: "صنعهم بالمئات",
       },
       {
         en: "A military contract behind all of it",
-        ar: "عقد عسكري وراء ذلك كله",
+        ar: "وراء ذلك كله عقد عسكري",
       },
       {
         en: "Killed by the thing he warned about",
-        ar: "قتله الشيء الذي حذّر منه",
+        ar: "قتله ما حذّر منه",
       },
     ],
     origin: {
       en: "A weapons designer who looked at mutants and saw the one thing that could make humanity stop fighting itself. His argument is that he is trying to save everyone, and he means it.",
-      ar: "مصمّم أسلحة نظر إلى المتحوّلين فرأى الشيء الوحيد القادر على إيقاف البشرية عن قتال نفسها. حجّته أنه يحاول إنقاذ الجميع، وهو يعنيها.",
+      ar: "مصمم أسلحة نظر إلى المتحوّلين فرأى فيهم الشيء الوحيد الذي قد يجعل البشرية تكفّ عن قتال نفسها. حجته أنه يحاول إنقاذ الجميع، وهو صادق في ذلك.",
     },
     related: [
       { id: "mystique", kind: "enemy" },
@@ -14990,23 +14990,23 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "The Cosmic Control Rod does most of it",
-        ar: "قضيب التحكم الكوني يفعل معظمه",
+        ar: "قضيب التحكم الكوني يتكفّل بمعظم العمل",
       },
-      { en: "Blasts measured in megatons", ar: "طلقات تُقاس بالميغاطن" },
+      { en: "Blasts measured in megatons", ar: "ضربات تُقاس بالميغاطن" },
       {
         en: "Molecular control, and force absorption",
-        ar: "تحكم جزيئي وامتصاص للقوة",
+        ar: "تحكم جزيئي، وامتصاص للقوة",
       },
       { en: "Commands the Annihilation Wave", ar: "يقود موجة الإبادة" },
       {
         en: "Every Negative Zone native must obey it",
-        ar: "كل أهل المنطقة السالبة يطيعونه",
+        ar: "على كل أهل المنطقة السالبة طاعته",
       },
-      { en: "Take the Rod and he collapses", ar: "انزع القضيب فينهار" },
+      { en: "Take the Rod and he collapses", ar: "انتزع القضيب منه فينهار" },
     ],
     origin: {
       en: "The ruler of the Negative Zone, whose entire existence is organised around not dying, and whose answer to anything that might threaten that is an army the size of a galaxy.",
-      ar: "حاكم المنطقة السالبة، وجوده كله منظّم حول ألّا يموت، وجوابه على أي شيء قد يهدّد ذلك جيش بحجم مجرّة.",
+      ar: "حاكم المنطقة السالبة، تدور حياته كلها حول ألّا يموت، وردّه على أي شيء قد يهدد ذلك جيش بحجم مجرّة.",
     },
     related: [{ id: "mister-fantastic", kind: "enemy" }],
   },
@@ -15022,11 +15022,11 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Commands the Moloids, in their thousands",
-        ar: "يأمر المولويد، بالآلاف",
+        ar: "يأمر المولويد بالآلاف",
       },
       {
         en: "Subterranean monsters answer to him",
-        ar: "وحوش جوفية تأتمر بأمره",
+        ar: "وحوش باطن الأرض رهن إشارته",
       },
       {
         en: "A staff that fires energy",
@@ -15042,12 +15042,12 @@ const antagonists: CharacterDraft[] = [
       },
       {
         en: "Nearly blind, and it never stops him",
-        ar: "شبه أعمى، ولم يوقفه ذلك قط",
+        ar: "شبه أعمى، ولم يعقه ذلك قط",
       },
     ],
     origin: {
       en: "A scientist the surface world dismissed, who went down instead of out and found a kingdom nobody was using. He has not forgotten who laughed.",
-      ar: "عالِم رفضه عالم السطح، فنزل بدل أن يخرج، فوجد مملكة لا يستخدمها أحد. وهو لم ينسَ من ضحك.",
+      ar: "عالِم استخفّ به عالَم السطح، فاختار أن ينزل بدل أن يرحل، ووجد مملكة لم يكن أحد يستعملها. ولم ينسَ من ضحك عليه.",
     },
     related: [{ id: "mister-fantastic", kind: "enemy" }],
   },
@@ -15064,11 +15064,11 @@ const antagonists: CharacterDraft[] = [
     powers: [
       { en: "Son of Mephisto", ar: "ابن مفيستو" },
       { en: "Takes the souls of the damned", ar: "يأخذ أرواح الملعونين" },
-      { en: "Wants his father's chair", ar: "يريد كرسي أبيه" },
+      { en: "Wants his father's chair", ar: "يطمع في كرسي أبيه" },
     ],
     origin: {
       en: "Mephisto's son, who finds his father's arrangements too patient and goes looking for a contract that would let him take a thousand souls at once.",
-      ar: "ابن مفيستو، وجد ترتيبات أبيه أكثر صبرًا مما ينبغي، فذهب يبحث عن عقد يتيح له أخذ ألف روح دفعة واحدة.",
+      ar: "ابن مفيستو، يرى في ترتيبات أبيه صبرًا زائدًا، فيبحث عن عقد يتيح له أن يحصد ألف روح دفعة واحدة.",
     },
     related: [
       { id: "ghost-rider", kind: "enemy" },
@@ -15087,12 +15087,12 @@ const antagonists: CharacterDraft[] = [
     magicSchools: ["infernal"],
     powers: [
       { en: "Turned, not born", ar: "تحوّل ولم يُولد" },
-      { en: "Reads the old blood scriptures", ar: "يقرأ كتب الدم القديمة" },
+      { en: "Reads the old blood scriptures", ar: "يقرأ أسفار الدم القديمة" },
       { en: "Wants to be a god", ar: "يريد أن يصير إلهًا" },
     ],
     origin: {
       en: "A vampire who was made rather than born, and who is therefore excluded from everything the pure-blood houses run. He decides to end the argument by summoning the thing they all pray to.",
-      ar: "مصّاص دماء صُنع ولم يُولد، ولذلك يُستبعد من كل ما تديره بيوت الدم النقي. فقرّر أن ينهي الجدال باستحضار ما يصلّون له جميعًا.",
+      ar: "مصّاص دماء صُنع ولم يُولد، ولذلك يُستبعد من كل ما تديره بيوت الدم النقي. فيقرّر أن يحسم الجدال باستحضار ما يتعبّدون له جميعًا.",
     },
     related: [{ id: "blade", kind: "enemy" }],
   },
@@ -15109,11 +15109,11 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "A master assassin of the Hand",
-        ar: "قاتل بارع من اليد",
+        ar: "قاتل بارع من «اليد»",
       },
       {
         en: "The kyoketsu-shoge, a bladed chain",
-        ar: "الكيوكيتسو-شوغي، سلسلة ذات نصل",
+        ar: "الكيوكيتسو-شوغي، سلسلة بنصل",
       },
       {
         en: "Moves silently, and strikes from ambush",
@@ -15121,20 +15121,20 @@ const antagonists: CharacterDraft[] = [
       },
       {
         en: "Resurrected by the Hand, more than once",
-        ar: "أحيته اليد، أكثر من مرة",
+        ar: "أعادته «اليد» إلى الحياة أكثر من مرة",
       },
       {
         en: "Decades of combat behind him",
-        ar: "عقود من القتال وراءه",
+        ar: "خلفه عقود من القتال",
       },
       {
         en: "Leads, and is rarely seen leading",
-        ar: "يقود، ونادرًا ما يُرى قائدًا",
+        ar: "يقود، ونادرًا ما يظهر في الواجهة",
       },
     ],
     origin: {
       en: "The Hand's man in New York, who runs a construction empire as cover and treats the man in the mask as an administrative problem until he stops being one.",
-      ar: "رجل «اليد» في نيويورك، يدير إمبراطورية إنشاءات كغطاء، ويعامل الرجل المقنّع كمشكلة إدارية إلى أن يكفّ عن كونها كذلك.",
+      ar: "رجل «اليد» في نيويورك، يدير إمبراطورية إنشاءات غطاءً لنشاطه، ويعامل الرجل المقنّع كمشكلة إدارية، إلى أن يكفّ عن كونه كذلك.",
     },
     related: [
       { id: "daredevil", kind: "enemy" },
@@ -15153,32 +15153,32 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "Paints in blood, and it is his own art",
-        ar: "يرسم بالدم، وهو فنه",
+        ar: "يرسم بالدم، وهذا فنّه",
       },
       {
         en: "Cuts the vocal cords of anyone near",
-        ar: "يقطع أحبال من حوله الصوتية",
+        ar: "يقطع الأحبال الصوتية لمن حوله",
       },
       {
         en: "Silence follows him into a room",
-        ar: "الصمت يتبعه إلى الغرفة",
+        ar: "الصمت يرافقه أينما دخل",
       },
       {
         en: "Heals from wounds that should end him",
-        ar: "يشفى من جراح كانت لتنهيه",
+        ar: "يُشفى من جراح كان يجب أن تقتله",
       },
       {
         en: "Moves without making a sound",
-        ar: "يتحرك دون صوت",
+        ar: "يتحرك دون أن يُصدر صوتًا",
       },
       {
         en: "Kills for the composition of it",
-        ar: "يقتل لأجل التكوين",
+        ar: "يقتل من أجل اللوحة",
       },
     ],
     origin: {
       en: "A serial killer who treats the city as a gallery and its people as pigment, and who has never once considered that he might be doing something wrong.",
-      ar: "قاتل متسلسل يعامل المدينة كصالة عرض وأهلها كأصباغ، ولم يخطر بباله يومًا أنه قد يفعل شيئًا خاطئًا.",
+      ar: "قاتل متسلسل يرى المدينة معرضًا فنيًا وأهلها ألوانًا، ولم يخطر له قط أنه ربما يرتكب خطأ.",
     },
     related: [{ id: "daredevil", kind: "enemy" }],
   },
@@ -15195,32 +15195,32 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "A million years of Kree minds, pooled",
-        ar: "مليون عام من عقول الكري، مجموعة",
+        ar: "عقول الكري على مدى مليون عام، مجتمعة",
       },
       {
         en: "Telepathy that reaches across galaxies",
-        ar: "تخاطر يبلغ عبر المجرات",
+        ar: "تخاطر يمتد عبر المجرات",
       },
       {
         en: "Precognition, and postcognition with it",
-        ar: "استشراف، واستذكار للماضي معه",
+        ar: "يرى المستقبل، ويرى الماضي أيضًا",
       },
       {
         en: "Three Supremor bodies at a time",
-        ar: "ثلاثة أجساد سوبريمور في آن",
+        ar: "ثلاثة أجساد سوبريمور في آن واحد",
       },
       {
         en: "Designed the Inhumans and the Nega-Bands",
-        ar: "صمم الإنهيومانز وأساور النيغا",
+        ar: "صمّم الإنهيومانز وأساور النيغا",
       },
       {
         en: "Immobile, and it moves everyone else",
-        ar: "ثابت لا يتحرك، ويحرّك كل من سواه",
+        ar: "لا يتحرك، لكنه يحرّك الجميع",
       },
     ],
     origin: {
       en: "An artificial mind assembled from the greatest Kree who ever lived, which rules the empire and appears to each citizen as the person they most respect. It has been at war for a very long time.",
-      ar: "عقل اصطناعي جُمع من أعظم من عاش من الكري، يحكم الإمبراطورية ويظهر لكل مواطن في هيئة من يحترمه أكثر. وهو في حرب منذ زمن طويل جدًا.",
+      ar: "عقل اصطناعي جُمع من أعظم من عاش من الكري، يحكم الإمبراطورية ويظهر لكل مواطن في صورة أكثر من يُجلّه. وهو في حرب منذ زمن بعيد جدًا.",
     },
     related: [
       { id: "captain-marvel", kind: "enemy" },
@@ -15240,15 +15240,15 @@ const antagonists: CharacterDraft[] = [
     powers: [
       {
         en: "No powers. A ruthless businessman",
-        ar: "بلا قدرات، رجل أعمال قاسٍ",
+        ar: "بلا قدرات، رجل أعمال لا يرحم",
       },
       {
         en: "Resurrected by the Hand",
-        ar: "أحيته اليد",
+        ar: "أعادته «اليد» إلى الحياة",
       },
       {
         en: "Vitality it gave back, and a price",
-        ar: "حيوية أعادتها، وثمن لها",
+        ar: "حيوية ردّتها إليه، ولها ثمن",
       },
       {
         en: "Co-founded Rand Enterprises",
@@ -15256,16 +15256,16 @@ const antagonists: CharacterDraft[] = [
       },
       {
         en: "A schemer, and not a fighter",
-        ar: "مدبّر، لا مقاتل",
+        ar: "يدبّر المكائد، ولا يقاتل",
       },
       {
         en: "Compulsions he did not choose",
-        ar: "نزوات لم يخترها",
+        ar: "نزعات قهرية لم يخترها",
       },
     ],
     origin: {
       en: "Danny Rand's father's business partner, kept alive in a locked penthouse by people who expect to be repaid. Thirteen years of that has left very little of the man his children remember.",
-      ar: "شريك والد داني راند في العمل، أُبقي حيًّا في شقة علوية مغلقة على يد من ينتظرون السداد. ثلاثة عشر عامًا من ذلك لم تُبقِ الكثير من الرجل الذي يذكره ولداه.",
+      ar: "شريك والد داني راند، يُبقيه على قيد الحياة في شقة علوية موصدة أناسٌ ينتظرون أن يردّ لهم الدين. ثلاثة عشر عامًا على هذه الحال لم تُبقِ إلا القليل من الرجل الذي يتذكره ولداه.",
     },
     related: [{ id: "iron-fist", kind: "enemy" }],
   },
@@ -15290,14 +15290,14 @@ const livePeters: CharacterDraft[] = [
         en: "The strongest of the three at the start",
         ar: "الأقوى بين الثلاثة في البداية",
       },
-      { en: "Wall-crawling", ar: "تسلّق الجدران" },
-      { en: "Spider-sense", ar: "حاسة العنكبوت" },
+      { en: "Wall-crawling", ar: "تسلق الجدران" },
+      { en: "Spider-sense", ar: "الحاسة العنكبوتية" },
       { en: "Lifts several tons", ar: "يرفع عدة أطنان" },
-      { en: "Two decades of it, and still going", ar: "عقدان من ذلك، وما زال" },
+      { en: "Two decades of it, and still going", ar: "عقدان من البطولة، وما زال مستمرًا" },
     ],
     origin: {
       en: "The first one anybody saw. A bite at a science exhibition, an uncle who dies because of something he chose not to do, and the sentence the rest of them have been answering ever since.",
-      ar: "أول من رآه الناس. لدغة في معرض علمي، وعمّ يموت بسبب شيء اختار ألّا يفعله، والجملة التي ظل الباقون يجيبون عنها منذ ذلك الحين.",
+      ar: "كان أول من رآه الجمهور: لدغة في معرض علمي، وعمّ يموت بسبب أمر اختار ألّا يفعله، وعبارة ما زال الباقون يردّون عليها منذ ذلك الحين.",
     },
     /* VARIANTS of each other, not allies. Ally is what you are to someone
        from your own world who fights beside you; these three are the same man
@@ -15325,19 +15325,19 @@ const livePeters: CharacterDraft[] = [
       },
       {
         en: "Superhuman agility, and a fighter's speed",
-        ar: "رشاقة خارقة وسرعة مقاتل",
+        ar: "رشاقة خارقة، وسرعة مقاتل",
       },
-      { en: "Wall-crawling", ar: "تسلّق الجدران" },
-      { en: "Spider-sense", ar: "حاسة العنكبوت" },
+      { en: "Wall-crawling", ar: "تسلق الجدران" },
+      { en: "Spider-sense", ar: "الحاسة العنكبوتية" },
       { en: "Lifts several tons", ar: "يرفع عدة أطنان" },
       {
         en: "Caught the one he could not catch, later",
-        ar: "أمسك من عجز عن إمساكها، لاحقًا",
+        ar: "أمسك لاحقًا من عجز عن إمساكها",
       },
     ],
     origin: {
       en: "The one who lost Gwen. Two films and a long gap, and when he comes back it is the failure he is still carrying that the others need him for.",
-      ar: "من فقد غوين. فيلمان ثم انقطاع طويل، وحين يعود يكون الإخفاق الذي ما زال يحمله هو ما يحتاجه الآخرون منه.",
+      ar: "هو من فقد غوين. ظهر في فيلمين ثم غاب طويلًا، وحين عاد كان الإخفاق الذي ما زال يحمله هو بالضبط ما احتاجه الآخرون منه.",
     },
     related: [
       { id: "spider-man-tobey", kind: "variant", variantOrigin: "clone" },
@@ -15368,29 +15368,29 @@ const livePeters: CharacterDraft[] = [
          them. */
       {
         en: "Organic webbing, and never runs out",
-        ar: "شباك عضوية، ولا تنفد أبدًا",
+        ar: "شباك عضوية لا تنفد أبدًا",
       },
       {
         en: "Strength and speed past his own old limits",
-        ar: "قوة وسرعة تفوق حدوده القديمة",
+        ar: "قوة وسرعة تتجاوز حدوده القديمة",
       },
       {
         en: "Shattered a Scorpion stinger bare-handed",
-        ar: "حطّم لدغة سكوربيون بيد عارية",
+        ar: "حطّم إبرة سكوربيون بيديه العاريتين",
       },
       {
         en: "Senses that read a room before it moves",
-        ar: "حواس تقرأ الغرفة قبل أن تتحرك",
+        ar: "حواس تقرأ الغرفة قبل أن يتحرك أحد",
       },
       {
         en: "The black-eyed state, and the rage in it",
-        ar: "حالة العينين السوداوين، والغضب فيها",
+        ar: "حالة العينين السوداوين، والغضب الكامن فيها",
       },
-      { en: "Wore an inhibitor, then took it off", ar: "لبس كابحًا ثم نزعه" },
+      { en: "Wore an inhibitor, then took it off", ar: "ارتدى كابحًا لقدراته، ثم نزعه" },
     ],
     origin: {
       en: "Introduced in somebody else's film. A fifteen-year-old recruited into a fight between Avengers, given a suit by Tony Stark, and left at the end of it with nobody who remembers his name.",
-      ar: "قُدِّم في فيلم شخص آخر. فتى في الخامسة عشرة يُستدعى إلى شجار بين المنتقمين، يمنحه توني ستارك بذلة، ثم يُترك في النهاية دون أحد يذكر اسمه.",
+      ar: "ظهر أول مرة في فيلم بطل آخر: فتى في الخامسة عشرة يُستدعى إلى صراع بين المنتقمين، ويهديه توني ستارك بذلة، ثم يجد نفسه في النهاية بلا أحد يتذكر اسمه.",
     },
     related: [
       { id: "spider-man-tobey", kind: "variant", variantOrigin: "clone" },
@@ -15450,29 +15450,29 @@ const cosmicBeings: CharacterDraft[] = [
          reads worst. What his magic actually does was never written down. */
       {
         en: "Magic enough for any mystical feat there is",
-        ar: "سحر يكفي لأي معجزة صوفية كانت",
+        ar: "سحر لا يعجز عن أي خارقة",
       },
       {
         en: "Near-omniscient sensing: the all-seeing eye",
-        ar: "إدراك شبه كلي: العين التي ترى كل شيء",
+        ar: "إدراك شبه مطلق: العين التي ترى كل شيء",
       },
       {
         en: "Opens portals in time, and raises the dead",
-        ar: "يفتح بوابات في الزمن ويحيي الموتى",
+        ar: "يفتح بوابات عبر الزمن، ويُحيي الموتى",
       },
       {
         en: "Every Sorcerer Supreme borrows from him",
-        ar: "كل ساحر أعظم يستعير منه",
+        ar: "كل ساحر أعظم يستمد منه",
       },
       {
         en: "Exceeds Oshtur and Hoggoth combined",
         ar: "يفوق أوشتور وهوغوث مجتمعين",
       },
-      { en: "Rivals Dormammu and Galactus", ar: "يضاهي دورمامو وغالاكتوس" },
+      { en: "Rivals Dormammu and Galactus", ar: "يضاهي دورمامو وجالاكتوس" },
     ],
     origin: {
       en: "The first being on Earth to hold the title of Sorcerer Supreme, and one of the three the Vishanti are named for. The eye every later sorcerer swears by is the one he made and left behind.",
-      ar: "أول من حمل لقب الساحر الأعظم على الأرض، وأحد الثلاثة الذين سُمّي بهم الفيشانتي. والعين التي يقسم بها كل ساحر بعده هي التي صنعها وتركها وراءه.",
+      ar: "أول من حمل لقب الساحر الأعظم على الأرض، وأحد الثلاثة الذين يحمل الفيشانتي أسماءهم. أما العين التي يُقسم بها كل ساحر جاء بعده، فهو من صنعها وتركها خلفه.",
     },
     related: [{ id: "doctor-strange", kind: "ally" }],
   },
@@ -15492,24 +15492,24 @@ const cosmicBeings: CharacterDraft[] = [
         en: "Near-omnipotent in his own domain",
         ar: "شبه كلي القدرة في مملكته",
       },
-      { en: "The first master of black magic", ar: "أول أساتذة السحر الأسود" },
+      { en: "The first master of black magic", ar: "أول من أتقن السحر الأسود" },
       {
         en: "Wrote the Darkhold, and corrupts through it",
-        ar: "كتب الداركهولد ويُفسد عبره",
+        ar: "كتب الداركهولد، وبه يُفسد",
       },
       {
         en: "Possesses a host and is reborn in it",
-        ar: "يتلبّس حاملًا فيولد فيه",
+        ar: "يتلبّس جسدًا فيولد فيه من جديد",
       },
-      { en: "Spawned whole demonic races", ar: "أنجب أجناسًا شيطانية كاملة" },
+      { en: "Spawned whole demonic races", ar: "أنجب أجناسًا كاملة من الشياطين" },
       {
         en: "Bound by a pact, and looking for loopholes",
-        ar: "يقيّده عهد، وهو يبحث عن ثغرة",
+        ar: "مقيّد بعهد، ويبحث عن ثغرة فيه",
       },
     ],
     origin: {
       en: "An Elder God who wrote everything he knew into a book before the Earth had people on it, so that his knowledge would outlive his banishment. Every corruption that book has caused since is the plan working.",
-      ar: "إله قديم دوّن كل ما يعرفه في كتاب قبل أن يسكن البشر الأرض، كي تبقى معرفته بعد نفيه. وكل فساد سبّبه ذلك الكتاب منذئذٍ هو الخطة وهي تعمل.",
+      ar: "إله قديم دوّن كل ما يعرفه في كتاب قبل أن تعرف الأرض البشر، كي تبقى معرفته بعد نفيه. وكل فساد جلبه ذلك الكتاب منذ ذلك الحين ليس إلا خطته تمضي كما رسمها.",
     },
     related: [{ id: "scarlet-witch", kind: "enemy" }],
   },
@@ -15529,18 +15529,18 @@ const cosmicBeings: CharacterDraft[] = [
         en: "Rules the Dream Dimension absolutely",
         ar: "يحكم بُعد الأحلام حكمًا مطلقًا",
       },
-      { en: "Put Eternity itself to sleep", ar: "أنام الأبدية نفسها" },
-      { en: "Reaches anyone who sleeps", ar: "يبلغ كل من ينام" },
+      { en: "Put Eternity itself to sleep", ar: "أنام الأزَل نفسه" },
+      { en: "Reaches anyone who sleeps", ar: "يصل إلى كل من ينام" },
       {
         en: "Illusions, fear and stolen dreams",
-        ar: "أوهام وخوف وأحلام مسروقة",
+        ar: "أوهام ومخاوف وأحلام مسروقة",
       },
-      { en: "Immortal while anything dreams", ar: "خالد ما دام هناك من يحلم" },
-      { en: "Much weaker outside his realm", ar: "أضعف كثيرًا خارج مملكته" },
+      { en: "Immortal while anything dreams", ar: "خالد ما دام في الكون من يحلم" },
+      { en: "Much weaker outside his realm", ar: "يضعف كثيرًا خارج مملكته" },
     ],
     origin: {
       en: "The ruler of the place minds go when they sleep, who grows stronger the more he is feared. He cannot touch anyone awake, which is why he is patient.",
-      ar: "حاكم المكان الذي تذهب إليه العقول حين تنام، ويزداد قوة كلما ازداد الخوف منه. لا يستطيع لمس مستيقظ، ولهذا هو صبور.",
+      ar: "يحكم العالم الذي تمضي إليه العقول حين تنام، ويزداد قوة كلما اشتد الخوف منه. لا يقدر على المساس بمستيقظ، ولهذا تعلّم الصبر.",
     },
     related: [{ id: "doctor-strange", kind: "enemy" }],
   },
@@ -15557,15 +15557,15 @@ const cosmicBeings: CharacterDraft[] = [
     powers: [
       {
         en: "The Power Cosmic, aimed at a planet's crust",
-        ar: "القوة الكونية، مصوّبة إلى قشرة كوكب",
+        ar: "القوة الكونية، موجّهة إلى قشرة الكواكب",
       },
       {
         en: "Moves tectonic plates, and splits chasms",
-        ar: "يحرك الصفائح ويشق الهوّات",
+        ar: "يحرّك الصفائح الأرضية ويشقّ الأخاديد",
       },
       {
         en: "Lifts a landmass miles into the air",
-        ar: "يرفع كتلة يابسة أميالًا في الهواء",
+        ar: "يرفع كتلة من اليابسة أميالًا في الهواء",
       },
       {
         en: "Hurls asteroids across open space",
@@ -15573,16 +15573,16 @@ const cosmicBeings: CharacterDraft[] = [
       },
       {
         en: "An axe that cut a planet in half",
-        ar: "فأس شطر كوكبًا نصفين",
+        ar: "فأس شطرت كوكبًا نصفين",
       },
       {
         en: "Treacherous enough to be a liability",
-        ar: "غادر بما يكفي ليصير عبئًا",
+        ar: "غادر إلى حدّ يجعله عبئًا",
       },
     ],
     origin: {
       en: "A tyrant who ruled his own world by force before Galactus made him a herald, and the only one of them who took the job as a promotion. He looks for worlds to devour with more enthusiasm than his master.",
-      ar: "طاغية حكم عالمه بالقوة قبل أن يجعله جالاكتوس بشيرًا له، وهو الوحيد بينهم الذي عدّ المهمة ترقية. يبحث عن عوالم تُلتهم بحماسة تفوق حماسة سيده.",
+      ar: "طاغية حكم عالمه بالقوة قبل أن يتخذه جالاكتوس بشيرًا، والوحيد بينهم الذي رأى في المهمة ترقية. يفتّش عن العوالم التي ستُلتهم بحماسة تفوق حماسة سيده.",
     },
     related: [
       { id: "galactus", kind: "ally" },
@@ -15602,14 +15602,14 @@ const cosmicBeings: CharacterDraft[] = [
     powers: [
       {
         en: "Flame as hot as a living sun",
-        ar: "لهب بحرارة نجم حي",
+        ar: "لهب بحرارة شمس حيّة",
       },
-      { en: "Fought Thor to a standstill", ar: "قاتل ثور حتى التعادل" },
+      { en: "Fought Thor to a standstill", ar: "قاتل ثور حتى تعادلا" },
       {
         en: "A staff burning at both ends",
         ar: "عصا تشتعل من طرفيها",
       },
-      { en: "The Power Cosmic, through fire", ar: "القوة الكونية، عبر النار" },
+      { en: "The Power Cosmic, through fire", ar: "القوة الكونية، تسري نارًا" },
       { en: "Flies between stars", ar: "يطير بين النجوم" },
       {
         en: "Came looking for a friend and stayed",
@@ -15618,7 +15618,7 @@ const cosmicBeings: CharacterDraft[] = [
     ],
     origin: {
       en: "A starship officer who went looking for his lost captain and found Galactus instead, and took the job of herald as the price of the answer. Freed from it, he stayed a long way from home.",
-      ar: "ضابط سفينة فضاء خرج باحثًا عن قائده المفقود فوجد جالاكتوس، فقبل مهمة البشير ثمنًا للإجابة. وحين تحرّر منها، بقي بعيدًا عن دياره.",
+      ar: "ضابط على سفينة فضاء خرج يبحث عن قائده المفقود فوجد جالاكتوس، فقبل أن يصير بشيرًا له ثمنًا للجواب. ولمّا تحرّر من المهمة، بقي بعيدًا عن دياره.",
     },
     related: [{ id: "galactus", kind: "ally" }],
   },
@@ -15643,22 +15643,22 @@ const cosmicBeings: CharacterDraft[] = [
       { en: "Cosmic flame that destroys a star", ar: "لهب كوني يدمّر نجمًا" },
       {
         en: "Burns white-hot, and is not burned",
-        ar: "تحترق بيضاء متوهجة ولا تحترق",
+        ar: "تتوهّج بنار بيضاء ولا تحترق",
       },
-      { en: "Controls her own density", ar: "تتحكم بكثافتها" },
+      { en: "Controls her own density", ar: "تتحكم في كثافة جسدها" },
       {
         en: "Sees across spectrums other than light",
-        ar: "ترى أطيافًا غير الضوء",
+        ar: "ترى أطيافًا أبعد من الضوء المرئي",
       },
       {
         en: "Travels at light speed, and liked it",
-        ar: "تسافر بسرعة الضوء، وأحبّت ذلك",
+        ar: "تسافر بسرعة الضوء، وقد راق لها ذلك",
       },
       { en: "Morg killed her", ar: "قتلها مورغ" },
     ],
     origin: {
       en: "Johnny Storm's girlfriend, who had the same accident he did and none of his hesitation about it. She volunteered to be Galactus's herald because the alternative was watching him choose someone unwilling.",
-      ar: "حبيبة جوني ستورم، أصابها ما أصابه ولم يصبها تردده. تطوّعت لتكون بشيرة جالاكتوس لأن البديل أن تراه يختار من لا يريد.",
+      ar: "حبيبة جوني ستورم، نالها الحادث نفسه الذي ناله، ولم ينلها شيء من تردده. تطوّعت لتصير بشيرة جالاكتوس، فالبديل أن تراه يختار أحدًا رغمًا عنه.",
     },
     related: [
       { id: "human-torch", kind: "ally" },
@@ -15678,29 +15678,29 @@ const cosmicBeings: CharacterDraft[] = [
     powers: [
       {
         en: "The Power Cosmic, raised to near-godhood",
-        ar: "القوة الكونية مرفوعة لشبه ألوهية",
+        ar: "القوة الكونية، ترفعه إلى ما يقارب الألوهية",
       },
       {
         en: "Beat the Avengers and Guardians at once",
-        ar: "هزم الأفنجرز والحراس معًا",
+        ar: "هزم المنتقمين وحرّاس المجرّة معًا",
       },
       {
         en: "Warps reality and remakes beings",
-        ar: "يلوي الواقع ويعيد صنع الكائنات",
+        ar: "يلوي الواقع ويعيد تشكيل الكائنات",
       },
-      { en: "Perception close to omniscience", ar: "إدراك يقارب العلم المطلق" },
+      { en: "Perception close to omniscience", ar: "إدراك يكاد يبلغ العلم بكل شيء" },
       {
         en: "Resurrection, shields and constructs",
-        ar: "إحياء ودروع وتكوينات",
+        ar: "إحياء ودروع وبنى من طاقة",
       },
       {
         en: "Undone by his own remaining humanity",
-        ar: "أهلكته بقية إنسانيته",
+        ar: "أسقطته البقية الباقية من إنسانيته",
       },
     ],
     origin: {
       en: "A computer technician from the thirty-first century, punished by his conquerors by being welded into a machine, who later stole enough cosmic power to remake a universe he thought he could run better.",
-      ar: "فنيّ حواسيب من القرن الحادي والثلاثين، عاقبه غزاته بلحمه في آلة، ثم سرق من القوة الكونية ما يكفي لإعادة صنع كونٍ ظنّ أنه يديره أفضل.",
+      ar: "فني حواسيب من القرن الحادي والثلاثين، عاقبه غزاته بأن لحموا جسده بآلة. ثم سرق من القوة الكونية ما يكفي ليعيد صنع كونٍ ظنّ أنه أقدر على إدارته.",
     },
     related: [{ id: "galactus", kind: "enemy" }],
   },
@@ -15722,21 +15722,21 @@ const cosmicBeings: CharacterDraft[] = [
         en: "The Quantum Bands, and the Quantum Zone",
         ar: "أساور الكم، ومنطقة الكم",
       },
-      { en: "Builds anything at all out of light", ar: "يبني أي شيء من الضوء" },
+      { en: "Builds anything at all out of light", ar: "يصنع من الضوء أي شيء يشاء" },
       { en: "Absorbs energy and returns it", ar: "يمتص الطاقة ويردّها" },
       {
         en: "Flight at light speed, and through space",
-        ar: "طيران بسرعة الضوء وعبر الفضاء",
+        ar: "يطير بسرعة الضوء وعبر الفضاء",
       },
       {
         en: "Protector of the Universe, by appointment",
-        ar: "حامي الكون، بالتعيين",
+        ar: "حامي الكون، بتعيين رسمي",
       },
-      { en: "Shields nothing has broken through", ar: "دروع لم يخترقها شيء" },
+      { en: "Shields nothing has broken through", ar: "دروع لم يخترقها شيء قط" },
     ],
     origin: {
       en: "A security guard who washed out of every field programme he tried, handed a pair of alien wristbands nobody else had survived wearing. He lived because he stopped trying to force them and simply asked.",
-      ar: "حارس أمن أخفق في كل برنامج ميداني جرّبه، سُلّم زوجًا من أساور فضائية لم ينجُ أحد من ارتدائها. نجا لأنه كفّ عن إجبارها واكتفى بأن يطلب.",
+      ar: "حارس أمن أخفق في كل برنامج ميداني خاضه، ثم سُلّم سوارين فضائيين لم ينجُ أحد ممن ارتداهما. أما هو فنجا، لأنه كفّ عن إخضاعهما واكتفى بأن يطلب.",
     },
     related: [{ id: "captain-america", kind: "ally" }],
   },
@@ -15769,32 +15769,32 @@ const spiderRogues: CharacterDraft[] = [
     powers: [
       {
         en: "A steel plate for a skull",
-        ar: "صفيحة فولاذية بدل الجمجمة",
+        ar: "صفيحة فولاذية مكان الجمجمة",
       },
       {
         en: "Adamantium in the later versions",
-        ar: "أدامانتيوم في النسخ اللاحقة",
+        ar: "من الأدامانتيوم في نسخ لاحقة",
       },
       {
         en: "Charges head-first through a wall",
-        ar: "يندفع برأسه عبر جدار",
+        ar: "يقتحم الجدار برأسه",
       },
       {
         en: "The skull is essentially indestructible",
-        ar: "الجمجمة تكاد لا تُدمَّر",
+        ar: "جمجمة تكاد لا تتحطم",
       },
       {
         en: "An adamantium-laced skeleton, eventually",
-        ar: "هيكل مطليّ بالأدامانتيوم، في النهاية",
+        ar: "هيكل عظمي مكسوّ بالأدامانتيوم لاحقًا",
       },
       {
         en: "A crime boss, and a brawler with it",
-        ar: "زعيم جريمة، ومشاكس معها",
+        ar: "زعيم إجرام، ومتمرّس في العراك أيضًا",
       },
     ],
     origin: {
       en: "A gangster rebuilt after a beating with a steel alloy plate across his skull, who came out of surgery convinced he was a 1920s mob boss and has run his family that way ever since.",
-      ar: "عصابيّ أُعيد بناؤه بعد ضربٍ مبرح بصفيحة من سبيكة فولاذية فوق جمجمته، فخرج من الجراحة مقتنعًا أنه زعيم مافيا من العشرينيات، وظل يدير عائلته على ذلك النحو.",
+      ar: "رجل عصابات أُعيد ترميمه بعد ضرب مبرح بصفيحة من سبيكة فولاذية تغطي جمجمته. خرج من الجراحة مقتنعًا بأنه زعيم مافيا من عشرينيات القرن الماضي، ومنذ ذلك الحين يدير عائلته على هذا النحو.",
     },
     related: [
       { id: "kingpin", kind: "enemy" },
@@ -15811,25 +15811,25 @@ const spiderRogues: CharacterDraft[] = [
     universe: ["sony"],
     species: "Mutate",
     powers: [
-      { en: "Becomes water, entirely", ar: "يصير ماءً، بالكامل" },
+      { en: "Becomes water, entirely", ar: "يتحوّل إلى ماء بالكامل" },
       {
         en: "Cannot be held, hit or contained",
-        ar: "لا يُمسك ولا يُضرب ولا يُحتوى",
+        ar: "لا يُمسك ولا يُضرب ولا يُحبس",
       },
-      { en: "Reforms from a puddle", ar: "يتشكل من بركة" },
+      { en: "Reforms from a puddle", ar: "يعود إلى هيئته من بركة ماء" },
       {
         en: "Floods a room to drown what is in it",
-        ar: "يغرق غرفة ليخنق ما فيها",
+        ar: "يُغرق الغرفة بمن فيها",
       },
       {
         en: "Controls the water around him too",
-        ar: "يتحكم بالماء من حوله أيضًا",
+        ar: "ويتحكم أيضًا بالماء من حوله",
       },
-      { en: "Heat is what takes him apart", ar: "الحرارة هي ما يفككه" },
+      { en: "Heat is what takes him apart", ar: "الحرارة وحدها تفكّكه" },
     ],
     origin: {
       en: "A ship hand knocked overboard into an experimental discharge, who surfaced able to turn to water at will and found that nothing anyone throws at him stays thrown.",
-      ar: "بحّار سقط من سفينته في تصريفٍ تجريبي، فطفا قادرًا على التحول إلى ماء متى شاء، ووجد أن لا شيء يُلقى عليه يبقى ملقى.",
+      ar: "بحّار سقط من سفينته في تسرّبٍ تجريبي، فطفا وقد صار قادرًا على التحوّل إلى ماء متى شاء. ومنذ ذلك الحين، كل ما يُرمى به يعبره كأنه لم يكن.",
     },
     related: [
       { id: "spider-man", kind: "enemy" },
@@ -15848,19 +15848,19 @@ const spiderRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Skin of molten alloy, always burning",
-        ar: "جلد من سبيكة منصهرة، يحترق دائمًا",
+        ar: "جلد من سبيكة منصهرة لا يخمد",
       },
       { en: "Burns whatever he touches", ar: "يحرق كل ما يلمسه" },
       {
         en: "Strength and durability past human",
         ar: "قوة وصلابة تفوقان البشر",
       },
-      { en: "Radiates enough heat to melt a car", ar: "يشع حرارة تذيب سيارة" },
-      { en: "Cooling down is the hard part", ar: "التبريد هو الجزء الصعب" },
+      { en: "Radiates enough heat to melt a car", ar: "يشعّ حرارة تكفي لإذابة سيارة" },
+      { en: "Cooling down is the hard part", ar: "أن يبرد هو الجزء الأصعب" },
     ],
     origin: {
       en: "A lab assistant who stole an experimental alloy and wore it into his own skin, and now runs at a heat he cannot switch off. Staying cool enough to be near people is his whole struggle.",
-      ar: "مساعد مختبر سرق سبيكة تجريبية فاندمجت في جلده، فصار يتّقد بحرارةٍ لا يستطيع إطفاءها. وأن يبرد بما يكفي ليقترب من الناس هو صراعه كله.",
+      ar: "مساعد مختبر سرق سبيكة تجريبية فالتحمت بجلده، فصار يتّقد بحرارة لا يملك إطفاءها. وصراعه كله أن يبرد بما يكفي ليقترب من الناس.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -15876,19 +15876,19 @@ const spiderRogues: CharacterDraft[] = [
     powers: [
       {
         en: "A cyborg body, rebuilt around a brain",
-        ar: "جسد آلي، بُني حول دماغ",
+        ar: "جسد آلي بُني حول دماغه",
       },
       {
         en: "Strength and durability from it",
-        ar: "قوة وصلابة منه",
+        ar: "يستمد منه القوة والصلابة",
       },
       {
         en: "Built-in weaponry, and life support",
-        ar: "أسلحة مدمجة، ودعم حياة",
+        ar: "أسلحة مدمجة، وأجهزة تبقيه حيًّا",
       },
       {
         en: "A rejuvenation tablet, before that",
-        ar: "لوح تجديد شباب، قبل ذلك",
+        ar: "وقبل ذلك، لوح يعيد الشباب",
       },
       {
         en: "A Maggia boss for fifty years",
@@ -15896,12 +15896,12 @@ const spiderRogues: CharacterDraft[] = [
       },
       {
         en: "His organisation is the other weapon",
-        ar: "تنظيمه هو السلاح الآخر",
+        ar: "وتنظيمه سلاحه الآخر",
       },
     ],
     origin: {
       en: "An old crime boss who spent his fortune chasing ways not to die, and ended up keeping his head alive on a machine body. Every scheme he runs is about buying more time.",
-      ar: "زعيم إجرام مسنّ أنفق ثروته بحثًا عن سبيل ألا يموت، فانتهى به الأمر يُبقي رأسه حيًّا على جسدٍ آلي. وكل مكيدة يحيكها إنما هي شراء مزيد من الوقت.",
+      ar: "زعيم إجرام عجوز أنفق ثروته بحثًا عن سبيل للنجاة من الموت، فانتهى برأسٍ يبقى حيًّا فوق جسد آلي. وكل مكيدة يدبّرها غايتها أن يشتري مزيدًا من الوقت.",
     },
     related: [
       { id: "kingpin", kind: "enemy" },
@@ -15920,32 +15920,32 @@ const spiderRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Powered armour he built and rebuilds",
-        ar: "درع مؤلي بناه ويعيد بناءه",
+        ar: "درع آلي صنعه ويعيد صنعه",
       },
       {
         en: "Strength and durability from the suit",
-        ar: "قوة وصلابة من البذلة",
+        ar: "قوة وصلابة من البدلة",
       },
       {
         en: "Insectile wings and jets for flight",
-        ar: "أجنحة حشرية ونفاثات للطيران",
+        ar: "أجنحة كأجنحة الحشرات ونفاثات للطيران",
       },
       {
         en: "Electro-blasters in the gauntlets",
-        ar: "قاذفات كهربائية في القفازات",
+        ar: "قاذفات كهربائية في القفازين",
       },
       {
         en: "Suction grips, so he climbs walls",
-        ar: "قبضات شافطة، فيتسلق الجدران",
+        ar: "ماسكات شافطة تتيح له تسلق الجدران",
       },
       {
         en: "Became MACH-I, and kept improving it",
-        ar: "صار ماك-1، وواصل تحسينها",
+        ar: "صار ماك-1، وظل يطوّره",
       },
     ],
     origin: {
       en: "A mechanic good enough to build a flying battlesuit in a garage and not quite good enough to stop robbing people with it. He keeps upgrading the armour and his luck stays the same.",
-      ar: "ميكانيكي بارع بما يكفي ليصنع بدلة قتال طائرة في مرآب، وليس بارعًا بما يكفي ليكفّ عن السطو بها. يظلّ يطوّر الدرع ويظل حظه على حاله.",
+      ar: "ميكانيكي يملك من البراعة ما يصنع به بدلة قتال طائرة في مرآب، لا ما يردعه عن السطو بها. يطوّر درعه مرة بعد مرة، وحظه باقٍ على حاله.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -15961,7 +15961,7 @@ const spiderRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Never misses a throw",
-        ar: "لا يخطئ رمية قط",
+        ar: "لا تخطئ رميته أبدًا",
       },
       {
         en: "Explosive, razor and gas boomerangs",
@@ -15973,7 +15973,7 @@ const spiderRogues: CharacterDraft[] = [
       },
       {
         en: "Throws them round corners",
-        ar: "يرميها من خلف الزوايا",
+        ar: "يرميها فتلتف حول الزوايا",
       },
       {
         en: "An athlete before he was a criminal",
@@ -15981,12 +15981,12 @@ const spiderRogues: CharacterDraft[] = [
       },
       {
         en: "Talks his way out of the rest",
-        ar: "ويتكلم ليخرج من الباقي",
+        ar: "وما بقي يتخلّص منه بلسانه",
       },
     ],
     origin: {
       en: "A washed-out pitcher who turned a perfect throwing arm into a criminal career, and survives mostly by being more useful alive than dead to whoever he has just betrayed.",
-      ar: "رامي بيسبول فاشل حوّل ذراعًا لا تخطئ إلى مسيرة إجرامية، وينجو غالبًا لأنه حيًّا أنفع ممن خانهم للتوّ منه ميتًا.",
+      ar: "رامي بيسبول فاشل حوّل ذراعه التي لا تخطئ إلى مهنة في الإجرام. وينجو غالبًا لأن نفعه حيًّا لمن خانهم للتوّ أكبر من نفعه ميتًا.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -16002,7 +16002,7 @@ const spiderRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Ten tons, and faster than a sprinter",
-        ar: "عشرة أطنان، وأسرع من عدّاء",
+        ar: "يرفع عشرة أطنان، ويسبق العدّائين",
       },
       {
         en: "Claws that gnaw through soft metal",
@@ -16010,11 +16010,11 @@ const spiderRogues: CharacterDraft[] = [
       },
       {
         en: "Sees in the dark, and smells danger",
-        ar: "يرى في الظلام، ويشم الخطر",
+        ar: "يرى في الظلام، ويشمّ الخطر",
       },
       {
         en: "Commands the rats for two miles round",
-        ar: "يأمر الجرذان في محيط ميلين",
+        ar: "يأمر الجرذان على مسافة ميلين",
       },
       {
         en: "Climbs any sheer wall",
@@ -16022,12 +16022,12 @@ const spiderRogues: CharacterDraft[] = [
       },
       {
         en: "Duplicates himself into a swarm",
-        ar: "ينسخ نفسه إلى سرب",
+        ar: "يستنسخ نفسه سربًا",
       },
     ],
     origin: {
       en: "A man turned into something between a rat and a person by an experiment, who lives in the tunnels under the city and is more frightened than frightening once anyone slows down enough to see it.",
-      ar: "رجل حوّلته تجربة إلى شيء بين الجرذ والإنسان، يعيش في أنفاق المدينة، وهو مذعور أكثر مما هو مُذعِر متى تمهّل أحد بما يكفي ليرى.",
+      ar: "رجل حوّلته تجربة إلى كائن بين الجرذ والإنسان، يعيش في الأنفاق تحت المدينة. ومن يتمهّل بما يكفي ليتأمله يكتشف أنه خائف أكثر مما هو مخيف.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -16048,7 +16048,7 @@ const spiderRogues: CharacterDraft[] = [
     ],
     origin: {
       en: "The demon half of a Hobgoblin split in two, which kept the weapons and the glider and decided it was sent to punish sinners. It is the rare goblin that thinks it is the hero.",
-      ar: "النصف الشيطاني من هوبغوبلن انشطر شطرين، فاحتفظ بالسلاح والمنزلقة وقرّر أنه مُرسَل ليعاقب المذنبين. وهو الغوبلن النادر الذي يحسب نفسه البطل.",
+      ar: "حين انشطر الهوبغوبلن نصفين، احتفظ نصفه الشيطاني بالأسلحة والمنزلقة، وقرّر أنه مُرسَل لمعاقبة الخطاة. ونادرًا ما تجد غوبلن يحسب نفسه البطل.",
     },
     related: [
       { id: "spider-man", kind: "enemy" },
@@ -16067,19 +16067,19 @@ const spiderRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Builds Spider-Slayers, and better ones",
-        ar: "يبني صائدي عناكب، وأفضل",
+        ar: "يصنع صائدي العناكب، وأفضل مما سبقها",
       },
       {
         en: "An exoskeleton grafted onto himself",
-        ar: "هيكل خارجي مزروع في جسده",
+        ar: "هيكل خارجي زرعه في جسده",
       },
       {
         en: "Blades and claws that come out of it",
-        ar: "نصال ومخالب تخرج منه",
+        ar: "نصال ومخالب تبرز منه",
       },
       {
         en: "Strength and durability from the shell",
-        ar: "قوة وصلابة من القوقعة",
+        ar: "قوة وصلابة من الهيكل",
       },
       {
         en: "Controls a swarm of his own machines",
@@ -16092,7 +16092,7 @@ const spiderRogues: CharacterDraft[] = [
     ],
     origin: {
       en: "The son of the man who built the first Spider-Slayers, who blamed Spider-Man for his father's death and eventually turned himself into the machine rather than keep building them.",
-      ar: "ابن الرجل الذي بنى أوائل قاتلي العنكبوت، حمّل سبايدرمان موت أبيه، وانتهى إلى أن حوّل نفسه إلى الآلة بدل أن يظلّ يصنعها.",
+      ar: "ابن الرجل الذي صنع أوائل صائدي العناكب، حمّل سبايدر مان مسؤولية موت أبيه. وانتهى به الأمر إلى أن يصير هو الآلة بدل أن يواصل صنعها.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -16112,15 +16112,15 @@ const spiderRogues: CharacterDraft[] = [
       },
       {
         en: "A marksman, and a martial artist",
-        ar: "رامية ماهرة، وفنانة قتال",
+        ar: "قنّاصة ماهرة، وبارعة في فنون القتال",
       },
       {
         en: "A chai whip, and a vest under it",
-        ar: "سوط تشاي، وسترة تحته",
+        ar: "سوط تشاي، وسترة واقية تحته",
       },
       {
         en: "Hunts war criminals for a state",
-        ar: "تطارد مجرمي حرب لحساب دولة",
+        ar: "تطارد مجرمي الحرب لحساب دولة",
       },
       {
         en: "Commands the Wild Pack",
@@ -16128,12 +16128,12 @@ const spiderRogues: CharacterDraft[] = [
       },
       {
         en: "Paid, and principled anyway",
-        ar: "مأجورة، وذات مبدأ رغم ذلك",
+        ar: "مأجورة، لكنها صاحبة مبدأ",
       },
     ],
     origin: {
       en: "The head of a mercenary outfit and of a small nation that lives on its fees, who is neither an enemy nor a friend but whoever the contract says. She keeps her word exactly as written.",
-      ar: "رئيسة شركة مرتزقة ودولةٍ صغيرة تعيش على أتعابها، ليست عدوة ولا صديقة بل ما يقوله العقد. وتفي بكلمتها كما كُتبت تمامًا.",
+      ar: "تقود شركة مرتزقة ودولة صغيرة تعيش على أجورها، فلا هي عدوة ولا صديقة، بل ما ينصّ عليه العقد. وتفي بكلمتها حرفًا بحرف.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -16150,12 +16150,12 @@ const spiderRogues: CharacterDraft[] = [
     magicSchools: ["voodoo"],
     powers: [
       { en: "Voodoo and old rites", ar: "سحر الفودو وطقوس قديمة" },
-      { en: "Bends a hunter's will", ar: "تلوي إرادة صيّاد" },
-      { en: "Drums that carry", ar: "طبول تبلغ بعيدًا" },
+      { en: "Bends a hunter's will", ar: "تُخضع إرادة الصيّاد" },
+      { en: "Drums that carry", ar: "طبول يبلغ صداها بعيدًا" },
     ],
     origin: {
       en: "A priestess who used Kraven as her instrument for years, steering his hunts with ritual and drums. When he was gone she went on hunting in his name.",
-      ar: "كاهنة اتخذت كرايفن أداةً لها سنين، توجّه صيده بالطقوس والطبول. ولمّا مضى، مضت تصطاد باسمه.",
+      ar: "كاهنة اتخذت كرايفن الصياد أداةً لها سنوات، توجّه صيده بالطقوس وقرع الطبول. ولمّا رحل، واصلت الصيد باسمه.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -16185,32 +16185,32 @@ const namedMutants: CharacterDraft[] = [
     powers: [
       {
         en: "A psychic knife, focused to a point",
-        ar: "سكين نفسية، مركّزة إلى نقطة",
+        ar: "سكين ذهنية مركّزة في نقطة واحدة",
       },
       {
         en: "The totality of her telepathy in it",
-        ar: "كل تخاطرها فيها",
+        ar: "تحمل كل قوة تخاطرها",
       },
       {
         en: "Telepathy: reading, control, illusion",
-        ar: "تخاطر: قراءة وسيطرة وأوهام",
+        ar: "التخاطر: قراءة الأفكار والسيطرة والأوهام",
       },
       {
         en: "Telekinesis, and a telekinetic katana",
-        ar: "تحريك ذهني، وكاتانا ذهنية",
+        ar: "تحريك الأشياء بالعقل، وكاتانا ذهنية",
       },
       {
         en: "Psionic blades of solid psychic energy",
-        ar: "نصال نفسية من طاقة صلبة",
+        ar: "نصال من طاقة ذهنية صلبة",
       },
       {
         en: "A ninja, and an assassin before that",
-        ar: "نينجا، وقاتلة قبل ذلك",
+        ar: "نينجا، وقبل ذلك قاتلة مأجورة",
       },
     ],
     origin: {
       en: "A British telepath who was a model and a pilot before she was a fighter, and who spent years in a body that was not the one she was born in. The psychic knife is the focused totality of her power.",
-      ar: "قارئة أفكار بريطانية كانت عارضة وطيّارة قبل أن تصير مقاتلة، وقضت سنين في جسدٍ ليس الذي وُلدت فيه. والسكين الذهنية هي مجموع قوتها مركّزًا.",
+      ar: "متخاطرة بريطانية كانت عارضة أزياء وطيّارة قبل أن تصير مقاتلة، وعاشت سنوات في جسد غير الذي وُلدت فيه. والسكين الذهنية هي قوتها كلها مركّزة في نصل واحد.",
     },
     related: [
       { id: "professor-x", kind: "ally" },
@@ -16229,32 +16229,32 @@ const namedMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Every impact makes a duplicate of him",
-        ar: "كل ارتطام يصنع نسخة مكررة منه",
+        ar: "كل ضربة تُخرج نسخة جديدة منه",
       },
       {
         en: "Each duplicate is awake, and its own man",
-        ar: "كل نسخة واعية، وهي رجل بذاته",
+        ar: "كل نسخة واعية، ولها شخصيتها",
       },
       {
         en: "They make their own dupes on impact",
-        ar: "وهي تصنع نسخها عند الارتطام",
+        ar: "والنسخ نفسها تتكاثر حين تُضرب",
       },
       {
         en: "Reabsorbs one and keeps what it learned",
-        ar: "يعيد امتصاص نسخة فيحتفظ بما تعلمته",
+        ar: "يستعيد النسخة فيحتفظ بما تعلّمته",
       },
       {
         en: "Sent dupes off to learn law and medicine",
-        ar: "أرسل نسخًا لتتعلم القانون والطب",
+        ar: "أرسل نسخًا لتدرس القانون والطب",
       },
       {
         en: "Killing all of them is the hard part",
-        ar: "قتلها جميعًا هو الجزء الصعب",
+        ar: "الصعب أن تقتلها جميعًا",
       },
     ],
     origin: {
       en: "A mutant who splits into a duplicate whenever he is struck, and who sent his copies out to learn medicine, law and combat before absorbing them back. Being a crowd is his whole method.",
-      ar: "متحوّل ينقسم إلى نسخة كلما ضُرب، أرسل نسخه ليتعلّموا الطب والقانون والقتال ثم استعادهم. وأن يكون حشدًا هو منهجه كله.",
+      ar: "متحوّل تنشق عنه نسخة كلما تلقّى ضربة، أرسل نسخه لتدرس الطب والقانون والقتال ثم استعادها إلى جسده. فأسلوبه كله أن يكون حشدًا.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -16270,32 +16270,32 @@ const namedMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Grows excess bone all over her body",
-        ar: "ينمو العظم الزائد في كل جسدها",
+        ar: "تنمو العظام الزائدة في أنحاء جسدها",
       },
       {
         en: "Snaps it off as blades and clubs",
-        ar: "تكسره نصالًا وهراوات",
+        ar: "تكسرها لتصنع منها نصالًا وهراوات",
       },
       {
         en: "It regrows the moment she does",
-        ar: "وينبت في اللحظة نفسها",
+        ar: "وتنبت من جديد في اللحظة نفسها",
       },
       {
         en: "The protrusions armour her as well",
-        ar: "والنتوءات تدرّعها أيضًا",
+        ar: "والنتوءات تحميها كالدرع أيضًا",
       },
       {
         en: "Strength, speed and a healing factor",
-        ar: "قوة وسرعة وعامل شفاء",
+        ar: "قوة وسرعة وشفاء ذاتي سريع",
       },
       {
         en: "Two hearts, so shooting one is not enough",
-        ar: "قلبان، فإصابة أحدهما لا تكفي",
+        ar: "قلبان، فلا تكفي إصابة أحدهما",
       },
     ],
     origin: {
       en: "A Morlock raised in the tunnels beneath the city, whose bones grow through her own skin and can be pulled out as blades. She learned early that the surface world was not going to be kind.",
-      ar: "مورلوك نشأت في الأنفاق تحت المدينة، تنمو عظامها عبر جلدها وتُنتزع نصالًا. وتعلّمت مبكرًا أن عالم السطح لن يكون رحيمًا.",
+      ar: "فتاة من المورلوك نشأت في الأنفاق تحت المدينة، تنمو عظامها خارج جلدها فتنتزعها نصالًا. وتعلّمت مبكرًا ألا تنتظر رحمة من عالم السطح.",
     },
     related: [{ id: "storm", kind: "ally" }],
   },
@@ -16319,32 +16319,32 @@ const namedMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Understands any machine on sight",
-        ar: "يفهم أي آلة بمجرد رؤيتها",
+        ar: "يفهم أي آلة من النظرة الأولى",
       },
       {
         en: "Builds what should not exist yet",
-        ar: "يبني ما لا ينبغي أن يوجد بعد",
+        ar: "يبني ما لم يحن أوانه بعد",
       },
       {
         en: "Weapons, neutralisers, cybernetics",
-        ar: "أسلحة ومعطّلات وأطراف آلية",
+        ar: "أسلحة ومعطِّلات وأطراف آلية",
       },
       {
         en: "His genius is the mutation itself",
-        ar: "عبقريته هي الطفرة نفسها",
+        ar: "عبقريته هي طفرته نفسها",
       },
       {
         en: "Trained in shamanism, and works magic",
-        ar: "تدرّب على الشامانية، ويعمل السحر",
+        ar: "تدرّب على الشامانية، ويمارس السحر",
       },
       {
         en: "A combat veteran, with cybernetic limbs",
-        ar: "محارب قديم، بأطراف آلية",
+        ar: "محارب قديم بأطراف آلية",
       },
     ],
     origin: {
       en: "A Cheyenne engineer whose mutation is not a weapon but an understanding, since he looks at a machine and knows what it should be. Most of the X-Men's equipment exists because he made it.",
-      ar: "مهندس من الشايان، طفرته ليست سلاحًا بل فهمًا: ينظر إلى آلة فيعرف ما ينبغي أن تكون. ومعظم عتاد الإكس مِن أنه صنعه.",
+      ar: "مهندس من الشايان، طفرته ليست سلاحًا بل فهم: ينظر إلى الآلة فيعرف ما ينبغي أن تكون عليه. ومعظم عتاد إكس مِن موجود لأنه صنعه.",
     },
     related: [{ id: "storm", kind: "ally" }],
   },
@@ -16364,19 +16364,19 @@ const namedMutants: CharacterDraft[] = [
       },
       {
         en: "Total recall, and instant calculation",
-        ar: "ذاكرة تامة، وحساب فوري",
+        ar: "ذاكرة لا تنسى، وحساب فوري",
       },
       {
         en: "Detects a lie as it is spoken",
-        ar: "تكشف الكذبة وهي تُقال",
+        ar: "تكشف الكذبة لحظة النطق بها",
       },
       {
         en: "Jump-starts latent powers in others",
-        ar: "توقظ قدرات كامنة في الآخرين",
+        ar: "توقظ القدرات الكامنة في الآخرين",
       },
       {
         en: "A telepath as well",
-        ar: "ومتخاطرة أيضًا",
+        ar: "وتجيد التخاطر أيضًا",
       },
       {
         en: "The best spy and hacker they have",
@@ -16385,7 +16385,7 @@ const namedMutants: CharacterDraft[] = [
     ],
     origin: {
       en: "A living computer who spent decades inside the Hellfire Club as Xavier's spy, holding every detail she ever saw. She kept the secret so long that both sides had reason to doubt her.",
-      ar: "حاسوب حيّ قضت عقودًا داخل نادي هيلفاير جاسوسةً لإكزافير، تحفظ كل تفصيل رأته. وكتمت السر طويلًا حتى صار لكلا الطرفين سبب للشك فيها.",
+      ar: "حاسوب حيّ قضت عقودًا في نادي هيلفاير جاسوسةً لبروفيسور إكس، تحفظ كل تفصيل رأته. وطال كتمانها للسر حتى صار لكلا الطرفين سبب للشك فيها.",
     },
     related: [
       { id: "professor-x", kind: "ally" },
@@ -16404,32 +16404,32 @@ const namedMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Takes a mind, and moves the body",
-        ar: "تستولي على عقل، وتحرك الجسد",
+        ar: "تستولي على العقل فتحرّك الجسد",
       },
       {
         en: "Uses that body's powers as her own",
-        ar: "تستعمل قدرات ذلك الجسد كقدراتها",
+        ar: "تستعمل قدرات ذلك الجسد كأنها قدراتها",
       },
       {
         en: "Sees through their eyes while she does",
-        ar: "ترى بعينيهم وهي تفعل",
+        ar: "وترى بأعينهم في أثناء ذلك",
       },
       {
         en: "Possesses several people at once",
-        ar: "تتلبّس عدة أشخاص دفعة واحدة",
+        ar: "تتلبّس عدة أشخاص في آن واحد",
       },
       {
         en: "Her own body stands empty meanwhile",
-        ar: "ويبقى جسدها فارغًا حينها",
+        ar: "ويبقى جسدها خاويًا في الأثناء",
       },
       {
         en: "A will strong enough to be worth stealing",
-        ar: "إرادة قوية تستحق السرقة",
+        ar: "إرادة قوية تستحق أن تُسرق",
       },
     ],
     origin: {
       en: "A Vietnamese refugee and one of the first New Mutants, who can take over another person's body entirely. She treats the power as something close to a violation and uses it sparingly.",
-      ar: "لاجئة فيتنامية وإحدى أوائل الميوتانتس الجدد، تستطيع السيطرة على جسد غيرها كاملًا. وتعدّ هذه القدرة أقرب إلى الانتهاك فلا تستعملها إلا نادرًا.",
+      ar: "لاجئة فيتنامية ومن أوائل المتحولين الجدد، تستطيع أن تستولي على جسد غيرها كاملًا. وترى في هذه القدرة ضربًا من الانتهاك، فلا تلجأ إليها إلا نادرًا.",
     },
     related: [
       { id: "professor-x", kind: "ally" },
@@ -16464,16 +16464,16 @@ const namedMutants: CharacterDraft[] = [
       },
       {
         en: "Sheds again to change again",
-        ar: "تنسلخ ثانية لتتغير ثانية",
+        ar: "تنسلخ من جديد لتتبدّل من جديد",
       },
       {
         en: "Vulnerable in the moment of the change",
-        ar: "مكشوفة في لحظة التغيّر",
+        ar: "مكشوفة لحظة التحوّل",
       },
     ],
     origin: {
       en: "Cannonball's younger sister, who shucks her skin to reveal a body of whatever she concentrates on: rock, metal, diamond. She pushed herself harder than anyone because she was following a brother who made it look easy.",
-      ar: "أخت كانونبول الصغرى، تنزع جلدها لتكشف جسدًا مما تركّز عليه: صخرًا أو معدنًا أو ماسًا. وأجهدت نفسها أكثر من الجميع لأنها تتبع أخًا بدا الأمر عنده هيّنًا.",
+      ar: "أخت كانونبول الصغرى، تنزع جلدها فيظهر تحته جسد من المادة التي تركّز عليها: صخر أو معدن أو ماس. وأجهدت نفسها أكثر من الجميع، فهي تسير خلف أخٍ يبدو كل شيء عنده سهلًا.",
     },
     related: [{ id: "cannonball", kind: "family" }],
   },
@@ -16493,28 +16493,28 @@ const namedMutants: CharacterDraft[] = [
       },
       {
         en: "Blasts that shatter what they hit",
-        ar: "قذائف تحطم ما تصيبه",
+        ar: "موجات صوتية تحطّم ما تصيبه",
       },
       {
         en: "Rides her own sound waves in flight",
-        ar: "تمتطي موجاتها الصوتية طيرانًا",
+        ar: "تطير على موجاتها الصوتية",
       },
       {
         en: "Echolocates with them, like sonar",
-        ar: "تحدد المواقع بها، كالسونار",
+        ar: "وتحدد بها المواقع كالسونار",
       },
       {
         en: "A voice that compels you to obey",
-        ar: "صوت يجبرك على الطاعة",
+        ar: "صوت يُرغم سامعه على الطاعة",
       },
       {
         en: "Immune to her own, and to his",
-        ar: "محصّنة ضد صوتها وصوته",
+        ar: "محصّنة ضد صرختها وصرخة أبيها",
       },
     ],
     origin: {
       en: "Banshee's daughter, with the same sonic scream and the same trouble deciding whether to be a hero because of him or in spite of him. She can fly on the sound she makes.",
-      ar: "ابنة بانشي، ورثت الصرخة الصوتية نفسها والحيرة نفسها: أتكون بطلة بسببه أم رغمًا عنه. وتستطيع الطيران على الصوت الذي تصدره.",
+      ar: "ابنة بانشي، ورثت عنه الصرخة الصوتية نفسها، وورثت معها حيرة لا تنتهي: أتكون بطلة بسببه أم رغمًا عنه؟ وتطير محمولة على الصوت الذي تطلقه.",
     },
     related: [{ id: "banshee", kind: "family" }],
   },
@@ -16530,32 +16530,32 @@ const namedMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Ionises matter into superheated plasma",
-        ar: "يؤيّن المادة بلازما فائقة الحرارة",
+        ar: "يؤيّن المادة فيحوّلها بلازما ملتهبة",
       },
       {
         en: "Flame blasts, and heat that melts",
-        ar: "قذائف لهب، وحرارة تذيب",
+        ar: "قذائف لهب، وحرارة تذيب ما تمسّه",
       },
       {
         en: "Flies on his own thermal updrafts",
-        ar: "يطير على تياراته الحرارية",
+        ar: "يطير على تيارات حرارية يولّدها",
       },
       {
         en: "Resistant to his own fire, and most",
-        ar: "مقاوم لناره، ولأكثرها",
+        ar: "يقاوم ناره ومعظم النيران الأخرى",
       },
       {
         en: "Reaches temperatures few materials hold",
-        ar: "يبلغ حرارات تعجز عنها أكثر المواد",
+        ar: "حرارة لا تصمد أمامها إلا مواد قليلة",
       },
       {
         en: "Plasma as hot as a star, and he flies in it",
-        ar: "بلازما بحرارة نجم، ويطير فيها",
+        ar: "بلازما بحرارة نجم، ويطير بها",
       },
     ],
     origin: {
       en: "A Japanese mutant who generates solar plasma and who has never been comfortable on a team, joining the X-Men briefly and leaving because his loyalty was to his country before any of them.",
-      ar: "متحوّل ياباني يولّد بلازما شمسية، لم يرتح يومًا في فريق، انضم إلى الإكس مِن قليلًا ثم مضى لأن ولاءه لبلده قبلهم جميعًا.",
+      ar: "متحوّل ياباني يولّد بلازما شمسية، ولم يرتح يومًا للعمل ضمن فريق. انضم إلى إكس مِن فترة قصيرة ثم رحل، لأن ولاءه لبلاده يسبق ولاءه لهم جميعًا.",
     },
     related: [{ id: "wolverine", kind: "ally" }],
   },
@@ -16571,32 +16571,32 @@ const namedMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Becomes anyone, face and voice both",
-        ar: "يصير أي أحد، وجهًا وصوتًا",
+        ar: "يصير أي شخص، وجهًا وصوتًا",
       },
       {
         en: "Reshapes limbs into tools and weapons",
-        ar: "يعيد تشكيل أطرافه أدوات وأسلحة",
+        ar: "يحوّل أطرافه إلى أدوات وأسلحة",
       },
       {
         en: "Keeps his own skill in any shape",
-        ar: "يحتفظ بمهارته في أي شكل",
+        ar: "يحتفظ بمهاراته في أي هيئة",
       },
       {
         en: "Stretches and contorts, in some versions",
-        ar: "يتمدد ويلتوي، في بعض النسخ",
+        ar: "يتمطّط ويلتوي، في بعض النسخ",
       },
       {
         en: "The best infiltrator they have",
-        ar: "أفضل متسلل لديهم",
+        ar: "أبرع متسلل لديهم",
       },
       {
         en: "And the worst at staying serious",
-        ar: "وأسوأهم في الجدية",
+        ar: "وأعجزهم عن الجدية",
       },
     ],
     origin: {
       en: "A shapeshifter who can take any form down to the voice, and who covers everything with a joke. The team's clown, which is a role people mistake for not caring.",
-      ar: "متبدّل الشكل يتخذ أي هيئة حتى الصوت، ويغطي كل شيء بمزحة. مهرّج الفريق، وهو دور يخلط الناس بينه وبين قلة الاكتراث.",
+      ar: "متبدّل الهيئة يتخذ أي شكل حتى في الصوت، ويخفي كل شيء وراء مزحة. هو مهرّج الفريق، وكثيرًا ما يحسب الناس هذا الدور لامبالاة.",
     },
     related: [
       { id: "wolverine", kind: "ally" },
@@ -16615,15 +16615,15 @@ const namedMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Copies the powers of five at once",
-        ar: "ينسخ قدرات خمسة دفعة واحدة",
+        ar: "ينسخ قدرات خمسة في آن واحد",
       },
       {
         en: "At full strength, not a weaker version",
-        ar: "بكامل قوتها، لا نسخة أضعف",
+        ar: "بكامل قوتها، لا بنسخة أضعف",
       },
       {
         en: "Carried all five original X-Men's powers",
-        ar: "حمل قدرات الإكس-مِن الخمسة الأصليين",
+        ar: "حمل قدرات أعضاء إكس مِن الخمسة الأوائل",
       },
       {
         en: "Optic blasts, wings, ice and strength",
@@ -16631,7 +16631,7 @@ const namedMutants: CharacterDraft[] = [
       },
       {
         en: "Telekinesis with them",
-        ar: "وتحريك ذهني معها",
+        ar: "ومعها تحريك الأشياء بالعقل",
       },
       {
         en: "Keeps their knowledge as well",
@@ -16640,7 +16640,7 @@ const namedMutants: CharacterDraft[] = [
     ],
     origin: {
       en: "A man who can hold the powers of five mutants at a time, and who was briefly the sixth X-Man before anyone was ready for him. He has spent his life being almost part of something.",
-      ar: "رجل يحمل قوى خمسة متحوّلين في آن، وكان لفترة وجيزة سادس الإكس مِن قبل أن يكون أحد مستعدًا له. وقضى عمره على وشك الانتماء إلى شيء.",
+      ar: "رجل يحمل قدرات خمسة متحوّلين في آن واحد، وصار لفترة وجيزة سادس أعضاء إكس مِن قبل أن يكون أحد مستعدًا له. وقضى عمره على عتبة الانتماء، لا يكاد يدخل.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -16657,26 +16657,26 @@ const namedMutants: CharacterDraft[] = [
     powers: [
       {
         en: "Jean Grey's telepathy and telekinesis",
-        ar: "تخاطر جين غراي وتحريكها الذهني",
+        ar: "تخاطر جين غراي وتحريكها للأشياء بالعقل",
       },
       {
         en: "Rules Limbo, and its demon armies",
-        ar: "تحكم ليمبو وجيوشها الشيطانية",
+        ar: "تحكم ليمبو وجيوشه الشيطانية",
       },
       {
         en: "The Scythe of Sorrows, made of her pain",
-        ar: "منجل الأحزان، مصنوع من ألمها",
+        ar: "منجل الأحزان، صاغته من ألمها",
       },
       {
         en: "Summons goblins and demons at will",
-        ar: "تستدعي الغيلان والشياطين كما تشاء",
+        ar: "تستدعي العفاريت والشياطين متى شاءت",
       },
-      { en: "Carried a fragment of the Phoenix", ar: "حملت شظية من الفينيكس" },
-      { en: "Made, not born", ar: "صُنعت ولم تُولد" },
+      { en: "Carried a fragment of the Phoenix", ar: "حملت شظية من قوة العنقاء" },
+      { en: "Made, not born", ar: "صُنعت ولم تولد" },
     ],
     origin: {
       en: "A clone of Jean Grey grown to be a vessel, who married Cyclops and had his son before learning what she was. Everything she does afterwards is an answer to being made as a substitute.",
-      ar: "نسخة من جين غراي أُنميت لتكون وعاءً، تزوّجت سايكلوبس وأنجبت ابنه قبل أن تعرف ما هي. وكل ما فعلته بعد ذلك جواب عن كونها صُنعت بديلًا.",
+      ar: "نسخة مستنسخة من جين غراي نُمّيت لتكون وعاءً، تزوّجت سايكلوبس وأنجبت ابنه قبل أن تعرف حقيقتها. وكل ما فعلته بعد ذلك ردّ على أنها صُنعت بديلةً لغيرها.",
     },
     related: [
       { id: "cyclops", kind: "family" },
@@ -16717,11 +16717,11 @@ const inheritors: CharacterDraft[] = [
       },
       {
         en: "Drains life, and heals faster for it",
-        ar: "يمتص الحياة، فيشفى أسرع",
+        ar: "يمتص الحياة فيُشفى أسرع",
       },
       {
         en: "Ten tons of strength, and no fatigue",
-        ar: "قوة عشرة أطنان، وبلا تعب",
+        ar: "قوة عشرة أطنان، ولا يعرف التعب",
       },
       {
         en: "Fought Wolverine for eighteen hours",
@@ -16729,12 +16729,12 @@ const inheritors: CharacterDraft[] = [
       },
       {
         en: "Must keep draining, or the metal kills him",
-        ar: "عليه أن يواصل الامتصاص وإلا قتله المعدن",
+        ar: "إن توقف عن الامتصاص قتله المعدن",
       },
     ],
     origin: {
       en: "A Soviet serial killer turned into a weapon, wound with living metal coils and cursed with a spore that kills everything near him unless he drains a life to keep it down.",
-      ar: "قاتل متسلسل سوفييتي حُوّل إلى سلاح، لُفّ بملفات معدنية حية ولُعن ببوغٍ يقتل كل من حوله ما لم يمتص حياةً ليكبحه.",
+      ar: "قاتل متسلسل سوفييتي حُوّل إلى سلاح، لُفّت جسده ملفات من معدن حيّ، وابتُلي ببوغ يقتل كل من حوله ما لم يمتص حياةً ليكبحه.",
     },
     related: [{ id: "wolverine", kind: "enemy" }],
   },
@@ -16754,28 +16754,28 @@ const inheritors: CharacterDraft[] = [
       },
       {
         en: "Faster and more agile than he is",
-        ar: "أسرع وأرشق منه",
+        ar: "أسرع منه وأخفّ حركة",
       },
       {
         en: "Organic webbing, straight from her fingers",
-        ar: "شبكة عضوية، من أصابعها مباشرة",
+        ar: "شبكة عضوية تخرج من أصابعها",
       },
       {
         en: "A silk-sense sharper than his",
-        ar: "حاسة حرير أحدّ من حاسته",
+        ar: "حاسة حريرية أحدّ من حاسته",
       },
       {
         en: "Locked away for ten years, and trained",
-        ar: "حُبست عشر سنين، وتدربت",
+        ar: "حُبست عشر سنين، وتدرّبت",
       },
       {
         en: "Photographic reflexes in a fight",
-        ar: "ردود فعل فوتوغرافية في القتال",
+        ar: "ردود فعل تحفظ كل حركة تراها",
       },
     ],
     origin: {
       en: "Bitten by the same spider that bit Peter Parker, then shut in a bunker for over a decade to hide her scent from things that hunt spiders. She came out with the powers and none of the practice.",
-      ar: "لدغتها العنكبوت نفسها التي لدغت بيتر باركر، ثم حُبست في قبو أكثر من عقد لإخفاء أثرها عمّن يصطاد العناكب. فخرجت بالقوى دون شيء من المِران.",
+      ar: "لدغها العنكبوت نفسه الذي لدغ بيتر باركر، ثم حُبست في مخبأ أكثر من عقد لتخفي رائحتها عمّن يصطادون العناكب. فخرجت بالقدرات كاملة، ودون أي تدريب.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -16795,32 +16795,32 @@ const inheritors: CharacterDraft[] = [
     powers: [
       {
         en: "A clone of Peter, and a failed one",
-        ar: "نسخة من بيتر، وفاشلة",
+        ar: "نسخة من بيتر، لكنها فاشلة",
       },
       {
         en: "Stronger than the man he came from",
-        ar: "أقوى من الرجل الذي جاء منه",
+        ar: "أقوى من الرجل الذي نُسخ عنه",
       },
       {
         en: "The Mark of Kaine burns into flesh",
-        ar: "علامة كاين تحرق اللحم",
+        ar: "علامة كين تحرق اللحم",
       },
       {
         en: "Stingers that come out of his arms",
-        ar: "لسعات تخرج من ذراعيه",
+        ar: "إبر لاسعة تخرج من ذراعيه",
       },
       {
         en: "A healing factor, and he needs it",
-        ar: "عامل شفاء، وهو يحتاجه",
+        ar: "شفاء ذاتي سريع، وهو بحاجة إليه",
       },
       {
         en: "Precognitive flashes, sharper than his",
-        ar: "ومضات استشراف، أحدّ من ومضاته",
+        ar: "ومضات تنبّؤ أحدّ من ومضات بيتر",
       },
     ],
     origin: {
       en: "The first attempt at cloning Peter Parker, kept alive but degrading, who spent years hating the man he was copied from before deciding to be something better than either of them.",
-      ar: "أول محاولة لاستنساخ بيتر باركر، أُبقي حيًّا وهو يتحلّل، أمضى سنين يكره من نُسخ عنه قبل أن يقرّر أن يكون خيرًا منهما معًا.",
+      ar: "أول محاولة لاستنساخ بيتر باركر، بقي حيًّا لكن جسده يتآكل، وأمضى سنين يكره الرجل الذي نُسخ عنه، قبل أن يقرّر أن يكون أفضل منهما كليهما.",
     },
     related: [{ id: "spider-man", kind: "variant", variantOrigin: "clone" }],
   },
@@ -16837,19 +16837,19 @@ const inheritors: CharacterDraft[] = [
     powers: [
       {
         en: "The one who nearly finished Spider-Man",
-        ar: "من كاد يُنهي سبايدرمان",
+        ar: "من كاد يقضي على سبايدر مان",
       },
       {
         en: "Tracks a totem across any distance",
-        ar: "يتعقب طوطمًا عبر أي مسافة",
+        ar: "يتعقّب الطوطم عبر أي مسافة",
       },
       { en: "Eats a spider's life-force", ar: "يلتهم قوة حياة العنكبوت" },
-      { en: "Comes back from almost any wound", ar: "يعود من أي جرح تقريبًا" },
-      { en: "Crosses realities to hunt", ar: "يعبر الوقائع للصيد" },
+      { en: "Comes back from almost any wound", ar: "ينهض من أي جرح تقريبًا" },
+      { en: "Crosses realities to hunt", ar: "يعبر الأكوان الموازية ليصطاد" },
     ],
     origin: {
       en: "The eldest hunter of the Inheritors, who tracks a spider by its life-force and has been eating totems for centuries. He does not rush, because he has never needed to.",
-      ar: "أكبر صيّادي الورثة، يتتبّع العنكبوت بأثر حياته، ويأكل الطواطم منذ قرون. لا يتعجّل لأنه لم يحتج إلى العجلة قط.",
+      ar: "أكبر صيّادي الورثة، يتعقّب العنكبوت بأثر قوة حياته، ويقتات على الطواطم منذ قرون. لا يستعجل، فلم يحتج إلى العجلة يومًا.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -16873,22 +16873,22 @@ const inheritors: CharacterDraft[] = [
          and an outcast. */
       {
         en: "The patriarch, and the strongest of them",
-        ar: "البطريرك، وأقواهم",
+        ar: "ربّ العائلة وأقوى أفرادها",
       },
       {
         en: "Drains a totem dry in one feeding",
-        ar: "يستنزف طوطمًا في وجبة واحدة",
+        ar: "يستنزف الطوطم كاملًا في وجبة واحدة",
       },
       {
         en: "Strength and durability past his children",
         ar: "قوة وصلابة تفوق أبناءه",
       },
-      { en: "Heals almost anything", ar: "يشفى من أي شيء تقريبًا" },
-      { en: "Crosses realities to hunt", ar: "يعبر الوقائع للصيد" },
+      { en: "Heals almost anything", ar: "يُشفى من أي جرح تقريبًا" },
+      { en: "Crosses realities to hunt", ar: "يعبر الأكوان الموازية ليصطاد" },
     ],
     origin: {
       en: "The patriarch of the Inheritors and the strongest of them, who fathered the family that hunts spiders across every reality and treats the Great Web as a table set for him.",
-      ar: "بطريرك الورثة وأقواهم، أنجب العائلة التي تصطاد العناكب في كل واقع، ويعدّ الشبكة الكبرى مائدة مُعدّة له.",
+      ar: "كبير الورثة وأقواهم، أنجب العائلة التي تصطاد العناكب في كل الأكوان، ويرى في الشبكة الكبرى مائدةً مُدّت له.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -16905,18 +16905,18 @@ const inheritors: CharacterDraft[] = [
     powers: [
       {
         en: "Leads the hunt, and keeps the hounds",
-        ar: "تقود الصيد وتمسك الكلاب",
+        ar: "تقود الصيد وتروّض الكلاب",
       },
       {
         en: "Runs a totem down before it can turn",
-        ar: "تُنهك الطوطم قبل أن يلتفت",
+        ar: "تُنهك الطوطم قبل أن يلتفت إليها",
       },
       { en: "Eats a spider's life-force", ar: "تلتهم قوة حياة العنكبوت" },
-      { en: "Heals almost anything", ar: "تشفى من أي شيء تقريبًا" },
+      { en: "Heals almost anything", ar: "تُشفى من أي جرح تقريبًا" },
     ],
     origin: {
       en: "The Inheritor who hunts with a pack of hounds and enjoys the chase more than the meal, running her prey to exhaustion across worlds before she closes.",
-      ar: "الوريثة التي تصطاد بقطيع كلاب وتستمتع بالمطاردة أكثر من الوليمة، تُنهك فريستها عبر العوالم قبل أن تُطبق.",
+      ar: "الوريثة التي تصطاد بقطيع من الكلاب وتستمتع بالمطاردة أكثر من الوليمة، فتُنهك فريستها عبر العوالم قبل أن تنقضّ عليها.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -16933,18 +16933,18 @@ const inheritors: CharacterDraft[] = [
     powers: [
       {
         en: "The heaviest hitter of the family",
-        ar: "أعنفهم ضربًا في العائلة",
+        ar: "أعنف من يضرب في العائلة",
       },
       {
         en: "Tears a totem apart before feeding",
-        ar: "يمزق الطوطم قبل أن يلتهمه",
+        ar: "يمزّق الطوطم قبل أن يلتهمه",
       },
-      { en: "Enormous strength, and no restraint", ar: "قوة هائلة، وبلا كابح" },
-      { en: "Heals almost anything", ar: "يشفى من أي شيء تقريبًا" },
+      { en: "Enormous strength, and no restraint", ar: "قوة هائلة بلا رادع" },
+      { en: "Heals almost anything", ar: "يُشفى من أي جرح تقريبًا" },
     ],
     origin: {
       en: "The heaviest of the Inheritors, who kills by walking through whatever is in the way. Where his siblings hunt, he simply arrives.",
-      ar: "أثقل الورثة، يقتل بأن يمشي عبر ما يعترضه. فبينما يصطاد إخوته، هو يصل فحسب.",
+      ar: "أثقل الورثة وزنًا، يقتل بأن يمضي عبر كل ما يعترض طريقه. وبينما يصطاد إخوته، يكتفي هو بالوصول.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -16961,18 +16961,18 @@ const inheritors: CharacterDraft[] = [
     powers: [
       {
         en: "Clones himself, so killing him does nothing",
-        ar: "يستنسخ نفسه، فقتله لا يجدي",
+        ar: "يستنسخ نفسه، فلا جدوى من قتله",
       },
       {
         en: "A scientist before he is a hunter",
         ar: "عالِم قبل أن يكون صيادًا",
       },
       { en: "Eats a spider's life-force", ar: "يلتهم قوة حياة العنكبوت" },
-      { en: "Crosses realities to hunt", ar: "يعبر الوقائع للصيد" },
+      { en: "Crosses realities to hunt", ar: "يعبر الأكوان الموازية ليصطاد" },
     ],
     origin: {
       en: "The Inheritor who keeps laboratories in every reality and backups of himself in all of them, so that killing him has never once been permanent.",
-      ar: "الوريث الذي يحفظ مختبرات في كل واقع ونسخًا احتياطية من نفسه فيها جميعًا، فلم يكن قتله دائمًا قط.",
+      ar: "الوريث الذي يملك مختبرات في كل الأكوان، ونسخًا احتياطية منه في كل واحد منها، فلم يكن قتله نهائيًا ولو مرة واحدة.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -16987,13 +16987,13 @@ const inheritors: CharacterDraft[] = [
     reality: "Earth-001",
     species: "Inheritor",
     powers: [
-      { en: "Hunts as one half of a pair", ar: "يصطاد بوصفه نصف ثنائي" },
-      { en: "Younger, and hungrier for it", ar: "أصغر، وأشد جوعًا لذلك" },
+      { en: "Hunts as one half of a pair", ar: "يصطاد في ثنائي هو أحد طرفيه" },
+      { en: "Younger, and hungrier for it", ar: "أصغر سنًا، ولهذا أشدّ جوعًا" },
       { en: "Eats a spider's life-force", ar: "يلتهم قوة حياة العنكبوت" },
     ],
     origin: {
       en: "One of the younger Inheritors, who hunts alongside Bora and treats the whole thing as sport. The recklessness is real and so is the appetite.",
-      ar: "أحد الورثة الصغار، يصطاد مع بورا ويعدّ الأمر كله رياضة. والتهوّر حقيقي، والشهية كذلك.",
+      ar: "أحد الورثة الأصغر سنًا، يصطاد مع بورا ويعدّ الأمر كله لعبة. تهوّره حقيقي، وجوعه كذلك.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -17010,14 +17010,14 @@ const inheritors: CharacterDraft[] = [
     powers: [
       {
         en: "Hunts as the other half of a pair",
-        ar: "تصطاد بوصفها النصف الآخر",
+        ar: "تصطاد في ثنائي هي طرفه الآخر",
       },
-      { en: "Younger, and less careful for it", ar: "أصغر، وأقل حذرًا لذلك" },
+      { en: "Younger, and less careful for it", ar: "أصغر سنًا، ولهذا أقل حذرًا" },
       { en: "Eats a spider's life-force", ar: "تلتهم قوة حياة العنكبوت" },
     ],
     origin: {
       en: "One of the younger Inheritors, who hunts with Brix and shares his taste for making a game of it. Together they are less careful than the elders and no less lethal.",
-      ar: "إحدى الورثة الصغار، تصطاد مع بريكس وتشاركه لذّة أن يجعلا منه لعبة. وهما معًا أقل حذرًا من الكبار ولا أقل فتكًا.",
+      ar: "إحدى الورثة الأصغر سنًا، تصطاد مع بريكس وتشاركه متعة تحويل الصيد إلى لعبة. وهما معًا أقل حذرًا من الكبار، لكنهما لا يقلّان عنهم فتكًا.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -17034,18 +17034,18 @@ const inheritors: CharacterDraft[] = [
     powers: [
       {
         en: "The outcast the others hunted first",
-        ar: "المنبوذ الذي طاردوه أولًا",
+        ar: "المنبوذ الذي طاردوه قبل غيره",
       },
       {
         en: "Took the Master Weaver's chair in the end",
         ar: "اعتلى مقعد النسّاج الأعظم أخيرًا",
       },
       { en: "Eats a spider's life-force", ar: "يلتهم قوة حياة العنكبوت" },
-      { en: "Heals almost anything", ar: "يشفى من أي شيء تقريبًا" },
+      { en: "Heals almost anything", ar: "يُشفى من أي جرح تقريبًا" },
     ],
     origin: {
       en: "The Inheritor his family cast out and made to wear a mask, who was sent to hunt spiders and ended up standing with them. He inherited the Web he was told to feed on.",
-      ar: "الوريث الذي نبذته عائلته وألزمته قناعًا، أُرسل ليصطاد العناكب فانتهى واقفًا معها. وورث الشبكة التي قيل له أن يقتات عليها.",
+      ar: "الوريث الذي نبذته عائلته وأرغمته على ارتداء قناع، أُرسل ليصطاد العناكب فانتهى به الأمر واقفًا في صفّها. وورث الشبكة التي أُمر بأن يقتات عليها.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -17062,23 +17062,23 @@ const inheritors: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, and Britain's own",
-        ar: "خط الأساس العنكبوتي، وقوة بريطانيا",
+        ar: "الأساس العنكبوتي، وقوة بريطانيا معه",
       },
       {
         en: "Walks between dimensions at will",
-        ar: "يمشي بين الأبعاد كما يشاء",
+        ar: "يتنقّل بين الأبعاد متى شاء",
       },
       {
         en: "A Captain Britain Corps talisman",
-        ar: "تعويذة فيلق كابتن بريطانيا",
+        ar: "تميمة فيلق كابتن بريطانيا",
       },
       {
         en: "Draws power from the Otherworld",
-        ar: "يستمد القوة من العالم الآخر",
+        ar: "يستمد قوته من العالم الآخر",
       },
       {
         en: "Held the Web of Life together",
-        ar: "حفظ شبكة الحياة متماسكة",
+        ar: "حافظ على تماسك شبكة الحياة",
       },
       {
         en: "Recruited the Spider-Army himself",
@@ -17087,7 +17087,7 @@ const inheritors: CharacterDraft[] = [
     ],
     origin: {
       en: "The Captain Britain of a world where the Corps recruited a Spider-Man, who noticed spiders vanishing across realities and went looking for the survivors before anyone else knew there was a hunt.",
-      ar: "كابتن بريطانيا في عالمٍ جنّد فيه الفيلق سبايدرمان، لاحظ اختفاء العناكب عبر الوقائع فمضى يبحث عن الناجين قبل أن يعلم أحد بوجود صيد.",
+      ar: "كابتن بريطانيا في عالمٍ جنّد فيه الفيلق سبايدر مان. لاحظ أن العناكب تختفي من الأكوان واحدًا تلو الآخر، فخرج يبحث عن الناجين قبل أن يدرك أحد أن هناك صيدًا.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -17120,14 +17120,14 @@ const lifeFoundation: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "spawn",
     powers: [
-      { en: "Whips of living tendril", ar: "سياط من محلاق حيّ" },
+      { en: "Whips of living tendril", ar: "سياط من مجسّات حيّة" },
       { en: "Cut from Venom in a lab", ar: "انتُزع من فينوم في مختبر" },
       { en: "Bonds to a soldier", ar: "يرتبط بجندي" },
-      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
+      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزّقانه" },
     ],
     origin: {
       en: "One of five symbiotes forced out of Venom by Life Foundation scientists who wanted their own. Harvested rather than born, which is why it lacks what a true offspring inherits.",
-      ar: "أحد خمسة سيمبيوتات انتُزعت من فينوم على يد علماء مؤسسة الحياة أرادوا واحدًا لأنفسهم. حُصد ولم يولد، ولهذا يفتقر إلى ما يرثه المولود الحقيقي.",
+      ar: "واحد من خمسة سيمبيوتات انتزعها علماء مؤسسة الحياة من فينوم، لأنهم أرادوا أن يملكوا سيمبيوتات لهم. حُصد ولم يولد، ولهذا يفتقر إلى ما يرثه النسل الحقيقي.",
     },
     related: [{ id: "venom", kind: "family" }],
   },
@@ -17145,11 +17145,11 @@ const lifeFoundation: CharacterDraft[] = [
       { en: "Blades from every limb", ar: "نصال من كل طرف" },
       { en: "Cut from Venom in a lab", ar: "انتُزع من فينوم في مختبر" },
       { en: "Yellow and serrated", ar: "أصفر ومسنّن" },
-      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
+      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزّقانه" },
     ],
     origin: {
       en: "Another of the Life Foundation five, taken from Venom by force and grown into a weapon. It shapes its whole body into edges rather than hands.",
-      ar: "آخر من خمسة مؤسسة الحياة، أُخذ من فينوم قسرًا وأُنمي سلاحًا. يشكّل جسده كله حوافّ بدل أن يكون أيديًا.",
+      ar: "واحد آخر من خماسي مؤسسة الحياة، انتُزع من فينوم قسرًا ونُمّي ليصير سلاحًا. يحوّل جسده كله إلى حوافّ حادة بدل الأيدي.",
     },
     related: [{ id: "venom", kind: "family" }],
   },
@@ -17165,13 +17165,13 @@ const lifeFoundation: CharacterDraft[] = [
     symbioteClass: "lineage",
     powers: [
       { en: "Born, not harvested", ar: "وُلد ولم يُحصد" },
-      { en: "Changes shape at will", ar: "يبدّل شكله كما يشاء" },
-      { en: "Wants no host at all", ar: "لا يريد مضيفًا أصلًا" },
-      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
+      { en: "Changes shape at will", ar: "يغيّر شكله متى شاء" },
+      { en: "Wants no host at all", ar: "لا يريد مضيفًا على الإطلاق" },
+      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزّقانه" },
     ],
     origin: {
       en: "Venom's own offspring, and the first of the line to decide it did not want a host. It left to find out what a symbiote is when nobody is riding it.",
-      ar: "ابن فينوم نفسه، وأول في السلالة يقرّر أنه لا يريد مضيفًا. مضى ليعرف ما يكون السيمبيوت حين لا يركبه أحد.",
+      ar: "ابن فينوم من صلبه، وأول من في سلالته يقرّر أنه لا يريد مضيفًا. رحل ليكتشف ما يكونه السيمبيوت حين لا يمتطيه أحد.",
     },
     related: [{ id: "venom", kind: "family" }],
   },
@@ -17187,13 +17187,13 @@ const lifeFoundation: CharacterDraft[] = [
     symbioteClass: "lineage",
     powers: [
       { en: "A shard of Venom's own", ar: "شظية من فينوم نفسه" },
-      { en: "Hellmark burning under it", ar: "وسم جحيم يتّقد تحته" },
+      { en: "Hellmark burning under it", ar: "علامة جحيمية تتّقد تحته" },
       { en: "Younger than the job", ar: "أصغر من المهمة" },
-      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
+      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزّقانه" },
     ],
     origin: {
       en: "A teenager given a piece of the Venom symbiote by Flash Thompson to protect her, who turned out to be carrying something older and angrier underneath it.",
-      ar: "مراهقة أعطاها فلاش طومسون قطعة من سيمبيوت فينوم لتحميها، فتبيّن أنها تحمل تحته شيئًا أقدم وأشدّ غضبًا.",
+      ar: "مراهقة منحها فلاش طومسون قطعة من سيمبيوت فينوم لتحميها، ثم تبيّن أنها تحمل تحت ذلك شيئًا أقدم وأشدّ غضبًا.",
     },
     related: [{ id: "venom", kind: "family" }],
   },
@@ -17208,14 +17208,14 @@ const lifeFoundation: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "gestalt",
     powers: [
-      { en: "Four symbiotes in one", ar: "أربعة سيمبيوتات في واحد" },
-      { en: "Argues with itself", ar: "يخاصم نفسه" },
+      { en: "Four symbiotes in one", ar: "أربعة سيمبيوتات في كائن واحد" },
+      { en: "Argues with itself", ar: "في جدال دائم مع نفسه" },
       { en: "Bonded to a wounded man", ar: "ارتبط برجل جريح" },
-      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
+      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزّقانه" },
     ],
     origin: {
       en: "Four of the Life Foundation symbiotes merged into a single creature and bonded to a paralysed man, who could walk again as long as the four inside him agreed on anything.",
-      ar: "أربعة من سيمبيوتات مؤسسة الحياة اندمجت في كائن واحد وارتبطت برجل مشلول، صار يمشي ما دام الأربعة في داخله متفقين على شيء.",
+      ar: "أربعة من سيمبيوتات مؤسسة الحياة اندمجت في كائن واحد وارتبطت برجل مشلول، فصار يمشي من جديد، ما دام الأربعة في داخله قادرين على الاتفاق على أي شيء.",
     },
     related: [{ id: "venom", kind: "family" }],
   },
@@ -17230,13 +17230,13 @@ const lifeFoundation: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "lineage",
     powers: [
-      { en: "Commands symbiotes outright", ar: "يأمر السيمبيوتات مباشرة" },
-      { en: "Fire and sound do not touch him", ar: "لا تمسّه النار ولا الصوت" },
+      { en: "Commands symbiotes outright", ar: "يأمر السيمبيوتات فتطيع" },
+      { en: "Fire and sound do not touch him", ar: "لا تؤذيه النار ولا الصوت" },
       { en: "Carries Venom now", ar: "يحمل فينوم الآن" },
     ],
     origin: {
       en: "Eddie Brock's son, born with an authority over symbiotes his father never had, who took up Venom while Eddie was elsewhere and found the suit answered him differently.",
-      ar: "ابن إيدي بروك، وُلد بسلطان على السيمبيوتات لم يملكه أبوه، حمل فينوم حين كان إيدي في مكان آخر فوجد البدلة تجيبه على نحو مختلف.",
+      ar: "ابن إيدي بروك، وُلد بسلطة على السيمبيوتات لم يملكها أبوه قط. حمل فينوم في غياب إيدي، فوجد أن البدلة تستجيب له على نحو مختلف.",
     },
     related: [{ id: "venom", kind: "family" }],
   },
@@ -17254,11 +17254,11 @@ const lifeFoundation: CharacterDraft[] = [
       { en: "Grown from Carnage", ar: "نبت من كارنيج" },
       { en: "Merges with machinery", ar: "يندمج بالآلات" },
       { en: "Bonded to a psychiatrist", ar: "ارتبط بطبيبة نفسية" },
-      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
+      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزّقانه" },
     ],
     origin: {
       en: "A piece of Carnage that attached itself to the psychiatrist sent to treat its host, and fused with her prosthetic arm before taking the rest of her.",
-      ar: "قطعة من كارنيج علقت بالطبيبة النفسية المرسَلة لعلاج مضيفه، فاندمجت بذراعها الاصطناعية قبل أن تأخذ سائرها.",
+      ar: "قطعة من كارنيج تعلّقت بالطبيبة النفسية التي أُرسلت لعلاج مضيفه، فاندمجت بذراعها الاصطناعية ثم استولت على بقيتها.",
     },
     related: [{ id: "carnage", kind: "family" }],
   },
@@ -17274,32 +17274,32 @@ const lifeFoundation: CharacterDraft[] = [
     powers: [
       {
         en: "Wears anyone's face perfectly",
-        ar: "يرتدي وجه أي أحد تمامًا",
+        ar: "يرتدي وجه أي شخص بإتقان",
       },
       {
         en: "A mask film that reshapes itself",
-        ar: "غشاء قناع يعيد تشكيل نفسه",
+        ar: "قناع رقيق يعيد تشكيل نفسه",
       },
       {
         en: "Mimics a voice as well as a face",
-        ar: "يحاكي الصوت كما يحاكي الوجه",
+        ar: "يقلّد الصوت كما يقلّد الوجه",
       },
       {
         en: "Memory gas that rewrites an hour",
-        ar: "غاز ذاكرة يعيد كتابة ساعة",
+        ar: "غاز يعيد كتابة ساعة من الذاكرة",
       },
       {
         en: "Fooled the Avengers more than once",
-        ar: "خدع الأفنجرز أكثر من مرة",
+        ar: "خدع المنتقمين أكثر من مرة",
       },
       {
         en: "Kraven's brother, and the quieter one",
-        ar: "أخو كرافن، والأهدأ منه",
+        ar: "أخو كرايفن الصياد، وأهدأ الأخوين",
       },
     ],
     origin: {
       en: "A master of disguise who can pass as anyone he has had time to study, and who was the first foe Spider-Man ever faced. Being nobody in particular is the closest thing he has to a self.",
-      ar: "سيّد التنكّر، يمرّ بوصفه أي أحد أتيح له أن يدرسه، وكان أول خصم واجهه سبايدرمان. وأن يكون لا أحد بعينه هو أقرب ما يملك إلى ذات.",
+      ar: "سيّد التنكّر، ينتحل شخصية أي أحد أتيح له أن يدرسه، وكان أول خصم واجهه سبايدر مان. وأقرب ما لديه إلى هوية أن يكون لا أحد بعينه.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -17313,13 +17313,13 @@ const lifeFoundation: CharacterDraft[] = [
     universe: ["sony"],
     species: "Mutate",
     powers: [
-      { en: "A goblin serum, self-taken", ar: "مصل غوبلن تناولته بنفسها" },
+      { en: "A goblin serum, self-taken", ar: "مصل غوبلن تناولته بإرادتها" },
       { en: "Glider and pumpkin bombs", ar: "منزلقة وقنابل يقطين" },
       { en: "Harry Osborn's girlfriend", ar: "حبيبة هاري أوزبورن" },
     ],
     origin: {
       en: "Harry Osborn's girlfriend, who found one of Norman's serums and took it deliberately, then used the transformation to run her father's election from the other side.",
-      ar: "حبيبة هاري أوزبورن، وجدت أحد أمصال نورمان وتناولته عن عمد، ثم استعملت التحوّل لتدير حملة أبيها الانتخابية من الجهة الأخرى.",
+      ar: "حبيبة هاري أوزبورن، عثرت على أحد أمصال نورمان فتناولته عمدًا، ثم سخّرت تحوّلها لتدير حملة أبيها الانتخابية من الطرف الآخر.",
     },
     related: [
       { id: "harry-osborn", kind: "enemy" },
@@ -17338,23 +17338,23 @@ const lifeFoundation: CharacterDraft[] = [
     powers: [
       {
         en: "Found the goblin gear, and kept it",
-        ar: "وجد عتاد الغول، واحتفظ به",
+        ar: "وجد عتاد الغوبلن واحتفظ به",
       },
       {
         en: "A glider, and pumpkin bombs with it",
-        ar: "حوّامة، وقنابل يقطينية معها",
+        ar: "منزلقة، ومعها قنابل يقطين",
       },
       {
         en: "Gauntlets that fire a sonic scream",
-        ar: "قفازات تطلق صرخة صوتية",
+        ar: "قفازان يطلقان صرخة صوتية",
       },
       {
         en: "Strength from a formula he took later",
-        ar: "قوة من صيغة تناولها لاحقًا",
+        ar: "قوة من تركيبة تناولها لاحقًا",
       },
       {
         en: "Was a hero in it first",
-        ar: "كان بطلًا بها أولًا",
+        ar: "كان به بطلًا في البداية",
       },
       {
         en: "The laugh came with the mask",
@@ -17363,7 +17363,7 @@ const lifeFoundation: CharacterDraft[] = [
     ],
     origin: {
       en: "A reporter's nephew who found a goblin's abandoned equipment and used it as a hero for a while before the mask started deciding things for him.",
-      ar: "ابن أخي صحفي، عثر على عتاد غوبلن متروك واستعمله بطلًا مدة، قبل أن يبدأ القناع يقرّر عنه.",
+      ar: "ابن شقيق صحفي، عثر على عتاد غوبلن مهجور فاستعمله بطلًا مدة من الزمن، إلى أن صار القناع يقرّر عنه.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -17396,12 +17396,12 @@ const elders: CharacterDraft[] = [
         en: "Unbeaten for millions of years",
         ar: "لم يُهزم منذ ملايين السنين",
       },
-      { en: "Fights only worthy opponents", ar: "لا يقاتل إلا كفؤًا" },
+      { en: "Fights only worthy opponents", ar: "لا يقاتل إلا خصمًا كفؤًا" },
       { en: "Refuses to use powers", ar: "يأبى استعمال قواه" },
     ],
     origin: {
       en: "An Elder who spent his immortality learning to fight and now travels between worlds looking for someone who can last. He will not use his cosmic power in a bout, because that would spoil it.",
-      ar: "شيخ أنفق خلوده في تعلّم القتال، وصار يجول بين العوالم باحثًا عمّن يصمد. ويأبى استعمال قوته الكونية في نزال، لأن ذلك يفسده.",
+      ar: "أحد شيوخ الكون، أنفق خلوده في تعلّم القتال، ويجوب العوالم الآن بحثًا عمّن يصمد أمامه. ولا يلجأ إلى قوته الكونية في نزال، لأنها تفسد متعته.",
     },
     related: [{ id: "hulk", kind: "enemy" }],
   },
@@ -17415,13 +17415,13 @@ const elders: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Elder of the Universe",
     powers: [
-      { en: "Grows life on dead worlds", ar: "ينبت الحياة في عوالم ميتة" },
+      { en: "Grows life on dead worlds", ar: "يُنبت الحياة في العوالم الميتة" },
       { en: "Held the Time Stone", ar: "حمل حجر الزمن" },
-      { en: "Prefers plants to people", ar: "يؤثر النبات على الناس" },
+      { en: "Prefers plants to people", ar: "يؤثر النبات على البشر" },
     ],
     origin: {
       en: "An Elder who has spent millions of years planting gardens on dead worlds, and who used an Infinity Stone mostly to help things grow. Of all of them he is the least interested in power.",
-      ar: "شيخ أمضى ملايين السنين يغرس الحدائق في عوالم ميتة، واستعمل حجر لانهاية في إنماء الأشياء أكثر من أي شيء. وهو أقلهم جميعًا اهتمامًا بالسلطان.",
+      ar: "أحد شيوخ الكون، أمضى ملايين السنين يزرع الحدائق في عوالم ميتة، ولم يستعمل حجر اللانهاية في الغالب إلا ليعين الأشياء على النمو. وهو أقلهم جميعًا اهتمامًا بالسلطة.",
     },
     related: [{ id: "the-collector", kind: "family" }],
   },
@@ -17437,19 +17437,19 @@ const elders: CharacterDraft[] = [
     powers: [
       {
         en: "An Elder, immortal since the Big Bang",
-        ar: "إلدر، خالد منذ الانفجار الكبير",
+        ar: "من شيوخ الكون، خالد منذ الانفجار العظيم",
       },
       {
         en: "The Power Primordial, like all of them",
-        ar: "القوة البدئية، كسائرهم",
+        ar: "القوة البدئية، كسائر الشيوخ",
       },
       {
         en: "Telepathy, mind control and illusion",
-        ar: "تخاطر وسيطرة عقول وأوهام",
+        ar: "تخاطر وسيطرة على العقول وأوهام",
       },
       {
         en: "Astral projection, across any distance",
-        ar: "إسقاط أثيري، عبر أي مسافة",
+        ar: "إسقاط نجمي عبر أي مسافة",
       },
       {
         en: "Separates his mind from his body",
@@ -17457,12 +17457,12 @@ const elders: CharacterDraft[] = [
       },
       {
         en: "Eons of thought, and he counsels gods",
-        ar: "دهور من التأمل، ويشير على الآلهة",
+        ar: "دهور من التأمل، ويُسدي المشورة للآلهة",
       },
     ],
     origin: {
       en: "An Elder who chose contemplation as his obsession and has been thinking without pause ever since, though he intervenes in other people's affairs far more often than a contemplative should.",
-      ar: "شيخ اختار التأمّل هوسًا له فما انفكّ يفكّر منذ ذلك الحين، وإن كان يتدخّل في شؤون غيره أكثر بكثير مما يليق بمتأمّل.",
+      ar: "أحد شيوخ الكون، اختار التأمل هوسًا فلم يتوقف عن التفكير منذ ذلك الحين، وإن كان يتدخل في شؤون الآخرين أكثر بكثير مما يليق بمتأمّل.",
     },
     related: [{ id: "the-collector", kind: "family" }],
   },
@@ -17476,13 +17476,13 @@ const elders: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Elder of the Universe",
     powers: [
-      { en: "Charts every star there is", ar: "يرسم كل نجم موجود" },
+      { en: "Charts every star there is", ar: "يرسم خرائط كل النجوم" },
       { en: "Reads what the sky will do", ar: "يقرأ ما ستفعله السماء" },
       { en: "Found Galactus a world", ar: "دلّ جالاكتوس على عالم" },
     ],
     origin: {
       en: "An Elder who maps the heavens and reads what is coming in them. He is the one who pointed Galactus at a planet, which is a thing an astronomer can do and a thing he has to live with.",
-      ar: "شيخ يرسم خرائط السماوات ويقرأ ما هو آتٍ فيها. وهو من دلّ جالاكتوس على كوكب، وذلك ما يقدر عليه فلكيّ وما عليه أن يعيش به.",
+      ar: "أحد شيوخ الكون، يرسم خرائط السماوات ويقرأ فيها ما هو آتٍ. وهو من دلّ جالاكتوس على أحد الكواكب، وهذا ما يقدر عليه الفلكي، وما عليه أن يتعايش معه.",
     },
     related: [{ id: "galactus", kind: "ally" }],
   },
@@ -17502,7 +17502,7 @@ const elders: CharacterDraft[] = [
     ],
     origin: {
       en: "An Elder who collects knowledge the way the Collector gathers objects, keeping every fact he has ever acquired and parting with almost none of it.",
-      ar: "شيخ يجمع المعرفة كما يجمع الجامع الأشياء، يحفظ كل حقيقة حصّلها ولا يفرّط في شيء منها تقريبًا.",
+      ar: "أحد شيوخ الكون، يجمع المعرفة كما يجمع الجامع التحف، فيحتفظ بكل معلومة حصّلها ولا يكاد يفرّط في شيء منها.",
     },
     related: [{ id: "the-collector", kind: "family" }],
   },
@@ -17522,7 +17522,7 @@ const elders: CharacterDraft[] = [
     ],
     origin: {
       en: "An Elder whose obsession is the deal itself rather than anything he gains from it. He has been trading long enough that entire civilisations have been the currency.",
-      ar: "شيخ هوسه الصفقة ذاتها لا ما يكسبه منها. وقد ظل يقايض حتى صارت حضارات بأكملها عملةً في يديه.",
+      ar: "أحد شيوخ الكون، يستهويه عقد الصفقة لذاتها لا ما يجنيه منها. وقد طال عهده بالتجارة حتى صارت حضارات بأكملها عملةً يتداولها.",
     },
     related: [{ id: "the-collector", kind: "family" }],
   },
@@ -17536,13 +17536,13 @@ const elders: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Elder of the Universe",
     powers: [
-      { en: "Goes where nothing has been", ar: "يمضي حيث لم يمضِ شيء" },
+      { en: "Goes where nothing has been", ar: "يمضي إلى حيث لم يصل أحد" },
       { en: "Never stays anywhere", ar: "لا يستقر في مكان" },
       { en: "Older than most stars", ar: "أقدم من معظم النجوم" },
     ],
     origin: {
       en: "An Elder who has spent his immortality moving, on the reasoning that a universe this large would be wasted on anyone who settled. He has outlasted most of the places he has seen.",
-      ar: "شيخ أنفق خلوده متنقلًا، بحجة أن كونًا بهذا الاتساع يضيع على من يستقرّ. وقد بقي بعد معظم الأماكن التي رآها.",
+      ar: "أحد شيوخ الكون، أنفق خلوده في الترحال، فكونٌ بهذا الاتساع في رأيه خسارة على من يستقر. وقد عاش أطول من معظم الأماكن التي رآها.",
     },
     related: [{ id: "the-collector", kind: "family" }],
   },
@@ -17558,15 +17558,15 @@ const elders: CharacterDraft[] = [
     powers: [
       {
         en: "An Elder, and immortal with it",
-        ar: "إلدر، وخالدة معها",
+        ar: "من شيوخ الكون، وخالدة أيضًا",
       },
       {
         en: "The Power Primordial, like all Elders",
-        ar: "القوة البدئية، كسائر الإلدر",
+        ar: "القوة البدئية، كسائر الشيوخ",
       },
       {
         en: "Cosmic energy, and she shapes it",
-        ar: "طاقة كونية، وتشكّلها",
+        ar: "طاقة كونية تشكّلها كما تشاء",
       },
       {
         en: "Her obsession is the fostering of life",
@@ -17574,16 +17574,16 @@ const elders: CharacterDraft[] = [
       },
       {
         en: "Cannot die while the obsession holds",
-        ar: "لا تموت ما دام الهوس قائمًا",
+        ar: "لا تموت ما دام هوسها قائمًا",
       },
       {
         en: "What else she can do is unrecorded",
-        ar: "وما عدا ذلك غير مدوَّن",
+        ar: "أما بقية قدراتها فغير مدوّنة",
       },
     ],
     origin: {
       en: "An Elder whose chosen obsession is caring for others as they die, which on her scale means sitting with entire species through their last years. She is the gentlest of them and the saddest.",
-      ar: "شيخة اختارت رعاية الآخرين عند موتهم هوسًا لها، وذلك على مقياسها يعني الجلوس مع أنواع بأكملها في سنيها الأخيرة. وهي أرقّهم وأحزنهم.",
+      ar: "إحدى شيوخ الكون، اختارت هوسًا لها أن ترعى الآخرين وهم يموتون، وهذا على مقياسها يعني أن تلازم أنواعًا بأكملها في سنواتها الأخيرة. وهي أرقّهم وأشدّهم حزنًا.",
     },
     related: [{ id: "the-collector", kind: "family" }],
   },
@@ -17600,19 +17600,19 @@ const elders: CharacterDraft[] = [
     powers: [
       {
         en: "An Elder of the Universe, and immortal",
-        ar: "إلدر من الكون، وخالد",
+        ar: "من شيوخ الكون، وخالد",
       },
       {
         en: "The Power Primordial, like all of them",
-        ar: "القوة البدئية، كسائرهم",
+        ar: "القوة البدئية، كسائر الشيوخ",
       },
       {
         en: "A cosmic arbiter, and an executioner",
-        ar: "حَكَم كوني، ومنفّذ",
+        ar: "حَكَم كوني، وجلّاد أيضًا",
       },
       {
         en: "Energy enough to enforce a judgement",
-        ar: "طاقة تكفي لإنفاذ حكم",
+        ar: "طاقة تكفي لتنفيذ أحكامه",
       },
       {
         en: "Eons of accumulated knowledge",
@@ -17620,12 +17620,12 @@ const elders: CharacterDraft[] = [
       },
       {
         en: "His catalogued feats are thin",
-        ar: "إنجازاته المدوّنة قليلة",
+        ar: "مآثره المدوّنة قليلة",
       },
     ],
     origin: {
       en: "An Elder who took judgement as his obsession and appointed himself to it, weighing whole peoples against a standard he wrote and nobody agreed to.",
-      ar: "شيخ اتخذ القضاء هوسًا وولّى نفسه إياه، يزن شعوبًا بأسرها بمعيارٍ كتبه هو ولم يوافق عليه أحد.",
+      ar: "أحد شيوخ الكون، اتخذ القضاء هوسًا ونصّب نفسه قاضيًا، يزن شعوبًا بأكملها بمعيار وضعه بنفسه ولم يرتضه أحد.",
     },
     related: [{ id: "the-collector", kind: "family" }],
   },
@@ -17639,13 +17639,13 @@ const elders: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Elder of the Universe",
     powers: [
-      { en: "Destroys as a discipline", ar: "يدمّر ممارسةً ومنهجًا" },
+      { en: "Destroys as a discipline", ar: "يمارس التدمير بانضباط" },
       { en: "Hunts what cannot be killed", ar: "يصطاد ما لا يُقتل" },
       { en: "Wields a weapon of pure force", ar: "يحمل سلاحًا من قوة خالصة" },
     ],
     origin: {
       en: "An Elder who chose destruction as his obsession, and hunts targets specifically because they are said to be unkillable. It is the difficulty he is after, not the ruin.",
-      ar: "شيخ اختار التدمير هوسًا له، ويطارد أهدافًا لأنه قيل إنها لا تُقتل. فالصعوبة هي مبتغاه لا الخراب.",
+      ar: "أحد شيوخ الكون، اختار الدمار هوسًا، ويطارد أهدافه تحديدًا لأنه يقال إنها لا تُقتل. فما يسعى إليه هو الصعوبة لا الخراب.",
     },
     related: [{ id: "silver-surfer", kind: "enemy" }],
   },
@@ -17679,24 +17679,24 @@ const abstractsBatch: CharacterDraft[] = [
         en: "Imposes order on anything at all",
         ar: "يفرض النظام على أي شيء كان",
       },
-      { en: "Nigh-omniscient", ar: "شبه عليم بكل شيء" },
+      { en: "Nigh-omniscient", ar: "يكاد يعلم كل شيء" },
       {
         en: "Writes and rewrites cosmic law",
         ar: "يكتب القانون الكوني ويعيد كتابته",
       },
       {
         en: "Made the In-Betweener with Lord Chaos",
-        ar: "صنع البينبيني مع ربّ الفوضى",
+        ar: "صنع البَينِيّ مع سيد الفوضى",
       },
       {
         en: "Later fused into Logos, and killed",
-        ar: "اندمج لاحقًا في لوغوس، وقَتل",
+        ar: "اندمج لاحقًا في لوغوس، وقتل",
       },
       { en: "Cannot act without his opposite", ar: "لا يفعل شيئًا دون نقيضه" },
     ],
     origin: {
       en: "One half of the pair that keeps the universe from settling into either perfect pattern or complete noise. He is not good, and the thing he opposes is not evil; they are two necessary halves.",
-      ar: "أحد شطري الثنائي الذي يمنع الكون من الاستقرار على نظام تام أو ضجيج كامل. ليس خيرًا، وما يعارضه ليس شرًّا، بل هما شطران لا غنى عنهما.",
+      ar: "أحد طرفي الثنائي الذي يمنع الكون من الركون إلى نظام كامل أو عشوائية تامة. ليس خيرًا، وما يواجهه ليس شرًّا، بل هما نصفان لا غنى عن أحدهما.",
     },
     related: [{ id: "lord-chaos", kind: "enemy" }],
   },
@@ -17712,26 +17712,26 @@ const abstractsBatch: CharacterDraft[] = [
     powers: [
       {
         en: "Manipulates chaos, disorder and chance",
-        ar: "يتلاعب بالفوضى والاضطراب والصدفة",
+        ar: "يتلاعب بالفوضى والاضطراب والمصادفة",
       },
-      { en: "Nigh-omniscient", ar: "شبه عليم بكل شيء" },
-      { en: "Unmakes any order he meets", ar: "يفكك أي نظام يلقاه" },
+      { en: "Nigh-omniscient", ar: "يكاد يعلم كل شيء" },
+      { en: "Unmakes any order he meets", ar: "يفكّك أي نظام يصادفه" },
       {
         en: "Made the In-Betweener with Master Order",
-        ar: "صنع البينبيني مع سيد النظام",
+        ar: "صنع البَينِيّ مع سيد النظام",
       },
       {
         en: "Later fused into Logos, and killed",
-        ar: "اندمج لاحقًا في لوغوس، وقَتل",
+        ar: "اندمج لاحقًا في لوغوس، وقتل",
       },
       {
         en: "Neither of them can win outright",
-        ar: "لا ينتصر أيّ منهما نصرًا حاسمًا",
+        ar: "لا يقدر أيّ منهما على نصر حاسم",
       },
     ],
     origin: {
       en: "The other half of the pair, who is not destruction but change, and without whom nothing in the universe could ever become anything it was not already.",
-      ar: "الشطر الآخر من الثنائي، وهو ليس الدمار بل التغيّر، ولولاه لما صار شيء في الكون شيئًا لم يكنه من قبل.",
+      ar: "الطرف الآخر من الثنائي، وهو ليس الدمار بل التغيّر، ولولاه لما صار شيء في الكون غير ما كان عليه.",
     },
     related: [{ id: "master-order", kind: "enemy" }],
   },
@@ -17746,12 +17746,12 @@ const abstractsBatch: CharacterDraft[] = [
     species: "Abstract Entity",
     powers: [
       { en: "Turns a thing into its opposite", ar: "يقلب الشيء إلى نقيضه" },
-      { en: "Balances order against chaos", ar: "يوازن النظام بالفوضى" },
+      { en: "Balances order against chaos", ar: "يوازن بين النظام والفوضى" },
       {
         en: "Reshapes reality to keep it even",
-        ar: "يعيد تشكيل الواقع ليبقى متوازنًا",
+        ar: "يعيد تشكيل الواقع ليحفظ توازنه",
       },
-      { en: "Agent of Order and Chaos", ar: "عميل النظام والفوضى" },
+      { en: "Agent of Order and Chaos", ar: "مبعوث النظام والفوضى" },
       {
         en: "Casts illusions, and transmutes anything",
         ar: "يلقي الأوهام، ويحوّل أي شيء",
@@ -17759,7 +17759,7 @@ const abstractsBatch: CharacterDraft[] = [
     ],
     origin: {
       en: "The servant Order and Chaos share, sent to correct anything that has tilted too far one way. He inverts what he touches, which makes him the only errand either of them can agree on.",
-      ar: "الخادم الذي يشترك فيه النظام والفوضى، يُرسَل ليصحّح ما مال أكثر من اللازم إلى جهة. يقلب ما يلمسه، وهو المهمة الوحيدة التي يتفقان عليها.",
+      ar: "الخادم الذي يتقاسمه النظام والفوضى، يُرسَل ليقوّم كل ما مال أكثر مما ينبغي إلى جهة. يقلب ما يلمسه إلى نقيضه، ولهذا هو الأمر الوحيد الذي يتفق عليه الاثنان.",
     },
     related: [
       { id: "master-order", kind: "ally" },
@@ -17778,26 +17778,26 @@ const abstractsBatch: CharacterDraft[] = [
     powers: [
       {
         en: "Power to match Galactus and the Watchers",
-        ar: "قوة تضاهي غالاكتوس والمراقبين",
+        ar: "قوة تضاهي جالاكتوس والمُراقبين",
       },
       { en: "Made Ego the Living Planet", ar: "صنع إيغو الكوكب الحي" },
       {
         en: "Force blasts from ambient cosmic energy",
-        ar: "طلقات من طاقة الكون المحيطة",
+        ar: "قذائف من طاقة الكون المحيطة به",
       },
       {
         en: "Force fields, and teleports between worlds",
-        ar: "دروع قوة، وينتقل بين العوالم",
+        ar: "دروع طاقة، وينتقل بين العوالم",
       },
-      { en: "Keeps a Laboratory World", ar: "يملك عالمًا مختبرًا" },
+      { en: "Keeps a Laboratory World", ar: "يملك عالمًا يتخذه مختبرًا" },
       {
         en: "Weakens where cosmic energy cannot reach",
-        ar: "يضعف حيث لا تصل الطاقة الكونية",
+        ar: "يضعف حيث لا تبلغه الطاقة الكونية",
       },
     ],
     origin: {
       en: "A cosmic being who wanders the universe abducting whatever interests him and keeping it on a world he uses as a laboratory. Nobody has established what he is or how strong, including him.",
-      ar: "كائن كوني يجوب الكون فيخطف ما يثير اهتمامه ويحتفظ به في عالم يتخذه مختبرًا. ولم يثبت أحد ما هو ولا مبلغ قوته، ولا هو نفسه.",
+      ar: "كائن كوني يجوب الكون فيخطف كل ما يثير اهتمامه، ويحتفظ به على عالم يتخذه مختبرًا. لم يتبيّن أحد ما هو ولا مدى قوته، ولا هو نفسه.",
     },
     related: [{ id: "galactus", kind: "enemy" }],
   },
@@ -17811,25 +17811,25 @@ const abstractsBatch: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Abstract Entity",
     powers: [
-      { en: "Cosmic Awareness, given time", ar: "وعي كوني، متى أُمهل" },
-      { en: "Grants it to a chosen Protector", ar: "يمنحه لحامٍ مختار" },
+      { en: "Cosmic Awareness, given time", ar: "وعي كوني، إن أُمهل الوقت" },
+      { en: "Grants it to a chosen Protector", ar: "يمنحه لحامٍ يختاره" },
       { en: "Opens portals between dimensions", ar: "يفتح بوابات بين الأبعاد" },
       {
         en: "Made a pocket universe of his own",
-        ar: "صنع كونًا جيبيًا خاصًا به",
+        ar: "صنع لنفسه كونًا جيبيًا",
       },
       {
         en: "Reanimates dead tissue, grows limbs",
-        ar: "يحيي الأنسجة الميتة ويُنبت الأطراف",
+        ar: "يُحيي الأنسجة الميتة ويُنبت الأطراف",
       },
       {
         en: "One vulnerable spot, and it killed him",
-        ar: "نقطة ضعف واحدة، وقتلته",
+        ar: "نقطة ضعف واحدة، وكانت مقتله",
       },
     ],
     origin: {
       en: "The entity that chooses who holds the Quantum Bands and carries the title Protector of the Universe. He was called weak for an abstract, which the master list keeps as a caution against assuming abstracts outrank everything.",
-      ar: "الكيان الذي يختار من يحمل أساور الكم ويحمل لقب حامي الكون. وقد وُصف بالضعف بمقياس المجرّدات، وهو ما يبقيه المرجع تحذيرًا من افتراض تفوّق المجرّدات على كل شيء.",
+      ar: "الكيان الذي يختار حامل أساور الكم ويمنحه لقب حامي الكون. وُصف بالضعف قياسًا إلى سائر الكيانات المجرّدة، وتحتفظ القائمة المرجعية بهذا الوصف تنبيهًا إلى ألا نفترض أن المجرّدات تتفوق على كل شيء.",
     },
     related: [{ id: "quasar", kind: "ally" }],
   },
@@ -17846,21 +17846,21 @@ const abstractsBatch: CharacterDraft[] = [
       { en: "Cosmic Awareness, not yet mastered", ar: "وعي كوني لم تتقنه بعد" },
       {
         en: "Teleportation, flight and telepathy",
-        ar: "انتقال آني وطيران وتخاطر",
+        ar: "الانتقال الآني والطيران والتخاطر",
       },
       {
         en: "Shapeshifts and grows pseudopods",
-        ar: "تتشكّل وتُنبت أذرعًا كاذبة",
+        ar: "تغيّر هيئتها وتُنبت أطرافًا هلامية",
       },
       {
         en: "Potentially without limit, once grown",
-        ar: "قد تصير بلا حدّ متى نضجت",
+        ar: "قد لا تعرف حدًّا متى نضجت",
       },
       { en: "Eon's daughter and successor", ar: "ابنة إيون وخليفته" },
     ],
     origin: {
       en: "Eon's successor, grown from what was left of him, who took on the duty of appointing Protectors and watching the universe for the kind of trouble abstracts are supposed to notice.",
-      ar: "خليفة إيون، نبت مما بقي منه، فتولّى واجب تعيين الحماة ومراقبة الكون تحسّبًا لما يُفترض بالمجرّدات أن تنتبه إليه.",
+      ar: "خليفة إيون، نشأت مما تبقّى منه، فتولّت مهمة تعيين الحماة ومراقبة الكون تحسّبًا لذلك النوع من المتاعب الذي يُفترض بالكيانات المجرّدة أن تلحظه.",
     },
     related: [{ id: "eon", kind: "family" }],
   },
@@ -17878,18 +17878,18 @@ const abstractsBatch: CharacterDraft[] = [
         en: "Erases matter, energy and abstractions",
         ar: "يمحو المادة والطاقة والمجرّدات",
       },
-      { en: "Unravels an entire universe", ar: "يحلّ كونًا بأكمله" },
+      { en: "Unravels an entire universe", ar: "يفكّك كونًا بأكمله" },
       {
         en: "Destroyed all creation, then remade it",
         ar: "دمّر الخلق كله ثم أعاده",
       },
-      { en: "Unseen even by Cosmic Awareness", ar: "لا يراه حتى الوعي الكوني" },
-      { en: "The heat death, embodied", ar: "الموت الحراري مجسّدًا" },
-      { en: "Child of Eternity", ar: "ابن الأبدية" },
+      { en: "Unseen even by Cosmic Awareness", ar: "لا يدركه حتى الوعي الكوني" },
+      { en: "The heat death, embodied", ar: "الموت الحراري متجسّدًا" },
+      { en: "Child of Eternity", ar: "ابن الأزَل" },
     ],
     origin: {
       en: "Eternity's child, whose function is to take a universe apart once it has run its course. He is not a villain; he is the last step, and he arrives on time.",
-      ar: "ابن الأزل، وظيفته أن يفكّ كونًا متى بلغ منتهاه. ليس شريرًا، بل هو الخطوة الأخيرة، ويأتي في موعده.",
+      ar: "ابن الأزَل، مهمته أن يفكّك الكون متى بلغ نهايته. ليس شريرًا، بل هو الخطوة الأخيرة، ويصل في موعده تمامًا.",
     },
     related: [{ id: "eternity", kind: "family" }],
   },
@@ -17905,23 +17905,23 @@ const abstractsBatch: CharacterDraft[] = [
     powers: [
       {
         en: "The god of time, and made of energy",
-        ar: "إله الزمن، ومصنوع من طاقة",
+        ar: "إله الزمن، وجسده من طاقة",
       },
       { en: "Manipulates time itself", ar: "يتحكم بالزمن نفسه" },
-      { en: "Cosmic energy on a vast scale", ar: "طاقة كونية بمقياس هائل" },
+      { en: "Cosmic energy on a vast scale", ar: "طاقة كونية على نطاق هائل" },
       {
         en: "Telepathy, and reassembles his form",
         ar: "تخاطر، ويعيد تجميع هيئته",
       },
       {
         en: "Sat with the abstracts at the Gauntlet",
-        ar: "جلس مع المجرّدات عند القفاز",
+        ar: "كان بين المجرّدات في معركة القفاز",
       },
-      { en: "Thanos's grandfather", ar: "جد ثانوس" },
+      { en: "Thanos's grandfather", ar: "جدّ ثانوس" },
     ],
     origin: {
       en: "An Eternal of Titan whose body was destroyed in an experiment and who reassembled as a being of pure energy with a hold over time. Thanos and Starfox are his grandsons.",
-      ar: "أزليّ من تايتان دُمّر جسده في تجربة فأعاد تشكّل نفسه كيانًا من طاقة خالصة له سلطان على الزمن. وثانوس وستارفوكس حفيداه.",
+      ar: "أزليّ من تايتان دُمّر جسده في تجربة، فأعاد تجميع نفسه كيانًا من طاقة خالصة يملك سلطانًا على الزمن. وثانوس وستارفوكس حفيداه.",
     },
     related: [{ id: "thanos", kind: "family" }],
   },
@@ -17937,22 +17937,22 @@ const abstractsBatch: CharacterDraft[] = [
     powers: [
       {
         en: "All six Infinity Gems, as one being",
-        ar: "أحجار اللانهاية الستة ككائن واحد",
+        ar: "أحجار اللانهاية الستة في كائن واحد",
       },
       {
         en: "Reality, time, soul, mind and power",
         ar: "الواقع والزمن والروح والعقل والقوة",
       },
-      { en: "As strong as a complete Gauntlet", ar: "بقوة قفاز كامل" },
+      { en: "As strong as a complete Gauntlet", ar: "بقوة قفاز مكتمل" },
       {
         en: "Resurrection, and vast knowledge",
-        ar: "إحياء الموتى، ومعرفة هائلة",
+        ar: "تُحيي الموتى، ومعرفتها هائلة",
       },
-      { en: "Willed herself to shatter into six", ar: "شاءت أن تتشظى إلى ستة" },
+      { en: "Willed herself to shatter into six", ar: "أرادت لنفسها أن تتشظى ستة أحجار" },
     ],
     origin: {
       en: "What the Infinity Gems become when all of them are brought back together as one being rather than one weapon. Finding herself alone at the top of everything, she chose not to continue.",
-      ar: "ما تصيره أحجار لانهاية حين تُجمع كلها كيانًا واحدًا لا سلاحًا واحدًا. ولمّا وجدت نفسها وحيدة على قمة كل شيء، اختارت ألا تستمر.",
+      ar: "هي ما تصير إليه أحجار اللانهاية حين تجتمع كلها كائنًا واحدًا لا سلاحًا واحدًا. ولمّا وجدت نفسها وحيدة على قمة كل شيء، اختارت ألا تمضي.",
     },
     related: [{ id: "thanos", kind: "enemy" }],
   },
@@ -17974,24 +17974,24 @@ const abstractsBatch: CharacterDraft[] = [
         en: "Copies any cosmic being he observes",
         ar: "ينسخ أي كائن كوني يراه",
       },
-      { en: "Becomes stronger than the original", ar: "يصير أقوى من الأصل" },
+      { en: "Becomes stronger than the original", ar: "ويصير أقوى من الأصل" },
       {
         en: "Keeps it, and needs no prerequisite",
-        ar: "يحتفظ بها، ولا يحتاج شرطًا",
+        ar: "يحتفظ بما نسخه، دون أي شرط مسبق",
       },
       {
         en: "Copied Eternity and the Living Tribunal",
-        ar: "نسخ الأبدية والمحكمة الحيّة",
+        ar: "نسخ الأزَل والمحكمة الحيّة",
       },
       {
         en: "Claimed to be the new One Above All",
-        ar: "ادّعى أنه الأعلى فوق الجميع الجديد",
+        ar: "ادّعى أنه الواحد فوق الجميع الجديد",
       },
-      { en: "A child, in effect", ar: "طفل، في حقيقته" },
+      { en: "A child, in effect", ar: "طفل في حقيقة الأمر" },
     ],
     origin: {
       en: "A being that can mimic any cosmic entity it observes and then exceed it, raised by a church that told it this made it a god. It has the power of everything it has seen and the judgement of a child.",
-      ar: "كائن يحاكي أي كيان كوني يراه ثم يفوقه، ربّته كنيسة أخبرته أن ذلك يجعله إلهًا. فله قوة كل ما رآه، وحُكم طفل.",
+      ar: "كائن يحاكي أي كيان كوني يراه ثم يتفوّق عليه، ربّته كنيسة أقنعته بأن ذلك يجعله إلهًا. فهو يملك قوة كل ما رآه، وعقل طفل.",
     },
     related: [{ id: "the-living-tribunal", kind: "enemy" }],
   },
@@ -18005,25 +18005,25 @@ const abstractsBatch: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Cosmic Being",
     powers: [
-      { en: "Power to match Galactus himself", ar: "قوة تضاهي غالاكتوس نفسه" },
+      { en: "Power to match Galactus himself", ar: "قوة تضاهي جالاكتوس نفسه" },
       {
         en: "Beat Galactus and the Surfer with Aegis",
-        ar: "هزم غالاكتوس والسيرفر مع إيجيس",
+        ar: "هزم جالاكتوس والسيلفر سيرفر مع إيجيس",
       },
       {
         en: "Commands the Black that binds the universe",
-        ar: "يأمر السواد الذي يشدّ الكون",
+        ar: "يسيطر على السواد الذي يشدّ الكون",
       },
       {
         en: "Gravity, darkness and planet-breaking blows",
-        ar: "جاذبية وظلام وضربات تكسر الكواكب",
+        ar: "جاذبية وظلام وضربات تحطّم الكواكب",
       },
       { en: "Changes his own size and weight", ar: "يغيّر حجمه ووزنه" },
-      { en: "Galactus could still cage him", ar: "ومع ذلك سجنه غالاكتوس" },
+      { en: "Galactus could still cage him", ar: "ومع ذلك قدر جالاكتوس على حبسه" },
     ],
     origin: {
       en: "One of the beings that ruled before this universe existed, defeated by Galactus in his first days and sealed away. He was released long after, and has not forgiven anyone for the interval.",
-      ar: "أحد الكائنات التي حكمت قبل وجود هذا الكون، هزمه جالاكتوس في أيامه الأولى وختم عليه. أُطلق بعد دهر طويل، ولم يغفر لأحد تلك المدة.",
+      ar: "أحد الكائنات التي حكمت قبل أن يوجد هذا الكون، هزمه جالاكتوس في أيامه الأولى وحبسه. ثم أُطلق سراحه بعد زمن طويل، ولم يغفر لأحد تلك المدة.",
     },
     related: [{ id: "galactus", kind: "enemy" }],
   },
@@ -18063,32 +18063,32 @@ const mystics: CharacterDraft[] = [
     powers: [
       {
         en: "Generates her own magic, as a Faltine",
-        ar: "تولّد سحرها بنفسها، كفالتينية",
+        ar: "تولّد سحرها بنفسها، فهي من الفالتين",
       },
       {
         en: "Draws on Earth and the Dark Dimension",
-        ar: "تستمد من الأرض والبعد المظلم",
+        ar: "تستمد قوتها من الأرض والبعد المظلم",
       },
       {
         en: "So no binding meant for one will hold",
-        ar: "فلا قيد لأحدهما يمسكها",
+        ar: "فلا يقيّدها قيدٌ وُضع لأحدهما",
       },
       {
         en: "Bolts, shields, transmutation and mind control",
-        ar: "صواعق ودروع وتحويل وسيطرة ذهنية",
+        ar: "صواعق ودروع وتحويل وسيطرة على العقول",
       },
       {
         en: "Sorceress Supreme of two realms at once",
-        ar: "ساحرة عظمى لمملكتين معًا",
+        ar: "ساحرة عظمى في مملكتين معًا",
       },
       {
         en: "Strongest where her subjects believe",
-        ar: "أقوى حيث يؤمن رعاياها",
+        ar: "تقوى حيث يؤمن بها رعاياها",
       },
     ],
     origin: {
       en: "A sorceress born of the Dark Dimension and Dormammu's own niece, who rules it after him and arrives to tell Doctor Strange that the multiverse he broke is now his problem to fix.",
-      ar: "ساحرة وُلدت من البعد المظلم وابنة أخت دورمامو نفسه، تحكمه بعده، وتأتي لتخبر دكتور سترينج أن الكون المتعدد الذي كسره صار مشكلته هو.",
+      ar: "ساحرة من البعد المظلم، وابنة أخت دورمامو نفسه، تحكم البعد من بعده. وتأتي لتخبر دكتور سترينج أن الأكوان المتعددة التي كسرها صارت مشكلته، وعليه إصلاحها.",
     },
     related: [
       { id: "doctor-strange", kind: "ally" },
@@ -18111,17 +18111,17 @@ const mystics: CharacterDraft[] = [
          did. "Grants unstoppable force" is a real claim and the vocabulary
          had no word for any of it. */
       { en: "A demon lord of the Octessence", ar: "أمير شياطين من الأوكتيسنس" },
-      { en: "Grants unstoppable force", ar: "يمنح قوة لا تُوقف" },
+      { en: "Grants unstoppable force", ar: "يمنح قوة لا يوقفها شيء" },
       {
         en: "The magic that powers the Juggernaut",
-        ar: "السحر الذي يمدّ الجاغرنوت",
+        ar: "السحر الذي يغذّي جاغرنوت",
       },
-      { en: "Rules his own crimson dimension", ar: "يحكم بعده القرمزي" },
-      { en: "Wants destruction done for him", ar: "يريد من يدمّر نيابة عنه" },
+      { en: "Rules his own crimson dimension", ar: "يحكم بُعده القرمزي" },
+      { en: "Wants destruction done for him", ar: "يريد من يدمّر نيابةً عنه" },
     ],
     origin: {
       en: "The demon whose crimson gem makes whoever claims it unstoppable, on the understanding that they will destroy things in his name. Cain Marko picked it up and has been paying for it since.",
-      ar: "الشيطان الذي تجعل جوهرته القرمزية من يحوزها لا يُوقَف، على أن يدمّر باسمه. التقطها كين ماركو وما زال يدفع الثمن منذئذ.",
+      ar: "الشيطان الذي تجعل جوهرته القرمزية من يحوزها قوة لا تُوقف، على أن يدمّر باسمه. التقطها كين ماركو، وما زال يدفع الثمن منذ ذلك الحين.",
     },
     related: [{ id: "juggernaut", kind: "ally" }],
   },
@@ -18138,7 +18138,7 @@ const mystics: CharacterDraft[] = [
     powers: [
       {
         en: "Effectively omnipotent in its dimension",
-        ar: "شبه كلي القدرة في بعده",
+        ar: "يكاد يكون كلي القدرة في بُعده",
       },
       {
         en: "An aura that destroys whole galaxies",
@@ -18147,14 +18147,14 @@ const mystics: CharacterDraft[] = [
       { en: "Drains the magic out of anything", ar: "يستنزف السحر من أي شيء" },
       {
         en: "Mind control reaching across dimensions",
-        ar: "سيطرة ذهنية تعبر الأبعاد",
+        ar: "سيطرة على العقول تعبر الأبعاد",
       },
       { en: "Ruled Earth a million years ago", ar: "حكم الأرض قبل مليون سنة" },
-      { en: "A hide immune to most harm", ar: "جلد منيع أمام معظم الأذى" },
+      { en: "A hide immune to most harm", ar: "جلد لا ينال منه معظم الأذى" },
     ],
     origin: {
       en: "One of the things that owned this world before anything human walked on it, waiting outside for a door. Doctor Strange has spent much of his career keeping that door shut.",
-      ar: "أحد ما امتلك هذا العالم قبل أن يمشي عليه بشر، ينتظر في الخارج بابًا. وقد أنفق دكتور سترينج شطرًا من مسيرته في إبقاء ذلك الباب مغلقًا.",
+      ar: "واحد من الكيانات التي امتلكت هذا العالم قبل أن تطأه قدم بشر، وما زال ينتظر في الخارج أن يُفتح له باب. وقد أمضى دكتور سترينج جانبًا كبيرًا من مسيرته يُبقي ذلك الباب موصدًا.",
     },
     related: [{ id: "doctor-strange", kind: "enemy" }],
   },
@@ -18171,7 +18171,7 @@ const mystics: CharacterDraft[] = [
     powers: [
       {
         en: "Elder Goddess, and called all-powerful",
-        ar: "إلهة قديمة، وتُدعى كلية القدرة",
+        ar: "إلهة قديمة يقال إنها كلية القدرة",
       },
       {
         en: "Created entire races of living beings",
@@ -18179,24 +18179,24 @@ const mystics: CharacterDraft[] = [
       },
       {
         en: "Originated magic on Earth itself",
-        ar: "أنشأت السحر على الأرض نفسها",
+        ar: "أصل السحر على الأرض نفسها",
       },
       {
         en: "Vast power on every astral plane there is",
-        ar: "قوة هائلة في كل مستوى أثيري",
+        ar: "قوة هائلة في كل المستويات النجمية",
       },
       {
         en: "Wrote the tomes every sorcerer still uses",
-        ar: "كتبت الأسفار التي ما زال السحرة يستعملونها",
+        ar: "كتبت المجلدات التي ما زال السحرة يستعملونها",
       },
       {
         en: "Immortal, and travels between dimensions",
-        ar: "خالدة، وتعبر الأبعاد",
+        ar: "خالدة، وتتنقل بين الأبعاد",
       },
     ],
     origin: {
       en: "An Elder God who left this world rather than take part in what her siblings were becoming, and one of the three names every sorcerer invokes. Agamotto is her son.",
-      ar: "إلهة قديمة غادرت هذا العالم بدل أن تشارك فيما صار إليه إخوتها، وهي إحدى الأسماء الثلاثة التي يستنجد بها كل ساحر. وأجاموتو ابنها.",
+      ar: "إلهة قديمة غادرت هذا العالم كي لا تشارك فيما صار إليه إخوتها، وهي أحد الأسماء الثلاثة التي يستنجد بها كل ساحر. وأجاموتو ابنها.",
     },
     related: [{ id: "agamotto", kind: "family" }],
   },
@@ -18219,20 +18219,20 @@ const mystics: CharacterDraft[] = [
          The Vishanti's documented feats include time manipulation. */
       {
         en: "Manipulates time itself, and matter",
-        ar: "يتلاعب بالزمن نفسه وبالمادة",
+        ar: "يتلاعب بالزمن نفسه، وبالمادة",
       },
       { en: "Magic older than the Earth is", ar: "سحر أقدم من الأرض نفسها" },
       {
         en: "Calls on the spirits of his slain kin",
-        ar: "يستدعي أرواح قومه القتلى",
+        ar: "يستدعي أرواح أقاربه القتلى",
       },
       {
         en: "Each of them an Old One in their own right",
-        ar: "كل منهم قديم بحد ذاته",
+        ar: "كلٌّ منهم من القدماء بحق",
       },
       {
         en: "The Hoary Host, a fist the size of a hall",
-        ar: "القبضة الجليلة، بحجم قاعة",
+        ar: "جحافل هوغوث الشائبة: قبضة بحجم قاعة",
       },
       {
         en: "Lends his power to the Sorcerer Supreme",
@@ -18241,7 +18241,7 @@ const mystics: CharacterDraft[] = [
     ],
     origin: {
       en: "The third of the Vishanti, invoked in the same breath as Agamotto and Oshtur every time a sorcerer needs something borrowed. He answers, and he keeps his own counsel about why.",
-      ar: "ثالث الفيشانتي، يُستنجد به في نفس النَّفَس مع أجاموتو وأوشتور كلما احتاج ساحر عاريةً من قوة. يستجيب، ويكتم سببه لنفسه.",
+      ar: "ثالث الفيشانتي، يُذكر اسمه مع أجاموتو وأوشتور في نَفَسٍ واحد كلما احتاج ساحر أن يستعير قوة. يستجيب، ويحتفظ لنفسه بأسبابه.",
     },
     related: [{ id: "agamotto", kind: "ally" }],
   },
@@ -18258,20 +18258,20 @@ const mystics: CharacterDraft[] = [
     powers: [
       {
         en: "A Faltine, and living mystical energy",
-        ar: "من الفالتين، وطاقة سحرية حية",
+        ar: "من الفالتين، طاقة سحرية حيّة",
       },
       {
         en: "Nearly overwhelms Doctor Strange",
-        ar: "تكاد تطغى على دكتور سترينج",
+        ar: "تكاد تتغلب على دكتور سترينج",
       },
-      { en: "Transmutes matter, and banishes", ar: "تحوّل المادة وتنفي" },
+      { en: "Transmutes matter, and banishes", ar: "تحوّل المادة وتنفي خصومها" },
       { en: "Held the Dark Dimension's throne", ar: "اعتلت عرش البعد المظلم" },
       { en: "Immortal", ar: "خالدة" },
       { en: "Dormammu's sister", ar: "أخت دورمامو" },
     ],
     origin: {
       en: "Dormammu's sister, born of the same energy and exiled with him, who has taken the Dark Dimension from him more than once. She finds his ambitions tedious and says so.",
-      ar: "أخت دورمامو، وُلدت من الطاقة ذاتها ونُفيت معه، وقد انتزعت منه البعد المظلم أكثر من مرة. تجد طموحاته مملّة ولا تكتم ذلك.",
+      ar: "أخت دورمامو، وُلدت من الطاقة ذاتها ونُفيت معه، وانتزعت منه البعد المظلم أكثر من مرة. وتجد طموحاته مضجرة، ولا تخفي ذلك.",
     },
     related: [
       { id: "dormammu", kind: "family" },
@@ -18295,12 +18295,12 @@ const mystics: CharacterDraft[] = [
          holding the Infinity Gauntlet. He was ranked BELOW Umar. */
       {
         en: "Far exceeds Umar, and so Dormammu",
-        ar: "يفوق أومار بكثير، ومن ثم دورمامو",
+        ar: "يفوق أومار بكثير، ومن ثمّ دورمامو",
       },
       { en: "Magic past any Sorcerer Supreme", ar: "سحر يفوق أي ساحر أعظم" },
       {
         en: "Destruction is the only thing he is for",
-        ar: "الدمار هو كل ما خُلق له",
+        ar: "لم يوجد إلا للدمار",
       },
       {
         en: "The Living Tribunal came in person",
@@ -18308,13 +18308,13 @@ const mystics: CharacterDraft[] = [
       },
       {
         en: "Eternity and Dormammu bound him together",
-        ar: "قيّده الأبدية ودورمامو معًا",
+        ar: "قيّده الأزَل ودورمامو معًا",
       },
-      { en: "Corrupts whoever wields him", ar: "يُفسد كل من يستخدمه" },
+      { en: "Corrupts whoever wields him", ar: "يُفسد كل من يستعمله" },
     ],
     origin: {
       en: "A destructive force so unmanageable that even the beings who beat it could only bind it. Doctor Strange once took its power to win a fight and spent a long time regretting the trade.",
-      ar: "قوة مدمّرة عصيّة إلى حدّ أن من هزمها لم يقدر إلا على تقييدها. وقد أخذ دكتور سترينج قوتها مرة ليكسب معركة، فندم على المقايضة طويلًا.",
+      ar: "قوة مدمّرة يتعذّر ضبطها، حتى إن الكائنات التي هزمتها لم تقدر إلا على تقييدها. وقد استعار دكتور سترينج قوتها مرة ليكسب معركة، وظل طويلًا نادمًا على تلك المقايضة.",
     },
     related: [{ id: "doctor-strange", kind: "enemy" }],
   },
@@ -18331,14 +18331,14 @@ const mystics: CharacterDraft[] = [
     powers: [
       {
         en: "Feels everything that happens to Earth",
-        ar: "تشعر بكل ما يحدث للأرض",
+        ar: "تحسّ بكل ما يجري على الأرض",
       },
-      { en: "Telekinesis that lifts Mjolnir", ar: "تحريك ذهني يرفع ميولنير" },
+      { en: "Telekinesis that lifts Mjolnir", ar: "تحرّك الأشياء بعقلها، حتى ميولنير" },
       {
         en: "Heals, revives and grows any life",
-        ar: "تشفي وتحيي وتُنمي أي حياة",
+        ar: "تشفي وتُحيي وتُنمي كل حياة",
       },
-      { en: "Mother of Earth's pantheons", ar: "أم آلهة الأرض" },
+      { en: "Mother of Earth's pantheons", ar: "أمّ آلهة الأرض" },
       { en: "Alters her size and her shape", ar: "تغيّر حجمها وهيئتها" },
       {
         en: "The only Elder God who stayed clean",
@@ -18347,7 +18347,7 @@ const mystics: CharacterDraft[] = [
     ],
     origin: {
       en: "The one Elder God who did not turn on the rest and did not leave, choosing instead to become the planet's own life. Thor's mother, and the reason there is anything growing here at all.",
-      ar: "الإلهة القديمة الوحيدة التي لم تنقلب على البقية ولم ترحل، بل اختارت أن تصير حياة الكوكب نفسه. أمّ ثور، وسبب وجود أي شيء نامٍ هنا أصلًا.",
+      ar: "الإلهة القديمة الوحيدة التي لم تنقلب على البقية ولم ترحل، بل اختارت أن تصير هي حياة الكوكب. وهي أمّ ثور، ولولاها لما نبت هنا شيء أصلًا.",
     },
     related: [{ id: "thor", kind: "family" }],
   },
@@ -18368,15 +18368,15 @@ const mystics: CharacterDraft[] = [
       },
       {
         en: "Seeded every Elder God from itself",
-        ar: "بذر كل إله قديم من نفسه",
+        ar: "بذر كل الآلهة القديمة من ذاته",
       },
       {
         en: "The wellspring all Earth magic comes from",
-        ar: "المنبع الذي يأتي منه كل سحر أرضي",
+        ar: "المنبع الذي يصدر عنه كل سحر الأرض",
       },
       {
         en: "Near-omnipotent inside its own domain",
-        ar: "شبه كلي القدرة داخل مملكته",
+        ar: "يكاد يكون كلي القدرة في مملكته",
       },
       {
         en: "Returns roughly every thousand years",
@@ -18385,7 +18385,7 @@ const mystics: CharacterDraft[] = [
     ],
     origin: {
       en: "The mystical source that Earth's gods came out of, and the thing Wiccan is said to be growing into. It is less a person than a wellspring that occasionally takes a shape.",
-      ar: "المنبع السحري الذي خرجت منه آلهة الأرض، وما يقال إن ويكان صائر إليه. وهو نبعٌ يتخذ شكلًا أحيانًا أكثر منه شخصًا.",
+      ar: "المنبع الغيبي الذي خرجت منه آلهة الأرض، ويقال إن ويكان في طريقه إلى أن يصير إياه. وهو أقرب إلى نبعٍ يتخذ هيئة بين حين وآخر منه إلى شخص.",
     },
     related: [{ id: "gaea", kind: "family" }],
   },
@@ -18402,7 +18402,7 @@ const mystics: CharacterDraft[] = [
     powers: [
       {
         en: "Among the strongest Elder Gods alive",
-        ar: "من أقوى الآلهة القدامى",
+        ar: "من أقوى الآلهة القديمة الأحياء",
       },
       { en: "Regrows every head he loses", ar: "يُنبت كل رأس يفقده" },
       {
@@ -18410,12 +18410,12 @@ const mystics: CharacterDraft[] = [
         ar: "يستنزف الحياة مما يلمسه",
       },
       { en: "Feeds on death and on war", ar: "يتغذى على الموت والحرب" },
-      { en: "Shapeshifts, and changes his size", ar: "يتشكّل ويغيّر حجمه" },
+      { en: "Shapeshifts, and changes his size", ar: "يغيّر هيئته وحجمه" },
       { en: "Grants power to those who worship him", ar: "يمنح القوة لعابديه" },
     ],
     origin: {
       en: "The Elder God who began eating the others, which is what turned that generation into demons and drove Gaea to make something new. Every serpent cult on Earth traces back to him.",
-      ar: "الإله القديم الذي بدأ يأكل الآخرين، وهو ما حوّل ذلك الجيل إلى شياطين ودفع غايا إلى صنع شيء جديد. وكل عبادة أفعى على الأرض ترجع إليه.",
+      ar: "الإله القديم الذي بدأ يلتهم الآخرين، فتحوّل ذلك الجيل إلى شياطين، ودفع غايا إلى خلق شيء جديد. وكل عبادة للأفاعي على الأرض ترجع إليه.",
     },
     related: [{ id: "gaea", kind: "enemy" }],
   },
@@ -18452,7 +18452,7 @@ const heralds: CharacterDraft[] = [
       },
       {
         en: "Strength and flight between the stars",
-        ar: "قوة وطيران بين النجوم",
+        ar: "قوة، وطيران بين النجوم",
       },
       {
         en: "Rebuilt as an android when he fell",
@@ -18464,16 +18464,16 @@ const heralds: CharacterDraft[] = [
       },
       {
         en: "Lived a while inside Galactus's own ship",
-        ar: "عاش حينًا داخل سفينة غالاكتوس",
+        ar: "عاش مدة داخل سفينة جالاكتوس نفسها",
       },
       {
         en: "The one herald Galactus called a friend",
-        ar: "المبشّر الوحيد الذي سماه غالاكتوس صديقًا",
+        ar: "البشير الوحيد الذي سمّاه جالاكتوس صديقًا",
       },
     ],
     origin: {
       en: "A Xandarian captain who took the heralds' bargain willingly, was killed doing the job, and was rebuilt by Galactus as a machine that carried on with it. He is the one who did not get to stop.",
-      ar: "قائد زاندري قبل صفقة البشراء طائعًا، فقُتل وهو يؤدي المهمة، فأعاد جالاكتوس بناءه آلةً تواصل العمل. وهو الذي لم يُتَح له أن يتوقف.",
+      ar: "قائد زاندري قبل صفقة البشراء عن طيب خاطر، وقُتل وهو يؤدي المهمة، فأعاد جالاكتوس بناءه آلةً تمضي فيها. وهو الوحيد الذي لم يُسمح له بالتوقف.",
     },
     related: [
       { id: "galactus", kind: "ally" },
@@ -18492,15 +18492,15 @@ const heralds: CharacterDraft[] = [
     powers: [
       {
         en: "The Power Cosmic, and no conscience at all",
-        ar: "القوة الكونية، وبلا ضمير البتة",
+        ar: "القوة الكونية، ولا ضمير البتة",
       },
       {
         en: "Beat the Surfer and several heralds at once",
-        ar: "هزم السيرفر وعدة مبشّرين معًا",
+        ar: "هزم السيلفر سيرفر وعدة بشراء معًا",
       },
       {
         en: "Galactus himself had to step in",
-        ar: "اضطر غالاكتوس نفسه للتدخل",
+        ar: "اضطر جالاكتوس نفسه إلى التدخل",
       },
       {
         en: "A double-bladed axe",
@@ -18508,16 +18508,16 @@ const heralds: CharacterDraft[] = [
       },
       {
         en: "Killed Nova and destroyed Air-Walker",
-        ar: "قتل نوفا ودمّر إير-ووكر",
+        ar: "قتل نوفا (فرانكي راي) ودمّر إير ووكر",
       },
       {
         en: "Led Galactus to worlds with people on them",
-        ar: "قاد غالاكتوس إلى عوالم آهلة",
+        ar: "قاد جالاكتوس إلى عوالم آهلة",
       },
     ],
     origin: {
       en: "An executioner picked as herald precisely because he had no conscience to trouble the work. The other heralds regard him as proof of how badly the arrangement can go.",
-      ar: "جلّاد اختير بشيرًا لأنه بلا ضمير يعكّر العمل. ويراه سائر البشراء دليلًا على مبلغ ما قد يسوء إليه هذا الترتيب.",
+      ar: "جلّاد اختير بشيرًا لأنه بلا ضمير يعكّر عليه العمل. ويراه سائر البشراء دليلًا على أسوأ ما يمكن أن ينتهي إليه هذا الترتيب.",
     },
     related: [
       { id: "galactus", kind: "ally" },
@@ -18544,25 +18544,25 @@ const heralds: CharacterDraft[] = [
       },
       {
         en: "Fought Beta Ray Bill on even terms",
-        ar: "قاتل بيتا راي بيل ندًا لند",
+        ar: "قاتل بيتا راي بيل ندًّا لندّ",
       },
       {
         en: "Creates black holes and opens dimensions",
-        ar: "يصنع ثقوبًا سوداء ويفتح أبعادًا",
+        ar: "يصنع الثقوب السوداء ويفتح الأبعاد",
       },
       {
         en: "A body of living energy, and six eyes",
-        ar: "جسد من طاقة حية، وست أعين",
+        ar: "جسد من طاقة حيّة، وست أعين",
       },
       {
         en: "Fires beams from every one of them",
-        ar: "يطلق أشعة من كل واحدة منها",
+        ar: "يطلق الأشعة من كل واحدة منها",
       },
-      { en: "Fed his own species to Galactus", ar: "أطعم جنسه لغالاكتوس" },
+      { en: "Fed his own species to Galactus", ar: "أطعم بني جنسه لجالاكتوس" },
     ],
     origin: {
       en: "A herald who treats serving Galactus as a faith rather than a bargain, and who has destroyed worlds that were not even on the menu because devotion does not stop at instructions.",
-      ar: "بشير يعدّ خدمة جالاكتوس عقيدةً لا صفقة، ودمّر عوالم لم تكن أصلًا مطلوبة، لأن التعبّد لا يقف عند التعليمات.",
+      ar: "بشير يرى في خدمة جالاكتوس عقيدةً لا صفقة، ودمّر عوالم لم تكن مطلوبة أصلًا، فالإخلاص عنده لا يقف عند حدود الأوامر.",
     },
     related: [{ id: "galactus", kind: "ally" }],
   },
@@ -18578,32 +18578,32 @@ const heralds: CharacterDraft[] = [
     powers: [
       {
         en: "Twin swords that cut holes in space",
-        ar: "سيفان يشقان ثقوبًا في الفضاء",
+        ar: "سيفان يشقّان ثغرات في الفضاء",
       },
       {
         en: "Opens a rift across any distance at all",
-        ar: "يفتح شقًا عبر أي مسافة كانت",
+        ar: "يفتح صدعًا عبر أي مسافة كانت",
       },
       {
         en: "Sends Galactus himself through them",
-        ar: "يمرّر غالاكتوس نفسه عبرها",
+        ar: "ويمرّر عبرها جالاكتوس نفسه",
       },
       {
         en: "The Power Cosmic, and a herald's body",
-        ar: "القوة الكونية، وجسد مبشّر",
+        ar: "القوة الكونية، وجسد بشير",
       },
       {
         en: "The Surfer needed a black hole to stop him",
-        ar: "لزم السيرفر ثقب أسود ليوقفه",
+        ar: "احتاج السيلفر سيرفر إلى ثقب أسود ليوقفه",
       },
       {
         en: "Held back a planet-killing blast, and died",
-        ar: "صدّ انفجارًا يقتل كوكبًا، ومات",
+        ar: "صدّ انفجارًا يقتل الكواكب، ومات",
       },
     ],
     origin: {
       en: "A herald who tears space open to travel and says very little about anything. He was found on a dead world and has never explained what he was doing there.",
-      ar: "بشير يمزّق الفضاء ليسافر ولا يقول في شيء إلا القليل. وُجد على عالم ميت ولم يفسّر قط ما كان يفعله هناك.",
+      ar: "بشير يشقّ الفضاء ليسافر، ولا يكاد يتكلم في أي شأن. عُثر عليه في عالم ميت، ولم يفسّر قط ما كان يفعله هناك.",
     },
     related: [{ id: "galactus", kind: "ally" }],
   },
@@ -18625,20 +18625,20 @@ const heralds: CharacterDraft[] = [
         en: "Manipulates what binds the universe",
         ar: "يتلاعب بما يشدّ الكون",
       },
-      { en: "A threat to Galactus himself", ar: "خطر على غالاكتوس نفسه" },
+      { en: "A threat to Galactus himself", ar: "خطر على جالاكتوس نفسه" },
       {
         en: "The first herald ever made, and a failure",
-        ar: "أول مبشّر صُنع، وكان فاشلًا",
+        ar: "أول بشير صُنع، وكان إخفاقًا",
       },
       {
         en: "Locked in the Kyln, then used by Thanos",
-        ar: "سُجن في الكيلن ثم استخدمه ثانوس",
+        ar: "سُجن في الكيلن ثم استغله ثانوس",
       },
       { en: "Killed by Tenebrous and Aegis", ar: "قتله تينيبروس وإيجيس" },
     ],
     origin: {
       en: "Galactus's first herald, discarded for being too cruel even by that standard, and imprisoned rather than released. He has spent the time since planning what to do about it.",
-      ar: "أول بشراء جالاكتوس، نُبذ لأنه كان أقسى مما يحتمل حتى ذلك المقياس، فسُجن ولم يُطلق. وقضى ما بعدها يخطط لما يفعله حيال ذلك.",
+      ar: "أول بشير لجالاكتوس، نبذه لأنه كان أقسى من أن يُحتمل حتى بمقاييس جالاكتوس، فسجنه بدل أن يطلقه. وقد أمضى ما مضى من وقت يدبّر ما سيفعله حيال ذلك.",
     },
     related: [{ id: "galactus", kind: "enemy" }],
   },
@@ -18659,7 +18659,7 @@ const heralds: CharacterDraft[] = [
       },
       {
         en: "Strength, flight and space to live in",
-        ar: "قوة وطيران وفضاء يعيش فيه",
+        ar: "قوة وطيران، وقدرة على العيش في الفضاء",
       },
       {
         en: "Part of a truce between Odin and Galactus",
@@ -18667,11 +18667,11 @@ const heralds: CharacterDraft[] = [
       },
       {
         en: "A herald who never devoured a world",
-        ar: "مبشّر لم يلتهم عالمًا قط",
+        ar: "بشير لم يلتهم عالمًا قط",
       },
       {
         en: "A pastor from Broxton, before that",
-        ar: "قس من بروكستون، قبل ذلك",
+        ar: "قبل ذلك، قسّ من بروكستون",
       },
       {
         en: "Gave it back when the truce ended",
@@ -18680,7 +18680,7 @@ const heralds: CharacterDraft[] = [
     ],
     origin: {
       en: "An ordinary man remade into a herald, which is the version of the story that shows what the Power Cosmic does to somebody with no preparation for it at all.",
-      ar: "رجل عادي أُعيد صنعه بشيرًا، وهي الرواية التي تُظهر ما تفعله القوة الكونية بمن لا استعداد له بها البتة.",
+      ar: "رجل عادي أُعيد صنعه بشيرًا، وقصته تكشف ما تفعله القوة الكونية بمن لم يتهيأ لها على الإطلاق.",
     },
     related: [{ id: "galactus", kind: "ally" }],
   },
@@ -18697,16 +18697,16 @@ const heralds: CharacterDraft[] = [
       /* THE RECORD NAMED NO POWER. "Worthy of the hammer / Carries
          Stormbreaker / Last of his people" is three lines of biography for a
          character who fought Thor to a draw, and it scored 9. */
-      { en: "Strength to match Thor", ar: "قوة تضاهي ثور" },
+      { en: "Strength to match Thor", ar: "قوة تضاهي قوة ثور" },
       { en: "Carries Stormbreaker", ar: "يحمل ستورمبريكر" },
-      { en: "Energy blasts and lightning", ar: "صواعق وطلقات طاقة" },
-      { en: "Flight between stars", ar: "طيران بين النجوم" },
+      { en: "Energy blasts and lightning", ar: "طلقات طاقة وصواعق" },
+      { en: "Flight between stars", ar: "الطيران بين النجوم" },
       { en: "Worthy of the hammer", ar: "جدير بالمطرقة" },
-      { en: "Last of his people", ar: "آخر بني قومه" },
+      { en: "Last of his people", ar: "آخر أبناء قومه" },
     ],
     origin: {
       en: "The champion of a dying people who picked up Thor's hammer and found it answered him, which nobody had expected including Odin. He was given a hammer of his own rather than sent away.",
-      ar: "بطل شعبٍ يفنى، التقط مطرقة ثور فوجدها تجيبه، وهو ما لم يتوقعه أحد بمن فيهم أودين. فمُنح مطرقة خاصة به بدل أن يُصرَف.",
+      ar: "بطل شعبٍ يحتضر، رفع مطرقة ثور فوجدها تستجيب له، وهو ما لم يتوقعه أحد، ولا أودين نفسه. فنال مطرقة له وحده بدل أن يُصرف.",
     },
     related: [{ id: "thor", kind: "ally" }],
   },
@@ -18722,23 +18722,23 @@ const heralds: CharacterDraft[] = [
     powers: [
       {
         en: "Strength that scales with his conviction",
-        ar: "قوة تتناسب مع يقينه",
+        ar: "قوة تعلو بقدر يقينه",
       },
       {
         en: "Traded blows with Thor and the Hulk",
-        ar: "بادل ثور وهَلك الضربات",
+        ar: "تبادل الضربات مع ثور وهالك",
       },
       {
         en: "Heat vision, and breath that freezes",
-        ar: "رؤية حارقة، وأنفاس تجمّد",
+        ar: "نظرة حارقة، وأنفاس تجمّد",
       },
       { en: "Flies faster than light", ar: "يطير أسرع من الضوء" },
-      { en: "Near-invulnerable while he believes", ar: "شبه منيع ما دام يؤمن" },
+      { en: "Near-invulnerable while he believes", ar: "شبه منيع ما دام مؤمنًا" },
       { en: "Praetor of the Imperial Guard", ar: "بريتور الحرس الإمبراطوري" },
     ],
     origin: {
       en: "The commander of the Shi'ar Imperial Guard, whose strength rises and falls with his own conviction, and who has carried out orders he disagreed with because the empire asked.",
-      ar: "قائد الحرس الإمبراطوري الشياري، تعلو قوته وتهبط بيقينه، ونفّذ أوامر لم يوافق عليها لأن الإمبراطورية طلبت.",
+      ar: "قائد الحرس الإمبراطوري للشيعار، تعلو قوته وتهبط مع يقينه، وقد نفّذ أوامر لا يوافق عليها لأن الإمبراطورية طلبت ذلك.",
     },
     related: [{ id: "professor-x", kind: "enemy" }],
   },
@@ -18754,23 +18754,23 @@ const heralds: CharacterDraft[] = [
     powers: [
       {
         en: "Hulk-level strength, and it is not close",
-        ar: "قوة بمستوى هَلك، والفارق كبير",
+        ar: "قوة تفوق هالك، وبفارق كبير",
       },
       {
         en: "Atomic vision: heat from the eyes",
-        ar: "رؤية ذرية: حرارة من العينين",
+        ar: "رؤية ذرية: حرارة تنطلق من عينيه",
       },
       {
         en: "Cosmic energy absorbed from the stars",
-        ar: "طاقة كونية ممتصة من النجوم",
+        ar: "طاقة كونية يمتصها من النجوم",
       },
       { en: "Flies at orbital speed", ar: "يطير بسرعة مدارية" },
-      { en: "Near-invulnerable, and regenerates", ar: "شبه منيع، ويتجدد" },
+      { en: "Near-invulnerable, and regenerates", ar: "شبه منيع، ويتجدد جسده" },
       { en: "The last Eternal of a dead universe", ar: "آخر أزليّ من كون ميت" },
     ],
     origin: {
       en: "The strongest man from a world that no longer exists, who survived its ending and now lives on this one trying to be of use to a planet that is not the one he failed.",
-      ar: "أقوى رجل في عالم لم يعد موجودًا، نجا من نهايته ويعيش الآن على هذا العالم محاولًا أن ينفع كوكبًا ليس هو الذي خذله.",
+      ar: "أقوى رجل في عالم لم يعد له وجود، نجا من نهايته ويعيش الآن على هذا الكوكب، يحاول أن ينفع أرضًا غير التي خذلها.",
     },
     related: [{ id: "thor", kind: "ally" }],
   },
@@ -18792,11 +18792,11 @@ const heralds: CharacterDraft[] = [
          / Exists to kill Odin", none of which this vocabulary can read. */
       {
         en: "The rage of a billion murdered beings",
-        ar: "غضب مليار كائن قُتلوا",
+        ar: "غضب مليار كائن أُبيدوا",
       },
       {
         en: "Strength that grows with every prayer unheard",
-        ar: "قوة تنمو مع كل دعاء لم يُسمع",
+        ar: "قوة تنمو مع كل دعاء لا يُستجاب",
       },
       {
         en: "Beat Thor, Odin and all of Asgard at once",
@@ -18806,7 +18806,7 @@ const heralds: CharacterDraft[] = [
         en: "Near-invulnerable while the wrong stands",
         ar: "شبه منيع ما دام الظلم قائمًا",
       },
-      { en: "Cannot be killed, only answered", ar: "لا يُقتل، بل يُجاب" },
+      { en: "Cannot be killed, only answered", ar: "لا يُقتل، بل تُردّ مظلمته" },
       {
         en: "Exists for one purpose and no other",
         ar: "وُجد لغاية واحدة لا غير",
@@ -18814,7 +18814,7 @@ const heralds: CharacterDraft[] = [
     ],
     origin: {
       en: "Not a creature but a grievance made solid: the collected fury of a billion beings Odin destroyed, given a body and one purpose. It cannot be killed while the grievance is true.",
-      ar: "ليس مخلوقًا بل مظلمة تجسّدت: غضب مليار كائن أفناهم أودين، مجموعًا في جسد ولغرض واحد. ولا يُقتل ما دامت المظلمة صادقة.",
+      ar: "ليس مخلوقًا بل مظلمة تجسّدت: غضب مليار كائن أفناهم أودين، اجتمع في جسد واحد لغاية واحدة. ولا سبيل إلى قتله ما دامت المظلمة حقًّا.",
     },
     related: [{ id: "thor", kind: "enemy" }],
   },
@@ -18831,26 +18831,26 @@ const heralds: CharacterDraft[] = [
     powers: [
       {
         en: "An antimatter reactor for a body",
-        ar: "مفاعل مادة مضادة عوضًا عن جسد",
+        ar: "جسده مفاعل للمادة المضادة",
       },
       {
         en: "Strength that traded with the Sentry",
-        ar: "قوة بادلت سنتري الضربات",
+        ar: "تبادل الضربات مع الحارس",
       },
       {
         en: "Manipulates energy and matter alike",
-        ar: "يتحكم بالطاقة والمادة سواء",
+        ar: "يتحكم بالطاقة والمادة معًا",
       },
-      { en: "Flight, and nearly invulnerable", ar: "طيران، وشبه منيع" },
+      { en: "Flight, and nearly invulnerable", ar: "يطير، ويكاد لا يُجرح" },
       {
         en: "One of the finest physicists alive",
-        ar: "من أبرع الفيزيائيين أحياءً",
+        ar: "من أبرع علماء الفيزياء الأحياء",
       },
-      { en: "Retired for the wrong reason", ar: "اعتزل لسبب غير وجيه" },
+      { en: "Retired for the wrong reason", ar: "اعتزل لسبب ظالم" },
     ],
     origin: {
       en: "A scientist who became one of the most powerful beings on Earth in the early sixties and was quietly asked to retire when the country found out he was black. He came back decades later.",
-      ar: "عالم صار من أقوى الكائنات على الأرض في أوائل الستينيات، فطُلب إليه بهدوء أن يعتزل حين علمت البلاد أنه أسود. وعاد بعد عقود.",
+      ar: "عالِم صار في أوائل الستينيات من أقوى الكائنات على الأرض، ثم طُلب منه بهدوء أن يعتزل حين اكتشفت البلاد أنه أسود. وعاد بعد عقود.",
     },
     related: [{ id: "iron-man", kind: "ally" }],
   },
@@ -18866,20 +18866,20 @@ const heralds: CharacterDraft[] = [
     powers: [
       {
         en: "Xavier's telepathy and Magneto's magnetism",
-        ar: "تخاطر إكزافييه ومغناطيسية ماغنيتو",
+        ar: "تخاطر بروفيسور إكس ومغناطيسية ماغنيتو",
       },
-      { en: "Psionic energy without limit", ar: "طاقة ذهنية بلا حدّ" },
+      { en: "Psionic energy without limit", ar: "طاقة ذهنية بلا حدود" },
       { en: "Reshapes matter around him", ar: "يعيد تشكيل المادة من حوله" },
       { en: "Every power of both", ar: "كل قدرات الاثنين" },
       {
         en: "Beat every hero on Earth at once",
         ar: "هزم أبطال الأرض جميعًا دفعة واحدة",
       },
-      { en: "Born from one lost temper", ar: "وُلد من نوبة غضب واحدة" },
+      { en: "Born from one lost temper", ar: "وُلد من لحظة غضب واحدة" },
     ],
     origin: {
       en: "What formed when Xavier finally lost his temper inside Magneto's mind and something took the worst of both and kept going. It is the argument between them, alive and hostile.",
-      ar: "ما تكوّن حين فقد إكزافير أعصابه أخيرًا داخل عقل ماغنيتو، فأخذ شيءٌ أسوأ ما فيهما ومضى. إنه الخصام بينهما، حيًّا وعدائيًا.",
+      ar: "تكوّن حين فقد بروفيسور إكس أعصابه أخيرًا داخل عقل ماغنيتو، فالتقط شيءٌ أسوأ ما فيهما ومضى به. إنه الخلاف بينهما وقد صار كائنًا حيًّا معاديًا.",
     },
     related: [
       { id: "professor-x", kind: "variant" },
@@ -18906,7 +18906,7 @@ const mutantsB: CharacterDraft[] = [
     powers: [
       {
         en: "Immovable once planted",
-        ar: "لا يتزحزح متى تمكّن",
+        ar: "لا يتزحزح متى ثبّت قدميه",
       },
       {
         en: "Absorbs an impact and throws it back",
@@ -18922,16 +18922,16 @@ const mutantsB: CharacterDraft[] = [
       },
       {
         en: "Bends gravity beneath his own feet",
-        ar: "يثني الجاذبية تحت قدميه",
+        ar: "يطوّع الجاذبية تحت قدميه",
       },
       {
         en: "Lift him off the ground and it stops",
-        ar: "ارفعه عن الأرض فتتوقف",
+        ar: "ارفعه عن الأرض تبطل قوته",
       },
     ],
     origin: {
       en: "A circus strongman who cannot be moved from a spot he has decided to stand on. He joined Magneto early, and most of his life has been about being laughed at first and unmovable second.",
-      ar: "قويّ سيرك لا يمكن إزاحته عن موضع قرّر الوقوف فيه. انضم إلى ماغنيتو مبكرًا، وأكثر عمره كان أن يُضحَك عليه أولًا ثم لا يُزحزح ثانيًا.",
+      ar: "رجل قوي في سيرك، لا يمكن زحزحته عن مكان قرّر الوقوف فيه. انضم إلى ماغنيتو مبكرًا، وقضى أغلب حياته يُضحك عليه أولًا، ثم يعجز الجميع عن تحريكه.",
     },
     related: [{ id: "magneto", kind: "ally" }],
   },
@@ -18947,32 +18947,32 @@ const mutantsB: CharacterDraft[] = [
     powers: [
       {
         en: "Makes plasma spheres out of nothing",
-        ar: "تصنع كرات بلازما من لا شيء",
+        ar: "تصنع كرات بلازما من العدم",
       },
       {
         en: "Sets the yield, from a pop to a crater",
-        ar: "تحدد القوة، من طقّة إلى حفرة",
+        ar: "تتحكم بقوتها، من فرقعة إلى حفرة",
       },
       {
         en: "And sets the fuse, which is the trick",
-        ar: "وتحدد الفتيل، وتلك هي الحيلة",
+        ar: "وتتحكم بتوقيتها، وهنا السر",
       },
       {
         en: "Throws a great many of them at once",
-        ar: "تقذف كثيرًا منها دفعة واحدة",
+        ar: "تقذف أعدادًا كبيرة منها دفعة واحدة",
       },
       {
         en: "They cannot hurt her until they go off",
-        ar: "لا تؤذيها حتى تنفجر",
+        ar: "لا تؤذيها قبل أن تنفجر",
       },
       {
         en: "Time bombs, and she names them that",
-        ar: "قنابل موقوتة، وهي تسميها كذلك",
+        ar: "قنابل موقوتة، وهكذا تسمّيها",
       },
     ],
     origin: {
       en: "A runaway who makes glowing spheres that explode when she decides they should, and who has left more teams than most people join. The recklessness is a habit she keeps meaning to break.",
-      ar: "هاربة تصنع كرات متوهّجة تنفجر متى قرّرت، وقد تركت من الفرق أكثر مما ينضم إليه معظم الناس. والتهوّر عادة تنوي دائمًا أن تقلع عنها.",
+      ar: "فتاة هاربة تصنع كرات متوهجة تنفجر متى أرادت، وقد غادرت من الفرق أكثر مما ينضم إليه معظم الناس. أما تهوّرها فعادة لا تنفكّ تنوي الإقلاع عنها.",
     },
     related: [{ id: "cannonball", kind: "ally" }],
   },
@@ -18988,32 +18988,32 @@ const mutantsB: CharacterDraft[] = [
     powers: [
       {
         en: "Senses any mutant across great distance",
-        ar: "يستشعر أي متحول عبر مسافات هائلة",
+        ar: "يستشعر المتحولين عبر مسافات شاسعة",
       },
       {
         en: "Tracks them, which is how the Morlocks formed",
-        ar: "يتعقبهم، وهكذا تكوّن المورلوك",
+        ar: "يتعقّبهم، وهكذا نشأ المورلوك",
       },
       {
         en: "Feels your fear, and feeds on it",
-        ar: "يشعر بخوفك، ويقتات عليه",
+        ar: "يحسّ بخوفك ويقتات عليه",
       },
       {
         en: "Amplifies it until you weaken",
-        ar: "يضاعفه حتى توهن",
+        ar: "يضاعفه حتى تخور قواك",
       },
       {
         en: "As Death he was huge, and strong with it",
-        ar: "كالموت كان ضخمًا، وقويًا معه",
+        ar: "حين صار الموت، كان ضخمًا وقويًا",
       },
       {
         en: "A healing factor in that form",
-        ar: "عامل شفاء في تلك الهيئة",
+        ar: "شفاء ذاتي سريع في تلك الهيئة",
       },
     ],
     origin: {
       en: "A Morlock who can feel every mutant around him, which made him useful to people who were not kind to him. He has been a tracker for both sides and belonged to neither.",
-      ar: "مورلوك يحسّ بكل متحوّل حوله، وهو ما جعله نافعًا لمن لم يرفقوا به. عمل متعقّبًا للجهتين ولم ينتمِ إلى أيّ منهما.",
+      ar: "واحد من المورلوك يستشعر كل متحوّل من حوله، فصار نافعًا لأناس لم يرأفوا به. عمل متعقّبًا للطرفين، ولم ينتمِ إلى أيّ منهما.",
     },
     related: [{ id: "storm", kind: "ally" }],
   },
@@ -19037,7 +19037,7 @@ const mutantsB: CharacterDraft[] = [
       },
       {
         en: "Strength, speed and reflexes to match",
-        ar: "قوة وسرعة وردود فعل توازيها",
+        ar: "قوة وسرعة وردود فعل على المستوى نفسه",
       },
       {
         en: "The best knife-fighter in the tunnels",
@@ -19045,16 +19045,16 @@ const mutantsB: CharacterDraft[] = [
       },
       {
         en: "Beat Storm, briefly, before losing",
-        ar: "هزمت ستورم، قليلًا، قبل أن تخسر",
+        ar: "تغلّبت على ستورم لحظةً قبل أن تخسر",
       },
       {
         en: "Wore grafted tentacle arms for a while",
-        ar: "ارتدت أذرع لوامس مزروعة فترة",
+        ar: "زُرعت لها أذرع من المجسّات فترة",
       },
     ],
     origin: {
       en: "The leader of the Morlocks, who took the job by being the toughest one down there and lost it to Storm in a knife fight she insisted on. She stayed anyway.",
-      ar: "زعيمة المورلوك، نالت الزعامة بكونها أقساهم في الأسفل، وخسرتها أمام ستورم في نزال سكاكين أصرّت عليه. وبقيت رغم ذلك.",
+      ar: "زعيمة المورلوك، نالت الزعامة لأنها الأصلب بين سكان الأنفاق، ثم خسرتها أمام ستورم في نزال بالسكاكين أصرّت هي عليه. ومع ذلك بقيت.",
     },
     related: [{ id: "storm", kind: "enemy" }],
   },
@@ -19070,19 +19070,19 @@ const mutantsB: CharacterDraft[] = [
     powers: [
       {
         en: "A furnace of psionic plasma for a chest",
-        ar: "فرن من بلازما نفسية مكان صدره",
+        ar: "صدر تحوّل إلى أتون من بلازما ذهنية",
       },
       {
         en: "Blasts that explode what they touch",
-        ar: "قذائف تفجّر ما تلمسه",
+        ar: "قذائف تفجّر كل ما تلمسه",
       },
       {
         en: "Breaks the molecular bonds of a thing",
-        ar: "يكسر الروابط الجزيئية للشيء",
+        ar: "يفكّك الروابط الجزيئية للأشياء",
       },
       {
         en: "Speaks only by telepathy, having no mouth",
-        ar: "يتكلم بالتخاطر فقط، إذ لا فم له",
+        ar: "لا يتكلم إلا بالتخاطر، فلا فم له",
       },
       {
         en: "Does not eat, drink or breathe",
@@ -19090,12 +19090,12 @@ const mutantsB: CharacterDraft[] = [
       },
       {
         en: "Immune to Omega Red's death factor",
-        ar: "محصّن ضد عامل موت أوميغا ريد",
+        ar: "محصّن من عامل الموت لدى أوميغا ريد",
       },
     ],
     origin: {
       en: "A young mutant whose power detonated the first time it woke and took his jaw and chest with it. He has no mouth, so he talks telepathically, and he is far more articulate than most people expect.",
-      ar: "متحوّل يافع انفجرت قوته أول ما استيقظت فأخذت فكّه وصدره. لا فم له فيتكلم تخاطرًا، وهو أفصح بكثير مما يتوقع الناس.",
+      ar: "متحوّل يافع انفجرت قوته أول ما استيقظت، فذهبت بفكّه وصدره. ولأنه بلا فم يتكلم بالتخاطر، وهو أفصح بكثير مما يتوقعه أغلب الناس.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -19111,32 +19111,32 @@ const mutantsB: CharacterDraft[] = [
     powers: [
       {
         en: "Evolves to survive whatever comes",
-        ar: "يتطور لينجو مما يأتي",
+        ar: "يتطوّر لينجو من أي خطر",
       },
       {
         en: "Gills underwater, armour under attack",
-        ar: "خياشيم تحت الماء، ودرع تحت الهجوم",
+        ar: "خياشيم في الماء، ودرع حين يُهاجَم",
       },
       {
         en: "Night vision when the light goes",
-        ar: "رؤية ليلية متى غاب الضوء",
+        ar: "رؤية ليلية حين يغيب الضوء",
       },
       {
         en: "Has turned to energy to escape death",
-        ar: "تحوّل طاقةً هربًا من الموت",
+        ar: "تحوّل إلى طاقة ليفلت من الموت",
       },
       {
         en: "And teleported, when nothing else worked",
-        ar: "وانتقل، حين لم ينفع غير ذلك",
+        ar: "وانتقل آنيًا حين عجز كل ما عداه",
       },
       {
         en: "It happens whether he decides or not",
-        ar: "يحدث سواء قرّر أم لا",
+        ar: "يحدث ذلك شاء أم أبى",
       },
     ],
     origin: {
       en: "A mutant whose body reacts to any threat by becoming whatever survives it, without asking him first. Put underwater he grows gills; shot at, he turns to something the bullet cannot hurt.",
-      ar: "متحوّل يستجيب جسده لأي خطر بأن يصير ما ينجو منه، دون أن يستأذنه. يُغرَق فتنبت له خياشيم، ويُرمى بالرصاص فيصير ما لا تؤذيه الرصاصة.",
+      ar: "متحوّل يردّ جسده على أي خطر بأن يصير ما يقدر على النجاة منه، دون أن يستأذنه. أغرِقه فتنبت له خياشيم، وأطلق عليه النار فيتحوّل إلى ما لا تؤذيه الرصاصة.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -19156,15 +19156,15 @@ const mutantsB: CharacterDraft[] = [
     powers: [
       {
         en: "Generates microwave radiation",
-        ar: "تولّد إشعاعًا ميكرويًا",
+        ar: "تولّد إشعاع الميكروويف",
       },
       {
         en: "Blasts of heat that melt metal",
-        ar: "قذائف حرارة تذيب المعدن",
+        ar: "دفقات حرارة تصهر المعدن",
       },
       {
         en: "Boils a liquid where it stands",
-        ar: "تغلي سائلًا في مكانه",
+        ar: "تغلي السائل في مكانه",
       },
       {
         en: "Flies on it",
@@ -19172,16 +19172,16 @@ const mutantsB: CharacterDraft[] = [
       },
       {
         en: "A heat aura that shields her",
-        ar: "هالة حرارة تحميها",
+        ar: "هالة من الحرارة تحميها",
       },
       {
         en: "Unchecked output damages her own body",
-        ar: "الإفراط يضرّ جسدها هي",
+        ar: "الإفراط فيه يؤذي جسدها هي",
       },
     ],
     origin: {
       en: "A mutant who generates microwave radiation, flies on it, and has to live with the fact that using it has been quietly damaging her for years.",
-      ar: "متحوّلة تولّد إشعاع الميكروويف وتطير عليه، وعليها أن تتعايش مع أن استعماله ظل يؤذيها بهدوء سنين.",
+      ar: "متحوّلة تولّد إشعاع الميكروويف وتطير به، وعليها أن تتعايش مع حقيقة أن استعماله ظلّ يؤذيها في صمت طوال سنين.",
     },
     related: [{ id: "iceman", kind: "ally" }],
   },
@@ -19197,32 +19197,32 @@ const mutantsB: CharacterDraft[] = [
     powers: [
       {
         en: "Moves the tectonic plates themselves",
-        ar: "تحرك الصفائح التكتونية نفسها",
+        ar: "تحرّك الصفائح التكتونية ذاتها",
       },
       {
         en: "Earthquakes, and ground that opens",
-        ar: "زلازل، وأرض تنفتح",
+        ar: "زلازل، وأرض تنشق",
       },
       {
         en: "Commands lava, and hurls molten rock",
-        ar: "تأمر الحمم، وتقذف الصخر المنصهر",
+        ar: "تتحكم بالحمم وتقذف الصخر المنصهر",
       },
       {
         en: "Becomes a body of living fire",
-        ar: "تصير جسدًا من نار حية",
+        ar: "تتحول إلى جسد من نار حية",
       },
       {
         en: "Flies on it, and throws fire",
-        ar: "تطير بها، وتقذف النار",
+        ar: "تطير على لهبها وتقذف النار",
       },
       {
         en: "Her temper has caused eruptions",
-        ar: "غضبها تسبب في ثورات بركانية",
+        ar: "تسبب غضبها في ثوران براكين",
       },
     ],
     origin: {
       en: "A girl raised in a Roman colony that never learned the empire had fallen, whose power over the earth itself surfaced when she was thrown into a pit of lava as a sacrifice.",
-      ar: "فتاة نشأت في مستعمرة رومانية لم تعلم قط بسقوط الإمبراطورية، ظهرت قدرتها على الأرض نفسها حين أُلقيت في حفرة حمم قربانًا.",
+      ar: "فتاة نشأت في مستعمرة رومانية لم يبلغها قط خبر سقوط الإمبراطورية، وحين أُلقيت قربانًا في حفرة من الحمم ظهرت قدرتها على الأرض ذاتها.",
     },
     related: [{ id: "cannonball", kind: "ally" }],
   },
@@ -19241,7 +19241,7 @@ const mutantsB: CharacterDraft[] = [
     powers: [
       {
         en: "Rewrites the local laws of physics",
-        ar: "يعيد كتابة قوانين الفيزياء حوله",
+        ar: "يعيد كتابة قوانين الفيزياء من حوله",
       },
       {
         en: "Reality destabilises where he stands",
@@ -19249,24 +19249,24 @@ const mutantsB: CharacterDraft[] = [
       },
       {
         en: "Distorts what anyone sees, at will",
-        ar: "يشوّه ما يراه أي أحد، كما يشاء",
+        ar: "يشوّه ما يراه الآخرون كما يشاء",
       },
       {
         en: "Jumps to a new body when one burns out",
-        ar: "ينتقل إلى جسد جديد متى احترق الأول",
+        ar: "ينتقل إلى جسد جديد متى احترق القديم",
       },
       {
         en: "Grows stronger the more he uses it",
-        ar: "يزداد قوة كلما استعملها",
+        ar: "تشتد قوته كلما استعملها",
       },
       {
         en: "Metal disrupts him",
-        ar: "المعدن يشوّشه",
+        ar: "المعدن يُربكه",
       },
     ],
     origin: {
       en: "Moira MacTaggert's son, an Omega-level mutant with no body of his own who wears other people until they burn out. His mother kept him locked up and could not bring herself to end it.",
-      ar: "ابن مويرا ماكتاغرت، متحوّل من مستوى أوميغا بلا جسد خاص، يلبس الناس حتى يحترقوا. أبقته أمه حبيسًا ولم تقوَ على إنهاء الأمر.",
+      ar: "ابن مويرا ماكتاغرت، متحوّل من مستوى أوميغا لا جسد له، فيسكن أجساد الآخرين حتى تحترق. أبقته أمه حبيسًا، ولم تقوَ على وضع حد لذلك.",
     },
     related: [{ id: "professor-x", kind: "enemy" }],
   },
@@ -19288,23 +19288,23 @@ const mutantsB: CharacterDraft[] = [
     powers: [
       {
         en: "Omega telepathy and telekinesis both",
-        ar: "تخاطر وتحريك ذهني بمستوى أوميغا",
+        ar: "تخاطر وتحريك للأشياء بالعقل بمستوى أوميغا",
       },
-      { en: "A Phoenix host in her own right", ar: "حاملة فينيكس بجدارتها" },
+      { en: "A Phoenix host in her own right", ar: "حاملة لقوة العنقاء في حدّ ذاتها" },
       {
         en: "Cosmic fire, and psionics amplified",
-        ar: "نار كونية وقوى ذهنية مضاعفة",
+        ar: "نار كونية وقدرات ذهنية مضاعفة",
       },
       { en: "Sends her mind across time", ar: "ترسل عقلها عبر الزمن" },
       {
         en: "Tracks a mutant anywhere, from training",
-        ar: "تتعقب متحولًا في أي مكان، بالتدريب",
+        ar: "تتعقب أي متحوّل أينما كان، بفضل تدريبها",
       },
-      { en: "Came back from a dead future", ar: "عادت من مستقبل ميت" },
+      { en: "Came back from a dead future", ar: "عادت من مستقبل مات" },
     ],
     origin: {
       en: "The daughter Scott Summers and Jean Grey had in a future that was destroyed, who came back to a present where her parents are younger than the memories she has of them.",
-      ar: "ابنة سكوت سمرز وجين غراي في مستقبل دُمّر، عادت إلى حاضر أبواها فيه أصغر من الذكريات التي تحملها عنهما.",
+      ar: "ابنة سكوت سمرز وجين غراي في مستقبلٍ دُمّر، عادت إلى حاضرٍ يبدو فيه أبواها أصغر مما تحفظه ذاكرتها عنهما.",
     },
     related: [
       { id: "jean-grey", kind: "family" },
@@ -19327,28 +19327,28 @@ const mutantsB: CharacterDraft[] = [
     species: "Mutant",
     magicSchools: ["necromancy"],
     powers: [
-      { en: "Drains a life and leaves dust", ar: "تستنزف الحياة وتترك غبارًا" },
-      { en: "Seventeen thousand years of it", ar: "سبعة عشر ألف عام من ذلك" },
+      { en: "Drains a life and leaves dust", ar: "تمتص الحياة فلا تُبقي إلا الغبار" },
+      { en: "Seventeen thousand years of it", ar: "سبعة عشر ألف عام على هذا الحال" },
       {
         en: "Telepathy, telekinesis and strength",
-        ar: "تخاطر وتحريك ذهني وقوة",
+        ar: "تخاطر وتحريك للأشياء بالعقل وقوة",
       },
       {
         en: "Animates fire and dead material alike",
-        ar: "تحيي النار والمواد الميتة سواء",
+        ar: "تبعث الحياة في النار والمادة الميتة سواء",
       },
       {
         en: "Necromancy, and armies of the dead",
-        ar: "استحضار الموتى، وجيوش منهم",
+        ar: "تستحضر الموتى وتسيّر جيوشًا منهم",
       },
       {
         en: "Drain enough and she becomes a god",
-        ar: "إن استنزفت ما يكفي صارت إلهة",
+        ar: "إن امتصت ما يكفي صارت إلهة",
       },
     ],
     origin: {
       en: "A mutant who has been alive for millennia by taking the life out of other people, and who runs the Hellfire Club's inner circle when she is not trying to become a goddess outright.",
-      ar: "متحوّلة عاشت آلاف السنين بامتصاص حياة الآخرين، وتدير الدائرة الداخلية لنادي هيلفاير حين لا تسعى إلى أن تصير إلهة صراحة.",
+      ar: "متحوّلة عاشت آلاف السنين بامتصاص الحياة من غيرها، وتدير الدائرة الداخلية لنادي هيلفاير حين لا تكون منشغلة بمحاولة أن تصير إلهة صراحةً.",
     },
     related: [{ id: "emma-frost", kind: "enemy" }],
   },
@@ -19367,7 +19367,7 @@ const mutantsB: CharacterDraft[] = [
     powers: [
       {
         en: "Stronger than his brother ever was",
-        ar: "أقوى مما كان أخوه قط",
+        ar: "أقوى مما كان أخوه يومًا",
       },
       {
         en: "Speed, durability, stamina and agility",
@@ -19375,7 +19375,7 @@ const mutantsB: CharacterDraft[] = [
       },
       {
         en: "Senses razor-sharp, and he tracks",
-        ar: "حواس حادة، ويتعقب",
+        ar: "حواس حادة كالنصل، ومتعقب ماهر",
       },
       {
         en: "Twin vibranium knives",
@@ -19383,16 +19383,16 @@ const mutantsB: CharacterDraft[] = [
       },
       {
         en: "Gained flight, for a time",
-        ar: "اكتسب الطيران، لفترة",
+        ar: "اكتسب القدرة على الطيران لفترة",
       },
       {
         en: "An X-Force veteran",
-        ar: "من قدامى إكس-فورس",
+        ar: "من قدامى إكس فورس",
       },
     ],
     origin: {
       en: "The younger brother of the first Thunderbird, who joined the people he blamed for his brother's death and stayed long enough to stop blaming them.",
-      ar: "الأخ الأصغر لأول ثاندربيرد، انضم إلى من حمّلهم موت أخيه وبقي حتى كفّ عن تحميلهم.",
+      ar: "الأخ الأصغر لثندربيرد الأول، انضم إلى من حمّلهم ذنب موت أخيه، وبقي معهم حتى كفّ عن لومهم.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -19422,7 +19422,7 @@ const mutantsC: CharacterDraft[] = [
       },
       {
         en: "Alien, animal, machine code, cipher",
-        ar: "لغات فضائية وحيوانية وشفرات آلة",
+        ar: "لغات الفضائيين والحيوانات والآلات والشفرات",
       },
       {
         en: "Reads a fighter's body and predicts him",
@@ -19434,16 +19434,16 @@ const mutantsC: CharacterDraft[] = [
       },
       {
         en: "Merges with Warlock, and shapeshifts",
-        ar: "يندمج مع وارلوك، ويبدّل شكله",
+        ar: "يندمج مع وارلوك فيغيّر هيئته",
       },
       {
         en: "Reads the language of Krakoa itself",
-        ar: "يقرأ لغة كراكوا نفسها",
+        ar: "يقرأ لغة كراكوا ذاتها",
       },
     ],
     origin: {
       en: "A mutant who understands every language instantly, which sounds minor next to flight or fire until you notice he can read a machine, a lie, or a person's posture with the same fluency.",
-      ar: "متحوّل يفهم كل لغة فورًا، وهو ما يبدو تافهًا إلى جانب الطيران أو النار حتى تنتبه أنه يقرأ آلةً أو كذبةً أو وقفة شخص بالطلاقة نفسها.",
+      ar: "متحوّل يفهم أي لغة في الحال، وهي قدرة تبدو هيّنة إلى جانب الطيران أو النار، حتى تنتبه إلى أنه يقرأ الآلة والكذبة ووقفة الإنسان بالطلاقة نفسها.",
     },
     related: [{ id: "magik", kind: "ally" }],
   },
@@ -19461,7 +19461,7 @@ const mutantsC: CharacterDraft[] = [
     powers: [
       {
         en: "Omega telekinesis: he moved Arakko to Mars",
-        ar: "تحريك ذهني أوميغا: نقل أراكو إلى المريخ",
+        ar: "تحريك ذهني بمستوى أوميغا نقل به أراكو إلى المريخ",
       },
       {
         en: "Telepathy, and battles on the astral plane",
@@ -19469,24 +19469,24 @@ const mutantsC: CharacterDraft[] = [
       },
       {
         en: "Force fields near enough invulnerable",
-        ar: "حقول قوة تكاد لا تُخترق",
+        ar: "حقول قوة لا تكاد تُخترق",
       },
       {
         en: "Teleports, flies, and raises the dead",
-        ar: "ينتقل ويطير ويحيي الموتى",
+        ar: "ينتقل آنيًا ويطير ويحيي الموتى",
       },
       {
         en: "Drains psychic energy to boost his own",
-        ar: "يمتص الطاقة النفسية ليعزز طاقته",
+        ar: "يمتص الطاقة الذهنية ليعزز طاقته",
       },
       {
         en: "Woken from the Crusades, and near-immortal",
-        ar: "أُيقظ من الحروب الصليبية، ويكاد يخلد",
+        ar: "أُوقظ من زمن الحروب الصليبية، شبه خالد",
       },
     ],
     origin: {
       en: "A twelfth-century crusader woken into the present as an Omega-level mutant, who took Magneto's argument and made a religion of it. He is the true believer Magneto never asked for.",
-      ar: "صليبيّ من القرن الثاني عشر أُوقظ في الحاضر متحوّلًا من مستوى أوميغا، أخذ حجّة ماغنيتو فجعلها دينًا. وهو المؤمن المتشدّد الذي لم يطلبه ماغنيتو قط.",
+      ar: "صليبيّ من القرن الثاني عشر أُوقظ في الحاضر متحوّلًا من مستوى أوميغا، فأخذ حجة ماغنيتو وجعل منها دينًا. إنه المؤمن المتعصب الذي لم يطلبه ماغنيتو يومًا.",
     },
     related: [{ id: "magneto", kind: "ally" }],
   },
@@ -19502,7 +19502,7 @@ const mutantsC: CharacterDraft[] = [
     powers: [
       {
         en: "Misdirects the senses of everyone near",
-        ar: "يضلل حواس كل من حوله",
+        ar: "يضلّل حواس كل من حوله",
       },
       {
         en: "You do not see what he is actually doing",
@@ -19510,7 +19510,7 @@ const mutantsC: CharacterDraft[] = [
       },
       {
         en: "Three brains, working separately",
-        ar: "ثلاثة أدمغة، تعمل منفصلة",
+        ar: "ثلاثة أدمغة يعمل كلٌّ منها وحده",
       },
       {
         en: "So he fights and plans at the same time",
@@ -19518,16 +19518,16 @@ const mutantsC: CharacterDraft[] = [
       },
       {
         en: "E.V.A., his nerves, flies as a ship",
-        ar: "إيفا، أعصابه، تطير كسفينة",
+        ar: "إيفا، جهازه العصبي، تطير كسفينة",
       },
       {
         en: "A healing factor, and Weapon XIII training",
-        ar: "عامل شفاء، وتدريب ويبون 13",
+        ar: "شفاء ذاتي سريع، وتدريب ويبون 13",
       },
     ],
     origin: {
       en: "A weapon grown in a laboratory who escaped and reinvented himself as a gentleman thief, complete with an accent he chose. His power is making you look at the wrong thing.",
-      ar: "سلاح أُنمي في مختبر ففرّ وأعاد صنع نفسه لصًّا نبيلًا، بلكنة اختارها بنفسه. وقدرته أن يجعلك تنظر إلى الشيء الخطأ.",
+      ar: "سلاح نُمّي في مختبر، فرّ منه وأعاد ابتكار نفسه لصًّا أنيقًا، ومعه لكنة اختارها بنفسه. وقدرته أن يجعلك تنظر إلى المكان الخطأ.",
     },
     related: [{ id: "wolverine", kind: "ally" }],
   },
@@ -19543,7 +19543,7 @@ const mutantsC: CharacterDraft[] = [
     powers: [
       {
         en: "Telekinesis, and a great deal of it",
-        ar: "تحريك ذهني، وكثير منه",
+        ar: "تحريك الأشياء بالعقل، وبقدر هائل",
       },
       {
         en: "Force blasts of bright green",
@@ -19551,7 +19551,7 @@ const mutantsC: CharacterDraft[] = [
       },
       {
         en: "Flies, wrapped in his own field",
-        ar: "يطير، ملفوفًا بحقله",
+        ar: "يطير محاطًا بحقله",
       },
       {
         en: "Flew at twice the speed of sound once",
@@ -19559,16 +19559,16 @@ const mutantsC: CharacterDraft[] = [
       },
       {
         en: "A field that pumps every punch he throws",
-        ar: "حقل يضاعف كل لكمة يوجهها",
+        ar: "حقل يضاعف قوة كل لكمة",
       },
       {
         en: "Stop his thought and he stops",
-        ar: "أوقف فكره فيتوقف",
+        ar: "أوقِف أفكاره يتوقف هو",
       },
     ],
     origin: {
       en: "A wealthy telekinetic with a mouth that gets him into more trouble than his power gets him out of, who lost both hands and had to learn the whole thing again.",
-      ar: "محرّك ذهني ثري، لسانه يورده من المآزق أكثر مما تخرجه قوته، فقد يديه واضطر إلى تعلّم الأمر كله من جديد.",
+      ar: "محرّك أشياء بعقله، ثري وسليط اللسان، يوقعه لسانه في مآزق أكثر مما تخرجه منها قوته. فقد يديه، فاضطر إلى تعلّم كل شيء من جديد.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -19590,29 +19590,29 @@ const mutantsC: CharacterDraft[] = [
     powers: [
       {
         en: "Reaches every mind on Earth, and past it",
-        ar: "يبلغ كل عقل على الأرض وما بعدها",
+        ar: "يبلغ كل عقل على الأرض، وما وراءها",
       },
       {
         en: "Telekinesis at omega level, at range",
-        ar: "تحريك ذهني بمستوى أوميغا، عن بُعد",
+        ar: "تحريك الأشياء بالعقل بمستوى أوميغا، عن بُعد",
       },
       {
         en: "Reshapes landscapes and whole worlds",
-        ar: "يعيد تشكيل المشاهد وعوالم بأسرها",
+        ar: "يعيد تشكيل التضاريس وعوالم بأكملها",
       },
       {
         en: "Even asleep, reality bends around him",
-        ar: "حتى نائمًا، يلتوي الواقع حوله",
+        ar: "حتى وهو نائم، ينثني الواقع حوله",
       },
       {
         en: "Strong enough to face cosmic beings",
         ar: "قوي بما يكفي لمواجهة كائنات كونية",
       },
-      { en: "Burning himself out to do it", ar: "يحرق نفسه ليفعل ذلك" },
+      { en: "Burning himself out to do it", ar: "يستنزف نفسه حتى الاحتراق ليفعل ذلك" },
     ],
     origin: {
       en: "An Omega-level mutant engineered in another timeline from Scott Summers and Jean Grey, who arrived here with more power than his body can hold and a certainty that he can fix the world.",
-      ar: "متحوّل من مستوى أوميغا هُندس في خط زمني آخر من سكوت سمرز وجين غراي، وصل إلى هنا بقوة تفوق ما يحتمله جسده، وبيقين أنه قادر على إصلاح العالم.",
+      ar: "متحوّل من مستوى أوميغا صُنع في خط زمني آخر من جينات سكوت سمرز وجين غراي، وصل إلى هنا بقوة تفوق ما يحتمله جسده، ويقين بأنه قادر على إصلاح العالم.",
     },
     related: [
       { id: "cyclops", kind: "family" },
@@ -19631,32 +19631,32 @@ const mutantsC: CharacterDraft[] = [
     powers: [
       {
         en: "Iridescent wings, and she is agile on them",
-        ar: "أجنحة قزحية، وهي رشيقة بها",
+        ar: "أجنحة قزحية تتنقل بها برشاقة",
       },
       {
         en: "Dust that brings hallucinations",
-        ar: "غبار يجلب الهلوسة",
+        ar: "غبار يثير الهلوسة",
       },
       {
         en: "A dagger cut from her own soul",
-        ar: "خنجر قُطع من روحها",
+        ar: "خنجر صيغ من روحها",
       },
       {
         en: "It strikes the spirit, and disrupts magic",
-        ar: "يضرب الروح، ويعطل السحر",
+        ar: "يصيب الروح ويُبطل السحر",
       },
       {
         en: "A black-magic teleport for a whole group",
-        ar: "نقل بسحر أسود لمجموعة كاملة",
+        ar: "انتقال آني بالسحر الأسود لمجموعة كاملة",
       },
       {
         en: "Growing into a sorceress, slowly",
-        ar: "تصير ساحرة، ببطء",
+        ar: "تتحول إلى ساحرة، على مهل",
       },
     ],
     origin: {
       en: "A cheerful young mutant with butterfly wings who had a piece of her soul cut out to forge a magic dagger, and who came back from that funnier rather than darker.",
-      ar: "متحوّلة يافعة مرحة بجناحي فراشة، اقتُطعت قطعة من روحها لصوغ خنجر سحري، فعادت من ذلك أكثر طرافة لا أكثر عتمة.",
+      ar: "متحوّلة يافعة مرحة بجناحَي فراشة، اقتُطعت قطعة من روحها لصنع خنجر سحري، فخرجت من التجربة أخفّ ظلًّا لا أكثر قتامة.",
     },
     related: [{ id: "magik", kind: "ally" }],
   },
@@ -19680,24 +19680,24 @@ const mutantsC: CharacterDraft[] = [
       },
       {
         en: "It used to leave when they left",
-        ar: "كان يزول متى غادروا",
+        ar: "كانت تزول بمغادرتهم",
       },
       {
         en: "The Cuckoos made all of it permanent",
-        ar: "الكوكوز جعلن ذلك كله دائمًا",
+        ar: "فتيات ستيبفورد جعلن ذلك كله دائمًا",
       },
       {
         en: "Fluent in whatever the room knows",
-        ar: "يتقن ما تعرفه الغرفة",
+        ar: "يتقن كل ما يعرفه من في الغرفة",
       },
       {
         en: "A strategist, and a teacher now",
-        ar: "استراتيجي، ومعلّم الآن",
+        ar: "صار استراتيجيًا ومعلّمًا",
       },
     ],
     origin: {
       en: "A mutant who absorbs the skills of anyone near him, lost the power, and found he had kept everything he had ever learned. He also remembers every version of himself the resurrections made.",
-      ar: "متحوّل يمتص مهارات من حوله، فقد قدرته فوجد أنه احتفظ بكل ما تعلّمه يومًا. ويتذكر أيضًا كل نسخة من نفسه صنعتها الإحياءات.",
+      ar: "متحوّل يمتص مهارات كل من حوله، فقد قدرته ليكتشف أنه احتفظ بكل ما تعلّمه يومًا. ويتذكر أيضًا كل نسخة من نفسه أنتجتها مرات إحيائه.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -19713,32 +19713,32 @@ const mutantsC: CharacterDraft[] = [
     powers: [
       {
         en: "Generates seismic waves at will",
-        ar: "يولّد موجات زلزالية كما يشاء",
+        ar: "يولّد موجات زلزالية متى شاء",
       },
       {
         en: "Earthquakes, and shockwaves that shatter",
-        ar: "زلازل، وموجات صدمية تحطم",
+        ar: "زلازل، وموجات صدمية تحطّم ما تصيبه",
       },
       {
         en: "Moves rock, soil and magma with them",
-        ar: "يحرك الصخر والتربة والصهارة بها",
+        ar: "يحرّك بها الصخر والتربة والصهارة",
       },
       {
         en: "Tunnels through the ground to travel",
-        ar: "ينفق عبر الأرض ليتنقل",
+        ar: "يحفر أنفاقًا في الأرض ليتنقل",
       },
       {
         en: "Druidic earth magic, learned lately",
-        ar: "سحر أرضي درويدي، تعلمه حديثًا",
+        ar: "سحر أرضي درويدي تعلّمه مؤخرًا",
       },
       {
         en: "A wave of magma killed several Externals",
-        ar: "موجة صهارة قتلت عدة إكسترناليين",
+        ar: "قتل عددًا من الإكسترناليين بموجة صهارة",
       },
     ],
     origin: {
       en: "A mutant who generates seismic waves, who lost his power on M-Day and spent the years without it discovering he was still the same person underneath.",
-      ar: "متحوّل يولّد موجات زلزالية، فقد قوته يوم إم وأمضى السنين بدونها يكتشف أنه ظل الشخص نفسه تحت ذلك.",
+      ar: "متحوّل يولّد موجات زلزالية، فقد قوته في يوم إم، وقضى سنوات بدونها ليكتشف أنه بقي في أعماقه الشخص نفسه.",
     },
     related: [{ id: "cannonball", kind: "ally" }],
   },
@@ -19754,15 +19754,15 @@ const mutantsC: CharacterDraft[] = [
     powers: [
       {
         en: "Drains life by touch to feed himself",
-        ar: "يمتص الحياة بلمسة ليقتات",
+        ar: "يمتص الحياة باللمس ليقتات",
       },
       {
         en: "Draining a mutant turns him into Sauron",
-        ar: "امتصاص متحول يحيله إلى ساورون",
+        ar: "امتصاص متحوّل يحوّله إلى سورون",
       },
       {
         en: "Takes a piece of that mutant's power too",
-        ar: "ويأخذ جزءًا من قدرة ذلك المتحول",
+        ar: "ويأخذ معه جزءًا من قدرة ذلك المتحوّل",
       },
       {
         en: "Fire breath that burned Hercules",
@@ -19774,12 +19774,12 @@ const mutantsC: CharacterDraft[] = [
       },
       {
         en: "Flies on a twelve-foot wingspan",
-        ar: "يطير بباع اثني عشر قدمًا",
+        ar: "يطير بجناحين يمتدان اثني عشر قدمًا",
       },
     ],
     origin: {
       en: "A doctor who has to drain mutant life-force to survive and turns into a great winged reptile when he does. He fights it, loses, and fights it again.",
-      ar: "طبيب مضطر إلى امتصاص طاقة حياة المتحوّلين ليبقى، فيتحوّل حين يفعل إلى زاحف مجنّح ضخم. يقاوم فيخسر ثم يقاوم من جديد.",
+      ar: "طبيب لا يبقى حيًّا إلا بامتصاص طاقة الحياة من المتحوّلين، ويتحوّل حين يفعل إلى زاحف مجنّح ضخم. يقاوم ذلك فيُهزم، ثم يعود ليقاوم.",
     },
     related: [{ id: "professor-x", kind: "enemy" }],
   },
@@ -19795,32 +19795,32 @@ const mutantsC: CharacterDraft[] = [
     powers: [
       {
         en: "Operates any weapon on sight",
-        ar: "يشغّل أي سلاح بمجرد رؤيته",
+        ar: "يستعمل أي سلاح من النظرة الأولى",
       },
       {
         en: "Builds a working firearm out of scrap",
-        ar: "يبني سلاحًا عاملًا من خردة",
+        ar: "يصنع سلاحًا ناريًا يعمل من الخردة",
       },
       {
         en: "Repairs and improvises any machinery",
-        ar: "يصلح ويرتجل أي آلة",
+        ar: "يصلح أي آلة ويرتجل ما يلزم",
       },
       {
         en: "A superhuman marksman with all of it",
-        ar: "رامٍ خارق بكل ذلك",
+        ar: "رامٍ خارق بها جميعًا",
       },
       {
         en: "Lethal without a weapon too",
-        ar: "فتّاك بلا سلاح أيضًا",
+        ar: "فتّاك حتى دون سلاح",
       },
       {
         en: "Led the Marauders through the Massacre",
-        ar: "قاد المارودرز خلال المجزرة",
+        ar: "قاد المارودرز في المجزرة",
       },
     ],
     origin: {
       en: "A mutant who can operate any weapon he picks up as though he built it, and one of the Marauders Mister Sinister sent into the Morlock tunnels.",
-      ar: "متحوّل يشغّل أي سلاح يلتقطه كأنه صانعه، وأحد المغيرين الذين أرسلهم مستر سينيستر إلى أنفاق المورلوك.",
+      ar: "متحوّل يستعمل أي سلاح يلتقطه كأنه هو من صنعه، وأحد المارودرز الذين أرسلهم مستر سِنِستر إلى أنفاق المورلوك.",
     },
     related: [{ id: "mister-sinister", kind: "ally" }],
   },
@@ -19836,32 +19836,32 @@ const mutantsC: CharacterDraft[] = [
     powers: [
       {
         en: "Five telepaths sharing one mind",
-        ar: "خمس متخاطرات يتشاركن عقلًا واحدًا",
+        ar: "خمس متخاطرات بعقل واحد",
       },
       {
         en: "Pooled, their power multiplies",
-        ar: "مجتمعة، تتضاعف قوتهن",
+        ar: "تتضاعف قوتهن حين يجتمعن",
       },
       {
         en: "Cloned from Emma Frost's genome",
-        ar: "مستنسخات من جينوم إيما فروست",
+        ar: "مستنسخات من جينات إيما فروست",
       },
       {
         en: "Mind control, illusion, psychic attack",
-        ar: "سيطرة عقول وأوهام وهجوم نفسي",
+        ar: "سيطرة على العقول وأوهام وهجمات ذهنية",
       },
       {
         en: "Turn to organic diamond, as she does",
-        ar: "يتحولن ألماسًا عضويًا، مثلها",
+        ar: "يتحولن إلى ألماس عضوي، مثلها",
       },
       {
         en: "Three now, where there were five",
-        ar: "ثلاث الآن، حيث كنّ خمسًا",
+        ar: "ثلاث الآن، بعد أن كنّ خمسًا",
       },
     ],
     origin: {
       en: "Five identical telepaths cloned from Emma Frost who think as a single mind, and who have already lost two of their number. They finish each other's sentences because it is one sentence.",
-      ar: "خمس قارئات أفكار متطابقات استُنسخن من إيما فروست ويفكرن كعقل واحد، وقد فقدن اثنتين منهن. يكملن جمل بعضهن لأنها جملة واحدة.",
+      ar: "خمس متخاطرات متطابقات استُنسخن من إيما فروست، يفكرن كعقل واحد، وقد فقدن اثنتين منهن. تكمل كل واحدة جملة أختها، لأنها في الحقيقة جملة واحدة.",
     },
     related: [{ id: "emma-frost", kind: "family" }],
   },
@@ -19880,22 +19880,22 @@ const mutantsC: CharacterDraft[] = [
       { en: "Controls any energy that exists", ar: "يتحكم بأي طاقة موجودة" },
       {
         en: "Absorbs a blast and returns it larger",
-        ar: "يمتص طلقة ويردّها أكبر",
+        ar: "يمتص القذيفة ويردّها أقوى",
       },
       {
         en: "Omega-level, with no known ceiling",
         ar: "بمستوى أوميغا، بلا سقف معروف",
       },
-      { en: "Took the Shi'ar throne by force", ar: "انتزع عرش الشياعر بالقوة" },
+      { en: "Took the Shi'ar throne by force", ar: "انتزع عرش الشيار بالقوة" },
       {
         en: "Fought Gladiator and the Imperial Guard",
-        ar: "قاتل غلادييتور والحرس الإمبراطوري",
+        ar: "قاتل غلاديتور والحرس الإمبراطوري",
       },
-      { en: "The third Summers brother", ar: "ثالث إخوة سامرز" },
+      { en: "The third Summers brother", ar: "الأخ الثالث من آل سمرز" },
     ],
     origin: {
       en: "The Summers brother nobody knew existed, an Omega-level mutant raised as a slave who came back angry enough to take an empire and did.",
-      ar: "أخو سمرز الذي لم يعلم أحد بوجوده، متحوّل من مستوى أوميغا نشأ عبدًا وعاد من الغضب إلى حدّ أن ينتزع إمبراطورية، ففعل.",
+      ar: "أخٌ من آل سمرز لم يعلم أحد بوجوده، متحوّل من مستوى أوميغا نشأ عبدًا، وعاد بغضب يكفي لانتزاع إمبراطورية، فانتزعها.",
     },
     related: [
       { id: "cyclops", kind: "family" },
@@ -19923,7 +19923,7 @@ const mutantsD: CharacterDraft[] = [
     powers: [
       {
         en: "A psionic exoskeleton around her",
-        ar: "هيكل خارجي نفسي يحيط بها",
+        ar: "هيكل خارجي من طاقة ذهنية يحيط بها",
       },
       {
         en: "Immense strength inside it",
@@ -19935,7 +19935,7 @@ const mutantsD: CharacterDraft[] = [
       },
       {
         en: "It grows with her confidence",
-        ar: "ينمو مع ثقتها",
+        ar: "يكبر مع ثقتها بنفسها",
       },
       {
         en: "Shapes it into spikes and giant fists",
@@ -19943,12 +19943,12 @@ const mutantsD: CharacterDraft[] = [
       },
       {
         en: "Survives open space wearing it",
-        ar: "تنجو في الفضاء المفتوح به",
+        ar: "تنجو به في الفضاء المفتوح",
       },
     ],
     origin: {
       en: "A young mutant who wraps herself in a glowing exoskeleton drawn from her ancestors, and which grows stronger the more of them she has lost.",
-      ar: "متحوّلة يافعة تلفّ نفسها بهيكل خارجي متوهّج مستمدّ من أسلافها، ويزداد قوة كلما فقدت منهم أكثر.",
+      ar: "متحوّلة يافعة تحيط نفسها بهيكل خارجي متوهّج تستمده من أسلافها، ويشتد كلما ازداد عدد من فقدتهم منهم.",
     },
     related: [{ id: "wolverine", kind: "ally" }],
   },
@@ -19966,19 +19966,19 @@ const mutantsD: CharacterDraft[] = [
     powers: [
       {
         en: "A force field she never asked for",
-        ar: "حقل قوة لم تطلبه",
+        ar: "حقل قوة لم تطلبه يومًا",
       },
       {
         en: "It clings close, and stops what comes",
-        ar: "يلتصق بها، ويوقف ما يأتي",
+        ar: "يلتصق بجسدها ويصدّ ما يأتيها",
       },
       {
         en: "Projects it outward into barriers",
-        ar: "تسقطه خارجًا حواجز",
+        ar: "تمدّه إلى الخارج حواجز",
       },
       {
         en: "Shapes it into blunt weapons",
-        ar: "تشكّله أسلحة كليلة",
+        ar: "تشكّله أسلحة غير حادة",
       },
       {
         en: "It runs whether she wants it or not",
@@ -19986,12 +19986,12 @@ const mutantsD: CharacterDraft[] = [
       },
       {
         en: "A trauma surgeon, which matters more",
-        ar: "جرّاحة طوارئ، وذاك أهم",
+        ar: "جرّاحة طوارئ، وهذا هو الأهم",
       },
     ],
     origin: {
       en: "An emergency surgeon who generates a protective field she cannot turn off, and who spent years refusing to be an X-Man because she already had a job saving lives.",
-      ar: "جرّاحة طوارئ تولّد حقلًا واقيًا لا تستطيع إطفاءه، وأمضت سنين ترفض أن تكون من الإكس مِن لأن لها أصلًا عملًا في إنقاذ الأرواح.",
+      ar: "جرّاحة طوارئ تولّد حقلًا واقيًا لا تقدر على إطفائه، وظلت سنين ترفض الانضمام إلى الإكس مِن، فلديها أصلًا عمل تنقذ فيه الأرواح.",
     },
     related: [{ id: "storm", kind: "ally" }],
   },
@@ -20007,23 +20007,23 @@ const mutantsD: CharacterDraft[] = [
     powers: [
       {
         en: "Turns into a cloud of abrasive sand",
-        ar: "تتحول سحابة رمل كاشط",
+        ar: "تتحول إلى سحابة رمل كاشط",
       },
       {
         en: "Flows through any gap there is",
-        ar: "تتدفق عبر أي فجوة",
+        ar: "تتسرب من أي فجوة",
       },
       {
         en: "Flays a target at speed",
-        ar: "تسلخ هدفًا بسرعتها",
+        ar: "تسلخ الهدف بسرعتها",
       },
       {
         en: "In sand form, almost nothing harms her",
-        ar: "في هيئة الرمل لا يؤذيها شيء تقريبًا",
+        ar: "في هيئة الرمل لا يكاد يؤذيها شيء",
       },
       {
         en: "Resistant to telepathy and to magic",
-        ar: "مقاومة للتخاطر وللسحر",
+        ar: "تقاوم التخاطر والسحر",
       },
       {
         en: "Controls every grain of it",
@@ -20032,7 +20032,7 @@ const mutantsD: CharacterDraft[] = [
     ],
     origin: {
       en: "An Afghan mutant who turns into a cloud of sand, rescued from slavers by Wolverine, and who wears the niqab because she chooses to and says so whenever anyone assumes otherwise.",
-      ar: "متحوّلة أفغانية تتحول إلى سحابة رمل، أنقذها ولفرين من تجّار الرقيق، وترتدي النقاب لأنها تختاره وتقول ذلك كلما افترض أحد غيره.",
+      ar: "متحوّلة أفغانية تتحول إلى سحابة رمل، أنقذها وولفرين من تجّار الرقيق، وترتدي النقاب لأنها اختارته، وتقول ذلك صراحةً كلما ظن أحد غير ذلك.",
     },
     related: [{ id: "wolverine", kind: "ally" }],
   },
@@ -20053,15 +20053,15 @@ const mutantsD: CharacterDraft[] = [
       },
       {
         en: "Mends any injury, and regrows an organ",
-        ar: "يرمم أي إصابة، وينبت عضوًا",
+        ar: "يرمم أي إصابة ويعيد إنبات الأعضاء",
       },
       {
         en: "Grew Prodigy a new heart from nothing",
-        ar: "أنبت لبروديجي قلبًا من لا شيء",
+        ar: "أنبت لبرودجي قلبًا جديدًا من العدم",
       },
       {
         en: "Revives the recently dead. He turns gold",
-        ar: "يحيي حديثي الموت، فيصير ذهبيًا",
+        ar: "يحيي من مات حديثًا، فيصير ذهبيًا",
       },
       {
         en: "Or stops a heart, and he turns black",
@@ -20074,7 +20074,7 @@ const mutantsD: CharacterDraft[] = [
     ],
     origin: {
       en: "An Omega-level healer who turns gold when he mends and black when he kills, and who found out he could do the second thing by accident. He was raised to hate mutants.",
-      ar: "شافٍ من مستوى أوميغا يصير ذهبيًا حين يرمّم وأسود حين يقتل، واكتشف قدرته على الثانية مصادفة. وقد نشأ على كراهية المتحوّلين.",
+      ar: "معالج من مستوى أوميغا يصير ذهبي اللون حين يداوي وأسود حين يقتل، واكتشف قدرته على القتل مصادفةً. وقد نشأ على كراهية المتحوّلين.",
     },
     related: [{ id: "magik", kind: "ally" }],
   },
@@ -20090,7 +20090,7 @@ const mutantsD: CharacterDraft[] = [
     powers: [
       {
         en: "Illusions nobody can disbelieve",
-        ar: "أوهام لا يستطيع أحد تكذيبها",
+        ar: "أوهام لا يستطيع أحد أن يكذّبها",
       },
       {
         en: "You see, hear, feel and taste them",
@@ -20098,24 +20098,24 @@ const mutantsD: CharacterDraft[] = [
       },
       {
         en: "Convinces a telepath his eyes are right",
-        ar: "يقنع متخاطرًا بأن عينيه تصدقان",
+        ar: "يقنع المتخاطر بأن ما يراه حقيقي",
       },
       {
         en: "Makes you believe your powers failed",
-        ar: "يجعلك تصدق أن قدراتك خذلتك",
+        ar: "يوهمك بأن قدراتك خذلتك",
       },
       {
         en: "Made Jean into the Black Queen",
-        ar: "حوّل جين إلى الملكة السوداء",
+        ar: "جعل جين الملكة السوداء",
       },
       {
         en: "None of it records on film",
-        ar: "لا شيء منها يظهر على فيلم",
+        ar: "لا تظهر أوهامه على الكاميرا",
       },
     ],
     origin: {
       en: "An illusionist who cannot lift a car but can make you certain you are somewhere else, and whose slow manipulation of Jean Grey is what set the Phoenix loose.",
-      ar: "صانع أوهام لا يرفع سيارة لكنه يجعلك موقنًا أنك في مكان آخر، وتلاعبه البطيء بجين غراي هو ما أطلق العنقاء.",
+      ar: "صانع أوهام لا يقدر على رفع سيارة، لكنه يقنعك يقينًا بأنك في مكان آخر. وتلاعبه البطيء بجين غراي هو ما أطلق قوة العنقاء من عقالها.",
     },
     related: [
       { id: "magneto", kind: "ally" },
@@ -20138,28 +20138,28 @@ const mutantsD: CharacterDraft[] = [
       },
       {
         en: "Flight, and a healing factor with it",
-        ar: "طيران، وعامل شفاء معه",
+        ar: "الطيران، ومعه شفاء ذاتي سريع",
       },
       {
         en: "Telepathy, and some telekinesis",
-        ar: "تخاطر، وشيء من التحريك الذهني",
+        ar: "تخاطر، وشيء من تحريك الأشياء بالعقل",
       },
       {
         en: "Senses sharpened past a human's",
-        ar: "حواس أحدّ من حواس البشر",
+        ar: "حواس تفوق حواس البشر حدة",
       },
       {
         en: "A genius, on top of all of it",
-        ar: "وعبقرية، فوق ذلك كله",
+        ar: "وعبقرية فوق ذلك كله",
       },
       {
         en: "Her siblings turn her into Penance",
-        ar: "إخوتها يحيلونها إلى بينانس",
+        ar: "إخوتها يحوّلونها إلى بينانس",
       },
     ],
     origin: {
       en: "A mutant who is genuinely good at nearly everything and has never once pretended otherwise, and who spent years trapped in another body by a brother nobody knew about.",
-      ar: "متحوّلة بارعة حقًا في كل شيء تقريبًا ولم تتظاهر يومًا بغير ذلك، وقضت سنين حبيسة جسد آخر بفعل أخٍ لم يعلم به أحد.",
+      ar: "متحوّلة بارعة حقًا في كل شيء تقريبًا ولم تتظاهر يومًا بخلاف ذلك، وقضت سنين حبيسة جسد آخر بفعل أخٍ لم يعلم أحد بوجوده.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -20176,32 +20176,32 @@ const mutantsD: CharacterDraft[] = [
     powers: [
       {
         en: "Omega telepathy, and a huge ceiling",
-        ar: "تخاطر أوميغا، وسقف هائل",
+        ar: "تخاطر بمستوى أوميغا، وسقف هائل",
       },
       {
         en: "Rewrites a mind, and battles the best",
-        ar: "يعيد كتابة عقل، ويصارع الأفضل",
+        ar: "يعيد كتابة العقول، وينازل الأفضل",
       },
       {
         en: "Telekinesis alongside it",
-        ar: "وتحريك ذهني معه",
+        ar: "وتحريك الأشياء بالعقل أيضًا",
       },
       {
         en: "Psionic constructs out of nothing",
-        ar: "بناءات نفسية من لا شيء",
+        ar: "بنى ذهنية يصنعها من العدم",
       },
       {
         en: "Becomes pure psychic energy",
-        ar: "يصير طاقة نفسية خالصة",
+        ar: "يتحول إلى طاقة ذهنية خالصة",
       },
       {
         en: "Rated a true Omega, and acts like it",
-        ar: "مصنّف أوميغا حقيقيًا، ويتصرف بذلك",
+        ar: "مصنَّف أوميغا حقيقيًا، ويتصرف على هذا الأساس",
       },
     ],
     origin: {
       en: "An Omega-level telepath who read the world's opinion of mutants and started a riot about it while still at school. He has grown up somewhat and lost none of the anger.",
-      ar: "قارئ أفكار من مستوى أوميغا، قرأ رأي العالم في المتحوّلين فأشعل شغبًا بسببه وهو ما يزال في المدرسة. نضج بعض الشيء ولم يفقد شيئًا من غضبه.",
+      ar: "متخاطر من مستوى أوميغا، قرأ رأي العالم في المتحوّلين فأشعل شغبًا وهو ما يزال طالبًا في المدرسة. نضج بعض الشيء، لكنه لم يفقد شيئًا من غضبه.",
     },
     related: [{ id: "professor-x", kind: "enemy" }],
   },
@@ -20217,7 +20217,7 @@ const mutantsD: CharacterDraft[] = [
     powers: [
       {
         en: "A body of living rock, moved by mind",
-        ar: "جسد من صخر حي، يحركه العقل",
+        ar: "جسد من صخر حي يحركه العقل",
       },
       {
         en: "Immense strength, and durability",
@@ -20229,11 +20229,11 @@ const mutantsD: CharacterDraft[] = [
       },
       {
         en: "Throws his own fists as projectiles",
-        ar: "يقذف قبضتيه كالمقذوفات",
+        ar: "يقذف قبضتيه كالقذائف",
       },
       {
         en: "Builds a new body if the old one goes",
-        ar: "يبني جسدًا جديدًا إذا ضاع القديم",
+        ar: "يصنع لنفسه جسدًا جديدًا إن فقد القديم",
       },
       {
         en: "Nothing about him is fragile",
@@ -20242,7 +20242,7 @@ const mutantsD: CharacterDraft[] = [
     ],
     origin: {
       en: "A mutant who is a pile of rock with a mind in it rather than a person wearing rock, which is why he can throw a fist across a room and grow a new one.",
-      ar: "متحوّل هو كومة صخر فيها عقل، لا شخصٌ يرتدي صخرًا، ولهذا يقذف قبضته عبر الغرفة وتنبت له أخرى.",
+      ar: "متحوّل هو في الحقيقة كومة صخور يسكنها عقل، لا إنسان يكسوه الصخر، ولهذا يقذف قبضته عبر الغرفة ثم تنبت له غيرها.",
     },
     related: [{ id: "magik", kind: "ally" }],
   },
@@ -20258,32 +20258,32 @@ const mutantsD: CharacterDraft[] = [
     powers: [
       {
         en: "Absorbs electricity from anything near",
-        ar: "تمتص الكهرباء من أي شيء قريب",
+        ar: "تمتص الكهرباء من كل ما حولها",
       },
       {
         en: "Discharges it as lightning from her hands",
-        ar: "تفرغها برقًا من يديها",
+        ar: "تطلقها برقًا من يديها",
       },
       {
         en: "Runs the current through her own nerves",
-        ar: "تمرر التيار عبر أعصابها",
+        ar: "تمرر التيار في أعصابها",
       },
       {
         en: "Which makes her superhumanly fast",
-        ar: "مما يجعلها سريعة على نحو خارق",
+        ar: "فتكتسب سرعة خارقة",
       },
       {
         en: "Gauntlets keep the intake survivable",
-        ar: "قفازات تجعل التدفق محتملًا",
+        ar: "قفازان يُبقيان الامتصاص في حدود الاحتمال",
       },
       {
         en: "Without them it scrambles her mind",
-        ar: "بدونها يشوّش عقلها",
+        ar: "ومن دونهما يضطرب عقلها",
       },
     ],
     origin: {
       en: "A mutant who absorbs electricity whether she wants to or not and wears gauntlets to bleed it off, and who is running at a speed her own judgement cannot keep up with.",
-      ar: "متحوّلة تمتص الكهرباء شاءت أم أبت وترتدي قفازين لتصريفها، وتجري بسرعة لا يلحق بها حكمها على الأمور.",
+      ar: "متحوّلة تمتص الكهرباء شاءت أم أبت، وترتدي قفازين لتفريغها، وتندفع بسرعة لا يلحق بها حسن تقديرها.",
     },
     related: [{ id: "magik", kind: "ally" }],
   },
@@ -20299,7 +20299,7 @@ const mutantsD: CharacterDraft[] = [
     powers: [
       {
         en: "An aura that finds any power near him",
-        ar: "هالة تجد أي قدرة قريبة منه",
+        ar: "هالة تلتقط أي قدرة قريبة منه",
       },
       {
         en: "Duplicates it at full strength",
@@ -20307,24 +20307,24 @@ const mutantsD: CharacterDraft[] = [
       },
       {
         en: "And the owner's skill along with it",
-        ar: "ومهارة صاحبها معها",
+        ar: "ومعها مهارة صاحبها أيضًا",
       },
       {
         en: "Synchs with several sources at once",
-        ar: "يتزامن مع عدة مصادر معًا",
+        ar: "يتزامن مع عدة مصادر في آن واحد",
       },
       {
         en: "Loses it when they leave his range",
-        ar: "يفقدها متى غادروا مداه",
+        ar: "يفقدها حين يخرجون من مداه",
       },
       {
         en: "Level-headed, which is why they follow him",
-        ar: "رابط الجأش، ولذلك يتبعونه",
+        ar: "رابط الجأش، ولهذا يتبعه الآخرون",
       },
     ],
     origin: {
       en: "A mutant who synchronises with any power near him and tends to use it with more precision than the person born to it. He died as a teenager and was one of the first brought back.",
-      ar: "متحوّل يتزامن مع أي قوة قريبة منه ويستعملها غالبًا بدقة تفوق من وُلد بها. مات مراهقًا وكان من أوائل من أُعيدوا.",
+      ar: "متحوّل يتزامن مع أي قدرة قريبة منه، وكثيرًا ما يستعملها بدقة تفوق صاحبها الذي وُلد بها. مات مراهقًا، وكان من أوائل من أُعيدوا إلى الحياة.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -20344,11 +20344,11 @@ const mutantsD: CharacterDraft[] = [
       },
       {
         en: "A helmet is all that contains it",
-        ar: "خوذة هي كل ما يحتويه",
+        ar: "لا تحتويه إلا خوذة",
       },
       {
         en: "Channels it to heal, and he has",
-        ar: "يوجّهه للشفاء، وقد فعل",
+        ar: "يوجّهه للشفاء، وقد فعل ذلك",
       },
       {
         en: "Stellar energy, heat, light, radiation",
@@ -20360,12 +20360,12 @@ const mutantsD: CharacterDraft[] = [
       },
       {
         en: "Take the helmet off and it is a star",
-        ar: "انزع الخوذة فإذا هو نجم",
+        ar: "انزع الخوذة تجد نجمًا",
       },
     ],
     origin: {
       en: "A mutant with a star where his brain should be, kept behind an iron mask. There are two of them, brothers, and most of what is remembered about the name belongs to an impostor.",
-      ar: "متحوّل في موضع دماغه نجم، محبوس خلف قناع حديدي. وهما اثنان، أخوان، وأكثر ما يُذكر عن الاسم يخصّ منتحلًا.",
+      ar: "متحوّل يحمل نجمًا مكان دماغه، يخفيه قناع حديدي. وهما في الحقيقة أخوان اثنان، وأغلب ما يتذكره الناس عن هذا الاسم يعود إلى منتحل.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -20381,11 +20381,11 @@ const mutantsD: CharacterDraft[] = [
     powers: [
       {
         en: "A psi-blade katana that cuts the mind",
-        ar: "كاتانا نفسية تقطع العقل",
+        ar: "كاتانا ذهنية تقطع العقول",
       },
       {
         en: "And cuts matter, telekinetically",
-        ar: "وتقطع المادة، بالتحريك الذهني",
+        ar: "وتقطع المادة بتحريك الأشياء بالعقل",
       },
       {
         en: "Telepathy: reading, attack, control",
@@ -20393,20 +20393,20 @@ const mutantsD: CharacterDraft[] = [
       },
       {
         en: "Telekinesis alongside it",
-        ar: "وتحريك ذهني معه",
+        ar: "وتحريك الأشياء بالعقل أيضًا",
       },
       {
         en: "A master ninja and swordswoman",
-        ar: "نينجا بارعة وسيّافة",
+        ar: "نينجا بارعة وسيّافة ماهرة",
       },
       {
         en: "The body Betsy Braddock wore for years",
-        ar: "الجسد الذي ارتدته بيتسي برادوك سنين",
+        ar: "الجسد الذي سكنته بيتسي برادوك سنين",
       },
     ],
     origin: {
       en: "A Japanese assassin whose body Betsy Braddock lived in for years, and who eventually got it back and took up the Psylocke name herself rather than surrender it.",
-      ar: "قاتلة محترفة يابانية عاشت بيتسي برادوك في جسدها سنين، ثم استعادته وحملت اسم سايلوك بنفسها بدل أن تتنازل عنه.",
+      ar: "قاتلة يابانية عاشت بيتسي برادوك في جسدها سنين، حتى استعادته في النهاية، واتخذت اسم سايلوك لنفسها بدل أن تتنازل عنه.",
     },
     related: [{ id: "psylocke", kind: "variant" }],
   },
@@ -20457,24 +20457,24 @@ const mutantsE: CharacterDraft[] = [
       },
       {
         en: "Walks on air, between the molecules",
-        ar: "تمشي على الهواء، بين الجزيئات",
+        ar: "تمشي على الهواء بين جزيئاته",
       },
       {
         en: "Kills electronics by passing through",
-        ar: "تعطّل الإلكترونيات بمرورها",
+        ar: "تعطّل الإلكترونيات بمجرد عبورها",
       },
       {
         en: "Her phase disrupts solid-energy beings",
-        ar: "عبورها يشوّش كائنات الطاقة الصلبة",
+        ar: "عبورها يربك كائنات الطاقة الصلبة",
       },
       {
         en: "A computer genius, trained by Wolverine",
-        ar: "عبقرية حواسيب، دربها وولفرين",
+        ar: "عبقرية في الحواسيب، دربها وولفرين",
       },
     ],
     origin: {
       en: "The thirteen-year-old the X-Men recruited out of a Chicago suburb, who can step through walls and shut down any machine on the way. She grew up inside the team rather than joining it.",
-      ar: "الفتاة ذات الثلاثة عشر عامًا التي جنّدها الإكس مِن من ضاحية في شيكاغو، تعبر الجدران وتعطّل أي آلة في طريقها. نشأت داخل الفريق لا انضمّت إليه.",
+      ar: "ابنة الثالثة عشرة التي ضمّها الإكس مِن من إحدى ضواحي شيكاغو، تعبر الجدران وتعطّل أي آلة تمر بها. لم تنضم إلى الفريق بقدر ما كبرت في داخله.",
     },
     related: [
       { id: "storm", kind: "ally" },
@@ -20494,7 +20494,7 @@ const mutantsE: CharacterDraft[] = [
     powers: [
       {
         en: "Luck bends toward him when he is selfless",
-        ar: "الحظ ينحني له متى تجرّد",
+        ar: "يميل الحظ إليه حين يتجرد من الأنانية",
       },
       {
         en: "Impossible throws land every time",
@@ -20502,11 +20502,11 @@ const mutantsE: CharacterDraft[] = [
       },
       {
         en: "Ricochets and dodges he cannot explain",
-        ar: "ارتدادات ومراوغات لا يفسرها",
+        ar: "ارتدادات ومراوغات لا يجد لها تفسيرًا",
       },
       {
         en: "Reads an object by touching it",
-        ar: "يقرأ شيئًا بلمسه",
+        ar: "يقرأ الأشياء بلمسها",
       },
       {
         en: "Agility and reflexes past a man's",
@@ -20514,12 +20514,12 @@ const mutantsE: CharacterDraft[] = [
       },
       {
         en: "Act selfishly and it all stops working",
-        ar: "تصرّف بأنانية فيتوقف كل ذلك",
+        ar: "إن تصرّف بأنانية توقف كل شيء",
       },
     ],
     origin: {
       en: "A rebel bred in an entertainment dimension to be a television star, whose luck works only when his motives are clean. He is not a mutant, which the roster marks and which the corpus keeps.",
-      ar: "متمرّد استُولد في بُعدٍ للترفيه ليكون نجم تلفزيون، ولا يعمل حظه إلا إذا صفت نيّته. وهو ليس متحوّلًا، وذلك ما يشير إليه المرجع وما يحفظه هذا السجل.",
+      ar: "متمرّد استُولد في بُعد للترفيه ليكون نجمًا تلفزيونيًا، ولا يحالفه الحظ إلا إذا صفت نيّته. وهو ليس متحوّلًا، وهذا ما تشير إليه القائمة ويثبته هذا السجل.",
     },
     related: [{ id: "dazzler", kind: "ally" }],
   },
@@ -20535,11 +20535,11 @@ const mutantsE: CharacterDraft[] = [
     powers: [
       {
         en: "A small purple dragon, and he flies",
-        ar: "تنين أرجواني صغير، وهو يطير",
+        ar: "تنين أرجواني صغير يطير",
       },
       {
         en: "Breathes fire, and it is intense",
-        ar: "ينفث النار، وهي شديدة",
+        ar: "ينفث نارًا شديدة",
       },
       {
         en: "Claws and teeth sharper than they look",
@@ -20547,20 +20547,20 @@ const mutantsE: CharacterDraft[] = [
       },
       {
         en: "Far more durable than his size",
-        ar: "أصلب بكثير مما يوحي حجمه",
+        ar: "أصلب بكثير مما يوحي به حجمه",
       },
       {
         en: "Understands everything said near him",
-        ar: "يفهم كل ما يُقال بقربه",
+        ar: "يفهم كل ما يُقال قربه",
       },
       {
         en: "Was a S.W.O.R.D. agent, secretly",
-        ar: "كان عميل سورد، سرًا",
+        ar: "كان عميلًا لسورد، سرًّا",
       },
     ],
     origin: {
       en: "A small purple dragon from an alien world who attached himself to Kitty Pryde and never left. He understands every word said around him and lets people assume otherwise.",
-      ar: "تنين أرجواني صغير من عالم فضائي، تعلّق بكيتي برايد ولم يفارقها. يفهم كل كلمة تقال حوله ويدع الناس يظنون العكس.",
+      ar: "تنين أرجواني صغير من عالم فضائي، تعلّق بكيتي برايد ولم يفارقها قط. يفهم كل كلمة تُقال حوله، ويترك الناس يظنون غير ذلك.",
     },
     related: [{ id: "kitty-pryde", kind: "ally" }],
   },
@@ -20580,28 +20580,28 @@ const mutantsE: CharacterDraft[] = [
       },
       {
         en: "Regrew an arm, and it came back stronger",
-        ar: "أنبت ذراعًا، فعادت أقوى",
+        ar: "نبتت ذراعه من جديد أقوى من قبل",
       },
       {
         en: "Strength concentrated in that arm",
-        ar: "قوة متركزة في تلك الذراع",
+        ar: "قوة تتركز في تلك الذراع",
       },
       {
         en: "A prehensile tongue",
-        ar: "لسان ماسك",
+        ar: "لسان قادر على الإمساك",
       },
       {
         en: "Camouflage, into any background",
-        ar: "تمويه، في أي خلفية",
+        ar: "يتخفى في أي خلفية",
       },
       {
         en: "A healing factor underneath it all",
-        ar: "عامل شفاء تحت ذلك كله",
+        ar: "وتحت ذلك كله شفاء ذاتي سريع",
       },
     ],
     origin: {
       en: "A green-scaled young mutant who lost an arm and grew back something much larger, and who is one of the few students the school never tried to make look normal.",
-      ar: "متحوّل يافع أخضر الحراشف، فقد ذراعًا فنبت له ما هو أضخم بكثير، وهو من قلائل الطلاب الذين لم تحاول المدرسة أن تجعلهم يبدون عاديين.",
+      ar: "متحوّل يافع بحراشف خضراء، فقد ذراعه فنبتت مكانها ذراع أضخم بكثير، وهو من الطلاب القلائل الذين لم تحاول المدرسة يومًا أن تجعلهم يبدون عاديين.",
     },
     related: [{ id: "armor", kind: "ally" }],
   },
@@ -20618,7 +20618,7 @@ const mutantsE: CharacterDraft[] = [
     powers: [
       {
         en: "Sees the future in glimpses",
-        ar: "ترى المستقبل لمحات",
+        ar: "ترى المستقبل في لمحات",
       },
       {
         en: "Reads minds, and was born without eyes",
@@ -20626,24 +20626,24 @@ const mutantsE: CharacterDraft[] = [
       },
       {
         en: "Navigates entirely by what she perceives",
-        ar: "تتنقل بما تدركه وحده",
+        ar: "تهتدي بما تدركه وحده",
       },
       {
         en: "Clairvoyance, and astral perception",
-        ar: "بصيرة، وإدراك أثيري",
+        ar: "استبصار، وإدراك أثيري",
       },
       {
         en: "Her prophecies steer the younger ones",
-        ar: "نبوءاتها توجّه الصغار",
+        ar: "نبوءاتها توجّه الأصغر سنًا",
       },
       {
         en: "Speaks in riddles, and means them",
-        ar: "تتكلم بالألغاز، وتعنيها",
+        ar: "تتكلم بالألغاز، وتعني ما تقول",
       },
     ],
     origin: {
       en: "A precognitive born without eyes who sees the future clearly and the present hardly at all, and whose sentences arrive in the order the visions do rather than the order people expect.",
-      ar: "بصيرة بالمستقبل وُلدت بلا عينين، ترى ما هو آتٍ بوضوح ولا تكاد ترى الحاضر، وتأتي جملها بترتيب الرؤى لا بالترتيب الذي ينتظره الناس.",
+      ar: "مستبصرة وُلدت بلا عينين، ترى المستقبل بوضوح ولا تكاد ترى الحاضر، وتأتي جملها بترتيب الرؤى لا بالترتيب الذي ينتظره الناس.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -20659,11 +20659,11 @@ const mutantsE: CharacterDraft[] = [
     powers: [
       {
         en: "Fur, fangs and a prehensile tail",
-        ar: "فراء وأنياب وذيل ماسك",
+        ar: "فراء وأنياب وذيل قادر على الإمساك",
       },
       {
         en: "Retractable claws that rend most things",
-        ar: "مخالب تُسحب وتمزق أغلب الأشياء",
+        ar: "مخالب قابلة للسحب تمزق معظم الأشياء",
       },
       {
         en: "Strength, speed and balance past a man's",
@@ -20671,20 +20671,20 @@ const mutantsE: CharacterDraft[] = [
       },
       {
         en: "Feline senses, and she hunts by them",
-        ar: "حواس سنورية، وتصطاد بها",
+        ar: "حواس قطط تصطاد بها",
       },
       {
         en: "A regenerative healing factor",
-        ar: "عامل شفاء تجديدي",
+        ar: "شفاء ذاتي سريع",
       },
       {
         en: "Savage, and not reliably on your side",
-        ar: "متوحشة، وليست في صفك دائمًا",
+        ar: "متوحشة، ولا يُضمن أنها في صفك",
       },
     ],
     origin: {
       en: "A cat-like mutant who came up through the tunnels and an abusive home, and who has switched sides more than once because neither one ever offered her much.",
-      ar: "متحوّلة تشبه الهرّ، خرجت من الأنفاق ومن بيت مؤذٍ، وبدّلت الجهات أكثر من مرة لأن أيًّا منها لم يقدّم لها كثيرًا.",
+      ar: "متحوّلة شبيهة بالقطط، شقّت طريقها من الأنفاق ومن بيت قاسٍ، وبدّلت ولاءها أكثر من مرة لأن أيّ طرف لم يمنحها الكثير.",
     },
     related: [{ id: "cannonball", kind: "enemy" }],
   },
@@ -20700,32 +20700,32 @@ const mutantsE: CharacterDraft[] = [
     powers: [
       {
         en: "Unbreakable skin, and bone to match",
-        ar: "جلد لا ينكسر، وعظم يوازيه",
+        ar: "جلد لا يُخترق، وعظام بالصلابة نفسها",
       },
       {
         en: "Strength to match, and bullets do nothing",
-        ar: "قوة توازيه، والرصاص لا يفعل شيئًا",
+        ar: "قوة توازيه، ولا يؤثر فيها الرصاص",
       },
       {
         en: "Lifts many tons",
-        ar: "ترفع أطنانًا عديدة",
+        ar: "ترفع أطنانًا كثيرة",
       },
       {
         en: "Speed and stamina alongside it",
-        ar: "سرعة وتحمّل معها",
+        ar: "وسرعة وتحمّل أيضًا",
       },
       {
         en: "A brawler who prefers it close",
-        ar: "مشاكسة تفضّل القتال القريب",
+        ar: "مقاتلة شوارع تفضّل الالتحام",
       },
       {
         en: "An Acolyte first, an X-Man later",
-        ar: "أكوليت أولًا، ثم إكس-مان",
+        ar: "من الأكوليت أولًا، ثم من الإكس مِن",
       },
     ],
     origin: {
       en: "A mutant with skin nothing gets through and the strength to use it, who spent years as an enforcer for other people's causes before picking one of her own.",
-      ar: "متحوّلة بجلد لا ينفذه شيء وقوة تكافئه، أمضت سنين منفّذةً لقضايا غيرها قبل أن تختار قضية لنفسها.",
+      ar: "متحوّلة بجلد لا ينفذ منه شيء وقوة تليق به، قضت سنين تنفّذ أوامر غيرها في قضاياهم قبل أن تختار قضيتها هي.",
     },
     related: [{ id: "magneto", kind: "ally" }],
   },
@@ -20741,32 +20741,32 @@ const mutantsE: CharacterDraft[] = [
     powers: [
       {
         en: "Opens portals across vast distances",
-        ar: "يفتح بوابات عبر مسافات هائلة",
+        ar: "يفتح بوابات عبر مسافات شاسعة",
       },
       {
         en: "And sometimes across time",
-        ar: "وأحيانًا عبر الزمن",
+        ar: "وعبر الزمن أحيانًا",
       },
       {
         en: "Swings a bullroarer to do it",
-        ar: "يدير مرجافًا ليفعل",
+        ar: "يدير خُذروفه ليفعل ذلك",
       },
       {
         en: "Moves whole teams without a word",
-        ar: "ينقل فرقًا كاملة دون كلمة",
+        ar: "ينقل فرقًا كاملة دون أن ينطق",
       },
       {
         en: "Immensely powerful, and rarely explains",
-        ar: "قوي إلى حد هائل، ونادرًا ما يشرح",
+        ar: "قدرة هائلة، وقلّما يشرح",
       },
       {
         en: "Almost never speaks at all",
-        ar: "لا يكاد يتكلم البتة",
+        ar: "لا يكاد يتكلم أبدًا",
       },
     ],
     origin: {
       en: "An Aboriginal Australian mutant who opens doorways across the world by spinning a bullroarer, and who has never once explained himself to anyone who used him.",
-      ar: "متحوّل من سكان أستراليا الأصليين يفتح أبوابًا عبر العالم بإدارة مِرواح، ولم يفسّر نفسه قط لأحد ممن استعملوه.",
+      ar: "متحوّل من سكان أستراليا الأصليين، يفتح بوابات إلى أي مكان في العالم بتدوير الخُذروف، ولم يشرح نفسه قط لأحد ممن استغلوه.",
     },
     related: [{ id: "storm", kind: "ally" }],
   },
@@ -20797,24 +20797,24 @@ const mutantsE: CharacterDraft[] = [
       },
       {
         en: "While they feed, he turns strong",
-        ar: "ما دامتا تأكلان، يشتد قوة",
+        ar: "حين تأكلان، تشتد قوته",
       },
       {
         en: "Durability and senses rise with it",
-        ar: "تعلو صلابته وحواسه معها",
+        ar: "وتعلو معها صلابته وحدّة حواسه",
       },
       {
         en: "His skin goes chalk-white and hardens",
-        ar: "يبيضّ جلده كالطباشير ويقسو",
+        ar: "يبيضّ جلده كالطباشير ويتصلّب",
       },
       {
         en: "Without them out, he is vulnerable",
-        ar: "بدونهما، يكون مكشوفًا",
+        ar: "إن لم تكونا خارجه، صار عرضة للأذى",
       },
     ],
     origin: {
       en: "A South African mutant whose digestive system is two sentient slugs that leave his body to eat, and who is stronger while they are away. It is as strange as it sounds and he is at peace with it.",
-      ar: "متحوّل جنوب أفريقي جهازه الهضمي دودتان واعيتان تغادران جسده لتأكلا، ويكون أقوى في غيابهما. الأمر غريب كما يبدو، وهو راضٍ به.",
+      ar: "متحوّل من جنوب أفريقيا، جهازه الهضمي بزاقتان واعيتان تخرجان من جسده لتأكلا، ويكون أقوى ما دامتا خارجه. الأمر غريب كما يبدو تمامًا، لكنه متصالح معه.",
     },
     related: [{ id: "storm", kind: "ally" }],
   },
@@ -20830,11 +20830,11 @@ const mutantsE: CharacterDraft[] = [
     powers: [
       {
         en: "Hex-bolts that possess a body",
-        ar: "صواعق سحرية تتلبّس جسدًا",
+        ar: "صواعق سحرية تتلبّس الأجساد",
       },
       {
         en: "Uses that person's powers while inside",
-        ar: "تستعمل قدرات ذلك الشخص وهي فيه",
+        ar: "تستعمل قدرات من تتلبّسه",
       },
       {
         en: "Her father's agility, and his tail",
@@ -20842,20 +20842,20 @@ const mutantsE: CharacterDraft[] = [
       },
       {
         en: "Sticks to surfaces, as he does",
-        ar: "تلتصق بالأسطح، مثله",
+        ar: "تلتصق بالأسطح مثله",
       },
       {
         en: "Some of her mother's probability magic",
-        ar: "بعض سحر الاحتمالات من أمها",
+        ar: "شيء من سحر الاحتمالات ورثته عن أمها",
       },
       {
         en: "An Exile, from a reality that is gone",
-        ar: "منفية، من واقع زال",
+        ar: "من المنفيين، آتية من واقع زال",
       },
     ],
     origin: {
       en: "The daughter of Nightcrawler and the Scarlet Witch from a reality that no longer exists, stranded here and making the best of a world where her parents never met.",
-      ar: "ابنة نايتكرولر والساحرة القرمزية من واقع لم يعد موجودًا، عالقة هنا وتتدبّر أمرها في عالم لم يلتقِ فيه أبواها قط.",
+      ar: "ابنة نايت كرولر والساحرة القرمزية من واقع لم يعد موجودًا، عالقة هنا تتدبّر أمرها في عالم لم يلتقِ فيه أبواها قط.",
     },
     related: [
       { id: "nightcrawler", kind: "family" },
@@ -20873,19 +20873,19 @@ const mutantsE: CharacterDraft[] = [
     species: "Cyborg",
     powers: [
       /* Three bullets and all three were biography. */
-      { en: "Sentinel strength and durability", ar: "قوة وصلابة سنتينل" },
-      { en: "Energy weapons built into her", ar: "أسلحة طاقة مدمجة فيها" },
-      { en: "Flight", ar: "طيران" },
+      { en: "Sentinel strength and durability", ar: "قوة الحُرّاس وصلابتهم" },
+      { en: "Energy weapons built into her", ar: "أسلحة طاقة مدمجة في جسدها" },
+      { en: "Flight", ar: "الطيران" },
       {
         en: "Adapts to the powers she meets",
-        ar: "تتكيف مع القوى التي تواجهها",
+        ar: "تتكيف مع القدرات التي تواجهها",
       },
-      { en: "A Sentinel built from a person", ar: "سنتينل بُني من إنسانة" },
+      { en: "A Sentinel built from a person", ar: "حارسة صُنعت من إنسانة" },
       { en: "Fights the programming daily", ar: "تقاوم البرمجة كل يوم" },
     ],
     origin: {
       en: "An Indian police officer converted into a Sentinel by Bastion, who kept enough of herself to refuse the programming and has to keep refusing it every day since.",
-      ar: "ضابطة شرطة هندية حوّلها باستيون إلى سنتينل، فاحتفظت من نفسها بما يكفي لترفض البرمجة، وعليها أن تظل ترفضها كل يوم منذئذ.",
+      ar: "ضابطة شرطة هندية حوّلها باستيون إلى واحدة من الحُرّاس، لكنها احتفظت من نفسها بما يكفي لترفض البرمجة، وما زالت مضطرة إلى رفضها كل يوم.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -20902,32 +20902,32 @@ const mutantsE: CharacterDraft[] = [
     powers: [
       {
         en: "Rots organic matter on contact",
-        ar: "يعفّن المادة العضوية بالتلامس",
+        ar: "يُعفّن المادة العضوية بمجرد لمسها",
       },
       {
         en: "Flesh, wood and living tissue alike",
-        ar: "لحمًا وخشبًا ونسيجًا حيًا سواء",
+        ar: "اللحم والخشب والأنسجة الحية سواء",
       },
       {
         en: "A touch kills, and he could not stop it",
-        ar: "لمسة تقتل، ولم يستطع إيقافها",
+        ar: "لمسته تقتل، ولم يستطع إيقافها",
       },
       {
         en: "Learned to decay inorganic matter too",
-        ar: "تعلم إفساد المادة غير العضوية أيضًا",
+        ar: "تعلّم أن يُبلي المادة غير العضوية أيضًا",
       },
       {
         en: "And learned some precision, from Selene",
-        ar: "وتعلم شيئًا من الدقة، من سيلين",
+        ar: "وتعلّم شيئًا من الدقة على يد سيلين غاليو",
       },
       {
         en: "Immune to his own decay",
-        ar: "محصّن ضد فساده",
+        ar: "محصّن من تحلّله هو",
       },
     ],
     origin: {
       en: "A mutant whose touch destroys anything living, which he discovered on his own father. He has never been able to switch it off, and everything that followed came out of that.",
-      ar: "متحوّل تدمّر لمسته كل حيّ، واكتشف ذلك في أبيه. ولم يقدر قط على إيقافها، وكل ما تلا خرج من ذلك.",
+      ar: "متحوّل تدمّر لمسته كل ما هو حيّ، وقد اكتشف ذلك في أبيه. لم يستطع يومًا أن يوقفها، ومن هنا جاء كل ما تلا.",
     },
     related: [{ id: "elixir", kind: "enemy" }],
   },
@@ -20960,19 +20960,19 @@ const hiddenByAudit: CharacterDraft[] = [
       },
       {
         en: "Redirects it as concussive blasts",
-        ar: "يعيد توجيهها قذائف صادمة",
+        ar: "ويعيد إطلاقها قذائف صادمة",
       },
       {
         en: "The more he takes, the harder he hits",
-        ar: "كلما امتص أكثر ضرب أقوى",
+        ar: "كلما امتص أكثر، ضرب أقوى",
       },
       {
         en: "Superhuman durability, to hold it",
-        ar: "صلابة خارقة، ليحتملها",
+        ar: "صلابة خارقة تتيح له احتمالها",
       },
       {
         en: "A soldier out of a dystopian future",
-        ar: "جندي من مستقبل بائس",
+        ar: "جندي من مستقبل قاتم",
       },
       {
         en: "A marksman, and he travels in time",
@@ -20981,7 +20981,7 @@ const hiddenByAudit: CharacterDraft[] = [
     ],
     origin: {
       en: "A mutant from a future where his people were rounded up and branded, who travelled back to prevent it and has never entirely stopped treating the present as evidence.",
-      ar: "متحوّل من مستقبل جُمع فيه قومه ووُسموا، عاد ليمنع ذلك، ولم يكفّ قط عن معاملة الحاضر بوصفه دليلًا.",
+      ar: "متحوّل من مستقبل جُمع فيه قومه ووُسموا، عاد عبر الزمن ليمنع ذلك، ولم يكفّ تمامًا عن النظر إلى الحاضر كأنه ملف أدلة.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -21001,15 +21001,15 @@ const hiddenByAudit: CharacterDraft[] = [
       },
       {
         en: "Stretches his limbs across a room",
-        ar: "يمدد أطرافه عبر غرفة",
+        ar: "يمدّ أطرافه عبر الغرفة",
       },
       {
         en: "Forms tendrils and coils from it",
-        ar: "يشكّل منه لوامس وملفات",
+        ar: "يصنع منه مجسّات ولفائف",
       },
       {
         en: "Grips and moves things at a distance",
-        ar: "يمسك ويحرك الأشياء عن بعد",
+        ar: "يمسك الأشياء ويحركها عن بعد",
       },
       {
         en: "Reshapes his own form within limits",
@@ -21017,12 +21017,12 @@ const hiddenByAudit: CharacterDraft[] = [
       },
       {
         en: "Fine motor control over all of it",
-        ar: "تحكم دقيق بكل ذلك",
+        ar: "تحكّم دقيق في ذلك كله",
       },
     ],
     origin: {
       en: "A former gang member with several feet of extra grey skin he can stretch at will, and no way at all of passing for anything but what he is.",
-      ar: "عضو عصابة سابق لديه أقدام إضافية من جلد رمادي يمدّه كما يشاء، ولا سبيل البتة إلى أن يبدو شيئًا غير ما هو عليه.",
+      ar: "عضو سابق في عصابة، لديه جلد رمادي زائد بطول عدة أقدام يمطّه كما يشاء، ولا سبيل أمامه البتة لأن يبدو غير ما هو عليه.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -21038,32 +21038,32 @@ const hiddenByAudit: CharacterDraft[] = [
     powers: [
       {
         en: "Generates fire, and hurls it",
-        ar: "تولّد النار، وتقذفها",
+        ar: "تولّد النار وتقذفها",
       },
       {
         en: "Generates cold, and ice with it",
-        ar: "تولّد البرد، والجليد معه",
+        ar: "تولّد البرد، ومعه الجليد",
       },
       {
         en: "Uses both at once, one then the other",
-        ar: "تستعمل الاثنين معًا، واحدًا ثم الآخر",
+        ar: "تستعمل الاثنين معًا أو بالتناوب",
       },
       {
         en: "Freezes a thing, then shatters it",
-        ar: "تجمّد شيئًا، ثم تحطمه",
+        ar: "تجمّد الشيء ثم تحطمه",
       },
       {
         en: "Thermokinesis in both directions",
-        ar: "تحريك حراري في الاتجاهين",
+        ar: "تتحكم بالحرارة صعودًا وهبوطًا",
       },
       {
         en: "Wrestles with using any of it to kill",
-        ar: "تصارع نفسها في استعمالها للقتل",
+        ar: "تصارع نفسها كلما استعملتها للقتل",
       },
     ],
     origin: {
       en: "A Nigerian mutant who commands fire and ice and believes herself damned for using them, having killed to protect other children before she was old enough to weigh it.",
-      ar: "متحوّلة نيجيرية تأمر النار والجليد وتعتقد أنها هلكت باستعمالهما، إذ قتلت حمايةً لأطفال آخرين قبل أن تبلغ سنّ الموازنة.",
+      ar: "متحوّلة نيجيرية تتحكم بالنار والجليد، وتؤمن بأنها ملعونة لأنها تستعملهما، فقد قتلت دفاعًا عن أطفال آخرين قبل أن تبلغ سنًا تزن فيه ما تفعل.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -21079,32 +21079,32 @@ const hiddenByAudit: CharacterDraft[] = [
     powers: [
       {
         en: "Permanently invisible, to everyone",
-        ar: "خفية دائمًا، عن الجميع",
+        ar: "خفية دائمًا عن الجميع",
       },
       {
         en: "Intangible, so walls are not walls",
-        ar: "غير ملموسة، فالجدران ليست جدرانًا",
+        ar: "لا يمكن لمسها، فالجدران لا تحجزها",
       },
       {
         en: "Inaudible, and odourless with it",
-        ar: "لا تُسمع، ولا رائحة لها",
+        ar: "لا صوت لها ولا رائحة",
       },
       {
         en: "Nothing detects her by any sense",
-        ar: "لا شيء يكشفها بأي حاسة",
+        ar: "لا تكشفها أي حاسة",
       },
       {
         en: "Lived in the mansion unseen for years",
-        ar: "عاشت في القصر سنين دون أن تُرى",
+        ar: "عاشت في القصر سنين دون أن يراها أحد",
       },
       {
         en: "The best surveillance mutant there is",
-        ar: "أفضل متحولة مراقبة على الإطلاق",
+        ar: "أبرع متحوّلة في المراقبة على الإطلاق",
       },
     ],
     origin: {
       en: "A mutant nobody can see, hear or sense, who spent years living inside the school unnoticed and knowing everything about everyone before she let anyone find her.",
-      ar: "متحوّلة لا يراها أحد ولا يسمعها ولا يحسّ بها، عاشت سنين داخل المدرسة دون أن يُنتبه إليها وهي تعلم كل شيء عن الجميع، قبل أن تدع أحدًا يجدها.",
+      ar: "متحوّلة لا يراها أحد ولا يسمعها ولا يحسّ بها، عاشت سنين داخل المدرسة دون أن ينتبه إليها أحد، تعرف كل شيء عن الجميع، قبل أن تسمح لأحد بأن يجدها.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -21126,14 +21126,14 @@ const hiddenByAudit: CharacterDraft[] = [
        He started as a geneticist and did not stay one. */
     species: "Mutate",
     powers: [
-      { en: "Clones anybody at all", ar: "يستنسخ أي أحد" },
+      { en: "Clones anybody at all", ar: "يستنسخ أي إنسان" },
       { en: "Mutated himself into a jackal", ar: "حوّل نفسه إلى ابن آوى" },
       { en: "Was Peter's professor", ar: "كان أستاذ بيتر" },
-      { en: "Grief turned to obsession", ar: "حزن استحال هوسًا" },
+      { en: "Grief turned to obsession", ar: "حزن انقلب هوسًا" },
     ],
     origin: {
       en: "Peter Parker's biology professor, who lost a student he was in love with and answered it by learning to clone people. Every clone in Spider-Man's life traces back to him.",
-      ar: "أستاذ الأحياء لبيتر باركر، فقد طالبة أحبّها فأجاب على ذلك بأن تعلّم استنساخ البشر. وكل نسخة في حياة سبايدرمان ترجع إليه.",
+      ar: "أستاذ الأحياء الذي درّس بيتر باركر، فقد طالبة كان يحبها، فكان ردّه أن تعلّم استنساخ البشر. وكل نسخة ظهرت في حياة سبايدر مان تعود إليه.",
     },
     related: [
       { id: "spider-man", kind: "enemy" },
@@ -21152,23 +21152,23 @@ const hiddenByAudit: CharacterDraft[] = [
     powers: [
       {
         en: "Runs the city's crime quietly",
-        ar: "يدير جريمة المدينة بهدوء",
+        ar: "يدير جريمة المدينة في الخفاء",
       },
       {
         en: "A marksman, and he carries two",
-        ar: "رامٍ ماهر، ويحمل اثنين",
+        ar: "رامٍ ماهر، ويحمل مسدسين",
       },
       {
         en: "Commands an organisation of hundreds",
-        ar: "يقود تنظيمًا من المئات",
+        ar: "يقود تنظيمًا من مئات الأفراد",
       },
       {
         en: "Never seen without the mask",
-        ar: "لا يُرى دون القناع",
+        ar: "لا يظهر أبدًا دون قناعه",
       },
       {
         en: "Kingpin's man before his rival",
-        ar: "كان رجل كينغبين قبل أن يصير خصمه",
+        ar: "كان رجل كينغ بن قبل أن يصير خصمه",
       },
       {
         en: "The son of a police chief",
@@ -21177,7 +21177,7 @@ const hiddenByAudit: CharacterDraft[] = [
     ],
     origin: {
       en: "Wilson Fisk's son, who built a criminal operation of his own for the single purpose of dismantling his father's, and wore a mask so the old man would not know who was doing it.",
-      ar: "ابن ويلسون فيسك، بنى عملية إجرامية خاصة به لغرض واحد هو تفكيك عملية أبيه، ولبس قناعًا كي لا يعرف الرجل من يفعل ذلك.",
+      ar: "ابن ويلسون فيسك، أسس تنظيمًا إجراميًا لا غاية له إلا تفكيك تنظيم أبيه، وارتدى قناعًا كي لا يعرف الرجل العجوز من يقف وراء ذلك.",
     },
     related: [
       { id: "kingpin", kind: "family" },
@@ -21212,7 +21212,7 @@ const hiddenByAudit: CharacterDraft[] = [
       },
       {
         en: "Knew, and printed nothing",
-        ar: "عرف، ولم ينشر شيئًا",
+        ar: "كان يعرف، ولم ينشر حرفًا",
       },
       {
         en: "Forty years of not being scared",
@@ -21221,7 +21221,7 @@ const hiddenByAudit: CharacterDraft[] = [
     ],
     origin: {
       en: "The Daily Bugle's editor-in-chief and the one person in the building who tells J. Jonah Jameson he is wrong and keeps his job. Peter Parker's steadiest adult ally.",
-      ar: "رئيس تحرير الديلي بيوغل، والوحيد في المبنى الذي يقول لجي جونا جيمسون إنه مخطئ ويظل في عمله. وهو أثبت حلفاء بيتر باركر من الكبار.",
+      ar: "رئيس تحرير الديلي بيوغل، والوحيد في المبنى الذي يقول لـ ج. جونا جيمسون إنه مخطئ ويحتفظ بوظيفته. وهو أثبت حلفاء بيتر باركر بين الكبار.",
     },
     related: [
       { id: "spider-man", kind: "ally" },
@@ -21269,11 +21269,11 @@ const bugleAndRogues: CharacterDraft[] = [
       },
       {
         en: "Funded the Scorpion himself",
-        ar: "موّل سكوربيون بنفسه",
+        ar: "موّل سكوربيون من جيبه",
       },
       {
         en: "Right about almost nothing",
-        ar: "محق في لا شيء تقريبًا",
+        ar: "لا يكاد يصيب في شيء",
       },
       {
         en: "And he never stops",
@@ -21282,7 +21282,7 @@ const bugleAndRogues: CharacterDraft[] = [
     ],
     origin: {
       en: "The newspaperman who has spent his career calling Spider-Man a menace, and who has also run every story about corrupt officials nobody else would print. He is wrong about one thing loudly.",
-      ar: "الصحفي الذي أنفق مسيرته يصف سبايدرمان بالخطر، وهو نفسه من نشر كل قصة عن مسؤول فاسد أحجم غيره عنها. مخطئ في أمر واحد وبصوت عالٍ.",
+      ar: "صحفي أمضى مسيرته يصف سبايدر مان بأنه خطر، وهو أيضًا من نشر كل قصة عن مسؤولين فاسدين أحجم غيره عن نشرها. مخطئ في أمر واحد، وبأعلى صوت.",
     },
     related: [
       { id: "spider-man", kind: "enemy" },
@@ -21305,15 +21305,15 @@ const bugleAndRogues: CharacterDraft[] = [
       },
       {
         en: "A marksman, and trained to fight",
-        ar: "رامية ماهرة، ومدربة على القتال",
+        ar: "رامية ماهرة، ومدرّبة على القتال",
       },
       {
         en: "Took the Wraith mask up",
-        ar: "ارتدت قناع الطيف",
+        ar: "حملت قناع رايث",
       },
       {
         en: "Body armour, and a stun weapon",
-        ar: "درع جسد، وسلاح صاعق",
+        ar: "درع واقٍ وسلاح صاعق",
       },
       {
         en: "Knows every case file in the city",
@@ -21321,12 +21321,12 @@ const bugleAndRogues: CharacterDraft[] = [
       },
       {
         en: "Works with Spider-Man, off the books",
-        ar: "تعمل مع سبايدرمان، خارج السجلات",
+        ar: "تعمل مع سبايدر مان بعيدًا عن السجلات",
       },
     ],
     origin: {
       en: "A police captain who worked alongside Spider-Man until the system kept failing the cases she brought it, then put on a mask herself to do what the badge would not let her.",
-      ar: "نقيبة شرطة عملت إلى جانب سبايدرمان حتى ظل النظام يخذل القضايا التي رفعتها، فارتدت قناعًا لتفعل ما لم تدعها الشارة تفعله.",
+      ar: "نقيبة شرطة عملت إلى جانب سبايدر مان، حتى تكرر خذلان النظام للقضايا التي حملتها إليه، فارتدت قناعًا لتفعل ما لم تسمح لها به الشارة.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -21342,11 +21342,11 @@ const bugleAndRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Jameson's secretary, and his filter",
-        ar: "سكرتيرة جيمسون، ومرشّحه",
+        ar: "سكرتيرة جيمسون، والحاجز أمام مكتبه",
       },
       {
         en: "Runs the Bugle's front desk",
-        ar: "تدير مكتب استقبال البيوغل",
+        ar: "تدير مكتب الاستقبال في البيوغل",
       },
       {
         en: "Knows who is lying on the phone",
@@ -21358,16 +21358,16 @@ const bugleAndRogues: CharacterDraft[] = [
       },
       {
         en: "Kept his secret without being told",
-        ar: "حفظت سره دون أن يُخبرها",
+        ar: "حفظت سرّه دون أن يُخبرها به",
       },
       {
         en: "Later ran for office herself",
-        ar: "ثم ترشحت للمنصب بنفسها",
+        ar: "ثم ترشحت هي نفسها لمنصب عام",
       },
     ],
     origin: {
       en: "Peter Parker's old neighbour who became J. Jonah Jameson's secretary, and who knows more about what happens at the Bugle than anyone whose name is on the masthead.",
-      ar: "جارة بيتر باركر القديمة التي صارت سكرتيرة جي جونا جيمسون، وتعرف عمّا يجري في البيوغل أكثر من أي أحد اسمه على الترويسة.",
+      ar: "جارة بيتر باركر القديمة التي صارت سكرتيرة ج. جونا جيمسون، وتعرف عمّا يجري في البيوغل أكثر من أي اسم مطبوع في ترويسة الصحيفة.",
     },
     related: [{ id: "j-jonah-jameson", kind: "ally" }],
   },
@@ -21387,15 +21387,15 @@ const bugleAndRogues: CharacterDraft[] = [
       },
       {
         en: "Peter's roommate, and patient",
-        ar: "رفيق سكن بيتر، وصبور",
+        ar: "رفيق سكن بيتر، وطويل البال",
       },
       {
         en: "Organises the protest himself",
-        ar: "ينظم الاحتجاج بنفسه",
+        ar: "ينظّم الاحتجاج بنفسه",
       },
       {
         en: "Says the thing out loud",
-        ar: "يقول الأمر بصوت عالٍ",
+        ar: "يقولها بصوت عالٍ",
       },
       {
         en: "Grew up in the newsroom",
@@ -21408,7 +21408,7 @@ const bugleAndRogues: CharacterDraft[] = [
     ],
     origin: {
       en: "Robbie Robertson's son and one of Peter Parker's roommates, an activist who has been arguing about the same injustices since college and has not got tired of it.",
-      ar: "ابن روبي روبرتسون وأحد رفاق سكن بيتر باركر، ناشط يجادل في المظالم نفسها منذ الجامعة ولم يملّ.",
+      ar: "ابن روبي روبرتسون وأحد رفاق بيتر باركر في السكن، ناشط يجادل في المظالم نفسها منذ أيام الجامعة ولم يتعب من ذلك بعد.",
     },
     related: [{ id: "robbie-robertson", kind: "family" }],
   },
@@ -21425,7 +21425,7 @@ const bugleAndRogues: CharacterDraft[] = [
     powers: [
       {
         en: "The full spider baseline, from her father",
-        ar: "خط الأساس العنكبوتي كاملًا، عن أبيها",
+        ar: "القدرات العنكبوتية الأساسية كاملة، من أبيها",
       },
       {
         en: "More agile than he is, slightly weaker",
@@ -21433,11 +21433,11 @@ const bugleAndRogues: CharacterDraft[] = [
       },
       {
         en: "A spider-sense as sharp as his",
-        ar: "حاسة عنكبوت بحدة حاسته",
+        ar: "الحاسة العنكبوتية، حادة كحاسته",
       },
       {
         en: "Wall-crawling, and inherited shooters",
-        ar: "تسلق الجدران، وقاذفات موروثة",
+        ar: "تسلق الجدران، وقاذفات ورثتها",
       },
       {
         en: "A natural athlete before any of it",
@@ -21445,12 +21445,12 @@ const bugleAndRogues: CharacterDraft[] = [
       },
       {
         en: "Grew up knowing what it costs",
-        ar: "نشأت وهي تعرف ثمنه",
+        ar: "نشأت وهي تعرف ثمن ذلك",
       },
     ],
     origin: {
       en: "Peter Parker and Mary Jane's daughter in a future where they both survived and retired, who found the powers in herself and the costume in the attic.",
-      ar: "ابنة بيتر باركر وماري جين في مستقبل نجا فيه كلاهما واعتزلا، وجدت القوى في نفسها والزيّ في العلّية.",
+      ar: "ابنة بيتر باركر وماري جين في مستقبل نجا فيه كلاهما واعتزلا، وجدت القوى في داخلها والزيّ في العلّية.",
     },
     related: [
       { id: "spider-man", kind: "family" },
@@ -21470,23 +21470,23 @@ const bugleAndRogues: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, granted mystically",
-        ar: "خط الأساس العنكبوتي، مُنح صوفيًا",
+        ar: "القدرات العنكبوتية الأساسية، بهبة روحية",
       },
       {
         en: "A yogi's gift, not a spider bite",
-        ar: "هبة يوغي، لا لدغة عنكبوت",
+        ar: "هبة من يوغي، لا لدغة عنكبوت",
       },
       {
         en: "Organic webbing, and he flows with it",
-        ar: "شبكة عضوية، وينساب بها",
+        ar: "خيوط عضوية ينساب معها",
       },
       {
         en: "Acrobatic past the others",
-        ar: "أرشق من الآخرين بهلوانيًا",
+        ar: "أبرع من الآخرين في الحركات البهلوانية",
       },
       {
         en: "Wall-crawling, and a spider-sense",
-        ar: "تسلق الجدران، وحاسة عنكبوت",
+        ar: "تسلق الجدران، والحاسة العنكبوتية",
       },
       {
         en: "Mumbai, and he answers to it",
@@ -21495,7 +21495,7 @@ const bugleAndRogues: CharacterDraft[] = [
     ],
     origin: {
       en: "The Spider-Man of Mumbai, whose powers came from a dying yogi rather than a laboratory accident, and whose city is not a backdrop but the reason the story works differently.",
-      ar: "سبايدرمان مومباي، جاءته قواه من يوغيّ يحتضر لا من حادث مختبر، ومدينته ليست خلفية بل سبب اختلاف الحكاية.",
+      ar: "سبايدر مان مومباي، نال قواه من يوغيّ يحتضر لا من حادث في مختبر، ومدينته ليست مجرد خلفية، بل هي سبب اختلاف حكايته.",
     },
     related: [
       {
@@ -21521,7 +21521,7 @@ const bugleAndRogues: CharacterDraft[] = [
       },
       {
         en: "It becomes armoured, armed and faster",
-        ar: "تصير مدرعة ومسلحة وأسرع",
+        ar: "فتصير مدرّعة ومسلحة وأسرع",
       },
       {
         en: "Spikes, plating, jets and guns",
@@ -21537,12 +21537,12 @@ const bugleAndRogues: CharacterDraft[] = [
       },
       {
         en: "Useless without a vehicle to touch",
-        ar: "بلا فائدة دون مركبة يلمسها",
+        ar: "لا حيلة له دون مركبة يلمسها",
       },
     ],
     origin: {
       en: "A getaway driver who can turn any car he touches into something far faster, and who is a genuine Spider-Man fan while working for the people trying to kill him.",
-      ar: "سائق هروب يحوّل أي سيارة يلمسها إلى ما هو أسرع بكثير، وهو معجب صادق بسبايدرمان بينما يعمل لدى من يحاولون قتله.",
+      ar: "سائق هروب يحوّل أي سيارة يلمسها إلى آلة أسرع بكثير، وهو معجب حقيقي بسبايدر مان رغم عمله لدى من يحاولون قتله.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -21558,32 +21558,32 @@ const bugleAndRogues: CharacterDraft[] = [
     powers: [
       {
         en: "A body made of living bees",
-        ar: "جسد من نحل حي",
+        ar: "جسد من نحل حيّ",
       },
       {
         en: "Only a skeleton underneath them",
-        ar: "لا شيء تحته إلا هيكل عظمي",
+        ar: "ليس تحته إلا هيكل عظمي",
       },
       {
         en: "Disperses and reforms at will",
-        ar: "يتبدد ويتجمع كما يشاء",
+        ar: "يتفرق ويتجمع كما يشاء",
       },
       {
         en: "Blows and bullets pass straight through",
-        ar: "الضربات والرصاص تمر من خلاله",
+        ar: "تعبره الضربات والرصاص دون أثر",
       },
       {
         en: "Commands and breeds the swarm without limit",
-        ar: "يأمر السرب ويربيه بلا حد",
+        ar: "يأمر السرب ويكثّره بلا حدود",
       },
       {
         en: "Cold and fire are what stop him",
-        ar: "البرد والنار هما ما يوقفانه",
+        ar: "البرد والنار وحدهما يوقفانه",
       },
     ],
     origin: {
       en: "A Nazi scientist consumed by mutated bees who did not die so much as become the swarm, and who has no solid body for anyone to punch.",
-      ar: "عالم نازي التهمه نحل متطفّر، فلم يمت بقدر ما صار السرب نفسه، ولا جسد صلب فيه يلكمه أحد.",
+      ar: "عالِم نازي التهمه نحل متحوّر، فلم يمت بقدر ما صار هو السرب نفسه، ولا جسد صلبًا له يمكن لأحد أن يلكمه.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -21599,32 +21599,32 @@ const bugleAndRogues: CharacterDraft[] = [
     powers: [
       {
         en: "A powered bear suit, built for him",
-        ar: "بذلة دب مؤلية، صُنعت له",
+        ar: "بذلة دب آلية صُنعت له",
       },
       {
         en: "Strength enough to trade with Spider-Man",
-        ar: "قوة تكفي لمبادلة سبايدرمان",
+        ar: "قوة تكفي لمبادلة سبايدر مان اللكمات",
       },
       {
         en: "Claws on the gauntlets",
-        ar: "مخالب على القفازات",
+        ar: "مخالب في القفازين",
       },
       {
         en: "Durable under the fur",
-        ar: "صلب تحت الفراء",
+        ar: "متين تحت الفراء",
       },
       {
         en: "Was a wrestler, and still fights like one",
-        ar: "كان مصارعًا، وما زال يقاتل كواحد",
+        ar: "كان مصارعًا، وما زال يقاتل مثلهم",
       },
       {
         en: "Blamed Jameson for the end of it",
-        ar: "ألقى اللوم على جيمسون في نهايته",
+        ar: "حمّل جيمسون مسؤولية نهايته",
       },
     ],
     origin: {
       en: "A wrestler whose career was ended by a Daily Bugle story, who put on a powered bear suit to do something about it and has been drifting between crews ever since.",
-      ar: "مصارع أنهت مسيرته قصة في الديلي بيوغل، فارتدى بدلة دبّ مدعّمة ليفعل شيئًا حيال ذلك، وظل يتنقل بين العصابات منذئذ.",
+      ar: "مصارع أنهت مسيرته قصة نشرتها الديلي بيوغل، فارتدى بذلة دبّ آلية ليرد على ذلك، وما زال يتنقل بين العصابات منذئذ.",
     },
     related: [{ id: "j-jonah-jameson", kind: "enemy" }],
   },
@@ -21640,15 +21640,15 @@ const bugleAndRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Peak human, and a master martial artist",
-        ar: "ذروة البشر، وفنان قتال بارع",
+        ar: "في ذروة القدرة البشرية، وبارع في فنون القتال",
       },
       {
         en: "Toe-spikes and claws, all envenomed",
-        ar: "أشواك قدم ومخالب، كلها مسمومة",
+        ar: "أشواك في قدميه ومخالب، كلها مسمومة",
       },
       {
         en: "The poison paralyses with a scratch",
-        ar: "السم يشل بخدش",
+        ar: "خدش واحد من سمّه يكفي للشلل",
       },
       {
         en: "A gymnast, and a knife-fighter",
@@ -21656,16 +21656,16 @@ const bugleAndRogues: CharacterDraft[] = [
       },
       {
         en: "Mutated into a giant spider, later",
-        ar: "تحول إلى عنكبوت عملاق، لاحقًا",
+        ar: "تحوّل لاحقًا إلى عنكبوت عملاق",
       },
       {
         en: "Wall-crawling and webbing in that form",
-        ar: "تسلق وشبكة في تلك الهيئة",
+        ar: "يتسلق ويطلق الخيوط في تلك الهيئة",
       },
     ],
     origin: {
       en: "A South American political assassin turned costumed killer, whose employers eventually experimented on him until he stopped being a man in a spider suit and became a spider.",
-      ar: "قاتل سياسي من أمريكا الجنوبية صار قاتلًا مقنّعًا، وانتهى بمشغّليه أن جرّبوا عليه حتى كفّ عن كونه رجلًا في زيّ عنكبوت وصار عنكبوتًا.",
+      ar: "قاتل سياسي من أمريكا الجنوبية تحوّل إلى قاتل مقنّع، ثم أجرى عليه مشغّلوه التجارب حتى لم يعد رجلًا في زيّ عنكبوت، بل صار عنكبوتًا.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -21681,23 +21681,23 @@ const bugleAndRogues: CharacterDraft[] = [
     powers: [
       {
         en: "A contortionist's body, and no bones spared",
-        ar: "جسد بهلواني، بلا عظم يُستثنى",
+        ar: "جسد يلتوي كأنه بلا عظام",
       },
       {
         en: "Escapes anything he is locked in",
-        ar: "يفلت من أي شيء يُحبس فيه",
+        ar: "يفلت من أي مكان يُحبس فيه",
       },
       {
         en: "Trained crows that attack on command",
-        ar: "غربان مدربة تهاجم بأمره",
+        ar: "غربان مدرّبة تهاجم بأمره",
       },
       {
         en: "A pitchfork, and he means it",
-        ar: "مذراة، وهو جاد بها",
+        ar: "مذراة، ولا يحملها للزينة",
       },
       {
         en: "Induces fear by his presence alone",
-        ar: "يبعث الخوف بحضوره وحده",
+        ar: "يبث الخوف بمجرد حضوره",
       },
       {
         en: "Feels almost no pain",
@@ -21706,7 +21706,7 @@ const bugleAndRogues: CharacterDraft[] = [
     ],
     origin: {
       en: "A circus contortionist who can fold himself through any gap, commands a flock of crows, and grows stronger on the fear he provokes.",
-      ar: "بهلوان سيرك يطوي نفسه عبر أي فُرجة، ويأمر سربًا من الغربان، ويزداد قوة بالخوف الذي يثيره.",
+      ar: "بهلوان سيرك يطوي جسده عبر أي فتحة، ويأمر سربًا من الغربان، وتشتد قوته بالخوف الذي يزرعه.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -21738,26 +21738,26 @@ const powerList: CharacterDraft[] = [
     powers: [
       {
         en: "Collapses many universes in one chain",
-        ar: "تُسقط أكوانًا كثيرة في سلسلة",
+        ar: "تُسقط أكوانًا كثيرة واحدًا تلو الآخر",
       },
       {
         en: "The Necro-Sphere: your death, on a loop",
-        ar: "كرة الموت: موتك، في حلقة مكررة",
+        ar: "الكرة الجنائزية: موتك يتكرر بلا نهاية",
       },
-      { en: "Hunts down whatever survived", ar: "تطارد كل ما نجا" },
-      { en: "Endlings carry out her work", ar: "المنتهون ينفذون عملها" },
+      { en: "Hunts down whatever survived", ar: "تطارد كل من نجا" },
+      { en: "Endlings carry out her work", ar: "الأواخر ينفّذون عملها" },
       {
         en: "Cannot create or repair anything",
-        ar: "لا تستطيع خلق شيء ولا إصلاحه",
+        ar: "لا تقدر على خلق شيء ولا إصلاحه",
       },
       {
         en: "Cannot cross realities without her ship",
-        ar: "لا تعبر الوقائع دون سفينتها",
+        ar: "لا تعبر بين الوقائع دون سفينتها",
       },
     ],
     origin: {
       en: "A cosmic being who arrives when a reality is finished, grieving for it while she removes what is left. She goes after survivors specifically, because a survivor means the ending is incomplete.",
-      ar: "كائنة كونية تصل حين ينتهي واقعٌ ما، تنعاه وهي تزيل ما بقي منه. وتلاحق الناجين تحديدًا، لأن ناجيًا يعني أن النهاية لم تكتمل.",
+      ar: "كائنة كونية تحضر حين ينتهي واقعٌ ما، فتنعاه وهي تمحو ما تبقى منه. وتلاحق الناجين تحديدًا، لأن وجود ناجٍ يعني أن النهاية لم تكتمل.",
     },
     related: [{ id: "star-lord", kind: "enemy" }],
   },
@@ -21777,19 +21777,19 @@ const powerList: CharacterDraft[] = [
     powers: [
       {
         en: "Warps reality on a multiversal scale",
-        ar: "يشوّه الواقع بمقياس متعدد الأكوان",
+        ar: "يشوّه الواقع على امتداد الأكوان المتعددة",
       },
       {
         en: "Devastated realities to make a point",
-        ar: "دمّر وقائع ليثبت وجهة نظر",
+        ar: "دمّر وقائع كاملة ليثبت فكرته",
       },
       {
         en: "Broke a council of the smartest men alive",
-        ar: "حطّم مجلس أذكى الرجال أحياءً",
+        ar: "حطّم مجلسًا من أذكى رجال العالم",
       },
       {
         en: "Time travel, mind control and illusions",
-        ar: "سفر عبر الزمن وسيطرة عقول وأوهام",
+        ar: "سفر عبر الزمن وسيطرة على العقول وأوهام",
       },
       {
         en: "Aged Doctor Doom into dust",
@@ -21797,12 +21797,12 @@ const powerList: CharacterDraft[] = [
       },
       {
         en: "Near-invincible while he holds it",
-        ar: "شبه منيع ما دام ممسكًا بها",
+        ar: "لا يكاد يُهزم ما دام يملكها",
       },
     ],
     origin: {
       en: "An Omega-level mutant driven past sanity and returned as something that unmakes what it touches, who beat Doctor Doom so thoroughly that Doom spent the rest of it planning an answer.",
-      ar: "متحوّل من مستوى أوميغا دُفع إلى ما وراء العقل وعاد كائنًا يفكّ ما يلمسه، هزم دكتور دووم هزيمة جعلت دووم يقضي ما تبقى في تدبير ردّ.",
+      ar: "متحوّل من مستوى أوميغا دُفع إلى ما بعد حدود العقل، فعاد كيانًا يُفني كل ما يلمسه، وهزم دكتور دووم هزيمة جعلته يقضي ما تبقى في تدبير الردّ.",
     },
     related: [{ id: "doctor-doom", kind: "enemy" }],
   },
@@ -21822,32 +21822,32 @@ const powerList: CharacterDraft[] = [
     powers: [
       {
         en: "Warps reality with a thought, effortlessly",
-        ar: "يشوّه الواقع بفكرة، بلا جهد",
+        ar: "يشوّه الواقع بفكرة، دون عناء",
       },
       {
         en: "Rewrites the physics of a whole universe",
-        ar: "يعيد كتابة فيزياء كون بأسره",
+        ar: "يعيد كتابة فيزياء كون بأكمله",
       },
       {
         en: "A reality cancer that spreads outward",
-        ar: "سرطان في الواقع ينتشر إلى الخارج",
+        ar: "سرطان يفتك بالواقع ويمتد",
       },
       {
         en: "Reaches realities other than his own",
-        ar: "يبلغ وقائع غير واقعه",
+        ar: "يطال وقائع غير واقعه",
       },
       {
         en: "Resurrects the dead, and creates new life",
-        ar: "يحيي الموتى، ويخلق حياة جديدة",
+        ar: "يحيي الموتى ويخلق حياة جديدة",
       },
       {
         en: "Stopped only by an empty void",
-        ar: "لم يوقفه إلا خواء فارغ",
+        ar: "لم يوقفه إلا فراغ مطلق",
       },
     ],
     origin: {
       en: "A reality-warping mutant whose power scales with his own insanity, and who was a respectable politician for as long as the madness stayed private.",
-      ar: "متحوّل يشوّه الواقع، تنمو قوته مع جنونه، وكان سياسيًا محترمًا ما دام الجنون في طيّ الكتمان.",
+      ar: "متحوّل يشوّه الواقع، وتتعاظم قوته مع جنونه، وظل سياسيًا محترمًا ما دام جنونه طيّ الكتمان.",
     },
     related: [{ id: "psylocke", kind: "enemy" }],
   },
@@ -21864,11 +21864,11 @@ const powerList: CharacterDraft[] = [
     powers: [
       {
         en: "The destruction of the multiverse, embodied",
-        ar: "دمار المتعدد مجسّدًا",
+        ar: "دمار الأكوان المتعددة متجسدًا",
       },
       {
         en: "Rips realities apart to reach one man",
-        ar: "يمزق الوقائع ليبلغ رجلًا واحدًا",
+        ar: "يمزق الوقائع ليصل إلى رجل واحد",
       },
       {
         en: "Calls up armies from other realities",
@@ -21877,13 +21877,13 @@ const powerList: CharacterDraft[] = [
       { en: "Hunted the Ultimate Nullifier", ar: "طارد المُبطل الأقصى" },
       {
         en: "Held back only by Galactus existing",
-        ar: "لا يكبحه إلا وجود غالاكتوس",
+        ar: "لا يكبحه إلا وجود جالاكتوس",
       },
-      { en: "Free the moment Galactus dies", ar: "يتحرر لحظة موت غالاكتوس" },
+      { en: "Free the moment Galactus dies", ar: "يتحرر لحظة موت جالاكتوس" },
     ],
     origin: {
       en: "The embodiment of the multiverse's destruction, kept sealed by Galactus's mere existence. Every time Galactus has died, Abraxas has come out.",
-      ar: "تجسيد دمار الكون المتعدد، يبقيه مختومًا مجرّد وجود جالاكتوس. وكلما مات جالاكتوس خرج أبراكساس.",
+      ar: "تجسيد لدمار الأكوان المتعددة، لا يبقيه مختومًا إلا وجود جالاكتوس نفسه. وفي كل مرة مات فيها جالاكتوس، خرج أبراكساس.",
     },
     related: [{ id: "galactus", kind: "enemy" }],
   },
@@ -21900,32 +21900,32 @@ const powerList: CharacterDraft[] = [
     powers: [
       {
         en: "Absorbs gods, and enslaves what is left",
-        ar: "يمتص الآلهة ويستعبد ما تبقى",
+        ar: "يبتلع الآلهة ويستعبد ما يتبقى",
       },
       {
         en: "Waged war on every pantheon at once",
-        ar: "شنّ حربًا على كل آلهة الكون معًا",
+        ar: "شنّ الحرب على كل مجامع الآلهة دفعة واحدة",
       },
       {
         en: "Vast strength, and invulnerable with it",
-        ar: "قوة هائلة، ومناعة معها",
+        ar: "قوة هائلة، ومناعة من كل أذى",
       },
       {
         en: "Matter, energy, size and soul alike",
-        ar: "المادة والطاقة والحجم والروح سواء",
+        ar: "يتحكم بالمادة والطاقة والحجم والروح",
       },
       {
         en: "Shadow copies of himself, everywhere",
-        ar: "نسخ ظلية منه في كل مكان",
+        ar: "نسخ ظلّية منه في كل مكان",
       },
       {
         en: "Shapeshifts, teleports, raises the dead",
-        ar: "يبدّل شكله، وينتقل، ويحيي الموتى",
+        ar: "يغيّر هيئته وينتقل آنيًا ويحيي الموتى",
       },
     ],
     origin: {
       en: "The primordial darkness that existed before anything else and wants to be the only thing again, which is not a conquest but a restoration as far as it is concerned.",
-      ar: "الظلمة البدئية التي وُجدت قبل كل شيء وتريد أن تعود الشيء الوحيد، وذلك في نظرها ليس غزوًا بل إعادة إلى الأصل.",
+      ar: "الظلمة الأولى التي وُجدت قبل كل شيء، وتريد أن تعود الشيء الوحيد الموجود، وهي لا ترى في ذلك غزوًا، بل عودةً إلى الأصل.",
     },
     related: [{ id: "thor", kind: "enemy" }],
   },
@@ -21945,26 +21945,26 @@ const powerList: CharacterDraft[] = [
     powers: [
       {
         en: "Power over life, death, space and time",
-        ar: "سلطان على الحياة والموت والزمكان",
+        ar: "سلطان على الحياة والموت والزمان والمكان",
       },
       {
         en: "Telekinesis that tore a helicarrier apart",
-        ar: "تحريك ذهني مزّق حاملة طائرات",
+        ar: "مزّق بعقله حاملة طائرات جوية",
       },
       {
         en: "Injured the telepaths who read him",
-        ar: "آذى المتخاطرين الذين قرأوه",
+        ar: "آذى كل متخاطر حاول قراءته",
       },
-      { en: "Immune to other mutants' powers", ar: "محصّن ضد قدرات المتحولين" },
+      { en: "Immune to other mutants' powers", ar: "محصّن من قدرات المتحوّلين الآخرين" },
       {
         en: "Comes back on his own after dying",
-        ar: "يعود من تلقاء نفسه بعد الموت",
+        ar: "يعود وحده إلى الحياة بعد موته",
       },
-      { en: "Sets it off when he is frightened", ar: "يطلقها متى خاف" },
+      { en: "Sets it off when he is frightened", ar: "تنفلت منه حين يخاف" },
     ],
     origin: {
       en: "An Omega-level mutant so dangerous that Xavier suppressed his memory and his power and left him to live an ordinary life. He is not a villain; he is what happens when the suppression fails.",
-      ar: "متحوّل من مستوى أوميغا بلغ من الخطورة أن كبت إكزافير ذاكرته وقوته وتركه يعيش حياة عادية. ليس شريرًا، بل هو ما يحدث حين يخفق الكبت.",
+      ar: "متحوّل من مستوى أوميغا بلغ من الخطورة حدًّا جعل بروفيسور إكس يكبت ذاكرته وقوته ويتركه يعيش حياة عادية. ليس شريرًا، بل هو ما يحدث حين يفشل ذلك الكبت.",
     },
     related: [{ id: "professor-x", kind: "enemy" }],
   },
@@ -21981,29 +21981,29 @@ const powerList: CharacterDraft[] = [
     powers: [
       {
         en: "Controls all matter at the subatomic level",
-        ar: "يتحكم بكل مادة على مستوى دون الذري",
+        ar: "يتحكم بالمادة كلها على المستوى دون الذري",
       },
       {
         en: "Turns matter to energy, and back again",
-        ar: "يحوّل المادة طاقة ثم يعيدها",
+        ar: "يحوّل المادة إلى طاقة، ثم يعيدها",
       },
       {
         en: "A gesture the size of a nuclear blast",
-        ar: "إشارة بحجم انفجار نووي",
+        ar: "إشارة من يده بقوة انفجار نووي",
       },
       {
         en: "Heals, resurrects, and rewrites a body",
-        ar: "يشفي ويحيي ويعيد كتابة جسد",
+        ar: "يشفي ويحيي ويعيد كتابة الأجساد",
       },
       {
         en: "Switches other mutants' powers off",
-        ar: "يُطفئ قدرات المتحولين الآخرين",
+        ar: "يُطفئ قدرات المتحوّلين الآخرين",
       },
       { en: "Died, and turned into butterflies", ar: "مات، فتحوّل إلى فراشات" },
     ],
     origin: {
       en: "An Omega-level mutant who can rearrange matter at will and used it mostly to repair other mutants after they lost their powers, while declining to join anyone's cause.",
-      ar: "متحوّل من مستوى أوميغا يعيد ترتيب المادة كما يشاء، واستعملها في الأغلب لإصلاح متحوّلين بعد فقدهم قواهم، رافضًا الانضمام إلى قضية أحد.",
+      ar: "متحوّل من مستوى أوميغا يعيد ترتيب المادة كما يشاء، واستعمل قدرته في الغالب لإصلاح متحوّلين فقدوا قواهم، رافضًا أن ينضم إلى قضية أحد.",
     },
     related: [{ id: "magneto", kind: "ally" }],
   },
@@ -22033,7 +22033,7 @@ const powerList: CharacterDraft[] = [
       },
       {
         en: "A right hand that seals a man in living death",
-        ar: "يد يمنى تحبس رجلًا في موت حيّ",
+        ar: "يد يمنى تحبس المرء في موت حيّ",
       },
       {
         en: "Trapped Thanos and Proxima Midnight in it",
@@ -22041,13 +22041,13 @@ const powerList: CharacterDraft[] = [
       },
       {
         en: "Half Inhuman, half Eternal of Titan",
-        ar: "نصفه إنهيوماني ونصفه أزلي من تيتان",
+        ar: "نصفه من الإنهيومانز ونصفه من أزليي تيتان",
       },
-      { en: "Briefly carried the Phoenix Force", ar: "حمل قوة الفينيكس لبرهة" },
+      { en: "Briefly carried the Phoenix Force", ar: "حمل قوة العنقاء لفترة وجيزة" },
     ],
     origin: {
       en: "Thanos's son by an Inhuman, who spent his life as a healer in a hidden city before his father came looking. One of his hands kills and the other seals a person in amber.",
-      ar: "ابن ثانوس من امرأة لا بشرية، أمضى عمره مداويًا في مدينة خفية قبل أن يأتي أبوه باحثًا عنه. إحدى يديه تقتل والأخرى تحبس المرء في كهرمان.",
+      ar: "ابن ثانوس من امرأة من الإنهيومانز، عاش حياته معالجًا في مدينة خفية إلى أن جاء أبوه يبحث عنه. إحدى يديه تقتل، والأخرى تحبس المرء في الكهرمان.",
     },
     related: [{ id: "thanos", kind: "family" }],
   },
@@ -22062,12 +22062,12 @@ const powerList: CharacterDraft[] = [
     species: "Mutate",
     powers: [
       { en: "Turns into an orange giant", ar: "يتحول إلى عملاق برتقالي" },
-      { en: "A physicist underneath", ar: "فيزيائي في الأصل" },
+      { en: "A physicist underneath", ar: "فيزيائي في حقيقته" },
       { en: "Borrowed a beast's strength", ar: "استعار قوة وحش" },
     ],
     origin: {
       en: "A Canadian physicist who tried to reproduce the Hulk's transformation on himself and instead bound a mythical creature's strength to his body.",
-      ar: "فيزيائي كندي حاول أن يكرّر تحوّل هالك في نفسه، فربط بجسده بدلًا من ذلك قوة مخلوق أسطوري.",
+      ar: "فيزيائي كندي حاول أن يعيد على نفسه تحوّل هالك، فإذا به يربط بجسده قوة مخلوق أسطوري.",
     },
     related: [{ id: "hulk", kind: "ally" }],
   },
@@ -22086,18 +22086,18 @@ const powerList: CharacterDraft[] = [
          Vengeance who took the Power Cosmic — Ghost Rider and Silver Surfer in
          one body — and the record named neither the Stare nor the chains. */
       { en: "The Power Cosmic and hellfire", ar: "القوة الكونية ونار الجحيم" },
-      { en: "The Penance Stare", ar: "نظرة الكفارة" },
+      { en: "The Penance Stare", ar: "نظرة الكفّارة" },
       { en: "Chains from Cyttorak's bones", ar: "سلاسل من عظام سيتوراك" },
       { en: "Rebuilds himself from a skull", ar: "يعيد بناء نفسه من جمجمة" },
-      { en: "Cannot be permanently killed", ar: "لا يُقتل نهائيًا" },
+      { en: "Cannot be permanently killed", ar: "لا يمكن قتله نهائيًا" },
       {
         en: "Frank Castle, at the end of things",
-        ar: "فرانك كاسل في آخر الزمان",
+        ar: "فرانك كاسل، في نهاية كل شيء",
       },
     ],
     origin: {
       en: "Frank Castle from a future where everything had already lost, who made a deal with Mephisto and then another with Galactus, and came out carrying both.",
-      ar: "فرانك كاسل من مستقبل خُسر فيه كل شيء سلفًا، عقد صفقة مع مفيستو ثم أخرى مع جالاكتوس، فخرج حاملًا الاثنتين.",
+      ar: "فرانك كاسل من مستقبل خسر فيه الجميع كل شيء سلفًا، عقد صفقة مع مفيستو ثم أخرى مع جالاكتوس، فخرج حاملًا الاثنتين معًا.",
     },
     related: [
       { id: "punisher", kind: "variant" },
@@ -22116,7 +22116,7 @@ const powerList: CharacterDraft[] = [
     powers: [
       {
         en: "Strength that rivals Namor's own",
-        ar: "قوة تنافس قوة نامور",
+        ar: "قوة تضاهي قوة نيمور نفسه",
       },
       {
         en: "It grows with contact with water",
@@ -22124,15 +22124,15 @@ const powerList: CharacterDraft[] = [
       },
       {
         en: "Breathes water and air alike",
-        ar: "تتنفس الماء والهواء سواء",
+        ar: "تتنفس الماء والهواء على السواء",
       },
       {
         en: "Flies on the wings at her ankles",
-        ar: "تطير بجناحي كاحليها",
+        ar: "تطير بجناحين عند كاحليها",
       },
       {
         en: "An aquatic healing factor",
-        ar: "عامل شفاء مائي",
+        ar: "شفاء ذاتي سريع يغذيه الماء",
       },
       {
         en: "Withstands pressure and freezing cold",
@@ -22141,7 +22141,7 @@ const powerList: CharacterDraft[] = [
     ],
     origin: {
       en: "Namor's cousin, stronger than he is and considerably less interested in diplomacy, who has spent most of her life defending the sea from whoever came for it that decade.",
-      ar: "ابنة عم نامور، أقوى منه وأقل اهتمامًا بالدبلوماسية بكثير، أمضت أكثر عمرها تدافع عن البحر ضد من جاءه في كل عقد.",
+      ar: "ابنة عم نيمور، أقوى منه وأقل اهتمامًا بالدبلوماسية بكثير، قضت معظم حياتها تذود عن البحر في وجه كل من جاء يطمع فيه، عقدًا بعد عقد.",
     },
     related: [{ id: "namor", kind: "family" }],
   },
@@ -22157,32 +22157,32 @@ const powerList: CharacterDraft[] = [
     powers: [
       {
         en: "Seventy-five tons while she is immersed",
-        ar: "خمسة وسبعون طنًا وهي مغمورة",
+        ar: "ترفع 75 طنًا وهي في الماء",
       },
       {
         en: "A third of that when she is dry",
-        ar: "ثلث ذلك وهي جافة",
+        ar: "وثلث ذلك وهي على اليابسة",
       },
       {
         en: "Breathes water and air indefinitely",
-        ar: "تتنفس الماء والهواء بلا حد",
+        ar: "تتنفس الماء والهواء بلا حدود",
       },
       {
         en: "Flies on ankle wings, like the others",
-        ar: "تطير بجناحي الكاحل، مثلهم",
+        ar: "تطير بجناحي الكاحلين، مثل قومها",
       },
       {
         en: "A healing factor that peaks submerged",
-        ar: "عامل شفاء يبلغ ذروته مغمورة",
+        ar: "شفاء ذاتي يبلغ ذروته تحت الماء",
       },
       {
         en: "A clone of Namora, and improved",
-        ar: "نسخة من نامورا، ومحسّنة",
+        ar: "نسخة من نامورا، بل أفضل",
       },
     ],
     origin: {
       en: "Namora's clone-daughter, raised among surface humans, whose death alongside hundreds of civilians is the event that started the superhero civil war.",
-      ar: "ابنة نامورا المستنسخة، نشأت بين بشر السطح، وموتها مع مئات المدنيين هو الحدث الذي أشعل الحرب الأهلية بين الأبطال.",
+      ar: "ابنة نامورا المستنسَخة، نشأت بين بشر اليابسة، وموتها مع مئات المدنيين هو الحدث الذي أشعل الحرب الأهلية بين الأبطال الخارقين.",
     },
     related: [{ id: "namora", kind: "family" }],
   },
@@ -22214,11 +22214,11 @@ const spiderVariants: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, and then some",
-        ar: "خط الأساس العنكبوتي، وزيادة",
+        ar: "القدرات العنكبوتية الأساسية، وأكثر",
       },
       {
         en: "An adhesive grip nothing peels off",
-        ar: "قبضة لاصقة لا ينزعها شيء",
+        ar: "قبضة لاصقة لا ينتزعها شيء",
       },
       {
         en: "Sticks to what others cannot",
@@ -22230,16 +22230,16 @@ const spiderVariants: CharacterDraft[] = [
       },
       {
         en: "Erased from every memory by magic",
-        ar: "مُحي من كل ذاكرة بالسحر",
+        ar: "محاه السحر من كل ذاكرة",
       },
       {
         en: "Spider-Man's sidekick, forgotten",
-        ar: "مساعد سبايدرمان، المنسي",
+        ar: "مساعد سبايدر مان المنسيّ",
       },
     ],
     origin: {
       en: "Spider-Man's forgotten sidekick, wiped from the memory of everyone who knew him including Peter, and now trying to prove to a world with no record of him that he was ever there.",
-      ar: "مساعد سبايدرمان المنسيّ، مُحي من ذاكرة كل من عرفه بمن فيهم بيتر، ويحاول الآن أن يثبت لعالم لا سجلّ له فيه أنه كان موجودًا.",
+      ar: "مساعد سبايدر مان المنسيّ، مُحي من ذاكرة كل من عرفه، حتى بيتر نفسه، ويحاول الآن أن يثبت لعالم لا يحفظ له أي سجل أنه كان موجودًا يومًا.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -22256,32 +22256,32 @@ const spiderVariants: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, in the Old West",
-        ar: "خط الأساس العنكبوتي، في الغرب القديم",
+        ar: "القدرات العنكبوتية الأساسية، في الغرب القديم",
       },
       {
         en: "Web-fluid six-shooters, drawn fast",
-        ar: "مسدسان بسائل الشبكة، يُسحبان بسرعة",
+        ar: "مسدسا شبكة يُستلّان بسرعة",
       },
       {
         en: "A webbing lasso, thrown and pulled",
-        ar: "حبل شبكي، يُرمى ويُشد",
+        ar: "حبل من الشبكة، يرميه ويشدّه",
       },
       {
         en: "Rides a horse called Widow",
-        ar: "يمتطي حصانًا اسمه ويدو",
+        ar: "يمتطي فرسًا اسمها ويدو",
       },
       {
         en: "Wall-crawling, and a spider-sense",
-        ar: "تسلق الجدران، وحاسة عنكبوت",
+        ar: "تسلق الجدران، والحاسة العنكبوتية",
       },
       {
         en: "A gunslinger first, a spider after",
-        ar: "مسلّح أولًا، وعنكبوت بعدها",
+        ar: "رجل مسدس أولًا، وعنكبوت بعد ذلك",
       },
     ],
     origin: {
       en: "The Spider-Man of an American frontier reality, a masked sheriff with a horse called Widow who shares his warning sense.",
-      ar: "سبايدرمان في واقعٍ من التخوم الأمريكية، عمدة مقنّع بحصان اسمه الأرملة يشاركه حسّ الإنذار.",
+      ar: "سبايدر مان في واقعٍ من تخوم الغرب الأمريكي، عمدة مقنّع يمتطي فرسًا اسمها ويدو تشاركه حاسة الإنذار.",
     },
     related: [
       {
@@ -22304,7 +22304,7 @@ const spiderVariants: CharacterDraft[] = [
     powers: [
       {
         en: "A tyrannosaur fused with the spider",
-        ar: "تيرانوصور اندمج مع العنكبوت",
+        ar: "تيرانوصور امتزج بالعنكبوت",
       },
       {
         en: "Dinosaur size, strength and durability",
@@ -22312,24 +22312,24 @@ const spiderVariants: CharacterDraft[] = [
       },
       {
         en: "Wall-crawling, at that weight",
-        ar: "تسلق الجدران، بذلك الوزن",
+        ar: "يتسلق الجدران، بهذا الوزن كله",
       },
       {
         en: "A spider-sense in a T. rex skull",
-        ar: "حاسة عنكبوت في جمجمة تي ركس",
+        ar: "حاسة عنكبوتية في جمجمة تي ركس",
       },
       {
         en: "Webbing, and jaws behind it",
-        ar: "شبكة، وفكّان خلفها",
+        ar: "خيوط، وخلفها فكّان",
       },
       {
         en: "Exactly as absurd as it sounds",
-        ar: "سخيف تمامًا كما يبدو",
+        ar: "عبثيّ تمامًا كما يبدو",
       },
     ],
     origin: {
       en: "A tyrannosaurus from a world where dinosaurs never died out, bitten by a radioactive spider. He is exactly what he sounds like and takes the responsibility just as seriously.",
-      ar: "تيرانوصور من عالمٍ لم تنقرض فيه الديناصورات، لدغته عنكبوت مشعّ. وهو تمامًا ما يبدو عليه، ويحمل المسؤولية بالجدّية نفسها.",
+      ar: "تيرانوصور من عالم لم تنقرض فيه الديناصورات، لدغه عنكبوت مشعّ. هو بالضبط ما يوحي به وصفه، ويحمل المسؤولية بالجدية ذاتها.",
     },
     related: [
       {
@@ -22351,7 +22351,7 @@ const spiderVariants: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, and a singing voice",
-        ar: "خط الأساس العنكبوتي، وصوت غنائي",
+        ar: "القدرات العنكبوتية الأساسية، وصوت للغناء",
       },
       {
         en: "Song-based spellcasting",
@@ -22359,24 +22359,24 @@ const spiderVariants: CharacterDraft[] = [
       },
       {
         en: "Enchanted music that moves a person",
-        ar: "موسيقى مسحورة تحرّك شخصًا",
+        ar: "موسيقى مسحورة تحرّك المستمع",
       },
       {
         en: "Animals answer her, as in the tales",
-        ar: "الحيوانات تجيبها، كما في الحكايات",
+        ar: "الحيوانات تلبي نداءها، كما في الحكايات",
       },
       {
         en: "Wall-crawling, and webbing with it",
-        ar: "تسلق الجدران، وشبكة معه",
+        ar: "تسلق الجدران، والخيوط أيضًا",
       },
       {
         en: "Very new, and very niche",
-        ar: "جديدة جدًا، ونادرة جدًا",
+        ar: "جديدة جدًا، وقليلة الشهرة جدًا",
       },
     ],
     origin: {
       en: "The Spider-Woman of a reality shaped like a musical, a princess whose singing summons help and whose problems resolve in verses.",
-      ar: "سبايدر وومان في واقعٍ على هيئة مسرحية غنائية، أميرة يستدعي غناؤها العون وتُحلّ مشكلاتها في مقاطع.",
+      ar: "امرأة عنكبوت من واقع على هيئة مسرحية غنائية، أميرة يستدعي غناؤها العون، وتُحلّ مشكلاتها في مقاطع غنائية.",
     },
     related: [
       {
@@ -22399,19 +22399,19 @@ const spiderVariants: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, in couture",
-        ar: "خط الأساس العنكبوتي، بأزياء راقية",
+        ar: "القدرات العنكبوتية الأساسية، بأناقة راقية",
       },
       {
         en: "A suit he designed and built",
-        ar: "بذلة صممها وبناها",
+        ar: "بذلة صمّمها وصنعها بنفسه",
       },
       {
         en: "Specialised webbing for each job",
-        ar: "شبكة متخصصة لكل مهمة",
+        ar: "خيوط مخصصة لكل مهمة",
       },
       {
         en: "Pheromone effects, in some tellings",
-        ar: "آثار فيرومونية، في بعض الروايات",
+        ar: "تأثيرات فيرومونية، في بعض الروايات",
       },
       {
         en: "A fashion designer by daylight",
@@ -22419,12 +22419,12 @@ const spiderVariants: CharacterDraft[] = [
       },
       {
         en: "Wall-crawling, and a spider-sense",
-        ar: "تسلق الجدران، وحاسة عنكبوت",
+        ar: "تسلق الجدران، والحاسة العنكبوتية",
       },
     ],
     origin: {
       en: "A fashion designer who became a Spider-hero and made a point of the costume being genuinely well made, which none of the others can claim.",
-      ar: "مصمم أزياء صار بطلًا عنكبوتيًا وحرص على أن يكون الزيّ مصنوعًا صنعةً حقيقية، وهو ما لا يدّعيه سواه.",
+      ar: "مصمم أزياء صار بطلًا عنكبوتيًا، وحرص على أن يكون زيّه متقن الصنع حقًا، وهو ما لا يستطيع أي من الآخرين ادّعاءه.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -22440,39 +22440,39 @@ const spiderVariants: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, built for brawling",
-        ar: "خط الأساس العنكبوتي، للعراك",
+        ar: "القدرات العنكبوتية الأساسية، للعراك",
       },
       {
         en: "Raw strength over finesse",
-        ar: "قوة خام قبل البراعة",
+        ar: "قوة غاشمة بدل البراعة",
       },
       {
         en: "A wrestler's approach to a fight",
-        ar: "أسلوب مصارع في القتال",
+        ar: "تقاتل بأسلوب المصارعين",
       },
       {
         en: "Takes a hit to land a better one",
-        ar: "يتلقى ضربة ليوجه أفضل منها",
+        ar: "تتلقى الضربة لترد بأقوى منها",
       },
       {
         en: "Wall-crawling, and a spider-sense",
-        ar: "تسلق الجدران، وحاسة عنكبوت",
+        ar: "تسلق الجدران، والحاسة العنكبوتية",
       },
       {
         en: "Published detail is thin",
-        ar: "التفاصيل المنشورة قليلة",
+        ar: "التفاصيل المنشورة عنها قليلة",
       },
     ],
     origin: {
       en: "Miles Morales's sister from a reality where she was raised by the enemies of the Great Web and taught that spider-totems are the thing to be stopped.",
-      ar: "أخت مايلز موراليس من واقعٍ ربّاها فيه أعداء الشبكة الكبرى وعلّموها أن الطواطم العنكبوتية هي ما يجب إيقافه.",
+      ar: "أخت مايلز موراليس من واقع ربّاها فيه أعداء شبكة القدر الكبرى، وعلّموها أن الطواطم العنكبوتية هي ما يجب إيقافه.",
     },
     related: [{ id: "miles-morales", kind: "family" }],
   },
   {
     id: "old-man-spider",
     nameEn: "Old Man Spider",
-    nameAr: "سبايدرمان العجوز",
+    nameAr: "سبايدر مان العجوز",
     aliases: ["Old Man Spider"],
     category: "antihero",
     affiliation: ["Spider-Society"],
@@ -22484,15 +22484,15 @@ const spiderVariants: CharacterDraft[] = [
          Outlived everyone he saved / Still going out anyway" is a character
          study and never once says he has powers. */
       { en: "Every power Peter ever had", ar: "كل قدرة امتلكها بيتر يومًا" },
-      { en: "Spider-sense, dulled by age", ar: "حاسة العنكبوت، أضعفها العمر" },
-      { en: "Wall-crawling and webbing", ar: "تسلّق الجدران والشباك" },
+      { en: "Spider-sense, dulled by age", ar: "حاسة عنكبوتية أضعفها العمر" },
+      { en: "Wall-crawling and webbing", ar: "تسلق الجدران والخيوط" },
       { en: "Decades past retiring", ar: "تجاوز سن التقاعد بعقود" },
       { en: "Outlived everyone he saved", ar: "عاش بعد كل من أنقذهم" },
-      { en: "Still going out anyway", ar: "ومع ذلك ما زال يخرج" },
+      { en: "Still going out anyway", ar: "وما زال يخرج رغم ذلك" },
     ],
     origin: {
       en: "A Peter Parker from a ruined future who is far too old for this and does it anyway, having outlived every person the work was supposed to be for.",
-      ar: "بيتر باركر من مستقبل خرِب، تجاوز السنّ بكثير ويفعلها رغم ذلك، بعدما بقي حيًّا بعد كل من كان العمل من أجلهم.",
+      ar: "بيتر باركر من مستقبل خرِب، أكبر سنًا بكثير من أن يفعل هذا، لكنه يفعله رغم ذلك، بعدما عاش أطول من كل من كان هذا العمل لأجلهم.",
     },
     related: [
       {
@@ -22515,19 +22515,19 @@ const spiderVariants: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, on her terms",
-        ar: "خط الأساس العنكبوتي، بشروطها",
+        ar: "القدرات العنكبوتية الأساسية، بشروطها",
       },
       {
         en: "Web-tech built into her crutches",
-        ar: "تقنية شبكية مدمجة في عكازيها",
+        ar: "تقنية الخيوط مدمجة في عكازيها",
       },
       {
         en: "They are shooters and tools at once",
-        ar: "وهما قاذفان وأداتان معًا",
+        ar: "فهما قاذفان وأداتان في آن",
       },
       {
         en: "Ehlers-Danlos, and she works with it",
-        ar: "إهلرز-دانلوس، وتعمل معها",
+        ar: "إهلرز-دانلوس، وتتعايش معها",
       },
       {
         en: "Swings faster than she walks",
@@ -22535,12 +22535,12 @@ const spiderVariants: CharacterDraft[] = [
       },
       {
         en: "Adapted every part of it herself",
-        ar: "كيّفت كل جزء منها بنفسها",
+        ar: "كيّفت كل جزء من ذلك بنفسها",
       },
     ],
     origin: {
       en: "A Spider-Woman with Ehlers-Danlos syndrome who designed her own web-shooters and crutches to work together, rather than treating her body as the problem to be solved.",
-      ar: "سبايدر وومان مصابة بمتلازمة إهلرز دانلوس، صمّمت قاذفات خيوطها وعكازيها ليعملا معًا، بدل أن تعامل جسدها كمشكلة تُحلّ.",
+      ar: "امرأة عنكبوت مصابة بمتلازمة إهلرز-دانلوس، صمّمت قاذفات خيوطها وعكازيها ليعملا معًا، بدل أن تعامل جسدها كمشكلة تحتاج إلى حل.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -22556,11 +22556,11 @@ const spiderVariants: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, surgically given",
-        ar: "خط الأساس العنكبوتي، مُنح جراحيًا",
+        ar: "القدرات العنكبوتية الأساسية، بالجراحة",
       },
       {
         en: "Four psionic legs out of her back",
-        ar: "أربع أرجل نفسية من ظهرها",
+        ar: "أربع أرجل ذهنية تخرج من ظهرها",
       },
       {
         en: "They slash, grasp and climb",
@@ -22568,20 +22568,20 @@ const spiderVariants: CharacterDraft[] = [
       },
       {
         en: "Drains other spiders' spider-powers",
-        ar: "تمتص قوى العناكب الأخريات",
+        ar: "تمتص القوى العنكبوتية من غيرها",
       },
       {
         en: "De-powered three of them, and kept it",
-        ar: "جرّدت ثلاثًا منهن، واحتفظت بالقوة",
+        ar: "جرّدت ثلاثًا منهن واحتفظت بقواهن",
       },
       {
         en: "Octavius built her this way",
-        ar: "أوكتيفيوس صنعها هكذا",
+        ar: "أوكتافيوس صنعها على هذا النحو",
       },
     ],
     origin: {
       en: "A model surgically altered by Doctor Octopus into a Spider-Woman built specifically to drain the powers of the others and leave them ordinary.",
-      ar: "عارضة أزياء عدّلها دكتور أوكتوبس جراحيًا إلى سبايدر وومان صُنعت خصيصًا لامتصاص قوى الأخريات وتركهنّ عاديات.",
+      ar: "عارضة أزياء أجرى عليها دكتور أوكتوبوس جراحة حوّلتها إلى امرأة عنكبوت، صُنعت خصيصًا لتمتص قوى الأخريات وتتركهن عاديات.",
     },
     related: [
       { id: "doctor-octopus", kind: "ally" },
@@ -22601,32 +22601,32 @@ const spiderVariants: CharacterDraft[] = [
     powers: [
       {
         en: "Works in digital space, through a rig",
-        ar: "تعمل في الفضاء الرقمي، عبر عتاد",
+        ar: "تعمل في الفضاء الرقمي عبر جهاز موصول",
       },
       {
         en: "Projects a spider-powered avatar",
-        ar: "تسقط شخصية بقدرات عنكبوتية",
+        ar: "تُسقط صورة رمزية بقدرات عنكبوتية",
       },
       {
         en: "Moves through any virtual environment",
-        ar: "تتحرك في أي بيئة افتراضية",
+        ar: "تتنقل في أي بيئة افتراضية",
       },
       {
         en: "The baseline, inside the machine",
-        ar: "خط الأساس، داخل الآلة",
+        ar: "القدرات الأساسية، داخل الآلة",
       },
       {
         en: "Her body stays in the chair",
-        ar: "جسدها يبقى في الكرسي",
+        ar: "جسدها يبقى على الكرسي",
       },
       {
         en: "A network is a city to her",
-        ar: "الشبكة مدينة بالنسبة إليها",
+        ar: "الشبكة في نظرها مدينة",
       },
     ],
     origin: {
       en: "A Spider-hero whose powers exist in a virtual reality and who learned to carry them out of it, which makes her the only spider whose body is partly software.",
-      ar: "بطلة عنكبوتية قواها قائمة في واقع افتراضي، وتعلّمت أن تحملها خارجه، فصارت العنكبوت الوحيدة التي جسدها برمجيّ في جزء منه.",
+      ar: "بطلة عنكبوتية وُجدت قواها في واقع افتراضي، فتعلّمت أن تخرج بها منه، لتصبح العنكبوت الوحيدة التي جسدها برمجيّ في جزء منه.",
     },
     related: [{ id: "miles-morales", kind: "ally" }],
   },
@@ -22642,11 +22642,11 @@ const spiderVariants: CharacterDraft[] = [
     powers: [
       {
         en: "Nine spiders live inside her",
-        ar: "تسعة عناكب تعيش بداخلها",
+        ar: "تسعة عناكب تسكن داخلها",
       },
       {
         en: "She sends them out to feed",
-        ar: "ترسلها لتقتات",
+        ar: "تطلقها لتتغذى",
       },
       {
         en: "A chi warrior of the Seven Cities",
@@ -22654,20 +22654,20 @@ const spiderVariants: CharacterDraft[] = [
       },
       {
         en: "Immortal, and reborn each generation",
-        ar: "خالدة، وتولد كل جيل",
+        ar: "خالدة، تولد من جديد في كل جيل",
       },
       {
         en: "Mystical, and not radioactive",
-        ar: "صوفية، لا إشعاعية",
+        ar: "قوتها روحانية، لا إشعاعية",
       },
       {
         en: "Fights with the spiders, not alone",
-        ar: "تقاتل بالعناكب، لا وحدها",
+        ar: "تقاتل بعناكبها، لا وحدها",
       },
     ],
     origin: {
       en: "One of the Seven Capital Cities' Immortal Weapons, who fights by opening her cloak and letting nine spiders out of it. She rarely speaks and does not need to.",
-      ar: "إحدى الأسلحة الخالدة لمدن العواصم السبع، تقاتل بأن تفتح عباءتها فتخرج منها تسعة عناكب. نادرًا ما تتكلم ولا حاجة بها إلى ذلك.",
+      ar: "إحدى الأسلحة الخالدة للعواصم السبع، تقاتل بأن تفتح عباءتها فتنطلق منها تسعة عناكب. قلّما تتكلم، ولا حاجة بها إلى الكلام.",
     },
     related: [{ id: "iron-fist", kind: "ally" }],
   },
@@ -22702,11 +22702,11 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "Or a stomp, which shatters the ground",
-        ar: "أو دوسة، تحطم الأرض",
+        ar: "أو من ضربة قدم تشق الأرض",
       },
       {
         en: "Scrambles machinery with the vibration",
-        ar: "تشوّش الآلات بالاهتزاز",
+        ar: "تعطّل الآلات بالاهتزاز",
       },
       {
         en: "Disorients anyone standing near",
@@ -22718,12 +22718,12 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "A Vietnam veteran, and a Marauder",
-        ar: "محاربة قديمة في فيتنام، ومارودر",
+        ar: "محاربة قديمة من فيتنام، ومن المارودرز",
       },
     ],
     origin: {
       en: "A Marauder who sends destructive shockwaves through anything she touches, and one of the group Mister Sinister sent into the Morlock tunnels.",
-      ar: "مغيرة تبعث موجات صدم مدمّرة عبر كل ما تلمسه، وإحدى من أرسلهم مستر سينيستر إلى أنفاق المورلوك.",
+      ar: "واحدة من المارودرز، تبعث موجات صدم مدمّرة عبر كل ما تلمسه، وكانت ضمن المجموعة التي أرسلها مستر سِنِستر إلى أنفاق المورلوك.",
     },
     related: [{ id: "mister-sinister", kind: "ally" }],
   },
@@ -22748,7 +22748,7 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "Glides, and flaps when he has to",
-        ar: "ينزلق، ويرفرف عند اللزوم",
+        ar: "ينزلق في الهواء، ويرفرف عند الحاجة",
       },
       {
         en: "Agility and endurance past a man's",
@@ -22760,12 +22760,12 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "Fathered a brood of winged children",
-        ar: "أنجب صغارًا مجنّحين",
+        ar: "أنجب صغارًا بأجنحة",
       },
     ],
     origin: {
       en: "A bird-like mutant who got all of the appearance and almost none of the ability, and who is widely agreed to be the most decent person the school has produced.",
-      ar: "متحوّل شبيه بالطير، نال المظهر كله ولم ينل من القدرة شيئًا يُذكر، ويكاد يُجمَع على أنه أكرم من أخرجته المدرسة.",
+      ar: "متحوّل يشبه الطير، نال المظهر كله ولم ينل من القدرة إلا القليل، ويكاد الجميع يتفقون على أنه أطيب من تخرّج في المدرسة.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -22785,7 +22785,7 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "A caduceus heals what it touches",
-        ar: "عصا الطبابة تشفي ما تلمسه",
+        ar: "رمز الطب يشفي ما يلمسه",
       },
       {
         en: "A lightning bolt fires energy blasts",
@@ -22793,7 +22793,7 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "A biohazard mark makes his touch toxic",
-        ar: "علامة خطر حيوي تجعل لمسته سامة",
+        ar: "علامة الخطر البيولوجي تجعل لمسته سامة",
       },
       {
         en: "A piston fist gives him the strength",
@@ -22806,7 +22806,7 @@ const mutantsF: CharacterDraft[] = [
     ],
     origin: {
       en: "A man whose tattoos grant real powers, drawn by a mutant tattooist. He is not a mutant at all, which he spent a long time not knowing.",
-      ar: "رجل تمنحه وشومه قوى حقيقية، رسمها واشم متحوّل. وهو ليس متحوّلًا البتة، وقد جهل ذلك زمنًا طويلًا.",
+      ar: "رجل تمنحه وشومه قوى حقيقية، رسمها له واشم متحوّل. وهو ليس متحوّلًا البتة، ولم يعرف ذلك زمنًا طويلًا.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -22822,11 +22822,11 @@ const mutantsF: CharacterDraft[] = [
     powers: [
       {
         en: "Sweats an acid he can weaponise",
-        ar: "يفرز عرقًا حمضيًا يحوّله سلاحًا",
+        ar: "يفرز عرقًا حمضيًا يحوّله إلى سلاح",
       },
       {
         en: "Fires corrosive beams from his hands",
-        ar: "يطلق أشعة أكّالة من يديه",
+        ar: "يطلق من يديه أشعة أكّالة",
       },
       {
         en: "They break down almost anything",
@@ -22838,7 +22838,7 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "Or subtly weights a pair of thrown dice",
-        ar: "أو يرجّح زهري نرد بخفة",
+        ar: "أو يتلاعب بخفة برمية زهر النرد",
       },
       {
         en: "Secretes a sticky adhesive as well",
@@ -22847,7 +22847,7 @@ const mutantsF: CharacterDraft[] = [
     ],
     origin: {
       en: "A member of a mutant team assembled for television, whose sweat burns through anything and who is entirely aware that he was cast rather than recruited.",
-      ar: "عضو في فريق متحوّلين جُمع للتلفزيون، عرقه يحرق كل شيء، وهو يدرك تمامًا أنه اختير للدور لا جُنّد.",
+      ar: "عضو في فريق متحوّلين جُمع من أجل التلفزيون، يحرق عرقه أي شيء، ويدرك تمامًا أنه اختير للدور ولم يُجنَّد.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -22863,32 +22863,32 @@ const mutantsF: CharacterDraft[] = [
     powers: [
       {
         en: "Absorbs the kinetic energy of a hit",
-        ar: "يمتص الطاقة الحركية لضربة",
+        ar: "يمتص الطاقة الحركية للضربة",
       },
       {
         en: "Throws it back as a concussive blast",
-        ar: "يردّها قذيفة صادمة",
+        ar: "ويردّها قذيفة صادمة",
       },
       {
         en: "And keeps some to boost his strength",
-        ar: "ويحتفظ ببعضها ليعزز قوته",
+        ar: "ويحتفظ ببعضها ليزيد قوته",
       },
       {
         en: "Ages slowly, and resists injury",
-        ar: "يشيخ ببطء، ويقاوم الإصابة",
+        ar: "يشيخ ببطء ويقاوم الإصابات",
       },
       {
         en: "A master marksman and martial artist",
-        ar: "رامٍ بارع وفنان قتال",
+        ar: "رامٍ بارع، وبارع في فنون القتال",
       },
       {
         en: "Weapon X, before he walked away",
-        ar: "ويبون إكس، قبل أن ينسحب",
+        ar: "من ويبون إكس، قبل أن ينسحب",
       },
     ],
     origin: {
       en: "A mercenary from the same programme that made Wolverine, who absorbs the force of what hits him and fires it back, and who has been on both sides of Logan more than once.",
-      ar: "مرتزق من البرنامج نفسه الذي صنع ولفرين، يمتص قوة ما يصيبه ويردّها، وكان في جهتَي لوغان أكثر من مرة.",
+      ar: "مرتزق من البرنامج نفسه الذي صنع وولفرين، يمتص قوة ما يصيبه ويردّها، وقد وقف مع لوغان وضده أكثر من مرة.",
     },
     related: [{ id: "wolverine", kind: "ally" }],
   },
@@ -22904,11 +22904,11 @@ const mutantsF: CharacterDraft[] = [
     powers: [
       {
         en: "Feline agility, reflexes and balance",
-        ar: "رشاقة وردود فعل وتوازن سنّوري",
+        ar: "رشاقة وردود فعل وتوازن كالقطط",
       },
       {
         en: "Retractable claws and fangs",
-        ar: "مخالب وأنياب تُسحب",
+        ar: "مخالب وأنياب قابلة للسحب",
       },
       {
         en: "Senses sharper than a human's",
@@ -22916,11 +22916,11 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "A musk that disorients and repels",
-        ar: "رائحة تربك وتطرد",
+        ar: "رائحة تربك الخصم وتنفّره",
       },
       {
         en: "A crack shot with Shi'ar plasma",
-        ar: "رامية بارعة ببلازما الشيار",
+        ar: "رامية بارعة بسلاح بلازما شياري",
       },
       {
         en: "A Starjammer, and a pilot",
@@ -22929,7 +22929,7 @@ const mutantsF: CharacterDraft[] = [
     ],
     origin: {
       en: "A Mephitisoid pirate of the Starjammers, an alien rather than a mutant, who fights with claws and a scent nobody stays near.",
-      ar: "قرصانة ميفيتيسويدية من النجّامين، فضائية لا متحوّلة، تقاتل بمخالبها وبرائحة لا يبقى أحد قربها.",
+      ar: "قرصانة من فصيلة الميفيتيسويد ضمن الستارجامرز، فضائية لا متحوّلة، تقاتل بمخالبها وبرائحة لا يطيق أحد البقاء قربها.",
     },
     related: [{ id: "gladiator", kind: "enemy" }],
   },
@@ -22949,11 +22949,11 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "As projectiles, shields and cushions",
-        ar: "كمقذوفات ودروع ووسائد",
+        ar: "قذائف ودروع ووسائد في آن",
       },
       {
         en: "Makes them fast, and in quantity",
-        ar: "يصنعها بسرعة، وبكثرة",
+        ar: "يصنعها بسرعة وبأعداد كبيرة",
       },
       {
         en: "They turned out to be eggs",
@@ -22961,7 +22961,7 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "His real power is creating mutant life",
-        ar: "قدرته الحقيقية خلق حياة متحولة",
+        ar: "قدرته الحقيقية خلق حياة متحوّلة",
       },
       {
         en: "Krakoa's resurrections run through him",
@@ -22970,7 +22970,7 @@ const mutantsF: CharacterDraft[] = [
     ],
     origin: {
       en: "A mutant who generates large golden spheres, treated as a joke power for years, until it emerged that the spheres were how mutants were being resurrected.",
-      ar: "متحوّل يولّد كرات ذهبية كبيرة، عُدّت قوةً هزلية سنين، حتى تبيّن أن تلك الكرات هي وسيلة إحياء المتحوّلين.",
+      ar: "متحوّل يولّد كرات ذهبية كبيرة، عُدّت قدرته مزحة سنين طويلة، إلى أن تبيّن أن تلك الكرات هي ما يُبعث به المتحوّلون إلى الحياة.",
     },
     related: [{ id: "magik", kind: "ally" }],
   },
@@ -22990,28 +22990,28 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "Strength and durability from it",
-        ar: "قوة وصلابة منه",
+        ar: "يمنحه قوة وصلابة",
       },
       {
         en: "Ignites himself, and burns hotter",
-        ar: "يشعل نفسه، ويحترق أسخن",
+        ar: "يشعل نفسه فيزداد حرارة",
       },
       {
         en: "Regrows the wax when it melts",
-        ar: "ينبت الشمع متى ذاب",
+        ar: "ينبت شمعه من جديد إذا ذاب",
       },
       {
         en: "Reshapes it however he needs",
-        ar: "يعيد تشكيله كما يحتاج",
+        ar: "يعيد تشكيله كما تقتضي الحاجة",
       },
       {
         en: "You can see his skeleton through it",
-        ar: "ترى هيكله من خلاله",
+        ar: "ترى هيكله العظمي من خلاله",
       },
     ],
     origin: {
       en: "A mutant made of transparent bio-paraffin with his skeleton showing through, who is well liked, easily set on fire, and rebuilds afterwards.",
-      ar: "متحوّل من برافين حيوي شفاف يظهر هيكله عبره، محبوب، سريع الاشتعال، ويعيد بناء نفسه بعدها.",
+      ar: "متحوّل جسده من بارافين حيوي شفاف يظهر هيكله العظمي من خلاله، محبوب بين الجميع، سريع الاشتعال، ويعيد بناء نفسه بعدها.",
     },
     related: [{ id: "magik", kind: "ally" }],
   },
@@ -23031,7 +23031,7 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "Durability and stamina rise with it",
-        ar: "تعلو الصلابة والتحمّل معها",
+        ar: "وتعلو معها الصلابة والتحمّل",
       },
       {
         en: "Hits far above what her size suggests",
@@ -23039,20 +23039,20 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "Enhanced healing afterwards",
-        ar: "شفاء معزز بعدها",
+        ar: "شفاء أسرع بعدها",
       },
       {
         en: "The surge is the whole mechanism",
-        ar: "التصاعد هو الآلية كلها",
+        ar: "الاندفاع هو الآلية كلها",
       },
       {
         en: "Calm, she is much closer to ordinary",
-        ar: "هادئة، تقترب من العادي كثيرًا",
+        ar: "حين تهدأ، تقترب كثيرًا من العاديين",
       },
     ],
     origin: {
       en: "A mutant whose strength spikes on adrenaline and drops just as fast, who fights for the people who gave her somewhere to be rather than for a cause.",
-      ar: "متحوّلة تقفز قوتها بالأدرينالين وتهبط بالسرعة نفسها، تقاتل من أجل من آووها لا من أجل قضية.",
+      ar: "متحوّلة تقفز قوتها مع الأدرينالين وتهبط بالسرعة نفسها، تقاتل من أجل من منحوها مكانًا تنتمي إليه، لا من أجل قضية.",
     },
     related: [{ id: "deadpool", kind: "enemy" }],
   },
@@ -23072,28 +23072,28 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "An adamantium-laced skeleton",
-        ar: "هيكل عظمي مطليّ بالأدامانتيوم",
+        ar: "هيكل عظمي مكسوّ بالأدامانتيوم",
       },
       {
         en: "A cybernetic body, rebuilt entirely",
-        ar: "جسد آلي، أُعيد بناؤه بالكامل",
+        ar: "جسد آلي أُعيد بناؤه بالكامل",
       },
       {
         en: "Strength, speed and a healing factor",
-        ar: "قوة وسرعة وعامل شفاء",
+        ar: "قوة وسرعة وشفاء ذاتي سريع",
       },
       {
         en: "Interfaces with technology by touch",
-        ar: "تتصل بالتقنية باللمس",
+        ar: "تتصل بالأجهزة باللمس",
       },
       {
         en: "A master martial artist, and patient",
-        ar: "فنانة قتال بارعة، وصبورة",
+        ar: "بارعة في فنون القتال، وصبورة",
       },
     ],
     origin: {
       en: "The daughter of the man who invented the adamantium bonding process, who had herself rebuilt as a cyborg to hunt the man wearing her father's work.",
-      ar: "ابنة الرجل الذي ابتكر طريقة ربط الأداماتيوم، أعادت بناء نفسها آلية لتطارد الرجل الذي يرتدي عمل أبيها.",
+      ar: "ابنة الرجل الذي ابتكر طريقة دمج الأدامانتيوم بالعظام، أعادت بناء نفسها كائنًا آليًا لتطارد الرجل الذي يحمل في جسده ثمرة عمل أبيها.",
     },
     related: [{ id: "wolverine", kind: "enemy" }],
   },
@@ -23110,15 +23110,15 @@ const mutantsF: CharacterDraft[] = [
     powers: [
       {
         en: "Amplifies another mutant's power",
-        ar: "يضاعف قدرة متحول آخر",
+        ar: "يضخّم قدرة أي متحوّل آخر",
       },
       {
         en: "Burns them out doing it, on purpose",
-        ar: "ويحرقهم بذلك، عن عمد",
+        ar: "ويحرقه بذلك عن عمد",
       },
       {
         en: "Nearly killed Magneto that way",
-        ar: "كاد يقتل ماغنيتو بتلك الطريقة",
+        ar: "كاد يقتل ماغنيتو بهذه الطريقة",
       },
       {
         en: "Heals himself by siphoning life",
@@ -23130,12 +23130,12 @@ const mutantsF: CharacterDraft[] = [
       },
       {
         en: "Betrayed everyone he ever knelt to",
-        ar: "خان كل من ركع له",
+        ar: "خان كل من ركع له يومًا",
       },
     ],
     origin: {
       en: "A mutant who boosts other mutants' abilities to the point of killing them, and who used that on Magneto while calling himself his most loyal follower.",
-      ar: "متحوّل يضخّم قدرات المتحوّلين إلى حدّ قتلهم، واستعمل ذلك على ماغنيتو وهو يسمّي نفسه أوفى أتباعه.",
+      ar: "متحوّل يضخّم قدرات المتحوّلين الآخرين حتى تقتلهم، واستعمل ذلك ضد ماغنيتو وهو يصف نفسه بأنه أخلص أتباعه.",
     },
     related: [{ id: "magneto", kind: "enemy" }],
   },
@@ -23158,14 +23158,14 @@ const mutantsF: CharacterDraft[] = [
         en: "Started with objects, ended with everything",
         ar: "بدأ بالأشياء وانتهى بكل شيء",
       },
-      { en: "Teleports and transmutes at will", ar: "ينتقل ويحوّل كما يشاء" },
-      { en: "Terraformed a planet on his own", ar: "حوّل كوكبًا وحده" },
-      { en: "Knows exactly what he is doing", ar: "يعرف تمامًا ما يفعل" },
-      { en: "Sanity did not survive it", ar: "لم تنجُ سلامة عقله من ذلك" },
+      { en: "Teleports and transmutes at will", ar: "ينتقل آنيًا ويحوّل المادة كما يشاء" },
+      { en: "Terraformed a planet on his own", ar: "أعاد تشكيل كوكب كامل وحده" },
+      { en: "Knows exactly what he is doing", ar: "يعرف تمامًا ما يفعله" },
+      { en: "Sanity did not survive it", ar: "عقله لم ينجُ من ذلك" },
     ],
     origin: {
       en: "Betsy and Brian Braddock's brother, an Omega-level reality manipulator who sees the world as knotted strings and lost his mind somewhere in the untangling.",
-      ar: "أخو بيتسي وبراين برادوك، متلاعب بالواقع من مستوى أوميغا يرى العالم خيوطًا معقودة، وفقد عقله في مكان ما من فكّها.",
+      ar: "أخو بيتسي وبراين برادوك، يتلاعب بالواقع بقدرة من مستوى أوميغا، ويرى العالم خيوطًا معقودة، وقد أضاع عقله في مكان ما وهو يفكّها.",
     },
     related: [{ id: "psylocke", kind: "family" }],
   },
@@ -23196,7 +23196,7 @@ const minorRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Glides on skin-flaps between his limbs",
-        ar: "ينزلق على أغشية بين أطرافه",
+        ar: "ينزلق بأغشية جلدية بين أطرافه",
       },
       {
         en: "True flight, in some eras",
@@ -23204,24 +23204,24 @@ const minorRogues: CharacterDraft[] = [
       },
       {
         en: "Taloned fingers and toes that rend",
-        ar: "أصابع ذات مخالب تمزق",
+        ar: "أصابع يدين وقدمين بمخالب تمزّق",
       },
       {
         en: "Night vision, and senses to match",
-        ar: "رؤية ليلية، وحواس توازيها",
+        ar: "رؤية ليلية، وحواس تضاهيها",
       },
       {
         en: "Turns his head almost the whole way round",
-        ar: "يدير رأسه دورة تكاد تكتمل",
+        ar: "يدير رأسه دورة شبه كاملة",
       },
       {
         en: "The powers fade without treatment",
-        ar: "القوى تخبو دون علاج",
+        ar: "تخبو قواه دون علاج",
       },
     ],
     origin: {
       en: "A corrupt financier who altered himself to glide and grew talons, and who runs a piece of the city's crime from a position halfway between banker and bird.",
-      ar: "ماليّ فاسد عدّل نفسه ليطير انزلاقًا ونبتت له مخالب، ويدير جزءًا من جريمة المدينة من موقع بين المصرفي والطير.",
+      ar: "رجل مال فاسد عدّل جسده ليحلّق منزلقًا ونبتت له مخالب، ويدير جانبًا من جريمة المدينة من موقع يقع بين المصرفي والطائر.",
     },
     related: [
       { id: "kingpin", kind: "enemy" },
@@ -23240,32 +23240,32 @@ const minorRogues: CharacterDraft[] = [
     powers: [
       {
         en: "A mystical mantle, passed down by ritual",
-        ar: "عباءة صوفية، تُورَّث بطقس",
+        ar: "عباءة روحانية تُورَّث بطقس",
       },
       {
         en: "Strength, speed and durability from it",
-        ar: "قوة وسرعة وصلابة منها",
+        ar: "تمنحه القوة والسرعة والصلابة",
       },
       {
         en: "A healing factor, and slowed ageing",
-        ar: "عامل شفاء، وشيخوخة بطيئة",
+        ar: "شفاء ذاتي سريع، وشيخوخة أبطأ",
       },
       {
         en: "Telepathy, and some telekinesis, later",
-        ar: "تخاطر، وشيء من التحريك الذهني، لاحقًا",
+        ar: "تخاطر، ولاحقًا شيء من تحريك الأشياء بالعقل",
       },
       {
         en: "Venomed claws and toe-spikes",
-        ar: "مخالب مسمومة وأشواك قدم",
+        ar: "مخالب مسمومة وأشواك في القدمين",
       },
       {
         en: "A crime lord with a code",
-        ar: "زعيم جريمة له مبدأ",
+        ar: "زعيم جريمة له مبادئ",
       },
     ],
     origin: {
       en: "The current holder of a title passed down a Peruvian family line for centuries, each one given strength by a ritual, and the first of them to question what it is for.",
-      ar: "الحامل الحالي للقب توارثته عائلة بيروفية قرونًا، يُمنح كل منهم قوة بطقس، وهو أولهم الذي يسأل عمّا يفيد ذلك.",
+      ar: "الحامل الحالي للقب توارثته عائلة بيروفية قرونًا، ينال كل من يحمله القوة عبر طقس، وهو أول من يتساءل منهم عن الغاية من ذلك كله.",
     },
     related: [{ id: "kingpin", kind: "enemy" }],
   },
@@ -23289,24 +23289,24 @@ const minorRogues: CharacterDraft[] = [
       },
       {
         en: "Body armour under the coat",
-        ar: "درع جسد تحت المعطف",
+        ar: "درع واقٍ تحت معطفه",
       },
       {
         en: "Knows every mask in the city",
-        ar: "يعرف كل قناع في المدينة",
+        ar: "يعرف كل مقنّع في المدينة",
       },
       {
         en: "Blackmail files on all of them",
-        ar: "ملفات ابتزاز عليهم جميعًا",
+        ar: "ملفات ابتزاز تدين الجميع",
       },
       {
         en: "More than one man has worn it",
-        ar: "ارتداه أكثر من رجل",
+        ar: "ارتدى القناع أكثر من رجل",
       },
     ],
     origin: {
       en: "A masked crime organiser whose identity has passed between several men, each of whom built a syndicate and each of whom was eventually found out by the same wall-crawler.",
-      ar: "منظّم جريمة مقنّع انتقلت هويته بين عدة رجال، بنى كلٌّ منهم عصابة، وانكشف كلٌّ منهم في النهاية على يد الزاحف على الجدران نفسه.",
+      ar: "منظّم جرائم مقنّع تناقل هويته عدة رجال، بنى كلٌّ منهم عصابته، وانكشف كلٌّ منهم في النهاية على يد متسلق الجدران نفسه.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -23322,23 +23322,23 @@ const minorRogues: CharacterDraft[] = [
     powers: [
       {
         en: "A gas that induces absolute terror",
-        ar: "غاز يبعث رعبًا مطلقًا",
+        ar: "غاز يبثّ رعبًا مطلقًا",
       },
       {
         en: "It works on anyone who breathes it",
-        ar: "يعمل على كل من يستنشقه",
+        ar: "يصيب كل من يستنشقه",
       },
       {
         en: "Sprayed from gauntlets and grenades",
-        ar: "يُرش من قفازات وقنابل",
+        ar: "يُطلقه من قفازاته وقنابله",
       },
       {
         en: "Paralyses a target where they stand",
-        ar: "يشل الهدف في مكانه",
+        ar: "يشلّ الهدف في مكانه",
       },
       {
         en: "Immune to his own compound",
-        ar: "محصّن ضد مركّبه",
+        ar: "محصّن من مركّبه نفسه",
       },
       {
         en: "A chemist before a criminal",
@@ -23347,7 +23347,7 @@ const minorRogues: CharacterDraft[] = [
     ],
     origin: {
       en: "A lawyer with a chemical that makes people afraid of nothing in particular, who has never once needed to be in the room when it works.",
-      ar: "محامٍ يملك مركبًا يجعل الناس يخافون من لا شيء بعينه، ولم يحتج قط إلى أن يكون في الغرفة حين يعمل.",
+      ar: "محامٍ بحوزته مركّب كيميائي يزرع في الناس خوفًا لا يعرفون مصدره، ولم يحتج يومًا إلى أن يكون حاضرًا حين يفعل فعله.",
     },
     related: [{ id: "daredevil", kind: "enemy" }],
   },
@@ -23361,13 +23361,13 @@ const minorRogues: CharacterDraft[] = [
     universe: ["sony"],
     species: "Mutate",
     powers: [
-      { en: "A body built in virtual reality", ar: "جسد بُني في واقع افتراضي" },
-      { en: "Strength to match the Hulk", ar: "قوة تضاهي هالك" },
-      { en: "Doctor Octopus made it for her", ar: "صنعه لها دكتور أوكتوبس" },
+      { en: "A body built in virtual reality", ar: "جسد صُنع في الواقع الافتراضي" },
+      { en: "Strength to match the Hulk", ar: "قوة تضاهي قوة هالك" },
+      { en: "Doctor Octopus made it for her", ar: "صنعه لها دكتور أوكتوبوس" },
     ],
     origin: {
       en: "A woman who projects herself into an idealised body built by Doctor Octopus, whom she loves, and who is far stronger inside it than anyone expects.",
-      ar: "امرأة تُسقط نفسها في جسد مثالي بناه لها دكتور أوكتوبس الذي تحبه، وهي داخله أقوى بكثير مما يتوقع أحد.",
+      ar: "امرأة تنقل وعيها إلى جسد مثالي صنعه لها دكتور أوكتوبوس الذي تحبه، فتغدو فيه أقوى بكثير مما يتوقعه أحد.",
     },
     related: [
       { id: "doctor-octopus", kind: "ally" },
@@ -23386,32 +23386,32 @@ const minorRogues: CharacterDraft[] = [
     powers: [
       {
         en: "A themed gang and gadgets",
-        ar: "عصابة بطابع وأدوات",
+        ar: "عصابة وأدوات على الطراز نفسه",
       },
       {
         en: "A rocket-powered hutch that flies",
-        ar: "قنّ يطير بدفع صاروخي",
+        ar: "قنّ أرانب يطير بدفع صاروخي",
       },
       {
         en: "Guns hidden in the umbrella",
-        ar: "مسدسات مخبأة في المظلة",
+        ar: "مسدسات مخبّأة في مظلتها",
       },
       {
         en: "Explosive carrots, and she means it",
-        ar: "جزر متفجر، وهي جادة",
+        ar: "جزر متفجر، ولا تمزح",
       },
       {
         en: "Wealthy enough to build any of it",
-        ar: "ثرية بما يكفي لبناء أي منها",
+        ar: "ثرية بما يكفي لتصنع كل ذلك",
       },
       {
         en: "Bored, which is the dangerous part",
-        ar: "ملولة، وهذا هو الجزء الخطر",
+        ar: "تشعر بالملل، وهنا مكمن الخطر",
       },
     ],
     origin: {
       en: "A wealthy widow who took up costumed crime out of boredom and committed entirely to an Alice in Wonderland theme, which makes her ridiculous and does not make her harmless.",
-      ar: "أرملة ثرية امتهنت الجريمة المقنّعة من الملل والتزمت تمامًا بثيمة أليس في بلاد العجائب، وذلك يجعلها سخيفة ولا يجعلها غير خطرة.",
+      ar: "أرملة ثرية دفعها الملل إلى الجريمة المقنّعة، فالتزمت بعالم «أليس في بلاد العجائب» حتى النهاية. هذا يجعلها مثيرة للسخرية، لكنه لا يجعلها مأمونة الجانب.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -23427,32 +23427,32 @@ const minorRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Streams her own crimes",
-        ar: "تبث جرائمها مباشرة",
+        ar: "تبثّ جرائمها مباشرة",
       },
       {
         en: "A parkour athlete, and a good one",
-        ar: "رياضية باركور، وبارعة",
+        ar: "لاعبة باركور، وبارعة فيه",
       },
       {
         en: "Acrobatics that lose any pursuit",
-        ar: "بهلوانيات تفلت من أي مطاردة",
+        ar: "حركات بهلوانية تفلت بها من أي مطاردة",
       },
       {
         en: "Free-runs a city faster than a car",
-        ar: "تعدو في مدينة أسرع من سيارة",
+        ar: "تجتاز المدينة ركضًا أسرع من سيارة",
       },
       {
         en: "Gadgets bought with the ad revenue",
-        ar: "أدوات اشترتها من عائد الإعلانات",
+        ar: "أدوات اشترتها من عائدات الإعلانات",
       },
       {
         en: "Wants the audience, not the money",
-        ar: "تريد الجمهور، لا المال",
+        ar: "تريد الجمهور لا المال",
       },
     ],
     origin: {
       en: "A parkour athlete who commits crimes purely to livestream them, and who is chasing viewers rather than profit. Getting caught on camera is the point.",
-      ar: "رياضية باركور ترتكب الجرائم لمجرّد بثّها مباشرة، وتطارد المشاهدين لا الربح. وأن تُضبط أمام الكاميرا هو المقصد.",
+      ar: "لاعبة باركور ترتكب الجرائم لتبثّها مباشرة لا أكثر، فما تلاحقه هو المشاهدات لا المال. أن تلتقطها الكاميرا هو الغاية أصلًا.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -23468,19 +23468,19 @@ const minorRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Drives an enormous armoured wheel",
-        ar: "يقود عجلة مدرعة ضخمة",
+        ar: "يقود عجلة مدرّعة ضخمة",
       },
       {
         en: "Guns mounted all the way around it",
-        ar: "مدافع مثبتة حولها كلها",
+        ar: "مدافع مثبّتة على محيطها كله",
       },
       {
         en: "Ten feet across, and it crushes cars",
-        ar: "بعرض عشرة أقدام، وتسحق السيارات",
+        ar: "قطرها عشرة أقدام، وتسحق السيارات",
       },
       {
         en: "Faster than it has any right to be",
-        ar: "أسرع مما يحق لها",
+        ar: "أسرع بكثير مما يُتوقع منها",
       },
       {
         en: "Built it himself, and it ruined him",
@@ -23488,12 +23488,12 @@ const minorRogues: CharacterDraft[] = [
       },
       {
         en: "Nearly impossible to stop head-on",
-        ar: "يكاد يستحيل إيقافها وجهًا لوجه",
+        ar: "إيقافها وجهًا لوجه شبه مستحيل",
       },
     ],
     origin: {
       en: "An embezzler who spent what was left of his money on an armed vehicle shaped like a giant wheel, which is exactly as difficult to steer as it sounds.",
-      ar: "مختلس أنفق ما بقي من ماله على مركبة مسلّحة على هيئة عجلة عملاقة، وهي عسيرة القيادة تمامًا كما تبدو.",
+      ar: "مختلس أنفق ما تبقى من ماله على مركبة مسلّحة على هيئة عجلة عملاقة، وقيادتها صعبة تمامًا كما تتخيل.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -23513,19 +23513,19 @@ const minorRogues: CharacterDraft[] = [
       },
       {
         en: "Magnetic boots that hold him to it",
-        ar: "حذاء مغناطيسي يثبته عليه",
+        ar: "حذاء مغناطيسي يثبّته عليه",
       },
       {
         en: "Rides walls and ceilings on it",
-        ar: "يركبه على الجدران والأسقف",
+        ar: "يجري به على الجدران والأسقف",
       },
       {
         en: "Micro-rockets fired from the gauntlets",
-        ar: "صواريخ صغيرة من القفازات",
+        ar: "صواريخ صغيرة تنطلق من قفازيه",
       },
       {
         en: "Body armour, because he falls",
-        ar: "درع جسد، لأنه يسقط",
+        ar: "درع للجسد، فالسقوط وارد",
       },
       {
         en: "Robbed to feed his brothers",
@@ -23534,7 +23534,7 @@ const minorRogues: CharacterDraft[] = [
     ],
     origin: {
       en: "A gifted young engineer who built rocket skates and turned to robbery to support his younger siblings, and who was talked out of it and went to college instead.",
-      ar: "مهندس شاب موهوب صنع زلّاجات صاروخية ولجأ إلى السرقة ليعيل إخوته الصغار، ثم أُقنع بالعدول عن ذلك فذهب إلى الجامعة.",
+      ar: "مهندس شاب موهوب صنع زلّاجات صاروخية ولجأ إلى السرقة ليعيل إخوته الصغار، ثم عدل عن ذلك بعد أن أقنعه أحدهم، والتحق بالجامعة بدلًا منه.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -23550,32 +23550,32 @@ const minorRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Superhuman speed, past the sound barrier",
-        ar: "سرعة خارقة، تتجاوز حاجز الصوت",
+        ar: "سرعة خارقة تتجاوز حاجز الصوت",
       },
       {
         en: "Reflexes and perception scale with it",
-        ar: "ردود الفعل والإدراك تتصاعد معها",
+        ar: "ردود فعل وإدراك يواكبان سرعته",
       },
       {
         en: "Spins up wind gusts and small cyclones",
-        ar: "يولّد عصفات ريح وأعاصير صغيرة",
+        ar: "يثير عصفات ريح وأعاصير صغيرة",
       },
       {
         en: "Runs up walls and across water",
-        ar: "يجري على الجدران وفوق الماء",
+        ar: "يركض على الجدران وفوق الماء",
       },
       {
         en: "Durable against his own friction",
-        ar: "صلب أمام احتكاكه هو",
+        ar: "يتحمّل احتكاك جسده بالهواء",
       },
       {
         en: "A chemist, and the formula was stolen",
-        ar: "كيميائي، والصيغة كانت مسروقة",
+        ar: "كيميائي، والصيغة مسروقة",
       },
     ],
     origin: {
       en: "A chemist who gave himself super-speed and uses it almost entirely for theft, on the reasoning that fighting anyone is a waste of a good head start.",
-      ar: "كيميائي منح نفسه سرعة خارقة ويستعملها في السرقة كلها تقريبًا، بحجّة أن قتال أحد تبديد لسبقٍ جيد.",
+      ar: "كيميائي منح نفسه سرعة خارقة ويكاد لا يستعملها إلا في السرقة، فهو يرى أن الاشتباك مع أي أحد تبديد لسبقٍ ثمين.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -23591,7 +23591,7 @@ const minorRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Born with a gibbon's physiology",
-        ar: "وُلد ببنية جيبون",
+        ar: "وُلد ببنية جسدية كبنية الجيبون",
       },
       {
         en: "Leaps, climbs and swings by instinct",
@@ -23599,7 +23599,7 @@ const minorRogues: CharacterDraft[] = [
       },
       {
         en: "Prehensile feet, and he uses them",
-        ar: "قدمان ماسكتان، ويستعملهما",
+        ar: "قدمان تقبضان كاليدين، ويحسن استعمالهما",
       },
       {
         en: "Agility and speed past a man's",
@@ -23611,12 +23611,12 @@ const minorRogues: CharacterDraft[] = [
       },
       {
         en: "More sympathetic than villainous",
-        ar: "أدعى للتعاطف منه للشر",
+        ar: "يثير الشفقة أكثر مما يثير الخوف",
       },
     ],
     origin: {
       en: "A man born with simian features and agility who asked Spider-Man to take him on as a partner, was refused, and turned to crime largely out of hurt feelings.",
-      ar: "رجل وُلد بملامح ورشاقة قردية، طلب من سبايدرمان أن يتخذه شريكًا فرُفض، فمال إلى الجريمة من جرح المشاعر أساسًا.",
+      ar: "رجل وُلد بملامح القردة ورشاقتها، طلب من سبايدر مان أن يتخذه شريكًا فرُفض، فانزلق إلى الجريمة بدافع الخذلان في الغالب.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -23632,32 +23632,32 @@ const minorRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Seventy tons at the top of the formula",
-        ar: "سبعون طنًا في ذروة الصيغة",
+        ar: "قوة سبعين طنًا في ذروة التركيبة",
       },
       {
         en: "Has traded blows with Thor",
-        ar: "بادل ثور الضربات",
+        ar: "بادل ثور اللكمات",
       },
       {
         en: "Bullets and blasts do little to him",
-        ar: "الرصاص والقذائف تكاد لا تؤذيه",
+        ar: "الرصاص والانفجارات بالكاد تؤذيه",
       },
       {
         en: "A healing factor, and no fatigue",
-        ar: "عامل شفاء، وبلا تعب",
+        ar: "شفاء ذاتي سريع، ولا يعرف التعب",
       },
       {
         en: "A serum he keeps improving",
-        ar: "مصل يواصل تحسينه",
+        ar: "مصل لا يكفّ عن تطويره",
       },
       {
         en: "The change rewrites his fingerprints",
-        ar: "التحول يعيد كتابة بصماته",
+        ar: "التحوّل يغيّر بصمات أصابعه",
       },
     ],
     origin: {
       en: "A doctor who recreated the Jekyll formula on himself out of resentment, and who is one of the few men on the street able to trade blows with the genuinely superhuman.",
-      ar: "طبيب أعاد صنع تركيبة جيكل على نفسه من الحقد، وهو من قلائل في الشارع يقدرون على تبادل اللكمات مع من هم خارقون حقًا.",
+      ar: "طبيب أعاد ابتكار تركيبة جيكل وجرّبها على نفسه بدافع الحقد، وهو من قلّة من أشرار الشوارع يقدرون على مبادلة الخارقين الحقيقيين اللكمات.",
     },
     related: [{ id: "daredevil", kind: "enemy" }],
   },
@@ -23690,32 +23690,32 @@ const mutantsG: CharacterDraft[] = [
     powers: [
       {
         en: "A body of dark elastic coils, not flesh",
-        ar: "جسد من ملفات مظلمة مرنة، لا لحم",
+        ar: "جسد من حلقات داكنة مرنة لا من لحم",
       },
       {
         en: "Unravels into a churning void",
-        ar: "ينحل إلى خواء مضطرب",
+        ar: "يتفكك إلى فراغ دوّار",
       },
       {
         en: "Pulls you inside, and holds you there",
-        ar: "يسحبك إلى الداخل، ويحبسك",
+        ar: "يسحبك إلى داخله ويحبسك هناك",
       },
       {
         en: "A dark dimension within himself",
-        ar: "بُعد مظلم داخله",
+        ar: "يحمل في داخله بُعدًا مظلمًا",
       },
       {
         en: "Teleports, which he got from his father",
-        ar: "ينتقل، وقد ورثها عن أبيه",
+        ar: "الانتقال الآني، ورثه عن أبيه",
       },
       {
         en: "Binds and constricts with the tendrils",
-        ar: "يقيّد ويخنق باللوامس",
+        ar: "يقيّد خصومه ويعتصرهم بمجساته",
       },
     ],
     origin: {
       en: "Nightcrawler's half-brother and Azazel's son, who can come apart into a hole in the world and draw whatever is nearby into it.",
-      ar: "أخو نايتكرولر لأبيه وابن أزازيل، ينحلّ إلى ثقب في العالم ويجذب إليه ما حوله.",
+      ar: "الأخ غير الشقيق لنايت كرولر وابن عزازيل، يستطيع أن يتفكك إلى ثقب في نسيج العالم ويبتلع ما حوله.",
     },
     related: [
       { id: "nightcrawler", kind: "family" },
@@ -23738,11 +23738,11 @@ const mutantsG: CharacterDraft[] = [
       },
       {
         en: "Usually he has to cut you first",
-        ar: "وعادة عليه أن يجرحك أولًا",
+        ar: "وغالبًا عليه أن يجرحك أولًا",
       },
       {
         en: "It burns from within, and it kills",
-        ar: "يحترق من الداخل، ويقتل",
+        ar: "نار تحرق من الداخل وتقتل",
       },
       {
         en: "Electrifies his own blood too",
@@ -23754,12 +23754,12 @@ const mutantsG: CharacterDraft[] = [
       },
       {
         en: "A costume edged like a shuriken",
-        ar: "بذلة حوافها كالشوريكن",
+        ar: "بذلة بحوافّ حادة كالشوريكن",
       },
     ],
     origin: {
       en: "A mutant who ignites the blood of anyone bleeding near him, and the half-brother of the Shi'ar empress, which almost nobody in either family knows.",
-      ar: "متحوّل يشعل دم كل نازف قربه، وهو أخو إمبراطورة الشيعار غير الشقيق، وهو ما لا يكاد يعلمه أحد في أيّ من العائلتين.",
+      ar: "متحوّل يشعل دم كل من ينزف بالقرب منه، وهو أخ غير شقيق لإمبراطورة الشيعار، سرٌّ لا يكاد يعرفه أحد في العائلتين.",
     },
     related: [{ id: "gladiator", kind: "enemy" }],
   },
@@ -23775,32 +23775,32 @@ const mutantsG: CharacterDraft[] = [
     powers: [
       {
         en: "Discharges bio-electricity",
-        ar: "يفرّغ كهرباء حيوية",
+        ar: "يطلق كهرباء حيوية من جسده",
       },
       {
         en: "Channels it through his sword",
-        ar: "يمررها عبر سيفه",
+        ar: "يمرّرها عبر سيفه",
       },
       {
         en: "A shock that drops a man",
-        ar: "صعقة تُسقط رجلًا",
+        ar: "صعقة تُسقط الرجل أرضًا",
       },
       {
         en: "An acrobat, and a swordsman",
-        ar: "بهلوان، وسيّاف",
+        ar: "بهلوان ومبارز ماهر",
       },
       {
         en: "Fights like a Robin Hood story",
-        ar: "يقاتل كحكاية روبن هود",
+        ar: "يقاتل كأنه خرج من حكاية روبن هود",
       },
       {
         en: "Robs the ones who can spare it",
-        ar: "يسرق من يقدرون على الاستغناء",
+        ar: "يسرق ممن لا يضرّهم ما يفقدون",
       },
     ],
     origin: {
       en: "A Spanish nobleman who fences with an electrically charged sabre and robs from people who will not miss it, in the full swashbuckling tradition.",
-      ar: "نبيل إسباني يبارز بسيف مشحون كهربائيًا ويسرق ممن لا يفتقدون المال، على تقليد الفروسية المغامرة كاملًا.",
+      ar: "نبيل إسباني يبارز بسيف مشحون بالكهرباء ويسرق ممن لن يفتقدوا ما يُسلب منهم، على طريقة أبطال المغامرة والمبارزة الكلاسيكيين.",
     },
     related: [{ id: "she-hulk", kind: "ally" }],
   },
@@ -23816,7 +23816,7 @@ const mutantsG: CharacterDraft[] = [
     powers: [
       {
         en: "Transmutes any element into any other",
-        ar: "يحوّل أي عنصر إلى أي آخر",
+        ar: "يحوّل أي عنصر إلى أي عنصر آخر",
       },
       {
         en: "By touch, and at the atomic level",
@@ -23824,7 +23824,7 @@ const mutantsG: CharacterDraft[] = [
       },
       {
         en: "Iron to gold, a wall to glass",
-        ar: "حديدًا إلى ذهب، وجدارًا إلى زجاج",
+        ar: "الحديد ذهبًا، والجدار زجاجًا",
       },
       {
         en: "Near-instant, and precise",
@@ -23832,16 +23832,16 @@ const mutantsG: CharacterDraft[] = [
       },
       {
         en: "Limited by what he knows of the thing",
-        ar: "محدود بما يعرفه عن الشيء",
+        ar: "تحدّه معرفته بالمادة التي يلمسها",
       },
       {
         en: "Spent years hiding that he could",
-        ar: "أمضى سنين يخفي أنه يقدر",
+        ar: "أمضى سنوات يخفي قدرته",
       },
     ],
     origin: {
       en: "A British mutant who turns one element into another by touch, and who spent most of his life trying to have an ordinary one instead.",
-      ar: "متحوّل بريطاني يحوّل عنصرًا إلى آخر باللمس، وأمضى أكثر عمره محاولًا أن يحيا حياة عادية بدل ذلك.",
+      ar: "متحوّل بريطاني يحوّل العنصر إلى آخر بلمسة، وأمضى معظم حياته يحاول أن يعيش حياة عادية بدلًا من ذلك.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -23857,15 +23857,15 @@ const mutantsG: CharacterDraft[] = [
     powers: [
       {
         en: "Reshapes metal and machines by thought",
-        ar: "يعيد تشكيل المعدن والآلات بالفكر",
+        ar: "يشكّل المعادن والآلات بفكره",
       },
       {
         en: "Builds a weapon or a robot on the spot",
-        ar: "يبني سلاحًا أو آليًا في الحال",
+        ar: "يصنع سلاحًا أو آليًا في لحظتها",
       },
       {
         en: "Glass and metal both answer him",
-        ar: "الزجاج والمعدن كلاهما يطيعه",
+        ar: "الزجاج والمعدن طوع أمره",
       },
       {
         en: "Organic matter too, with effort",
@@ -23877,12 +23877,12 @@ const mutantsG: CharacterDraft[] = [
       },
       {
         en: "A technopath, and an Alpha Flight man",
-        ar: "تقني ذهني، ورجل ألفا فلايت",
+        ar: "متحكّم بالآلات، ورجل من ألفا فلايت",
       },
     ],
     origin: {
       en: "A Canadian mutant who reshapes metal and machinery with his mind, and who pilots a robot body he has rebuilt from scratch more times than he can count.",
-      ar: "متحوّل كندي يعيد تشكيل المعدن والآلات بعقله، ويقود جسدًا آليًا أعاد بناءه من الصفر مرات لا يحصيها.",
+      ar: "متحوّل كندي يعيد تشكيل المعادن والآلات بعقله، ويقود جسدًا آليًا أعاد بناءه من الصفر مرات لم يعد يحصيها.",
     },
     related: [{ id: "sasquatch", kind: "ally" }],
   },
@@ -23899,32 +23899,32 @@ const mutantsG: CharacterDraft[] = [
     powers: [
       {
         en: "Dozens of eyes, over all of him",
-        ar: "عشرات العيون، في كل جسده",
+        ar: "عشرات العيون في كل أنحاء جسده",
       },
       {
         en: "Sees infrared, ultraviolet, and through",
-        ar: "يرى تحت الحمراء وفوق البنفسجية والنفاذ",
+        ar: "يرى تحت الحمراء وفوق البنفسجية وعبر الأجسام",
       },
       {
         en: "Sees auras, lies and disguises",
-        ar: "يرى الهالات والأكاذيب والتنكّر",
+        ar: "يكشف الهالات والأكاذيب والتنكّر",
       },
       {
         en: "Sees magic where nobody else can",
-        ar: "يرى السحر حيث لا يراه أحد",
+        ar: "يرى السحر حيث لا يراه غيره",
       },
       {
         en: "Glimpses probable futures",
-        ar: "يلمح المستقبلات المحتملة",
+        ar: "يلمح ما قد يحمله المستقبل",
       },
       {
         en: "A detective, by construction",
-        ar: "محقق، بحكم تكوينه",
+        ar: "خُلق ليكون محققًا",
       },
     ],
     origin: {
       en: "A student covered in eyes who sees far more than sight: secrets, lies, hidden things, and is generally the first to notice something is wrong.",
-      ar: "طالب مغطّى بالأعين يرى أكثر بكثير من البصر: الأسرار والأكاذيب والخفايا، وهو غالبًا أول من يلحظ أن شيئًا ما ليس على ما يرام.",
+      ar: "طالب تغطي العيون جسده، فيرى ما هو أبعد من المرئي: الأسرار والأكاذيب والخفايا، وغالبًا ما يكون أول من يلحظ أن شيئًا ليس على ما يرام.",
     },
     related: [{ id: "armor", kind: "ally" }],
   },
@@ -23940,32 +23940,32 @@ const mutantsG: CharacterDraft[] = [
     powers: [
       {
         en: "Generates and projects intense flame",
-        ar: "يولّد اللهب الشديد ويقذفه",
+        ar: "يولّد لهبًا شديدًا ويقذفه",
       },
       {
         en: "Absorbs heat as readily as he makes it",
-        ar: "يمتص الحرارة كما يولّدها",
+        ar: "يمتص الحرارة بقدر ما يولّدها",
       },
       {
         en: "Fire blasts, and searing energy",
-        ar: "قذائف نارية، وطاقة حارقة",
+        ar: "قذائف نار وطاقة لاهبة",
       },
       {
         en: "Burns hotter the more he takes in",
-        ar: "يزداد حرارة كلما امتص أكثر",
+        ar: "كلما امتص أكثر ازداد حرارة",
       },
       {
         en: "Came up through Gene Nation",
-        ar: "خرج من جين نيشن",
+        ar: "خرج من صفوف جين نيشن",
       },
       {
         en: "Held by the X-Corps afterwards",
-        ar: "احتجزته إكس-كوربس بعدها",
+        ar: "احتجزته إكس-كوربس لاحقًا",
       },
     ],
     origin: {
       en: "A mutant whose body burns constantly without harming him, who fought for Magneto's followers because nobody on the other side had offered.",
-      ar: "متحوّل يتّقد جسده باستمرار دون أن يؤذيه، قاتل مع أتباع ماغنيتو لأن أحدًا من الجهة الأخرى لم يعرض عليه شيئًا.",
+      ar: "متحوّل يحترق جسده بلا انقطاع دون أن يؤذيه، وقاتل في صفوف أتباع ماغنيتو لأن أحدًا من الطرف الآخر لم يمدّ له يدًا.",
     },
     related: [{ id: "magneto", kind: "ally" }],
   },
@@ -23981,32 +23981,32 @@ const mutantsG: CharacterDraft[] = [
     powers: [
       {
         en: "Grows to enormous size, and to strength",
-        ar: "ينمو إلى حجم هائل، وإلى قوة",
+        ar: "يتضخم إلى حجم هائل وقوة مماثلة",
       },
       {
         en: "Enormous strength when he does",
-        ar: "قوة هائلة حين يفعل",
+        ar: "قوة هائلة حين يتضخم",
       },
       {
         en: "Vibranium tattoos hold it in check",
-        ar: "وشوم فيبرانيوم تكبحها",
+        ar: "وشوم الفيبرانيوم تكبح قوته",
       },
       {
         en: "Without them it keeps growing",
-        ar: "بدونها تظل تنمو",
+        ar: "ومن دونها لا يتوقف عن النمو",
       },
       {
         en: "Using it fully could kill him",
-        ar: "استعمالها بالكامل قد يقتله",
+        ar: "إطلاقها كاملة قد يقتله",
       },
       {
         en: "Wakandan-born, and careful with it",
-        ar: "وُلد في واكاندا، وحذر بها",
+        ar: "وُلد في واكاندا، ويستعملها بحذر",
       },
     ],
     origin: {
       en: "A Wakandan mutant who grows to giant size, tattooed with vibranium to keep the power from tearing him apart, and who knows each use shortens his life.",
-      ar: "متحوّل واكانديّ ينمو إلى حجم عملاق، وُشم بالفيبرانيوم لئلا تمزّقه قوته، ويعلم أن كل استعمال يقصّر عمره.",
+      ar: "متحوّل من واكاندا يتضخم إلى حجم عملاق، وقد وُشم جسده بالفيبرانيوم كي لا تمزّقه قوته، وهو يعلم أن كل مرة يستعملها تقتطع من عمره.",
     },
     related: [{ id: "storm", kind: "ally" }],
   },
@@ -24026,7 +24026,7 @@ const mutantsG: CharacterDraft[] = [
       },
       {
         en: "And near-invulnerable with it",
-        ar: "وشبه منيع معها",
+        ar: "ويكاد لا يُجرح فيه أيضًا",
       },
       {
         en: "The less light there is, the more he has",
@@ -24034,7 +24034,7 @@ const mutantsG: CharacterDraft[] = [
       },
       {
         en: "Night vision, and he does not age",
-        ar: "رؤية ليلية، ولا يشيخ",
+        ar: "يرى في الظلام، ولا يشيخ",
       },
       {
         en: "Survived two centuries buried alive",
@@ -24047,7 +24047,7 @@ const mutantsG: CharacterDraft[] = [
     ],
     origin: {
       en: "A mutant buried alive by his own father in the 1700s for being caught with another boy, whose power kept him alive underground until the ground was disturbed.",
-      ar: "متحوّل دفنه أبوه حيًا في القرن الثامن عشر لأنه ضُبط مع فتى آخر، وأبقته قوته حيًا تحت الأرض حتى قُلبت التربة.",
+      ar: "متحوّل دفنه أبوه حيًا في القرن الثامن عشر لأنه ضُبط مع فتى آخر، فأبقته قوته حيًا تحت التراب إلى أن نُبشت الأرض.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -24063,11 +24063,11 @@ const mutantsG: CharacterDraft[] = [
     powers: [
       { en: "Drives any vehicle remotely", ar: "يقود أي مركبة عن بعد" },
       { en: "Never needs to be inside", ar: "لا يحتاج أن يكون داخلها" },
-      { en: "Joined for the ride", ar: "انضم من أجل المتعة" },
+      { en: "Joined for the ride", ar: "انضم حبًّا في المغامرة" },
     ],
     origin: {
       en: "A mutant who takes control of any vehicle from a distance, and who joined a mutant cause mostly because it looked like the more interesting option.",
-      ar: "متحوّل يسيطر على أي مركبة من بعد، وانضم إلى قضية المتحوّلين في الأغلب لأنها بدت الخيار الأمتع.",
+      ar: "متحوّل يسيطر على أي مركبة عن بعد، وانضم إلى قضية المتحوّلين في الغالب لأنها بدت له الخيار الأكثر إثارة.",
     },
     related: [{ id: "cyclops", kind: "ally" }],
   },
@@ -24083,32 +24083,32 @@ const mutantsG: CharacterDraft[] = [
     powers: [
       {
         en: "Rocket-propelled flight, supersonic",
-        ar: "طيران بدفع صاروخي، أسرع من الصوت",
+        ar: "طيران بدفع صاروخي أسرع من الصوت",
       },
       {
         en: "Cybernetic implants over the mutation",
-        ar: "زرعات آلية فوق الطفرة",
+        ar: "زرعات آلية تعزّز طفرته",
       },
       {
         en: "Speed enough to outrun most things",
-        ar: "سرعة تكفي لتجاوز أغلب الأشياء",
+        ar: "سرعة تسبق معظم ما يطارده",
       },
       {
         en: "Manoeuvres at that velocity",
-        ar: "يناور عند تلك السرعة",
+        ar: "يناور بخفة رغم تلك السرعة",
       },
       {
         en: "Durability to survive his own speed",
-        ar: "صلابة تحتمل سرعته",
+        ar: "جسد يحتمل سرعته",
       },
       {
         en: "A Hellion before he was anything else",
-        ar: "كان هيليون قبل أي شيء آخر",
+        ar: "كان من الهيليونز قبل أي شيء آخر",
       },
     ],
     origin: {
       en: "A Moroccan mutant who flies by generating plasma exhaust, trained at the school that competed with Xavier's rather than at Xavier's.",
-      ar: "متحوّل مغربي يطير بتوليد عادم بلازمي، تدرّب في المدرسة التي نافست مدرسة إكزافير لا في مدرسته.",
+      ar: "متحوّل مغربي يطير بفضل عادم بلازمي يولّده جسده، تدرّب في المدرسة المنافسة لمدرسة بروفيسور إكس لا فيها.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -24142,15 +24142,15 @@ const mutantsH: CharacterDraft[] = [
          three lines of biography for something that regenerates, absorbs
          energy and grows a teleport network circling the Earth. */
       { en: "An island that is alive", ar: "جزيرة حية" },
-      { en: "Gateways that circle the planet", ar: "بوابات تحيط بالكوكب" },
-      { en: "Regenerates whatever is cut", ar: "تجدّد ما يُقطع منها" },
+      { en: "Gateways that circle the planet", ar: "بوابات تمتد عبر الكوكب كله" },
+      { en: "Regenerates whatever is cut", ar: "يتجدد فيها كل ما يُقطع" },
       { en: "Absorbs energy to grow", ar: "تمتص الطاقة لتنمو" },
-      { en: "Grows what mutants need", ar: "تنبت ما يحتاجه المتحوّلون" },
-      { en: "Was an enemy first", ar: "كانت عدوة أولًا" },
+      { en: "Grows what mutants need", ar: "تُنبت ما يحتاجه المتحوّلون" },
+      { en: "Was an enemy first", ar: "كانت عدوًا في البداية" },
     ],
     origin: {
       en: "A living island that is itself a mutant, which fought the X-Men before becoming the place they built a nation on. It grows the habitats and the gateways.",
-      ar: "جزيرة حية هي نفسها متحوّلة، قاتلت الإكس مِن قبل أن تصير المكان الذي أقاموا عليه أمّة. وهي تنبت المساكن والبوابات.",
+      ar: "جزيرة حية هي نفسها متحوّلة، قاتلها الإكس مِن يومًا ثم صارت الأرض التي أقاموا عليها أمّتهم. وهي التي تُنبت لهم المساكن والبوابات.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -24166,7 +24166,7 @@ const mutantsH: CharacterDraft[] = [
     powers: [
       {
         en: "Teleports across galaxies, not streets",
-        ar: "تنتقل عبر المجرات، لا الشوارع",
+        ar: "تنتقل بين المجرات لا بين الشوارع",
       },
       {
         en: "A tachyon field turns her faster than light",
@@ -24174,15 +24174,15 @@ const mutantsH: CharacterDraft[] = [
       },
       {
         en: "Carries anyone standing near her",
-        ar: "تحمل كل من يقف قربها",
+        ar: "تأخذ معها كل من يقف قربها",
       },
       {
         en: "Only interstellar distances work at all",
-        ar: "المسافات بين النجوم وحدها تعمل",
+        ar: "لا تعمل قدرتها إلا بين النجوم",
       },
       {
         en: "So she goes to her Dyson Sphere and back",
-        ar: "فتذهب إلى كرتها الدايسونية وتعود",
+        ar: "فتذهب إلى كرة دايسون التي تملكها وتعود",
       },
       {
         en: "Survives open space during the jump",
@@ -24191,7 +24191,7 @@ const mutantsH: CharacterDraft[] = [
     ],
     origin: {
       en: "An intergalactic rock star who can only teleport light-years at a time, which makes her useless for crossing a room and unmatched for crossing a galaxy.",
-      ar: "نجمة روك بين المجرّات لا تنتقل إلا سنين ضوئية دفعة واحدة، فلا تنفع لعبور غرفة ولا تُبارى في عبور مجرّة.",
+      ar: "نجمة روك تجوب المجرات، لكنها لا تنتقل آنيًا إلا لمسافات بالسنين الضوئية، فلا تنفعها قدرتها في عبور غرفة ولا يضاهيها أحد في عبور مجرة.",
     },
     related: [{ id: "cannonball", kind: "ally" }],
   },
@@ -24208,19 +24208,19 @@ const mutantsH: CharacterDraft[] = [
     powers: [
       {
         en: "Absorbs cosmic radiation and stores it",
-        ar: "يمتص الإشعاع الكوني ويخزنه",
+        ar: "يمتص الإشعاع الكوني ويختزنه",
       },
       {
         en: "Grows to a skyscraper, and then past it",
-        ar: "ينمو إلى ناطحة سحاب، ثم يتجاوزها",
+        ar: "يعلو بطول ناطحة سحاب، بل أكثر",
       },
       {
         en: "Strength and durability scale with it",
-        ar: "تتصاعد قوته وصلابته معها",
+        ar: "تتضاعف قوته وصلابته مع حجمه",
       },
       {
         en: "Projects the energy he has taken in",
-        ar: "يقذف الطاقة التي امتصها",
+        ar: "يطلق الطاقة التي امتصها",
       },
       {
         en: "The more he takes in, the bigger he gets",
@@ -24228,12 +24228,12 @@ const mutantsH: CharacterDraft[] = [
       },
       {
         en: "Cut off the supply and he shrinks",
-        ar: "اقطع المدد فينكمش",
+        ar: "اقطع عنه المدد فينكمش",
       },
     ],
     origin: {
       en: "An Egyptologist whose mutation lets him grow enormous on cosmic energy, and who decided that made him the heir of the pharaohs rather than a man with a condition.",
-      ar: "عالم مصريات تتيح له طفرته أن ينمو هائلًا بالطاقة الكونية، فقرّر أن ذلك يجعله وريث الفراعنة لا رجلًا ذا حالة.",
+      ar: "عالِم مصريات تتيح له طفرته أن يتضخم بالطاقة الكونية، فقرر أن ذلك يجعله وريث الفراعنة، لا رجلًا مصابًا بحالة نادرة.",
     },
     related: [{ id: "apocalypse", kind: "enemy" }],
   },
@@ -24253,11 +24253,11 @@ const mutantsH: CharacterDraft[] = [
       },
       {
         en: "What she passes through crumbles",
-        ar: "ما تعبره ينهار",
+        ar: "ما تعبره يتفتت",
       },
       {
         en: "Metal rusts, and stone disintegrates",
-        ar: "المعدن يصدأ، والحجر يتفتت",
+        ar: "يصدأ المعدن ويتفتت الحجر",
       },
       {
         en: "Her defence is also her attack",
@@ -24265,16 +24265,16 @@ const mutantsH: CharacterDraft[] = [
       },
       {
         en: "Inorganic matter only",
-        ar: "المادة غير العضوية فقط",
+        ar: "على المادة غير العضوية فقط",
       },
       {
         en: "A ghost that leaves damage behind",
-        ar: "شبح يخلّف الضرر وراءه",
+        ar: "شبح يخلّف الخراب وراءه",
       },
     ],
     origin: {
       en: "A Hawaiian student who passes through solid objects and leaves them crumbling behind her, which makes her power closer to destruction than to Kitty Pryde's.",
-      ar: "طالبة من هاواي تعبر الأجسام الصلبة فتتركها متفتّتة خلفها، فقوّتها أقرب إلى التدمير منها إلى قوة كيتي برايد.",
+      ar: "طالبة من هاواي تعبر الأجسام الصلبة فتتركها متفتتة خلفها، ولذا فقوتها أقرب إلى التدمير منها إلى قوة كيتي برايد.",
     },
     related: [{ id: "kitty-pryde", kind: "ally" }],
   },
@@ -24294,28 +24294,28 @@ const mutantsH: CharacterDraft[] = [
       },
       {
         en: "Grows in size and mass as he does",
-        ar: "ينمو حجمًا وكتلة وهو يفعل",
+        ar: "ويزداد حجمًا وكتلة وهو يمتصها",
       },
       {
         en: "Enormous strength at full absorption",
-        ar: "قوة هائلة عند الامتصاص الكامل",
+        ar: "قوة هائلة حين يبلغ الامتصاص ذروته",
       },
       {
         en: "Melds with the earth around him",
-        ar: "يندمج مع الأرض حوله",
+        ar: "يندمج مع الأرض من حوله",
       },
       {
         en: "Animates the vegetation with it",
-        ar: "ويحرّك النبات بها",
+        ar: "ويحرّك النباتات بقدرته",
       },
       {
         en: "The one who served was a Phalanx copy",
-        ar: "الذي خدم معهم كان نسخة فالانكس",
+        ar: "من خدم معهم كان نسخة من الفالانكس",
       },
     ],
     origin: {
       en: "A Samoan mutant who takes on the properties of whatever he touches, and who was replaced by a duplicate for long enough that nobody is sure which appearances were him.",
-      ar: "متحوّل ساموي يكتسب خصائص ما يلمسه، واستُبدل بنسخة مدة طويلة حتى لم يعد أحد متيقنًا أي الظهورات كانت له.",
+      ar: "متحوّل من ساموا يكتسب خصائص كل ما يلمسه، وقد حلّت محله نسخة مزيفة مدة طويلة حتى لم يعد أحد متأكدًا أيّ ظهوراته كان هو فعلًا.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -24332,32 +24332,32 @@ const mutantsH: CharacterDraft[] = [
     powers: [
       {
         en: "Commands animals, plants and insects",
-        ar: "تأمر الحيوان والنبات والحشرات",
+        ar: "تأمر الحيوانات والنباتات والحشرات",
       },
       {
         en: "Speaks with all of them",
-        ar: "تتحدث إليها جميعًا",
+        ar: "وتتحدث إليها جميعًا",
       },
       {
         en: "Bends the natural forces around her",
-        ar: "تثني القوى الطبيعية حولها",
+        ar: "تطوّع قوى الطبيعة من حولها",
       },
       {
         en: "A druid's hold over flora and fauna",
-        ar: "قبضة كاهنة على النبات والحيوان",
+        ar: "سطوة كاهنة على النبات والحيوان",
       },
       {
         en: "The wild answers when she calls",
-        ar: "البرية تجيب متى نادت",
+        ar: "البرية تلبّي نداءها",
       },
       {
         en: "Devoted to it past the point of safety",
-        ar: "مخلصة لها إلى ما بعد حدّ الأمان",
+        ar: "تتفانى في ذلك حتى حدّ الخطر",
       },
     ],
     origin: {
       en: "A student who can talk to every living thing that is not human, and who has increasingly concluded that humans are the problem the rest of them describe.",
-      ar: "طالبة تكلّم كل حيّ غير بشري، وخلصت على نحو متزايد إلى أن البشر هم المشكلة التي يصفها سائر الأحياء.",
+      ar: "طالبة تتحدث إلى كل كائن حي غير بشري، وباتت مقتنعة أكثر فأكثر بأن البشر هم المشكلة التي تشكو منها بقية الكائنات.",
     },
     related: [{ id: "storm", kind: "ally" }],
   },
@@ -24373,23 +24373,23 @@ const mutantsH: CharacterDraft[] = [
     powers: [
       {
         en: "Commands rock and earth",
-        ar: "تأمر الصخر والأرض",
+        ar: "تتحكم بالصخر والتراب",
       },
       {
         en: "Raises stone out of the ground",
-        ar: "ترفع الحجر من الأرض",
+        ar: "تستخرج الحجارة من باطن الأرض",
       },
       {
         en: "Shapes it, and hurls it",
-        ar: "تشكّله، وتقذفه",
+        ar: "تشكّلها ثم تقذفها",
       },
       {
         en: "Tunnels through solid rock",
-        ar: "تنفق عبر الصخر الصلد",
+        ar: "تحفر الأنفاق في الصخر الصلد",
       },
       {
         en: "Geokinesis, and she was good at it",
-        ar: "تحريك أرضي، وكانت بارعة فيه",
+        ar: "تحريك الأرض، وكانت بارعة فيه",
       },
       {
         en: "One of Moira's Deadly Genesis team",
@@ -24398,7 +24398,7 @@ const mutantsH: CharacterDraft[] = [
     ],
     origin: {
       en: "A member of the second team Xavier sent to Krakoa, who died there, and whose existence he removed from everyone's memory including his own students.",
-      ar: "عضوة في الفريق الثاني الذي أرسله إكزافير إلى كراكوا، ماتت هناك، ومحا وجودها من ذاكرة الجميع بمن فيهم طلابه.",
+      ar: "عضوة في الفريق الثاني الذي أرسله بروفيسور إكس إلى كراكوا، ماتت هناك، فمحا وجودها من ذاكرة الجميع، حتى ذاكرة طلابه.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -24414,7 +24414,7 @@ const mutantsH: CharacterDraft[] = [
     powers: [
       {
         en: "A malleable body he reshapes at will",
-        ar: "جسد مطواع يعيد تشكيله كما يشاء",
+        ar: "جسد ليّن يشكّله كما يشاء",
       },
       {
         en: "Changes his size, form and face",
@@ -24422,24 +24422,24 @@ const mutantsH: CharacterDraft[] = [
       },
       {
         en: "Morphs an arm into a bio-plasma cannon",
-        ar: "يحوّل ذراعه مدفع بلازما حيوية",
+        ar: "يحوّل ذراعه إلى مدفع بلازما حيوية",
       },
       {
         en: "Strength, agility and stamina with it",
-        ar: "قوة ورشاقة وتحمّل معها",
+        ar: "قوة ورشاقة وتحمّل تواكب ذلك",
       },
       {
         en: "Reforms from damage as it happens",
-        ar: "يعيد تشكّله من الضرر فور وقوعه",
+        ar: "يلتئم من الأذى لحظة وقوعه",
       },
       {
         en: "The mercenary is itself a disguise",
-        ar: "المرتزق نفسه تنكّر",
+        ar: "المرتزق نفسه قناع",
       },
     ],
     origin: {
       en: "A mercenary whose body is a shapeless mass that reshapes into weapons, hiding a teenager who was experimented on and never quite got to be one.",
-      ar: "مرتزق جسده كتلة بلا شكل تعيد تشكّلها أسلحة، تخفي مراهقًا جُرّب عليه ولم يُتح له قط أن يكون مراهقًا.",
+      ar: "مرتزق جسده كتلة بلا شكل تتخذ هيئة الأسلحة، وتحتها يختبئ فتى أُجريت عليه التجارب ولم يُتح له أن يعيش مراهقته حقًا.",
     },
     related: [{ id: "cyclops", kind: "ally" }],
   },
@@ -24455,32 +24455,32 @@ const mutantsH: CharacterDraft[] = [
     powers: [
       {
         en: "Creates fields where time runs wrong",
-        ar: "تصنع حقولًا يسير فيها الزمن خطأ",
+        ar: "تصنع حقولًا يختلّ فيها الزمن",
       },
       {
         en: "Slows an enemy inside one",
-        ar: "تبطئ عدوًا داخل أحدها",
+        ar: "تبطئ العدو داخل أحدها",
       },
       {
         en: "Speeds an ally inside another",
-        ar: "وتسرّع حليفًا داخل آخر",
+        ar: "وتسرّع الحليف داخل آخر",
       },
       {
         en: "Traps you in a moment you cannot leave",
-        ar: "تحبسك في لحظة لا تغادرها",
+        ar: "تحبسك في لحظة لا تخرج منها",
       },
       {
         en: "Shapes the field where she wants it",
-        ar: "تشكّل الحقل حيث تريد",
+        ar: "توجّه الحقل حيث تشاء",
       },
       {
         en: "Mutant Liberation Front, originally",
-        ar: "جبهة تحرير المتحولين، أصلًا",
+        ar: "بدأت في جبهة تحرير المتحوّلين",
       },
     ],
     origin: {
       en: "A mutant who alters the speed of time inside a field around her, and who spent her early years with a militant group before deciding the method was the problem.",
-      ar: "متحوّلة تغيّر سرعة الزمن داخل حقل حولها، وأمضت سنيها الأولى مع جماعة مسلحة قبل أن ترى أن الأسلوب هو المشكلة.",
+      ar: "متحوّلة تغيّر سرعة الزمن داخل حقل يحيط بها، أمضت سنواتها الأولى مع جماعة مسلحة قبل أن تدرك أن المشكلة في الأسلوب.",
     },
     related: [{ id: "cable", kind: "enemy" }],
   },
@@ -24496,11 +24496,11 @@ const mutantsH: CharacterDraft[] = [
     powers: [
       {
         en: "A force field a hand's breadth off him",
-        ar: "حقل قوة على بعد شبر منه",
+        ar: "حقل قوة على مسافة شبر من جسده",
       },
       {
         en: "Bullets, blows and blasts all stop",
-        ar: "الرصاص واللكمات والقذائف تتوقف",
+        ar: "يصدّ الرصاص واللكمات والانفجارات",
       },
       {
         en: "Adds the field's force to his own punch",
@@ -24508,20 +24508,20 @@ const mutantsH: CharacterDraft[] = [
       },
       {
         en: "He can vary how much it lets through",
-        ar: "يستطيع تغيير ما يسمح بمروره",
+        ar: "يتحكم في مقدار ما يسمح بعبوره",
       },
       {
         en: "It once sealed out air and food",
-        ar: "سدّ مرة الهواء والطعام",
+        ar: "حجب عنه الهواء والطعام ذات مرة",
       },
       {
         en: "Nothing has ever touched him",
-        ar: "لم يمسّه شيء قط",
+        ar: "لم يلمسه شيء قط",
       },
     ],
     origin: {
       en: "A mutant surrounded by an impenetrable field, whose problem is that it grew strong enough to keep out everything, including what he needed to live.",
-      ar: "متحوّل يحيط به حقل لا يُخترق، ومشكلته أنه قوي إلى حدّ منْع كل شيء، بما فيه ما يحتاجه ليعيش.",
+      ar: "متحوّل يحيط به حقل لا يُخترق، ومشكلته أن الحقل اشتد حتى صار يصدّ كل شيء، بما في ذلك ما يحتاجه ليبقى حيًا.",
     },
     related: [{ id: "magneto", kind: "ally" }],
   },
@@ -24555,28 +24555,28 @@ const mutantsI: CharacterDraft[] = [
       },
       {
         en: "Great strength inside it",
-        ar: "قوة عظيمة داخله",
+        ar: "تسكنه قوة عظيمة",
       },
       {
         en: "Durability that shrugs off a hit",
-        ar: "صلابة تتجاهل الضربة",
+        ar: "صلابة لا تبالي بالضربات",
       },
       {
         en: "Heavy enough to hold a doorway",
-        ar: "ثقيل بما يكفي ليسد مدخلًا",
+        ar: "ثقيل بما يكفي ليسدّ مدخلًا",
       },
       {
         en: "Stone, all the way through",
-        ar: "حجر، من الخارج إلى الداخل",
+        ar: "حجر حتى النخاع",
       },
       {
         en: "Nothing about him bends",
-        ar: "لا شيء فيه ينثني",
+        ar: "لا شيء فيه يلين",
       },
     ],
     origin: {
       en: "A mutant made of dark stone who came to the school from a gang and found the same size and temper useful for something else.",
-      ar: "متحوّل من حجر داكن، جاء إلى المدرسة من عصابة فوجد أن الحجم والطبع نفسيهما ينفعان في شيء آخر.",
+      ar: "متحوّل من حجر داكن جاء إلى المدرسة من عصابة، فوجد لحجمه ومزاجه الحادّ نفعًا في أمر آخر.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -24592,11 +24592,11 @@ const mutantsI: CharacterDraft[] = [
     powers: [
       {
         en: "Controls your body's processes by touch",
-        ar: "تتحكم بعمليات جسدك باللمس",
+        ar: "تتحكم بوظائف جسدك باللمس",
       },
       {
         en: "Pleasure or pain, as she chooses",
-        ar: "لذة أو ألمًا، كما تختار",
+        ar: "لذة أو ألم، كما تشاء",
       },
       {
         en: "Raises or lowers a heart rate",
@@ -24608,7 +24608,7 @@ const mutantsI: CharacterDraft[] = [
       },
       {
         en: "Pheromones that shift your mood",
-        ar: "فيرومونات تغيّر مزاجك",
+        ar: "فيرومونات تبدّل مزاجك",
       },
       {
         en: "Scaled, snake-like skin",
@@ -24617,7 +24617,7 @@ const mutantsI: CharacterDraft[] = [
     ],
     origin: {
       en: "A mutant who alters other people's bodies through her skin, who worked in a mutant brothel before the X-Men found her and never pretended otherwise.",
-      ar: "متحوّلة تغيّر أجساد الآخرين عبر جلدها، عملت في ماخور للمتحوّلين قبل أن يجدها الإكس مِن ولم تتظاهر بغير ذلك يومًا.",
+      ar: "متحوّلة تتحكم بأجساد الآخرين عبر جلدها، عملت في ماخور للمتحوّلين قبل أن يعثر عليها الإكس مِن، ولم تدّعِ يومًا غير ذلك.",
     },
     related: [{ id: "storm", kind: "ally" }],
   },
@@ -24637,15 +24637,15 @@ const mutantsI: CharacterDraft[] = [
       },
       {
         en: "Freezes time in a bubble around you",
-        ar: "تجمّد الزمن في فقاعة حولك",
+        ar: "تجمّد الزمن في فقاعة من حولك",
       },
       {
         en: "Slows time down, or speeds it up",
-        ar: "تبطئ الزمن، أو تسرّعه",
+        ar: "تبطئ الزمن أو تسرّعه",
       },
       {
         en: "Holds an army inside one of them",
-        ar: "تحبس جيشًا داخل واحدة منها",
+        ar: "تحبس جيشًا كاملًا في إحداها",
       },
       {
         en: "Travels through time herself",
@@ -24653,12 +24653,12 @@ const mutantsI: CharacterDraft[] = [
       },
       {
         en: "Erased a man by preventing his birth",
-        ar: "محت رجلًا بمنع ولادته",
+        ar: "محت رجلًا من الوجود بمنع ولادته",
       },
     ],
     origin: {
       en: "An Australian student who encases things in bubbles of stopped time, and who went forward to live decades and came back to a class she had outgrown.",
-      ar: "طالبة أسترالية تحبس الأشياء في فقاعات من زمن متوقف، مضت إلى الأمام فعاشت عقودًا ثم عادت إلى صفّ تجاوزته.",
+      ar: "طالبة أسترالية تحبس الأشياء في فقاعات من زمن متوقف، سافرت إلى المستقبل وعاشت فيه عقودًا، ثم عادت إلى صفّ كبرت عليه.",
     },
     related: [{ id: "cyclops", kind: "ally" }],
   },
@@ -24674,32 +24674,32 @@ const mutantsI: CharacterDraft[] = [
     powers: [
       {
         en: "Projects a violet astral form",
-        ar: "تسقط هيئة أثيرية بنفسجية",
+        ar: "تُطلق هيئة أثيرية بنفسجية",
       },
       {
         en: "It flies, and passes through walls",
-        ar: "تطير، وتعبر الجدران",
+        ar: "تطير وتعبر الجدران",
       },
       {
         en: "Fires bolts of psionic energy",
-        ar: "تطلق صواعق طاقة نفسية",
+        ar: "تطلق صواعق من الطاقة الذهنية",
       },
       {
         en: "Her body stays awake while it works",
-        ar: "يبقى جسدها مستيقظًا وهي تعمل",
+        ar: "يبقى جسدها واعيًا في أثناء ذلك",
       },
       {
         en: "So she acts in two places at once",
-        ar: "فتعمل في مكانين معًا",
+        ar: "فتعمل في مكانين في آن واحد",
       },
       {
         en: "Intangible, and hard to answer",
-        ar: "غير ملموسة، ويصعب الرد عليها",
+        ar: "لا تُلمس، ويصعب التصدي لها",
       },
     ],
     origin: {
       en: "A student who projects an astral form of purple energy that can pass through anything, and who is quieter about her power than almost anyone at the school.",
-      ar: "طالبة تُسقط صورة أثيرية من طاقة بنفسجية تعبر أي شيء، وهي أكتم من كل من في المدرسة تقريبًا عن قوتها.",
+      ar: "طالبة تُطلق من جسدها هيئة أثيرية من طاقة بنفسجية تعبر أي شيء، وهي أكثر تكتمًا على قوتها من أي أحد تقريبًا في المدرسة.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -24715,32 +24715,32 @@ const mutantsI: CharacterDraft[] = [
     powers: [
       {
         en: "Mends a wound by touching it",
-        ar: "يرمم جرحًا بلمسه",
+        ar: "يرمّم الجرح بلمسة",
       },
       {
         en: "Cures an illness the same way",
-        ar: "ويشفي مرضًا بالطريقة ذاتها",
+        ar: "ويشفي المرض بالطريقة نفسها",
       },
       {
         en: "Revives the very recently dead",
-        ar: "يحيي من مات للتو",
+        ar: "يعيد من مات للتو إلى الحياة",
       },
       {
         en: "Fast enough to matter in a fight",
-        ar: "سريع بما يكفي ليفيد في قتال",
+        ar: "سريع بما يكفي ليُحدث فرقًا في القتال",
       },
       {
         en: "Cannot heal himself at all",
-        ar: "لا يستطيع شفاء نفسه البتة",
+        ar: "لا يستطيع شفاء نفسه إطلاقًا",
       },
       {
         en: "The medic the young X-Men rely on",
-        ar: "المسعف الذي يعتمد عليه الصغار",
+        ar: "المسعف الذي يعتمد عليه الإكس مِن الصغار",
       },
     ],
     origin: {
       en: "A young healer who can repair almost any injury in another person by touch, and none at all in himself, which is the arrangement he has to live with.",
-      ar: "شافٍ يافع يرمّم أي إصابة تقريبًا في غيره باللمس، ولا يرمّم في نفسه شيئًا، وذلك الترتيب الذي عليه أن يعيش به.",
+      ar: "معالج شاب يشفي أي إصابة تقريبًا في غيره بلمسة، لكنه لا يستطيع أن يشفي في نفسه شيئًا، وعليه أن يتعايش مع هذه المعادلة.",
     },
     related: [{ id: "magik", kind: "ally" }],
   },
@@ -24756,32 +24756,32 @@ const mutantsI: CharacterDraft[] = [
     powers: [
       {
         en: "Her body adapts itself for flight",
-        ar: "جسدها يتكيف للطيران",
+        ar: "جسدها يتكيّف مع الطيران",
       },
       {
         en: "Flies at supersonic speed",
-        ar: "تطير بسرعة تفوق الصوت",
+        ar: "تطير بسرعة تفوق سرعة الصوت",
       },
       {
         en: "Streamlines into a missile shape",
-        ar: "تنسلّ في هيئة صاروخ",
+        ar: "تنساب في هيئة صاروخ",
       },
       {
         en: "Strength and durability to hold it",
-        ar: "قوة وصلابة لتحتمل ذلك",
+        ar: "قوة وصلابة تحتمل تلك السرعة",
       },
       {
         en: "Heightened senses at that velocity",
-        ar: "حواس مرهفة عند تلك السرعة",
+        ar: "حواس مرهفة رغم تلك السرعة",
       },
       {
         en: "It hurt her until Hope cleaned it up",
-        ar: "آلمها حتى صفّاها هوب",
+        ar: "كانت تؤلمها حتى أصلحتها هوب سَمرز",
       },
     ],
     origin: {
       en: "A student whose mutation turned her blue and let her break the sound barrier, and who declined a cure on the grounds that she liked the flying more than the face.",
-      ar: "طالبة حوّلتها طفرتها إلى زرقاء وأتاحت لها كسر حاجز الصوت، ورفضت علاجًا بحجة أن الطيران أحبّ إليها من الوجه.",
+      ar: "طالبة جعلتها طفرتها زرقاء ومكّنتها من اختراق حاجز الصوت، ورفضت العلاج لأن الطيران أحبّ إليها من وجهها السابق.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -24797,32 +24797,32 @@ const mutantsI: CharacterDraft[] = [
     powers: [
       {
         en: "Brings the figures on her cards to life",
-        ar: "تحيي الأشكال على بطاقاتها",
+        ar: "تبعث الحياة في رسوم أوراقها",
       },
       {
         en: "Knights, demons, whatever is drawn",
-        ar: "فرسان وشياطين، وما رُسم",
+        ar: "فرسان وشياطين، وكل ما رُسم",
       },
       {
         en: "They are solid, and she controls them",
-        ar: "وهي صلبة، وتتحكم بها",
+        ar: "كائنات ملموسة، وهي تتحكم بها",
       },
       {
         en: "Psionic energy holds their shape",
-        ar: "طاقة نفسية تحفظ شكلها",
+        ar: "طاقة ذهنية تحفظ هيئتها",
       },
       {
         en: "The deck decides what she can call",
-        ar: "المجموعة تحدد ما تستدعيه",
+        ar: "الأوراق تحدد ما تستطيع استدعاءه",
       },
       {
         en: "As many as she can hold at once",
-        ar: "بقدر ما تحتمل دفعة واحدة",
+        ar: "بقدر ما تحتمل في آن واحد",
       },
     ],
     origin: {
       en: "A French mutant who brings the figures on her tarot cards into the world as solid creatures, and who has never been entirely sure the deck is not choosing for her.",
-      ar: "متحوّلة فرنسية تُخرج أشكال بطاقات التاروت إلى العالم مخلوقات صلبة، ولم تتيقن قط أن المجموعة لا تختار عنها.",
+      ar: "متحوّلة فرنسية تُخرج الشخصيات المرسومة على أوراق التاروت إلى العالم كائناتٍ ملموسة، ولم تكن يومًا واثقة تمامًا أن الأوراق لا تختار بدلًا منها.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -24838,32 +24838,32 @@ const mutantsI: CharacterDraft[] = [
     powers: [
       {
         en: "Accelerates time around himself",
-        ar: "يسرّع الزمن حول نفسه",
+        ar: "يسرّع الزمن من حوله",
       },
       {
         en: "Which looks like the world standing still",
-        ar: "فيبدو العالم ساكنًا",
+        ar: "فيبدو العالم كأنه توقف",
       },
       {
         en: "Moves faster than anyone can follow",
-        ar: "يتحرك أسرع مما يلحقه أحد",
+        ar: "أسرع من أن يلحقه أحد",
       },
       {
         en: "He runs down his own lifespan doing it",
-        ar: "يستهلك عمره وهو يفعل",
+        ar: "يستنزف عمره وهو يفعل ذلك",
       },
       {
         en: "White hairs, and visible ageing",
-        ar: "شعر أبيض، وشيخوخة ظاهرة",
+        ar: "شعر أبيض وشيخوخة ظاهرة",
       },
       {
         en: "One of Hope Summers's Five Lights",
-        ar: "أحد أنوار هوب سمرز الخمسة",
+        ar: "أحد أنوار هوب سَمرز الخمسة",
       },
     ],
     origin: {
       en: "A speedster who does not move quickly so much as slow the world, and who ages at the ordinary rate the whole time he is doing it.",
-      ar: "عدّاء لا يتحرك بسرعة بقدر ما يبطئ العالم، وهو يشيخ بالوتيرة العادية طوال ما يفعل ذلك.",
+      ar: "عدّاء لا يتحرك بسرعة بقدر ما يبطّئ العالم من حوله، ويشيخ طوال ذلك بالوتيرة المعتادة.",
     },
     related: [{ id: "emma-frost", kind: "ally" }],
   },
@@ -24879,7 +24879,7 @@ const mutantsI: CharacterDraft[] = [
     powers: [
       {
         en: "Her body emits pheromones constantly",
-        ar: "جسدها يبث الفيرومونات باستمرار",
+        ar: "يفرز جسدها الفيرومونات بلا توقف",
       },
       {
         en: "They calm, frighten or anger you",
@@ -24887,15 +24887,15 @@ const mutantsI: CharacterDraft[] = [
       },
       {
         en: "She can pick which, with focus",
-        ar: "تختار أيها، بالتركيز",
+        ar: "تختار أثرها إذا ركّزت",
       },
       {
         en: "Mostly it happens without her deciding",
-        ar: "وأغلبه يحدث دون قرار منها",
+        ar: "وغالبًا يحدث ذلك دون إرادتها",
       },
       {
         en: "Medication was the only way to stop it",
-        ar: "الدواء كان السبيل الوحيد لإيقافه",
+        ar: "الدواء وحده كان يوقفها",
       },
       {
         en: "Killed by the Purifiers, and came back",
@@ -24904,7 +24904,7 @@ const mutantsI: CharacterDraft[] = [
     ],
     origin: {
       en: "A student who emits pheromones that change how people feel about her, and who can never be certain whether anyone likes her or has simply been near her.",
-      ar: "طالبة تفرز فيرومونات تغيّر شعور الناس نحوها، ولا تتيقن أبدًا أأحبّها أحد أم كان قريبًا منها فحسب.",
+      ar: "طالبة تفرز فيرومونات تغيّر مشاعر الناس تجاهها، فلا تعرف أبدًا إن كان أحدهم يحبها حقًا أم أنه كان قريبًا منها فحسب.",
     },
     related: [{ id: "elixir", kind: "ally" }],
   },
@@ -24920,32 +24920,32 @@ const mutantsI: CharacterDraft[] = [
     powers: [
       {
         en: "Commands the wind, and the air with it",
-        ar: "تأمر الريح، والهواء معها",
+        ar: "تتحكم بالريح والهواء معها",
       },
       {
         en: "Flies and glides on them",
-        ar: "تطير وتنزلق عليها",
+        ar: "تطير وتنساب على التيارات",
       },
       {
         en: "Blasts of wind that put people down",
-        ar: "عصفات ريح تُسقط الناس",
+        ar: "عصفات ريح تطرح الخصوم أرضًا",
       },
       {
         en: "Shapes a breeze to carry a distant sound",
-        ar: "تشكّل نسمة تحمل صوتًا بعيدًا",
+        ar: "تطوّع النسيم لينقل صوتًا بعيدًا",
       },
       {
         en: "Eavesdrops from streets away",
-        ar: "تسترق السمع من شوارع بعيدة",
+        ar: "تسترق السمع على بُعد شوارع",
       },
       {
         en: "Lost it on M-Day, and got something else",
-        ar: "فقدتها يوم إم، فنالت غيرها",
+        ar: "فقدتها في يوم إم، ونالت قدرة أخرى",
       },
     ],
     origin: {
       en: "A Venezuelan student who controls air currents and was elected squad leader by her classmates, which is a rarer distinction at that school than any power.",
-      ar: "طالبة فنزويلية تتحكم بتيارات الهواء، انتخبها زملاؤها قائدة للفرقة، وهو تمييز أندر في تلك المدرسة من أي قوة.",
+      ar: "طالبة فنزويلية تتحكم بتيارات الهواء، انتخبها زملاؤها قائدة لفرقتهم، وهذا في تلك المدرسة شرف أندر من أي قوة.",
     },
     related: [{ id: "prodigy", kind: "ally" }],
   },
@@ -24965,15 +24965,15 @@ const mutantsI: CharacterDraft[] = [
       },
       {
         en: "Rebuilds a device into another device",
-        ar: "يعيد بناء جهاز ليصير آخر",
+        ar: "يحوّل جهازًا إلى جهاز آخر",
       },
       {
         en: "Controls machinery without touching it",
-        ar: "يتحكم بالآلات دون لمسها",
+        ar: "يتحكم بالآلات دون أن يلمسها",
       },
       {
         en: "Technoforming, and he is fast at it",
-        ar: "تشكيل تقني، وهو سريع فيه",
+        ar: "تشكيل تقني، وسريع فيه",
       },
       {
         en: "A genius before the mutation",
@@ -24981,12 +24981,12 @@ const mutantsI: CharacterDraft[] = [
       },
       {
         en: "Uses a wheelchair, and out-thinks you",
-        ar: "يستعمل كرسيًا متحركًا، ويفوقك ذكاءً",
+        ar: "على كرسي متحرك، ويسبقك تفكيرًا",
       },
     ],
     origin: {
       en: "A young mutant who rebuilds any machine he touches into something better, starting with the wheelchair he uses, which he has improved more times than anyone has counted.",
-      ar: "متحوّل يافع يعيد بناء أي آلة يلمسها إلى ما هو أفضل، بدءًا بالكرسي المتحرك الذي يستعمله، وقد حسّنه مرات لم يحصها أحد.",
+      ar: "متحوّل شاب يعيد بناء أي آلة يلمسها لتصبح أفضل، بدءًا بكرسيه المتحرك الذي طوّره مرات لم يحصها أحد.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -25006,19 +25006,19 @@ const mutantsI: CharacterDraft[] = [
       },
       {
         en: "Ghost-like, and untouchable with it",
-        ar: "كالشبح، ولا يُلمس معها",
+        ar: "كالشبح، لا تطاله يد",
       },
       {
         en: "Walks through a wall as a door",
-        ar: "يمشي عبر الجدار كأنه باب",
+        ar: "يجتاز الجدار كأنه باب",
       },
       {
         en: "Nothing solid can hold him",
-        ar: "لا شيء صلب يحبسه",
+        ar: "لا يحبسه شيء صلب",
       },
       {
         en: "Nothing solid can hit him either",
-        ar: "ولا شيء صلب يصيبه أيضًا",
+        ar: "ولا يصيبه شيء صلب أيضًا",
       },
       {
         en: "Which is the whole of what he does",
@@ -25027,7 +25027,7 @@ const mutantsI: CharacterDraft[] = [
     ],
     origin: {
       en: "A student who phases out of solid matter and out of conversations, and who was at the school for a short and eventful time.",
-      ar: "طالب يعبر خارج المادة الصلبة وخارج الأحاديث، وكان في المدرسة مدة قصيرة حافلة.",
+      ar: "طالب ينسلّ عبر المادة الصلبة وينسحب من الأحاديث بالسهولة نفسها، أمضى في المدرسة وقتًا قصيرًا لكنه حافل بالأحداث.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -25043,11 +25043,11 @@ const mutantsI: CharacterDraft[] = [
     powers: [
       { en: "Reshapes stone and metal", ar: "يعيد تشكيل الحجر والمعدن" },
       { en: "Sculpts rather than smashes", ar: "ينحت ولا يحطّم" },
-      { en: "An artist by inclination", ar: "فنان بالطبع" },
+      { en: "An artist by inclination", ar: "فنان بطبعه" },
     ],
     origin: {
       en: "A mutant who reshapes hard matter the way a sculptor does, and who has consistently treated the power as a craft rather than a weapon.",
-      ar: "متحوّل يعيد تشكيل المادة الصلبة كما يفعل النحّات، وظل يعامل قوته صنعةً لا سلاحًا.",
+      ar: "متحوّل يشكّل المادة الصلبة كما يشكّلها النحّات، وطالما تعامل مع قوته كصنعة لا كسلاح.",
     },
     related: [{ id: "magneto", kind: "ally" }],
   },
@@ -25063,7 +25063,7 @@ const mutantsI: CharacterDraft[] = [
     powers: [
       {
         en: "A master swordswoman, and fearless",
-        ar: "سيّافة بارعة، ولا تخاف",
+        ar: "سيّافة بارعة لا تعرف الخوف",
       },
       {
         en: "An acrobat, and an assassin",
@@ -25071,11 +25071,11 @@ const mutantsI: CharacterDraft[] = [
       },
       {
         en: "Channels electricity through a wire",
-        ar: "تمرر الكهرباء عبر سلك",
+        ar: "تمرّر الكهرباء عبر سلك",
       },
       {
         en: "A ronin, loyal to nobody but Logan",
-        ar: "رونين، لا تدين بالولاء إلا للوغان",
+        ar: "رونين لا تدين بالولاء إلا لوولفرين",
       },
       {
         en: "Takes the fight nobody else will",
@@ -25083,12 +25083,12 @@ const mutantsI: CharacterDraft[] = [
       },
       {
         en: "No powers at all, in the comics",
-        ar: "بلا قدرات البتة، في القصص المصورة",
+        ar: "بلا قدرات خارقة في القصص المصورة",
       },
     ],
     origin: {
       en: "A Japanese mutant who can see how a person is going to die, which has left her with less fear than anyone around her and a great deal more cheerfulness.",
-      ar: "متحوّلة يابانية ترى كيف سيموت المرء، فتركها ذلك أقل خوفًا ممن حولها وأكثر مرحًا بكثير.",
+      ar: "متحوّلة يابانية ترى كيف سيموت الإنسان، فجعلها ذلك أقل خوفًا من كل من حولها، وأكثر مرحًا بكثير.",
     },
     related: [
       { id: "wolverine", kind: "ally" },
@@ -25115,7 +25115,7 @@ const spiderLast: CharacterDraft[] = [
   {
     id: "spider-man-2211",
     nameEn: "Spider-Man 2211",
-    nameAr: "سبايدرمان 2211",
+    nameAr: "سبايدر مان 2211",
     aliases: ["Spider-Man 2211", "Max Borne"],
     category: "hero",
     affiliation: ["Spider-Society"],
@@ -25125,32 +25125,32 @@ const spiderLast: CharacterDraft[] = [
     powers: [
       {
         en: "The spider baseline, plus future tech",
-        ar: "خط الأساس العنكبوتي، وتقنية المستقبل",
+        ar: "قدرات العنكبوت، مع تقنية المستقبل",
       },
       {
         en: "Six mechanical arms, on his back",
-        ar: "ست أذرع آلية، على ظهره",
+        ar: "ست أذرع آلية على ظهره",
       },
       {
         en: "Time-travel gear, and he polices it",
-        ar: "عتاد سفر زمني، ويشرطن به",
+        ar: "عتاد للسفر عبر الزمن، ويحرس استخدامه",
       },
       {
         en: "A Timespinner, guarding the timestream",
-        ar: "غزّال زمن، يحرس مجرى الزمن",
+        ar: "من غزّالي الزمن، يحرس مجراه",
       },
       {
         en: "A veteran, and it shows",
-        ar: "مخضرم، ويبدو ذلك",
+        ar: "مخضرم، ويظهر ذلك عليه",
       },
       {
         en: "Fights across centuries, not streets",
-        ar: "يقاتل عبر القرون، لا الشوارع",
+        ar: "يقاتل عبر القرون لا الشوارع",
       },
     ],
     origin: {
       en: "A Spider-Man from the twenty-third century who works as a time-cop and wears mechanical arms, which puts him halfway between Peter Parker and the man Peter fights most.",
-      ar: "سبايدرمان من القرن الثالث والعشرين يعمل شرطيَّ زمن ويرتدي أذرعًا آلية، فهو بين بيتر باركر وبين أكثر من يقاتله بيتر.",
+      ar: "سبايدر مان من القرن الثالث والعشرين، يعمل شرطيًا للزمن ويحمل أذرعًا آلية، فيقف في منتصف الطريق بين بيتر باركر والرجل الذي يواجهه بيتر أكثر من سواه.",
     },
     related: [
       {
@@ -25176,28 +25176,28 @@ const spiderLast: CharacterDraft[] = [
       },
       {
         en: "Density control, intangible to dense",
-        ar: "تحكم بالكثافة، من غير ملموس إلى كثيف",
+        ar: "يتحكم بكثافته، من الأثير إلى الصلابة",
       },
       {
         en: "Phases through matter, or shatters it",
-        ar: "يعبر المادة، أو يحطمها",
+        ar: "يعبر المادة أو يحطّمها",
       },
       {
         en: "Levitation, and flight with it",
-        ar: "تحليق، وطيران معه",
+        ar: "يحلّق في الهواء ويطير",
       },
       {
         en: "Hypnotic light that mesmerises",
-        ar: "ضوء منوّم يسحر الأنظار",
+        ar: "ضوء منوّم يأسر الأنظار",
       },
       {
         en: "Lose concentration and he disperses",
-        ar: "إذا فقد التركيز تبدد",
+        ar: "إن فقد تركيزه تبدّد",
       },
     ],
     origin: {
       en: "A scientist scattered at the molecular level in an accident and rebuilt by will alone, who can now pass through walls or make himself harder than steel.",
-      ar: "عالم تشتّت على المستوى الجزيئي في حادث وأعاد بناء نفسه بالإرادة وحدها، فصار يعبر الجدران أو يجعل نفسه أصلب من الفولاذ.",
+      ar: "عالِم تبعثرت جزيئاته في حادث، فأعاد بناء جسده بقوة الإرادة وحدها، وصار يعبر الجدران أو يجعل نفسه أصلب من الفولاذ.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -25217,19 +25217,19 @@ const spiderLast: CharacterDraft[] = [
       },
       {
         en: "Legs strengthened past a man's",
-        ar: "ساقان أقوى من ساقي رجل",
+        ar: "ساقان أقوى من سيقان البشر",
       },
       {
         en: "Kicks hard enough to break a wall",
-        ar: "يركل بما يكفي لكسر جدار",
+        ar: "ركلات تكفي لهدم جدار",
       },
       {
         en: "A serum in the second version of him",
-        ar: "مصل في نسخته الثانية",
+        ar: "نسخته الثانية تدين بقوتها لمصل",
       },
       {
         en: "Trained with real kangaroos",
-        ar: "تدرب مع كناغر حقيقية",
+        ar: "تدرّب مع حيوانات كنغر حقيقية",
       },
       {
         en: "Took it entirely seriously",
@@ -25238,7 +25238,7 @@ const spiderLast: CharacterDraft[] = [
     ],
     origin: {
       en: "An Australian boxer who trained alongside kangaroos until he could leap like one, and who committed to the theme with a sincerity nobody asked for.",
-      ar: "ملاكم أسترالي تدرّب مع الكناغر حتى صار يقفز مثلها، والتزم بالثيمة بصدق لم يطلبه أحد.",
+      ar: "ملاكم أسترالي تدرّب مع حيوانات الكنغر حتى صار يقفز مثلها، وتبنّى هذا الطابع بجدية لم يطلبها منه أحد.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -25254,32 +25254,32 @@ const spiderLast: CharacterDraft[] = [
     powers: [
       {
         en: "Cannot feel anything at all",
-        ar: "لا يشعر بشيء البتة",
+        ar: "لا يشعر بأي شيء إطلاقًا",
       },
       {
         en: "No fear, and no hesitation with it",
-        ar: "بلا خوف، وبلا تردد معه",
+        ar: "بلا خوف، وبلا تردد كذلك",
       },
       {
         en: "Body armour, and automatic weapons",
-        ar: "درع جسد، وأسلحة آلية",
+        ar: "درع واقٍ وأسلحة آلية",
       },
       {
         en: "Kills without a reason he can name",
-        ar: "يقتل بلا سبب يسميه",
+        ar: "يقتل دون سبب يستطيع تسميته",
       },
       {
         en: "A bullet in the brain did this",
-        ar: "رصاصة في الدماغ فعلت هذا",
+        ar: "رصاصة في الدماغ فعلت به هذا",
       },
       {
         en: "Was an accountant before",
-        ar: "كان محاسبًا قبلها",
+        ar: "كان محاسبًا من قبل",
       },
     ],
     origin: {
       en: "A man whose brain injury removed his capacity to feel emotion or empathy, who kills methodically and without anger, and who knows exactly what he has lost.",
-      ar: "رجل أزالت إصابة دماغية قدرته على الشعور والتعاطف، يقتل بمنهجية وبلا غضب، ويعلم تمامًا ما الذي فقده.",
+      ar: "رجل أفقدته إصابة في الدماغ القدرة على الشعور والتعاطف، يقتل بمنهجية ودون غضب، ويعرف تمامًا ما الذي خسره.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -25295,15 +25295,15 @@ const spiderLast: CharacterDraft[] = [
     powers: [
       {
         en: "Built the first Spider-Slayer",
-        ar: "بنى أول صائد عناكب",
+        ar: "صنع أول «قاتل العنكبوت»",
       },
       {
         en: "Robots designed for one target",
-        ar: "آليون صُمموا لهدف واحد",
+        ar: "روبوتات صُمّمت لهدف واحد",
       },
       {
         en: "Each one learns from the last",
-        ar: "كل واحد يتعلم من سابقه",
+        ar: "كل نسخة تتعلم من سابقتها",
       },
       {
         en: "A roboticist of the front rank",
@@ -25311,16 +25311,16 @@ const spiderLast: CharacterDraft[] = [
       },
       {
         en: "Tracking systems tuned to a spider",
-        ar: "أنظمة تعقب مضبوطة على عنكبوت",
+        ar: "أنظمة تعقّب مضبوطة على عنكبوت",
       },
       {
         en: "Killed by his own radiation",
-        ar: "قتله إشعاعه هو",
+        ar: "قتله إشعاع صنعه بيده",
       },
     ],
     origin: {
       en: "The engineer who built the original Spider-Slayer robots for J. Jonah Jameson, and who was killed by the radiation from the machines he kept making.",
-      ar: "المهندس الذي بنى روبوتات قاتل العنكبوت الأصلية لجي جونا جيمسون، وقتله الإشعاع من الآلات التي ظل يصنعها.",
+      ar: "المهندس الذي صنع أول روبوتات «قاتل العنكبوت» لحساب ج. جونا جيمسون، وقتله في النهاية إشعاع الآلات التي لم يتوقف عن صنعها.",
     },
     related: [
       { id: "spider-man", kind: "enemy" },
@@ -25338,14 +25338,14 @@ const spiderLast: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "ancient",
     powers: [
-      { en: "A symbiote grown from Knull", ar: "سيمبيوت نبت من نال" },
+      { en: "A symbiote grown from Knull", ar: "سيمبيوت انبثق من نال" },
       { en: "Cuts through anything", ar: "يقطع أي شيء" },
       { en: "Made for the King in Black", ar: "صُنع للملك الأسود" },
       { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
     ],
     origin: {
       en: "A symbiote created in Knull's war, built to cut rather than to bond, and one of the few that has never wanted a host at all.",
-      ar: "سيمبيوت أُنشئ في حرب نال، صُنع ليقطع لا ليرتبط، وهو من قلائل لم يرغب قط في مضيف.",
+      ar: "سيمبيوت وُلد في حرب نال، صُنع ليقطع لا ليلتحم بمضيف، وهو من القلة التي لم ترغب في مضيف أصلًا.",
     },
     related: [{ id: "knull", kind: "ally" }],
   },
@@ -25360,14 +25360,14 @@ const spiderLast: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "ancient",
     powers: [
-      { en: "A symbiote in armour", ar: "سيمبيوت في درع" },
+      { en: "A symbiote in armour", ar: "سيمبيوت مدرّع" },
       { en: "Serves the King in Black", ar: "يخدم الملك الأسود" },
       { en: "Built for the invasion", ar: "صُنع للغزو" },
       { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
     ],
     origin: {
       en: "One of Knull's armoured symbiote soldiers, made for the invasion of Earth rather than grown from anyone, which is why it fights like a weapon and not a creature.",
-      ar: "أحد جنود نال السيمبيوتية المدرّعة، صُنع لغزو الأرض لا نبت من أحد، ولهذا يقاتل كسلاح لا كمخلوق.",
+      ar: "أحد جنود نال من السيمبيوتات المدرّعة، صُنع لغزو الأرض ولم ينبت من جسد أحد، ولهذا يقاتل كسلاح لا ككائن حي.",
     },
     related: [{ id: "knull", kind: "ally" }],
   },
@@ -25383,7 +25383,7 @@ const spiderLast: CharacterDraft[] = [
     powers: [
       {
         en: "A flying platform, and he fights on it",
-        ar: "منصة طائرة، ويقاتل عليها",
+        ar: "منصة طائرة يقاتل من فوقها",
       },
       {
         en: "Gas that makes you see what is not there",
@@ -25391,24 +25391,24 @@ const spiderLast: CharacterDraft[] = [
       },
       {
         en: "Pumpkin bombs, and a flame thrower",
-        ar: "قنابل يقطينية، وقاذف لهب",
+        ar: "قنابل يقطين وقاذف لهب",
       },
       {
         en: "A mask that hides him from a spider-sense",
-        ar: "قناع يخفيه عن حاسة العنكبوت",
+        ar: "قناع يخفيه عن الحاسة العنكبوتية",
       },
       {
         en: "Gauntlets that fire a searing blast",
-        ar: "قفازات تطلق قذيفة حارقة",
+        ar: "قفازات تطلق شعاعًا حارقًا",
       },
       {
         en: "Three men have worn it",
-        ar: "ارتداه ثلاثة رجال",
+        ar: "ارتدى القناع ثلاثة رجال",
       },
     ],
     origin: {
       en: "A mercenary with a burning pumpkin head and a flying platform, who wanted so badly to be a proper goblin that he eventually bought the identity.",
-      ar: "مرتزق برأس يقطين مشتعل ومنصة طائرة، أراد أن يكون غوبلن حقيقيًا إرادةً بلغت به أن اشترى الهوية في النهاية.",
+      ar: "مرتزق برأس يقطين مشتعل ومنصة طائرة، تاق بشدة لأن يكون غوبلن حقيقيًا حتى اشترى الهوية في النهاية.",
     },
     related: [
       { id: "hobgoblin", kind: "variant" },
@@ -25427,11 +25427,11 @@ const spiderLast: CharacterDraft[] = [
     powers: [
       {
         en: "A golden mask, always",
-        ar: "قناع ذهبي، دائمًا",
+        ar: "قناع ذهبي لا يفارقها",
       },
       {
         en: "A marksman, and trained to fight",
-        ar: "رامية ماهرة، ومدربة على القتال",
+        ar: "رامية ماهرة ومدرّبة على القتال",
       },
       {
         en: "Runs the Maggia, and its soldiers",
@@ -25439,20 +25439,20 @@ const spiderLast: CharacterDraft[] = [
       },
       {
         en: "Body armour under the gold",
-        ar: "درع جسد تحت الذهب",
+        ar: "درع واقٍ تحت الذهب",
       },
       {
         en: "Doubles and impostors of herself",
-        ar: "بدائل ومنتحلات لشخصها",
+        ar: "شبيهات ومنتحلات لشخصيتها",
       },
       {
         en: "Her face was scarred",
-        ar: "وجهها تشوّه",
+        ar: "وجهها مشوّه",
       },
     ],
     origin: {
       en: "The daughter of a crime boss who took over his organisation after an accident scarred her face, and who has worn a golden mask ever since.",
-      ar: "ابنة زعيم إجرام تولّت منظمته بعد حادث شوّه وجهها، ولبست منذئذ قناعًا ذهبيًا.",
+      ar: "ابنة زعيم عصابة تولّت منظمته بعد حادث شوّه وجهها، ولم تخلع القناع الذهبي منذ ذلك الحين.",
     },
     related: [
       { id: "kingpin", kind: "ally" },
@@ -25495,32 +25495,32 @@ const lateAdditions: CharacterDraft[] = [
     powers: [
       {
         en: "Touch a person and he knows their life",
-        ar: "يلمس شخصًا فيعرف حياته",
+        ar: "يلمس الشخص فيعرف حياته كلها",
       },
       {
         en: "Their history, memories and knowledge",
-        ar: "تاريخه وذكرياته ومعارفه",
+        ar: "ماضيه وذكرياته ومعارفه",
       },
       {
         en: "Works on an object the same way",
-        ar: "ويفعل الشيء ذاته مع الأشياء",
+        ar: "ومع الأشياء يحدث الأمر نفسه",
       },
       {
         en: "Psychometry, and it is instant",
-        ar: "استشعار أثري، وهو فوري",
+        ar: "قراءة الأثر باللمس، وفي لحظة",
       },
       {
         en: "He learns what you would never tell",
-        ar: "يعرف ما لن تخبره أبدًا",
+        ar: "يعرف ما لن تبوح به أبدًا",
       },
       {
         en: "Generation X, not the New Warriors one",
-        ar: "جيل إكس، لا نيو ووريورز",
+        ar: "من جيل إكس، لا من نيو ووريورز",
       },
     ],
     origin: {
       en: "A mutant who sees everything that has happened to an object or a person by touching them, without any say in which memory arrives.",
-      ar: "متحوّل يرى كل ما جرى لشيء أو لشخص بمجرّد لمسه، دون أن يكون له رأي في أي ذكرى تصله.",
+      ar: "متحوّل يرى كل ما مرّ به شيء أو شخص بمجرد أن يلمسه، دون أن يملك أن يختار أي ذكرى تأتيه.",
     },
     related: [{ id: "professor-x", kind: "ally" }],
   },
@@ -25540,11 +25540,11 @@ const lateAdditions: CharacterDraft[] = [
       },
       {
         en: "Hurls fireballs, and projects heat",
-        ar: "يقذف كرات نار، ويبث الحرارة",
+        ar: "يقذف كرات النار ويبث الحرارة",
       },
       {
         en: "Highly resistant to any fire",
-        ar: "شديد المقاومة لأي نار",
+        ar: "مقاومة عالية لأي نار",
       },
       {
         en: "Durable while he is burning",
@@ -25552,16 +25552,16 @@ const lateAdditions: CharacterDraft[] = [
       },
       {
         en: "His head is the fire, always",
-        ar: "رأسه هو النار، دائمًا",
+        ar: "رأسه نار مشتعلة على الدوام",
       },
       {
         en: "Struggles to hold the intensity down",
-        ar: "يكافح ليكبح شدتها",
+        ar: "يجاهد ليكبح شدّة لهيبه",
       },
     ],
     origin: {
       en: "A student whose head is permanently on fire, which he cannot extinguish and which burns hotter the angrier he gets, in a school full of teenagers.",
-      ar: "طالب رأسه مشتعل على الدوام، لا يقدر على إطفائه ويشتدّ اشتعاله كلما ازداد غضبًا، في مدرسة تعجّ بالمراهقين.",
+      ar: "طالب رأسه مشتعل على الدوام، لا يستطيع إطفاءه، ويشتد لهيبه كلما اشتد غضبه، في مدرسة تعجّ بالمراهقين.",
     },
     related: [{ id: "rockslide", kind: "ally" }],
   },
@@ -25577,32 +25577,32 @@ const lateAdditions: CharacterDraft[] = [
     powers: [
       {
         en: "Enormous strength, and he is large with it",
-        ar: "قوة هائلة، وهو ضخم معها",
+        ar: "قوة هائلة وجسد ضخم",
       },
       {
         en: "Durability to take what he starts",
-        ar: "صلابة تحتمل ما يبدأه",
+        ar: "صلابة تحتمل ما يبدؤه من معارك",
       },
       {
         en: "The Morlocks' muscle, and their shield",
-        ar: "عضلات المورلوك، ودرعهم",
+        ar: "عضلات المورلوك ودرعهم",
       },
       {
         en: "Callisto's most devoted lieutenant",
-        ar: "أشد ملازمي كاليستو إخلاصًا",
+        ar: "أشد مساعدي كاليستو إخلاصًا",
       },
       {
         en: "Lifts what nobody underground can",
-        ar: "يرفع ما لا يرفعه أحد تحت الأرض",
+        ar: "يرفع ما يعجز عنه أي أحد تحت الأرض",
       },
       {
         en: "Stands in front, every time",
-        ar: "يقف في المقدمة، كل مرة",
+        ar: "في الصف الأول، في كل مرة",
       },
     ],
     origin: {
       en: "A Morlock strong enough to walk through a wall and Callisto's second in command, who died defending the tunnels from the Marauders.",
-      ar: "مورلوك من القوة بحيث يمشي عبر جدار، وكان ساعد كاليستو الأيمن، ومات دفاعًا عن الأنفاق أمام المغيرين.",
+      ar: "مورلوك يخترق الجدار سيرًا من فرط قوته، وكان نائب كاليستو، ومات وهو يدافع عن الأنفاق في وجه المارودرز.",
     },
     related: [
       { id: "callisto", kind: "ally" },
@@ -25621,7 +25621,7 @@ const lateAdditions: CharacterDraft[] = [
     powers: [
       {
         en: "Shifts into a shark-human hybrid",
-        ar: "تتحول هجينًا بين قرش وإنسان",
+        ar: "تتحول إلى هجين بين القرش والإنسان",
       },
       {
         en: "Strength and durability in that form",
@@ -25629,24 +25629,24 @@ const lateAdditions: CharacterDraft[] = [
       },
       {
         en: "A bite that takes what it closes on",
-        ar: "عضة تأخذ ما تنطبق عليه",
+        ar: "عضّة تنتزع ما تُطبق عليه",
       },
       {
         en: "Grey hide, and teeth to match",
-        ar: "جلد رمادي، وأسنان توازيه",
+        ar: "جلد رمادي وأسنان تليق به",
       },
       {
         en: "Swims like the thing she becomes",
-        ar: "تسبح كالكائن الذي تصيره",
+        ar: "تسبح كالقرش الذي تصيره",
       },
       {
         en: "Senses sharpen in water",
-        ar: "تحتدّ حواسها في الماء",
+        ar: "تشتد حواسها في الماء",
       },
     ],
     origin: {
       en: "A Brazilian student who becomes a humanoid shark, and who is far more comfortable in the water than in a classroom full of people who stare.",
-      ar: "طالبة برازيلية تتحول إلى قرش بشريّ الهيئة، وهي في الماء أكثر ارتياحًا منها في صفّ يملؤه من يحدّقون.",
+      ar: "طالبة برازيلية تتحول إلى قرش بهيئة بشرية، وهي في الماء أكثر راحة بكثير منها في صفّ مليء بالعيون المحدّقة.",
     },
     related: [{ id: "armor", kind: "ally" }],
   },
@@ -25666,7 +25666,7 @@ const lateAdditions: CharacterDraft[] = [
     ],
     origin: {
       en: "A techno-organic alien who fled his own species because they kill their young to prove strength, and who joined the New Mutants and became the gentlest of them.",
-      ar: "كائن فضائي تقنيّ عضويّ فرّ من بني جنسه لأنهم يقتلون صغارهم إثباتًا للقوة، فانضم إلى الميوتانتس الجدد وصار أرقّهم.",
+      ar: "كائن فضائي تقني عضوي فرّ من بني جنسه لأنهم يقتلون صغارهم لإثبات قوتهم، فانضم إلى المتحولين الجدد وصار ألطفهم.",
     },
     related: [{ id: "cypher", kind: "ally" }],
   },
@@ -25710,32 +25710,32 @@ const cosmicTop: CharacterDraft[] = [
     powers: [
       {
         en: "Enormous strength, and a frame to match",
-        ar: "قوة هائلة، وبنية توازيها",
+        ar: "قوة هائلة وبنية تليق بها",
       },
       {
         en: "Durability under all of it",
-        ar: "صلابة تحت ذلك كله",
+        ar: "وصلابة تسند ذلك كله",
       },
       {
         en: "A bruiser, and nothing subtler",
-        ar: "ضرّاب، ولا شيء أدق من ذلك",
+        ar: "ضرّاب لا يعرف المراوغة",
       },
       {
         en: "Hits until the problem stops",
-        ar: "يضرب حتى تتوقف المشكلة",
+        ar: "يضرب حتى تنتهي المشكلة",
       },
       {
         en: "Takes what he gives",
-        ar: "يتحمل ما يوجّه",
+        ar: "يتحمل بقدر ما يضرب",
       },
       {
         en: "Published detail is thin",
-        ar: "التفاصيل المنشورة قليلة",
+        ar: "التفاصيل المنشورة عنه شحيحة",
       },
     ],
     origin: {
       en: "The son of an immortal and a djinn, more than two hundred years old, who raises his far younger siblings and refuses to answer to the codename they gave him.",
-      ar: "ابن خالدٍ وجنّية، تجاوز عمره مئتي عام، يربّي إخوته الأصغر منه بكثير ويأبى أن يُنادى بالاسم الحركي الذي أطلقوه عليه.",
+      ar: "ابن خالدٍ وجنّية، تجاوز عمره مئتي عام، يربّي إخوته الأصغر منه بكثير، ويرفض أن يُنادى بالاسم الحركي الذي أطلقوه عليه.",
     },
     related: [{ id: "krakoa", kind: "ally" }],
   },
@@ -25751,22 +25751,22 @@ const cosmicTop: CharacterDraft[] = [
     powers: [
       {
         en: "Love, embodied across the universe",
-        ar: "الحب مجسّدًا في الكون كله",
+        ar: "الحب متجسدًا في الكون كله",
       },
       {
         en: "Moves what anyone feels, by being there",
-        ar: "تحرّك مشاعر أي أحد بحضورها",
+        ar: "تحرّك مشاعر أي أحد بمجرد حضورها",
       },
-      { en: "Immortal, and goes where she likes", ar: "خالدة، وتذهب حيث تشاء" },
+      { en: "Immortal, and goes where she likes", ar: "خالدة، وتمضي حيث تشاء" },
       {
         en: "Raised against the Infinity Gauntlet",
         ar: "استُدعيت في وجه قفاز اللانهاية",
       },
-      { en: "Paired against Sire Hate", ar: "مقابلة للسيد كره" },
+      { en: "Paired against Sire Hate", ar: "في مواجهة سيد الكراهية" },
     ],
     origin: {
       en: "The personification of love, who exists in balance with hate rather than in victory over it, because a universe that had only one of them would stop working.",
-      ar: "تجسيد الحب، توجد في توازن مع الكراهية لا في انتصار عليها، لأن كونًا فيه واحدة منهما فقط يتوقف عن العمل.",
+      ar: "تجسيد الحب، لا تنتصر على الكراهية بل توازنها، لأن كونًا لا يعرف إلا واحدة منهما سيكفّ عن العمل.",
     },
     related: [{ id: "sire-hate", kind: "enemy" }],
   },
@@ -25782,13 +25782,13 @@ const cosmicTop: CharacterDraft[] = [
     powers: [
       {
         en: "Hate, embodied across the universe",
-        ar: "الكره مجسّدًا في الكون كله",
+        ar: "الكراهية متجسدة في الكون كله",
       },
       {
         en: "Turns feeling to hostility by presence",
-        ar: "يقلب الشعور عداءً بحضوره",
+        ar: "يقلب المشاعر عداءً بمجرد حضوره",
       },
-      { en: "Immortal, and goes where he likes", ar: "خالد، ويذهب حيث يشاء" },
+      { en: "Immortal, and goes where he likes", ar: "خالد، ويمضي حيث يشاء" },
       {
         en: "Raised against the Infinity Gauntlet",
         ar: "استُدعي في وجه قفاز اللانهاية",
@@ -25797,7 +25797,7 @@ const cosmicTop: CharacterDraft[] = [
     ],
     origin: {
       en: "The personification of hate, and not a villain: he is one half of a pair that has to stay in balance, and he knows it better than most beings know anything.",
-      ar: "تجسيد الكراهية، وليس شريرًا: هو نصف ثنائي عليه أن يبقى متوازنًا، وهو يعلم ذلك أكثر مما تعلم أكثر الكائنات أيّ شيء.",
+      ar: "تجسيد الكراهية، وليس شريرًا: إنه نصف ثنائي لا بد أن يبقى في توازن، ويعرف ذلك أكثر مما تعرف معظم الكائنات أي شيء.",
     },
     related: [{ id: "mistress-love", kind: "enemy" }],
   },
@@ -25813,7 +25813,7 @@ const cosmicTop: CharacterDraft[] = [
     powers: [
       {
         en: "Warps reality and space-time alike",
-        ar: "تلوي الواقع والزمكان سواء",
+        ar: "تلوي الواقع والزمكان معًا",
       },
       {
         en: "Sees and shapes every possible future",
@@ -25821,18 +25821,18 @@ const cosmicTop: CharacterDraft[] = [
       },
       {
         en: "Bends probability and fate itself",
-        ar: "تثني الاحتمال والقدر نفسه",
+        ar: "تطوّع الاحتمالات والقدر ذاته",
       },
       {
         en: "Made the Silver Surfer live them all at once",
-        ar: "جعلت السيلفر سيرفر يعيشها كلها دفعة",
+        ar: "جعلت السيلفر سيرفر يعيشها كلها معًا",
       },
-      { en: "Outside multiversal time entirely", ar: "خارج زمن المتعدد كليًا" },
-      { en: "Her Heart is where it all sits", ar: "قلبها هو مستقر ذلك كله" },
+      { en: "Outside multiversal time entirely", ar: "خارج زمن الأكوان المتعددة تمامًا" },
+      { en: "Her Heart is where it all sits", ar: "قلبها هو مستودع ذلك كله" },
     ],
     origin: {
       en: "A being from a universe four cosmoses ago who collects possibilities that were never taken, and who sits outside the hierarchy entirely rather than above or below it.",
-      ar: "كائنة من كونٍ يسبق هذا بأربعة أكوان، تجمع الاحتمالات التي لم تُسلك قط، وتقف خارج التسلسل كليًا لا فوقه ولا تحته.",
+      ar: "كائنة من كون سبق كوننا بأربعة أكوان، تجمع الاحتمالات التي لم تتحقق قط، وتقف خارج التسلسل الكوني تمامًا، لا فوقه ولا تحته.",
     },
     related: [{ id: "the-living-tribunal", kind: "ally" }],
   },
@@ -25852,16 +25852,16 @@ const cosmicTop: CharacterDraft[] = [
          scored zero, above Legion at 270 and Jean Grey at 182, and if either
          ever lost its slot in the head it would fall to the floor of the
          corpus. */
-      { en: "The Uni-Power, briefly total", ar: "قوة الوحدة، كاملة لبرهة" },
-      { en: "Rewrites matter and energy", ar: "تعيد كتابة المادة والطاقة" },
-      { en: "No known upper limit", ar: "لا حدّ أعلى معروف" },
-      { en: "The Uni-Power picks a host", ar: "قوة الوحدة تختار حاملًا" },
-      { en: "Anyone at all, briefly", ar: "أي أحد كان، لبرهة" },
-      { en: "Leaves when the job is done", ar: "ترحل متى انتهى العمل" },
+      { en: "The Uni-Power, briefly total", ar: "قوة الوحدة، مطلقة لبرهة" },
+      { en: "Rewrites matter and energy", ar: "تعيد صياغة المادة والطاقة" },
+      { en: "No known upper limit", ar: "لا حدّ أعلى معروف لها" },
+      { en: "The Uni-Power picks a host", ar: "قوة الوحدة تختار من يحملها" },
+      { en: "Anyone at all, briefly", ar: "أي إنسان كان، لفترة قصيرة" },
+      { en: "Leaves when the job is done", ar: "ترحل متى أنجزت المهمة" },
     ],
     origin: {
       en: "Not a person but a power that finds whoever is needed, gives them what the moment requires, and leaves. It has been a child, a mechanic and Spider-Man.",
-      ar: "ليس شخصًا بل قوة تجد من تحتاجه، فتمنحه ما تقتضيه اللحظة ثم تمضي. كانت طفلًا وميكانيكيًا وسبايدرمان.",
+      ar: "ليس شخصًا بل قوة تعثر على من تحتاج إليه، فتمنحه ما تتطلبه اللحظة ثم ترحل. حلّت من قبل في طفل وميكانيكي وفي سبايدر مان.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -25877,15 +25877,15 @@ const cosmicTop: CharacterDraft[] = [
     powers: [
       {
         en: "Planet-scale energy and reality control",
-        ar: "تحكم بالطاقة والواقع بمقياس كوكبي",
+        ar: "يتحكم بالطاقة والواقع على مستوى كوكب",
       },
       {
         en: "Telepathy over every mind on Earth",
-        ar: "تخاطر مع كل عقل على الأرض",
+        ar: "تخاطر يبلغ كل عقل على الأرض",
       },
       {
         en: "Disintegrates whoever it judges unfit",
-        ar: "يفتّت كل من يحكم بعدم جدارته",
+        ar: "يفتّت كل من يراه غير جدير",
       },
       { en: "Woke inside its own corpse", ar: "استيقظ داخل جثته" },
       { en: "Its blood became life on Earth", ar: "صار دمه حياةً على الأرض" },
@@ -25896,7 +25896,7 @@ const cosmicTop: CharacterDraft[] = [
     ],
     origin: {
       en: "The Celestial whose corpse fell to Earth and whose blood is why anything here mutated at all, and who woke long enough to judge the planet it accidentally created.",
-      ar: "السماويّ الذي سقطت جثته على الأرض وكان دمه سبب أي طفرة هنا، واستيقظ ما يكفي ليحاكم الكوكب الذي خلقه مصادفة.",
+      ar: "السماويّ الذي سقطت جثته على الأرض، ودمه هو سبب كل طفرة حدثت هنا، واستيقظ مدة تكفي ليحاكم الكوكب الذي خلقه دون قصد.",
     },
     related: [{ id: "arishem", kind: "family" }],
   },
@@ -25913,7 +25913,7 @@ const cosmicTop: CharacterDraft[] = [
       { en: "Killed the Living Tribunal", ar: "قتل المحكمة الحيّة" },
       {
         en: "Master Order and Lord Chaos, fused",
-        ar: "سيد النظام وربّ الفوضى، مندمجين",
+        ar: "سيد النظام وسيد الفوضى في كيان واحد",
       },
       {
         en: "Warps reality, time, space and soul",
@@ -25921,14 +25921,14 @@ const cosmicTop: CharacterDraft[] = [
       },
       {
         en: "Near-omnipresent and nigh-omniscient",
-        ar: "شبه حاضر في كل مكان وشبه عليم",
+        ar: "يكاد يكون في كل مكان ويعلم كل شيء",
       },
       { en: "Murdered the last of the Celestials", ar: "قتل آخر السماويين" },
-      { en: "Unmade by Galactus in the end", ar: "فكّكه غالاكتوس في النهاية" },
+      { en: "Unmade by Galactus in the end", ar: "أفناه جالاكتوس في النهاية" },
     ],
     origin: {
       en: "A cosmic being concerned with which authority governs what, and who turns up mainly to say that a matter belongs to a different court than the one hearing it.",
-      ar: "كائن كوني معنيّ بأي سلطة تحكم أي شيء، ويظهر غالبًا ليقول إن المسألة تخصّ محكمة غير التي تنظر فيها.",
+      ar: "كائن كوني يشغله سؤال أي سلطة تحكم ماذا، ولا يظهر غالبًا إلا ليقول إن المسألة من اختصاص محكمة غير التي تنظرها.",
     },
     related: [{ id: "the-living-tribunal", kind: "ally" }],
   },
@@ -25942,25 +25942,25 @@ const cosmicTop: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Cosmic Being",
     powers: [
-      { en: "Power to match Galactus himself", ar: "قوة تضاهي غالاكتوس نفسه" },
+      { en: "Power to match Galactus himself", ar: "قوة تضاهي قوة جالاكتوس نفسه" },
       {
         en: "Beat Galactus and the Silver Surfer",
-        ar: "هزمت غالاكتوس والسيلفر سيرفر",
+        ar: "هزمت جالاكتوس والسيلفر سيرفر",
       },
       {
         en: "Culls whatever creation got wrong",
-        ar: "تنقّي ما أخطأ فيه الخلق",
+        ar: "تمحو ما أخطأ فيه الخلق",
       },
       {
         en: "Planet-breaking strength, and blasts",
-        ar: "قوة تكسر الكواكب، وطلقات",
+        ar: "قوة تحطم الكواكب، وطلقات طاقة",
       },
-      { en: "Older than most abstracts", ar: "أقدم من معظم المجرّدات" },
-      { en: "Holds every grief there is", ar: "تحمل كل حزن موجود" },
+      { en: "Older than most abstracts", ar: "أقدم من معظم الكيانات المجرّدة" },
+      { en: "Holds every grief there is", ar: "تحمل كل حزن في الوجود" },
     ],
     origin: {
       en: "A cosmic being who carries the sorrow of everything that has ever suffered, and who shields what she pities rather than avenging it.",
-      ar: "كائنة كونية تحمل حزن كل ما تألّم يومًا، وتحمي ما ترثي له بدل أن تنتقم له.",
+      ar: "كائنة كونية تحمل حزن كل من تألّم يومًا، وتحمي ما تشفق عليه بدلًا من أن تنتقم له.",
     },
     related: [{ id: "eternity", kind: "ally" }],
   },
@@ -25983,21 +25983,21 @@ const cosmicTop: CharacterDraft[] = [
       { en: "The weakest of the Proemial Gods", ar: "أضعف الآلهة الأوّلية" },
       {
         en: "Built to watch, and forbidden to act",
-        ar: "خُلق ليراقب ومُنع من الفعل",
+        ar: "خُلق ليراقب ومُنع من التدخل",
       },
       {
         en: "Monitors the balance, and only that",
-        ar: "يرصد التوازن، لا أكثر",
+        ar: "يرصد التوازن ولا شيء سواه",
       },
       {
         en: "The most vulnerable of his siblings",
-        ar: "الأكثر هشاشة بين إخوته",
+        ar: "أكثر إخوته عرضة للأذى",
       },
       { en: "Died imprisoned in the Kyln", ar: "مات سجينًا في الكيلن" },
     ],
     origin: {
       en: "A cosmic overseer who acts on the Living Tribunal's behalf in matters too small for it and too large for anybody else, and who is almost never seen doing it.",
-      ar: "مشرف كوني يتصرف نيابة عن المحكمة الحية في أمور أصغر من أن تتولاها وأكبر من أن يتولاها سواه، ولا يكاد يُرى وهو يفعل.",
+      ar: "مشرف كوني ينوب عن المحكمة الحيّة في أمور أصغر من أن تشغلها وأكبر من أن يتولاها غيره، ولا يكاد أحد يراه وهو يؤدي عمله.",
     },
     related: [{ id: "the-living-tribunal", kind: "ally" }],
   },
@@ -26014,25 +26014,25 @@ const cosmicTop: CharacterDraft[] = [
       { en: "At the top of the cosmic hierarchy", ar: "على قمة الهرم الكوني" },
       {
         en: "The Celestials call HIM the One Above All",
-        ar: "السماويون يسمّونه هو الأعلى فوق الجميع",
+        ar: "يسمّيه السماويون الواحد فوق الجميع",
       },
       {
         en: "Every judged world's life-force flows to him",
-        ar: "تتدفق إليه أرواح كل عالم يُحاكم",
+        ar: "إليه تتدفق أرواح العوالم المحكوم عليها",
       },
       {
         en: "Celestials, Watchers and the Horde serve",
-        ar: "يخدمه السماويون والمراقبون والحشد",
+        ar: "يخدمه السماويون والمُراقبون والحشد",
       },
       {
         en: "Turns up casually, as a man called Jack",
-        ar: "يظهر عابرًا كرجل اسمه جاك",
+        ar: "يظهر عابرًا في هيئة رجل يُدعى جاك",
       },
-      { en: "Undefined on purpose", ar: "غير محدّد عمدًا" },
+      { en: "Undefined on purpose", ar: "غامض عن قصد" },
     ],
     origin: {
       en: "A being that gives orders to Celestials and abstracts alike, and which may be an aspect of the One-Above-All wearing another face. Nothing published settles it.",
-      ar: "كائن يصدر الأوامر إلى السماويين والمجرّدات على السواء، وقد يكون وجهًا آخر للأعلى فوق الجميع. ولا شيء منشور يحسم ذلك.",
+      ar: "كائن يأمر السماويين والكيانات المجرّدة على حد سواء، وقد يكون وجهًا آخر للواحد فوق الجميع. ولا شيء مما نُشر يحسم ذلك.",
     },
     related: [{ id: "the-one-above-all", kind: "ally" }],
   },
@@ -26049,7 +26049,7 @@ const cosmicTop: CharacterDraft[] = [
     powers: [
       {
         en: "An entire reality, awake and aware",
-        ar: "واقع بأكمله، مستيقظ وواعٍ",
+        ar: "واقع بأكمله، يقظ وواعٍ",
       },
       {
         en: "Near-omnipotent inside the first cosmos",
@@ -26057,18 +26057,18 @@ const cosmicTop: CharacterDraft[] = [
       },
       {
         en: "Made the first Celestials, and the Aspirants",
-        ar: "صنع أول السماويين والطامحين",
+        ar: "صنع أوائل السماويين والطامحين",
       },
       {
         en: "Chained and nearly devoured Eternity",
-        ar: "قيّد الأبدية وكاد يلتهمها",
+        ar: "قيّد الأزَل وكاد يلتهمه",
       },
-      { en: "Grew back after being shattered", ar: "نما من جديد بعد أن تحطّم" },
+      { en: "Grew back after being shattered", ar: "عاد ونما بعد أن تحطّم" },
       { en: "Wants to be alone again", ar: "يريد أن يعود وحيدًا" },
     ],
     origin: {
       en: "The very first universe, which made itself company and was then divided when that company rebelled. Everything since, including the multiverse, is the argument continuing.",
-      ar: "أول كون على الإطلاق، صنع لنفسه رفقة ثم انقسم حين تمرّدت تلك الرفقة. وكل ما تلا، بما فيه الكون المتعدد، هو استمرار للخصام.",
+      ar: "أول كون على الإطلاق، صنع لنفسه رفقة ثم انقسم حين تمرّدت عليه. وكل ما جاء بعده، والأكوان المتعددة معه، ليس إلا امتدادًا لذلك الخصام.",
     },
     /* Pointed at Arishem, who is a Celestial this corpus actually holds.
        There is no group record for the Celestials and inventing one to hang
@@ -26087,29 +26087,29 @@ const cosmicTop: CharacterDraft[] = [
     powers: [
       {
         en: "Reality warping across the whole multiverse",
-        ar: "لَيّ الواقع عبر المتعدد بأكمله",
+        ar: "يلوون الواقع في الأكوان المتعددة كلها",
       },
       {
         en: "Create and destroy universes at will",
-        ar: "يخلقون ويدمّرون أكوانًا كما يشاؤون",
+        ar: "يخلقون الأكوان ويدمّرونها كما يشاؤون",
       },
       {
         en: "Killed nearly the entire abstract hierarchy",
-        ar: "قتلوا هرم المجرّدات كله تقريبًا",
+        ar: "قتلوا هرم الكيانات المجرّدة كله تقريبًا",
       },
       {
         en: "Built the Molecule Men as one bomb",
-        ar: "صنعوا رجال الجزيء قنبلةً واحدة",
+        ar: "صنعوا رجال الجزيئات ليكونوا قنبلة واحدة",
       },
       { en: "Exist outside space and time", ar: "يوجدون خارج المكان والزمان" },
       {
         en: "Enormous power, and no omniscience",
-        ar: "قوة هائلة، وبلا علم مطلق",
+        ar: "قوة هائلة، لكن بلا علم مطلق",
       },
     ],
     origin: {
       en: "A race from outside the multiverse entirely, who treated all of creation as a laboratory and ended the experiment by killing the beings that hold it together.",
-      ar: "جنس من خارج الكون المتعدد كليًا، عاملوا الخلق كله مختبرًا، وأنهوا التجربة بقتل الكائنات التي تمسكه.",
+      ar: "جنس من خارج الأكوان المتعددة تمامًا، عامل الخلق كله كمختبر، ثم أنهى التجربة بقتل الكائنات التي تحفظ تماسكه.",
     },
     related: [{ id: "molecule-man", kind: "enemy" }],
   },
@@ -26162,32 +26162,32 @@ const collectives: CharacterDraft[] = [
     powers: [
       {
         en: "Reality warping on a cosmic scale",
-        ar: "لَيّ الواقع على مقياس كوني",
+        ar: "يلوي الواقع على مقياس كوني",
       },
       {
         en: "Rewrites matter, energy, space and time",
-        ar: "يعيد كتابة المادة والطاقة والزمكان",
+        ar: "يعيد صياغة المادة والطاقة والزمكان",
       },
       {
         en: "The Beyonder and Molecule Man, merged",
-        ar: "البيونداير ورجل الجزيء، مندمجين",
+        ar: "البِيونْدر ورجل الجزيئات في كيان واحد",
       },
       {
         en: "Two halves of one incomplete Cube",
-        ar: "نصفا مكعب واحد غير مكتمل",
+        ar: "نصفا مكعب واحد لم يكتمل",
       },
       {
         en: "Near-limitless energy from the Beyond",
-        ar: "طاقة شبه لا محدودة من الوراء",
+        ar: "طاقة شبه لا محدودة من عالم الما وراء",
       },
       {
         en: "Kubik taught it how to be a person",
-        ar: "علّمه كوبيك كيف يكون شخصًا",
+        ar: "علّمه كوبيك كيف يكون إنسانًا",
       },
     ],
     origin: {
       en: "The Cosmic Cube that formed when the Beyonder and Molecule Man merged, which expelled them both and became its own being. It took a female form deliberately, hoping to avoid what its previous incarnation had been.",
-      ar: "المكعب الكوني الذي تكوّن حين اندمج البيوندر ومولكيول مان، فطردهما وصار كائنًا قائمًا بذاته. واتخذ هيئة أنثوية عن قصد، رجاء أن يتجنّب ما كانه في تجسّده السابق.",
+      ar: "المكعب الكوني الذي تشكّل حين اندمج البِيونْدر ورجل الجزيئات، فطردهما وصار كائنًا مستقلًا. واختار هيئة أنثى عن قصد، أملًا في ألا يعود إلى ما كانه في تجسده السابق.",
     },
     related: [
       { id: "the-beyonder", kind: "variant" },
@@ -26210,13 +26210,13 @@ const collectives: CharacterDraft[] = [
         en: "Creates and destroys on a cosmic scale",
         ar: "يخلق ويدمّر على مقياس كوني",
       },
-      { en: "Grants immortality to its Avatar", ar: "يمنح الخلود لمُتجسّده" },
-      { en: "Opposed to science", ar: "مقابل للعلم" },
-      { en: "Refuses an intermediary", ar: "يرفض وسيطًا" },
+      { en: "Grants immortality to its Avatar", ar: "يمنح الخلود للأفاتار" },
+      { en: "Opposed to science", ar: "نقيض العلم" },
+      { en: "Refuses an intermediary", ar: "يرفض أي وسيط" },
     ],
     origin: {
       en: "The abstract that governs everything magical and strange. It and its opposite are the only pair in the hierarchy with no intermediary between them, because neither will accept one.",
-      ar: "المجرّدة التي تحكم كل ما هو سحري وغريب. وهي ونقيضها الثنائي الوحيد في التسلسل بلا وسيط بينهما، لأن أيًّا منهما لا يقبل وسيطًا.",
+      ar: "الكيان المجرّد الذي يحكم كل ما هو سحري وغريب. وهو ونقيضه الثنائي الوحيد في التسلسل الكوني بلا وسيط بينهما، لأن أيًّا منهما لا يقبل بوسيط.",
     },
     related: [{ id: "natural-order", kind: "enemy" }],
   },
@@ -26236,15 +26236,15 @@ const collectives: CharacterDraft[] = [
       },
       {
         en: "Ran experiments on disposable ones",
-        ar: "أجرى تجاربه على أكوان تُستهلك",
+        ar: "أجرى تجاربه على أكوان يمكن الاستغناء عنها",
       },
       { en: "Governs science itself", ar: "يحكم العلم نفسه" },
-      { en: "A hundred Centivars act for it", ar: "مئة سنتيفار يعملون باسمه" },
-      { en: "Balanced against The-Powers-That-Be", ar: "موازن لأصحاب النفوذ" },
+      { en: "A hundred Centivars act for it", ar: "مئة من السنتيفار يعملون باسمه" },
+      { en: "Balanced against The-Powers-That-Be", ar: "في توازن مع القوى القائمة" },
     ],
     origin: {
       en: "The abstract that governs science and the measurable, which has created entire universes purely to run experiments in. It and magic have kept a truce for millennia and like each other no better for it.",
-      ar: "المجرّد الذي يحكم العلم والمقيس، وقد خلق أكوانًا بأكملها لمجرّد إجراء التجارب فيها. وقد حافظ هو والسحر على هدنة آلاف السنين ولم يزدد أيّ منهما حبًّا للآخر.",
+      ar: "الكيان المجرّد الذي يحكم العلم وكل ما يمكن قياسه، وقد خلق أكوانًا كاملة لا لشيء إلا لإجراء تجاربه فيها. وبينه وبين السحر هدنة منذ آلاف السنين، لم تزد أيًّا منهما ودًّا للآخر.",
     },
     related: [{ id: "powers-that-be", kind: "enemy" }],
   },
@@ -26260,7 +26260,7 @@ const collectives: CharacterDraft[] = [
     powers: [
       {
         en: "Weighs whether a reality continues",
-        ar: "يزن إن كان لواقعٍ أن يستمر",
+        ar: "يزن ما إذا كان لواقعٍ أن يبقى",
       },
       {
         en: "Stands between judgement and nothing",
@@ -26268,20 +26268,20 @@ const collectives: CharacterDraft[] = [
       },
       {
         en: "Speaks for the Tribunal and Oblivion",
-        ar: "ينطق باسم المحكمة والنسيان",
+        ar: "ينطق باسم المحكمة والعدم",
       },
       {
         en: "Serves both, answers to neither",
-        ar: "يخدم الاثنين، ولا يتبع أحدًا",
+        ar: "يخدم الاثنين ولا يتبع أيًّا منهما",
       },
       {
         en: "Numbers and sorts all who seek them",
-        ar: "يعدّ ويرتّب كل من يقصدهما",
+        ar: "يحصي ويفرز كل من يقصدهما",
       },
     ],
     origin: {
       en: "The intermediary between the Living Tribunal and Oblivion, carrying messages between the thing that judges everything and the thing that would end it.",
-      ar: "الوسيط بين المحكمة الحية والعدم، يحمل الرسائل بين ما يقضي في كل شيء وما ينهيه.",
+      ar: "الوسيط بين المحكمة الحيّة والعدم، يحمل الرسائل بين من يحكم في كل شيء ومن قد ينهيه.",
     },
     related: [
       { id: "the-living-tribunal", kind: "ally" },
@@ -26301,24 +26301,24 @@ const collectives: CharacterDraft[] = [
       { en: "Stands between time and space", ar: "يقف بين الزمان والمكان" },
       {
         en: "Intermediary for Eternity and Infinity",
-        ar: "وسيط بين الأزل واللانهاية",
+        ar: "وسيط بين الأزَل واللانهاية",
       },
       {
         en: "Carries out what the two of them will",
-        ar: "ينفّذ ما تريده الاثنتان",
+        ar: "ينفّذ مشيئتهما معًا",
       },
       {
         en: "Summoned to face the Phoenix itself",
-        ar: "استُدعي لمواجهة الفينيق نفسه",
+        ar: "استُدعي لمواجهة قوة العنقاء نفسها",
       },
       {
         en: "What he can do is mostly unrecorded",
-        ar: "أكثر ما يقدر عليه غير مدوَّن",
+        ar: "معظم قدراته لم يُدوَّن",
       },
     ],
     origin: {
       en: "The intermediary between Eternity and Infinity, which is to say between all of time and all of space, and belongs entirely to neither.",
-      ar: "الوسيط بين الأزل واللانهاية، أي بين الزمان كله والمكان كله، ولا ينتمي إلى أيّ منهما كليًا.",
+      ar: "الوسيط بين الأزَل واللانهاية، أي بين الزمان كله والمكان كله، ولا ينتمي تمامًا إلى أيّ منهما.",
     },
     related: [
       { id: "eternity", kind: "ally" },
@@ -26344,7 +26344,7 @@ const collectives: CharacterDraft[] = [
     ],
     origin: {
       en: "The mortal chosen to represent The-Powers-That-Be in the world, currently a man called Wyn, whose authority is borrowed and whose judgement is entirely his own.",
-      ar: "الفاني المختار ليمثّل القوى القائمة في العالم، وهو حاليًا رجل يُدعى وِن، سلطته مستعارة وحكمه له وحده.",
+      ar: "الفاني الذي اختير ليمثّل القوى القائمة في العالم، وهو حاليًا رجل يُدعى وِن، سلطته مستعارة، أما حكمه فملكه وحده.",
     },
     related: [{ id: "powers-that-be", kind: "ally" }],
   },
@@ -26360,13 +26360,13 @@ const collectives: CharacterDraft[] = [
     /* A mystical object or rite, not equipment. */
     magicSchools: ["eldritch"],
     powers: [
-      { en: "A hundred of them at once", ar: "مئة منهم في آن" },
-      { en: "Represent the natural order", ar: "يمثلون النظام الطبيعي" },
-      { en: "Replaced as they die", ar: "يُستبدلون متى ماتوا" },
+      { en: "A hundred of them at once", ar: "مئة منهم في آن واحد" },
+      { en: "Represent the natural order", ar: "يمثّلون النظام الطبيعي للأشياء" },
+      { en: "Replaced as they die", ar: "يحلّ غيرهم محلهم متى ماتوا" },
     ],
     origin: {
       en: "The hundred mortals who represent The-Natural-Order-of-Things, always exactly a hundred, each replaced the moment one of them dies.",
-      ar: "المئة من الفانين الذين يمثلون النظام الطبيعي للأشياء، مئة بالضبط دائمًا، ويُستبدل كلٌّ منهم لحظة موته.",
+      ar: "مئة من الفانين يمثّلون النظام الطبيعي للأشياء، عددهم مئة بالضبط دائمًا، وكلما مات أحدهم حلّ غيره محله في اللحظة نفسها.",
     },
     related: [{ id: "natural-order", kind: "ally" }],
   },
@@ -26382,22 +26382,22 @@ const collectives: CharacterDraft[] = [
     powers: [
       {
         en: "Rewrites matter, energy, space and time",
-        ar: "يعيد كتابة المادة والطاقة والزمكان",
+        ar: "يعيد صياغة المادة والطاقة والزمكان",
       },
-      { en: "Grants whatever the holder wishes", ar: "يحقق ما يتمناه حامله" },
+      { en: "Grants whatever the holder wishes", ar: "يحقق كل ما يتمناه حامله" },
       {
         en: "Doom believed one could take a universe",
-        ar: "ظنّ دووم أن واحدًا يكفي لكون",
+        ar: "رأى دكتور دووم أن واحدًا يكفي لامتلاك كون",
       },
       {
         en: "Grows a mind if left alone long enough",
-        ar: "ينبت عقلًا إن تُرك وحده طويلًا",
+        ar: "ينمو له عقل إن تُرك طويلًا",
       },
-      { en: "Becomes whoever held it last", ar: "يصير من حمله آخرًا" },
+      { en: "Becomes whoever held it last", ar: "يتقمص آخر من حمله" },
     ],
     origin: {
       en: "A device that reshapes reality to match a wish, and which is not inert: left long enough, a Cube develops a mind and stops being a tool.",
-      ar: "أداة تعيد تشكيل الواقع بما يوافق أمنية، وهي ليست جامدة: إن تُرك المكعب طويلًا نما له عقل وكفّ عن كونه أداة.",
+      ar: "أداة تعيد تشكيل الواقع وفق أمنية حاملها، وهي ليست جمادًا: إن تُرك المكعب مدة كافية نما له عقل وكفّ عن كونه أداة.",
     },
     related: [{ id: "red-skull", kind: "enemy" }],
   },
@@ -26419,13 +26419,13 @@ const collectives: CharacterDraft[] = [
         en: "Rewrites the laws of time and space",
         ar: "يعيد كتابة قوانين الزمان والمكان",
       },
-      { en: "Grants any wish, at any scale", ar: "يحقق أي أمنية، بأي مقياس" },
-      { en: "Learns what a person is", ar: "يتعلّم ما يكونه الإنسان" },
-      { en: "Taught by the Shaper", ar: "علّمه المُشكِّل" },
+      { en: "Grants any wish, at any scale", ar: "يحقق أي أمنية مهما بلغ حجمها" },
+      { en: "Learns what a person is", ar: "يتعلّم معنى أن يكون إنسانًا" },
+      { en: "Taught by the Shaper", ar: "علّمه صائغ العوالم" },
     ],
     origin: {
       en: "A Cosmic Cube that achieved awareness and had to be taught what people are, by another Cube that had already gone through it.",
-      ar: "مكعب كوني بلغ الوعي فاحتاج أن يُعلَّم ما هم الناس، على يد مكعب آخر سبقه إلى ذلك.",
+      ar: "مكعب كوني بلغ الوعي، فكان لا بد أن يتعلّم ما البشر من مكعب آخر مرّ بالتجربة نفسها قبله.",
     },
     related: [
       { id: "shaper-of-worlds", kind: "family" },
@@ -26444,25 +26444,25 @@ const collectives: CharacterDraft[] = [
     powers: [
       {
         en: "Reshapes matter, energy and whole worlds",
-        ar: "يعيد تشكيل المادة والطاقة وعوالم",
+        ar: "يعيد تشكيل المادة والطاقة والعوالم",
       },
       {
         en: "Builds a reality out of someone's dream",
-        ar: "يبني واقعًا من حلم أحدهم",
+        ar: "يبني واقعًا كاملًا من حلم أحدهم",
       },
       {
         en: "Creates beings, and places to keep them",
-        ar: "يخلق كائنات وأماكن تسعها",
+        ar: "يخلق كائنات وأماكن تأويها",
       },
       {
         en: "Cube energy, and nearly no limit to it",
-        ar: "طاقة مكعب، ولا حدّ لها تقريبًا",
+        ar: "طاقة المكعب، بلا حدود تقريبًا",
       },
-      { en: "Needs a dreamer to work", ar: "يحتاج حالمًا ليعمل" },
+      { en: "Needs a dreamer to work", ar: "يحتاج إلى حالم كي يعمل" },
     ],
     origin: {
       en: "A Cosmic Cube that became a being, which now remakes worlds out of whatever a dreamer gives it, and cannot create anything without somebody to dream it first.",
-      ar: "مكعب كوني صار كائنًا، يعيد صنع العوالم مما يعطيه إياه حالم، ولا يقدر أن يخلق شيئًا دون من يحلم به أولًا.",
+      ar: "مكعب كوني صار كائنًا، يعيد تشكيل العوالم من أحلام من يحلم، ولا يستطيع أن يخلق شيئًا ما لم يحلم به أحدٌ أولًا.",
     },
     related: [{ id: "cosmic-cube", kind: "variant" }],
   },
@@ -26476,25 +26476,25 @@ const collectives: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Cosmic Force",
     powers: [
-      { en: "Every spider-totem draws on it", ar: "كل طوطم عنكبوت يستمد منها" },
-      { en: "A lattice in five dimensions", ar: "شبكة في خمسة أبعاد" },
-      { en: "Touches and connects every reality", ar: "تمسّ كل واقع وتربطه" },
+      { en: "Every spider-totem draws on it", ar: "كل طوطم عنكبوتي يستمد منها" },
+      { en: "A lattice in five dimensions", ar: "شبكة من خمسة أبعاد" },
+      { en: "Touches and connects every reality", ar: "تلامس كل واقع وتصله بغيره" },
       {
         en: "Travel between worlds along its strands",
-        ar: "سفر بين العوالم عبر خيوطها",
+        ar: "سفر بين العوالم على خيوطها",
       },
       {
         en: "Grants foresight to whoever is attuned",
-        ar: "تمنح الاستبصار لمن يتناغم معها",
+        ar: "تمنح البصيرة لمن يتناغم معها",
       },
       {
         en: "Sentient, and its heart can be reached",
-        ar: "واعية، ويمكن بلوغ قلبها",
+        ar: "واعية، ويمكن الوصول إلى قلبها",
       },
     ],
     origin: {
       en: "The structure connecting every spider-totem across every reality, which is why the Inheritors hunt spiders and why killing one is felt everywhere.",
-      ar: "البنية التي تربط كل طوطم عنكبوتي عبر كل واقع، ولذلك يصطاد الورثة العناكب، ولذلك يُحسّ بمقتل واحد في كل مكان.",
+      ar: "البنية التي تصل كل طوطم عنكبوتي عبر كل واقع، ولهذا يصطاد الورثة العناكب، ولهذا يتردد صدى مقتل أي منها في كل مكان.",
     },
     related: [{ id: "spider-man", kind: "ally" }],
   },
@@ -26515,11 +26515,11 @@ const collectives: CharacterDraft[] = [
       },
       { en: "Shapes what the Web holds", ar: "يشكّل ما تحمله الشبكة" },
       { en: "Chained to a loom", ar: "مقيّد إلى نول" },
-      { en: "Was Karn all along", ar: "كان كارن طوال الوقت" },
+      { en: "Was Karn all along", ar: "كان كارن منذ البداية" },
     ],
     origin: {
       en: "The being that weaves the Great Web, kept chained to the loom by the Inheritors, and revealed to be one of their own family taken out of time.",
-      ar: "الكائن الذي ينسج الشبكة الكبرى، أبقاه الورثة مقيّدًا إلى النول، وتبيّن أنه من عائلتهم نفسها أُخذ من الزمن.",
+      ar: "الكائن الذي ينسج شبكة القدر الكبرى، أبقاه الورثة مقيّدًا إلى النول، ثم تبيّن أنه واحد من عائلتهم انتُزع من زمنه.",
     },
     related: [
       { id: "karn", kind: "variant" },
@@ -26536,18 +26536,18 @@ const collectives: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Cosmic Being",
     powers: [
-      { en: "Three gods acting as one", ar: "ثلاثة آلهة تعمل كواحد" },
-      { en: "The source of all white magic", ar: "منبع كل السحر الأبيض" },
+      { en: "Three gods acting as one", ar: "ثلاثة آلهة تعمل ككيان واحد" },
+      { en: "The source of all white magic", ar: "منبع السحر الأبيض كله" },
       {
         en: "Omniscience, magnified together",
-        ar: "علم كلي، يتضاعف باجتماعهم",
+        ar: "علم كلي يتضاعف باجتماعهم",
       },
-      { en: "Every sorcerer draws on them", ar: "كل ساحر يستمد منهم" },
-      { en: "Agamotto, Oshtur, Hoggoth", ar: "أغاموتو، أوشتور، هوغوث" },
+      { en: "Every sorcerer draws on them", ar: "كل ساحر يستمد قوته منهم" },
+      { en: "Agamotto, Oshtur, Hoggoth", ar: "أجاموتو وأوشتور وهوغوث" },
     ],
     origin: {
       en: "The trinity every sorcerer swears by, three separate beings who answer as one when invoked and who each have their own record and their own reasons.",
-      ar: "الثالوث الذي يقسم به كل ساحر، ثلاثة كائنات منفصلة تجيب كواحد متى استُنجد بها، ولكلٍّ منها سجلّه وأسبابه.",
+      ar: "الثالوث الذي يُقسم به كل ساحر: ثلاثة كائنات مستقلة تستجيب ككيان واحد متى استُدعيت، ولكلٍّ منها تاريخه ودوافعه.",
     },
     related: [
       { id: "agamotto", kind: "family" },
@@ -26568,17 +26568,17 @@ const collectives: CharacterDraft[] = [
     powers: [
       {
         en: "Their leader outclaims Doctor Strange",
-        ar: "زعيمهم يزعم تفوقه على سترينج",
+        ar: "زعيمهم يدّعي التفوق على دكتور سترينج",
       },
-      { en: "The Nameless One cannot be killed", ar: "بلا اسم لا يمكن قتله" },
-      { en: "Dark magic, and strength with it", ar: "سحر أسود، وقوة معه" },
+      { en: "The Nameless One cannot be killed", ar: "«الذي بلا اسم» لا يُقتل" },
+      { en: "Dark magic, and strength with it", ar: "سحر أسود وقوة تصحبه" },
       { en: "Gateways between worlds", ar: "بوابات بين العوالم" },
       { en: "Ruled Earth before people", ar: "حكموا الأرض قبل البشر" },
-      { en: "Their power wanes, and they retreat", ar: "تخبو قوتهم فينسحبون" },
+      { en: "Their power wanes, and they retreat", ar: "تخبو قوتهم فيتراجعون" },
     ],
     origin: {
       en: "A race of demons that ruled this world before humanity and were banished from it, who cannot return unless somebody here opens the door for them.",
-      ar: "جنس من الشياطين حكم هذا العالم قبل البشر ثم نُفي منه، ولا يقدرون على العودة ما لم يفتح لهم أحدٌ من هنا الباب.",
+      ar: "جنس من الشياطين حكم هذا العالم قبل البشر ثم نُفي منه، ولا سبيل له إلى العودة ما لم يفتح له أحد من هنا الباب.",
     },
     related: [{ id: "doctor-strange", kind: "enemy" }],
   },
@@ -26593,25 +26593,25 @@ const collectives: CharacterDraft[] = [
     species: "Demon",
     magicSchools: ["infernal"],
     powers: [
-      { en: "Warp a universe, then consume it", ar: "يلوون كونًا ثم يلتهمونه" },
+      { en: "Warp a universe, then consume it", ar: "يلوون الكون ثم يلتهمونه" },
       {
         en: "Make all life grow like a cancer",
-        ar: "يجعلون كل حياة تنمو كالسرطان",
+        ar: "يجعلون الحياة تتفشى كالسرطان",
       },
       {
         en: "Bodies spread across many dimensions",
-        ar: "أجسادهم ممتدة عبر أبعاد كثيرة",
+        ar: "أجسادهم ممتدة عبر أبعاد عديدة",
       },
       {
         en: "Possess and corrupt whatever they touch",
-        ar: "يتلبّسون ويفسدون ما يمسّونه",
+        ar: "يتلبّسون ما يمسّونه ويفسدونه",
       },
       { en: "Cannot truly die, and come back", ar: "لا يموتون حقًا، ويعودون" },
       { en: "Real Death weakens them", ar: "الموت الحقيقي يضعفهم" },
     ],
     origin: {
       en: "The powers behind a reality where Death itself was killed, leaving life to grow without limit until nothing could die and everything was in agony.",
-      ar: "القوى الكامنة وراء واقع قُتل فيه الموت نفسه، فتركت الحياة تنمو بلا حدّ حتى لم يعد شيء يموت وصار كل شيء في عذاب.",
+      ar: "القوى الكامنة وراء واقع قُتل فيه الموت نفسه، فنمت الحياة بلا حدود حتى لم يعد شيء قادرًا على الموت، وصار كل شيء يتعذب.",
     },
     related: [{ id: "thanos", kind: "enemy" }],
   },
@@ -26640,19 +26640,19 @@ const collectives: CharacterDraft[] = [
          down. */
       {
         en: "Full Celestial power, at universal scale",
-        ar: "قوة سماوية كاملة، بمقياس كوني",
+        ar: "قوة سماوية كاملة بمقياس كوني",
       },
       {
         en: "Built the Godkiller, and killed billions",
-        ar: "بنوا قاتل الآلهة، وقتلوا المليارات",
+        ar: "صنعوا قاتل الآلهة وأبادوا المليارات",
       },
       {
         en: "Nearly drove the Celestials extinct",
-        ar: "كادوا يبيدون السماويين",
+        ar: "كادوا يفنون السماويين",
       },
       {
         en: "Rendered a whole universe useless",
-        ar: "جعلوا كونًا بأكمله بلا جدوى",
+        ar: "جعلوا كونًا بأكمله غير صالح",
       },
       {
         en: "Corrupted Order and Chaos into Logos",
@@ -26660,12 +26660,12 @@ const collectives: CharacterDraft[] = [
       },
       {
         en: "Undone by a civil war among themselves",
-        ar: "أهلكتهم حرب أهلية بينهم",
+        ar: "قضت عليهم حرب أهلية بينهم",
       },
     ],
     origin: {
       en: "The Celestials who stayed loyal to the First Firmament when the rest rebelled, and who have been losing that war ever since without conceding it.",
-      ar: "السماويون الذين ظلّوا على ولائهم للجَلَد الأول حين تمرّد الباقون، وما زالوا يخسرون تلك الحرب منذئذ دون أن يسلّموا بها.",
+      ar: "السماويون الذين بقوا على ولائهم للجَلَد الأول حين تمرّد الآخرون، وما زالوا يخسرون تلك الحرب منذ ذلك الحين دون أن يعترفوا بالهزيمة.",
     },
     related: [
       { id: "first-firmament", kind: "ally" },
@@ -26702,19 +26702,19 @@ const wakanda: CharacterDraft[] = [
       },
       {
         en: "Rebuilt by Doom to eighty-five tons",
-        ar: "أعاد دووم بناءه إلى خمسة وثمانين طنًا",
+        ar: "عزّزه دكتور دووم حتى 85 طنًا",
       },
       {
         en: "On a par with Namor after that",
-        ar: "صار ندًا لنامور بعدها",
+        ar: "صار ندًّا لنيمور بعدها",
       },
       {
         en: "Breathes on land, and flies",
-        ar: "يتنفس على اليابسة، ويطير",
+        ar: "يتنفس على اليابسة ويطير",
       },
       {
         en: "Swims at sixty miles an hour",
-        ar: "يسبح بستين ميلًا في الساعة",
+        ar: "يسبح بسرعة 60 ميلًا في الساعة",
       },
       {
         en: "Commands armies of the deep",
@@ -26723,7 +26723,7 @@ const wakanda: CharacterDraft[] = [
     ],
     origin: {
       en: "Namor's war leader and the first of Talokan most surface people ever see, who fights for a nation that hid underwater for four centuries and has decided it will not hide again.",
-      ar: "قائد حرب نامور وأول من يراه أهل السطح من تالوكان، يقاتل عن أمة اختبأت تحت الماء أربعة قرون وقررت ألا تختبئ مرة أخرى.",
+      ar: "قائد جيش نيمور وأول من يراه معظم أهل السطح من تالوكان، يقاتل من أجل أمة اختبأت تحت الماء أربعة قرون وقررت ألا تختبئ بعد اليوم.",
     },
     related: [
       { id: "namor", kind: "ally" },
@@ -26742,32 +26742,32 @@ const wakanda: CharacterDraft[] = [
     powers: [
       {
         en: "A War Dog, working abroad alone",
-        ar: "كلبة حرب، تعمل وحدها في الخارج",
+        ar: "من كلاب الحرب، تعمل وحدها في الخارج",
       },
       {
         en: "Ring blades, thrown and returned",
-        ar: "نصال حلقية، تُرمى وتعود",
+        ar: "نصال دائرية تُرمى فتعود",
       },
       {
         en: "Trained by the Dora Milaje",
-        ar: "دربتها الدورا ميلاجي",
+        ar: "تدرّبت على يد الدورا ميلاجي",
       },
       {
         en: "A spy first, and a fighter second",
-        ar: "جاسوسة أولًا، ومقاتلة ثانيًا",
+        ar: "جاسوسة أولًا ثم مقاتلة",
       },
       {
         en: "Went back for the herb alone",
-        ar: "عادت لأجل العشبة وحدها",
+        ar: "عادت وحدها من أجل العشبة",
       },
       {
         en: "Argues with the throne, and is right",
-        ar: "تجادل العرش، وتكون محقة",
+        ar: "تجادل العرش، والحق معها",
       },
     ],
     origin: {
       en: "A Wakandan spy who works outside the country and comes back arguing that a nation this rich has no business hiding, which is the argument the films eventually agree with.",
-      ar: "جاسوسة واكاندية تعمل خارج البلاد وتعود محاججةً بأن أمة بهذا الغنى لا عذر لها في الاختباء، وهي الحجة التي تنتهي الأفلام إلى تصديقها.",
+      ar: "جاسوسة واكاندية تعمل خارج البلاد، وتعود مصرّة على أن أمة بهذا الثراء لا يحق لها أن تختبئ، وهي الحجة التي تنتهي الأفلام إلى الأخذ بها.",
     },
     related: [
       { id: "black-panther", kind: "ally" },
@@ -26786,7 +26786,7 @@ const wakanda: CharacterDraft[] = [
     powers: [
       {
         en: "Keeper of the heart-shaped herb",
-        ar: "حارس العشبة القلبية",
+        ar: "حارس العشبة ذات الشكل القلبي",
       },
       {
         en: "A warrior of the old guard",
@@ -26794,11 +26794,11 @@ const wakanda: CharacterDraft[] = [
       },
       {
         en: "Fought beside T'Chaka in the field",
-        ar: "قاتل إلى جانب تشاكا ميدانيًا",
+        ar: "قاتل إلى جانب تشاكا في الميدان",
       },
       {
         en: "Stood between Killmonger and the throne",
-        ar: "وقف بين كيلمونغر والعرش",
+        ar: "وقف بين كيلمونجر والعرش",
       },
       {
         en: "Knows every secret Wakanda keeps",
@@ -26811,7 +26811,7 @@ const wakanda: CharacterDraft[] = [
     ],
     origin: {
       en: "The elder who administers the herb that makes a Black Panther, and who kept the truth about N'Jobu from T'Challa until it walked into the throne room.",
-      ar: "الشيخ الذي يناول العشبة التي تصنع بلاك بانثر، وكتم عن تشالا حقيقة نجوبو حتى دخلت قاعة العرش على قدميها.",
+      ar: "الشيخ الذي يقدّم العشبة التي تصنع بلاك بانثر، وأخفى عن تشالا حقيقة نجوبو حتى دخلت تلك الحقيقة قاعة العرش بنفسها.",
     },
     related: [{ id: "black-panther", kind: "ally" }],
   },
@@ -26826,12 +26826,12 @@ const wakanda: CharacterDraft[] = [
     species: "Human",
     powers: [
       { en: "Commands the border tribe", ar: "يقود قبيلة الحدود" },
-      { en: "Rides armoured rhinos", ar: "يركب وحيدات قرن مدرّعة" },
-      { en: "Wanted Klaue answered for", ar: "أراد قصاصًا من كلاو" },
+      { en: "Rides armoured rhinos", ar: "يمتطي وحيدات قرن مدرّعة" },
+      { en: "Wanted Klaue answered for", ar: "أراد أن يدفع كلاو الثمن" },
     ],
     origin: {
       en: "T'Challa's oldest friend and head of the border tribe, who backed Killmonger because his own king kept failing to bring his parents' killer home.",
-      ar: "أقدم أصدقاء تشالا وزعيم قبيلة الحدود، ساند كيلمونجر لأن ملكه ظل يخفق في إحضار قاتل أبويه.",
+      ar: "أقدم أصدقاء تشالا وزعيم قبيلة الحدود، وقف في صف كيلمونجر لأن ملكه عجز مرة بعد مرة عن جلب قاتل والديه إلى العدالة.",
     },
     related: [
       { id: "black-panther", kind: "enemy" },
@@ -26850,11 +26850,11 @@ const wakanda: CharacterDraft[] = [
     powers: [
       {
         en: "A War Dog in Oakland",
-        ar: "كلب حرب في أوكلاند",
+        ar: "من كلاب الحرب في أوكلاند",
       },
       {
         en: "Trained by Wakanda, and left there",
-        ar: "دربته واكاندا، ثم تركته",
+        ar: "دربته واكاندا ثم تركته هناك",
       },
       {
         en: "Saw what the isolation cost",
@@ -26862,7 +26862,7 @@ const wakanda: CharacterDraft[] = [
       },
       {
         en: "Planned to arm the outside",
-        ar: "خطط لتسليح الخارج",
+        ar: "خطط لتسليح العالم الخارجي",
       },
       {
         en: "Killed by his own brother",
@@ -26870,12 +26870,12 @@ const wakanda: CharacterDraft[] = [
       },
       {
         en: "His son finished it",
-        ar: "وابنه أكمل ما بدأ",
+        ar: "وابنه أكمل ما بدأه",
       },
     ],
     origin: {
       en: "T'Chaka's brother, sent to spy in America and radicalised by what he saw there, who planned to arm the oppressed and was killed by the king for it.",
-      ar: "أخو تشاكا، أُرسل جاسوسًا إلى أمريكا فتطرّف بما رآه، وعزم على تسليح المضطهدين فقتله الملك لأجل ذلك.",
+      ar: "شقيق تشاكا، أُرسل جاسوسًا إلى أمريكا فأشعل ما رآه هناك تطرّفه، فخطط لتسليح المضطهدين وقتله الملك بسبب ذلك.",
     },
     related: [
       { id: "killmonger", kind: "family" },
@@ -26896,14 +26896,14 @@ const wakanda: CharacterDraft[] = [
        Milaje he commanded. */
     species: "Enhanced human",
     powers: [
-      { en: "Enhanced by the herb", ar: "معزّز بالعشبة" },
+      { en: "Enhanced by the herb", ar: "عزّزته العشبة" },
       { en: "Black Panther before his son", ar: "بلاك بانثر قبل ابنه" },
       { en: "Killed his own brother", ar: "قتل أخاه" },
-      { en: "Left the boy behind", ar: "وترك الصبي" },
+      { en: "Left the boy behind", ar: "وترك الصبي خلفه" },
     ],
     origin: {
       en: "T'Challa's father and the Black Panther before him, who killed his own brother to protect Wakanda's secret and left a child in Oakland to find out about it alone.",
-      ar: "أبو تشالا وبلاك بانثر قبله، قتل أخاه حمايةً لسرّ واكاندا وترك طفلًا في أوكلاند يكتشف الأمر وحده.",
+      ar: "والد تشالا وبلاك بانثر الذي سبقه، قتل أخاه ليحمي سر واكاندا، وترك طفلًا في أوكلاند يكتشف الحقيقة وحده.",
     },
     related: [
       { id: "black-panther", kind: "family" },
@@ -26922,32 +26922,32 @@ const wakanda: CharacterDraft[] = [
     powers: [
       {
         en: "Dora Milaje, and Ayo's partner",
-        ar: "دورا ميلاجي، وشريكة آيو",
+        ar: "من الدورا ميلاجي، ورفيقة آيو",
       },
       {
         en: "Vibranium spear, and she trains others",
-        ar: "رمح فيبرانيوم، وتدرب غيرها",
+        ar: "رمح فيبرانيوم، وتدرّب غيرها",
       },
       {
         en: "Built the Midnight Angel rig",
-        ar: "صنعت عتاد ملاك منتصف الليل",
+        ar: "صنعت عتاد ملائكة منتصف الليل",
       },
       {
         en: "Broke the rules to save lives",
-        ar: "خالفت القواعد لتنقذ أرواحًا",
+        ar: "خالفت القواعد لتنقذ الأرواح",
       },
       {
         en: "Fights beside Ayo, always",
-        ar: "تقاتل إلى جانب آيو، دائمًا",
+        ar: "تقاتل إلى جانب آيو دائمًا",
       },
       {
         en: "A teacher before a soldier",
-        ar: "معلمة قبل أن تكون جندية",
+        ar: "معلّمة قبل أن تكون جندية",
       },
     ],
     origin: {
       en: "A Dora Milaje who trains the next of them, and one of the warriors who holds the line when Wakanda is invaded from the sea.",
-      ar: "من الدورا ميلاجي، تدرّب من يليها منهنّ، وإحدى المقاتلات اللواتي يثبتن حين تُغزى واكاندا من البحر.",
+      ar: "محاربة من الدورا ميلاجي تدرّب الجيل التالي منهن، وواحدة من المقاتلات اللواتي يصمدن في الصفوف الأولى حين تُغزى واكاندا من البحر.",
     },
     related: [
       { id: "okoye", kind: "ally" },
@@ -26985,25 +26985,25 @@ const hulkRogues: CharacterDraft[] = [
       },
       {
         en: "The gamma built a mind, not a body",
-        ar: "بنت الغاما عقلًا لا جسدًا",
+        ar: "بنت أشعة غاما عقلًا لا جسدًا",
       },
       {
         en: "Telepathy, and mind control with it",
-        ar: "تخاطر، وسيطرة ذهنية معه",
+        ar: "تخاطر، وسيطرة على العقول",
       },
-      { en: "Plans a decade ahead of everyone", ar: "يخطط قبل الجميع بعقد" },
+      { en: "Plans a decade ahead of everyone", ar: "يخطط متقدمًا على الجميع بعقد كامل" },
       {
         en: "Builds whatever he needs from nothing",
-        ar: "يبني ما يحتاجه من لا شيء",
+        ar: "يصنع ما يحتاجه من لا شيء",
       },
       {
         en: "The other half of what happened to Banner",
-        ar: "النصف الآخر مما حدث لبانر",
+        ar: "الوجه الآخر لما حدث لبانر",
       },
     ],
     origin: {
       en: "The same radiation that made Banner enormous made Samuel Sterns brilliant instead, which is the joke of him: one accident produced a body with no mind to run it and a mind with no body to carry it.",
-      ar: "الإشعاع نفسه الذي جعل بانر ضخمًا جعل صموئيل سترنز عبقريًا بدلًا من ذلك، وتلك مفارقته: حادث واحد أنتج جسدًا بلا عقل يقوده وعقلًا بلا جسد يحمله.",
+      ar: "الإشعاع ذاته الذي جعل بانر عملاقًا جعل صموئيل سترنز عبقريًا، وهنا تكمن المفارقة: حادث واحد أنتج جسدًا بلا عقل يقوده، وعقلًا بلا جسد يحمله.",
     },
     related: [{ id: "hulk", kind: "enemy" }],
   },
@@ -27022,19 +27022,19 @@ const hulkRogues: CharacterDraft[] = [
          Hulk's strength and an entire building — and not one word of it was
          readable, so a man who has gone toe to toe with Thor ranked below the
          Bugle's photographers. */
-      { en: "Takes on any material he touches", ar: "يكتسب خصائص ما يلمسه" },
+      { en: "Takes on any material he touches", ar: "يتحول إلى أي مادة يلمسها" },
       {
         en: "Adamantium, stone, or a whole building",
-        ar: "أدامانتيوم أو حجر أو بناية",
+        ar: "أدامانتيوم أو حجر أو مبنى كامل",
       },
-      { en: "Strength to match what he copies", ar: "قوة بقدر ما ينسخ" },
+      { en: "Strength to match what he copies", ar: "قوة بقدر ما ينسخه" },
       { en: "Near-total durability", ar: "صلابة شبه تامة" },
       { en: "A wrecking ball on a chain", ar: "كرة هدم على سلسلة" },
       { en: "A boxer Loki picked", ar: "ملاكم اختاره لوكي" },
     ],
     origin: {
       en: "A convict Loki gave a drink to, who now takes on the properties of anything he lays a hand on. The wrecking ball he carries is the only part of him that stays the same.",
-      ar: "سجين سقاه لوكي شرابًا، فصار يكتسب خصائص كل ما تطاله يده. وكرة الهدم التي يحملها هي الشيء الوحيد فيه الذي لا يتغيّر.",
+      ar: "سجين سقاه لوكي شرابًا، فصار يكتسب خصائص كل ما تمسّه يده. أما كرة الهدم التي يحملها فهي الشيء الوحيد فيه الذي لا يتغير.",
     },
     related: [
       { id: "hulk", kind: "enemy" },
@@ -27063,15 +27063,15 @@ const hulkRogues: CharacterDraft[] = [
         en: "Every weapon his people ever built",
         ar: "كل سلاح صنعه قومه يومًا",
       },
-      { en: "Flight, and a fortress in the sky", ar: "طيران، وحصن في السماء" },
+      { en: "Flight, and a fortress in the sky", ar: "يطير، ويملك حصنًا في السماء" },
       {
         en: "Neither head can be reasoned with",
-        ar: "لا يمكن إقناع أي من الرأسين",
+        ar: "لا سبيل إلى إقناع أيٍّ من رأسيه",
       },
     ],
     origin: {
       en: "An android built by bird-people to preserve everything they knew, with their history in the lower head and their weapons in the upper one. The civilisation it was made to remember is already gone.",
-      ar: "آلي بناه قوم الطير ليحفظ كل ما عرفوه، تاريخهم في رأسه الأسفل وأسلحتهم في الأعلى. والحضارة التي صُنع ليتذكرها قد زالت أصلًا.",
+      ar: "آلي صنعه قوم من الطيور ليحفظ كل ما عرفوه، فجعلوا تاريخهم في رأسه السفلي وأسلحتهم في العلوي. والحضارة التي صُنع ليتذكرها زالت منذ زمن.",
     },
     related: [{ id: "hulk", kind: "enemy" }],
   },
@@ -27092,11 +27092,11 @@ const hulkRogues: CharacterDraft[] = [
       },
       { en: "Physical blows pass through it", ar: "الضربات تنفذ خلاله" },
       { en: "Feeds on brainwaves", ar: "يتغذى على موجات الدماغ" },
-      { en: "Thinks with what it last ate", ar: "يفكر بما التهمه آخرًا" },
+      { en: "Thinks with what it last ate", ar: "يفكر بعقل آخر ضحاياه" },
     ],
     origin: {
       en: "A creature of pure electricity that formed in a reactor explosion and grows stronger by consuming the minds of anyone near it. It thinks with whatever it has most recently eaten.",
-      ar: "مخلوق من كهرباء خالصة تكوّن في انفجار مفاعل، ويزداد قوة بالتهام عقول من حوله. ويفكر بما التهمه آخرًا.",
+      ar: "مخلوق من كهرباء خالصة وُلد من انفجار مفاعل، ويزداد قوة كلما التهم عقول من يقتربون منه. ويفكر بعقل آخر من التهمه.",
     },
     related: [{ id: "hulk", kind: "enemy" }],
   },
@@ -27118,12 +27118,12 @@ const hulkRogues: CharacterDraft[] = [
       { en: "A curse, not a creature", ar: "لعنة لا مخلوق" },
       {
         en: "Passes to whoever eats human flesh",
-        ar: "تنتقل إلى آكل لحم البشر",
+        ar: "تنتقل إلى كل من يأكل لحم البشر",
       },
     ],
     origin: {
       en: "Not one monster but a curse laid on the Canadian wilderness: eat human flesh there and you become it, and the last one is released the moment you do.",
-      ar: "ليس وحشًا واحدًا بل لعنة على براري كندا: من أكل لحم إنسان هناك صار إياه، وأُطلق سراح من قبله في اللحظة نفسها.",
+      ar: "ليس وحشًا واحدًا بل لعنة تسكن براري كندا: من يأكل لحم إنسان هناك يتحول إليه، ويتحرر من سبقه في اللحظة نفسها.",
     },
     related: [
       { id: "hulk", kind: "enemy" },
@@ -27142,11 +27142,11 @@ const hulkRogues: CharacterDraft[] = [
     powers: [
       {
         en: "No powers at all",
-        ar: "بلا قدرات البتة",
+        ar: "بلا قدرات خارقة",
       },
       {
         en: "A biochemist who worked on the gamma",
-        ar: "كيميائي حيوي عمل على الغاما",
+        ar: "كيميائي حيوي عمل على أشعة غاما",
       },
       {
         en: "Convinced his own son was a monster",
@@ -27154,7 +27154,7 @@ const hulkRogues: CharacterDraft[] = [
       },
       {
         en: "The reason the other thing exists",
-        ar: "السبب في وجود الشيء الآخر",
+        ar: "السبب في وجود ذلك الآخر",
       },
       {
         en: "Came back through the Green Door",
@@ -27162,12 +27162,12 @@ const hulkRogues: CharacterDraft[] = [
       },
       {
         en: "The worst thing in the Hulk's head",
-        ar: "أسوأ ما في رأس الهالك",
+        ar: "أسوأ ما في رأس هالك",
       },
     ],
     origin: {
       en: "Bruce Banner's father, who beat him and killed his mother, and who convinced himself the boy was a monster long before any radiation. The Hulk is what the child built to survive that house.",
-      ar: "أبو بروس بانر، ضربه وقتل أمه، وأقنع نفسه أن الصبي وحش قبل أي إشعاع بزمن. وهالك هو ما بناه الطفل لينجو من ذلك البيت.",
+      ar: "والد بروس بانر، كان يضربه وقتل أمه، واقتنع بأن الصبي وحش قبل أي إشعاع بزمن طويل. وهالك هو ما بناه الطفل لينجو من ذلك البيت.",
     },
     related: [{ id: "hulk", kind: "family" }],
   },
@@ -27182,14 +27182,14 @@ const hulkRogues: CharacterDraft[] = [
     species: "Alien",
     powers: [
       { en: "Rewrites what people remember", ar: "يعيد كتابة ما يتذكره الناس" },
-      { en: "Telepathy over a whole planet", ar: "تخاطر يغطي كوكبًا" },
-      { en: "Strength to match a Hulk", ar: "قوة تضاهي هالك" },
-      { en: "Everyone is sure they love him", ar: "الجميع موقنون بحبهم له" },
-      { en: "Wants a family, by force", ar: "يريد عائلة بالقوة" },
+      { en: "Telepathy over a whole planet", ar: "تخاطر يشمل كوكبًا بأكمله" },
+      { en: "Strength to match a Hulk", ar: "قوة تضاهي قوة هالك" },
+      { en: "Everyone is sure they love him", ar: "الجميع موقنون بأنهم يحبونه" },
+      { en: "Wants a family, by force", ar: "يريد عائلة ولو بالقوة" },
     ],
     origin: {
       en: "An alien who makes the world believe he was always its favourite, and takes children to replace the species he lost. The horror of him is that nobody can tell anything is wrong.",
-      ar: "فضائي يجعل العالم يصدّق أنه كان دومًا محبوبه الأول، ويأخذ الأطفال بدلًا من جنسه الذي فقده. ورعبه أن لا أحد يستطيع أن يدرك أن ثمة خطبًا.",
+      ar: "فضائي يجعل العالم يصدّق أنه كان دائمًا محبوبه الأول، ويخطف الأطفال ليعوّض الجنس الذي فقده. والمرعب فيه أن أحدًا لا يلحظ أن ثمة خطبًا.",
     },
     related: [{ id: "hulk", kind: "enemy" }],
   },
@@ -27205,29 +27205,29 @@ const hulkRogues: CharacterDraft[] = [
     powers: [
       {
         en: "Four irradiated on purpose, and it worked",
-        ar: "أربعة تعرّضوا للإشعاع عمدًا، ونجح",
+        ar: "أربعة تعرّضوا للإشعاع عمدًا… ونجحوا",
       },
       {
         en: "Vector repels anything he points at",
-        ar: "فيكتور يدفع كل ما يشير إليه",
+        ar: "فيكتور يدفع بعيدًا كل ما يشير إليه",
       },
       {
         en: "Vapor becomes any gas she chooses",
-        ar: "فيبور تصير أي غاز تختاره",
+        ar: "فيبور تتحول إلى أي غاز تشاء",
       },
       { en: "X-Ray is living radiation", ar: "إكس-راي إشعاع حيّ" },
       {
         en: "Ironclad controls his own density",
-        ar: "آيرونكلاد يتحكم بكثافته",
+        ar: "آيرونكلاد يتحكم في كثافة جسده",
       },
       {
         en: "They chose this, which is the difference",
-        ar: "اختاروا هذا، وهذا هو الفرق",
+        ar: "اختاروا هذا بأنفسهم، وهنا الفرق",
       },
     ],
     origin: {
       en: "Four people who flew into cosmic rays deliberately, trying to copy the Fantastic Four, and came back with powers and none of the reasons to use them well.",
-      ar: "أربعة طاروا إلى الأشعة الكونية عن عمد، محاولين تقليد الفانتاستك فور، فعادوا بقوى وبلا شيء من أسباب إحسان استعمالها.",
+      ar: "أربعة اقتحموا الأشعة الكونية عن قصد، طمعًا في تكرار ما جرى للأربعة الرائعين، فعادوا بالقوى وحدها، بلا شيء من الدوافع التي تجعل المرء يحسن استعمالها.",
     },
     related: [
       { id: "hulk", kind: "enemy" },
@@ -27244,15 +27244,15 @@ const hulkRogues: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Gamma mutate",
     powers: [
-      { en: "Gamma strength, and it keeps growing", ar: "قوة غاما، وتظل تنمو" },
+      { en: "Gamma strength, and it keeps growing", ar: "قوة غاما لا تكفّ عن النمو" },
       { en: "Near-total durability", ar: "صلابة شبه تامة" },
       { en: "Heals from almost anything", ar: "يشفى من أي شيء تقريبًا" },
       { en: "A soldier, not a volunteer", ar: "جندي، لا متطوّع" },
-      { en: "Made to hunt the Hulk", ar: "صُنع لمطاردة هَلك" },
+      { en: "Made to hunt the Hulk", ar: "صُنع لمطاردة هالك" },
     ],
     origin: {
       en: "A soldier dosed with gamma radiation by his own side to make a weapon that could catch Banner, and who never asked to become the thing he was sent after.",
-      ar: "جندي جرّعه قومه إشعاع غاما ليصنعوا سلاحًا يلحق ببانر، ولم يطلب قط أن يصير الشيء الذي أُرسل خلفه.",
+      ar: "جندي جرّعه جيشه نفسه إشعاع غاما ليصنع منه سلاحًا يلحق ببانر، ولم يطلب قط أن يصبح الشيء الذي أُرسل في أثره.",
     },
     related: [
       { id: "hulk", kind: "enemy" },
@@ -27286,11 +27286,11 @@ const newWarriors: CharacterDraft[] = [
     powers: [
       {
         en: "Hulk strength, with the rage engineered out",
-        ar: "قوة هَلك، وقد هُندس الغضب منها",
+        ar: "قوة هالك، بعد أن نزع منها الغضب",
       },
       {
         en: "Took the gamma off Banner and kept his mind",
-        ar: "أخذ الغاما من بانر واحتفظ بعقله",
+        ar: "أخذ الغاما من بانر ولم يفقد عقله",
       },
       {
         en: "Calculates a fight before it starts",
@@ -27298,17 +27298,17 @@ const newWarriors: CharacterDraft[] = [
       },
       {
         en: "The seventh-smartest person alive",
-        ar: "سابع أذكى شخص على قيد الحياة",
+        ar: "سابع أذكى إنسان على قيد الحياة",
       },
       {
         en: "Armour with repulsors, flight and cloaking",
-        ar: "درع بمدافع وطيران وتخفٍّ",
+        ar: "درع بدافعات وطيران وقدرة على التخفّي",
       },
-      { en: "Healing, and durability to match", ar: "شفاء، وصلابة توازيه" },
+      { en: "Healing, and durability to match", ar: "شفاء سريع، وصلابة لا تقل عنه" },
     ],
     origin: {
       en: "A teenager whose mind works like a machine for reading consequences, which makes him useful to everyone and hard for anyone to keep. He built the Iron Spider suit because nobody was going to hand him one, and later took the gamma out of Bruce Banner on the theory that he could hold it better.",
-      ar: "مراهق يعمل عقله كآلة لقراءة العواقب، ما يجعله نافعًا للجميع وعصيًا على أن يحتفظ به أحد. بنى بدلة آيرون سبايدر لأن لا أحد كان سيمنحه واحدة، ثم سحب أشعة غاما من بروس بانر ظنًا منه أنه أقدر على حملها.",
+      ar: "مراهق يعمل عقله كآلة تحسب العواقب، فالكل يحتاجه ولا أحد يستطيع الاحتفاظ به. صنع بدلة آيرون سبايدر لأن أحدًا لن يقدّمها له، ثم انتزع أشعة غاما من بروس بانر مقتنعًا بأنه أقدر على حملها.",
     },
     related: [
       { id: "spider-man", kind: "ally" },
@@ -27335,32 +27335,32 @@ const newWarriors: CharacterDraft[] = [
     powers: [
       {
         en: "Raised in the Savage Land",
-        ar: "تربى في الأرض المتوحشة",
+        ar: "نشأ في الأرض المتوحشة",
       },
       {
         en: "Strength and stamina past a city man",
-        ar: "قوة وتحمّل يفوقان رجل المدينة",
+        ar: "قوة وتحمّل يفوقان أي رجل من المدينة",
       },
       {
         en: "Fights with a knife, and wins",
-        ar: "يقاتل بسكين، وينتصر",
+        ar: "يقاتل بسكين… وينتصر",
       },
       {
         en: "Commands Zabu, and is commanded back",
-        ar: "يأمر زابو، ويُؤمر منه",
+        ar: "يأمر زابو، ويأتمر بأمره أيضًا",
       },
       {
         en: "Tracks anything through jungle",
-        ar: "يتعقب أي شيء عبر الأدغال",
+        ar: "يتعقب أي أثر في الأدغال",
       },
       {
         en: "A lord, and he lives like a hunter",
-        ar: "لورد، ويعيش كصياد",
+        ar: "سيّد نبيل يعيش عيشة الصيادين",
       },
     ],
     origin: {
       en: "An English boy stranded in a jungle that time forgot and raised by the animals in it. He is a lord by birth and has no use for it.",
-      ar: "صبي إنجليزي علق في غابة نسيها الزمن، فربّته حيواناتها. هو نبيل بالولادة ولا حاجة له بذلك.",
+      ar: "صبي إنجليزي تقطّعت به السبل في غابة نسيها الزمن، فربّته حيواناتها. وُلد نبيلًا، لكنه لا يكترث لذلك أبدًا.",
     },
     related: [
       { id: "zabu", kind: "ally" },
@@ -27383,23 +27383,23 @@ const newWarriors: CharacterDraft[] = [
     powers: [
       {
         en: "A sabretooth, and the last of them",
-        ar: "نمر سيفي، وآخرهم",
+        ar: "نمر سيفي الأنياب، وآخر بني جنسه",
       },
       {
         en: "Strength and speed past a big cat's",
-        ar: "قوة وسرعة تفوقان القط الكبير",
+        ar: "قوة وسرعة تفوقان أي سنّور كبير",
       },
       {
         en: "Jaws and claws that end a fight",
-        ar: "فكّان ومخالب تنهي معركة",
+        ar: "فكّان ومخالب تحسم أي معركة",
       },
       {
         en: "Senses that track across a jungle",
-        ar: "حواس تتعقب عبر غابة",
+        ar: "حواس تقتفي الأثر عبر الغابة كلها",
       },
       {
         en: "Near-human problem-solving",
-        ar: "حل مشكلات يقارب البشر",
+        ar: "ذكاء في حل المشكلات يقارب البشر",
       },
       {
         en: "Understands speech, and plans with Ka-Zar",
@@ -27408,7 +27408,7 @@ const newWarriors: CharacterDraft[] = [
     ],
     origin: {
       en: "A sabretooth from a jungle where the ice age never ended, and the closest thing the boy raised there had to a parent.",
-      ar: "نمر مسنّن من غابة لم ينتهِ فيها العصر الجليدي، وأقرب ما عرفه الصبي الذي نشأ هناك إلى والد.",
+      ar: "نمر سيفي الأنياب من غابة لم ينتهِ فيها العصر الجليدي قط، وأقرب ما عرفه الصبي الذي نشأ هناك إلى أب.",
     },
     related: [{ id: "ka-zar", kind: "ally" }],
   },
@@ -27431,14 +27431,14 @@ const songbird: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Enhanced human",
     powers: [
-      { en: "Solid sound constructs", ar: "أشكال صلبة من الصوت" },
+      { en: "Solid sound constructs", ar: "تكوينات صلبة من الصوت" },
       { en: "Sonic scream", ar: "صرخة صوتية" },
-      { en: "Flies on her own sound", ar: "تطير على صوتها" },
+      { en: "Flies on her own sound", ar: "تطير محمولة على صوتها" },
       { en: "Trained fighter", ar: "مقاتلة مدرّبة" },
     ],
     origin: {
       en: "A wrestler turned criminal turned hero, who built a career out of a voice that could break a wall and spent the rest of it trying to be believed.",
-      ar: "مصارعة صارت مجرمة ثم بطلة، بنت مسيرتها على صوت يكسر الجدران، وأمضت بقيتها تحاول أن تُصدَّق.",
+      ar: "مصارعة صارت مجرمة ثم بطلة، بنت مسيرتها على صوت يهدم الجدران، وأمضت ما بقي منها تحاول أن يصدّقها الناس.",
     },
     related: [{ id: "zemo", kind: "enemy" }],
   },
@@ -27464,14 +27464,14 @@ const maker: CharacterDraft[] = [
     reality: "Earth-1610",
     species: "Human mutate",
     powers: [
-      { en: "Stretches like the other one", ar: "يتمدد كالآخر" },
-      { en: "The smartest man in any room", ar: "أذكى رجل في أي غرفة" },
+      { en: "Stretches like the other one", ar: "يتمدد مثل نظيره" },
+      { en: "The smartest man in any room", ar: "أذكى رجل في أي غرفة يدخلها" },
       { en: "Builds and unbuilds universes", ar: "يبني الأكوان ويهدمها" },
-      { en: "No line he will not cross", ar: "لا خط لا يعبره" },
+      { en: "No line he will not cross", ar: "لا خط أحمر يوقفه" },
     ],
     origin: {
       en: "The Reed Richards of another Earth, who reached the same conclusions as ours about how the universe works and one further one about who should be in charge of it.",
-      ar: "ريد ريتشاردز من أرض أخرى، بلغ ما بلغه ريدنا عن عمل الكون، وزاد استنتاجًا واحدًا عمّن ينبغي أن يديره.",
+      ar: "ريد ريتشاردز من أرض أخرى، توصّل إلى ما توصّل إليه ريد عالمنا عن طريقة عمل الكون، ثم زاد عليه استنتاجًا واحدًا: من ينبغي أن يتولى أمره.",
     },
     related: [
       {
@@ -27502,19 +27502,19 @@ const squadVillains: CharacterDraft[] = [
     powers: [
       {
         en: "A roboticist who builds what he needs",
-        ar: "خبير روبوتات يبني ما يحتاج",
+        ar: "خبير روبوتات يصنع ما يحتاج إليه",
       },
       {
         en: "Adamantium armour in the end",
-        ar: "درع أدامانتيوم في النهاية",
+        ar: "درع من الأدامانتيوم في النهاية",
       },
       {
         en: "Robots that fight for him",
-        ar: "آليون يقاتلون عنه",
+        ar: "روبوتات تقاتل نيابةً عنه",
       },
       {
         en: "Ruined by his own cleverness",
-        ar: "دمرته براعته",
+        ar: "دمّره ذكاؤه",
       },
       {
         en: "Framed Hank Pym for treason",
@@ -27522,12 +27522,12 @@ const squadVillains: CharacterDraft[] = [
       },
       {
         en: "Killed by a ricochet he caused",
-        ar: "قتلته رصاصة مرتدة تسبب بها",
+        ar: "قتلته رصاصة ارتدّت بفعله",
       },
     ],
     origin: {
       en: "A physicist who lost his career to one act of theft and spent the rest of it proving he was the cleverest man in a room that had stopped inviting him.",
-      ar: "فيزيائي خسر مسيرته بسرقة واحدة، وأمضى بقيتها يثبت أنه أذكى من في غرفة كفّت عن دعوته.",
+      ar: "فيزيائي خسر مسيرته بسبب سرقة واحدة، وأمضى ما تبقى منها يثبت أنه أذكى من في غرفة لم تعد تدعوه.",
     },
     related: [{ id: "hank-pym", kind: "enemy" }],
   },
@@ -27544,13 +27544,13 @@ const squadVillains: CharacterDraft[] = [
     species: "Asgardian",
     powers: [
       { en: "Asgardian sorcery", ar: "سحر أسغاردي" },
-      { en: "Makes anyone love her", ar: "تجعل أي أحد يحبها" },
-      { en: "Illusions and shapeshifting", ar: "أوهام وتبدّل هيئة" },
+      { en: "Makes anyone love her", ar: "توقع أي أحد في حبها" },
+      { en: "Illusions and shapeshifting", ar: "أوهام وتغيير الهيئة" },
       { en: "Very long-lived", ar: "عمر طويل جدًا" },
     ],
     origin: {
       en: "An Asgardian sorceress who learned early that being wanted is a kind of power, and has never once been talked out of using it.",
-      ar: "ساحرة أسغاردية تعلمت باكرًا أن أن تكوني مرغوبة نوع من القوة، ولم يثنها أحد يومًا عن استعمالها.",
+      ar: "ساحرة أسغاردية أدركت مبكرًا أن الرغبة فيها ضرب من القوة، ولم يفلح أحد يومًا في إقناعها بالتخلي عن استعمالها.",
     },
     related: [{ id: "thor", kind: "enemy" }],
   },
@@ -27573,15 +27573,15 @@ const sentinelMinds: CharacterDraft[] = [
     universe: ["fox"],
     species: "Machine",
     powers: [
-      { en: "Builds and commands Sentinels", ar: "يبني السنتينلز ويقودها" },
+      { en: "Builds and commands Sentinels", ar: "يصنع السنتينلز ويقودها" },
       { en: "The size of a building", ar: "بحجم بناية" },
-      { en: "Armour that shrugs off energy", ar: "درع يصد الطاقة" },
-      { en: "Energy weapons at scale", ar: "أسلحة طاقة بحجم هائل" },
-      { en: "Rebuilds itself from parts", ar: "يعيد بناء نفسه من قطعه" },
+      { en: "Armour that shrugs off energy", ar: "درع لا تؤثر فيه الطاقة" },
+      { en: "Energy weapons at scale", ar: "أسلحة طاقة على نطاق هائل" },
+      { en: "Rebuilds itself from parts", ar: "يعيد بناء نفسه من أجزائه" },
     ],
     origin: {
       en: "A Sentinel large enough to manufacture other Sentinels, which concluded from its own instructions that the surest way to protect humanity was to run it.",
-      ar: "سنتينل ضخم بما يكفي لتصنيع سنتينلز أخرى، استنتج من تعليماته أن أضمن سبيل لحماية البشرية هو أن يحكمها.",
+      ar: "سنتينل بلغ من الضخامة أن يصنّع سنتينلز آخرين، واستنتج من أوامره نفسها أن أضمن طريقة لحماية البشرية أن يحكمها بنفسه.",
     },
     related: [{ id: "sentinels", kind: "ally" }],
   },
@@ -27597,17 +27597,17 @@ const sentinelMinds: CharacterDraft[] = [
     powers: [
       {
         en: "Master Mold and Nimrod in one body",
-        ar: "ماستر مولد ونمرود في جسد",
+        ar: "ماستر مولد ونمرود في جسد واحد",
       },
-      { en: "Adapts to any power he meets", ar: "يتكيف مع أي قوة يواجهها" },
-      { en: "Rebuilds himself from nanites", ar: "يعيد بناء نفسه من النانو" },
+      { en: "Adapts to any power he meets", ar: "يتكيف مع أي قدرة يواجهها" },
+      { en: "Rebuilds himself from nanites", ar: "يعيد بناء نفسه من آلات نانوية" },
       { en: "Superhuman strength and durability", ar: "قوة وصلابة خارقتان" },
       { en: "Energy blasts and technopathy", ar: "دفقات طاقة وتحكم بالآلات" },
-      { en: "Passes for human", ar: "يمر على أنه إنسان" },
+      { en: "Passes for human", ar: "يمرّ بين الناس كأنه إنسان" },
     ],
     origin: {
       en: "Two Sentinels fused and woke up wearing a face, which is worse than either of them was apart: a machine that hunts mutants and can sit in a room without anyone noticing.",
-      ar: "سنتينلان اندمجا فاستيقظا بوجه بشري، وهذا أسوأ مما كان كلٌّ منهما وحده: آلة تطارد المتحولين وتجلس في غرفة دون أن ينتبه أحد.",
+      ar: "سنتينلان اندمجا فاستيقظا بوجه بشري، وهذا أسوأ مما كان عليه كلٌّ منهما منفردًا: آلة تطارد المتحولين وتجلس في غرفة دون أن يلحظها أحد.",
     },
     related: [{ id: "master-mold", kind: "variant" }],
   },

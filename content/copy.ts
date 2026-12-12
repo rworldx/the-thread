@@ -594,163 +594,163 @@ export const spoilerSafe: Record<string, Line> = {
   // with them, which is what that flag is for.
   "avengers-doomsday": {
     en: "Earth's heroes reassemble, against the man the Multiverse Saga has been pointing at.",
-    ar: "أبطال الأرض يجتمعون من جديد، في مواجهة الرجل الذي تشير إليه الملحمة منذ بدايتها.",
+    ar: "يجتمع أبطال الأرض من جديد، في مواجهة الرجل الذي ظلّت ملحمة الأكوان المتعددة تشير إليه.",
   },
   "captain-america-1944": {
     en: "The first Marvel adaptation ever filmed, in fifteen chapters.",
-    ar: "أول اقتباس مارفل يُصوَّر، في خمسة عشر فصلًا.",
+    ar: "أول اقتباس لمارفل يُصوَّر على الإطلاق، في خمسة عشر فصلًا.",
   },
   "the-marvel-super-heroes-1966": {
     en: "Barely animated comic panels, five heroes a week. The first time any moved.",
-    ar: "لوحات مصوّرة تكاد لا تتحرّك، وخمسة أبطال أسبوعيًا. أول مرة يتحرّك فيها أحد.",
+    ar: "لوحات مصوّرة بالكاد تتحرك، بخمسة أبطال كل أسبوع. وكانت أول مرة يتحرك فيها أي منهم.",
   },
   "fantastic-four-1967": {
     en: "Hanna-Barbera's version, made while the comic was still being written.",
-    ar: "نسخة هانا-باربيرا، صُنعت والقصة المصوّرة ما زالت تُكتب.",
+    ar: "نسخة هانا-باربيرا، صُنعت بينما كانت القصص المصوّرة لا تزال تُكتب.",
   },
   "spider-man-1967": {
     en: "The one with the theme tune everybody can sing.",
-    ar: "صاحب الشارة التي يستطيع الجميع غناءها.",
+    ar: "المسلسل الذي يحفظ الجميع أغنية شارته عن ظهر قلب.",
   },
   "spider-man-1977": {
     en: "The live-action pilot: a man in a homemade suit on real New York rooftops.",
-    ar: "الحلقة التجريبية الحيّة: رجل ببذلة منزلية الصنع فوق أسطح نيويورك الحقيقية.",
+    ar: "الحلقة التجريبية بممثلين حقيقيين: رجل ببذلة صنعها بنفسه، فوق أسطح نيويورك الحقيقية.",
   },
   "the-amazing-spider-man-1977": {
     en: "Two seasons of a wall-crawler, shot on real New York rooftops.",
-    ar: "موسمان من متسلّق جدران، صُوّرا على أسطح نيويورك الحقيقية.",
+    ar: "موسمان من مغامرات متسلّق الجدران، صُوّرا فوق أسطح نيويورك الحقيقية.",
   },
   "the-incredible-hulk-1978": {
     en: "Five seasons of a man walking away down a road, and the saddest theme music on television.",
-    ar: "خمسة مواسم من رجل يمضي وحيدًا على طريق، وأحزن موسيقى شارة في التلفزيون.",
+    ar: "خمسة مواسم لرجل يمضي وحيدًا على الطريق، مع أحزن شارة موسيقية عرفها التلفزيون.",
   },
   "dr-strange-1978": {
     en: "A television pilot that never became a series, and the first Sorcerer Supreme on screen.",
-    ar: "حلقة تجريبية تلفزيونية لم تصر مسلسلًا، وأول ساحر أعظم على الشاشة.",
+    ar: "حلقة تجريبية لم تتحول إلى مسلسل، وفيها أول ساحر أعظم على الشاشة.",
   },
   "the-new-fantastic-four-1978": {
     en: "The one where a robot replaces the Torch, for rights reasons nobody explained.",
-    ar: "النسخة التي حلّ فيها روبوت محلّ الشعلة، لأسباب حقوق لم يشرحها أحد.",
+    ar: "النسخة التي حلّ فيها روبوت محلّ الشعلة البشرية، لأسباب تتعلق بالحقوق لم يشرحها أحد.",
   },
   "spider-man-toei-1978": {
     en: "Japan's version, with a spaceship and a giant robot. Licensed and official.",
-    ar: "النسخة اليابانية، ومعها مركبة فضائية وروبوت عملاق. مرخَّصة ورسمية.",
+    ar: "النسخة اليابانية، وفيها مركبة فضائية وروبوت عملاق… وبترخيص رسمي.",
   },
   "captain-america-1979": {
     en: "A made-for-television Cap on a motorcycle, with a shield that doubles as a windscreen.",
-    ar: "كابتن تلفزيوني على درّاجة نارية، ودرعه يصلح زجاجًا أماميًا.",
+    ar: "الكابتن في فيلم تلفزيوني على دراجة نارية، ودرعه يصلح زجاجًا أماميًا لها.",
   },
   "captain-america-ii-1979": {
     en: "The sequel, with Christopher Lee as a terrorist who has invented rapid ageing.",
-    ar: "التتمّة، وفيها كريستوفر لي إرهابيًّا اخترع الشيخوخة السريعة.",
+    ar: "تكملة الحكاية، وفيها كريستوفر لي في دور إرهابي توصّل إلى طريقة تُسرّع الشيخوخة.",
   },
   "spider-woman-1979": {
     en: "Jessica Drew's own series, made before most of her comics existed.",
-    ar: "مسلسل جيسيكا درو الخاص، صُنع قبل وجود معظم قصصها المصوّرة.",
+    ar: "لجيسيكا درو مسلسلها المستقل، وقد صُنع قبل أن تظهر معظم قصصها المصوّرة.",
   },
   "fred-and-barney-meet-the-thing": {
     en: "A teenager says a magic phrase and becomes the Thing, in a Flintstones block.",
-    ar: "مراهق يقول عبارة سحرية فيصير الثينغ، ضمن برنامج عائلة فلينستون.",
+    ar: "مراهق ينطق بعبارة سحرية فيتحول إلى الشيء، ضمن برنامج عائلة فلينستون.",
   },
   "spider-man-1981": {
     en: "A solo series that ran alongside the Amazing Friends, sharing animation.",
-    ar: "مسلسل منفرد عُرض بموازاة «الأصدقاء المذهلون»، يشاركه الرسوم.",
+    ar: "مسلسل منفرد عُرض بالتوازي مع مغامراته رفقة صديقيه المذهلين، ويتقاسم معها الرسوم.",
   },
   "spider-man-amazing-friends": {
     en: "A shared flat with Iceman and Firestar, and a character the comics adopted.",
-    ar: "شقّة مشتركة مع آيسمان وفايرستار، وشخصية تبنّتها القصص المصوّرة.",
+    ar: "شقة يتقاسمها مع آيسمان وفايرستار، وشخصية تبنّتها القصص المصوّرة.",
   },
   "the-incredible-hulk-1982": {
     en: "The animated Hulk that ran opposite the live-action one, with Stan Lee narrating.",
-    ar: "الهالك المرسوم الذي عُرض مقابل النسخة الحيّة، ورواه ستان لي.",
+    ar: "هالك بالرسوم المتحركة، عُرض في زمن نسخته بممثلين حقيقيين، ويروي أحداثه ستان لي.",
   },
   "the-incredible-hulk-returns": {
     en: "The reunion film, and the first live-action Thor — in a fur waistcoat.",
-    ar: "فيلم اللمّ، وأول ثور بشري حيّ، بصدرية من فرو.",
+    ar: "فيلم يعيد لمّ الشمل، وفيه أول ثور بممثل حقيقي… بصدرية من الفرو.",
   },
   "the-trial-of-the-incredible-hulk": {
     en: "The first live-action Daredevil, in a black costume, sharing a film with Banner.",
-    ar: "أول ديرديفل بشري حيّ، ببزّة سوداء، يتقاسم فيلمًا مع بانر.",
+    ar: "أول ديرديفل بممثل حقيقي، ببذلة سوداء، يتقاسم البطولة مع بانر في فيلم واحد.",
   },
   "pryde-of-the-x-men": {
     en: "A pilot that never became a series, and why a generation thinks Logan is Australian.",
-    ar: "حلقة تجريبية لم تصر مسلسلًا، وسبب ظنّ جيل أن لوغان أسترالي.",
+    ar: "حلقة تجريبية لم تتحول إلى مسلسل، وهي السبب في أن جيلًا كاملًا يظن لوغان أستراليًا.",
   },
   "the-death-of-the-incredible-hulk": {
     en: "The last of the television films, and it means the title.",
-    ar: "آخر الأفلام التلفزيونية، وهو يعني ما يقوله عنوانه.",
+    ar: "آخر الأفلام التلفزيونية، وعنوانه يعني ما يقول.",
   },
   "spider-man-unlimited": {
     en: "Stranded on Counter-Earth, cancelled on a cliffhanger nobody ever resolved.",
-    ar: "عالق في الأرض المقابلة، أُلغي عند نهاية معلّقة لم يحلّها أحد.",
+    ar: "عالق على الأرض المقابلة، وأُلغي عند نهاية معلّقة لم تُحسم قط.",
   },
   "the-avengers-united-they-stand": {
     en: "The team in powered armour, drawn from the bench rather than the founders.",
-    ar: "الفريق في دروع آلية، مُختار من الاحتياط لا من المؤسّسين.",
+    ar: "الفريق بدروع آلية، وأعضاؤه من الصف الثاني لا من المؤسسين.",
   },
   "mutant-x": {
     en: "Genetically altered people, made while Fox and Marvel argued in court over it.",
-    ar: "بشر معدّلون وراثيًا، صُنع بينما تتنازع فوكس ومارفل عليه في المحكمة.",
+    ar: "بشر معدّلون وراثيًا، في مسلسل صُنع بينما كانت فوكس ومارفل تتنازعان عليه في المحكمة.",
   },
   "spider-man-2003": {
     en: "MTV's computer-animated continuation of the Raimi film, set between the first two.",
-    ar: "تكملة إم تي في المحوسبة لفيلم رايمي، أحداثها بين الجزأين الأولين.",
+    ar: "تكملة من إم تي في بالرسوم الحاسوبية لفيلم رايمي، تدور أحداثها بين الجزأين الأول والثاني.",
   },
   "fantastic-four-worlds-greatest-heroes": {
     en: "A French-American co-production with an anime look, and a superb Doom.",
-    ar: "إنتاج فرنسي-أمريكي مشترك بمظهر أنمي، وفيه دووم بديع.",
+    ar: "إنتاج فرنسي أمريكي مشترك بطابع الأنمي، وفيه دكتور دووم في أروع حالاته.",
   },
   "punisher-war-zone": {
     en: "The third and most violent of them, sharing no cast with the other two.",
-    ar: "ثالثها وأعنفها، لا يشارك الاثنين الآخرين طاقمًا.",
+    ar: "ثالث أفلامه وأعنفها، ولا يشترك مع الفيلمين الآخرين في ممثل واحد.",
   },
   "the-super-hero-squad-show": {
     en: "Everybody drawn as a toy, playing the whole universe for jokes.",
-    ar: "الجميع مرسومون كألعاب، يؤدّون الكون كله على سبيل النكتة.",
+    ar: "الجميع مرسومون على هيئة ألعاب، والكون بأكمله مادة للضحك.",
   },
   "iron-man-armored-adventures": {
     en: "Tony Stark as a teenager, and the best-written of the animated versions.",
-    ar: "توني ستارك مراهقًا، وأفضل النسخ المرسومة كتابةً.",
+    ar: "توني ستارك في سن المراهقة، في أفضل نسخه المرسومة كتابةً.",
   },
   "marvel-anime-iron-man": {
     en: "Madhouse's version for Japanese television, on a separate continuity.",
-    ar: "نسخة مادهاوس للتلفزيون الياباني، على استمرارية منفصلة.",
+    ar: "نسخة استوديو مادهاوس للتلفزيون الياباني، بخط زمني مستقل.",
   },
   "marvel-anime-wolverine": {
     en: "Logan in Japan, chasing a woman he loves through the Yashida crime family.",
-    ar: "لوغان في اليابان، يطارد امرأة يحبّها عبر عائلة ياشيدا الإجرامية.",
+    ar: "لوغان في اليابان، يلاحق امرأة يحبها في أروقة عائلة ياشيدا الإجرامية.",
   },
   "marvel-anime-x-men": {
     en: "The team in Japan a year after a loss the series refuses to let them forget.",
-    ar: "الفريق في اليابان بعد عام من فقدٍ يأبى المسلسل أن يدعهم ينسونه.",
+    ar: "الفريق في اليابان بعد عام على خسارة يأبى المسلسل أن يدعهم ينسونها.",
   },
   "marvel-anime-blade": {
     en: "Blade across Southeast Asia, hunting the vampire who killed his mother.",
-    ar: "بليد عبر جنوب شرق آسيا، يطارد مصّاص الدماء الذي قتل أمه.",
+    ar: "بليد يجوب جنوب شرق آسيا، مطاردًا مصاص الدماء الذي قتل أمه.",
   },
   "iron-man-hulk-heroes-united": {
     en: "A computer-animated team-up film, the first of two.",
-    ar: "فيلم تعاون محوسب الرسوم، أول اثنين.",
+    ar: "فيلم بالرسوم الحاسوبية يجمع بطلين معًا، وهو الأول من اثنين.",
   },
   "iron-man-captain-america-heroes-united": {
     en: "The second of the pair, with Cap replacing the Hulk.",
-    ar: "ثاني الاثنين، وقد حلّ الكابتن محلّ الهالك.",
+    ar: "الثاني من الفيلمين، وفيه يحل الكابتن محل هالك.",
   },
   "marvel-disk-wars-the-avengers": {
     en: "A Japanese series where children carry the team in capture discs.",
-    ar: "مسلسل ياباني يحمل فيه أطفال الفريق في أقراص أسر.",
+    ar: "مسلسل ياباني يحمل فيه الأطفال أبطال الفريق داخل أقراص تأسرهم.",
   },
   "marvel-super-hero-adventures-frost-fight": {
     en: "A Christmas film in which Loki and Santa Claus are both plot points.",
-    ar: "فيلم عيد ميلاد، ولوكي وبابا نويل فيه عنصران في الحبكة.",
+    ar: "فيلم عيد الميلاد، وفيه لوكي وبابا نويل جزء من الحبكة.",
   },
   "powers": {
     en: "Two homicide detectives in a city where superhumans are a public-health problem.",
-    ar: "محقّقا جرائم قتل في مدينة يمثّل فيها الخارقون مشكلة صحة عامة.",
+    ar: "محققان في جرائم القتل، في مدينة صار فيها الخارقون مشكلة صحة عامة.",
   },
   "hulk-where-monsters-dwell": {
     en: "A Halloween film pairing the green one with a sorcerer against a nightmare demon.",
-    ar: "فيلم هالوين يجمع الأخضر بساحر ضدّ شيطان كوابيس.",
+    ar: "فيلم هالوين يجمع العملاق الأخضر بساحر في مواجهة شيطان يسكن الكوابيس.",
   },
   "marvel-future-avengers": {
     en: "A Japanese series about children raised by Hydra to replace the Avengers.",
@@ -758,31 +758,31 @@ export const spoilerSafe: Record<string, Line> = {
   },
   "avengers-black-panthers-quest": {
     en: "The fifth season of the Avengers cartoon, handed entirely to Wakanda.",
-    ar: "الموسم الخامس من رسوم المنتقمين، مُنح كاملًا لواكاندا.",
+    ar: "الموسم الخامس من مسلسل المنتقمين الكرتوني، وقد صارت واكاندا محوره بالكامل.",
   },
   "spidey-and-his-amazing-friends": {
     en: "For very small children, and the first Marvel series made for them.",
-    ar: "للأطفال الصغار جدًا، وأول مسلسل مارفل يُصنع لهم.",
+    ar: "للأطفال الصغار جدًا، وهو أول مسلسل تصنعه مارفل خصيصًا لهم.",
   },
   "moon-girl-and-devil-dinosaur": {
     en: "A thirteen-year-old genius and the red tyrannosaur she pulled through a portal.",
-    ar: "عبقرية في الثالثة عشرة، والتيرانوصور الأحمر الذي جذبته عبر بوابة.",
+    ar: "عبقرية في الثالثة عشرة، والتيرانوصور الأحمر الذي سحبته عبر بوابة.",
   },
   "black-panther-3": {
     en: "Wakanda again, with Ryan Coogler back and a new man carrying the mantle.",
-    ar: "واكاندا من جديد، بعودة رايان كوغلر ورجل جديد يحمل اللقب.",
+    ar: "عودة إلى واكاندا، يعود معها رايان كوغلر، ويحمل اللقب فيها رجل جديد.",
   },
   "ghost-rider-2028": {
     en: "The rider comes to Marvel Studios, with Ryan Gosling under the skull.",
-    ar: "الفارس يصل إلى مارفل ستوديوز، وريان غوسلينغ تحت الجمجمة.",
+    ar: "الفارس يصل إلى مارفل ستوديوز، وتحت الجمجمة رايان غوسلينغ.",
   },
   "spider-man-beyond-the-spider-verse": {
     en: "The last part of the trilogy, and the one Miles has been falling toward.",
-    ar: "الجزء الأخير من الثلاثية، وهو ما ظل مايلز يهوي نحوه.",
+    ar: "الجزء الأخير من الثلاثية، والوجهة التي ظل مايلز يهوي نحوها.",
   },
   "avengers-secret-wars": {
     en: "The film the whole Multiverse Saga has been building toward.",
-    ar: "الفيلم الذي بُنيت ملحمة الأكوان المتعددة كلها للوصول إليه.",
+    ar: "الفيلم الذي ظلّت ملحمة الأكوان المتعددة كلها تمهّد له.",
   },
   visionquest: {
     en: "Vision gets a story of his own, and goes looking for what he used to be.",
@@ -790,15 +790,15 @@ export const spoilerSafe: Record<string, Line> = {
   },
   "modok-s1": {
     en: "A giant floating head runs a supervillain company badly and a marriage worse.",
-    ar: "رأس عملاق طائر يدير شركة أشرار بسوء، وزواجًا بسوء أكبر.",
+    ar: "رأس عملاق عائم يسيء إدارة شركته الشريرة، ويسيء إدارة زواجه أكثر.",
   },
   "hit-monkey-s1": {
     en: "A Japanese snow monkey takes up a dead assassin's work, and his ghost.",
-    ar: "قرد ثلج ياباني يرث عمل قاتل مأجور ميت، ويرث شبحه أيضًا.",
+    ar: "قرد ثلج ياباني يرث عمل قاتل مأجور راحل… ويرث شبحه أيضًا.",
   },
   "hit-monkey-s2": {
     en: "The monkey goes to New York, where the work is the same and louder.",
-    ar: "يذهب القرد إلى نيويورك، حيث العمل نفسه لكنه أصخب.",
+    ar: "ينتقل القرد إلى نيويورك، فيجد العمل نفسه… لكن بصخب أعلى.",
   },
   helstrom: {
     en: "A brother and sister with a monstrous inheritance, hunting the worst of it.",
@@ -810,15 +810,15 @@ export const spoilerSafe: Record<string, Line> = {
   },
   "the-punisher-1989": {
     en: "Frank Castle's first time on screen, as a one-man war.",
-    ar: "أول ظهور لفرانك كاسل على الشاشة، حربًا من رجل واحد.",
+    ar: "أول ظهور لفرانك كاسل على الشاشة، رجل واحد يخوض حربه وحده.",
   },
   "captain-america-1990": {
     en: "A low-budget first attempt at the shield, eighteen years before the MCU.",
-    ar: "محاولة أولى منخفضة الميزانية لحمل الدرع، قبل الكون السينمائي بثمانية عشر عامًا.",
+    ar: "محاولة أولى بميزانية متواضعة لحمل الدرع، قبل الكون السينمائي لمارفل بثمانية عشر عامًا.",
   },
   "generation-x": {
     en: "A television film about young mutants at school, four years before the films.",
-    ar: "فيلم تلفزيوني عن متحوّلين صغار في مدرسة، قبل الأفلام بأربع سنوات.",
+    ar: "فيلم تلفزيوني عن متحولين صغار في مدرسة، سبق الأفلام بأربع سنوات.",
   },
   "nick-fury-agent-of-shield": {
     en: "A made-for-television Nick Fury, a decade before Samuel L. Jackson.",
@@ -830,11 +830,11 @@ export const spoilerSafe: Record<string, Line> = {
   },
   "blade-the-series": {
     en: "The Blade films continued on television, for one season.",
-    ar: "أفلام «بليد» تواصلت على التلفزيون، لموسم واحد.",
+    ar: "قصة بليد السينمائية تتواصل على التلفزيون، لموسم واحد.",
   },
   "the-consultant": {
     en: "Two agents argue over who has to deliver the bad news.",
-    ar: "عميلان يتجادلان حول من عليه أن ينقل الخبر السيئ.",
+    ar: "عميلان يتجادلان: من منهما سينقل الخبر السيئ؟",
   },
   "a-funny-thing-happened-on-the-way-to-thors-hammer": {
     en: "Agent Coulson stops for petrol on his way to New Mexico.",
@@ -854,43 +854,43 @@ export const spoilerSafe: Record<string, Line> = {
   },
   "x-men-97-s2": {
     en: "The animated series continues, in the same hand-drawn continuity.",
-    ar: "المسلسل الكرتوني يتواصل، في السياق المرسوم يدويًا نفسه.",
+    ar: "يتواصل المسلسل الكرتوني، في الحكاية نفسها المرسومة باليد.",
   },
   "iron-man-1994": {
     en: "Tony Stark and a rotating team of allies, in the Marvel Action Hour.",
-    ar: "توني ستارك وفريق متغيّر من الحلفاء، ضمن ساعة مارفل.",
+    ar: "توني ستارك وفريق من الحلفاء يتبدّل أفراده، ضمن ساعة مارفل.",
   },
   "fantastic-four-1994": {
     en: "The first family, animated, in the other half of the same hour.",
-    ar: "العائلة الأولى في نسخة كرتونية، في النصف الآخر من الساعة نفسها.",
+    ar: "العائلة الأولى بالرسوم المتحركة، في النصف الآخر من الساعة نفسها.",
   },
   "the-incredible-hulk-1996": {
     en: "Banner on the run again, drawn, sharing a broadcast hour with another hero.",
-    ar: "بانر هاربًا من جديد، مرسومًا، يتقاسم ساعة البث مع بطل آخر.",
+    ar: "بانر هارب من جديد بالرسوم المتحركة، ويتقاسم ساعة البث مع بطل آخر.",
   },
   "x-men-evolution": {
     en: "The mutants as teenagers at school, which changes what the stories are about.",
-    ar: "المتحوّلون مراهقون في المدرسة، وهذا يغيّر ما تدور حوله القصص.",
+    ar: "المتحولون مراهقون على مقاعد الدراسة، وهذا يغيّر جوهر الحكايات.",
   },
   "wolverine-and-the-x-men": {
     en: "The school is gone and Logan is running what is left of it.",
-    ar: "المدرسة اختفت ولوغان يدير ما تبقّى منها.",
+    ar: "المدرسة لم تعد موجودة، ولوغان يدير ما تبقّى منها.",
   },
   "avengers-earths-mightiest-heroes": {
     en: "The team assembled slowly and properly, one hero at a time.",
-    ar: "الفريق يتجمّع ببطء وبإتقان، بطلًا بعد بطل.",
+    ar: "الفريق يتشكّل على مهل وكما ينبغي، بطلًا تلو الآخر.",
   },
   "avengers-assemble": {
     en: "The follow-up series, built around the line-up people knew from the films.",
-    ar: "المسلسل التالي، مبني حول التشكيلة التي عرفها الناس من الأفلام.",
+    ar: "المسلسل اللاحق، وقد بُني حول التشكيلة التي عرفها الجمهور من الأفلام.",
   },
   "hulk-and-the-agents-of-smash": {
     en: "Hulk with a team of his own, all of them gamma.",
-    ar: "هالك مع فريق خاص به، جميعهم من الغاما.",
+    ar: "لهالك فريق يخصّه، وكل أفراده من أبناء الغاما.",
   },
   "guardians-of-the-galaxy-2015": {
     en: "The animated Guardians, picking up the tone the films set.",
-    ar: "حرّاس المجرّة كرتونيًا، بالنبرة التي أرستها الأفلام.",
+    ar: "حرّاس المجرّة بالرسوم المتحركة، على النبرة التي رسّختها الأفلام.",
   },
   "elektra-the-hand-and-the-devil": {
     en: "An eleven-minute independent short, made outside the studios entirely.",
@@ -898,43 +898,43 @@ export const spoilerSafe: Record<string, Line> = {
   },
   "hulk-vs": {
     en: "Two shorts: the Hulk against Wolverine, and the Hulk against Asgard.",
-    ar: "فيلمان قصيران: هالك في مواجهة وولفرين، وهالك في مواجهة أسجارد.",
+    ar: "فيلمان قصيران: هالك في مواجهة وولفرين، ثم في مواجهة أسغارد.",
   },
   "ultimate-avengers": {
     en: "The team assembled for the first time in animation, from the Ultimate comics.",
-    ar: "الفريق يجتمع لأول مرة في الرسوم المتحركة، عن سلسلة ألتيميت المصوّرة.",
+    ar: "الفريق يجتمع لأول مرة بالرسوم المتحركة، في حكاية مأخوذة من قصص «ألتيميت» المصوّرة.",
   },
   "ultimate-avengers-2": {
     en: "The follow-up, and the first animated outing for the king of Wakanda.",
-    ar: "الجزء التالي، وأول ظهور كرتوني لملك واكاندا.",
+    ar: "الجزء التالي، وفيه أول ظهور كرتوني لملك واكاندا.",
   },
   "planet-hulk": {
     en: "Banner is exiled to a world that puts him straight into an arena.",
-    ar: "بانر يُنفى إلى عالم يزجّ به مباشرة في حلبة قتال.",
+    ar: "يُنفى بانر إلى عالم يزجّ به في الحلبة فورًا.",
   },
   "doctor-strange-2007": {
     en: "The surgeon's origin, animated, nine years before the film.",
-    ar: "قصة أصل الجرّاح في نسخة كرتونية، قبل الفيلم بتسع سنوات.",
+    ar: "قصة أصل الجرّاح بالرسوم المتحركة، قبل الفيلم بتسع سنوات.",
   },
   "next-avengers": {
     en: "The children of the Avengers, raised in hiding, learning what happened.",
-    ar: "أبناء المنتقمين، تربّوا في الخفاء، ويكتشفون ما جرى.",
+    ar: "أبناء المنتقمين نشأوا مختبئين، وها هم يكتشفون ما جرى.",
   },
   "thor-tales-of-asgard": {
     en: "Thor before the hammer, on the first journey his father did not sanction.",
-    ar: "ثور قبل المطرقة، في أول رحلة لم يأذن بها أبوه.",
+    ar: "ثور قبل أن يحمل المطرقة، في أول رحلة يخوضها دون إذن أبيه.",
   },
   "iron-man-rise-of-technovore": {
     en: "Stark is framed and goes on the run with a Punisher who is not helping.",
-    ar: "ستارك يُلفَّق له اتهام فيهرب، ومعه معاقب لا يساعده كثيرًا.",
+    ar: "تُلفَّق لستارك تهمة فيفرّ هاربًا، ومعه المعاقب، وهو لا يسهّل الأمور.",
   },
   "avengers-confidential": {
     en: "Two people who do not work well together, made to work together.",
-    ar: "شخصان لا ينسجمان في العمل، يُجبران على العمل معًا.",
+    ar: "اثنان لا ينسجمان في العمل، وعليهما مع ذلك أن يعملا معًا.",
   },
   "the-invincible-iron-man": {
     en: "The armour's animated origin, set largely in China.",
-    ar: "قصة أصل البذلة كرتونيًا، وتدور معظمها في الصين.",
+    ar: "قصة أصل البذلة الحديدية بالرسوم المتحركة، وتدور معظم أحداثها في الصين.",
   },
   "marvel-rising-secret-warriors": {
     /**
