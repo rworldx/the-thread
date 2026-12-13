@@ -2850,6 +2850,11 @@ const fantasticFour: CharacterDraft[] = [
       "Victor Domashev",
       "Dr. Doom",
     ],
+    /* REAL AND UNCREDITED. First Steps' mid-credits scene ends on him, cloak
+       and mask, kneeling by baby Franklin, and the film credits nobody for it
+       (Downey is not on its cast list). No credit to match, so the matcher
+       cannot find it; this is the scene Doomsday picks up from. */
+    alsoIn: ["the-fantastic-four-first-steps"],
     /* ANTIVILLAIN, not villain. A dictator who genuinely believes only he can protect Latveria, and is often right about the threat if never about himself. */
     category: "antivillain",
     affiliation: ["Magic"],
