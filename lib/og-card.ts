@@ -183,3 +183,30 @@ export async function fetchImage(
   }
   return null;
 }
+
+const svgUri = (svg: string) =>
+  `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`;
+
+/** The bare host, for the card's footer ("the-thread.app"). */
+export function siteHost(url: string): string {
+  return url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+}
+
+/**
+ * THE GROUND: near-black tinted toward the brand red (never #000, never
+ * grey), a low warm vignette pulling toward `focus`, and a fine grain so the
+ * dark reads as a surface rather than an absence. Grain is SVG turbulence at
+ * 4% so it survives the clients' JPEG recompression without banding.
+ */
+export const GROUND_DEEP = "#0b0809";
+export function groundStyle(focus: string, tint = "rgba(229,56,59,0.13)") {
+  return {
+    background: GROUND_DEEP,
+    backgroundImage: `radial-gradient(circle at ${focus}, ${tint} 0%, rgba(0,0,0,0) 55%), linear-gradient(180deg, #151012 0%, #0b0809 70%)`,
+  };
+}
+export function grainUri(width: number, height: number): string {
+  return svgUri(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.045 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>`,
+  );
+}
