@@ -937,7 +937,11 @@ export default async function PathPage({ params }: Params) {
   );
 }
 
-export const generateMetadata = social(baseMetadata, (p) => `/path/${p.slug}`);
+export const generateMetadata = social(
+  baseMetadata,
+  (p) => `/path/${p.slug}`,
+  (p) => `/${p.locale}/path/${p.slug}/opengraph-image`,
+);
 
 /** What the two node colours on the thread mean. Decorative dots; the words
  *  carry it. */

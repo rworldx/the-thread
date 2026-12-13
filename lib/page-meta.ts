@@ -17,6 +17,8 @@ import { getTranslations } from "next-intl/server";
 export function social<P extends { locale: string }>(
   base: (a: { params: Promise<P> }) => Promise<Metadata>,
   path: (p: P) => string,
+  /** The page's own card, where it has one; the locale's site card if not. */
+  image?: (p: P) => string,
 ) {
   return async (a: { params: Promise<P> }): Promise<Metadata> => {
     const [m, p] = await Promise.all([base(a), a.params]);
@@ -31,7 +33,7 @@ export function social<P extends { locale: string }>(
        whole object, and the locale card from opengraph-image.tsx went with
        it: every page but the home page shared as text only. */
     const card = {
-      url: `/${p.locale}/opengraph-image`,
+      url: image ? image(p) : `/${p.locale}/opengraph-image`,
       width: 1200,
       height: 630,
       type: "image/png",
