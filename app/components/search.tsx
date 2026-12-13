@@ -174,6 +174,7 @@ export function Search({ locale }: { locale: string }) {
               ref={inputRef}
               className="search-input"
               type="search"
+              dir="auto"
               enterKeyHint="search"
               autoCapitalize="off"
               autoCorrect="off"

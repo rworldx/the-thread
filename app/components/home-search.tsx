@@ -59,6 +59,7 @@ export function HomeSearch({ locale }: { locale: string }) {
         id="home-search-input"
         className="search-input"
         type="search"
+        dir="auto"
         enterKeyHint="search"
         autoCapitalize="off"
         autoCorrect="off"

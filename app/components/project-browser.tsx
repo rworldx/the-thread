@@ -8,6 +8,7 @@ import { imageSources } from "@/image-loader";
 import { SafeImage } from "./safe-image";
 import { useTranslations } from "next-intl";
 import { normalise, squash } from "@/lib/search";
+import { dismissOnEnter } from "./keyboard";
 
 /**
  * EVERY PROJECT, and four ways to cut it down.
@@ -202,11 +203,17 @@ export function ProjectBrowser({
           <span className="filter-label">{t("searchLabel")}</span>
           <input
             type="search"
+            dir="auto"
             className="search-input"
             placeholder={t("searchPlaceholder")}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
+            onKeyDown={dismissOnEnter}
             autoComplete="off"
+            enterKeyHint="search"
+            autoCapitalize="off"
+            autoCorrect="off"
+            spellCheck={false}
           />
         </label>
 

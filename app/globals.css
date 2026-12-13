@@ -6675,7 +6675,9 @@ html.theme-switching::view-transition-new(root) {
   background: var(--color-surface);
   color: var(--color-ink);
   font-family: var(--font-mono);
-  font-size: var(--step-data);
+  /* 16px minimum, like every field: below it iOS Safari zooms the page on
+     focus, and this one is focused for the reader on purpose. */
+  font-size: max(16px, var(--step-data));
   direction: ltr;
 }
 

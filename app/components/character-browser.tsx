@@ -8,6 +8,7 @@ import { useTranslations } from "next-intl";
 import { normalise, squash } from "@/lib/search";
 import { Avatar, SplitAvatar } from "@/app/components/avatar";
 import type { MutantClass } from "@/content/character-schema";
+import { dismissOnEnter } from "./keyboard";
 
 /**
  * The grid, its chips and its search, in one client leaf.
@@ -705,11 +706,17 @@ export function CharacterBrowser({
           <span className="char-search-label">{t("searchLabel")}</span>
           <input
             type="search"
+            dir="auto"
             className="search-input"
             placeholder={t("searchPlaceholder")}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
+            onKeyDown={dismissOnEnter}
             autoComplete="off"
+            enterKeyHint="search"
+            autoCapitalize="off"
+            autoCorrect="off"
+            spellCheck={false}
           />
         </label>
 
