@@ -82,6 +82,11 @@ export const viewport: Viewport = {
   // Never `maximumScale` or `userScalable: false` — both break WCAG 1.4.4 and
   // strand anyone who zooms.
   colorScheme: "light dark",
+  /* THE KEYBOARD SHRINKS THE PAGE instead of covering it (Chrome on Android;
+     Safari ignores it and already scrolls the focused field into view). The
+     full-screen search then ends above the keyboard, so its last results are
+     reachable instead of sitting under the keys. */
+  interactiveWidget: "resizes-content",
 };
 
 /**

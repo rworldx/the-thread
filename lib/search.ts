@@ -158,9 +158,13 @@ function scoreToken(token: string, haystack: string[]): number {
     else if (word.startsWith(token)) best = Math.max(best, 80);
     else if (word.includes(token)) best = Math.max(best, 55);
     else if (token.length >= 4) {
-      // Typo tolerance. "venum" must find Venom — the brief names that case.
-      const d = editDistance(token, word, 2);
-      if (d <= 2) best = Math.max(best, 40 - d * 8);
+      /* Typo tolerance. "venum" must find Venom — the brief names that case.
+         ONE EDIT UNDER SIX LETTERS, TWO FROM SIX. Two edits on a four-letter
+         word is half the word: "doom" matched "moon", "soon" and "from", and
+         Moon Knight, Death Too Soon and Far From Home sat under Doomsday. */
+      const max = token.length >= 6 ? 2 : 1;
+      const d = editDistance(token, word, max);
+      if (d <= max) best = Math.max(best, 40 - d * 8);
     }
   }
   return best;
@@ -228,17 +232,56 @@ export function search(query: string, index: readonly SearchItem[], limit = 8): 
     results.push({ item, score: total + brevity + fame, fuzzy: !exactAll });
   }
 
+  /* A GUESS IS ONLY OFFERED WHEN THERE IS NOTHING BETTER. Once a query has
+     real matches, a row that got in by edit distance is noise under them. */
+  const kept = results.some((r) => !r.fuzzy) ? results.filter((r) => !r.fuzzy) : results;
+
   /* A stable order: equal scores fall back to fame, then year, then id, so
      the same query always lists the same results in the same order. */
-  return results
+  const ranked = kept
     .sort(
       (a, b) =>
         b.score - a.score ||
         (b.item.fame ?? 0) - (a.item.fame ?? 0) ||
         (a.item.year < b.item.year ? -1 : a.item.year > b.item.year ? 1 : 0) ||
         (a.item.id < b.item.id ? -1 : a.item.id > b.item.id ? 1 : 0),
-    )
-    .slice(0, limit);
+    );
+  return inSeriesOrder(ranked).slice(0, limit);
+}
+
+/** "Iron Man 3" and "Iron Man" share the series "iron man". */
+const seriesOf = (title: string): string =>
+  normalise(title).replace(/ (\d{1,2}|ii|iii|iv|v|vi)$/u, "");
+
+/**
+ * A SERIES READS IN ORDER. Fame put Iron Man 3 above Iron Man 2, because more
+ * people rated it — true, and not how anyone reads a list of sequels. The rows
+ * of one series keep the slots the ranking gave them, but fill those slots
+ * oldest first, so everything else stays where relevance put it.
+ */
+function inSeriesOrder(ranked: SearchResult[]): SearchResult[] {
+  const groups = new Map<string, number[]>();
+  /* ONE ROW PER TITLE takes part. "Spider-Man" is the 2002 film and also
+     four cartoons; only the best-ranked of those joins its sequels, so the
+     1967 series cannot take the 2002 film's slot by being older. */
+  const seen = new Set<string>();
+  ranked.forEach((r, i) => {
+    if (r.item.kind === "character") return;
+    const title = normalise(r.item.titleEn);
+    if (seen.has(title)) return;
+    seen.add(title);
+    const key = seriesOf(r.item.titleEn);
+    groups.set(key, [...(groups.get(key) ?? []), i]);
+  });
+  const out = [...ranked];
+  for (const slots of groups.values()) {
+    if (slots.length < 2) continue;
+    const byYear = slots
+      .map((i) => ranked[i]!)
+      .sort((a, b) => (a.item.year < b.item.year ? -1 : a.item.year > b.item.year ? 1 : 0));
+    slots.forEach((slot, k) => (out[slot] = byYear[k]!));
+  }
+  return out;
 }
 
 /** The "did you mean" hit: the best result when nothing matched cleanly. */

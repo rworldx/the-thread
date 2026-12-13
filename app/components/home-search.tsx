@@ -8,6 +8,7 @@ import { imageSources } from "@/image-loader";
 import { SafeImage } from "./safe-image";
 import index from "@/content/search-index.json";
 import { search, suggestion, type SearchItem } from "@/lib/search";
+import { OPEN_SEARCH_EVENT } from "./search";
 
 /**
  * Door two's call to action: an INLINE search input, not a link to a search page.
@@ -58,9 +59,23 @@ export function HomeSearch({ locale }: { locale: string }) {
         id="home-search-input"
         className="search-input"
         type="search"
+        enterKeyHint="search"
+        autoCapitalize="off"
+        autoCorrect="off"
+        spellCheck={false}
         placeholder={t("placeholderTitleOnly")}
         value={query}
         onChange={(e) => setQuery(e.target.value)}
+        onFocus={(e) => {
+          /* ON A PHONE THIS BOX HANDS OVER TO THE FULL-SCREEN SHEET. It sits
+             at the bottom of the first screen, so its results opened exactly
+             where the keyboard goes, inside a list that scrolled inside the
+             page. The sheet keeps the input at the top and the results above
+             the keyboard. Same index, same ranking; only the place changes. */
+          if (!window.matchMedia("(max-width: 47.99rem)").matches) return;
+          e.currentTarget.blur();
+          window.dispatchEvent(new CustomEvent(OPEN_SEARCH_EVENT, { detail: query }));
+        }}
         autoComplete="off"
       />
 

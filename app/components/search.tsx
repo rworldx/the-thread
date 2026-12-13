@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 
 import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { useTranslations } from "next-intl";
 import { imageSources } from "@/image-loader";
 import { SafeImage } from "./safe-image";
@@ -24,6 +25,14 @@ import { search, suggestion, type SearchItem } from "@/lib/search";
  */
 
 const ITEMS = index as SearchItem[];
+
+/**
+ * ANOTHER BOX CAN HAND ITS QUERY TO THIS SHEET. On a phone the homepage's own
+ * search sits low on the screen, so its results opened under the keyboard; it
+ * now fires this event on focus and the sheet opens at the top instead, with
+ * whatever was already typed.
+ */
+export const OPEN_SEARCH_EVENT = "thread:open-search";
 
 /** A character goes to its page, a title to its path. */
 function hrefFor(locale: string, item?: Pick<SearchItem, "id" | "kind">): string {
@@ -48,10 +57,30 @@ export function Search({ locale }: { locale: string }) {
     [query, results.length],
   );
 
+  /**
+   * OPEN AND FOCUS IN THE SAME TICK as the tap. iOS Safari only raises the
+   * keyboard for a focus() made inside the user's gesture; a focus from an
+   * effect after the re-render came too late, and the sheet opened with no
+   * keyboard. `flushSync` mounts the input first so it can be focused at once.
+   */
+  function openSheet(initial?: string) {
+    flushSync(() => {
+      if (initial !== undefined) setQuery(initial);
+      setOpen(true);
+    });
+    inputRef.current?.focus();
+  }
+
   // Focus only after the sheet opens — never on mount.
   useEffect(() => {
     if (open) inputRef.current?.focus();
   }, [open]);
+
+  useEffect(() => {
+    const onOpen = (e: Event) => openSheet((e as CustomEvent<string>).detail ?? "");
+    window.addEventListener(OPEN_SEARCH_EVENT, onOpen);
+    return () => window.removeEventListener(OPEN_SEARCH_EVENT, onOpen);
+  }, []);
 
   useEffect(() => setActive(0), [query]);
 
@@ -125,7 +154,7 @@ export function Search({ locale }: { locale: string }) {
         type="button"
         className="search-open"
         ref={triggerRef}
-        onClick={() => setOpen(true)}
+        onClick={() => openSheet()}
         aria-expanded={open}
         aria-haspopup="dialog"
       >
@@ -145,6 +174,10 @@ export function Search({ locale }: { locale: string }) {
               ref={inputRef}
               className="search-input"
               type="search"
+              enterKeyHint="search"
+              autoCapitalize="off"
+              autoCorrect="off"
+              spellCheck={false}
               role="combobox"
               aria-expanded={results.length > 0}
               aria-controls={listId}

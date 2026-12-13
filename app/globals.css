@@ -1342,6 +1342,11 @@ a:has(.poster):focus-visible {
   color: var(--color-ink);
   font-size: var(--text-lg);
 }
+/* The mark keeps its size. On a 320px phone the header ran short of room and
+   flex shrank the 26px mark to a 5px sliver beside the name. */
+.site-name svg {
+  flex: none;
+}
 .site-name:lang(ar) {
   font-family: var(--font-ar-display);
   text-transform: none;
@@ -1489,6 +1494,18 @@ a:has(.poster):focus-visible {
   font-weight: 400;
   color: var(--color-ink-soft);
   font-size: var(--text-sm);
+  /* ITS OWN LINE, one line only. Inline after the English it wrapped mid-name
+     on a phone — half of "الرجل الحديدي الذي لا يُقهر" at the end of the first
+     line and the rest alone under it. */
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  /* The <bdi> resolves itself RTL, which right-aligned it under a
+     left-aligned English title. Shrunk to its text, the box sits at the
+     PAGE's start, in either language. */
+  inline-size: fit-content;
+  max-inline-size: 100%;
 }
 .search-result-cost {
   font-family: var(--font-mono);
