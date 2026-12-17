@@ -11223,6 +11223,18 @@ html[data-tier-dragging] * {
     max-block-size: none;
     overflow: visible;
   }
+  /* PICK AT RANDOM and CHOOSE MYSELF are pinned to the sheet's bottom
+     edge: with two hundred posters, or seven hundred characters, nobody
+     scrolls past them all to find the tools under them. */
+  .tier-pool[data-expanded] .tier-pick {
+    position: sticky;
+    inset-block-end: 0;
+    z-index: 1;
+    margin-block-start: var(--space-2);
+    padding-block: var(--space-2) max(var(--space-2), env(safe-area-inset-bottom));
+    border-block-start: 1px solid var(--color-hairline);
+    background: var(--color-surface);
+  }
   /* The page behind holds still while the sheet is up. */
   html[data-tier-sheet] {
     overflow: hidden;
