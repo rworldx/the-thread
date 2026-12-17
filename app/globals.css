@@ -2356,20 +2356,163 @@ a:has(.poster):focus-visible {
   border-radius: var(--radius-control);
   padding-inline: var(--space-2);
 }
+/**
+ * SERVICE TILES, not grey chips. Each is the service's own logo and name, and
+ * it is a link: the old chips looked like buttons and did nothing when
+ * pressed. The logo does the recognising; the name is there for anyone who
+ * does not know the mark, and for the screen reader.
+ *
+ * A grid with a floor of 8.75rem, so even a 320px phone gets two side by side
+ * and on a desktop the row runs as far as there are services, never
+ * stretching three tiles across a 1200px measure.
+ */
 .wtw-list {
   list-style: none;
+  margin: var(--space-3) 0 0;
   padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(8.75rem, 100%), 1fr));
+  gap: var(--space-2);
+  max-inline-size: 44rem;
+}
+.wtw-list > li {
+  max-inline-size: none;
+}
+.wtw-provider {
+  position: relative;
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2) var(--space-3);
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 3.75rem;
+  padding: var(--space-2);
+  padding-inline-end: var(--space-3);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  text-decoration: none;
+  line-height: 1.2;
+}
+a.wtw-provider {
+  transition:
+    border-color var(--dur-menu) var(--ease-out),
+    background-color var(--dur-menu) var(--ease-out),
+    transform 160ms var(--ease-out);
+}
+@media (hover: hover) {
+  a.wtw-provider:hover {
+    border-color: color-mix(in oklab, var(--color-ink) 35%, var(--color-hairline));
+    background: var(--color-surface-2);
+  }
+}
+a.wtw-provider:focus-visible {
+  outline: 2px solid var(--color-red);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  a.wtw-provider:active {
+    transform: scale(0.97);
+  }
+}
+/**
+ * NOT AN IDENTICAL GRID. Marvel's own service is the answer for nearly every
+ * title, so it takes two columns, a bigger mark and one line saying why it is
+ * first. The rest are equals and stay equal. With one service, it is the row.
+ */
+.wtw-provider[data-first] {
+  border-color: color-mix(in oklab, var(--color-red) 50%, var(--color-hairline));
+  background: color-mix(in oklab, var(--color-red) 6%, var(--color-surface));
+}
+.wtw-list > li:has([data-first]) {
+  grid-column: span 2;
+}
+/* One column only below ~300px; span 2 there would invent a second one. */
+@media (max-width: 19rem) {
+  .wtw-list > li:has([data-first]) {
+    grid-column: 1 / -1;
+  }
+}
+.wtw-provider[data-first] .wtw-logo {
+  inline-size: 3rem;
+  block-size: 3rem;
+}
+.wtw-logo {
+  flex: none;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  border-radius: 0.5rem;
+  object-fit: cover;
+  /* Netflix and HBO Max are black squares; on the dark page their edge
+     vanished and the tile read as a hole. A hairline inside keeps the shape. */
+  outline: 1px solid color-mix(in oklab, var(--color-ink) 14%, transparent);
+  outline-offset: -1px;
+}
+.wtw-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-inline-size: 0;
+  flex: 1;
+}
+.wtw-name {
+  font-weight: 600;
+  font-size: var(--text-sm);
+}
+.wtw-provider[data-first] .wtw-name {
+  font-size: var(--text-base, 1rem);
+}
+.wtw-sub {
+  font-size: var(--step-data);
+  color: var(--color-ink-soft);
+}
+/* The arrow says "this leaves the site" before the click does. It points
+   the way the line reads, and on hover it moves the way it points. */
+.wtw-out {
+  position: absolute;
+  inset-block-start: 0.45rem;
+  inset-inline-end: 0.45rem;
+  inline-size: 0.8rem;
+  block-size: 0.8rem;
+  color: var(--color-ink-soft);
+}
+.wtw-provider:dir(rtl) .wtw-out {
+  transform: scaleX(-1);
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .wtw-out {
+    transition: transform 180ms var(--ease-out), color 180ms var(--ease-out);
+  }
+  a.wtw-provider:hover .wtw-out {
+    color: var(--color-ink);
+    transform: translate(2px, -2px);
+  }
+  a.wtw-provider:dir(rtl):hover .wtw-out {
+    transform: scaleX(-1) translate(2px, -2px);
+  }
 }
 .wtw-none,
-.wtw-disclaimer {
+.wtw-note {
   max-inline-size: 60ch;
 }
-.wtw-disclaimer {
+/* ONE LINE, not two. The two disclaimers said "TMDB" twice and neither told
+   the reader what to do; this one says it varies and hands them the page
+   that answers it for their country. */
+.wtw-note {
+  margin-block-start: var(--space-3);
   font-size: var(--text-sm);
   color: var(--color-ink-soft);
+}
+.wtw-note a {
+  color: var(--color-ink);
+  text-underline-offset: 3px;
+  padding-block: 6px;
+}
+/* The arrow points the way the line reads. */
+.wtw-note a > [aria-hidden="true"] {
+  display: inline-block;
+}
+.wtw-note a:dir(rtl) > [aria-hidden="true"] {
+  transform: scaleX(-1);
 }
 
 /* ===========================================================================
@@ -3148,25 +3291,6 @@ a:has(.portrait):focus-visible {
   .lightbox[open] {
     animation: sheet-in var(--dur-sheet) var(--ease-drawer) both;
   }
-}
-
-/* --- where to watch, global ---------------------------------------------- */
-
-.wtw-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
-}
-.wtw-provider {
-  padding: var(--space-2) var(--space-3);
-  background: var(--color-elevated);
-  border: 1px solid var(--color-hairline);
-  border-radius: var(--radius-control);
-  font-size: var(--text-sm);
-  max-inline-size: none;
 }
 
 /* ===========================================================================
@@ -7717,7 +7841,7 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
 /* Grids */
 .sk-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(8.75rem, 100%), 1fr));
   gap: var(--space-5) var(--space-4);
   margin-block-start: var(--space-5);
 }

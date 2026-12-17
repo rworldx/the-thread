@@ -1288,7 +1288,10 @@ export default async function PathPage({ params }: Params) {
           </section>
         )}
 
-        <WhereToWatch providers={providersGlobalOf(target.id)} />
+        <WhereToWatch
+          providers={providersGlobalOf(target.id)}
+          tmdb={target.tmdbId && target.tmdbType ? { id: target.tmdbId, type: target.tmdbType } : null}
+        />
       </div>
     </main>
   );

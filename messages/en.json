@@ -195,7 +195,10 @@
     "heading": "Where to watch",
     "disclaimer": "Availability from TMDB. We link out, and we never host or stream anything.",
     "nowhere": "No streaming service we know of carries this one right now.",
-    "varies": "Availability varies by country. These are every service TMDB knows of, anywhere."
+    "varies": "Availability changes by country.",
+    "checkCountry": "See what streams it where you are",
+    "newTab": "(opens in a new tab)",
+    "home": "Marvel’s own streaming home"
   },
   "what": {
     "title": "What is Marvel?",
