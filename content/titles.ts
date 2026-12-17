@@ -1117,6 +1117,20 @@ const phase5: Draft[] = [
     },
   },
   {
+    id: "your-friendly-neighborhood-spider-man-s2",
+    titleEn: "Your Friendly Neighborhood Spider-Man: Season 2",
+    titleAr: "سبايدر مان الودود: الموسم الثاني",
+    type: "animation",
+    universe: "mcu",
+    saga: "multiverse",
+    phase: 6,
+    /* Dated by Marvel Animation for Disney+. */
+    releaseDate: "2027-01-13",
+    seasons: [2],
+    showId: "your-friendly-neighborhood-spider-man",
+    requires: ["your-friendly-neighborhood-spider-man"],
+  },
+  {
     id: "captain-america-brave-new-world",
     titleEn: "Captain America: Brave New World",
     titleAr: "كابتن أمريكا: عالم جديد شجاع",
@@ -1285,6 +1299,21 @@ const phase6: Draft[] = [
     },
   },
   {
+    id: "marvel-zombies-the-winter-soldier",
+    titleEn: "Marvel Zombies: The Winter Soldier",
+    titleAr: "مارفل زومبيز: جندي الشتاء",
+    /* The first of three annual Halloween specials announced at New York
+       Comic Con in October 2026 (Moon Knight's in 2028, a Guardian's in
+       2029). A special, not a second season, so no season number. Nothing
+       says it needs the series first, so the series enriches it. */
+    type: "special",
+    universe: "mcu",
+    saga: "multiverse",
+    phase: 6,
+    releaseDate: "2027",
+    enriches: ["marvel-zombies-s1"],
+  },
+  {
     id: "wonder-man-s1",
     titleEn: "Wonder Man: Season 1",
     titleAr: "وندر مان: الموسم الأول",
@@ -1317,6 +1346,21 @@ const phase6: Draft[] = [
     context: {
       ar: "يناضل مات ميردوك، المحامي الكفيف ذو الحواس الخارقة، من أجل العدالة عبر مكتب المحاماة المزدحم الذي يديره، بينما يسعى زعيم المافيا السابق ويلسون فيسك وراء طموحاته السياسية في نيويورك. وحين تبدأ هويتاهما القديمتان بالظهور، يصبح الصدام بين الرجلين حتميًا.",
     },
+  },
+  {
+    id: "daredevil-born-again-s3",
+    titleEn: "Daredevil: Born Again, Season 3",
+    titleAr: "ديرديفل: ولادة جديدة، الموسم الثالث",
+    type: "season",
+    universe: "mcu",
+    saga: "multiverse",
+    phase: 6,
+    /* The final season, eight episodes, confirmed for 2027 with no day yet.
+       A bare year until Marvel names one; the sync picks it up then. */
+    releaseDate: "2027",
+    seasons: [3],
+    showId: "daredevil-born-again",
+    requires: ["daredevil-born-again-s2"],
   },
   {
     id: "the-punisher-one-last-kill",
@@ -1451,6 +1495,20 @@ const phase6: Draft[] = [
       "avengers-secret-wars",
     ],
     requires: ["black-panther-wakanda-forever"],
+  },
+  {
+    id: "x-men-2028",
+    titleEn: "X-Men (2028)",
+    titleAr: "إكس مِن (2028)",
+    /* The Marvel Studios X-Men, the first after Secret Wars. Filed with
+       Ghost Rider and Black Panther 3 under the Multiverse Saga until
+       Marvel names what comes after it. */
+    type: "film",
+    universe: "mcu",
+    saga: "multiverse",
+    phase: 6,
+    releaseDate: "2028-05-05",
+    requires: ["avengers-secret-wars"],
   },
   {
     id: "ghost-rider-2028",
@@ -3379,6 +3437,18 @@ const animation: Draft[] = [
     context: {
       ar: "يواجه فريق إكس مِن، وهم عصبة من المتحولين يسخّرون مواهبهم الخارقة لحماية عالم يكرههم ويخشاهم، تحديًا لم يعرفوا له مثيلًا، ويُرغَمون على مواجهة مستقبل جديد خطير لم يكن في الحسبان.",
     },
+  },
+  {
+    id: "x-men-97-s3",
+    titleEn: "X-Men '97: Season 3",
+    titleAr: "إكس مِن '97: الموسم الثالث",
+    type: "animation",
+    universe: "animation",
+    /* Confirmed for 2027, with a fourth season already set for 2028. */
+    releaseDate: "2027",
+    seasons: [3],
+    showId: "x-men-97",
+    requires: ["x-men-97-s2"],
   },
   /**
    * BIG HERO 6 — MARVEL'S, AND KEPT QUIET ABOUT IT.

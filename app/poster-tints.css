@@ -49,6 +49,7 @@
 [data-tint="daredevil-2003"] { --poster-tint: #3d363a; }
 [data-tint="daredevil-born-again-s1"] { --poster-tint: #3a2123; }
 [data-tint="daredevil-born-again-s2"] { --poster-tint: #3a2123; }
+[data-tint="daredevil-born-again-s3"] { --poster-tint: #3a2123; }
 [data-tint="daredevil-s1"] { --poster-tint: #251412; }
 [data-tint="daredevil-s2"] { --poster-tint: #251412; }
 [data-tint="daredevil-s3"] { --poster-tint: #251412; }
@@ -124,6 +125,8 @@
 [data-tint="marvel-rising-secret-warriors"] { --poster-tint: #798589; }
 [data-tint="marvel-super-hero-adventures-frost-fight"] { --poster-tint: #aaadb4; }
 [data-tint="marvel-zombies-s1"] { --poster-tint: #4a2b1a; }
+[data-tint="marvel-zombies-the-winter-soldier"] { --poster-tint: #241414; }
+[data-tint="marvel-zombies-the-winter-soldier"] { --poster-tint: #241414; }
 [data-tint="marvels-inhumans"] { --poster-tint: #918888; }
 [data-tint="modok-s1"] { --poster-tint: #71486f; }
 [data-tint="moon-girl-and-devil-dinosaur"] { --poster-tint: #7a439f; }
@@ -215,8 +218,10 @@
 [data-tint="wolverine-and-the-x-men"] { --poster-tint: #663627; }
 [data-tint="wonder-man-s1"] { --poster-tint: #7d695c; }
 [data-tint="x-men"] { --poster-tint: #4e4d4b; }
+[data-tint="x-men-2028"] { --poster-tint: #1e1508; }
 [data-tint="x-men-97"] { --poster-tint: #516367; }
 [data-tint="x-men-97-s2"] { --poster-tint: #516367; }
+[data-tint="x-men-97-s3"] { --poster-tint: #516367; }
 [data-tint="x-men-apocalypse"] { --poster-tint: #424b54; }
 [data-tint="x-men-dark-phoenix"] { --poster-tint: #6a4141; }
 [data-tint="x-men-days-of-future-past"] { --poster-tint: #7a705f; }
@@ -227,3 +232,4 @@
 [data-tint="x-men-the-last-stand"] { --poster-tint: #3f4a55; }
 [data-tint="x2"] { --poster-tint: #7f7676; }
 [data-tint="your-friendly-neighborhood-spider-man"] { --poster-tint: #96a990; }
+[data-tint="your-friendly-neighborhood-spider-man-s2"] { --poster-tint: #97a990; }

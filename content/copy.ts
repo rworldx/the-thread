@@ -856,6 +856,26 @@ export const spoilerSafe: Record<string, Line> = {
     en: "The animated series continues, in the same hand-drawn continuity.",
     ar: "يتواصل المسلسل الكرتوني، في الحكاية نفسها المرسومة باليد.",
   },
+  "your-friendly-neighborhood-spider-man-s2": {
+    en: "Peter's first years as Spider-Man go on, in the same animated world.",
+    ar: "تتواصل سنوات بيتر الأولى بصفته سبايدر مان، في العالم الكرتوني نفسه.",
+  },
+  "daredevil-born-again-s3": {
+    en: "The final season of Matt Murdock and Wilson Fisk in New York.",
+    ar: "الموسم الأخير من حكاية مات ميردوك وويلسون فيسك في نيويورك.",
+  },
+  "marvel-zombies-the-winter-soldier": {
+    en: "A Halloween special in the zombie world, this time following Bucky Barnes.",
+    ar: "حلقة خاصة بعيد الهالوين في عالم الزومبي، تتبع هذه المرة باكي بارنز.",
+  },
+  "x-men-2028": {
+    en: "Marvel Studios' first X-Men film, after Secret Wars.",
+    ar: "أول فيلم إكس مِن من مارفل ستوديوز، بعد حروب سرية.",
+  },
+  "x-men-97-s3": {
+    en: "The animated X-Men continue, in the same hand-drawn continuity.",
+    ar: "يتواصل مسلسل إكس مِن الكرتوني، في الحكاية نفسها المرسومة باليد.",
+  },
   "big-hero-6": {
     en: "A boy genius, his brother's healthcare robot, and a team built from a university lab.",
     ar: "فتى عبقري، وروبوت الرعاية الصحية الذي صنعه أخوه، وفريق يولد من مختبر جامعي.",

@@ -223,7 +223,17 @@ function merge(t: TitleSource): TitleSource {
 function pickReleaseDate(typed: string, fetched: string | null | undefined): string {
   if (!fetched) return typed;
   const full = /^\d{4}-\d{2}-\d{2}$/.test(typed) && !typed.endsWith("-01-01");
-  if (!full) return fetched;
+  /* A placeholder year still beats a fetched date from an EARLIER year.
+     For a season TMDB has not dated it hands back the show's first air
+     date: Daredevil: Born Again season 3 (2027) came back as 2025-03-04,
+     and an unaired season was reading as out for two years. Only for a
+     year still to come: for old titles a typed year is often the one that
+     is wrong. */
+  if (!full) {
+    const thisYear = new Date().toISOString().slice(0, 4);
+    const unaired = typed.slice(0, 4) >= thisYear;
+    return unaired && fetched.slice(0, 4) < typed.slice(0, 4) ? typed : fetched;
+  }
   /* Once it is out, TMDB wins, as it always has: for old titles it is usually
      the more careful of the two (a pilot's first airing, not a re-run). */
   if (typed <= new Date().toISOString().slice(0, 10)) return fetched;

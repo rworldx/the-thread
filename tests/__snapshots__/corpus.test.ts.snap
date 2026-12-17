@@ -44,6 +44,7 @@ exports[`F. regression guards on the real corpus > F3 ids are stable — an id i
   "daredevil-2003",
   "daredevil-born-again-s1",
   "daredevil-born-again-s2",
+  "daredevil-born-again-s3",
   "daredevil-s1",
   "daredevil-s2",
   "daredevil-s3",
@@ -118,6 +119,7 @@ exports[`F. regression guards on the real corpus > F3 ids are stable — an id i
   "marvel-rising-secret-warriors",
   "marvel-super-hero-adventures-frost-fight",
   "marvel-zombies-s1",
+  "marvel-zombies-the-winter-soldier",
   "marvels-inhumans",
   "modok-s1",
   "moon-girl-and-devil-dinosaur",
@@ -209,8 +211,10 @@ exports[`F. regression guards on the real corpus > F3 ids are stable — an id i
   "wolverine-and-the-x-men",
   "wonder-man-s1",
   "x-men",
+  "x-men-2028",
   "x-men-97",
   "x-men-97-s2",
+  "x-men-97-s3",
   "x-men-apocalypse",
   "x-men-dark-phoenix",
   "x-men-days-of-future-past",
@@ -221,5 +225,6 @@ exports[`F. regression guards on the real corpus > F3 ids are stable — an id i
   "x-men-the-last-stand",
   "x2",
   "your-friendly-neighborhood-spider-man",
+  "your-friendly-neighborhood-spider-man-s2",
 ]
 `;

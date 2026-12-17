@@ -43,7 +43,7 @@ describe("F. regression guards on the real corpus", () => {
   });
 
   it("F1 node count is stable — adding a title is a deliberate diff", () => {
-    expect(titles).toHaveLength(219);
+    expect(titles).toHaveLength(224);
   });
 
   it("F1b universe distribution is stable", () => {
@@ -64,7 +64,7 @@ describe("F. regression guards on the real corpus", () => {
       return acc;
     }, {});
     expect(counts).toEqual({
-      mcu: 74,
+      mcu: 78,
       sony: 15,
       fox: 18,
       defenders: 13,
@@ -72,7 +72,7 @@ describe("F. regression guards on the real corpus", () => {
          animations that had been missing entirely. */
       "marvel-tv": 9,
       legacy: 31,
-      animation: 59,
+      animation: 60,
     });
   });
 
@@ -243,7 +243,16 @@ describe("F. regression guards on the real corpus", () => {
       // it did not keep the authored year — see F7d.
       const matched = shipped.filter((t) => t.tmdbId !== null);
       expect(matched.length).toBeGreaterThan(s.total * 0.9);
+      /* Except an announced season TMDB has not dated yet. It hands back
+         the SHOW's first air date, years early, and the build keeps the
+         authored year instead (pickReleaseDate). Named, so a real
+         regression cannot hide here. */
+      const undatedSeasons = ["daredevil-born-again-s3", "x-men-97-s3"];
       for (const t of matched) {
+        if (undatedSeasons.includes(t.id)) {
+          expect(t.releaseDate, `${t.id}`).toMatch(/^\d{4}$/);
+          continue;
+        }
         expect(t.releaseDate, `${t.id}`).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       }
     } else {
@@ -258,7 +267,13 @@ describe("F. regression guards on the real corpus", () => {
     // hide among them.
     const unmatched = shipped.filter((t) => t.tmdbId === null).map((t) => t.id);
     expect(unmatched).toEqual(
-      isSynced ? ["elektra-the-hand-and-the-devil"] : shipped.map((t) => t.id),
+      isSynced
+        ? [
+            // Announced October 2026 for Halloween 2027; no TMDB record yet.
+            "marvel-zombies-the-winter-soldier",
+            "elektra-the-hand-and-the-devil",
+          ]
+        : shipped.map((t) => t.id),
     );
   });
 

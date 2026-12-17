@@ -80794,5 +80794,1374 @@
       "Comedy",
       "Family"
     ]
+  },
+  "your-friendly-neighborhood-spider-man-s2": {
+    "tmdbId": 138503,
+    "tmdbType": "tv",
+    "releaseDate": "2027-01-11",
+    "runtimeMin": 300,
+    "episodes": [
+      {
+        "season": 2,
+        "number": 1,
+        "name": "Episode 1",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "Episode 2",
+        "still": "/l8oREls92l6rEXfa1POk96T3BZ5.jpg",
+        "runtime": null
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "Episode 3",
+        "still": "/1nsrPuXS8fIaG1zobxfFhHbRpp.jpg",
+        "runtime": null
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "Episode 4",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "Episode 5",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "Episode 6",
+        "still": "/oSix7jfjmpy5ipq7mOBsgQmiwSx.jpg",
+        "runtime": null
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "Episode 7",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "Episode 8",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "name": "Episode 9",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "name": "Episode 10",
+        "still": null,
+        "runtime": null
+      }
+    ],
+    "posterPath": "/kjcsNeqF52YUQ2rUBGLMHwLkxvR.jpg",
+    "posterTint": "#97a990",
+    "overviewEn": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
+    "overviewAr": "بيتر باركر في طريقه لأن يصبح بطلاً، لكن طريقه ليصبح كذلك ليس عادياً إطلاقاً.",
+    "providers": {
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt16027074",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.765,
+    "tmdbVotes": 321,
+    "trailerKey": "N3J2JRQg040",
+    "videos": [
+      {
+        "key": "N3J2JRQg040",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2024-12-29T17:00:17.000Z"
+      },
+      {
+        "key": "UGNJEqEm8t4",
+        "name": "Nico Minoru",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-01-24T19:00:31.000Z"
+      },
+      {
+        "key": "nyueI8bdIhE",
+        "name": "Day In The Life",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-01-27T19:00:28.000Z"
+      },
+      {
+        "key": "rhQNdGSN068",
+        "name": "Meet Peter Parker",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-01-28T21:30:08.000Z"
+      }
+    ],
+    "posters": [
+      "/kjcsNeqF52YUQ2rUBGLMHwLkxvR.jpg",
+      "/rp1YzWWo2lZjMKeJq049e8HsXr4.jpg",
+      "/udK1DahUs0tVKZBTtOdquw7cqGS.jpg",
+      "/lYT266FYNHVWuIMYFfwkVgJlyYY.jpg",
+      "/bifTEU63VFt2ugUte9LqNBb1Dno.jpg",
+      "/kQnFRx4jiu2Rl8y88waNECeIw2c.jpg",
+      "/veiBnuG9wl8gLm1uEmujlOcHG8e.jpg",
+      "/1lrRQszNFVAOesUjk4yuingKVLp.jpg"
+    ],
+    "backdrop": "/kkT2B2gmynoh9kZMo1gromLNeqy.jpg",
+    "cast": [
+      {
+        "actor": "Hudson Thames",
+        "actorPhoto": "/7VpYPW62UlqwFhKyhN7tR1olv4X.jpg",
+        "character": "Peter Parker / Spider-Man (voice)"
+      },
+      {
+        "actor": "Charlie Cox",
+        "actorPhoto": "/91fFBazOvuNjwjcES2b199Ukspn.jpg",
+        "character": "Daredevil (voice)"
+      },
+      {
+        "actor": "Hugh Dancy",
+        "actorPhoto": "/6UIiS3nxdNTbIo0G2kFNXpcDKhE.jpg",
+        "character": "Dr. Otto Octavius (voice)"
+      }
+    ],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  "marvel-zombies-the-winter-soldier": {
+    "tmdbId": null,
+    "tmdbType": null,
+    "releaseDate": "2027",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": null,
+    "posterTint": "#241414",
+    "overviewEn": null,
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": null,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [],
+    "backdrop": null,
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": []
+  },
+  "daredevil-born-again-s3": {
+    "tmdbId": 202555,
+    "tmdbType": "tv",
+    "releaseDate": "2025-03-04",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": "/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
+    "posterTint": "#3a2123",
+    "overviewEn": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course.",
+    "overviewAr": "يتجه المحامي الأعمى \"مات ميردوك\" وزعيم المافيا الأسبق \"ويلسون فيسك\" نحو صدام حتمي.",
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt18923754",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 8.138,
+    "tmdbVotes": 1211,
+    "trailerKey": "7xALolZzhSM",
+    "videos": [
+      {
+        "key": "7xALolZzhSM",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2025-01-15T15:00:17.000Z"
+      },
+      {
+        "key": "ayCsxZsFfdY",
+        "name": "Demons",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-02-18T17:00:07.000Z"
+      },
+      {
+        "key": "jg1NOFU4Wco",
+        "name": "Streaming March 4 on Disney+",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-02-19T22:08:03.000Z"
+      },
+      {
+        "key": "h-Vk7kb1Las",
+        "name": "Streaming March 4 on Disney+",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-02-19T22:10:15.000Z"
+      },
+      {
+        "key": "QcUT7O0TyXA",
+        "name": "Vigilante",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-02-20T17:00:29.000Z"
+      },
+      {
+        "key": "TJILvbFWqBs",
+        "name": "March 4 on Disney+",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-02-20T21:00:30.000Z"
+      },
+      {
+        "key": "CsfYtCFkgII",
+        "name": "Everyone has a darker half.",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-02-22T17:00:23.000Z"
+      },
+      {
+        "key": "OYxAiQZJp-c",
+        "name": "Intense",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-02-26T17:00:27.000Z"
+      },
+      {
+        "key": "4s1J9zbp1HM",
+        "name": "Streaming March 4 on Disney+",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-02-26T19:53:48.000Z"
+      },
+      {
+        "key": "9ysaQ1y7lgs",
+        "name": "Threat",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-02-27T17:00:10.000Z"
+      },
+      {
+        "key": "0VZiqYH4tes",
+        "name": "The rule of law must prevail",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-02-27T18:00:01.000Z"
+      },
+      {
+        "key": "yDkZ-J-xxmY",
+        "name": "Meet",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-02-28T17:01:18.000Z"
+      },
+      {
+        "key": "LOviGhw-dTU",
+        "name": "The greatest city on Earth.",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-03-01T17:00:32.000Z"
+      },
+      {
+        "key": "FAFxpgvKWmI",
+        "name": "Tomorrow",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-03-03T17:00:17.000Z"
+      },
+      {
+        "key": "0Ra-SCvk0Oo",
+        "name": "Tonight",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2025-03-04T17:00:02.000Z"
+      }
+    ],
+    "posters": [
+      "/A46i2ECLE1bVrl9YTWVnfBEWuzh.jpg",
+      "/c1SkU7s1mzmX1jj96geXA7WlSmO.jpg",
+      "/qXxqIIr3ip12MTOtRw9XWEHvfj6.jpg",
+      "/wApHuUuM4QXoLwsawLTbnfqq9eM.jpg",
+      "/7NhWlXqmUHARvhVPX7kdLkaXRLx.jpg",
+      "/rl7zYeA66W8KqwkqoFy6gpldtH5.jpg",
+      "/nyAgpa26J20KNwut1BFGlcoAJdg.jpg",
+      "/y4nNdvQl56NIVA6OkYeO5z0ZjHU.jpg"
+    ],
+    "backdrop": "/qrTAc0ZtQ859Qu5O8cixJzNJpQs.jpg",
+    "cast": [
+      {
+        "actor": "Charlie Cox",
+        "actorPhoto": "/91fFBazOvuNjwjcES2b199Ukspn.jpg",
+        "character": "Matt Murdock / Daredevil"
+      },
+      {
+        "actor": "Vincent D'Onofrio",
+        "actorPhoto": "/qkyiLolEqYMGH25xD4sFIXAjZQB.jpg",
+        "character": "Wilson Fisk"
+      },
+      {
+        "actor": "Margarita Levieva",
+        "actorPhoto": "/7rSf7C5oKuvjgEBfe2GVv064Le.jpg",
+        "character": "Heather Glenn"
+      },
+      {
+        "actor": "Michael Gandolfini",
+        "actorPhoto": "/949lN8eoD3oXx1TmpjzmPQvt2TI.jpg",
+        "character": "Daniel Blake"
+      },
+      {
+        "actor": "Nikki M. James",
+        "actorPhoto": "/p8QNdGGulI8RPWP5L0V4egWvsXM.jpg",
+        "character": "Kirsten Mcduffie"
+      },
+      {
+        "actor": "Arty Froushan",
+        "actorPhoto": "/zYNvzONSgyfnC4efHXh6zcrVj4d.jpg",
+        "character": "Buck Cashman"
+      },
+      {
+        "actor": "Genneya Walton",
+        "actorPhoto": "/eP3wMmU1drxDHW54t5hvDcIxs05.jpg",
+        "character": "BB Urich"
+      },
+      {
+        "actor": "Zabryna Guevara",
+        "actorPhoto": "/7NlCmTZoauvyqjNdzTZv2auwOXg.jpg",
+        "character": "Sheila Rivera"
+      },
+      {
+        "actor": "Ayelet Zurer",
+        "actorPhoto": "/wSDtipN1Ew19x7duWaNEP8kPMCx.jpg",
+        "character": "Vanessa Fisk"
+      },
+      {
+        "actor": "Hamish Allan-Headley",
+        "actorPhoto": "/wUi5ldLGBg9zjxFnh46EdulABUV.jpg",
+        "character": "Powell"
+      },
+      {
+        "actor": "Clark Johnson",
+        "actorPhoto": "/k4EcCKRI7lqxrqYqVuffdSe9JBN.jpg",
+        "character": "Cherry"
+      },
+      {
+        "actor": "Wilson Bethel",
+        "actorPhoto": "/xHLjGi9onJXwHoZALZ9pLBVnH5x.jpg",
+        "character": "Benjamin Poindexter / Bullseye"
+      },
+      {
+        "actor": "Jeremy Isaiah Earl",
+        "actorPhoto": "/ehOjnmZftrIxXXm8DzhVCydTRxO.jpg",
+        "character": "Cole North"
+      },
+      {
+        "actor": "Deborah Ann Woll",
+        "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
+        "character": "Karen Page (archive footage) / Karen Page"
+      },
+      {
+        "actor": "Camila Rodriguez",
+        "actorPhoto": "/vqNNL7osVfN1PsWUVeRD6ea7EDK.jpg",
+        "character": "Angela Del Toro"
+      },
+      {
+        "actor": "Matthew Lillard",
+        "actorPhoto": "/mIEKAfe0iC41RDXibbTy48LtNOi.jpg",
+        "character": "Mr. Charles"
+      },
+      {
+        "actor": "Lili Taylor",
+        "actorPhoto": "/vWcMUi3QyvCr3QuFbjtwyPx7WtU.jpg",
+        "character": "Gov Marge McCaffrey"
+      },
+      {
+        "actor": "Ruibo Qian",
+        "actorPhoto": "/cizeDQOD92B4qFs4IkQy9FKdn9P.jpg",
+        "character": "Detective Angie Kim"
+      },
+      {
+        "actor": "Ashley Marie Ortiz",
+        "actorPhoto": null,
+        "character": "Soledad Ayala"
+      },
+      {
+        "actor": "Tony Dalton",
+        "actorPhoto": "/2iQXgOKkZobc93mMM4yDuYkuLA8.jpg",
+        "character": "Jack Duquesne / Jack Duquesne (uncredited)"
+      },
+      {
+        "actor": "John Benjamin Hickey",
+        "actorPhoto": "/4sUI0QhpeATA3Ah1R5FQzPLrndC.jpg",
+        "character": "D.A. Hochberg"
+      },
+      {
+        "actor": "Annie Parisse",
+        "actorPhoto": "/qYi44BzmKixH1ISPD0e48W14Zns.jpg",
+        "character": "Ariana"
+      },
+      {
+        "actor": "Michael Gaston",
+        "actorPhoto": "/lXhqiW4J1n9bnbfwz0Kdf2sjGLU.jpg",
+        "character": "Chief Gallo"
+      },
+      {
+        "actor": "Hunter Doohan",
+        "actorPhoto": "/ihno5ut6ha8TaubQFgl5Ozco2K1.jpg",
+        "character": "Bastian / Muse / Bastian (archive footage)"
+      },
+      {
+        "actor": "Yorgos Karamihos",
+        "actorPhoto": "/yNVB2gQqVUZLWxNIHdVxvpCZZB0.jpg",
+        "character": "Christofi"
+      },
+      {
+        "actor": "Roberto Lopez",
+        "actorPhoto": "/1vDBigBnvG6AqvVIJP2tymjy53E.jpg",
+        "character": "Berto"
+      },
+      {
+        "actor": "Patrick Murney",
+        "actorPhoto": "/fKYWvwkfsQpDeCjF0jV0HKQxrUp.jpg",
+        "character": "Luca"
+      },
+      {
+        "actor": "Susan Varon",
+        "actorPhoto": "/vZksgxU5BMSYif3G1PPBg3gC6S0.jpg",
+        "character": "Josie"
+      },
+      {
+        "actor": "Elden Henson",
+        "actorPhoto": "/8U5g30U76UJe0erbJdWjGLVz7NF.jpg",
+        "character": "Foggy Nelson (archive footage) / Foggy Nelson"
+      },
+      {
+        "actor": "Katherine LaNasa",
+        "actorPhoto": "/7X3f4MG24XLG2fNPJt5H38d8YCV.jpg",
+        "character": "Artemis Sledge"
+      },
+      {
+        "actor": "Felix Torrez-Ponce",
+        "actorPhoto": null,
+        "character": "Task Force Saunders"
+      },
+      {
+        "actor": "Alexis Frias",
+        "actorPhoto": "/eVRZeBAQlrDGGVcCfHy1gEDh4IK.jpg",
+        "character": "Javi Espinosa"
+      },
+      {
+        "actor": "Cillian O'Sullivan",
+        "actorPhoto": "/8uazSJXtTzvtCDYNeLouHQGhyIc.jpg",
+        "character": "Devlin"
+      },
+      {
+        "actor": "Gino Anthony Pesi",
+        "actorPhoto": "/fH3R2vF7lnW9NFJjVBXDP5Nyq4i.jpg",
+        "character": "Viktor"
+      },
+      {
+        "actor": "Victor Verhaeghe",
+        "actorPhoto": "/dWQM3gr2ri92NZUI8zHttxQ5P3m.jpg",
+        "character": "Carlo"
+      },
+      {
+        "actor": "Pranav Behari",
+        "actorPhoto": null,
+        "character": "New Yorker"
+      },
+      {
+        "actor": "Lou Taylor Pucci",
+        "actorPhoto": "/25lfbMJruSG5Kmv1zdKfMyrZWB9.jpg",
+        "character": "Adam"
+      },
+      {
+        "actor": "Daniel Gerroll",
+        "actorPhoto": "/9K2yU4icJGT3fmP3BhDBgldzrvi.jpg",
+        "character": "Arthur Sledge"
+      },
+      {
+        "actor": "Kamar de los Reyes",
+        "actorPhoto": "/hGV6gbyeEYjh9PwZDKjJO8vHyDA.jpg",
+        "character": "Hector Ayala / Hector Ayala (archive footage) (uncredited)"
+      },
+      {
+        "actor": "Lenny Platt",
+        "actorPhoto": "/s4NzHZ5JZOBbmmz6nV97yLYvBO2.jpg",
+        "character": "Lt. Governor Gomez"
+      },
+      {
+        "actor": "Bartley Booz",
+        "actorPhoto": "/yl3HfZC1tvYo319ILEXQUJ06V9J.jpg",
+        "character": "Seminarian"
+      },
+      {
+        "actor": "Deirdre Lovejoy",
+        "actorPhoto": "/8Iv7NcwLcxen5ql8PAkCy9VpsTf.jpg",
+        "character": "Chief Justice Waters"
+      },
+      {
+        "actor": "Dustin Tucker",
+        "actorPhoto": "/eRUOZFfjS7UpkO2djDfpJ9rimEN.jpg",
+        "character": "Judge Grimes"
+      },
+      {
+        "actor": "John Hedges",
+        "actorPhoto": null,
+        "character": "Judge Luna"
+      },
+      {
+        "actor": "Ivan Moutinho",
+        "actorPhoto": null,
+        "character": "City Without Fear Voice (voice)"
+      },
+      {
+        "actor": "Krysten Ritter",
+        "actorPhoto": "/sOlFqP13d3GFp7ccCHgcfTgWIWu.jpg",
+        "character": "Jessica Jones"
+      },
+      {
+        "actor": "Annika Pergament",
+        "actorPhoto": "/2TdAzItn9V4GCgQ22seOirPZp6a.jpg",
+        "character": "Annika Pergament"
+      },
+      {
+        "actor": "Raz Ayer",
+        "actorPhoto": null,
+        "character": "TV Anchor"
+      },
+      {
+        "actor": "Charlie Hudson III",
+        "actorPhoto": "/g6CeKcOuPPDSqiY2pNGCtM1QZs8.jpg",
+        "character": "Leroy Mancini"
+      },
+      {
+        "actor": "Andrew Polk",
+        "actorPhoto": "/vCg49XCp79OOQAFiICuU7I79yXy.jpg",
+        "character": "Judge Cooper"
+      },
+      {
+        "actor": "Johnny M. Wu",
+        "actorPhoto": "/oTXiShJZKjc7P2PGu43bUBJzjhc.jpg",
+        "character": "Forrest Tam"
+      },
+      {
+        "actor": "Nick Jordan",
+        "actorPhoto": "/5KkkYji1Sl2U6N1J0olHRWS3Mct.jpg",
+        "character": "Nicky Torres"
+      },
+      {
+        "actor": "John Squires",
+        "actorPhoto": "/dMs4uGb1QPp9nMnb1m7zsT3A4UR.jpg",
+        "character": "Courthouse Reporter #2"
+      },
+      {
+        "actor": "Desi Waters",
+        "actorPhoto": "/sWWGTQDv5X2NeeCcEtvhfSUKCux.jpg",
+        "character": "Court Officer"
+      },
+      {
+        "actor": "Najat Arkadan Washington",
+        "actorPhoto": null,
+        "character": "Courthouse Reporter #3"
+      },
+      {
+        "actor": "Jon Bernthal",
+        "actorPhoto": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg",
+        "character": "Frank Castle / Punisher"
+      },
+      {
+        "actor": "Jimmy Palumbo",
+        "actorPhoto": "/q6jxzlfYZIe77h7O1p4dWypeBaH.jpg",
+        "character": "Johnny Santini"
+      },
+      {
+        "actor": "Morgan Lee",
+        "actorPhoto": null,
+        "character": "Band Singer"
+      },
+      {
+        "actor": "Elijah Caldwell",
+        "actorPhoto": null,
+        "character": "Band Player"
+      },
+      {
+        "actor": "James Furino",
+        "actorPhoto": null,
+        "character": "Band Player"
+      },
+      {
+        "actor": "Chino Ramos",
+        "actorPhoto": null,
+        "character": "Band Player"
+      },
+      {
+        "actor": "Aaron Michael Ray",
+        "actorPhoto": null,
+        "character": "Band Player"
+      },
+      {
+        "actor": "Bria Williams",
+        "actorPhoto": null,
+        "character": "Female Dancer"
+      },
+      {
+        "actor": "Jaclyn De Nicola",
+        "actorPhoto": null,
+        "character": "Female Dancer"
+      },
+      {
+        "actor": "Waldemar Quinones-Villanueva",
+        "actorPhoto": null,
+        "character": "Male Dancer"
+      },
+      {
+        "actor": "Daniel Reardon",
+        "actorPhoto": null,
+        "character": "Male Dancer"
+      },
+      {
+        "actor": "Matthew Sanders",
+        "actorPhoto": null,
+        "character": "Editor"
+      },
+      {
+        "actor": "Luis Moco",
+        "actorPhoto": null,
+        "character": "Ollie"
+      },
+      {
+        "actor": "Sheree M. Lewis",
+        "actorPhoto": null,
+        "character": "New Yorker"
+      },
+      {
+        "actor": "Leeana Rubin",
+        "actorPhoto": null,
+        "character": "Receptionist"
+      },
+      {
+        "actor": "Lindsay Nicole Chambers",
+        "actorPhoto": null,
+        "character": "Jo Cooper"
+      },
+      {
+        "actor": "KC Camren",
+        "actorPhoto": null,
+        "character": "Brat Crew #1"
+      },
+      {
+        "actor": "Davis Favors",
+        "actorPhoto": null,
+        "character": "Brat Crew #3"
+      },
+      {
+        "actor": "Ty Jones",
+        "actorPhoto": null,
+        "character": "AG Steverud (voice) / State Attorney General Steverud"
+      },
+      {
+        "actor": "Bobby Hernandez",
+        "actorPhoto": "/z2QZ5YSHxhHOKYSGuRqanICNkXU.jpg",
+        "character": "Matterhorn Melendez"
+      },
+      {
+        "actor": "Pej Vahdat",
+        "actorPhoto": "/aFxI4rU0m2XuLHp9ZqAzuYMLIRQ.jpg",
+        "character": "Dr. Merati"
+      },
+      {
+        "actor": "Toby Leonard Moore",
+        "actorPhoto": "/7GiM5k3T7QfvOOuXvrjNqduhIK4.jpg",
+        "character": "Wyatt (archive footage) / Wesley"
+      },
+      {
+        "actor": "Annabelle Ivlev",
+        "actorPhoto": null,
+        "character": "Danielle"
+      },
+      {
+        "actor": "Isabella Ivlev",
+        "actorPhoto": null,
+        "character": "Danielle"
+      },
+      {
+        "actor": "Royce Johnson",
+        "actorPhoto": "/4okawO40v1qfTMJCUm9adg150MQ.jpg",
+        "character": "Brett Mahoney"
+      },
+      {
+        "actor": "Gemma McIlhenny",
+        "actorPhoto": "/4STuJntEx4x9qSuPtgBj0m2EES4.jpg",
+        "character": "Court Officer"
+      },
+      {
+        "actor": "Becky London",
+        "actorPhoto": "/7Zx2motG5pgazn2T0WtO1ykXEC5.jpg",
+        "character": "Judge Maribeth Hillson"
+      },
+      {
+        "actor": "Jeffrey Grover",
+        "actorPhoto": "/zmjJJervzfvfK6COmjxQ8ml7vkY.jpg",
+        "character": "Roger Cressna"
+      },
+      {
+        "actor": "Katherine Renee Cortez",
+        "actorPhoto": null,
+        "character": "Diana Montoya"
+      },
+      {
+        "actor": "Pat Kiernan",
+        "actorPhoto": "/8AYGHy2JeJFjcAKyyIRe6lpk35a.jpg",
+        "character": "Pat Kiernan"
+      },
+      {
+        "actor": "Jannette Anton",
+        "actorPhoto": null,
+        "character": "New Yorker"
+      },
+      {
+        "actor": "Anthony Aquilino",
+        "actorPhoto": null,
+        "character": "New Yorker"
+      },
+      {
+        "actor": "ML Josepher",
+        "actorPhoto": null,
+        "character": "New Yorker"
+      },
+      {
+        "actor": "Midori Nakamura",
+        "actorPhoto": "/gZD4oZyOr3X54KKED4FloEzQu3l.jpg",
+        "character": "New Yorker"
+      },
+      {
+        "actor": "Mark Yowakim",
+        "actorPhoto": null,
+        "character": "Drunk"
+      },
+      {
+        "actor": "Hadrian Castro",
+        "actorPhoto": null,
+        "character": "Musician #1"
+      },
+      {
+        "actor": "Andres Felipe Castro",
+        "actorPhoto": null,
+        "character": "Musician #2"
+      },
+      {
+        "actor": "David Bonfim",
+        "actorPhoto": null,
+        "character": "New Yorker"
+      },
+      {
+        "actor": "Aaron Berg",
+        "actorPhoto": "/iO3wqI7rVDPtImrFGyieBXyWzoO.jpg",
+        "character": "DOT Foreman"
+      },
+      {
+        "actor": "Andy Ingalls",
+        "actorPhoto": "/9Q8lcLbUNExsR8KVMun4udQ5GJz.jpg",
+        "character": "Elocution Coach"
+      },
+      {
+        "actor": "Unique Jenkins",
+        "actorPhoto": "/rOpPMN5EM1q3or8tIbu78st3eI3.jpg",
+        "character": "Family Member"
+      },
+      {
+        "actor": "Margie Foley",
+        "actorPhoto": null,
+        "character": "Nervous Lady"
+      },
+      {
+        "actor": "Sandra Elizabeth Rodriguez",
+        "actorPhoto": null,
+        "character": "Moderator"
+      },
+      {
+        "actor": "Steven Staine Fernandez",
+        "actorPhoto": "/1JkZ6TpCoETYzgtHoPHQ8pJibDl.jpg",
+        "character": "Officer #1"
+      },
+      {
+        "actor": "Kyle Jacob",
+        "actorPhoto": "/z0n3WY69z8qRUKGsiKN6skuK96F.jpg",
+        "character": "Michael Burgos"
+      }
+    ],
+    "authors": [
+      "Dario Scardapane",
+      "Chris Ord",
+      "Matt Corman"
+    ],
+    "authorPhotos": [
+      "/tA4ZCP3sB8HOfnA4N2t8LxlTz5d.jpg",
+      null,
+      "/Atlzide3s5DYjBSyz2UrOfpFuVc.jpg"
+    ],
+    "authorRole": "creator",
+    "genres": [
+      "Drama",
+      "Action & Adventure",
+      "Crime"
+    ]
+  },
+  "x-men-2028": {
+    "tmdbId": 1293690,
+    "tmdbType": "movie",
+    "releaseDate": "2028-05-04",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": "/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
+    "posterTint": "#1e1508",
+    "overviewEn": "A film set in the Marvel Cinematic Universe (MCU) based on the Marvel Comics team. Plot TBA.",
+    "overviewAr": "فيلم جديد ضمن عالم مارفل السينمائي يتبع فريق \"إكس-مين\" الشهير، والتفاصيل والقصة تُعلن لاحقاً.",
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": "tt29347085",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
+      "/poa8dEl1lNodcIaePmIeMUgzjWM.jpg",
+      "/pLtwkpq9vkl193Ce4hoMdwtKtAa.jpg",
+      "/yjzwpjcarHKPRzikKldryuo2luo.jpg",
+      "/qlzlNVlASmULE11U7d2LkUS1FKm.jpg",
+      "/oms5LG3KJaLgNU6VGMnrzEoQjot.jpg"
+    ],
+    "backdrop": "/30avL0vOOqlbN5kODDZZHDwbkr8.jpg",
+    "cast": [
+      {
+        "actor": "Sadie Sink",
+        "actorPhoto": "/k7rP0YqnZfOy2UUDHfAsretHBnk.jpg",
+        "character": "Jean Grey"
+      },
+      {
+        "actor": "Kit Connor",
+        "actorPhoto": "/1zx8xbJd8cUmNBertjzSuajCIGx.jpg",
+        "character": "Scott Summers"
+      },
+      {
+        "actor": "Christopher Abbott",
+        "actorPhoto": "/bE7zzh60RXydH3p632ZZSmsTlcn.jpg",
+        "character": "Professor Charles Xavier"
+      },
+      {
+        "actor": "Samara Weaving",
+        "actorPhoto": "/ngVKl0sxrut5PPMAIDsfXrVjA1R.jpg",
+        "character": "Emma Frost"
+      },
+      {
+        "actor": "Inde Navarrette",
+        "actorPhoto": "/qlNBUGON8FebgzcqVhhRSVFYSa5.jpg",
+        "character": "Rogue"
+      },
+      {
+        "actor": "Maya Boyd",
+        "actorPhoto": "/uUh4sUDcD5bdUhIbgRQsE3LUpem.jpg",
+        "character": "Storm"
+      },
+      {
+        "actor": "Adam Driver",
+        "actorPhoto": "/b5w381C8Z33D1iF30KT4k8tJNsk.jpg",
+        "character": "Nathaniel Milbury"
+      },
+      {
+        "actor": "Asa Germann",
+        "actorPhoto": "/ggtAKelkVGw5jAhcuZDN5QA2ntI.jpg",
+        "character": "Angel"
+      }
+    ],
+    "authors": [
+      "Jake Schreier"
+    ],
+    "authorPhotos": [
+      "/eW2wkPwh9Ng1igl2J6vOKhqrUlh.jpg"
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ]
+  },
+  "x-men-97-s3": {
+    "tmdbId": 138502,
+    "tmdbType": "tv",
+    "releaseDate": "2024-03-20",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": "/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
+    "posterTint": "#516367",
+    "overviewEn": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
+    "overviewAr": "تستخدم مجموعة من المتحولين مواهبها غير الطبيعية لحماية عالم يكرههم ويخافهم.",
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt16026746",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 8.703,
+    "tmdbVotes": 946,
+    "trailerKey": "pv3Ss8o9gGQ",
+    "videos": [
+      {
+        "key": "pv3Ss8o9gGQ",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2024-02-15T14:00:10.000Z"
+      },
+      {
+        "key": "goKiNM8ZHWE",
+        "name": "To me, my X-Men",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2024-02-15T14:15:02.000Z"
+      },
+      {
+        "key": "dRo7IWHjcbM",
+        "name": "Astonishing 90s",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2024-03-09T17:00:24.000Z"
+      },
+      {
+        "key": "2WGm3j7R5i0",
+        "name": "Team",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2024-03-14T17:00:01.000Z"
+      },
+      {
+        "key": "klh32_q4q74",
+        "name": "Hope",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2024-03-16T16:00:29.000Z"
+      },
+      {
+        "key": "WVQmCXosHtU",
+        "name": "Power",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2024-03-19T17:00:32.000Z"
+      }
+    ],
+    "posters": [
+      "/qv8Sx9emtdjZygRSMdIRtLBGWsI.jpg",
+      "/383PV0WolYYQvTriH0NfvMUA28R.jpg",
+      "/9Ycz7yYRf9V4jk3YXwcZhFtbNcF.jpg",
+      "/4KUVuewdHUx2hPzBTbgehHnWpjA.jpg",
+      "/wifIJbZgM0X5HAieXGawEEG7vSO.jpg",
+      "/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
+      "/yXsRp2JgYTrZQLGvvIu4NFWtFwt.jpg",
+      "/7g6WgyLpRZiRO7L58L7ZOHQgRPL.jpg"
+    ],
+    "backdrop": "/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
+    "cast": [
+      {
+        "actor": "Ray Chase",
+        "actorPhoto": "/xeJKJnvIwItI90roo7mMUduBbbq.jpg",
+        "character": "Cyclops / Weatherman (voice) / Cyclops (voice) / Cyclops / Russian Judge (voice)"
+      },
+      {
+        "actor": "Jennifer Hale",
+        "actorPhoto": "/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg",
+        "character": "Jean Grey / Female Prime (voice) / News Broadcaster (voice) / Jean Grey / World Leader #3 (voice) / Jean Grey / The Goblin Queen / Madelyne (voice) / Jean Grey / Wolfsbane (voice) / Jean Grey / Female Firefighter (voice) / Jean Grey (voice) / Jean Grey / Madelyne (voice) / Jean Grey / Computer (voice)"
+      },
+      {
+        "actor": "George Buza",
+        "actorPhoto": "/dQ3auD3785T0o5kJK67HmocMQR2.jpg",
+        "character": "Beast (voice)"
+      },
+      {
+        "actor": "Ross Marquand",
+        "actorPhoto": "/2CxkVPimin0c2v7fUK3MGjgEnLt.jpg",
+        "character": "Professor X / Apocalypse (voice) / Professor X (voice) / Professor X / Latverian OZT Member (voice) / Apocalypse (voice) / Professor X / Demonic Xavier (voice)"
+      },
+      {
+        "actor": "Cal Dodd",
+        "actorPhoto": "/lnBlxGfIGnXxKkULmQ2bJYYbFNf.jpg",
+        "character": "Wolverine (voice)"
+      },
+      {
+        "actor": "Lenore Zann",
+        "actorPhoto": "/qOuxxt2zybggVDl1NiQloVIVFNU.jpg",
+        "character": "Rogue (voice)"
+      },
+      {
+        "actor": "Holly Chou",
+        "actorPhoto": "/8sPU4zmJIwHk2qJ63wxOTnEcrS4.jpg",
+        "character": "Chinese Judge (voice) / Jubilee / Chinese OZT Member (voice) / Jubilee (voice)"
+      },
+      {
+        "actor": "JP Karliak",
+        "actorPhoto": "/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg",
+        "character": "Morph / Reverend Stryker (voice) / Morph / Intercom (voice) / Morph / Weasely Doctor (voice / Morph / Radio Jockey / World Leader #2 (voice) / Morph / Mullet (voice) / Morph (voice) / Morph / Hulk (voice)"
+      },
+      {
+        "actor": "Matthew Waterson",
+        "actorPhoto": "/eqL4KlMVQrL5yZrF1YDXKz5gHIj.jpg",
+        "character": "Magneto (voice) / Magneto / Eson (voice) / Eson (voice) / Magneto / World Leader #1 (voice) / Magneto / Security Guard (voice) / Magneto / Overeager Journalist (voice)"
+      },
+      {
+        "actor": "Catherine Disher",
+        "actorPhoto": "/4KQR1ke8UdW4y0HMUCARIAG4Dwk.jpg",
+        "character": "Val Cooper (voice)"
+      },
+      {
+        "actor": "Adrian Hough",
+        "actorPhoto": "/58REQAaSAbiAnCptqrhx6bDhTQc.jpg",
+        "character": "Nightcrawler / Strong Guy (voice) / Strong Guy (voice) / Nightcrawler (voice)"
+      },
+      {
+        "actor": "Alison Sealy-Smith",
+        "actorPhoto": "/w4TSJBggA4c1YnXenKIOHYwuLla.jpg",
+        "character": "Storm (voice) / Storm / The Adversary (voice)"
+      },
+      {
+        "actor": "Chris Potter",
+        "actorPhoto": "/buOqRGFZH26b3E9UnxFBphRg9ON.jpg",
+        "character": "Cable (voice)"
+      },
+      {
+        "actor": "Isaac Robinson-Smith",
+        "actorPhoto": "/ceNxqevAX7c9uAzl8IthjG3slqy.jpg",
+        "character": "Bishop (voice) / Bishop / King T'Chaka (voice)"
+      },
+      {
+        "actor": "Gui Agustini",
+        "actorPhoto": null,
+        "character": "Roberto (voice) / Sunspot (voice)"
+      },
+      {
+        "actor": "Gil Birmingham",
+        "actorPhoto": "/bWYOwtq0zUgpbEhTyiJHo2TmVju.jpg",
+        "character": "Forge (voice)"
+      },
+      {
+        "actor": "Donna Jay Fulks",
+        "actorPhoto": "/jesXurl3VQF32SccYx2afIAUVJo.jpg",
+        "character": "Trish Tilby / Tommy (voice) / Trish Tilby / Amelia (voice) / Trish Tilby / Bespectacled Teacher / Female Teacher (voice) / Trish Tilby / Female FOH Goon (voice) / Trish Tilby (voice)"
+      },
+      {
+        "actor": "Rachel Kimsey",
+        "actorPhoto": "/epDyu5dJYkJDisKZpCERzW3EWmw.jpg",
+        "character": "Computer Cube (voice) / Ship (voice) / Bella Donna (voice) / Danger (voice) / News Anchor / News Pundits / Computer Cube (voice)"
+      },
+      {
+        "actor": "Chris Britton",
+        "actorPhoto": "/aglAvk5ctIPWVWsGHX5T41Cna2V.jpg",
+        "character": "Mr. Sinister / Herald (voice) / Mr. Sinister / American OZT Member (voice) / Mister Sinister (voice) / Mr. Sinister (voice) / General Logos (voice)"
+      },
+      {
+        "actor": "AJ LoCascio",
+        "actorPhoto": "/pHycR75zn1mnGzDTEbxwXj1728P.jpg",
+        "character": "Gambit / FOH Guard / Male Rioter / Male Judge (voice) / (voice) / Gambit / Bobby LeBeau (voice) / Gambit (voice)"
+      },
+      {
+        "actor": "Eric Bauza",
+        "actorPhoto": "/lQl3CAkX5mY49bJUCGozO3wE6u1.jpg",
+        "character": "Mastermold / Sentinels / Cameraman (voice) / Demonic Sentinel (voice) / Mastermold / Prime Sentinels (voice) / Sentinels (voice) / Mastermold / Sentinels / News Anchor (voice)"
+      },
+      {
+        "actor": "Todd Haberkorn",
+        "actorPhoto": "/tT8YzZMfNXXJhhS7KyYRdxgoZcN.jpg",
+        "character": "Ronan (voice) / Sebastian Shaw (voice) / Henry Gyrich / Sweaty Soldier (voice) / Henry Gyrich (voice) / Doctor Cornelius (voice)"
+      },
+      {
+        "actor": "David Errigo Jr.",
+        "actorPhoto": "/oTQuPPun1oDqd0PIRpl6QUZysuU.jpg",
+        "character": "Leech / Radio (voice) / Mojo (voice) / Gladiator / Royal Messenger (voice) / Banshee / Leech (voice)"
+      },
+      {
+        "actor": "Lawrence Bayne",
+        "actorPhoto": "/mfb2WumVLTAHFE0FVvKWvEjgmV5.jpg",
+        "character": "War (voice) / Carl Denti (voice) / Carl Denti / FOH Soldier (voice)"
+      },
+      {
+        "actor": "Jeff Bennett",
+        "actorPhoto": "/6Fq3Q1e0Oz0j2J2fnFSl7fKCHd9.jpg",
+        "character": "American Judge / Burly Goon (voice) / Kree Commander (voice) / Ford (voice)"
+      },
+      {
+        "actor": "Theo James",
+        "actorPhoto": "/g4yeW1EgIpyht0fy1stv7EXUmPC.jpg",
+        "character": "Bastion (voice) / Bastion / Sentinels (voice)"
+      },
+      {
+        "actor": "Courtenay Taylor",
+        "actorPhoto": "/f58KNRoimAh5Irddrek2mtPEBam.jpg",
+        "character": "Callisto / Boy / Judge (voice) / Darkchylde / Magik (voice) / Illyana Rasputin (voice) / Callisto (voice)"
+      },
+      {
+        "actor": "Naoko Mori",
+        "actorPhoto": "/hUrrFXt0ncgnfX1cjxvjCZa6DHj.jpg",
+        "character": "Psylocke (voice)"
+      },
+      {
+        "actor": "Teddy Sears",
+        "actorPhoto": "/gYrGMZEPsvR9RYrKrNDtfQFNILE.jpg",
+        "character": "Havok (voice)"
+      },
+      {
+        "actor": "Carolina Ravassa",
+        "actorPhoto": "/uMSIPlQT8OGdlDTbavjwqy3LV0B.jpg",
+        "character": "Polaris (voice)"
+      },
+      {
+        "actor": "Christine Uhebe",
+        "actorPhoto": "/gtz59ZOyHDK5TYmxOvTSJRL34j2.jpg",
+        "character": "Nina Da Costa (voice)"
+      },
+      {
+        "actor": "Gavin Hammon",
+        "actorPhoto": "/9ZHGDWn5u4EZQhYU0RR628RTgOz.jpg",
+        "character": "Bolivar Trask (voice) / Lord Araki / Bolivar Trask (voice)"
+      },
+      {
+        "actor": "Josh Keaton",
+        "actorPhoto": "/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg",
+        "character": "Captain America (voice)"
+      },
+      {
+        "actor": "Gates McFadden",
+        "actorPhoto": "/wlI6dlvncTFZMJWmz8hRIYyci3J.jpg",
+        "character": "Mother Askani (voice)"
+      },
+      {
+        "actor": "Adetokumboh M'Cormack",
+        "actorPhoto": "/p8yvhgwB1L9JlKf2mhRjgwIQsei.jpg",
+        "character": "En Sabah Nur (voice)"
+      },
+      {
+        "actor": "Ron Rubin",
+        "actorPhoto": "/f7C52auBxmr2VSt2zQkIqcplypC.jpg",
+        "character": "President Kelly (voice) / Multiple Man (voice)"
+      },
+      {
+        "actor": "Christopher Barger",
+        "actorPhoto": null,
+        "character": "Archangel (voice) / Archangel / Wing (voice)"
+      },
+      {
+        "actor": "Morla Gorrondona",
+        "actorPhoto": "/kgg24tREkmIcXN5IaLDpp5gaPfq.jpg",
+        "character": "Empress Lilandra (voice)"
+      },
+      {
+        "actor": "Martha Marion",
+        "actorPhoto": null,
+        "character": "Emma Frost / Moira MacTaggert (voice) / Emma Frost (voice)"
+      },
+      {
+        "actor": "Miatta Ade Lebile",
+        "actorPhoto": "/y4CdSwkWhfaUcGW97FdDORKdwAb.jpg",
+        "character": "Monet (voice)"
+      },
+      {
+        "actor": "Thomas Dekker",
+        "actorPhoto": "/vO72HH4PfesrCwEioBJn2gR6ebC.jpg",
+        "character": "Quentin Quire (voice)"
+      },
+      {
+        "actor": "John de Lancie",
+        "actorPhoto": "/e9GsjWaW9fabT22ceLzesJhUgzd.jpg",
+        "character": "Rama-Tut / Kang (voice) / Rama-Tut (voice)"
+      },
+      {
+        "actor": "Kimberly Woods",
+        "actorPhoto": "/5LCBjhLvyfa8m0qEd5Mwa3l9yQZ.jpg",
+        "character": "Shard (voice)"
+      },
+      {
+        "actor": "Asher Lewis",
+        "actorPhoto": null,
+        "character": "Horror Movie Male (voice)"
+      },
+      {
+        "actor": "Michelle McMillan",
+        "actorPhoto": null,
+        "character": "Horror Movie Female (voice)"
+      },
+      {
+        "actor": "Alyson Court",
+        "actorPhoto": "/kPeTYEV6vyyAJEsUlomVpiLcd6v.jpg",
+        "character": "Abscissa (voice)"
+      },
+      {
+        "actor": "Abby Trott",
+        "actorPhoto": "/ot5RwJzqN0U7oC5zoMIj7uNLdwB.jpg",
+        "character": "Spiral (voice)"
+      },
+      {
+        "actor": "Anniwaa Buachie",
+        "actorPhoto": "/jryiYr7kOnYBhanybdHH4ePfIvb.jpg",
+        "character": "Digital Alarm (voice)"
+      },
+      {
+        "actor": "Cari Kabinoff",
+        "actorPhoto": null,
+        "character": "Deathbird / Council Member #1"
+      },
+      {
+        "actor": "Michael Patrick McGill",
+        "actorPhoto": "/kKKnwvtxhXaJtYpdZUtjXHO4f26.jpg",
+        "character": "General Ross (voice)"
+      },
+      {
+        "actor": "Kari Wahlgren",
+        "actorPhoto": "/kc0BOnSdzCfq8w9qoNVEm5K12x1.jpg",
+        "character": "Rose (voice)"
+      },
+      {
+        "actor": "Travis Willingham",
+        "actorPhoto": "/clvP30k6cUMf4hukRQqZD3k9z4S.jpg",
+        "character": "Sebastian Shaw (voice)"
+      },
+      {
+        "actor": "Anjali Bhimani",
+        "actorPhoto": "/eTqzTiQuykq7BCGfvxh6aLbJAJO.jpg",
+        "character": "Daria / News Anchor (voice)"
+      },
+      {
+        "actor": "Rama Vallury",
+        "actorPhoto": null,
+        "character": "Baron Zemo (voice)"
+      },
+      {
+        "actor": "Michael Johnston",
+        "actorPhoto": "/fbpcCkBzu43kMdlXxEAMuLhseL8.jpg",
+        "character": "Nathan (voice)"
+      },
+      {
+        "actor": "Tony Amendola",
+        "actorPhoto": "/eGgQGEwO2vCqhFcmDfyyjctmWcl.jpg",
+        "character": "Ozymandias (voice)"
+      },
+      {
+        "actor": "Zehra Fazal",
+        "actorPhoto": "/gEL0hqxcckQth8ogIEByxirXa7f.jpg",
+        "character": "Emma Frost (voice)"
+      },
+      {
+        "actor": "Michael Dorn",
+        "actorPhoto": "/6mVjb0YsidC0gW9P8mXMkQirfcK.jpg",
+        "character": "Baal (voice)"
+      },
+      {
+        "actor": "Lake Bell",
+        "actorPhoto": "/sITVdq39jtR1l3VohWYDyxorx1v.jpg",
+        "character": "Black Widow (voice)"
+      },
+      {
+        "actor": "Ben Pronsky",
+        "actorPhoto": "/d4I1Y8LiELi6mY8A9RLX0ZHfdlL.jpg",
+        "character": "Garrison Kane (voice)"
+      },
+      {
+        "actor": "Erika Ishii",
+        "actorPhoto": "/bXb3vD7swgJtrTI1OrkWqOoKzcr.jpg",
+        "character": "Lady Deathstrike (voice)"
+      },
+      {
+        "actor": "Crispin Freeman",
+        "actorPhoto": "/oqqNzJK7F9ZO6Kft4BwncT6K8hz.jpg",
+        "character": "Maverick (voice)"
+      },
+      {
+        "actor": "Darin De Paul",
+        "actorPhoto": "/vGzewVsLWtXyEU7X3iNdjWEd6y9.jpg",
+        "character": "Sabretooth / Omega Red (voice)"
+      },
+      {
+        "actor": "Adrienne Barbeau",
+        "actorPhoto": "/ynTQRao9YeH6dmUbuUWFzE5r1Wq.jpg",
+        "character": "Sister Anne (voice)"
+      },
+      {
+        "actor": "Zeno Robinson",
+        "actorPhoto": "/PyoUSDPm4AiGcp6W2WTBD2zSMt.jpg",
+        "character": "Synch (voice)"
+      },
+      {
+        "actor": "Robert Cait",
+        "actorPhoto": "/jOAF5DUhynQyaYeywSINwjuPPM9.jpg",
+        "character": "Colossus (voice)"
+      },
+      {
+        "actor": "Bohdan Poraj",
+        "actorPhoto": "/uGtGvaTjqnXFzrMtnTieowW68oj.jpg",
+        "character": "Exodus (voice)"
+      },
+      {
+        "actor": "Randall Carpenter",
+        "actorPhoto": "/gt2AbOrJkVsjxztrOfY0eFotypX.jpg",
+        "character": "Mystique (voice)"
+      }
+    ],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ]
   }
 }
