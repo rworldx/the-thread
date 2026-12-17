@@ -276,6 +276,35 @@ const stillMotion = () =>
 
 const itemSel = (id: string) => `[data-item="${CSS.escape(id)}"]`;
 
+/** One rhythm for every glide on the board: the moved card and its neighbours. */
+const GLIDE_MS = 220;
+const GLIDE_EASE = "cubic-bezier(0.23, 1, 0.32, 1)";
+
+/**
+ * SLIDE A CARD FROM WHERE IT WAS DRAWN TO WHERE IT IS.
+ *
+ * Measured from CENTRES, with the size folded in: the ghost under the finger
+ * is lifted to 1.05, and a card from the picker is bigger than a card in a
+ * row. Translating corner to corner made it land off-centre and then pop to
+ * its new size on the last frame.
+ */
+function glideFrom(el: HTMLElement, from: DOMRect | null) {
+  if (!from || stillMotion()) return;
+  const to = el.getBoundingClientRect();
+  if (!to.width) return;
+  const dx = from.left + from.width / 2 - (to.left + to.width / 2);
+  const dy = from.top + from.height / 2 - (to.top + to.height / 2);
+  const s = from.width / to.width;
+  if (Math.abs(dx) < 1 && Math.abs(dy) < 1 && Math.abs(s - 1) < 0.01) return;
+  el.animate(
+    [
+      { transform: `translate(${dx}px, ${dy}px) scale(${s})` },
+      { transform: "none" },
+    ],
+    { duration: GLIDE_MS, easing: GLIDE_EASE },
+  );
+}
+
 type Held = { id: string; mode: "held" | "tap"; zone: string; index: number };
 
 type Handlers = {
@@ -437,22 +466,12 @@ export function TierMaker({
       o.animate(
         [{ transform: `translate(${ox}px, ${oy}px)` }, { transform: "none" }],
         {
-          duration: 260,
-          easing: "cubic-bezier(0.23, 1, 0.32, 1)",
+          duration: GLIDE_MS,
+          easing: GLIDE_EASE,
         },
       );
     });
-    const r = el.getBoundingClientRect();
-    const dx = f.rect.left - r.left;
-    const dy = f.rect.top - r.top;
-    if (Math.abs(dx) < 1 && Math.abs(dy) < 1) return;
-    el.animate(
-      [{ transform: `translate(${dx}px, ${dy}px)` }, { transform: "none" }],
-      {
-        duration: 220,
-        easing: "cubic-bezier(0.23, 1, 0.32, 1)",
-      },
-    );
+    glideFrom(el, f.rect);
   }, [board]);
 
   function announce(message: string) {
@@ -658,6 +677,9 @@ export function TierMaker({
     window.setTimeout(() => (suppressClick.current = false), 0);
     if (commitDrop && d.target)
       commit(d.id, d.target.zone, d.target.index, { rect });
+    /* DROPPED NOWHERE, or Escape: the picture flies back to the slot it came
+       from instead of vanishing in mid-air. */ else if (rect && !stillMotion())
+      glideFrom(d.src, rect);
   }
 
   function onMove(e: PointerEvent) {

@@ -10588,12 +10588,12 @@ body > footer a {
   pointer-events: none;
   cursor: grabbing;
   box-shadow: var(--shadow-lift);
-  scale: 1.08;
-  rotate: -3deg;
-  transition: scale var(--dur-pop) var(--ease-out), rotate var(--dur-pop) var(--ease-out);
+  /* A small, straight lift. A tilt read as wobble on posters this size, and
+     the drop glide starts from exactly this scale (GLIDE in tier-maker.tsx). */
+  scale: 1.05;
+  transition: scale var(--dur-pop) var(--ease-out);
   @starting-style {
     scale: 1;
-    rotate: 0deg;
   }
 }
 html[data-tier-dragging],
@@ -10835,12 +10835,15 @@ html[data-tier-dragging] * {
   overscroll-behavior: contain;
   opacity: 0;
   translate: 0 0.75rem;
-  transition: opacity var(--dur-menu) var(--ease-out), translate var(--dur-menu) var(--ease-out),
-    overlay var(--dur-menu) allow-discrete, display var(--dur-menu) allow-discrete;
+  /* Leaving is faster than arriving: the reader is done with it. */
+  transition: opacity 160ms var(--ease-out), translate 160ms var(--ease-out),
+    overlay 160ms allow-discrete, display 160ms allow-discrete;
 }
 .tier-sheet:popover-open {
   opacity: 1;
   translate: 0 0;
+  transition: opacity var(--dur-menu) var(--ease-out), translate var(--dur-menu) var(--ease-out),
+    overlay var(--dur-menu) allow-discrete, display var(--dur-menu) allow-discrete;
   @starting-style {
     opacity: 0;
     translate: 0 0.75rem;
@@ -10859,8 +10862,13 @@ html[data-tier-dragging] * {
     border-end-end-radius: 0;
     padding-block-end: max(var(--space-4), env(safe-area-inset-bottom));
     translate: 0 100%;
+    transition: opacity 200ms var(--ease-drawer), translate 200ms var(--ease-drawer),
+      overlay 200ms allow-discrete, display 200ms allow-discrete;
   }
   .tier-sheet:popover-open {
+    /* A bottom sheet moves like one: the iOS drawer curve. */
+    transition: opacity var(--dur-sheet) var(--ease-drawer), translate var(--dur-sheet) var(--ease-drawer),
+      overlay var(--dur-sheet) allow-discrete, display var(--dur-sheet) allow-discrete;
     @starting-style {
       translate: 0 100%;
     }
@@ -11000,7 +11008,6 @@ html[data-tier-dragging] * {
   }
   .tier-ghost {
     scale: 1;
-    rotate: 0deg;
     transition: none;
   }
   .tier-sheet,
