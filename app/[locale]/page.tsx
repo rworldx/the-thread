@@ -258,21 +258,18 @@ export default async function Home({
 
         <div className="hero-content">
           {/**
-           * TWO SENTENCES, TWO LINES, IN BOTH LANGUAGES.
+           * ONE LINE, THREE WORDS: the subject and the promise, as a title.
            *
-           * This was one string relying on the measure to break it. English
-           * wrapped after "Two doors." at 14ch; Arabic is shorter set and fit
-           * on one line at its own 18ch measure, so the two pages had
-           * different compositions of the same headline. Tuning a `ch` value
-           * per script is a guess that breaks again the next time the copy
-           * changes.
-           *
-           * The break is structural now: each sentence is its own block, so
-           * both scripts break in the same place for the same reason.
+           * It replaced two full sentences ("Pick up the thread. Watch it in
+           * order.") that read as a tagline rather than a title and repeated
+           * the logo directly above. The site's name already says "thread";
+           * the headline only has to say what the site does.
            */}
           <h1 className="hero-display">
-            <span>{t("home.doorsHeadingA")}</span>
-            <span>{t("home.doorsHeadingB")}</span>
+            {t.rich("home.doorsHeading", {
+              first: (chunks) => <span className="hero-first">{chunks}</span>,
+              comma: (chunks) => <span className="hero-comma">{chunks}</span>,
+            })}
           </h1>
 
           <div className="doors">

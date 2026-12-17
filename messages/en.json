@@ -190,8 +190,7 @@
     "knowTitle": "I have one in mind",
     "universesHeading": "Every universe",
     "seeThread": "See the whole thread",
-    "doorsHeadingA": "Pick up the thread.",
-    "doorsHeadingB": "Watch it in order."
+    "doorsHeading": "<first>Marvel<comma>,</comma></first> in order."
   },
   "previously": {
     "heading": "Previously…",

@@ -2110,21 +2110,24 @@ a:has(.poster):focus-visible {
   align-items: flex-start;
   text-align: start;
 }
-/* 20ch: room for "Pick up the thread." on one line at desktop size, so the
-   headline is two sentences on two lines. Narrower screens wrap it. */
+
+/* The title's comma, set smaller, in both languages. At display size the
+   comma is as heavy as a letter and splits the title in two; smaller, it
+   reads as a pause between the two halves, not a third shape. */
+.hero-comma {
+  font-size: 0.6em;
+}
+
+/* A three-word title. 20ch holds it on one line from tablet up. */
 .hero-display {
   max-inline-size: 20ch;
 }
-/* Each sentence on its own line. See the component for why this is structural
-   rather than a per-script measure. */
-.hero-display > span {
-  display: block;
-}
-/* Arabic fits fewer words per line at the same measure, so the headline gets a
-   wider box rather than wrapping into four lines where English takes two. The
-   sentence break is handled by the blocks above, not by this measure. */
-.hero-display:lang(ar) {
-  max-inline-size: 18ch;
+/* On a phone the English title breaks at its comma, by structure, rather
+   than wherever the line runs out. */
+@media (max-width: 29rem) {
+  .hero-display:lang(en) .hero-first {
+    display: block;
+  }
 }
 
 /* THE SPLIT. Not cards: one 50/50 choice with a hairline down the middle. */

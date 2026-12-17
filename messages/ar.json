@@ -184,14 +184,13 @@
     "hiddenCount": "{n, plural, one {عمل واحد مخفي} two {عملان مخفيان} few {# أعمال مخفية} many {# عملًا مخفيًا} other {# عمل مخفي}}"
   },
   "home": {
-    "newTitle": "أول مرة أتابع مارفل",
+    "newTitle": "أول مرة أتابع السلسلة",
     "newBody": "{n, plural, zero {لا أعمال} one {عمل واحد} two {عملان} few {# أعمال} many {# عملًا} other {# عمل}} بترتيب العرض · نحو {hours} ساعة",
     "newCta": "ابدأ من هنا",
     "knowTitle": "في بالي عمل محدد",
     "universesHeading": "كل الأكوان",
     "seeThread": "اعرض الخيط كاملًا",
-    "doorsHeadingA": "أمسك طرف الخيط.",
-    "doorsHeadingB": "والباقي علينا."
+    "doorsHeading": "<first>مارفـــل<comma>،</comma></first> بالترتـــيب."
   },
   "previously": {
     "heading": "…في الحلقة السابقة",
