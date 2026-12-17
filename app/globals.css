@@ -3336,9 +3336,25 @@ a:has(.portrait):focus-visible {
 }
 .cast-link {
   display: block;
+  inline-size: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: start;
   color: inherit;
   text-decoration: none;
   border-radius: var(--radius-media);
+  cursor: zoom-in;
+}
+.cast-link:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 3px;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .cast-link:hover .portrait img {
+    transform: scale(1.05);
+  }
 }
 @media (hover: hover) and (pointer: fine) {
   .cast-link:hover .cast-actor {
@@ -3697,6 +3713,34 @@ a:has(.portrait):focus-visible {
   .player-frame {
     animation: lightbox-img-in 220ms var(--ease-out) both;
   }
+}
+
+/* THE CAST VIEWER (cast-viewer.tsx): the player's frame with a portrait in
+   it, and the name, role and character link under it. */
+.cast-viewer .lightbox-img {
+  max-block-size: calc(100dvh - 13rem);
+  max-inline-size: min(100%, 28rem);
+}
+.cast-viewer-gap {
+  display: block;
+  inline-size: min(60vw, 16rem);
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-media);
+  border: 1px solid rgb(244 239 233 / 0.18);
+}
+.cast-viewer-actor {
+  font-weight: 600;
+  font-size: var(--text-lg);
+  line-height: 1.25;
+}
+.cast-viewer-role {
+  font-size: var(--text-sm);
+  color: rgb(244 239 233 / 0.72);
+  line-height: 1.3;
+}
+.cast-viewer .player-meta {
+  min-inline-size: 0;
+  flex: 1;
 }
 
 /* ===========================================================================
@@ -8908,17 +8952,24 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   :root[data-head-away] .site-head {
     transform: translateY(-100%);
   }
-  /* Moved by transform, not by changing their sticky offset: the offset is a
-     layout property and re-laid the page every frame of the slide. */
-  :root[data-head-away] .page-jump,
+  /* The tab bar changes its STICKY OFFSET, not a transform. A transform
+     moved it even where it was not stuck yet, still in the flow of the page,
+     and left an empty band under it the height of the header. The offset
+     only acts once the bar is stuck, which is the only time it should move.
+     The island is fixed, always "stuck", so a transform is right for it. */
+  :root[data-head-away] .page-jump {
+    inset-block-start: 0;
+  }
   :root[data-head-away] .island-dock {
     transform: translateY(calc(-1 * var(--head-h, 3.5rem)));
   }
   @media (prefers-reduced-motion: no-preference) {
     .site-head,
-    .page-jump,
     .island-dock {
       transition: transform 240ms var(--ease-out);
+    }
+    .page-jump {
+      transition: inset-block-start 240ms var(--ease-out);
     }
   }
 }
