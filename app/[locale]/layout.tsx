@@ -1,3 +1,4 @@
+import { HeadAutoHide } from "@/app/components/head-autohide";
 import type { Metadata, Viewport } from "next";
 import { SITE_URL } from "@/lib/site-url";
 import { notFound } from "next/navigation";
@@ -135,6 +136,7 @@ export default async function RootLayout({
           </a>
           <OverflowGuard />
           <SettingsDismiss />
+          <HeadAutoHide />
           <header className="site-head">
             {/* The mark leads the wordmark, and it is `aria-hidden` — the
                 link's accessible name is the words beside it, and hearing

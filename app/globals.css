@@ -3320,8 +3320,16 @@ a:has(.portrait):focus-visible {
   margin: 0;
   padding: 0 0 var(--space-3);
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(clamp(6.5rem, 28vw, 9rem), 1fr));
+  /* Floors in rem, not vw: the vw clamp resolved to 171px on a 390px phone,
+     two giant portraits a row and 2,100px of scrolling for forty names.
+     Three a row on a phone, wider plates from a tablet up. */
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
   gap: var(--space-4) var(--space-3);
+}
+@media (min-width: 48rem) {
+  .cast-rail {
+    grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  }
 }
 .cast-credit {
   max-inline-size: none;
@@ -3718,8 +3726,15 @@ a:has(.avatar):focus-visible {
   margin: var(--space-3) 0 0;
   padding: 0 0 var(--space-3);
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(clamp(11rem, 44vw, 15rem), 1fr));
+  /* Two a row on a phone. The vw clamp left one full-width card a row, and
+     ten trailers ran to 3,000px before Cast began. */
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
   gap: var(--space-4) var(--space-3);
+}
+@media (min-width: 48rem) {
+  .trailer-rail {
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  }
 }
 .trailer-rail > li {
   max-inline-size: none;
@@ -8632,6 +8647,28 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
    floats under the bar instead, or it would sit on top of the links. */
 :root:has(.page-jump) .island-dock {
   inset-block-start: calc(var(--head-h, 3.5rem) + var(--jump-h) + var(--space-2));
+}
+
+/* The phone header that steps aside while reading (head-autohide.tsx). The
+   header slides up by its own height and the tab bar rises to the top in
+   the same beat, so there is never a gap between them or a frame with both. */
+@media (max-width: 47.99rem) {
+  :root[data-head-away] .site-head {
+    transform: translateY(-100%);
+  }
+  /* Moved by transform, not by changing their sticky offset: the offset is a
+     layout property and re-laid the page every frame of the slide. */
+  :root[data-head-away] .page-jump,
+  :root[data-head-away] .island-dock {
+    transform: translateY(calc(-1 * var(--head-h, 3.5rem)));
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .site-head,
+    .page-jump,
+    .island-dock {
+      transition: transform 240ms var(--ease-out);
+    }
+  }
 }
 
 /* ===========================================================================
