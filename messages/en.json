@@ -679,9 +679,11 @@
   "pace": {
     "perDay": "{rate, plural, one {hr} other {hrs}}/day to finish in {days, plural, one {# day} other {# days}}",
     "done": "done",
-    "titlesLeft": "{n, plural, one {title left} other {titles left}}",
     "hoursLeft": "{n, plural, one {hour left} other {hours left}}",
-    "perWeek": "{rate, plural, one {hr} other {hrs}}/week to finish in {weeks, plural, one {# week} other {# weeks}}"
+    "perWeek": "{rate, plural, one {hr} other {hrs}}/week to finish in {weeks, plural, one {# week} other {# weeks}}",
+    "titlesLeftBefore": "{n, plural, one {title left before {target}} other {titles left before {target}}}",
+    "minutesLeft": "{n, plural, one {minute left} other {minutes left}}",
+    "allDone": "All watched. You’re ready for {target}."
   },
   "countdown": {
     "today": "Out today",

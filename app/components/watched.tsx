@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { toggleWatched, useHydrated, useWatched } from "@/lib/progress";
+import { bucket, measure, type Measured } from "@/lib/measure";
 
 /**
  * A watched checkbox per row, and the counter that tracks them.
@@ -92,36 +93,16 @@ export function WatchedCounter({
 /**
  * The thread's red progress fill tracks watched state rather than a separate
  * bar — progress ties to the signature element instead of bolting onto it.
+ *
+ * Same measure as the bar above it (lib/measure): share of the running time
+ * watched. It used to run to the furthest ticked row, so ticking only the last
+ * title filled the thread to 90% while the bar beside it said 10%.
  */
-export function ThreadProgress({ ids }: { ids: string[] }) {
+export function ThreadProgress({ items }: { items: Measured[] }) {
   const watched = useWatched();
   const hydrated = useHydrated();
-  if (!hydrated || ids.length === 0) return null;
-
-  // The furthest watched item, so the fill reads as "how far along the thread"
-  // rather than "how many ticked", which is what a viewer actually means.
-  let furthest = -1;
-  ids.forEach((id, i) => {
-    if (watched.has(id)) furthest = i;
-  });
-  if (furthest < 0) return null;
-
-  /**
-   * Bucketed to 5% and expressed as a data attribute, NOT an inline style.
-   * A per-item value in `style` is exactly what the CSP blocks — the same trap
-   * as the poster tints and the old grid-row. Twenty buckets is one CSS rule
-   * each and indistinguishable at any real thread length.
-   */
-  /**
-   * ANY progress shows at least one bucket.
-   *
-   * `Math.round` alone meant that on the 72-title MCU timeline, ticking the
-   * first film gave 1/72 = 1.4%, which rounds to 0 and rendered a fill of zero
-   * height. The reader ticks a box, the line does not move, and the only
-   * conclusion available to them is that it is broken. It was invisible on the
-   * 22-title spine this was written against, where one tick is already 5%.
-   */
-  const raw = ((furthest + 1) / ids.length) * 20;
-  const pct = Math.max(1, Math.round(raw)) * 5;
-  return <div className="thread-fill" data-pct={pct} aria-hidden="true" />;
+  if (!hydrated || items.length === 0) return null;
+  const { doneCount, pct } = measure(items, watched);
+  if (doneCount === 0) return null;
+  return <div className="thread-fill" data-pct={bucket(pct)} aria-hidden="true" />;
 }

@@ -7393,7 +7393,7 @@ html:has(:target) {
   margin: 0 0 var(--space-4);
 }
 .pace-bar {
-  block-size: 3px;
+  block-size: 4px;
   border-radius: 2px;
   background: var(--color-hairline);
   overflow: hidden;
@@ -7402,8 +7402,13 @@ html:has(:target) {
   display: block;
   block-size: 100%;
   background: var(--color-red);
-  /* No transition: this renders once on hydration at its final width, and
-     animating from zero would read as loading rather than as progress. */
+}
+/* It mounts at its final width (nothing renders before hydration), so this
+   only runs when a tick changes it: the fill slides instead of jumping. */
+@media (prefers-reduced-motion: no-preference) {
+  .pace-fill {
+    transition: inline-size 250ms var(--ease-out);
+  }
 }
 .pace-figures {
   display: flex;
@@ -7415,6 +7420,56 @@ html:has(:target) {
 .pace-figures b {
   color: var(--color-ink);
   font-weight: 600;
+}
+/**
+ * FINISHED HAS ITS OWN SHAPE, not just a full bar. The line runs out to a
+ * node with a tick in it, the same round stop the thread ends on at the
+ * target: you have reached it. The message beside it is read at full
+ * strength; it is the one line here worth that.
+ */
+.pace-done {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-3);
+}
+.pace-done .pace-bar {
+  position: relative;
+  flex: 0 0 clamp(3rem, 18%, 6rem);
+  overflow: visible;
+  background: var(--color-red);
+}
+.pace-done .pace-bar::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: -0.25rem;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  border-radius: 50%;
+  background: var(--color-red)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    center / 100% no-repeat;
+  transform: translateY(-50%);
+}
+.pace-done .pace-figures {
+  flex: 1;
+  min-inline-size: 0;
+  padding-inline-start: var(--space-2);
+  color: var(--color-ink);
+  font-size: var(--text-base, 1rem);
+  font-weight: 500;
+  text-wrap: pretty;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pace-done .pace-bar::after {
+    animation: pace-arrive 320ms var(--ease-out) both;
+  }
+}
+@keyframes pace-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(-50%) scale(0.6);
+  }
 }
 /* The deadline clause is the only part that is a prediction rather than a
    fact, and it earns the red the rest of the row does not get. */

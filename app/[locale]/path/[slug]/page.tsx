@@ -308,6 +308,10 @@ export default async function PathPage({ params }: Params) {
   const name = (x: TitleSource) => (locale === "ar" ? x.titleAr : x.titleEn);
   const poster = posterOf(target.id);
   const answer = hasEssentials ? essentials : before;
+  /* What the progress bar and the thread's fill measure: id and runtime of
+     each title before the target (see lib/measure). */
+  const runtimes = (list: TitleSource[]) =>
+    list.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }));
   /* The calendar plan's rows: names in the page's language, runtime as the
      page prints it. Computed here so the client gets plain strings. */
   const planOf = (list: TitleSource[]) =>
@@ -634,16 +638,12 @@ export default async function PathPage({ params }: Params) {
               <Thread
                 progress={
                   <>
-                    <ThreadProgress
-                      ids={[...essentials, target].map((x) => x.id)}
-                    />
+                    <ThreadProgress items={runtimes(essentials)} />
                     {/* Pace here too: the reader told to watch these 15 is the
                         one who most needs to know if they will make it. */}
                     <Pace
-                      path={[...essentials, target].map((x) => ({
-                        id: x.id,
-                        runtimeMin: x.runtimeMin,
-                      }))}
+                      path={runtimes(essentials)}
+                      targetName={name(target)}
                       releaseDate={target.releaseDate}
                     />
                     {calendar(essentials)}
@@ -724,12 +724,10 @@ export default async function PathPage({ params }: Params) {
                 <Thread
                   progress={
                     <>
-                      <ThreadProgress ids={minimum.map((x) => x.id)} />
+                      <ThreadProgress items={runtimes(before)} />
                       <Pace
-                        path={minimum.map((x) => ({
-                          id: x.id,
-                          runtimeMin: x.runtimeMin,
-                        }))}
+                        path={runtimes(before)}
+                        targetName={name(target)}
                         releaseDate={target.releaseDate}
                       />
                       <HideWatched ids={before.map((x) => x.id)} />
@@ -756,12 +754,10 @@ export default async function PathPage({ params }: Params) {
                 <Thread
                   progress={
                     <>
-                      <ThreadProgress ids={minimum.map((x) => x.id)} />
+                      <ThreadProgress items={runtimes(before)} />
                       <Pace
-                        path={minimum.map((x) => ({
-                          id: x.id,
-                          runtimeMin: x.runtimeMin,
-                        }))}
+                        path={runtimes(before)}
+                        targetName={name(target)}
                         releaseDate={target.releaseDate}
                       />
                       {calendar(before)}

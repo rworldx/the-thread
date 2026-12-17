@@ -66,7 +66,9 @@ export async function SagaTimeline({
 
       {/* The watched fill: the line turns solid red up to the furthest title
           you've ticked. It is the reader's progress, not their scroll. */}
-      <ThreadProgress ids={mcu.map((x) => x.id)} />
+      <ThreadProgress
+        items={mcu.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))}
+      />
       <HideWatched ids={mcu.map((x) => x.id)} />
 
       <ol className="saga-list" role="list">
