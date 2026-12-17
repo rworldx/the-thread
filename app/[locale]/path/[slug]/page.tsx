@@ -62,7 +62,6 @@ import { social } from "@/lib/page-meta";
 import { JsonLd } from "@/app/components/json-ld";
 import { absolute } from "@/lib/site-url";
 import {
-  OrderSwitch,
   PageJump,
   type JumpItem,
   type ViewOption,
@@ -603,13 +602,12 @@ export default async function PathPage({ params }: Params) {
         label={t("jump.label")}
         views={views.map((x) => x.id)}
         defaultView={defaultView}
+        viewOptions={views}
+        viewLabel={t("path.viewLabel")}
       />
 
       {/* TAB 1: THE ORDER, one view at a time. */}
       <div id="panel-order" role="tabpanel" aria-labelledby="panel-order-tab">
-        {views.length > 1 && (
-          <OrderSwitch options={views} label={t("path.viewLabel")} />
-        )}
         <div id="view-essentials" {...hideUnless("view-essentials")}>
           {/**
            * THE ANSWER COMES SECOND, RIGHT AFTER THE QUESTION.

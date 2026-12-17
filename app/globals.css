@@ -9198,6 +9198,31 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   font-size: 0.8125rem;
   box-shadow: none;
 }
+.page-jump .page-view {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.125rem;
+  padding-inline: 0.75rem;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--color-ink-soft);
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.page-jump .page-view[aria-checked="true"] {
+  color: var(--color-ink);
+  background: var(--color-surface-2);
+  box-shadow: inset 0 0 0 1px var(--color-hairline);
+}
+@media (hover: hover) {
+  .page-jump .page-view:hover {
+    color: var(--color-ink);
+  }
+}
 .page-jump .page-links a[aria-current] {
   background: var(--color-surface-2);
   box-shadow: inset 0 0 0 1px var(--color-hairline);

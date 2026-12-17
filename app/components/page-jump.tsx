@@ -116,6 +116,8 @@ export function PageJump({
   label,
   views,
   defaultView,
+  viewOptions,
+  viewLabel,
 }: {
   /** [order, details]: the panel ids and their labels. */
   tabs: ViewOption[];
@@ -125,8 +127,16 @@ export function PageJump({
   /** Every order view's id, so the bar can restore and reveal them. */
   views: string[];
   defaultView: string;
+  /** The order's views, shown as the bar's second row while ORDER is open. */
+  viewOptions?: ViewOption[];
+  viewLabel?: string;
 }) {
   const bar = useRef<HTMLElement>(null);
+  const view = useSyncExternalStore(
+    subscribe,
+    () => state.view || defaults.view || defaultView,
+    () => defaultView,
+  );
   const [active, setActive] = useState<string | null>(null);
   const current = useSyncExternalStore(
     subscribe,
@@ -288,7 +298,11 @@ export function PageJump({
       className="page-jump"
       aria-label={label}
       ref={bar}
-      data-links={(current === tabs[1]?.id && items.length > 0) || undefined}
+      data-links={
+        (current === tabs[1]?.id && items.length > 0) ||
+        (current === tabs[0]?.id && (viewOptions?.length ?? 0) > 1) ||
+        undefined
+      }
     >
       {/* TWO ROWS, NOT ONE LINE. The tabs and the details' section links
           used to share one sideways-scrolling line, so on a phone scrolling
@@ -332,6 +346,47 @@ export function PageJump({
           </button>
         ))}
       </div>
+      {/* THE ORDER'S OWN ROW. Essentials / Full order used to sit in the page
+          and scroll away with it, while About's section links rode in this
+          bar. Both tabs now keep their second level here, under the tabs,
+          stuck to them. A radio group: exactly one view is always open. */}
+      {current === tabs[0]?.id && viewOptions && viewOptions.length > 1 && (
+        <div className="page-links-strip">
+          <div className="page-links" role="radiogroup" aria-label={viewLabel}>
+            {viewOptions.map((x, i) => (
+              <button
+                key={x.id}
+                type="button"
+                role="radio"
+                className="page-view"
+                aria-checked={view === x.id}
+                tabIndex={view === x.id ? 0 : -1}
+                onClick={() => {
+                  if (view === x.id) return;
+                  set({ view: x.id });
+                  toPanels(bar.current);
+                }}
+                onKeyDown={(e) => {
+                  const rtl = getComputedStyle(e.currentTarget).direction === "rtl";
+                  const fwd = e.key === (rtl ? "ArrowLeft" : "ArrowRight");
+                  const back = e.key === (rtl ? "ArrowRight" : "ArrowLeft");
+                  if (!fwd && !back) return;
+                  e.preventDefault();
+                  const n = viewOptions.length;
+                  const next = viewOptions[(i + (fwd ? 1 : -1) + n) % n]!;
+                  set({ view: next.id });
+                  toPanels(bar.current);
+                  (e.currentTarget.parentElement?.children[
+                    viewOptions.indexOf(next)
+                  ] as HTMLElement | undefined)?.focus();
+                }}
+              >
+                <span className="page-jump-label">{x.label}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
       {current === tabs[1]?.id && items.length > 0 && (
         <div className="page-links-strip">
           <ol className="page-links" role="list">
