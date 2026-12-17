@@ -207,7 +207,10 @@ export function ProjectBrowser({
           <span className="filter-label">{t("searchLabel")}</span>
           <input
             type="search"
-            dir="auto"
+            /* "auto" only once there is text: an empty field resolves to LTR, which
+               set the Arabic placeholder left-aligned and backwards. Empty, it
+               inherits the page direction. */
+            dir={query ? "auto" : undefined}
             className="search-input"
             placeholder={t("searchPlaceholder")}
             value={query}

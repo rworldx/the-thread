@@ -59,7 +59,10 @@ export function HomeSearch({ locale }: { locale: string }) {
         id="home-search-input"
         className="search-input"
         type="search"
-        dir="auto"
+        /* "auto" only once there is text: an empty field resolves to LTR, which
+           set the Arabic placeholder left-aligned and backwards. Empty, it
+           inherits the page direction. */
+        dir={query ? "auto" : undefined}
         enterKeyHint="search"
         autoCapitalize="off"
         autoCorrect="off"
