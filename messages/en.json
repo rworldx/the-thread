@@ -746,6 +746,7 @@
   },
   "jump": {
     "label": "On this page",
+    "toTop": "Back to top",
     "essentials": "Essentials",
     "complete": "Complete path",
     "order": "Watch order",

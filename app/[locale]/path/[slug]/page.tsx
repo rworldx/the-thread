@@ -625,6 +625,7 @@ export default async function PathPage({ params }: Params) {
         tabs={tabs}
         items={jump}
         label={t("jump.label")}
+        topLabel={t("jump.toTop")}
         views={views.map((x) => x.id)}
         defaultView={defaultView}
         viewOptions={views}

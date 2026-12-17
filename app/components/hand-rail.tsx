@@ -127,6 +127,20 @@ function curve(points: Pt[], reach: number): string {
   return d;
 }
 
+/** Size the reading clip: from the top of the thread to the middle of the
+ *  screen, never past the end of the watched run. */
+function place(
+  r: SVGRectElement | null,
+  wrap: HTMLElement,
+  cap: number | null,
+) {
+  if (!r) return;
+  const box = wrap.getBoundingClientRect();
+  const at = (window.innerHeight * 0.55 - box.top) / Math.max(1, box.height);
+  const f = Math.max(0, Math.min(1, at, cap ?? 1));
+  r.style.transform = `scaleY(${f})`;
+}
+
 interface Geo {
   w: number;
   h: number;
@@ -139,13 +153,14 @@ export function HandRail({
   className?: string;
 }) {
   const ref = useRef<SVGSVGElement>(null);
-  const clip = useId();
   const reading = useId();
   /* The reading clip's rect, moved straight from the scroll handler: a
      transform per frame, never a React render. */
   const tip = useRef<SVGRectElement | null>(null);
+  /* Where the watched run ends, as a share of the wrap's height; `null`
+     while nothing is ticked. The reading tip never passes it. */
+  const cap = useRef<number | null>(null);
   const [geo, setGeo] = useState<Geo | null>(null);
-  const [done, setDone] = useState<number | null>(null);
 
   useEffect(() => {
     const wrap = ref.current?.parentElement;
@@ -166,33 +181,32 @@ export function HandRail({
         const h = wrap.clientHeight;
         const reach = w >= 1024 ? 14 : 9;
         setGeo({ w, h, d: curve([{ x, y: 0 }, ...on, { x, y: h }], reach) });
-        setDone(stop === null ? null : (stop / h) * 100);
+        cap.current = stop === null ? null : stop / h;
+        onScroll();
       });
     };
 
-    /* The watched line ends at the last ticked title's station, measured,
-       not at the bucketed percentage the ruled fill uses: 5% of a 17,000px
-       timeline overshot Iron Man by two films. */
     /* A tick changes the watched list, which rewrites `data-pct` on the
-       wrap's fill. That is the signal; where the line stops is measured. */
+       wrap's fill. That is the signal; where the line stops is measured
+       from the stations, not read from the bucketed percentage: 5% of a
+       17,000px timeline overshot Iron Man by two films. */
     const readFill = () => measure();
     wrap.addEventListener("change", measure);
 
-    /* THE LINE FOLLOWS THE READER. Until anything is ticked, the red runs
-       from the top of the thread down to the middle of the screen, wherever
-       that is: scroll down and it comes with you, scroll back and it goes
-       back. This was a CSS scroll timeline, which iOS Safari before 26 and
-       Firefox do not run, so on most phones the line simply sat there fully
-       drawn. Measured here, it works everywhere the curve does. */
+    /* THE LINE FOLLOWS THE READER, UP TO WHERE THEY ARE. The red runs from
+       the top of the thread to the middle of the screen, so scrolling down
+       draws it and scrolling back takes it back. Once titles are ticked it
+       stops growing at the end of the watched run: scroll past Iron Man 2
+       with the first three watched and the line goes with you as far as
+       Iron Man 2 and waits there.
+
+       This was a CSS scroll timeline, which iOS Safari before 26 and
+       Firefox do not run, so on most phones the line sat there fully drawn.
+       Measured here, it works everywhere the curve does. */
     let tipFrame = 0;
     const follow = () => {
       tipFrame = 0;
-      const r = tip.current;
-      if (!r) return;
-      const box = wrap.getBoundingClientRect();
-      const at = window.innerHeight * 0.55 - box.top;
-      const f = Math.max(0, Math.min(1, at / Math.max(1, box.height)));
-      r.style.transform = `scaleY(${f})`;
+      place(tip.current, wrap, cap.current);
     };
     const onScroll = () => {
       if (!tipFrame) tipFrame = requestAnimationFrame(follow);
@@ -273,16 +287,9 @@ export function HandRail({
           height={geo.h}
           ref={(r) => {
             tip.current = r;
-            if (!r) return;
             /* Placed at once on mount, so the line never flashes full. */
-            const wrap = r.ownerSVGElement?.parentElement;
-            if (!wrap) return;
-            const box = wrap.getBoundingClientRect();
-            const f = Math.max(
-              0,
-              Math.min(1, (window.innerHeight * 0.55 - box.top) / box.height),
-            );
-            r.style.transform = `scaleY(${f})`;
+            const wrap = r?.ownerSVGElement?.parentElement;
+            if (r && wrap) place(r, wrap, cap.current);
           }}
         />
       </clipPath>
@@ -291,25 +298,6 @@ export function HandRail({
         d={geo.d}
         clipPath={`url(#${CSS.escape(reading)})`}
       />
-      {done !== null && (
-        <>
-          <clipPath id={clip}>
-            <rect
-              className="thread-done-clip"
-              width={geo.w}
-              height={geo.h}
-              ref={(r) => {
-                if (r) r.style.transform = `scaleY(${done / 100})`;
-              }}
-            />
-          </clipPath>
-          <path
-            className="thread-done"
-            d={geo.d}
-            clipPath={`url(#${CSS.escape(clip)})`}
-          />
-        </>
-      )}
     </svg>
   );
 }

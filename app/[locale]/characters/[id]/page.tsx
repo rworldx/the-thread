@@ -345,6 +345,7 @@ export default async function CharacterPage({ params }: Params) {
           tabs={tabs}
           items={[]}
           label={t("jump.label")}
+        topLabel={t("jump.toTop")}
           views={groupViews.map((x) => x.id).filter((id) => id !== "rel-all")}
           defaultView={groupViews.length > 1 ? "rel-all" : ""}
           viewOptions={groupViews.length > 1 ? groupViews : undefined}

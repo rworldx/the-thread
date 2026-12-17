@@ -1940,6 +1940,12 @@ a:has(.poster):focus-visible {
   animation: none;
   stroke-dasharray: none;
 }
+/* The curve's red is the reading line capped at the watched run, so it stays
+   on when titles are ticked; only the ruled rail hands over to its fill. */
+.thread-wrap:has(> .thread-fill) > .thread-rail[data-hand] .thread-progress,
+.saga-wrap:has(> .thread-fill) > .thread-rail[data-hand] .thread-progress {
+  opacity: 1;
+}
 .thread-wrap:has(> .thread-rail[data-hand]) > .thread-fill,
 .saga-wrap:has(> .thread-rail[data-hand]) > .thread-fill {
   display: none;
@@ -9859,28 +9865,44 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   background: var(--color-surface);
   border-block: 1px solid var(--color-hairline);
 }
-/* YOU ARE HERE. The bar's top row once the page's h1 has scrolled away: the
-   name, centred, with a small poster, above the tabs that belong to it, the
-   way a phone's navigation bar sets its title over its segmented control.
-   Ninety titles down an order, the reader still knows whose order it is.
+/* YOU ARE HERE. Once the page's h1 has scrolled away, the bar names the
+   page: ninety titles down an order, the reader still knows whose it is.
 
-   NOTHING UNDER IT MOVES. The row adds 2.5rem to the bar, and the bar gives
-   the same 2.5rem back in its bottom margin, so its footprint in the page is
-   unchanged and the content below never jumps when the row comes and goes. */
+   ON A PHONE it is the bar's first row, centred over the two split tabs, the
+   way a phone's navigation bar sets its title over its segmented control.
+   The row's height is given back in the bar's bottom margin, so the bar's
+   footprint never changes and nothing under it jumps.
+
+   ON A WIDE SCREEN the tabs sit at the start edge and leave the row empty,
+   so the name takes the far end of the tabs' own row: no extra row of
+   chrome under the header, and no height change at all.
+
+   A button: a press goes back to the top, like a navigation-bar title. */
 .page-here {
+  appearance: none;
   display: none;
   align-items: center;
   justify-content: center;
   gap: var(--space-2);
   min-block-size: 2.5rem;
+  /* A button shrinks to its content even as a flex box; the row is the
+     bar's full width, so the name can sit in its centre. */
+  inline-size: 100%;
+  margin: 0;
   padding: 0.25rem var(--space-3);
+  border: 0;
   border-block-end: 1px solid var(--color-hairline);
+  background: none;
+  color: var(--color-ink);
+  font: inherit;
+  cursor: pointer;
 }
 .page-here[data-shown] {
   display: flex;
 }
-.page-jump:has(> .page-here[data-shown]) {
-  margin-block-end: calc(var(--space-2) - 2.5rem - 1px);
+.page-here:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: -2px;
 }
 @media (prefers-reduced-motion: no-preference) {
   .page-here[data-shown] {
@@ -9901,14 +9923,45 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   white-space: nowrap;
   font-size: 0.9375rem;
   font-weight: 600;
-  color: var(--color-ink);
 }
-/* Anchored jumps clear the strip too while it is out. */
-:root:has(.page-here[data-shown]) {
-  --jump-h: calc(var(--jump-tabs-h) + 2.5rem);
+@media (max-width: 40rem) {
+  .page-jump:has(> .page-here[data-shown]) {
+    margin-block-end: calc(var(--space-2) - 2.5rem - 1px);
+  }
+  /* Anchored jumps clear the name row too while it is out. */
+  :root:has(.page-here[data-shown]) {
+    --jump-h: calc(var(--jump-tabs-h) + 2.5rem + 1px);
+  }
+  :root:has(.page-jump[data-links]):has(.page-here[data-shown]) {
+    --jump-h: calc(var(--jump-tabs-h) + var(--jump-links-h) + 2.5rem + 2px);
+  }
 }
-:root:has(.page-jump[data-links]):has(.page-here[data-shown]) {
-  --jump-h: calc(var(--jump-tabs-h) + var(--jump-links-h) + 2.5rem + 1px);
+@media (min-width: 40.0625rem) {
+  .page-jump {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .page-jump > .page-tabs {
+    grid-row: 1;
+    grid-column: 1;
+  }
+  .page-jump > .page-here {
+    grid-row: 1;
+    grid-column: 2;
+    inline-size: auto;
+    min-block-size: 0;
+    max-inline-size: 22rem;
+    padding-block: 0;
+    padding-inline: var(--space-3) var(--space-1);
+    border-block-end: 0;
+    justify-content: flex-end;
+  }
+  .page-jump > .page-links-strip {
+    grid-column: 1 / -1;
+  }
+  .page-here-name {
+    font-size: 0.875rem;
+  }
 }
 /* THE TABS' ROW. It never scrolls: the two tabs are the way back to the
    order, and a way back that can slide off the screen is not one. */

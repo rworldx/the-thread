@@ -135,6 +135,7 @@ export function PageJump({
   viewLabel,
   viewsFor,
   here,
+  topLabel,
 }: {
   /** [order, details]: the panel ids and their labels. */
   tabs: ViewOption[];
@@ -151,6 +152,8 @@ export function PageJump({
   viewsFor?: string;
   /** Shown under the bar once the page's own heading has scrolled away. */
   here?: Here;
+  /** The name row's action, read out: it takes the reader back to the top. */
+  topLabel?: string;
 }) {
   const viewTab = viewsFor ?? tabs[0]!.id;
   const bar = useRef<HTMLElement>(null);
@@ -365,14 +368,23 @@ export function PageJump({
         undefined
       }
     >
-      {/* THE PAGE'S NAME, first, over the tabs that belong to it. Its height
-          is given back in the bar's margin, so nothing below jumps. Hidden
-          from assistive tech: the page's h1 already names the page. */}
+      {/* THE PAGE'S NAME, over the tabs on a phone and beside them on a wide
+          screen. A press goes back to the top, as a phone's navigation-bar
+          title does. Only in the tree while it shows, so it is never a
+          focus stop the reader cannot see. */}
       {here && (
-        <div
+        <button
+          type="button"
           className="page-here"
           data-shown={away || undefined}
-          aria-hidden="true"
+          aria-label={topLabel ? `${topLabel}: ${here.name}` : here.name}
+          tabIndex={away ? 0 : -1}
+          onClick={() =>
+            window.scrollTo({
+              top: 0,
+              behavior: reduce() ? "auto" : "smooth",
+            })
+          }
         >
           {here.image && here.image.length > 0 && (
             <SafeImage
@@ -389,7 +401,7 @@ export function PageJump({
           <bdi lang={here.lang} className="page-here-name">
             {here.name}
           </bdi>
-        </div>
+        </button>
       )}
       {/* TWO ROWS, NOT ONE LINE. The tabs and the details' section links
           used to share one sideways-scrolling line, so on a phone scrolling
