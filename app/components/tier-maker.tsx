@@ -457,6 +457,25 @@ export function TierMaker({
       spacerRef.current.style.blockSize = `${peekHeight.current}px`;
     const root = document.documentElement;
     root.dataset.tierSheet = "open";
+    /* THE PAGE BEHIND IS OUT OF REACH while the sheet is up: everything
+       outside it goes inert, so Tab cannot wander onto a poster hidden
+       under the backdrop. The backdrop itself, the toasts, and any dialog
+       or row editor opened from the sheet stay live. */
+    const keepLive =
+      ".tier-sheet-scrim, .tier-pool-spacer, .tier-status, dialog, [popover]";
+    const madeInert: Element[] = [];
+    for (
+      let el: Element | null = poolRef.current;
+      el && el !== document.body;
+      el = el.parentElement
+    ) {
+      for (const sib of el.parentElement?.children ?? []) {
+        if (sib === el || sib.matches(keepLive) || sib.hasAttribute("inert"))
+          continue;
+        sib.setAttribute("inert", "");
+        madeInert.push(sib);
+      }
+    }
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Escape" || e.defaultPrevented || choosingRef.current)
         return;
@@ -466,6 +485,7 @@ export function TierMaker({
     window.addEventListener("keydown", onKey);
     return () => {
       delete root.dataset.tierSheet;
+      for (const el of madeInert) el.removeAttribute("inert");
       window.removeEventListener("keydown", onKey);
     };
   }, [sheetUp]);
@@ -1081,6 +1101,8 @@ export function TierMaker({
   }
 
   function toggleTray() {
+    /* Hide from inside the sheet folds the sheet away with it. */
+    if (trayOpen) setExpanded(false);
     setTrayOpen((open) => {
       storageSet("tier:tray", open ? "closed" : "open");
       return !open;
@@ -1128,6 +1150,8 @@ export function TierMaker({
     const y0 = e.clientY;
     const t0 = performance.now();
     const open = expandedRef.current;
+    /* The FOLDED strip has the handle too: pulling it up unfolds it. */
+    const folded = p.hasAttribute("data-closed");
     const move = (ev: PointerEvent) => {
       const dy = ev.clientY - y0;
       if (open) {
@@ -1155,7 +1179,8 @@ export function TierMaker({
           p.style.translate = "";
         }
       } else if (dy < -24 || speed < -0.5 || Math.abs(dy) < 6) {
-        openSheet();
+        if (folded) toggleTray();
+        else openSheet();
       }
     };
     el.addEventListener("pointermove", move);
@@ -1377,13 +1402,11 @@ export function TierMaker({
         data-closed={trayOpen ? undefined : "true"}
         data-expanded={expanded || choosing ? "true" : undefined}
       >
-        {trayOpen && (
-          <div
-            className="tier-sheet-handle"
-            aria-hidden="true"
-            onPointerDown={onHandleDown}
-          />
-        )}
+        <div
+          className="tier-sheet-handle"
+          aria-hidden="true"
+          onPointerDown={onHandleDown}
+        />
         <div className="tier-pool-head">
           <h2 id="tier-pool-heading">{t("pool")}</h2>
           <span className="tier-pool-count tabular">
