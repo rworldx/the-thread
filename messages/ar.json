@@ -162,7 +162,7 @@
     "didYouMean": "هل تقصد {title}؟",
     "kindCharacter": "شخصية",
     "appearsIn": "{n, plural, =0 {لم تظهر على الشاشة بعد} one {في عمل واحد} two {في عملين} few {في # أعمال} many {في # عملًا} other {في # عمل}}",
-    "placeholderTitleOnly": "اسم العمل…",
+    "placeholderTitleOnly": "لوكي، لوجان، بليد…",
     "labelBoth": "ابحث في الأعمال والشخصيات"
   },
   "shield": {
@@ -184,14 +184,14 @@
     "hiddenCount": "{n, plural, one {عمل واحد مخفي} two {عملان مخفيان} few {# أعمال مخفية} many {# عملًا مخفيًا} other {# عمل مخفي}}"
   },
   "home": {
-    "newTitle": "لم أشاهد أيًّا منها",
-    "newBody": "{n, plural, zero {لا عناوين} one {عنوان واحد} two {عنوانان} few {# عناوين} many {# عنوانًا} other {# عنوان}} · نحو {hours} ساعة",
+    "newTitle": "كل هذا جديد عليّ",
+    "newBody": "{n, plural, zero {لا عناوين} one {عنوان واحد} two {عنوانان} few {# عناوين} many {# عنوانًا} other {# عنوان}} بترتيب العرض · نحو {hours} ساعة",
     "newCta": "ابدأ من هنا",
-    "knowTitle": "أريد مشاهدة شيء بعينه",
+    "knowTitle": "في بالي عمل بعينه",
     "universesHeading": "كل الأكوان",
     "seeThread": "اعرض الخيط كاملًا",
     "doorsHeadingA": "أمسك طرف الخيط.",
-    "doorsHeadingB": "وابدأ من حيث شئت."
+    "doorsHeadingB": "وشاهده بالترتيب."
   },
   "previously": {
     "heading": "…في الحلقة السابقة",

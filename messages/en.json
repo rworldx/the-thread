@@ -149,7 +149,7 @@
   "search": {
     "open": "Search",
     "close": "Close",
-    "label": "Search a title",
+    "label": "Search for a title",
     "placeholder": "Title or character...",
     "hint": "Type a title or a character.",
     "resultCount": "{n, plural, =0 {No results} one {# result} other {# results}}",
@@ -162,7 +162,7 @@
     "didYouMean": "Did you mean {title}?",
     "kindCharacter": "Character",
     "appearsIn": "{n, plural, =0 {not on screen yet} one {in # title} other {in # titles}}",
-    "placeholderTitleOnly": "Title...",
+    "placeholderTitleOnly": "Loki, Logan, Blade…",
     "labelBoth": "Search titles and characters"
   },
   "shield": {
@@ -184,14 +184,14 @@
     "hiddenCount": "{n, plural, one {# title hidden} other {# titles hidden}}"
   },
   "home": {
-    "newTitle": "I’ve never watched any of it",
-    "newBody": "{n, plural, one {# title} other {# titles}} · about {hours}h",
+    "newTitle": "I’m new to all of it",
+    "newBody": "{n, plural, one {# title} other {# titles}} in release order · about {hours}h",
     "newCta": "Start here",
-    "knowTitle": "I want to watch one specific thing",
+    "knowTitle": "I have one in mind",
     "universesHeading": "Every universe",
     "seeThread": "See the whole thread",
     "doorsHeadingA": "Pick up the thread.",
-    "doorsHeadingB": "Start anywhere."
+    "doorsHeadingB": "Watch it in order."
   },
   "previously": {
     "heading": "Previously…",

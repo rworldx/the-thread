@@ -161,7 +161,7 @@
 
 :root {
   /* Display goes up, because the previous pass was too timid for this brief. */
-  --step-hero: clamp(3rem, 8vw, 6.5rem);
+  --step-hero: clamp(2.5rem, 7vw, 5.75rem);
   --step-h2: clamp(2rem, 4vw, 3.5rem);
   --step-h1: clamp(2.5rem, 6vw, 5rem);
   --step-body: 1.0625rem; /* 17px */
@@ -222,7 +222,7 @@
    inherited, and Arabic gets more leading for its ascenders and descenders. */
 :root:lang(ar),
 [dir="rtl"] {
-  --step-hero: clamp(3.25rem, 8.6vw, 7rem);
+  --step-hero: clamp(2.75rem, 7.6vw, 6.25rem);
   --step-h2: clamp(2.15rem, 4.3vw, 3.75rem);
   --step-h1: clamp(2.7rem, 6.5vw, 5.4rem);
   line-height: 1.7;
@@ -1967,7 +1967,9 @@ a:has(.poster):focus-visible {
 
 .hero {
   position: relative;
-  min-block-size: 88svh;
+  /* Capped: 88svh of a portrait tablet is a 1,000px wall of posters with the
+     headline at the bottom of it. 48rem is a desktop screen's worth. */
+  min-block-size: min(88svh, 48rem);
   display: flex;
   align-items: flex-end;
   /**
