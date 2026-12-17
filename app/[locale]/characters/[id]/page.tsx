@@ -152,6 +152,23 @@ export default async function CharacterPage({ params }: Params) {
       ? [{ id: "panel-related", label: t("characters.tab_.related") }]
       : []),
   ];
+  /* CONNECTIONS, ONE GROUP AT A TIME. Under the tab, the same second row
+     the order's views use on a title: All, then each group. "All" is every
+     group at once; a group shows alone. */
+  const groupViews: ViewOption[] =
+    grouped.length > 1
+      ? [
+          {
+            id: "rel-all",
+            label: t("characters.kindAll"),
+            shows: grouped.map((g) => `rel-${g.kind}`),
+          },
+          ...grouped.map((g) => ({
+            id: `rel-${g.kind}`,
+            label: t(`characters.kind.${g.kind}`),
+          })),
+        ]
+      : [];
   /* Server render: the first panel shows; `until-found` keeps the rest
      reachable by find-in-page, which opens the tab it lands in. */
   const panel = (id: string) => ({
@@ -316,8 +333,11 @@ export default async function CharacterPage({ params }: Params) {
           tabs={tabs}
           items={[]}
           label={t("jump.label")}
-          views={[]}
-          defaultView=""
+          views={groupViews.map((x) => x.id).filter((id) => id !== "rel-all")}
+          defaultView={groupViews.length > 1 ? "rel-all" : ""}
+          viewOptions={groupViews.length > 1 ? groupViews : undefined}
+          viewLabel={t("characters.related")}
+          viewsFor="panel-related"
         />
       )}
 
@@ -608,13 +628,13 @@ export default async function CharacterPage({ params }: Params) {
           <section className="char-section" aria-labelledby="related-heading">
             <h2 id="related-heading">{t("characters.related")}</h2>
             {grouped.map((g) => (
-              <div key={g.kind} className="relation-group">
+              <div key={g.kind} id={`rel-${g.kind}`} className="relation-group">
                 <h3>{t(`characters.kind.${g.kind}`)}</h3>
                 {/* Two rows a group, the rest behind "Show all": Iron Man has
                   twenty-one allies, which was seven rows of faces on a phone. */}
                 <Collapsible
                   className="relation-fold"
-                  hidden={g.items.length - 6}
+                  hidden={g.items.length - 8}
                   label={t("title.showAll", { n: g.items.length })}
                   openLabel={t("title.showFewer")}
                 >

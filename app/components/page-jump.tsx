@@ -15,6 +15,8 @@ export interface ViewOption {
   /** The id of the server-rendered wrapper this option shows. */
   id: string;
   label: string;
+  /** Several wrappers at once, for an "All" option: these ids, not `id`. */
+  shows?: string[];
   /** Unused: tabs carry no counts (they read as noise beside every label). */
   n?: number;
 }
@@ -56,6 +58,9 @@ function show(id: string, on: boolean) {
   else el.setAttribute("hidden", "until-found");
 }
 
+/* An option that shows several wrappers ("All"), by option id. */
+let SHOWS: Record<string, string[]> = {};
+
 function apply(
   next: State,
   tabs: readonly string[],
@@ -63,8 +68,9 @@ function apply(
   remember = true,
 ) {
   state = next;
+  const shown = SHOWS[next.view] ?? [next.view];
   for (const id of tabs) show(id, id === next.tab);
-  for (const id of views) show(id, id === next.view);
+  for (const id of views) show(id, shown.includes(id));
   if (remember) {
     window.history.replaceState({ ...window.history.state, [KEY]: next }, "");
   }
@@ -118,6 +124,7 @@ export function PageJump({
   defaultView,
   viewOptions,
   viewLabel,
+  viewsFor,
 }: {
   /** [order, details]: the panel ids and their labels. */
   tabs: ViewOption[];
@@ -130,7 +137,10 @@ export function PageJump({
   /** The order's views, shown as the bar's second row while ORDER is open. */
   viewOptions?: ViewOption[];
   viewLabel?: string;
+  /** The tab whose second row holds `viewOptions`. The first tab by default. */
+  viewsFor?: string;
 }) {
+  const viewTab = viewsFor ?? tabs[0]!.id;
   const bar = useRef<HTMLElement>(null);
   const view = useSyncExternalStore(
     subscribe,
@@ -149,10 +159,15 @@ export function PageJump({
   useEffect(() => {
     TABS = tabs.map((x) => x.id);
     VIEWS = views;
+    SHOWS = Object.fromEntries(
+      (viewOptions ?? []).filter((x) => x.shows).map((x) => [x.id, x.shows!]),
+    );
     defaults = { tab: tabs[0]!.id, view: defaultView };
     const saved = window.history.state?.[KEY] as State | undefined;
     const valid =
-      saved && TABS.includes(saved.tab) && VIEWS.concat("").includes(saved.view)
+      saved &&
+      TABS.includes(saved.tab) &&
+      VIEWS.concat("", Object.keys(SHOWS)).includes(saved.view)
         ? saved
         : null;
     apply(valid ?? defaults, TABS, VIEWS, false);
@@ -197,7 +212,7 @@ export function PageJump({
       document.removeEventListener("click", onClick);
       document.removeEventListener("beforematch", onMatch, true);
     };
-  }, [tabs, views, defaultView]);
+  }, [tabs, views, defaultView, viewOptions]);
 
   /* The section in view, for the details tab's links. One rect per section on
      a frame where the page scrolled; nothing written unless it changed. */
@@ -300,7 +315,7 @@ export function PageJump({
       ref={bar}
       data-links={
         (current === tabs[1]?.id && items.length > 0) ||
-        (current === tabs[0]?.id && (viewOptions?.length ?? 0) > 1) ||
+        (current === viewTab && (viewOptions?.length ?? 0) > 1) ||
         undefined
       }
     >
@@ -350,7 +365,7 @@ export function PageJump({
           and scroll away with it, while About's section links rode in this
           bar. Both tabs now keep their second level here, under the tabs,
           stuck to them. A radio group: exactly one view is always open. */}
-      {current === tabs[0]?.id && viewOptions && viewOptions.length > 1 && (
+      {current === viewTab && viewOptions && viewOptions.length > 1 && (
         <div className="page-links-strip">
           <div className="page-links" role="radiogroup" aria-label={viewLabel}>
             {viewOptions.map((x, i) => (
@@ -367,7 +382,8 @@ export function PageJump({
                   toPanels(bar.current);
                 }}
                 onKeyDown={(e) => {
-                  const rtl = getComputedStyle(e.currentTarget).direction === "rtl";
+                  const rtl =
+                    getComputedStyle(e.currentTarget).direction === "rtl";
                   const fwd = e.key === (rtl ? "ArrowLeft" : "ArrowRight");
                   const back = e.key === (rtl ? "ArrowRight" : "ArrowLeft");
                   if (!fwd && !back) return;
@@ -376,9 +392,11 @@ export function PageJump({
                   const next = viewOptions[(i + (fwd ? 1 : -1) + n) % n]!;
                   set({ view: next.id });
                   toPanels(bar.current);
-                  (e.currentTarget.parentElement?.children[
-                    viewOptions.indexOf(next)
-                  ] as HTMLElement | undefined)?.focus();
+                  (
+                    e.currentTarget.parentElement?.children[
+                      viewOptions.indexOf(next)
+                    ] as HTMLElement | undefined
+                  )?.focus();
                 }}
               >
                 <span className="page-jump-label">{x.label}</span>
