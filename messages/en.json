@@ -74,6 +74,9 @@
     "prevPoster": "Previous poster",
     "nextPoster": "Next poster",
     "posterOf": "{n} of {total}",
+    "prevVideo": "Previous video",
+    "nextVideo": "Next video",
+    "onYouTube": "Watch on YouTube",
     "videoCount": "{n, plural, one {# video} other {# videos}}",
     "videoType": {
       "trailer": "Trailer",

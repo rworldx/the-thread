@@ -199,6 +199,10 @@ const config: NextConfig = {
       "font-src 'self'",
       // The spoiler context is fetched from our own origin; nothing else is.
       "connect-src 'self'",
+      /* Trailers play on the page, in YouTube's no-cookie player, and the
+         frame is only created when someone presses play. Nothing else may be
+         framed. */
+      "frame-src https://www.youtube-nocookie.com",
       "object-src 'none'",
       "base-uri 'self'",
       "form-action 'self'",

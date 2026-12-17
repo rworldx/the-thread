@@ -74,6 +74,9 @@
     "prevPoster": "الملصق السابق",
     "nextPoster": "الملصق التالي",
     "posterOf": "{n} من {total}",
+    "prevVideo": "المقطع السابق",
+    "nextVideo": "المقطع التالي",
+    "onYouTube": "شاهده على يوتيوب",
     "videoCount": "{n, plural, zero {لا مقاطع} one {مقطع واحد} two {مقطعان} few {# مقاطع} many {# مقطعًا} other {# مقطع}}",
     "videoType": {
       "trailer": "إعلان",

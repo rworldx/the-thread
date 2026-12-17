@@ -3,6 +3,7 @@ import { imageSources } from "@/image-loader";
 import { SafeImage } from "@/app/components/safe-image";
 import { getTranslations } from "next-intl/server";
 import { Collapsible } from "@/app/components/collapsible";
+import { TrailerPlayer } from "@/app/components/trailer-player";
 
 /**
  * EVERY OFFICIAL TEASER AND TRAILER, small, in campaign order.
@@ -12,11 +13,11 @@ import { Collapsible } from "@/app/components/collapsible";
  * when a film has three or four official ones, and it made a 16:9 hero out of
  * something people watch for ninety seconds and leave.
  *
- * NO IFRAME AT ALL NOW. Each card is a plain link to YouTube, which means:
- * nothing third-party loads unless somebody goes there, `frame-src` came back
- * out of the CSP, and the whole section is a server component with zero
- * JavaScript. The previous facade was already careful; not embedding is
- * simpler than embedding carefully.
+ * Each card is still a plain link to YouTube, and nothing third-party loads
+ * until somebody presses one. A plain press now plays the video on the page
+ * (see trailer-player.tsx, and `frame-src` in next.config.ts, which allows
+ * YouTube's no-cookie player and nothing else); a modified click, or a page
+ * without JavaScript, still goes to YouTube.
  *
  * Thumbnails are YouTube's own `hqdefault`, which exists for every video and
  * needs no API call. `mqdefault` is sharper per byte at this size but is
@@ -32,7 +33,6 @@ const SHOWN = 10;
 
 export async function Trailers({ videos }: { videos: TitleVideo[] }) {
   const t = await getTranslations("title");
-  const tw = await getTranslations("watch");
 
   if (videos.length === 0) {
     return (
@@ -45,6 +45,13 @@ export async function Trailers({ videos }: { videos: TitleVideo[] }) {
   return (
     <>
       <p className="section-count">{t("videoCount", { n: videos.length })}</p>
+      <TrailerPlayer
+        items={videos.map((v) => ({
+          key: v.key,
+          name: v.name,
+          kind: t(`videoType.${v.type.toLowerCase()}`),
+        }))}
+      >
       <Collapsible hidden={videos.length - SHOWN} label={t("showMore", { n: videos.length - SHOWN })}>
       <ul className="trailer-rail" role="list" data-shown={SHOWN}>
         {videos.map((v) => (
@@ -52,6 +59,7 @@ export async function Trailers({ videos }: { videos: TitleVideo[] }) {
             <a
               className="trailer-card"
               href={WATCH(v.key)}
+              data-video={v.key}
               target="_blank"
               /* noopener is the security half, noreferrer the privacy half.
                  Both, because this is a third party we do not control. */
@@ -76,14 +84,12 @@ export async function Trailers({ videos }: { videos: TitleVideo[] }) {
               </span>
               <span className="trailer-kind">{t(`videoType.${v.type.toLowerCase()}`)}</span>
               <span className="trailer-name">{v.name}</span>
-              {/* The card leaves for YouTube in a new tab; say so before the
-                  tap, not after the page has gone. */}
-              <span className="sr-only"> {tw("newTab")}</span>
             </a>
           </li>
         ))}
       </ul>
       </Collapsible>
+      </TrailerPlayer>
     </>
   );
 }

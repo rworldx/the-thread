@@ -3608,6 +3608,97 @@ a:has(.portrait):focus-visible {
   }
 }
 
+/* THE TRAILER PLAYER: the poster viewer's frame (trailer-player.tsx), with a
+   16:9 stage and its controls in one row under the video on every screen.
+   Arrows at the sides would sit on top of a widescreen frame. */
+.player .lightbox-stage {
+  padding-inline: var(--space-3);
+}
+.player-frame {
+  inline-size: min(100%, 72rem, calc((100dvh - 10rem) * 16 / 9));
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-media);
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 24px 64px rgb(0 0 0 / 0.5);
+}
+.player-frame iframe {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  border: 0;
+}
+.player-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-inline-size: 0;
+  margin: 0;
+}
+.player-kind {
+  font-size: var(--step-data);
+  color: rgb(244 239 233 / 0.6);
+}
+.player-name {
+  font-weight: 600;
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.player-nav {
+  align-items: center;
+  justify-content: space-between;
+  max-inline-size: 40rem;
+  inline-size: 100%;
+  margin-inline: auto;
+}
+.player-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  text-align: center;
+}
+.player-out {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding-inline: var(--space-2);
+  color: inherit;
+  font-size: var(--text-sm);
+  text-decoration: underline;
+  text-decoration-color: rgb(244 239 233 / 0.4);
+  text-underline-offset: 0.25em;
+}
+.player-out:focus-visible {
+  outline: 2px solid #f4efe9;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+@media (min-width: 48rem) {
+  .player.lightbox[open] {
+    grid-template-rows: auto minmax(0, 1fr) auto;
+  }
+  .player .lightbox-stage {
+    padding: 0 var(--space-5);
+  }
+  .player .lightbox-nav {
+    position: static;
+    transform: none;
+    pointer-events: auto;
+    padding: var(--space-3) var(--space-5) var(--space-4);
+  }
+  .player-frame {
+    inline-size: min(100%, 72rem, calc((100dvh - 9.5rem) * 16 / 9));
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .player-frame {
+    animation: lightbox-img-in 220ms var(--ease-out) both;
+  }
+}
+
 /* ===========================================================================
    THE CHARACTER AVATAR
 
