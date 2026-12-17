@@ -2095,7 +2095,12 @@ a:has(.poster):focus-visible {
 }
 
 /* THE SPLIT. Not cards: one 50/50 choice with a hairline down the middle. */
+/* STRETCHED, not shrink-wrapped. `.hero-content` aligns its children to the
+   start edge, which sized the doors to their own text: a 286px column on a
+   686px tablet, the titles broken onto two lines and half the hero empty. The
+   doors take the full row; only the headline keeps a measure. */
 .doors {
+  align-self: stretch;
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--space-5);
@@ -2112,7 +2117,9 @@ a:has(.poster):focus-visible {
   padding-block-start: 0;
   border-block-start: 0;
 }
-@media (min-width: 48rem) {
+/* Side by side from 40rem: a tablet has the room, and stacking there is what
+   left the second door below the fold. */
+@media (min-width: 40rem) {
   .doors {
     grid-template-columns: 1fr 1fr;
     gap: var(--space-7);
@@ -2131,22 +2138,12 @@ a:has(.poster):focus-visible {
   text-transform: none;
   letter-spacing: -0.02em;
   margin: 0;
-  max-inline-size: 18ch;
+  text-wrap: balance;
 }
-/**
- * ARABIC WRAPS HERE TOO — both doors, two lines, same as English.
- *
- * Both titles wrap to two lines in English and rendered on ONE in Arabic,
- * because Arabic sets shorter: "لم أشاهد أيًّا منها" is 18 characters against
- * "I've never watched any of it" at 28. Same 18ch measure, different outcome,
- * and the two doors were composed differently on the two pages.
- *
- * 9ch, measured rather than guessed: the shorter title renders 156px wide, so
- * anything at or above that leaves it on one line, and the longer one is 223px
- * so it still lands on two rather than three.
- */
+/* Arabic keeps the script's own spacing. The titles used to be capped at
+   9ch so they broke onto two lines like the English; that cap forced a wrap
+   even where the line fitted, so both scripts now fill their door. */
 .door h2:lang(ar) {
-  max-inline-size: 9ch;
   letter-spacing: normal;
 }
 .door-body {
