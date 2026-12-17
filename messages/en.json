@@ -416,7 +416,8 @@
       "witch": "Witch",
       "xandarian": "Xandarian",
       "zehoberei": "Zehoberei",
-      "zenn-lavian": "Zenn-Lavian"
+      "zenn-lavian": "Zenn-Lavian",
+      "troll": "Troll"
     },
     "affiliation_": {
       "big-hero-6": "Big Hero 6",
@@ -492,7 +493,10 @@
       "young-avengers": "Young Avengers",
       "new-warriors": "New Warriors",
       "spider-man-s-team": "Spider-Man's Team",
-      "original-six": "The Original Six"
+      "original-six": "The Original Six",
+      "deadpool-corps": "Deadpool Corps",
+      "secret-warriors": "Secret Warriors",
+      "oscorp": "Oscorp"
     },
     "artNote": "Character artwork. The cast photographs below each title are the actors who played them.",
     "playedByHeading": "The faces that played them",

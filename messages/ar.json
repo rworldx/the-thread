@@ -416,7 +416,8 @@
       "witch": "ساحرة",
       "xandarian": "زانداري",
       "zehoberei": "زيهوبيري",
-      "zenn-lavian": "زِن لافي"
+      "zenn-lavian": "زِن لافي",
+      "troll": "ترول"
     },
     "affiliation_": {
       "big-hero-6": "الأبطال الستة",
@@ -492,7 +493,10 @@
       "young-avengers": "المنتقمون اليافعون",
       "new-warriors": "المحاربون الجدد",
       "spider-man-s-team": "فريق سبايدر مان",
-      "original-six": "الستة الأوائل"
+      "original-six": "الستة الأوائل",
+      "deadpool-corps": "فيلق ديدبول",
+      "secret-warriors": "المحاربون السريون",
+      "oscorp": "أوسكورب"
     },
     "artNote": "رسوم للشخصيات. أما صور الطاقم أسفل كل عمل فهي للممثلين الذين أدّوا أدوارها.",
     "playedByHeading": "الوجوه التي جسّدتها",

@@ -8571,6 +8571,26 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   font-size: var(--step-data);
   line-height: 1.2;
   text-align: center;
+  /* THE NAME'S RULE, NOT ITS OWN. With a mouse the stack overlaps and a
+     face shows its name only when it steps out of the row; an actor line
+     that stayed on ran every name into its neighbour ("Tom Hardy" over
+     "Charlie Cox"). So it appears with the name, and on touch, where the
+     stack is a plain grid, it is always there. */
+  opacity: 0;
+}
+.face-stack-item:hover .reveals-actor,
+.face-stack-item:focus-visible .reveals-actor {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reveals-actor {
+    transition: opacity var(--dur-menu) var(--ease-out);
+  }
+}
+@media (pointer: coarse) {
+  .reveals-actor {
+    opacity: 1;
+  }
 }
 @media (prefers-reduced-motion: no-preference) {
   .reveals:not(.is-hidden) .reveals-list {

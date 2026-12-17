@@ -49,7 +49,7 @@ export const SURPRISES: Record<string, Surprise[]> = {
   ],
   eternals: [
     { character: "eros", actor: "Harry Styles" },
-    { character: "pip", actor: "Patton Oswalt" },
+    { character: "pip-the-troll", actor: "Patton Oswalt" },
     { character: "blade", actor: "Mahershala Ali" },
   ],
   "hawkeye-s1": [{ character: "kingpin", actor: "Vincent D'Onofrio" }],
@@ -82,6 +82,7 @@ export const SURPRISES: Record<string, Surprise[]> = {
   "deadpool-and-wolverine": [
     { character: "x-23", actor: "Dafne Keen" },
     { character: "elektra", actor: "Jennifer Garner" },
+    { character: "lady-deadpool", actor: "Blake Lively" },
     { character: "blade", actor: "Wesley Snipes" },
     { character: "gambit", actor: "Channing Tatum" },
     { character: "human-torch", actor: "Chris Evans" },

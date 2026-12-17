@@ -1142,6 +1142,9 @@ const TIERS: Tier[] = [
          below every fighter and above everyone whose plan is smaller. */
       "zemo",
       "dreykov",
+      /* Beside Dreykov: he hands out Oscorp's armour to the men who will be
+         the Sinister Six and never stands beside them in a fight. */
+      "gustav-fiers",
       "william-stryker",
       "mole-man",
       "everett-ross",
@@ -1244,6 +1247,10 @@ const TIERS: Tier[] = [
          understands the Loom. The most capable person in this tier by a
          distance, and he explains time with a cake. */
       "ouroboros",
+      /* His work is the reason Spider-Man and the Lizard both exist, and he
+         did it at a bench. Below the TVA's architect, above the kids with
+         workshops. */
+      "richard-parker",
       "harley-keener",
       /* Beside Harley: the other brilliant kid with a workshop and no powers.
          He built Baymax, which ranks far above him in tier 7, and that is the
@@ -1271,9 +1278,18 @@ const TIERS: Tier[] = [
          Panther by blood, which is a future, not a power. */
       "toussaint",
       "ben-parker",
+      /* Beside Ben: a dying request that shapes the whole next film. A
+         police captain is this tier's own gloss, word for word. */
+      "george-stacy",
       "glory-grant",
       "randy-robertson",
+      /* She let a symbiote borrow her and kept the secret. More nerve than
+         the two beside her, less than the ones above. */
+      "mrs-chen",
       "trevor-slattery",
+      /* Comic relief that drinks its way into a cosmic scene, the same
+         nerve as Trevor's. His comics teleport is never shown on screen. */
+      "pip-the-troll",
       "lylla",
       "teefs",
       "floor",
@@ -1912,6 +1928,13 @@ export function claimScore(c: Character): number {
  * which is the thing C28 exists to prevent.
  */
 export const OUTRANKS: string[][] = [
+  /* The Deadpool the films follow, then the one from the Corps. Same
+     healing factor, but Wade beat a Wolverine and she only joins the fight. */
+  ["deadpool", "lady-deadpool"],
+  /* POWERS (2015), its three young Powers under the one the city loves.
+     Krispin's score read "returned from death" as a power level; he is a
+     seventeen-year-old one episode into having any. */
+  ["retro-girl", "zora", "krispin-stockley"],
   /**
    * THE STARK AIs, in the order of what each was trusted with. Score cannot
    * see this: they all say roughly the same words, and it had EDITH and KAREN

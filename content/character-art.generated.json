@@ -3573,5 +3573,50 @@
     "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/64/Toussaint_T%27Challa_Infobox.png/revision/latest?cb=20230203191355",
     "source": "chosen",
     "matchedAs": "hand-picked"
+  },
+  "lady-deadpool": {
+    "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/0d/Ladypool.png/revision/latest?cb=20241001190421",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "quake": {
+    "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/79/Quake.jpg/revision/latest?cb=20190412001710",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "pip-the-troll": {
+    "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6e/Pip.jpg/revision/latest?cb=20231024223352",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "george-stacy": {
+    "image": "https://static.wikia.nocookie.net/marvelmovies/images/2/2c/CaptainGeorgeStacy-TASM.jpg/revision/latest?cb=20140125235447",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "richard-parker": {
+    "image": "https://static.wikia.nocookie.net/marvelmovies/images/4/4e/Richard_Parker.jpg/revision/latest?cb=20110720214541",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "gustav-fiers": {
+    "image": "https://static.wikia.nocookie.net/marvelmovies/images/1/10/Gustav_Fiers_TAS2.png/revision/latest?cb=20190211120545",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "mrs-chen": {
+    "image": "https://static.wikia.nocookie.net/marvelmovies/images/f/ff/Mrs._Chen_SatLotTR.png/revision/latest?cb=20211114165507",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "zora": {
+    "image": "https://static.wikia.nocookie.net/fx-powers/images/7/73/Zora.jpg/revision/latest?cb=20150403171652",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "krispin-stockley": {
+    "image": "https://static.wikia.nocookie.net/fx-powers/images/6/63/Krispin.png/revision/latest?cb=20160720034241",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
   }
 }

@@ -37,8 +37,10 @@ describe("C. the character corpus", () => {
   });
 
   it("C3 corpus size is stable — adding a character is a deliberate diff", () => {
-    /* 715: Toussaint, T'Challa's son, the end of Wakanda Forever. */
-    expect(authored).toHaveLength(715);
+    /* 715: Toussaint, T'Challa's son, the end of Wakanda Forever.
+       724: Lady Deadpool, Quake, Pip, George Stacy, Richard Parker, Gustav
+       Fiers, Mrs. Chen, and Powers' Zora and Krispin Stockley. */
+    expect(authored).toHaveLength(724);
   });
 
   /**
@@ -189,10 +191,11 @@ describe("C. the character corpus", () => {
        Eternals mid-credits, Brad Pitt's second in Deadpool 2 — and
        Toussaint, 253, the end of Wakanda Forever — and Mister Hyde and
        Binary, 254, Agents of S.H.I.E.L.D.'s hidden Doctor and the Marvels
-       mid-credits — and a
+       mid-credits — and Lady Deadpool and Pip, 256, both surprises only —
+       and a
        surprise is not an appearance (`isReveal`). Their titles are behind
        the spoiler switch on their pages. */
-    expect(offScreen).toHaveLength(254);
+    expect(offScreen).toHaveLength(256);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);
