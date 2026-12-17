@@ -4232,19 +4232,58 @@ a:has(.avatar):focus-visible {
 
 /* Wrapped, for the same reason the cast is. Most titles have two or three
    trailers and a scroller for three items is pure friction. */
+/**
+ * TWO ROWS, THEN A BUTTON — the same cut as the cast.
+ *
+ * Ten trailers on a phone was five rows. Now the columns are fixed by the
+ * width of the section (2, 3 or 4 a row) and two of those rows show: 4, 6 or
+ * 8, with the main trailers first (trailers.tsx). "Show all" holds the rest.
+ */
+.trailer-fold {
+  container: trailers / inline-size;
+}
 .trailer-rail {
+  --trailer-cols: 2;
   list-style: none;
   margin: var(--space-3) 0 0;
   padding: 0 0 var(--space-3);
   display: grid;
-  /* Two a row on a phone. The vw clamp left one full-width card a row, and
-     ten trailers ran to 3,000px before Cast began. */
-  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  grid-template-columns: repeat(var(--trailer-cols), minmax(0, 1fr));
   gap: var(--space-4) var(--space-3);
 }
-@media (min-width: 48rem) {
+@container trailers (min-width: 34rem) {
   .trailer-rail {
-    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    --trailer-cols: 3;
+  }
+}
+@container trailers (min-width: 52rem) {
+  .trailer-rail {
+    --trailer-cols: 4;
+  }
+}
+.trailer-fold:not(:has(> .collapsible-more[open])) > .trailer-rail > li:nth-child(n + 5) {
+  display: none;
+}
+.trailer-fold > .collapsible-more {
+  display: none;
+}
+.trailer-fold:has(> .trailer-rail > li:nth-child(5)) > .collapsible-more {
+  display: block;
+}
+@container trailers (min-width: 34rem) {
+  .trailer-fold:not(:has(> .collapsible-more[open])) > .trailer-rail > li:nth-child(-n + 6) {
+    display: revert;
+  }
+  .trailer-fold:not(:has(> .trailer-rail > li:nth-child(7))) > .collapsible-more {
+    display: none;
+  }
+}
+@container trailers (min-width: 52rem) {
+  .trailer-fold:not(:has(> .collapsible-more[open])) > .trailer-rail > li:nth-child(-n + 8) {
+    display: revert;
+  }
+  .trailer-fold:not(:has(> .trailer-rail > li:nth-child(9))) > .collapsible-more {
+    display: none;
   }
 }
 .trailer-rail > li {

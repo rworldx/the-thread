@@ -26,6 +26,7 @@ export function Collapsible({
   hidden,
   label,
   openLabel,
+  className,
 }: {
   /** The complete list. Every item, always. */
   children: ReactNode;
@@ -35,11 +36,13 @@ export function Collapsible({
   label: string;
   /** What the control says once open ("Show fewer"). Omit to keep `label`. */
   openLabel?: string;
+  /** Extra class on the wrapper, for a list that sets its own cut. */
+  className?: string;
 }) {
   if (hidden <= 0) return <>{children}</>;
 
   return (
-    <div className="collapsible">
+    <div className={className ? `collapsible ${className}` : "collapsible"}>
       {children}
       {/* AFTER the list in the DOM, which is also where it belongs on screen:
           the control that reveals more sits at the end of what it reveals. */}

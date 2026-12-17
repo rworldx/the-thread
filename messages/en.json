@@ -90,8 +90,8 @@
     "stoneHeading": "The Infinity Stone this one introduces",
     "episodes": "{n} episodes",
     "watchEssentials": "Watch {n, plural, one {this essential} other {these # essentials}} first",
-    "showAllCast": "Show all {n}",
-    "showFewer": "Show fewer"
+    "showFewer": "Show fewer",
+    "showAll": "Show all {n}"
   },
   "editorNote": {
     "signature": "- Ed."

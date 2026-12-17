@@ -28,11 +28,36 @@ const THUMB = (key: string) => `https://i.ytimg.com/vi/${key}/hqdefault.jpg`;
 const MQ = (key: string) => `https://i.ytimg.com/vi/${key}/mqdefault.jpg`;
 const WATCH = (key: string) => `https://www.youtube.com/watch?v=${key}`;
 
-/** Same rule as the cast: ten, then the rest on request. */
-const SHOWN = 10;
+/**
+ * THE MAIN TRAILERS FIRST.
+ *
+ * The sync keeps campaign order, which put Endgame's second trailer behind a
+ * Super Bowl spot and Loki's trailer behind a clip TMDB files as "Trailer".
+ * Someone opening this list wants the trailer. So: full trailers, then
+ * teasers, then everything else (TV spots, clips, featurettes, specials),
+ * each group still in campaign order.
+ */
+// ascii-ok: video names come from TMDB in English, Latin by construction.
+const SPOT = /\b(tv spot|spot|clip|featurette|special|sneak|look|promo|announcement|recap|behind|policy)\b/i;
+function rank(v: TitleVideo): number {
+  if (SPOT.test(v.name)) return 2;
+  if (v.type === "Trailer") return 0;
+  // ascii-ok: same English TMDB name.
+  return /\bteaser\b/i.test(v.name) ? 1 : 2;
+}
+export function mainFirst(videos: TitleVideo[]): TitleVideo[] {
+  return videos
+    .map((v, i) => ({ v, i, r: rank(v) }))
+    .sort((a, b) => a.r - b.r || a.i - b.i)
+    .map((x) => x.v);
+}
 
-export async function Trailers({ videos }: { videos: TitleVideo[] }) {
+/** Two rows at the narrowest grid (two a row). The real cut is CSS. */
+const MIN_SHOWN = 4;
+
+export async function Trailers({ videos: campaign }: { videos: TitleVideo[] }) {
   const t = await getTranslations("title");
+  const videos = mainFirst(campaign);
 
   if (videos.length === 0) {
     return (
@@ -52,8 +77,13 @@ export async function Trailers({ videos }: { videos: TitleVideo[] }) {
           kind: t(`videoType.${v.type.toLowerCase()}`),
         }))}
       >
-      <Collapsible hidden={videos.length - SHOWN} label={t("showMore", { n: videos.length - SHOWN })}>
-      <ul className="trailer-rail" role="list" data-shown={SHOWN}>
+      <Collapsible
+        className="trailer-fold"
+        hidden={videos.length - MIN_SHOWN}
+        label={t("showAll", { n: videos.length })}
+        openLabel={t("showFewer")}
+      >
+      <ul className="trailer-rail" role="list" data-shown="2 rows">
         {videos.map((v) => (
           <li key={v.key}>
             <a

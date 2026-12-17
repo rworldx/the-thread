@@ -1013,7 +1013,7 @@ export default async function PathPage({ params }: Params) {
                 Every credit is still in the markup. */}
                 <Collapsible
                   hidden={cast.length - CAST_MIN_SHOWN}
-                  label={t("title.showAllCast", { n: cast.length })}
+                  label={t("title.showAll", { n: cast.length })}
                   openLabel={t("title.showFewer")}
                 >
                   <CastViewer
