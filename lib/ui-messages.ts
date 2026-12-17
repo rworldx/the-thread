@@ -21,6 +21,7 @@ export interface UiMessages extends DescribeMessages {
   signature: string;
   /** Shown on a title that has not come out yet. */
   upcoming: string;
+  dateToCome: string;
   /** "BCE" — for the ancient end of a story-ordered timeline. */
   bce: string;
   /** "Fox", "Sony": the short universe name a row shows, never the raw id. */
@@ -46,6 +47,7 @@ export function uiMessages(t: Translator): UiMessages {
     optional: t("title.optional"),
     signature: t("editorNote.signature"),
     upcoming: t("saga.upcoming"),
+    dateToCome: t("saga.dateToCome"),
     bce: t("saga.bce"),
     universe: (id) => t(`universe.short.${id}`),
   };

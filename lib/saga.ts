@@ -96,5 +96,7 @@ export function isReleased(t: TitleSource, now = new Date()): boolean {
      year, so a title known only by this year counted as out from 1 January.
      A year-only date is out only once that whole year is in the past. */
   if (/^\d{4}$/.test(t.releaseDate)) return t.releaseDate < today.slice(0, 4);
+  /* Same for a month ("2027-10"): out only once that month is over. */
+  if (/^\d{4}-\d{2}$/.test(t.releaseDate)) return t.releaseDate < today.slice(0, 7);
   return t.releaseDate <= today;
 }

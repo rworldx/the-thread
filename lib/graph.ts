@@ -70,9 +70,21 @@ export type PathMode = "minimum" | "full";
  * builds — same data, different HTML, and a user's bookmarked row silently
  * points somewhere else.
  */
+/**
+ * A partial date sorts at the END of the span it names: "2027" after every
+ * dated 2027 title, "2027-10" after every dated October 2027 title. Plain
+ * string order would put a bare year before 1 January of that year.
+ */
+export function releaseSortKey(date: string): string {
+  if (/^\d{4}$/.test(date)) return `${date}-99-99`;
+  if (/^\d{4}-\d{2}$/.test(date)) return `${date}-99`;
+  return date;
+}
+
 function byDateThenId(a: GraphNode, b: GraphNode): number {
-  if (a.releaseDate !== b.releaseDate)
-    return a.releaseDate < b.releaseDate ? -1 : 1;
+  const ka = releaseSortKey(a.releaseDate);
+  const kb = releaseSortKey(b.releaseDate);
+  if (ka !== kb) return ka < kb ? -1 : 1;
   return a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
 }
 

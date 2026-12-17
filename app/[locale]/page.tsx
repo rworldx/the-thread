@@ -17,6 +17,8 @@ import { ArrowIcon } from "@/app/components/icons";
 import { shownCharacters } from "@/lib/characters";
 import { formatRuntimeIntl } from "@/lib/runtime";
 import { uiMessages } from "@/lib/ui-messages";
+import { isReleased } from "@/lib/saga";
+import { SoonSlip, soonOf } from "@/app/components/soon-slip";
 import type { SearchItem } from "@/lib/search";
 import { JsonLd } from "@/app/components/json-ld";
 import { absolute } from "@/lib/site-url";
@@ -311,7 +313,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                * the existing component rather than a fifth way of drawing a
                * title.
                */}
-              <div className="panel-card">
+              <div className="panel-card" data-soon={isReleased(x) ? undefined : "true"}>
                 <Poster
                   title={x}
                   posterPath={posterOf(x.id)}
@@ -325,8 +327,15 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     ar={x.titleAr}
                     index={i + 1}
                   />
+                  {!isReleased(x) && (
+                    <p className="panel-soon">
+                      <SoonSlip label={msg.upcoming} {...soonOf(x.releaseDate, locale, msg)} />
+                    </p>
+                  )}
                   <p className="panel-meta">
-                    <span className="tabular">{x.releaseDate.slice(0, 4)}</span>
+                    {isReleased(x) && (
+                      <span className="tabular">{x.releaseDate.slice(0, 4)}</span>
+                    )}
                     {x.runtimeMin !== null && (
                       <span className="runtime">
                         <bdi>{formatRuntimeIntl(x.runtimeMin, msg)}</bdi>

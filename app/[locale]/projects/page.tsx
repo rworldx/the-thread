@@ -5,6 +5,8 @@ import { titles, posterOf, ratingsOf, genresOf , episodesOf } from "@/content/bu
 import { releaseOrder } from "@/lib/graph";
 import { formatRuntimeIntl } from "@/lib/runtime";
 import { uiMessages } from "@/lib/ui-messages";
+import { isReleased } from "@/lib/saga";
+import { soonOf } from "@/app/components/soon-slip";
 import { ProjectBrowser, type ProjectCard } from "@/app/components/project-browser";
 import { ArrowIcon } from "@/app/components/icons";
 import { social } from "@/lib/page-meta";
@@ -71,6 +73,9 @@ export default async function ProjectsPage({
     score: ratingsOf(x.id).imdb?.score ?? null,
     poster: posterOf(x.id),
     runtime: x.runtimeMin !== null ? formatRuntimeIntl(x.runtimeMin, msg) : null,
+    soon: isReleased(x)
+      ? null
+      : { label: msg.upcoming, ...soonOf(x.releaseDate, locale, msg) },
   }));
 
   return (

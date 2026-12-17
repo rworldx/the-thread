@@ -224,6 +224,9 @@ function merge(t: TitleSource): TitleSource {
  */
 function pickReleaseDate(typed: string, fetched: string | null | undefined): string {
   if (!fetched) return typed;
+  /* A fetched date that only knows the year ("2027") never erases a typed one
+     that already knows more ("2027-10", announced as Halloween). */
+  if (fetched.length < typed.length && typed.startsWith(fetched)) return typed;
   const full = /^\d{4}-\d{2}-\d{2}$/.test(typed) && !typed.endsWith("-01-01");
   /* A placeholder year still beats a fetched date from an EARLIER year.
      For a season TMDB has not dated it hands back the show's first air

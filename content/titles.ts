@@ -1304,13 +1304,13 @@ const phase6: Draft[] = [
     titleAr: "مارفل زومبيز: جندي الشتاء",
     /* The first of three annual Halloween specials announced at New York
        Comic Con in October 2026 (Moon Knight's in 2028, a Guardian's in
-       2029). A special, not a second season, so no season number. Nothing
+       2029). Halloween 2027 is official; no day yet, so the month. A special, not a second season, so no season number. Nothing
        says it needs the series first, so the series enriches it. */
     type: "special",
     universe: "mcu",
     saga: "multiverse",
     phase: 6,
-    releaseDate: "2027",
+    releaseDate: "2027-10",
     enriches: ["marvel-zombies-s1"],
   },
   {

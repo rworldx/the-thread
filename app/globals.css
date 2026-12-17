@@ -4735,9 +4735,6 @@ body > footer {
  * same vocabulary the thread already uses for an optional title, because it
  * means the same kind of thing — you cannot act on this one tonight.
  */
-.saga-row[data-unreleased] {
-  opacity: 0.62;
-}
 .saga-row[data-unreleased]::before {
   background: var(--color-surface);
   border: var(--thread-width) solid var(--color-red);
@@ -4756,6 +4753,142 @@ body > footer {
   font-family: var(--font-ar-body);
   text-transform: none;
   letter-spacing: normal;
+}
+
+/* ===========================================================================
+   NOT RELEASED — A RESERVED SLOT, NOT A DIMMED ONE
+
+   The old treatment faded the whole row to 62%, which made a coming film read
+   as a disabled one and dragged its title below contrast. A catalogue does the
+   opposite: the forthcoming work is listed at full strength, in its place,
+   and the PLATE is what is missing. So:
+
+   - the poster is an unprinted plate: no colour, a fine diagonal hatch over
+     it, and a dashed rule around it where a printed poster has none;
+   - the title and meta stay at full contrast;
+   - a release slip names the state and the date, as precisely as it was
+     announced (day, month, or a year with "date to come").
+
+   The hatch and the grey are static paint, set once: nothing here animates
+   while the page scrolls. Colour only comes back under a hovering pointer.
+   =========================================================================== */
+[data-soon] .poster img,
+[data-soon] .poster .poster-fallback {
+  filter: grayscale(1);
+  opacity: 0.42;
+}
+[data-soon] .poster::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    -45deg,
+    color-mix(in srgb, var(--color-ink) 16%, transparent) 0 1px,
+    transparent 1px 6px
+  );
+}
+/* The dashed rule, outside the plate so it never eats into the artwork. Only
+   on the small timeline posters: the grids are paint-contained, which clips
+   an outline, and there the slip across the plate already says it. */
+.panel-card[data-soon] .poster {
+  outline: 1px dashed color-mix(in srgb, var(--color-red-ink) 70%, transparent);
+  outline-offset: 3px;
+}
+@media (hover: hover) {
+  .project-tile[data-soon]:hover .poster img,
+  .panel-card[data-soon]:hover .poster img {
+    filter: grayscale(0.3);
+    opacity: 0.8;
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  [data-soon] .poster img {
+    transition:
+      filter var(--dur-hover) var(--ease-out),
+      opacity var(--dur-hover) var(--ease-out);
+  }
+}
+
+/* Its own line under the titles, above the meta row: inside the meta row the
+   hanging hairline every field carries would replace the slip's own frame. */
+.panel-soon {
+  margin-block-start: var(--space-2);
+  line-height: 1;
+}
+
+/* The slip. In a card it is one row: state, hairline, date. */
+.soon-slip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  padding: 0.05rem var(--space-2);
+  border: 1px dashed color-mix(in srgb, var(--color-red-ink) 70%, transparent);
+  border-radius: var(--radius-badge);
+  font-size: var(--step-data);
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.soon-label {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-red-ink);
+}
+.soon-label:lang(ar) {
+  font-family: var(--font-ar-body);
+  text-transform: none;
+  letter-spacing: normal;
+}
+.soon-when {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--space-2);
+  padding-inline-start: var(--space-2);
+  border-inline-start: 1px solid var(--color-hairline);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+.soon-note {
+  color: var(--color-ink-soft);
+  font-weight: 400;
+}
+/* Arabic month names are not in the mono face; set the whole slip in the
+   Arabic text face rather than let a fallback pick the glyphs. */
+.soon-slip:lang(ar) .soon-when {
+  font-family: var(--font-ar-body);
+}
+
+/* On a grid poster it is a ticket pasted across the foot of the plate: the
+   state small and red, the date large under it. Solid ground, so it reads the
+   same over any poster and in either theme. */
+.soon-slip[data-overlay] {
+  position: absolute;
+  z-index: 2;
+  inset-inline: var(--space-2);
+  inset-block-end: var(--space-2);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  padding: var(--space-2);
+  background: var(--color-surface);
+  white-space: normal;
+}
+.soon-slip[data-overlay] .soon-note {
+  font-size: var(--step-data);
+  font-weight: 400;
+}
+.soon-slip[data-overlay] .soon-when {
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0;
+  border: 0;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.25;
 }
 
 /* The year, printed once per run rather than on every row. */

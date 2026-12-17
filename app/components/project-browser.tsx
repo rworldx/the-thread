@@ -6,6 +6,7 @@ import { useUrlState } from "@/lib/use-url-state";
 import Link from "next/link";
 import { imageSources } from "@/image-loader";
 import { SafeImage } from "./safe-image";
+import { SoonSlip } from "./soon-slip";
 import { useTranslations } from "next-intl";
 import { normalise, squash } from "@/lib/search";
 import { dismissOnEnter } from "./keyboard";
@@ -37,6 +38,9 @@ export interface ProjectCard {
   score: number | null;
   poster: string | null;
   runtime: string | null;
+  /** Set only while the title is not out: the slip's date, as precisely as it
+      was announced. Computed on the server, with the hourly revalidation. */
+  soon: { label: string; when: string; dateTime: string; note: string | null } | null;
 }
 
 /**
@@ -335,7 +339,11 @@ export function ProjectBrowser({
         <ol className="project-grid" role="list">
           {shown.map((x) => (
             <li key={x.id}>
-              <Link className="project-tile" href={`/${locale}/path/${x.id}`}>
+              <Link
+                className="project-tile"
+                href={`/${locale}/path/${x.id}`}
+                data-soon={x.soon ? "true" : undefined}
+              >
                 <span className="project-art poster-scrim">
                   <span className="poster" data-tint={x.id} data-size="grid">
                     {x.poster ? (
@@ -384,8 +392,12 @@ export function ProjectBrowser({
                       </span>
                     )}
                   </span>
-                  {x.score !== null && (
-                    <span className="project-score tabular">{x.score.toFixed(1)}</span>
+                  {x.soon ? (
+                    <SoonSlip overlay {...x.soon} />
+                  ) : (
+                    x.score !== null && (
+                      <span className="project-score tabular">{x.score.toFixed(1)}</span>
+                    )
                   )}
                 </span>
                 <span className="project-title">

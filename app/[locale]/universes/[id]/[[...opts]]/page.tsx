@@ -24,6 +24,7 @@ import { ArrowIcon } from "@/app/components/icons";
 import { BackLink } from "@/app/components/back-link";
 import type { TitleSource } from "@/content/schema";
 import { social } from "@/lib/page-meta";
+import { SoonSlip, soonOf } from "@/app/components/soon-slip";
 
 /**
  * ONE COLLECTION, TWO ORDERS, TWO VIEWS.
@@ -241,12 +242,20 @@ function PosterGrid({
   return (
     <ol className="collection-grid" role="list">
       {list.map((x, i) => {
-        const rating = isReleased(x) ? ratingsOf(x.id).imdb : null;
+        const released = isReleased(x);
+        const rating = released ? ratingsOf(x.id).imdb : null;
         return (
           <li key={x.id}>
-            <Link className="project-tile" href={`/${locale}/path/${x.id}`}>
+            <Link
+              className="project-tile"
+              href={`/${locale}/path/${x.id}`}
+              data-soon={released ? undefined : "true"}
+            >
               <span className="project-art poster-scrim">
                 <Poster title={x} posterPath={posterOf(x.id)} size="grid" locale={locale} />
+                {!released && (
+                  <SoonSlip overlay label={m.upcoming} {...soonOf(x.releaseDate, locale, m)} />
+                )}
                 <span className="tile-index tabular" aria-hidden="true">
                   {i + 1}
                 </span>
@@ -268,7 +277,6 @@ function PosterGrid({
                     {"★"} {rating.score.toFixed(1)}
                   </span>
                 )}
-                {!isReleased(x) && <span className="saga-soon">{m.upcoming}</span>}
               </span>
             </Link>
           </li>
@@ -335,7 +343,7 @@ function CollectionTimeline({
                   {year}
                 </span>
               )}
-              <div className="panel-card">
+              <div className="panel-card" data-soon={released ? undefined : "true"}>
                 <Poster title={x} posterPath={posterOf(x.id)} size="panel" locale={locale} />
                 <div className="panel-card-body">
                   <span className="panel-title">
@@ -346,8 +354,15 @@ function CollectionTimeline({
                   <span className="panel-title-ar">
                     <bdi lang="ar">{x.titleAr}</bdi>
                   </span>
+                  {!released && (
+                    <p className="panel-soon">
+                      <SoonSlip label={m.upcoming} {...soonOf(x.releaseDate, locale, m)} />
+                    </p>
+                  )}
                   <p className="panel-meta">
-                    <span className="tabular">{year}</span>
+                    {released || order === "story" ? (
+                      <span className="tabular">{year}</span>
+                    ) : null}
                     {seasons && <span>{seasons}</span>}
                     {x.runtimeMin !== null && (
                       <span className="runtime">
@@ -359,7 +374,6 @@ function CollectionTimeline({
                         {"★"} {rating.score.toFixed(1)}
                       </span>
                     )}
-                    {!released && <span className="saga-soon">{m.upcoming}</span>}
                   </p>
                 </div>
               </div>

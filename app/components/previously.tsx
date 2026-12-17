@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { daysSinceSeen, markSeen, useHydrated, useWatched } from "@/lib/progress";
+import { releaseSortKey } from "@/lib/graph";
 import type { SearchItem } from "@/lib/search";
 
 /**
@@ -62,7 +63,10 @@ export function Previously({
      reader's own, checked here rather than baked in at build time. */
   const today = new Date();
   const local = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
-  const out = (item: SearchItem) => !item.releaseDate || item.releaseDate <= local;
+  /* A partial date ("2027", "2027-10") counts as out only once that whole
+     span has passed, the same rule as isReleased. */
+  const out = (item: SearchItem) =>
+    !item.releaseDate || releaseSortKey(item.releaseDate) <= local;
   const next =
     index.slice(lastIndex + 1).find((item) => !watched.has(item.id) && out(item)) ?? null;
   const name = (item: SearchItem) =>

@@ -12,6 +12,7 @@ import { mentionsOf } from "@/lib/mentions";
 import type { TitleSource } from "@/content/schema";
 import { ThreadProgress, WatchedCheck } from "@/app/components/watched";
 import { HideWatched } from "@/app/components/hide-watched";
+import { SoonSlip, soonOf } from "@/app/components/soon-slip";
 
 /**
  * EIGHTEEN YEARS ON ONE LINE.
@@ -158,7 +159,7 @@ function TimelineRow({
         </span>
       )}
 
-      <div className="panel-card">
+      <div className="panel-card" data-soon={released ? undefined : "true"}>
         <Poster title={t} posterPath={posterOf(t.id)} size="panel" locale={locale} />
         <div className="panel-card-body">
           {/* No index number here. On the order pages "#014" is the position
@@ -173,8 +174,13 @@ function TimelineRow({
           <span className="panel-title-ar">
             <bdi lang="ar">{t.titleAr}</bdi>
           </span>
+          {!released && (
+            <p className="panel-soon">
+              <SoonSlip label={m.upcoming} {...soonOf(t.releaseDate, locale, m)} />
+            </p>
+          )}
           <p className="panel-meta">
-            <span className="tabular">{year}</span>
+            {released && <span className="tabular">{year}</span>}
             {seasons && <span>{seasons}</span>}
             {t.runtimeMin !== null && (
               <span className="runtime">
@@ -186,7 +192,6 @@ function TimelineRow({
                 {"★"} {rating.score.toFixed(1)}
               </span>
             )}
-            {!released && <span className="saga-soon">{m.upcoming}</span>}
           </p>
           {/* In the card, under its own meta line, as on the path pages. */}
           <WatchedCheck id={t.id} title={t.titleEn} showLabel />
