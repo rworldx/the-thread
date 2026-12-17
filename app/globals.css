@@ -10268,6 +10268,30 @@ body > footer a {
     --label-w: 6rem;
   }
 }
+/* A laptop has the room the phone does not: row pictures big enough to
+   recognise a poster without leaning in. */
+@media (min-width: 64rem) {
+  .tier-page {
+    --row-tile-w: 4rem;
+    --label-w: 6.5rem;
+  }
+}
+/* A TOOL, NOT AN ARTICLE. The usual page head floats its title in a screen
+   of space, and on a phone that pushed the table below the fold: the
+   heading stays, the air around it goes. */
+.tier-page .page-head,
+.tier-page .page-head:lang(ar) {
+  padding-block: var(--space-5) 0;
+}
+@media (max-width: 47.999rem) {
+  .tier-page .page-head,
+  .tier-page .page-head:lang(ar) {
+    padding-block-start: var(--space-4);
+  }
+  .tier-page .page-lede {
+    font-size: var(--text-base);
+  }
+}
 
 .tier-kinds {
   display: flex;
@@ -10690,6 +10714,7 @@ html[data-tier-dragging] * {
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-1) var(--space-2);
+  padding-block-start: var(--space-2);
 }
 .tier-pick-label {
   color: var(--color-ink-soft);
@@ -10710,8 +10735,10 @@ html[data-tier-dragging] * {
   content: "";
   inline-size: 0.45em;
   block-size: 0.45em;
-  border-block-end: 2px solid currentColor;
-  border-inline-end: 2px solid currentColor;
+  /* Physical sides, not logical: the chevron points down in Arabic too,
+     where inline-end would have turned it into a sideways "next". */
+  border-bottom: 2px solid currentColor;
+  border-right: 2px solid currentColor;
   rotate: 45deg;
   translate: 0 -0.15em;
   transition: rotate var(--dur-pop) var(--ease-out), translate var(--dur-pop) var(--ease-out);
@@ -11103,8 +11130,25 @@ html[data-tier-dragging] * {
     background: var(--color-surface-2);
     box-shadow: none;
   }
+  /* FOLDED, the panel gives its column back: it becomes a slim bar under
+     the toolbar and the table takes the full width, instead of the table
+     staying narrow beside an empty column. */
   .tier-maker:has(.tier-pool[data-closed]) {
-    grid-template-columns: minmax(0, 1fr) max-content;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "toolbar"
+      "pool"
+      "board"
+      "hint";
+  }
+  .tier-maker > .tier-pool[data-closed] {
+    position: static;
+    margin-block-end: var(--space-3);
+    padding-block: var(--space-2);
+  }
+  .tier-maker > .tier-pool[data-closed] .tier-pool-tools {
+    inline-size: auto;
+    margin-inline-start: auto;
   }
   .tier-pool-head {
     flex: none;
@@ -11125,6 +11169,13 @@ html[data-tier-dragging] * {
   }
   .tier-pick-label {
     flex-basis: 100%;
+  }
+  /* The pick tools sit at the panel's foot, under the pictures. */
+  .tier-pick {
+    flex: none;
+    padding-block-start: var(--space-3);
+    margin-block-start: var(--space-2);
+    border-block-start: 1px solid var(--color-hairline);
   }
   .tier-maker:has(.tier-pool[data-closed]) .tier-pool-head {
     padding-inline-end: 0;

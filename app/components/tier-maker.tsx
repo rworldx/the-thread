@@ -1155,14 +1155,8 @@ export function TierMaker({
       </div>
 
       <section className="tier-board" aria-label={t("board")}>
-        <button
-          type="button"
-          className="tier-add"
-          onClick={() => addRow("top")}
-          disabled={board.rows.length >= MAX_ROWS}
-        >
-          <span aria-hidden="true">+</span> {t("addRowTop")}
-        </button>
+        {/* ONE way to grow the table from outside it, at the end where a
+            list grows. A row above any other lives in that row's editor. */}
         <ol className="tier-rows" role="list">
           {board.rows.map((row) => {
             const list = board.placed[row.id] ?? [];
@@ -1266,49 +1260,6 @@ export function TierMaker({
               <button type="button" className="tier-action" onClick={showAll}>
                 {t("showAll")}
               </button>
-            )}
-            {!choosing && trayOpen && (
-              /* TWO WAYS TO NARROW THE TRAY, side by side: let the site draw N
-                 at random, or tick them yourself. */
-              <div
-                className="tier-pick"
-                role="group"
-                aria-labelledby="tier-pick-label"
-              >
-                <span id="tier-pick-label" className="tier-pick-label">
-                  {t("pickHow")}
-                </span>
-                <form
-                  className="tier-random"
-                  onSubmit={(e) => {
-                    e.preventDefault();
-                    pickRandom();
-                  }}
-                >
-                  <input
-                    type="number"
-                    inputMode="numeric"
-                    name="tier-random-count"
-                    min={1}
-                    max={500}
-                    autoComplete="off"
-                    className="tier-random-count tabular"
-                    aria-label={t("randomCount")}
-                    value={howMany}
-                    onChange={(e) => setHowMany(e.target.value)}
-                  />
-                  <button type="submit" className="tier-action">
-                    {t("pickRandom")}
-                  </button>
-                </form>
-                <button
-                  type="button"
-                  className="tier-action"
-                  onClick={startChoosing}
-                >
-                  {t("choose")}
-                </button>
-              </div>
             )}
             {trayOpen && !choosing && (
               <button
@@ -1460,6 +1411,52 @@ export function TierMaker({
                 ? t("poolDone")
                 : t("noMatch", { q: q.trim() })}
             </p>
+          )}
+          {/* THE PICK TOOLS GO UNDER THE PICTURES: a reader opens the panel to
+              find a picture, so search and the pictures come first and the
+              ways to narrow the whole tray wait at the foot. */}
+          {!choosing && (
+            /* TWO WAYS TO NARROW THE TRAY, side by side: let the site draw N
+               at random, or tick them yourself. */
+            <div
+              className="tier-pick"
+              role="group"
+              aria-labelledby="tier-pick-label"
+            >
+              <span id="tier-pick-label" className="tier-pick-label">
+                {t("pickHow")}
+              </span>
+              <form
+                className="tier-random"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  pickRandom();
+                }}
+              >
+                <input
+                  type="number"
+                  inputMode="numeric"
+                  name="tier-random-count"
+                  min={1}
+                  max={500}
+                  autoComplete="off"
+                  className="tier-random-count tabular"
+                  aria-label={t("randomCount")}
+                  value={howMany}
+                  onChange={(e) => setHowMany(e.target.value)}
+                />
+                <button type="submit" className="tier-action">
+                  {t("pickRandom")}
+                </button>
+              </form>
+              <button
+                type="button"
+                className="tier-action"
+                onClick={startChoosing}
+              >
+                {t("choose")}
+              </button>
+            </div>
           )}
         </div>
       </section>
