@@ -1312,6 +1312,11 @@ const phase6: Draft[] = [
     phase: 6,
     releaseDate: "2027-10",
     enriches: ["marvel-zombies-s1"],
+    /* Supplied by hand: TMDB has no record of it yet. Marvel's NYCC 2026
+       reveal poster, as the MCU wiki hosts it. When TMDB lists the special
+       with a poster, drop this and let the sync carry it. */
+    posterUrl:
+      "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/31/Marvel_Zombies_The_Winter_Soldier_NYCC_Reveal_Poster.jpg/revision/latest?cb=20261008203712",
   },
   {
     id: "wonder-man-s1",

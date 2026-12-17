@@ -780,7 +780,7 @@
     "matchedAs": "hand-picked"
   },
   "pavitr-prabhakar": {
-    "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d2/Pavitr_Prabhakar_%28Earth-50101%29_from_Spider-Man_India_Vol_2_5_New_Costume_Variant_001.jpg/revision/latest?cb=20240220050600",
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/50/Spider-Man_India_Vol_2_5_New_Costume_Variant_Textless.jpg/revision/latest?cb=20261215214001",
     "source": "chosen",
     "matchedAs": "hand-picked"
   },
@@ -3533,5 +3533,40 @@
     "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/96/Robert_Callaghan_%28Earth-14123%29_from_Big_Hero_6_%28film%29_001.png/revision/latest?cb=20261027202425",
     "source": "mcu-wiki",
     "matchedAs": "Robert Callaghan (Earth-14123)"
+  },
+  "christian-walker": {
+    "image": "https://static.wikia.nocookie.net/fx-powers/images/f/fa/Christian_Walker.png/revision/latest?cb=20160720034132",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "deena-pilgrim": {
+    "image": "https://static.wikia.nocookie.net/fx-powers/images/7/7c/Deena_Pilgrim.png/revision/latest?cb=20160720034453",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "retro-girl": {
+    "image": "https://static.wikia.nocookie.net/fx-powers/images/5/53/Retro-girl.jpg/revision/latest?cb=20150403170440",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "wolfe": {
+    "image": "https://static.wikia.nocookie.net/fx-powers/images/3/33/Wolfe_%28TV_series%29.png/revision/latest?cb=20250317151059",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "johnny-royalle": {
+    "image": "https://static.wikia.nocookie.net/fx-powers/images/2/2b/Johnny-royalle.jpg/revision/latest?cb=20150402230105",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "triphammer": {
+    "image": "https://static.wikia.nocookie.net/fx-powers/images/9/9a/Triphammer.jpg/revision/latest?cb=20150403172010",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "calista": {
+    "image": "https://static.wikia.nocookie.net/fx-powers/images/0/05/Calista-secor.png/revision/latest?cb=20150402225809",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
   }
 }

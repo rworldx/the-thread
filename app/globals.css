@@ -8129,3 +8129,14 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
     display: none;
   }
 }
+
+/* THE ONE 3:4 POSTER. Marvel's NYCC reveal art for Marvel Zombies: The Winter
+   Soldier is a title card, and cropping it to 2:3 cut the logo's last letters
+   off. Shown whole on its own black, which is the card's own ground. Goes
+   when TMDB carries a real 2:3 poster and `posterUrl` is dropped. */
+.poster[data-tint="marvel-zombies-the-winter-soldier"] {
+  background: #000;
+}
+.poster[data-tint="marvel-zombies-the-winter-soldier"] img {
+  object-fit: contain;
+}

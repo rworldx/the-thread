@@ -1250,6 +1250,10 @@ const TIERS: Tier[] = [
          right way round. Unnamed, he sorted in after the named list and
          landed below Stan Lee. */
       "tadashi-hamada",
+      /* Powers (2015): a teenager who wants powers and has none yet.
+         Unnamed, she sorted in after the named list and landed below Stan
+         Lee. */
+      "calista",
       /* THE ONE CIVILIAN HERE WHO MAKES SUPERVILLAINS. He funded the Scorpion,
          printed the story that outed Peter Parker, and has never run a
          correction. Nobody else in this tier changes as many outcomes, and he
@@ -2188,6 +2192,12 @@ export const OUTRANKS: string[][] = [
      three and cannot hurt Luke at all. Daredevil has no superhuman strength.
      The Punisher has no powers and sits a tier below, unnamed. */
   ["iron-fist", "luke-cage", "jessica-jones", "daredevil"],
+  /* POWERS (2015). Wolfe first: he is the one it took Walker and Retro Girl
+     together to cage, and he grows by eating Powers. His record scores low
+     because "consumes" and "ancient" are not words the scorer pays, so he was
+     landing at the foot of the tier below both of them. Johnny Royalle last:
+     he teleports and sells power, and fights neither of them. */
+  ["wolfe", "retro-girl", "johnny-royalle"],
 ];
 
 /** Ordered strongest to weakest, every character exactly once. */

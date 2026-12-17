@@ -27811,6 +27811,173 @@ const bigHero6: CharacterDraft[] = [
   },
 ];
 
+/**
+ * POWERS (2015) — the PlayStation Network series, from Bendis and Oeming's
+ * comic, published by Marvel under its creator-owned Icon imprint.
+ *
+ * Their own corner, like Big Hero 6: one title and nothing else in the
+ * corpus. Aliases are the exact on-screen credits ("Retro Girl", "Wolfe"), and
+ * none of them is a bare surname, which would match strangers elsewhere. The
+ * origins stay at the opening of season 1: no murders, no successors.
+ */
+const powersSeries: CharacterDraft[] = [
+  {
+    id: "christian-walker",
+    nameEn: "Christian Walker",
+    nameAr: "كريستيان ووكر",
+    aliases: ["Christian Walker"],
+    category: "hero",
+    affiliation: ["Powers Division"],
+    universe: ["legacy"],
+    species: "Human",
+    powers: [
+      { en: "Homicide detective, Powers Division", ar: "محقق جرائم قتل في قسم الخارقين" },
+      { en: "Was the flying Power called Diamond", ar: "كان خارقًا طائرًا يُدعى دايموند" },
+      { en: "Knows every Power in the city", ar: "يعرف كل خارق في المدينة" },
+    ],
+    origin: {
+      en: "Once Diamond, one of the most admired Powers in Los Angeles, until a fight with Wolfe took his abilities. Now he carries a badge and investigates the crimes the people he used to fly beside commit.",
+      ar: "كان دايموند، من أشهر الخارقين في لوس أنجلوس، حتى سلبه قتال مع وولف قدراته. يحمل اليوم شارة ويحقق في الجرائم التي يرتكبها من كان يحلّق بجانبهم.",
+    },
+    related: [
+      { id: "deena-pilgrim", kind: "ally" },
+      { id: "retro-girl", kind: "ally" },
+      { id: "wolfe", kind: "enemy" },
+    ],
+  },
+  {
+    id: "deena-pilgrim",
+    nameEn: "Deena Pilgrim",
+    nameAr: "دينا بيلغريم",
+    aliases: ["Deena Pilgrim"],
+    category: "hero",
+    affiliation: ["Powers Division"],
+    universe: ["legacy"],
+    species: "Human",
+    powers: [
+      { en: "Homicide detective, Powers Division", ar: "محققة جرائم قتل في قسم الخارقين" },
+      { en: "A cop's daughter, and a sharp one", ar: "ابنة شرطي، وحادّة الذكاء" },
+      { en: "Not impressed by capes", ar: "لا تبهرها العباءات" },
+    ],
+    origin: {
+      en: "A detective newly partnered with Walker in the Powers Division, the daughter of a respected cop. She takes no one's word for anything, least of all a Power's.",
+      ar: "محققة انضمت حديثًا إلى ووكر في قسم الخارقين، وابنة شرطي محترم. لا تأخذ كلام أحد على محمل التصديق، وأقلهم الخارقون.",
+    },
+    related: [{ id: "christian-walker", kind: "ally" }],
+  },
+  {
+    id: "retro-girl",
+    nameEn: "Retro Girl",
+    nameAr: "ريترو غيرل",
+    aliases: ["Retro Girl"],
+    category: "hero",
+    affiliation: [],
+    universe: ["legacy"],
+    species: "Enhanced human",
+    powers: [
+      { en: "Flight", ar: "الطيران" },
+      { en: "Superhuman strength", ar: "قوة خارقة" },
+      { en: "The most loved Power in the city", ar: "أحب الخارقين إلى قلوب الناس" },
+    ],
+    origin: {
+      en: "The Power everyone in Los Angeles adores, and one of the few who still means it. She and Walker flew together for years, and helped put Wolfe away.",
+      ar: "الخارقة التي يعشقها الجميع في لوس أنجلوس، ومن القلائل الذين ما زالوا صادقين. حلّقت مع ووكر سنوات، وساعدت في سجن وولف.",
+    },
+    related: [
+      { id: "christian-walker", kind: "ally" },
+      { id: "wolfe", kind: "enemy" },
+    ],
+  },
+  {
+    id: "wolfe",
+    nameEn: "Wolfe",
+    nameAr: "وولف",
+    aliases: ["Wolfe"],
+    category: "villain",
+    affiliation: [],
+    universe: ["legacy"],
+    species: "Enhanced human",
+    powers: [
+      { en: "Grows stronger by consuming other Powers", ar: "يزداد قوة بالتهام الخارقين الآخرين" },
+      { en: "Superhuman strength and endurance", ar: "قوة وتحمّل خارقان" },
+      { en: "Ancient, and very hard to kill", ar: "قديم جدًا، ويصعب قتله" },
+    ],
+    origin: {
+      en: "The most dangerous Power ever caught, held in a maximum-security cell built for him alone. Walker and Retro Girl put him there, and he has not forgotten it.",
+      ar: "أخطر خارق قُبض عليه، محتجز في زنزانة شديدة الحراسة بُنيت له وحده. وضعه ووكر وريترو غيرل هناك، ولم ينسَ ذلك.",
+    },
+    related: [
+      { id: "christian-walker", kind: "enemy" },
+      { id: "retro-girl", kind: "enemy" },
+    ],
+  },
+  {
+    id: "johnny-royalle",
+    nameEn: "Johnny Royalle",
+    nameAr: "جوني رويال",
+    aliases: ["Johnny Royalle"],
+    category: "villain",
+    affiliation: [],
+    universe: ["legacy"],
+    species: "Enhanced human",
+    powers: [
+      { en: "Teleports in a cloud of black smoke", ar: "ينتقل في سحابة من الدخان الأسود" },
+      { en: "Runs the city's Power underworld", ar: "يدير عالم الخارقين السفلي في المدينة" },
+      { en: "Deals a drug that grants powers", ar: "يتاجر بمخدّر يمنح قدرات" },
+    ],
+    origin: {
+      en: "A Power who once ran with Walker and Retro Girl, and went the other way. He now sells power to anyone who can pay for it, and watches Walker from the shadows.",
+      ar: "خارق رافق ووكر وريترو غيرل يومًا ثم سلك الطريق الآخر. يبيع القوة اليوم لكل من يدفع، ويراقب ووكر من الظل.",
+    },
+    related: [
+      { id: "christian-walker", kind: "enemy" },
+      { id: "calista", kind: "ally" },
+    ],
+  },
+  {
+    id: "triphammer",
+    nameEn: "Triphammer",
+    nameAr: "تريبهامر",
+    aliases: ["Triphammer"],
+    category: "hero",
+    affiliation: [],
+    universe: ["legacy"],
+    species: "Human",
+    powers: [
+      { en: "Fights in armour he built himself", ar: "يقاتل بدرع صنعه بنفسه" },
+      { en: "Genius inventor of Power technology", ar: "مخترع عبقري لتقنيات الخارقين" },
+      { en: "Studies how powers work", ar: "يدرس كيف تعمل القدرات" },
+    ],
+    origin: {
+      en: "An inventor with no powers of his own who built a suit of armour and a fortune out of understanding everyone else's. One of Walker's oldest friends from his flying days.",
+      ar: "مخترع بلا قدرات صنع لنفسه درعًا وجمع ثروة من فهم قدرات الآخرين. من أقدم أصدقاء ووكر منذ أيام تحليقه.",
+    },
+    related: [{ id: "christian-walker", kind: "ally" }],
+  },
+  {
+    id: "calista",
+    nameEn: "Calista",
+    nameAr: "كاليستا",
+    aliases: ["Calista"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["legacy"],
+    species: "Human",
+    powers: [
+      { en: "Desperate to become a Power", ar: "تتوق لأن تصبح خارقة" },
+      { en: "Knows the city's party scene", ar: "تعرف عالم السهرات في المدينة" },
+    ],
+    origin: {
+      en: "A teenage fan who idolises Retro Girl and wants powers of her own more than anything, which brings her into the orbit of the people selling them.",
+      ar: "مراهقة معجبة بريترو غيرل وتريد قدرات خاصة بها أكثر من أي شيء، فيقودها ذلك إلى من يبيعونها.",
+    },
+    related: [
+      { id: "retro-girl", kind: "ally" },
+      { id: "johnny-royalle", kind: "ally" },
+    ],
+  },
+];
+
 export const characters: CharacterDraft[] = [
   ...cosmicBeings,
   ...spiderRogues,
@@ -27875,4 +28042,5 @@ export const characters: CharacterDraft[] = [
   ...smallScreen,
   ...foxTv,
   ...bigHero6,
+  ...powersSeries,
 ];

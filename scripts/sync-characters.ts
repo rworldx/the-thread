@@ -60,6 +60,23 @@ const WIKIS = [
  * host — those URLs expire.
  */
 const IMAGE_OVERRIDES: Record<string, string> = {
+  /* POWERS (2015), from the TV-series pages of the Powers wiki, never the
+     comic ones: the comic Retro Girl's page leads with her corpse, and the
+     comic Triphammer the matcher found is an unrelated Avengers villain. */
+  "christian-walker":
+    "https://static.wikia.nocookie.net/fx-powers/images/f/fa/Christian_Walker.png/revision/latest?cb=20160720034132",
+  "deena-pilgrim":
+    "https://static.wikia.nocookie.net/fx-powers/images/7/7c/Deena_Pilgrim.png/revision/latest?cb=20160720034453",
+  "retro-girl":
+    "https://static.wikia.nocookie.net/fx-powers/images/5/53/Retro-girl.jpg/revision/latest?cb=20150403170440",
+  wolfe:
+    "https://static.wikia.nocookie.net/fx-powers/images/3/33/Wolfe_%28TV_series%29.png/revision/latest?cb=20250317151059",
+  "johnny-royalle":
+    "https://static.wikia.nocookie.net/fx-powers/images/2/2b/Johnny-royalle.jpg/revision/latest?cb=20150402230105",
+  triphammer:
+    "https://static.wikia.nocookie.net/fx-powers/images/9/9a/Triphammer.jpg/revision/latest?cb=20150403172010",
+  calista:
+    "https://static.wikia.nocookie.net/fx-powers/images/0/05/Calista-secor.png/revision/latest?cb=20150402225809",
   /* A race has no page image, and C17b requires every character to have art.
      The Original Sin #8 textless cover is the Watcher council itself. */
   "captain-marvel-maria":
@@ -783,7 +800,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   "mayday-parker":
     "https://static.wikia.nocookie.net/marveldatabase/images/6/62/Amazing_Spider-Girl_Vol_1_1_Textless.jpg/revision/latest?cb=20250811092457",
   "pavitr-prabhakar":
-    "https://static.wikia.nocookie.net/marveldatabase/images/d/d2/Pavitr_Prabhakar_%28Earth-50101%29_from_Spider-Man_India_Vol_2_5_New_Costume_Variant_001.jpg/revision/latest?cb=20240220050600",
+    "https://static.wikia.nocookie.net/marveldatabase/images/5/50/Spider-Man_India_Vol_2_5_New_Costume_Variant_Textless.jpg/revision/latest?cb=20261215214001",
   overdrive:
     "https://static.wikia.nocookie.net/marveldatabase/images/b/b8/James_Beverley_%28Earth-616%29_from_Amazing_Spider-Man_Vol_2_564_001.jpg/revision/latest?cb=20120203213657",
   swarm:
