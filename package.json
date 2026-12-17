@@ -25,7 +25,8 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
     "validate": "tsx scripts/validate-corpus.ts",
-    "verify:assets": "tsx scripts/verify-assets.ts"
+    "verify:assets": "tsx scripts/verify-assets.ts",
+    "watch:slate": "tsx --env-file-if-exists=.env.local scripts/watch-slate.ts"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",

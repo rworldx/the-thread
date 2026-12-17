@@ -106,3 +106,48 @@ jobs:
           git add -A content public app/poster-tints.css
           git commit -m "Daily sync: what TMDB, the wikis and IMDb changed overnight"
           git push origin HEAD:main
+
+  # WHAT THE SYNC CANNOT CARRY ON ITS OWN: a new Marvel project, a new season,
+  # a cancellation, a new role. Each needs an Arabic title, a spoiler-safe line
+  # or a judgement, so this files them as ONE issue for a person, kept current
+  # night to night, and closed when there is nothing left. It never edits the
+  # site. Separate from `sync` so a failed sync does not silence it.
+  watch:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Check Marvel's slate against the site
+        run: npm run watch:slate -- --out=slate.md
+        env:
+          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
+
+      - name: File or update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create slate-watch --color B11226 \
+            --description "Marvel changed something the site needs a person for" --force
+          open=$(gh issue list --label slate-watch --state open --json number --jq '.[0].number // empty')
+          if [ -s slate.md ]; then
+            if [ -n "$open" ]; then
+              gh issue edit "$open" --body-file slate.md
+            else
+              gh issue create --title "Marvel slate: changes waiting for review" \
+                --label slate-watch --body-file slate.md
+            fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "Nothing left to review as of $(date -u +%F)."
+          fi

@@ -9555,7 +9555,7 @@ const moreSpider: CharacterDraft[] = [
     id: "prowler",
     nameEn: "Prowler",
     nameAr: "المتربّص",
-    aliases: ["Prowler", "Aaron Davis"],
+    aliases: ["Prowler", "Aaron Davis", "Uncle Aaron"],
     category: "antivillain",
     affiliation: [],
     universe: ["sony", "mcu"],
