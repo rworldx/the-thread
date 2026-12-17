@@ -3543,13 +3543,6 @@ a:has(.portrait):focus-visible {
     transform: scale(1.05);
   }
 }
-@media (hover: hover) and (pointer: fine) {
-  .cast-link:hover .cast-actor {
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 0.2em;
-  }
-}
 @media (prefers-reduced-motion: no-preference) {
   .cast-link:active .portrait {
     transform: scale(0.97);
