@@ -31,8 +31,6 @@ import { Countdown } from "@/app/components/countdown";
 import { Pace } from "@/app/components/pace";
 import { CalendarPlan } from "@/app/components/calendar-plan";
 import { HideWatched } from "@/app/components/hide-watched";
-import { BudgetPlanner } from "@/app/components/budget-planner";
-import { rankForBudget } from "@/lib/budget";
 import { WhereToWatch } from "@/app/components/where-to-watch";
 import { ArrowIcon } from "@/app/components/icons";
 import {
@@ -633,11 +631,6 @@ export default async function PathPage({ params }: Params) {
               {essentials.some((x) => x.universe !== "mcu") && (
                 <ThreadKey mcu={t("path.keyMcu")} other={t("path.keyOther")} />
               )}
-              <BudgetPlanner
-                items={planOf(essentials)}
-                ranked={rankForBudget(target, essentials, byId)}
-                locale={locale}
-              />
               <Thread
                 progress={
                   <>

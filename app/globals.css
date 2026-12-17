@@ -7864,69 +7864,6 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
 }
 
 /* ===========================================================================
-   BUDGET PLANNER. "Short on time?": hour chips, then the picked titles as a
-   plain numbered list. Quiet by design: it sits above the essentials and
-   must not compete with them.
-   =========================================================================== */
-/* One row, not a box: the question, then the hours. It sat before the list
-   as a framed card with a paragraph, and pushed the first title down. */
-.budget {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-2) var(--space-3);
-  margin-block: var(--space-3) var(--space-4);
-}
-.budget-heading {
-  margin: 0;
-  font-size: var(--step-body, 1rem);
-  font-weight: 600;
-}
-.budget > .budget-chips {
-  flex: 1 1 18rem;
-}
-.budget > .budget-result {
-  flex-basis: 100%;
-}
-.budget-lead {
-  margin-block: var(--space-1) var(--space-3);
-  font-size: var(--step--1);
-  color: var(--color-ink-soft);
-  max-inline-size: 60ch;
-}
-.budget-chips {
-  /* Four equal columns: the hours read as one scale, never three plus one. */
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--space-2);
-  /* On a desktop four equal columns stretched into slabs a page wide. */
-  max-inline-size: 32rem;
-}
-.budget-chips > * {
-  white-space: nowrap;
-  padding-inline: var(--space-2);
-}
-.budget-result {
-  margin-block-start: var(--space-3);
-}
-.budget-result p {
-  margin: 0;
-}
-.budget-summary {
-  font-weight: 600;
-}
-.budget-list {
-  margin-block: var(--space-2) 0;
-  padding-inline-start: 1.5em;
-  display: grid;
-  gap: var(--space-1);
-}
-.budget-runtime {
-  font-size: var(--step--1);
-  color: var(--color-ink-soft);
-}
-
-/* ===========================================================================
    THE THREAD'S PROGRESS SLOT keeps clear of the rail. The pace line, the
    calendar button and the hide switch sit inside .thread-wrap, where the rail
    runs; on a phone the red line went straight through "Add this plan". They
@@ -7972,10 +7909,6 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
     position: relative;
     z-index: 1;
   }
-}
-.budget-left {
-  font-size: var(--step--1);
-  color: var(--color-ink-soft);
 }
 
 /* ===========================================================================
