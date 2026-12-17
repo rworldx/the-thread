@@ -1,7 +1,8 @@
 import { characters as authored } from "@/content/characters";
 import { CharacterSource } from "@/content/character-schema";
 import type { Character, Relation } from "@/content/character-schema";
-import { titles, castOf, isReveal, HAND_REVEALS } from "@/content/build";
+import { titles, castOf, isReveal, isOut } from "@/content/build";
+import { SURPRISES } from "@/content/surprises";
 import { releaseOrder } from "@/lib/graph";
 import artRaw from "@/content/character-art.generated.json";
 
@@ -184,7 +185,14 @@ function build(): Character[] {
       /* A reveal is not an appearance: it would print the surprise on the
          character's page, in its title count and in search. It is kept
          apart, for `revealsIn` and the spoiler switch alone. */
-      if (isReveal(t.id, credit.actor)) continue;
+      if (isReveal(t.id, credit.actor)) {
+        /* An exclusion this credit would have fired still did its job:
+           the credit is kept off the page, just one step earlier. */
+        for (const seg of segments(credit.character))
+          for (const [id, ids] of excluded)
+            if (ids.has(t.id) && matchesFor(seg).includes(id)) fired.add(`${id}/${t.id}`);
+        continue;
+      }
       for (const seg of segments(credit.character)) {
         for (const id of matchesFor(seg)) {
           /* See `notIn` on the schema: the credit uses the word for somebody
@@ -686,9 +694,25 @@ export function revealsIn(
   titleId: string,
 ): { character: Character | null; credit: ReturnType<typeof castOf>[number] }[] {
   const out: { character: Character | null; credit: ReturnType<typeof castOf>[number] }[] = [];
+  if (!isOut(titleId)) return out;
+  const hand = SURPRISES[titleId] ?? [];
   const seen = new Set<string>();
+  const add = (c: Character | null, credit: ReturnType<typeof castOf>[number]) => {
+    if (c && seen.has(c.id)) return;
+    if (c) seen.add(c.id);
+    out.push({ character: c, credit });
+  };
   for (const credit of castOf(titleId)) {
     if (!isReveal(titleId, credit.actor)) continue;
+    /* A hand entry names the character outright. TMDB's string can be a
+       joke ("The Cavillrine") or one another record's exclusion refuses
+       (Lashana Lynch's "Captain Marvel"), and the hand entry knows better. */
+    const named = hand.find((h) => h.actor === credit.actor && !h.extra);
+    const namedChar = named ? characterOf(named.character) : undefined;
+    if (namedChar) {
+      add(namedChar, credit);
+      continue;
+    }
     const ids = new Set<string>();
     for (const seg of segments(credit.character)) {
       for (const id of aliasIndex.get(seg) ?? []) if (!isExcluded(id, titleId)) ids.add(id);
@@ -698,24 +722,40 @@ export function revealsIn(
     );
     const picked = performance ? [performance] : allCharacters.filter((c) => ids.has(c.id));
     if (picked.length === 0) {
-      out.push({ character: null, credit });
+      add(null, { ...credit, character: credit.character.replace(/\s*\((voice|uncredited)\)/gi, "").trim() });
       continue;
     }
-    for (const c of picked) {
-      if (seen.has(c.id)) continue;
-      seen.add(c.id);
-      out.push({ character: c, credit });
-    }
+    for (const c of picked) add(c, credit);
   }
-  /* The hand-typed ones, after the credited reveals, skipping any TMDB has
-     since credited. The photo is the actor's from any other credit. */
-  for (const h of HAND_REVEALS[titleId] ?? []) {
+  /* The hand-typed ones TMDB has no credit for, and the extra roles of an
+     actor whose own credit is a different, announced part. The photo is
+     the actor's from any credit. */
+  for (const h of hand) {
     const c = characterOf(h.character);
     if (!c || seen.has(c.id)) continue;
-    seen.add(c.id);
     const photo =
       titles.flatMap((t) => castOf(t.id)).find((x) => x.actor === h.actor)?.actorPhoto ?? null;
-    out.push({ character: c, credit: { actor: h.actor, actorPhoto: photo, character: c.nameEn } });
+    add(c, { actor: h.actor, actorPhoto: photo, character: c.nameEn });
+  }
+  return out;
+}
+
+/**
+ * A CHARACTER'S SURPRISE APPEARANCES: the titles where they are a reveal.
+ * For the spoiler switch on the character's page. A performance record
+ * counts for its character too, so Spider-Man's page holds Tobey and
+ * Andrew's No Way Home.
+ */
+export function revealedAppearancesOf(characterId: string): { titleId: string; actor: string }[] {
+  const out: { titleId: string; actor: string }[] = [];
+  for (const t of titles) {
+    for (const r of revealsIn(t.id)) {
+      const c = r.character;
+      if (!c) continue;
+      if (c.id === characterId || c.performerOf?.character === characterId) {
+        if (!out.some((x) => x.titleId === t.id)) out.push({ titleId: t.id, actor: r.credit.actor });
+      }
+    }
   }
   return out;
 }

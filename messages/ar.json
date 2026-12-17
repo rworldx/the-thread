@@ -532,7 +532,12 @@
     "revealShow": "اعرض الظهور المفاجئ",
     "revealHint": "حرق للأحداث: شخصيات أُخفيت حتى صدور العمل",
     "revealHeading": "ظهور مفاجئ",
-    "revealPlayedBy": "أدّاه {actor}"
+    "revealPlayedBy": "أدّاه {actor}",
+    "revealCastShow": "اعرض طاقم المفاجآت",
+    "revealCastHeading": "طاقم المفاجآت",
+    "revealTitlesShow": "اعرض الظهور المفاجئ",
+    "revealTitlesHint": "حرق للأحداث: أعمال ظهرت فيها هذه الشخصية دون إعلان",
+    "notAnnounced": "ليست في أي طاقم مُعلَن بعد."
   },
   "rights": {
     "metaTitle": "من ملك ماذا، ومتى",

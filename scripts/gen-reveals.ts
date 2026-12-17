@@ -13,8 +13,8 @@
  */
 
 import { writeFile } from "node:fs/promises";
-import { titles } from "../content/build";
-import { characterOf, revealsIn } from "../lib/characters";
+import { titles, byId, posterOf } from "../content/build";
+import { allCharacters, characterOf, revealedAppearancesOf, revealsIn } from "../lib/characters";
 
 export interface Reveal {
   /** Character page id, or null when the corpus has no record yet. */
@@ -28,6 +28,22 @@ export interface Reveal {
   actorPhoto: string | null;
   /** The credit as TMDB writes it, for a reveal with no record. */
   credit: string;
+}
+
+/** One title a character turned up in unannounced, for their own page. */
+export interface RevealedAppearance {
+  titleId: string;
+  en: string;
+  ar: string;
+  year: string;
+  /** Absolute poster URL, so the client needs nothing from the corpus. */
+  poster: string | null;
+  actor: string;
+}
+
+export interface RevealsFile {
+  titles: Record<string, Reveal[]>;
+  characters: Record<string, RevealedAppearance[]>;
 }
 
 const out: Record<string, Reveal[]> = {};
@@ -45,7 +61,28 @@ for (const t of titles) {
   if (list.length) out[t.id] = list;
 }
 
-await writeFile(new URL("../public/reveals.json", import.meta.url), JSON.stringify(out) + "\n");
+const characters: Record<string, RevealedAppearance[]> = {};
+for (const c of allCharacters) {
+  const list = revealedAppearancesOf(c.id).flatMap(({ titleId, actor }) => {
+    const t = byId.get(titleId);
+    if (!t) return [];
+    const p = posterOf(titleId);
+    return [
+      {
+        titleId,
+        en: t.titleEn,
+        ar: t.titleAr,
+        year: t.releaseDate.slice(0, 4),
+        poster: p ? (p.startsWith("http") ? p : `https://image.tmdb.org/t/p/w342${p}`) : null,
+        actor,
+      },
+    ];
+  });
+  if (list.length) characters[c.id] = list;
+}
+
+const file: RevealsFile = { titles: out, characters };
+await writeFile(new URL("../public/reveals.json", import.meta.url), JSON.stringify(file) + "\n");
 console.log(
-  `  wrote public/reveals.json — ${Object.keys(out).length} titles, ${Object.values(out).flat().length} reveals, fetched on tap only`,
+  `  wrote public/reveals.json — ${Object.keys(out).length} titles, ${Object.values(out).flat().length} reveals, ${Object.keys(characters).length} characters, fetched on tap only`,
 );

@@ -3,6 +3,7 @@ import {
   allCharacters,
   characterOf,
   charactersIn,
+  revealsIn,
   shownCharacters,
 } from "@/lib/characters";
 import { characters as authored } from "@/content/characters";
@@ -182,7 +183,11 @@ describe("C. the character corpus", () => {
        Toad and Ka-Zar off the off-screen list entirely. */
     /* 246. Maestro is a comics character with no screen credit anywhere, the
        same shape as Kubik, Zom and Logos, so adding him moves this by one. */
-    expect(offScreen).toHaveLength(248);
+    /* 251. Clea, Death and Starfox are on screen only as surprises — the
+       end of Multiverse of Madness, the end of Agatha, the Eternals
+       mid-credits — and a surprise is not an appearance (`isReveal`). Their
+       titles are behind the spoiler switch on their pages. */
+    expect(offScreen).toHaveLength(251);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);
@@ -226,13 +231,14 @@ describe("C. the character corpus", () => {
   });
 
   it("C10 variants are actually visible — the multiverse is the point", () => {
-    const spider = allCharacters.find((c) => c.id === "spider-man")!;
-    const inNwh = spider.portrayals.filter(
-      (p) => p.titleId === "spider-man-no-way-home",
-    );
+    /* No Way Home's other two Peters are its surprise, so they live behind
+       the spoiler switch now, not in the visible credits. Both must still be
+       there, as two different performers. */
+    const inNwh = revealsIn("spider-man-no-way-home")
+      .map((r) => r.character)
+      .filter((c) => c?.performerOf?.character === "spider-man");
     expect(inNwh.length).toBeGreaterThan(1);
-    // Distinct actors, not the same actor recorded twice by a matching bug.
-    expect(new Set(inNwh.map((p) => p.actor)).size).toBe(inNwh.length);
+    expect(new Set(inNwh.map((c) => c!.performerOf!.actor)).size).toBe(inNwh.length);
   });
 
   it("C11 mutant class is only ever set on a mutant", () => {
@@ -617,16 +623,12 @@ describe("C. the character corpus", () => {
     const filmsOf = (actor: string) =>
       peter!.portrayals.filter((p) => p.actor === actor).map((p) => p.titleId);
 
-    expect(filmsOf("Tobey Maguire")).toEqual([
-      "spider-man",
-      "spider-man-2",
-      "spider-man-3",
-      "spider-man-no-way-home",
-    ]);
+    /* No Way Home is where all three meet, and it is the film's surprise:
+       it sits behind the spoiler switch, not in the visible eras. */
+    expect(filmsOf("Tobey Maguire")).toEqual(["spider-man", "spider-man-2", "spider-man-3"]);
     expect(filmsOf("Andrew Garfield")).toEqual([
       "the-amazing-spider-man",
       "the-amazing-spider-man-2",
-      "spider-man-no-way-home",
     ]);
     /* Holland's begins at Civil War, not Homecoming — he is introduced in
        somebody else's film, which is the fact this list makes visible. */
@@ -634,15 +636,18 @@ describe("C. the character corpus", () => {
     expect(filmsOf("Tom Holland")).toContain("avengers-infinity-war");
     expect(filmsOf("Tom Holland")).toContain("avengers-endgame");
 
-    /* One appearance, three portrayals. The seam where the eras meet. */
+    /* One appearance, three portrayals: Tom's in the open, the other two
+       behind the switch. The seam where the eras meet. */
     const nwh = peter!.portrayals.filter(
       (p) => p.titleId === "spider-man-no-way-home",
     );
-    expect(nwh.map((p) => p.actor).sort()).toEqual([
-      "Andrew Garfield",
-      "Tobey Maguire",
-      "Tom Holland",
-    ]);
+    expect(nwh.map((p) => p.actor)).toEqual(["Tom Holland"]);
+    const hidden = revealsIn("spider-man-no-way-home")
+      .map((r) => r.character?.performerOf)
+      .filter((p) => p?.character === "spider-man")
+      .map((p) => p!.actor)
+      .sort();
+    expect(hidden).toEqual(["Andrew Garfield", "Tobey Maguire"]);
     expect(
       peter!.appearances.filter((t) => t === "spider-man-no-way-home"),
     ).toHaveLength(1);

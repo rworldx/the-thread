@@ -1100,6 +1100,20 @@ export default async function PathPage({ params }: Params) {
                 ))}
               </ul>
             </Collapsible>
+            {hasReveals && (
+              <Reveals
+                id={target.id}
+                locale={locale}
+                variant="cast"
+                labels={{
+                  show: t("characters.revealCastShow"),
+                  hint: t("characters.revealHint"),
+                  loading: t("shield.loading"),
+                  heading: t("characters.revealCastHeading"),
+                  line: "{x}",
+                }}
+              />
+            )}
           </section>
         )}
 
@@ -1247,14 +1261,15 @@ export default async function PathPage({ params }: Params) {
             </ul>
             {hasReveals && (
               <Reveals
-                titleId={target.id}
+                id={target.id}
                 locale={locale}
+                variant="characters"
                 labels={{
                   show: t("characters.revealShow"),
                   hint: t("characters.revealHint"),
                   loading: t("shield.loading"),
                   heading: t("characters.revealHeading"),
-                  playedBy: t("characters.revealPlayedBy", { actor: "{actor}" }),
+                  line: t("characters.revealPlayedBy", { actor: "{actor}" }),
                 }}
               />
             )}

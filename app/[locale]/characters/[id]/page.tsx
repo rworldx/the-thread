@@ -2,7 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { LOCALES } from "@/lib/locales";
-import { allCharacters, characterOf } from "@/lib/characters";
+import { allCharacters, characterOf, revealedAppearancesOf } from "@/lib/characters";
+import { Reveals } from "@/app/components/reveals";
 import { titles, posterOf } from "@/content/build";
 import { Poster } from "@/app/components/poster";
 import { Avatar } from "@/app/components/avatar";
@@ -225,7 +226,13 @@ export default async function CharacterPage({ params }: Params) {
          * because they have not been cast, not because the data is missing.
          */}
         {c.appearances.length === 0 ? (
-          <p className="char-offscreen">{t("characters.notOnScreen", { n: titles.length })}</p>
+          <p className="char-offscreen">
+            {/* "Not on screen yet" would be false for a character who is only
+                ever a surprise, and the true reason would spoil it. */}
+            {revealedAppearancesOf(c.id).length > 0
+              ? t("characters.notAnnounced")
+              : t("characters.notOnScreen", { n: titles.length })}
+          </p>
         ) : (
           <p className="char-count tabular">
             {t("characters.appearanceCount", { n: c.appearances.length })}
@@ -271,6 +278,21 @@ export default async function CharacterPage({ params }: Params) {
           })}
         </ol>
         </Collapsible>
+        {/* Only the fact that there are some reaches the HTML. */}
+        {revealedAppearancesOf(c.id).length > 0 && (
+          <Reveals
+            id={c.id}
+            locale={locale}
+            variant="titles"
+            labels={{
+              show: t("characters.revealTitlesShow"),
+              hint: t("characters.revealTitlesHint"),
+              loading: t("shield.loading"),
+              heading: t("characters.revealHeading"),
+              line: t("characters.playedBy", { actor: "{actor}" }),
+            }}
+          />
+        )}
         <p className="char-note">{t("characters.artNote")}</p>
       </section>
 

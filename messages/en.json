@@ -530,9 +530,14 @@
       "gestalt": "Gestalt"
     },
     "revealShow": "Show surprise appearances",
-    "revealHint": "Spoilers: characters kept secret until the film came out",
+    "revealHint": "Spoilers: characters kept secret until it came out",
     "revealHeading": "Surprise appearances",
-    "revealPlayedBy": "Played by {actor}"
+    "revealPlayedBy": "Played by {actor}",
+    "revealCastShow": "Show surprise cast",
+    "revealCastHeading": "Surprise cast",
+    "revealTitlesShow": "Show surprise appearances",
+    "revealTitlesHint": "Spoilers: titles where this character turned up unannounced",
+    "notAnnounced": "Not in any announced cast yet."
   },
   "rights": {
     "metaTitle": "Who owned what, and when",

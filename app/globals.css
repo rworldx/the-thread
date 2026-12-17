@@ -8583,3 +8583,20 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
     transform: translateY(4px);
   }
 }
+
+/* ===========================================================================
+   TAP AREA WITHOUT LAYOUT.
+
+   The order list's title links were 22px tall and the footer's 19px: under
+   the 24px WCAG 2.2 target floor, and small under a thumb. Vertical padding on
+   an INLINE box grows what you can hit and moves nothing, because it does not
+   enter the line box. 6px each side reaches 34 and 31, and the footer rows sit
+   32px apart, so neighbouring targets still do not overlap.
+   =========================================================================== */
+.panel-title a,
+body > footer a {
+  padding-block: 6px;
+}
+body > footer a {
+  display: inline;
+}
