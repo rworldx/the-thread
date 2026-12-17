@@ -563,7 +563,15 @@
       "voice": "أداء صوتي",
       "both": "حي وصوتي"
     },
-    "kindAll": "الكل"
+    "kindAll": "الكل",
+    "mutantClass_": {
+      "omega": "أوميغا",
+      "alpha": "ألفا",
+      "beta": "بيتا",
+      "gamma": "غاما",
+      "delta": "دلتا",
+      "epsilon": "إبسيلون"
+    }
   },
   "rights": {
     "metaTitle": "من ملك ماذا، ومتى",

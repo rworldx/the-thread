@@ -277,33 +277,43 @@ export default async function CharacterPage({ params }: Params) {
                 </dd>
               </div>
             )}
+            {/* THE RANK, a row of the sheet like every other fact, and only
+                for someone who has one. Marvel's own published scale, never a
+                power score invented here. Under the word, the whole scale as a
+                thread of six nodes, lowest first, with this one's node lit. */}
+            {c.mutantClass && (
+              <div className="char-rank" data-class={c.mutantClass}>
+                <dt>{t("characters.mutantClass")}</dt>
+                <dd>
+                  <strong>
+                    {t(`characters.mutantClass_.${c.mutantClass}`)}
+                  </strong>
+                  <ol className="rank-thread" aria-hidden="true">
+                    {RANKS.map((r) => (
+                      <li
+                        key={r}
+                        data-here={r === c.mutantClass ? "" : undefined}
+                      >
+                        {t(`characters.mutantClass_.${r}`)}
+                      </li>
+                    ))}
+                  </ol>
+                </dd>
+              </div>
+            )}
+            {/* Symbiotes: Marvel's own word for how one came to exist. Words,
+                not a ladder, so no scale. */}
+            {c.symbioteClass && (
+              <div className="char-rank">
+                <dt>{t("characters.symbioteClass")}</dt>
+                <dd>
+                  <strong>
+                    {t(`characters.symbioteClass_.${c.symbioteClass}`)}
+                  </strong>
+                </dd>
+              </div>
+            )}
           </dl>
-
-          {/* The rank, and only for someone who has one. It is the published
-              in-universe classification, which the note says out loud so it
-              does not read as a power score invented for this site. */}
-          {c.mutantClass && (
-            <p className="mutant-badge" data-class={c.mutantClass}>
-              <span className="mutant-badge-label">
-                {t("characters.mutantClass")}
-              </span>
-              <strong>{c.mutantClass}</strong>
-            </p>
-          )}
-          {/* The same treatment for symbiotes, and for the same reason: it is
-              Marvel's own classification of how one came to exist, not a power
-              score. Translated rather than printed raw — unlike the mutant
-              ranks, these are words rather than Greek letters. */}
-          {c.symbioteClass && (
-            <p className="mutant-badge" data-class={c.symbioteClass}>
-              <span className="mutant-badge-label">
-                {t("characters.symbioteClass")}
-              </span>
-              <strong>
-                {t(`characters.symbioteClass_.${c.symbioteClass}`)}
-              </strong>
-            </p>
-          )}
 
           <section className="char-powers" aria-labelledby="powers-heading">
             <h2 id="powers-heading">{t("characters.powers")}</h2>
@@ -724,3 +734,6 @@ export const generateMetadata = social(
   baseMetadata,
   (p) => `/characters/${p.id}`,
 );
+
+/* The mutant scale, lowest first: the order the thread under a class reads. */
+const RANKS = ["epsilon", "delta", "gamma", "beta", "alpha", "omega"] as const;

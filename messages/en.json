@@ -563,7 +563,15 @@
       "voice": "Voice",
       "both": "Live + voice"
     },
-    "kindAll": "All"
+    "kindAll": "All",
+    "mutantClass_": {
+      "omega": "Omega",
+      "alpha": "Alpha",
+      "beta": "Beta",
+      "gamma": "Gamma",
+      "delta": "Delta",
+      "epsilon": "Epsilon"
+    }
   },
   "rights": {
     "metaTitle": "Who owned what, and when",
