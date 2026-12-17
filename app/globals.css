@@ -1271,34 +1271,83 @@ a:has(.poster):focus-visible {
   flex-basis: 100%;
 }
 /**
- * THE BACKDROP. On a wide screen the film's still fills the far side of the
- * hero, faded into the page on both its inner edge and its foot, so the text
- * column beside the poster reads on plain ground and the image is mood, not
- * a surface. Behind everything in the hero (its own stacking context), never
- * below 72rem, where the text already fills the width.
+ * THE BACKDROP: the film's still behind the hero, as mood, never as a
+ * surface the text has to fight. Behind everything in the hero (its own
+ * stacking context), lazy, faded in once painted.
+ *
+ * Two shapes. On a wide screen it fills the far side of the hero, faded on
+ * its inner edge and its foot, so the text column reads on plain ground.
+ * Below 72rem there is no far side, so it is a band across the top, edge to
+ * edge, the height of the poster row and no taller: the page gains no
+ * height, and it fades out under the names. Dimmer there, because the name
+ * sits on it.
  */
+.title-hero[data-backdrop] {
+  position: relative;
+  isolation: isolate;
+}
 .title-hero-backdrop {
-  display: none;
+  position: absolute;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.title-hero-backdrop img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  opacity: 0;
+  transition: opacity 400ms var(--ease-out);
+}
+.title-hero-backdrop img[data-loaded] {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .title-hero-backdrop img {
+    transition: none;
+  }
+}
+/* The band. The poster row is the poster's height plus the hero's top
+   padding; the band covers that and fades out across its lower half. */
+@media (max-width: 71.99rem) {
+  .title-hero {
+    --hero-poster-w: clamp(7.5rem, 34vw, 17.5rem);
+  }
+  .title-hero-backdrop {
+    inset-block-start: 0;
+    inset-inline: calc(-1 * var(--gutter, var(--space-3)));
+    block-size: calc(var(--hero-poster-w) * 1.5 + var(--space-4) * 2);
+    opacity: 0.32;
+    mask-image: linear-gradient(to bottom, #000 35%, transparent 100%);
+  }
+  /* The names sit on the band: a soft halo in the page's own colour keeps
+     them on plain ground in either theme. */
+  .title-hero[data-backdrop] .title-hero-h1,
+  .title-hero[data-backdrop] .panel-title-ar,
+  .title-hero[data-backdrop] .spoiler-safe,
+  .title-hero[data-backdrop] .panel-meta {
+    text-shadow:
+      0 0 0.75rem var(--color-surface),
+      0 0 0.25rem var(--color-surface);
+  }
+}
+@media (max-width: 47.99rem) {
+  .title-hero {
+    --hero-poster-w: clamp(5.5rem, 26vw, 7.5rem);
+  }
 }
 /* From 72rem. Below that the text column reaches into the still's solid
    part and the names sat on a face. It was 80rem, which a 1280 screen with a
    side panel, a scrollbar or 110% zoom fell just under, so the same screen
    showed it one visit and not the next. */
 @media (min-width: 72rem) {
-  .title-hero[data-backdrop] {
-    position: relative;
-    isolation: isolate;
-  }
   .title-hero-backdrop {
-    display: block;
-    position: absolute;
-    z-index: -1;
     inset-block: 0;
     inset-inline-end: 0;
     inline-size: 58%;
     max-block-size: 34rem;
-    overflow: hidden;
-    pointer-events: none;
     opacity: 0.45;
     --fade-to: right;
     mask-image:
@@ -1308,22 +1357,6 @@ a:has(.poster):focus-visible {
   }
   .title-hero-backdrop:dir(rtl) {
     --fade-to: left;
-  }
-  /* Fades in once painted instead of popping in late: it loads lazily, after
-     the poster, which is the page's one priority image. */
-  .title-hero-backdrop img {
-    opacity: 0;
-    transition: opacity 400ms var(--ease-out);
-  }
-  .title-hero-backdrop img[data-loaded] {
-    opacity: 1;
-  }
-  .title-hero-backdrop img {
-    display: block;
-    inline-size: 100%;
-    block-size: 100%;
-    object-fit: cover;
-    object-position: center 30%;
   }
   /* The text keeps to a reading measure, so it stays on the faded side. */
   .title-hero[data-backdrop] .title-hero-body {

@@ -94,8 +94,10 @@ import { Reveals } from "@/app/components/reveals";
 const EPISODES_SHOWN = 10;
 const CAST_SHOWN = 10;
 /* TMDB publishes backdrops at w300, w780, w1280 and original; the loader's
-   width scale is the poster one, so this size is asked for exactly. */
-const TMDB_BACKDROP = "https://image.tmdb.org/t/p/w1280";
+   width scale is the poster one, so this size is asked for exactly. w780:
+   the still is faded to under half strength, where w1280's extra detail is
+   invisible and its weight on a phone is not. */
+const TMDB_BACKDROP = "https://image.tmdb.org/t/p/w780";
 
 export const dynamicParams = false;
 
@@ -517,22 +519,20 @@ export default async function PathPage({ params }: Params) {
       <JsonLd data={structured} />
 
       <header className="title-hero" data-backdrop={backdrop ? "" : undefined}>
-        {/* THE FILM'S WIDE STILL, behind the hero on a wide screen only. One
-            column of text beside the poster left half of a laptop screen
-            empty; the still fills it the way a film app heads a title, faded
-            into the page so the text never sits on a busy image. Decorative:
-            no alt, hidden from assistive tech, lazy so a phone (where it is
-            not shown) never fetches it. */}
+        {/* THE FILM'S WIDE STILL, behind the hero: the far side of it on a
+            wide screen, a faded band behind the poster row on a phone (see
+            .title-hero-backdrop). Decorative: no alt, hidden from assistive
+            tech, lazy, after the poster. */}
         {backdrop && (
           <div className="title-hero-backdrop" aria-hidden="true">
             <SafeImage
-              sources={imageSources(`${TMDB_BACKDROP}${backdrop}`, 1280, [], {
+              sources={imageSources(`${TMDB_BACKDROP}${backdrop}`, 780, [], {
                 exact: true,
               })}
               alt=""
-              width={1280}
-              height={720}
-              sizes="60vw"
+              width={780}
+              height={439}
+              sizes="100vw"
               loading="lazy"
               fetchPriority="low"
             />
