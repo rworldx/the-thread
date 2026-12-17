@@ -46,12 +46,25 @@ export type TierItem = {
   name: string;
   nameEn: string;
   src: string | null;
-  group: string;
+  /** Every filter chip this item answers to. */
+  tags: string[];
   /** A year, for titles. Shown to screen readers, not on the tile. */
   note: string | null;
 };
 
 type Kind = "projects" | "characters";
+
+/**
+ * A ROW OF FILTER CHIPS. One chip per group can be on, and the groups AND
+ * together: "Villains" and "Mutants" is villains who are mutants. A chip with
+ * a `parent` is hidden until its parent is on — the mutant levels unfold
+ * under Mutants, exactly as on the characters page.
+ */
+export type FilterGroup = {
+  id: string;
+  label: string;
+  chips: { id: string; label: string; parent?: string; parentLabel?: string }[];
+};
 
 /**
  * The palette, in the order a new row walks through it. TierMaker's own
@@ -279,12 +292,12 @@ type Handlers = {
 export function TierMaker({
   kind,
   items,
-  groups,
+  filters,
   locale,
 }: {
   kind: Kind;
   items: TierItem[];
-  groups: { id: string; label: string }[];
+  filters: FilterGroup[];
   locale: string;
 }) {
   const t = useTranslations("tiers");
@@ -299,7 +312,11 @@ export function TierMaker({
   const [ready, setReady] = useState(false);
   const [held, setHeld] = useState<Held | null>(null);
   const [q, setQ] = useState("");
-  const [group, setGroup] = useState("all");
+  /** Group id to the chip that is on in it. Absent means "any". */
+  const [active, setActive] = useState<Record<string, string>>({});
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const activeChips = Object.values(active);
+  const matches = (i: TierItem) => activeChips.every((c) => i.tags.includes(c));
   const [editing, setEditing] = useState<string | null>(null);
   const [focusIn, setFocusIn] = useState<Record<string, string>>({});
   const [live, setLive] = useState("");
@@ -311,6 +328,14 @@ export function TierMaker({
   /* The tray folds down to its header line, for a reader who wants the whole
      board on screen — to read it back, or to screenshot it. Remembered. */
   const [trayOpen, setTrayOpen] = useState(true);
+  /**
+   * CHOOSING: the reader's own pick, as opposed to the random one. While it
+   * is on, a tap in the tray ticks a picture instead of selecting it to place,
+   * and nothing can be dragged — two meanings for one tap would be a trap.
+   */
+  const [choosing, setChoosing] = useState<Set<string> | null>(null);
+  const choosingRef = useRef(choosing);
+  choosingRef.current = choosing;
 
   const boardRef = useRef(board);
   boardRef.current = board;
@@ -609,7 +634,7 @@ export function TierMaker({
   const handlers = useRef<Handlers>(null as unknown as Handlers);
   handlers.current = {
     pointerDown(e, id) {
-      if (e.button !== 0 || drag.current) return;
+      if (e.button !== 0 || drag.current || choosingRef.current) return;
       const el = e.currentTarget;
       const r = el.getBoundingClientRect();
       const touch = e.pointerType !== "mouse";
@@ -637,6 +662,14 @@ export function TierMaker({
 
     click(id, zone) {
       if (suppressClick.current) return;
+      if (choosingRef.current) {
+        if (zone !== POOL) return;
+        const next = new Set(choosingRef.current);
+        if (next.has(id)) next.delete(id);
+        else next.add(id);
+        setChoosing(next);
+        return;
+      }
       const h = heldRef.current;
       const b = boardRef.current;
       const name = itemMap.get(id)?.name ?? id;
@@ -662,6 +695,8 @@ export function TierMaker({
     },
 
     key(e, id, zone) {
+      /* Choosing: Space and Enter fall through to the button's own click. */
+      if (choosingRef.current && (e.key === " " || e.key === "Enter")) return;
       const h = heldRef.current;
       const b = boardRef.current;
       const name = itemMap.get(id)?.name ?? id;
@@ -905,9 +940,7 @@ export function TierMaker({
     const b = boardRef.current;
     const placedNow = new Set(Object.values(b.placed).flat());
     const from = items
-      .filter(
-        (i) => !placedNow.has(i.id) && (group === "all" || i.group === group),
-      )
+      .filter((i) => !placedNow.has(i.id) && matches(i))
       .map((i) => i.id);
     for (let i = from.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -916,7 +949,7 @@ export function TierMaker({
     const pick = from.slice(0, n);
     if (!pick.length) return;
     setBoard({ ...b, pick });
-    setGroup("all");
+    setActive({});
     setQ("");
     setHeld(null);
     announce(t("pickedNow", { n: pick.length }));
@@ -928,6 +961,23 @@ export function TierMaker({
       return !open;
     });
     setHeld(null);
+  }
+
+  function startChoosing() {
+    setChoosing(new Set(boardRef.current.pick ?? []));
+    setHeld(null);
+    if (!trayOpen) toggleTray();
+    announce(t("chooseHint"));
+  }
+
+  function useChosen() {
+    const chosen = choosingRef.current;
+    if (!chosen) return;
+    /* Catalogue order, not tap order: the tray reads the same either way. */
+    const pick = items.filter((i) => chosen.has(i.id)).map((i) => i.id);
+    setBoard((b) => ({ ...b, pick: pick.length ? pick : null }));
+    setChoosing(null);
+    if (pick.length) announce(t("chosenNow", { n: pick.length }));
   }
 
   function showAll() {
@@ -980,12 +1030,14 @@ export function TierMaker({
   /* What is still to rank: everything unplaced, or only the unplaced part of
      the random pick. */
   const left = items.filter(
-    (i) => !placedSet.has(i.id) && (!pickSet || pickSet.has(i.id)),
+    (i) =>
+      !placedSet.has(i.id) &&
+      (choosing !== null || !pickSet || pickSet.has(i.id)),
   );
   const nq = normalise(q.trim());
   const pool = left.filter(
     (i) =>
-      (group === "all" || i.group === group) &&
+      matches(i) &&
       (!nq ||
         normalise(i.name).includes(nq) ||
         normalise(i.nameEn).includes(nq)),
@@ -1005,13 +1057,18 @@ export function TierMaker({
         zone={zone}
         tabbable={tabbable}
         held={held?.id === item.id ? held.mode : null}
+        chosen={choosing && zone === POOL ? choosing.has(item.id) : undefined}
         handlers={handlers}
       />
     );
   };
 
   return (
-    <div className="tier-maker" data-holding={held ? "true" : undefined}>
+    <div
+      className="tier-maker"
+      data-holding={held ? "true" : undefined}
+      data-choosing={choosing ? "true" : undefined}
+    >
       <div className="tier-toolbar">
         <div className="tier-presets" role="group" aria-label={t("rows")}>
           <span className="tier-presets-label" aria-hidden="true">
@@ -1110,44 +1167,97 @@ export function TierMaker({
         <div className="tier-pool-head">
           <h2 id="tier-pool-heading">{t("pool")}</h2>
           <span className="tier-pool-count tabular">
-            {board.pick
-              ? t("pickedLeft", { left: left.length, n: board.pick.length })
-              : t("poolCount", { n: left.length })}
+            {choosing
+              ? t("chosenCount", { n: choosing.size })
+              : board.pick
+                ? t("pickedLeft", { left: left.length, n: board.pick.length })
+                : t("poolCount", { n: left.length })}
           </span>
           <div className="tier-pool-tools">
-            {trayOpen && (
-              <form
-                className="tier-random"
-                onSubmit={(e) => {
-                  e.preventDefault();
-                  pickRandom();
-                }}
-              >
-                {board.pick && (
-                  <button
-                    type="button"
-                    className="tier-action"
-                    onClick={showAll}
-                  >
-                    {t("showAll")}
-                  </button>
-                )}
-                <input
-                  type="number"
-                  inputMode="numeric"
-                  name="tier-random-count"
-                  min={1}
-                  max={500}
-                  autoComplete="off"
-                  className="tier-random-count tabular"
-                  aria-label={t("randomCount")}
-                  value={howMany}
-                  onChange={(e) => setHowMany(e.target.value)}
-                />
-                <button type="submit" className="tier-action">
-                  {t("pickRandom")}
+            {choosing && (
+              <>
+                <button
+                  type="button"
+                  className="tier-action"
+                  onClick={() =>
+                    setChoosing(
+                      new Set([...choosing, ...pool.map((i) => i.id)]),
+                    )
+                  }
+                >
+                  {t("selectShown")}
                 </button>
-              </form>
+                <button
+                  type="button"
+                  className="tier-action"
+                  disabled={choosing.size === 0}
+                  onClick={() => setChoosing(new Set())}
+                >
+                  {t("clearChosen")}
+                </button>
+                <button
+                  type="button"
+                  className="tier-action"
+                  onClick={() => setChoosing(null)}
+                >
+                  {t("cancelChoose")}
+                </button>
+                <button
+                  type="button"
+                  className="cta tier-use"
+                  onClick={useChosen}
+                >
+                  {t("useChosen")}
+                </button>
+              </>
+            )}
+            {!choosing && trayOpen && board.pick && (
+              <button type="button" className="tier-action" onClick={showAll}>
+                {t("showAll")}
+              </button>
+            )}
+            {!choosing && trayOpen && (
+              /* TWO WAYS TO NARROW THE TRAY, side by side: let the site draw N
+                 at random, or tick them yourself. */
+              <div
+                className="tier-pick"
+                role="group"
+                aria-labelledby="tier-pick-label"
+              >
+                <span id="tier-pick-label" className="tier-pick-label">
+                  {t("pickHow")}
+                </span>
+                <form
+                  className="tier-random"
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    pickRandom();
+                  }}
+                >
+                  <input
+                    type="number"
+                    inputMode="numeric"
+                    name="tier-random-count"
+                    min={1}
+                    max={500}
+                    autoComplete="off"
+                    className="tier-random-count tabular"
+                    aria-label={t("randomCount")}
+                    value={howMany}
+                    onChange={(e) => setHowMany(e.target.value)}
+                  />
+                  <button type="submit" className="tier-action">
+                    {t("pickRandom")}
+                  </button>
+                </form>
+                <button
+                  type="button"
+                  className="tier-action"
+                  onClick={startChoosing}
+                >
+                  {t("choose")}
+                </button>
+              </div>
             )}
             <button
               type="button"
@@ -1175,26 +1285,95 @@ export function TierMaker({
               value={q}
               onChange={(e) => setQ(e.target.value)}
             />
-            <div
-              className="tier-groups"
-              role="radiogroup"
-              aria-label={t("groups")}
-              onKeyDown={onRadioKeys}
+            <button
+              type="button"
+              className="tier-action tier-filter-toggle"
+              aria-expanded={filtersOpen}
+              aria-controls="tier-filter-panel"
+              onClick={() => setFiltersOpen((o) => !o)}
             >
-              {[{ id: "all", label: t("all") }, ...groups].map((g, i) => (
-                <button
-                  key={g.id}
-                  type="button"
-                  role="radio"
-                  className="chip"
-                  aria-checked={group === g.id}
-                  tabIndex={tabStop(group === g.id, i === 0, true)}
-                  onClick={() => setGroup(g.id)}
-                >
-                  {g.label}
-                </button>
-              ))}
-            </div>
+              {activeChips.length
+                ? t("filtersCount", { n: activeChips.length })
+                : t("filters")}
+            </button>
+            {activeChips.length > 0 && (
+              <button
+                type="button"
+                className="tier-action"
+                onClick={() => setActive({})}
+              >
+                {t("clearFilters")}
+              </button>
+            )}
+          </div>
+          <div
+            id="tier-filter-panel"
+            className="tier-filter-panel"
+            hidden={!filtersOpen}
+          >
+            {filters.map((g) => {
+              const on = active[g.id];
+              const set = (id: string | null) =>
+                setActive((a) => {
+                  const next = { ...a };
+                  if (id) next[g.id] = id;
+                  else delete next[g.id];
+                  return next;
+                });
+              const top = g.chips.filter((c) => !c.parent);
+              /* The open family: the chip that is on, or its parent when a
+                 child is on, so the child band stays put while you use it. */
+              const openParent = g.chips.find((c) => c.id === on)?.parent ?? on;
+              const kids = g.chips.filter((c) => c.parent === openParent);
+              const band = (
+                label: string,
+                options: { id: string | null; label: string }[],
+                current: string | null,
+                key: string,
+              ) => (
+                <div className="tier-band" key={key}>
+                  <span className="tier-band-label" aria-hidden="true">
+                    {label}
+                  </span>
+                  <div
+                    className="tier-groups"
+                    role="radiogroup"
+                    aria-label={label}
+                    onKeyDown={onRadioKeys}
+                  >
+                    {options.map((o, i) => (
+                      <button
+                        key={o.id ?? "any"}
+                        type="button"
+                        role="radio"
+                        className="chip"
+                        aria-checked={current === o.id}
+                        tabIndex={tabStop(current === o.id, i === 0, true)}
+                        onClick={() => set(o.id)}
+                      >
+                        {o.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              );
+              return [
+                band(
+                  g.label,
+                  [{ id: null, label: t("all") }, ...top],
+                  openParent ?? null,
+                  g.id,
+                ),
+                kids.length > 0 && openParent
+                  ? band(
+                      kids[0]!.parentLabel ?? g.label,
+                      [{ id: openParent, label: t("all") }, ...kids],
+                      on ?? null,
+                      `${g.id}-kids`,
+                    )
+                  : null,
+              ];
+            })}
           </div>
           <ul
             className="tier-items tier-pool-items"
@@ -1353,12 +1532,15 @@ const TierTile = memo(function TierTile({
   zone,
   tabbable,
   held,
+  chosen,
   handlers,
 }: {
   item: TierItem;
   zone: string;
   tabbable: boolean;
   held: "held" | "tap" | null;
+  /** Undefined outside choosing; a tick state inside it. */
+  chosen?: boolean;
   handlers: RefObject<Handlers>;
 }) {
   const label = item.note ? `${item.name} (${item.note})` : item.name;
@@ -1376,8 +1558,9 @@ const TierTile = memo(function TierTile({
         className="tier-item"
         data-item={item.id}
         data-held={held ?? undefined}
+        data-chosen={chosen ? "true" : undefined}
         aria-label={label}
-        aria-pressed={held ? true : undefined}
+        aria-pressed={chosen !== undefined ? chosen : held ? true : undefined}
         title={item.name}
         tabIndex={tabbable ? 0 : -1}
         onPointerDown={(e) => handlers.current.pointerDown(e, item.id)}

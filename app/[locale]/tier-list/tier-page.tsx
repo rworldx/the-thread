@@ -5,11 +5,24 @@ import { releaseOrder } from "@/lib/graph";
 import { isReleased } from "@/lib/saga";
 import { categoryOf, CATEGORY_ORDER } from "@/lib/categories";
 import { shownCharacters } from "@/lib/characters";
-import { TierMaker, type TierItem } from "@/app/components/tier-maker";
+import {
+  TierMaker,
+  type TierItem,
+  type FilterGroup,
+} from "@/app/components/tier-maker";
+import { GROUPS, chipsOf } from "@/lib/character-filters";
+import { episodesOf } from "@/content/build";
 
 export type TierKind = "projects" | "characters";
 
-const CHARACTER_GROUPS = ["hero", "villain", "antihero", "antivillain", "supporting"] as const;
+/** The same four kinds the projects page sorts titles into. */
+function kindOf(x: { id: string; type: string }): string {
+  if (episodesOf(x.id).length > 0 || x.type === "series" || x.type === "season")
+    return "series";
+  if (x.type === "special") return "special";
+  if (x.type === "short") return "oneshot";
+  return "film";
+}
 
 /**
  * THE TIER LIST, for either thing a reader might rank.
@@ -23,7 +36,13 @@ const CHARACTER_GROUPS = ["hero", "villain", "antihero", "antivillain", "support
  * of what you thought of it, and leaving it in would put a poster in the pool
  * that every honest reader has to skip past.
  */
-export async function TierPage({ locale, kind }: { locale: string; kind: TierKind }) {
+export async function TierPage({
+  locale,
+  kind,
+}: {
+  locale: string;
+  kind: TierKind;
+}) {
   const t = await getTranslations();
   const ar = locale === "ar";
 
@@ -37,8 +56,18 @@ export async function TierPage({ locale, kind }: { locale: string; kind: TierKin
               id: x.id,
               name: ar ? x.titleAr : x.titleEn,
               nameEn: x.titleEn,
-              src: p ? (p.startsWith("http") ? p : `https://image.tmdb.org/t/p/w185${p}`) : null,
-              group: categoryOf(x),
+              src: p
+                ? p.startsWith("http")
+                  ? p
+                  : `https://image.tmdb.org/t/p/w185${p}`
+                : null,
+              /* Every chip this title answers to, prefixed by its group so a
+                 category and a kind can never share an id. */
+              tags: [
+                `cat:${categoryOf(x)}`,
+                `kind:${kindOf(x)}`,
+                `dec:${x.releaseDate.slice(0, 3)}0`,
+              ],
               note: x.releaseDate.slice(0, 4),
             };
           })
@@ -51,20 +80,80 @@ export async function TierPage({ locale, kind }: { locale: string; kind: TierKin
             name: ar ? c.nameAr : c.nameEn,
             nameEn: c.nameEn,
             src: c.image,
-            group: c.category,
+            /* The characters page's own chips, worked out here once rather
+               than shipped as rules to the browser. */
+            tags: chipsOf({ ...c, spiderVerse: c.universe.includes("sony") }),
             note: null,
           }));
 
-  const present = new Set(items.map((i) => i.group));
-  const groups =
+  const present = new Set(items.flatMap((i) => i.tags));
+  const keep = <T extends { id: string }>(chips: T[]) =>
+    chips.filter((c) => present.has(c.id));
+
+  const filters: FilterGroup[] =
     kind === "projects"
-      ? CATEGORY_ORDER.filter((g) => present.has(g)).map((g) => ({
-          id: g,
-          label: t(`projects.category.${g}`),
-        }))
-      : CHARACTER_GROUPS.filter((g) => present.has(g)).map((g) => ({
-          id: g,
-          label: t(`characters.category_.${g}`),
+      ? [
+          {
+            id: "cat",
+            label: t("projects.filter.category"),
+            chips: keep(
+              CATEGORY_ORDER.map((g) => ({
+                id: `cat:${g}`,
+                label: t(`projects.category.${g}`),
+              })),
+            ),
+          },
+          {
+            id: "kind",
+            label: t("projects.filter.kind"),
+            chips: keep(
+              (
+                [
+                  ["film", "kindFilm"],
+                  ["series", "kindSeries"],
+                  ["special", "kindSpecial"],
+                  ["oneshot", "kindOneShot"],
+                ] as const
+              ).map(([k, m]) => ({
+                id: `kind:${k}`,
+                label: t(`projects.filter.${m}`),
+              })),
+            ),
+          },
+          {
+            id: "dec",
+            label: t("projects.filter.decade"),
+            chips: keep(
+              [
+                ...new Set(
+                  items.map((i) => i.tags.find((x) => x.startsWith("dec:"))!),
+                ),
+              ]
+                .sort()
+                .map((id) => ({
+                  id,
+                  label: t("tiers.decadeLabel", { d: id.slice(4) }),
+                })),
+            ),
+          },
+        ]
+      : GROUPS.map((g) => ({
+          id: g.group,
+          label: t(`characters.chipGroup.${g.group}`),
+          chips: keep(
+            g.chips
+              .filter((c) => c.id !== "all")
+              .map((c) => ({
+                id: c.id,
+                label: t(`characters.chip.${c.id}`),
+                ...(c.parent
+                  ? {
+                      parent: c.parent,
+                      parentLabel: t(`characters.chipGroup.${c.parent}`),
+                    }
+                  : {}),
+              })),
+          ),
         }));
 
   return (
@@ -87,7 +176,13 @@ export async function TierPage({ locale, kind }: { locale: string; kind: TierKin
           {t("tiers.kindCharacters")}
         </Link>
       </nav>
-      <TierMaker key={kind} kind={kind} items={items} groups={groups} locale={locale} />
+      <TierMaker
+        key={kind}
+        kind={kind}
+        items={items}
+        filters={filters.filter((f) => f.chips.length)}
+        locale={locale}
+      />
     </main>
   );
 }

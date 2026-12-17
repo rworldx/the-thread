@@ -10488,6 +10488,40 @@ body > footer a {
   outline-offset: 2px;
   transform: translateY(-2px);
 }
+/* CHOOSING: unticked pictures recede, ticked ones carry a check. Colour is
+   not the only carrier — the check is a shape, and aria-pressed says it. */
+.tier-maker[data-choosing] .tier-pool-items .tier-item {
+  position: relative;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: opacity var(--dur-pop) var(--ease-out), transform var(--dur-press) var(--ease-out);
+}
+.tier-maker[data-choosing] .tier-pool-items .tier-item[data-chosen] {
+  opacity: 1;
+  outline: 3px solid var(--color-ink);
+  outline-offset: 2px;
+}
+.tier-item[data-chosen]::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 0.25rem;
+  inset-inline-end: 0.25rem;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  border-radius: 50%;
+  background: var(--color-red-fill)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3.2L15 7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    center / 80% no-repeat;
+  box-shadow: 0 0 0 2px var(--color-surface);
+}
+@media (hover: hover) and (pointer: fine) {
+  .tier-maker[data-choosing] .tier-pool-items .tier-item:hover {
+    opacity: 1;
+  }
+}
+.tier-use {
+  min-block-size: 44px;
+}
 .tier-item[data-dragging] {
   opacity: 0.3;
 }
@@ -10636,6 +10670,16 @@ html[data-tier-dragging] * {
   gap: var(--space-1) var(--space-2);
   margin-inline-start: auto;
 }
+.tier-pick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+}
+.tier-pick-label {
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+}
 .tier-random {
   display: flex;
   align-items: center;
@@ -10694,6 +10738,36 @@ html[data-tier-dragging] * {
   min-block-size: 44px;
 }
 /* One line of chips that scrolls sideways, so the tray never grows. */
+.tier-filter-toggle[aria-expanded="true"] {
+  background: var(--color-elevated);
+  border-color: var(--color-ink);
+}
+/* THE FILTER PANEL: one labelled row per question, each scrolling sideways,
+   so even the characters' thirty-odd chips never grow the tray past a few
+   lines. */
+.tier-filter-panel {
+  display: grid;
+  gap: var(--space-1);
+  padding-block-end: var(--space-2);
+}
+.tier-band {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-inline-size: 0;
+}
+.tier-band-label {
+  flex: none;
+  inline-size: 5.5rem;
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+}
+@media (max-width: 47.999rem) {
+  .tier-band-label {
+    inline-size: 4rem;
+    font-size: var(--text-xs);
+  }
+}
 .tier-groups {
   display: flex;
   gap: var(--space-2);

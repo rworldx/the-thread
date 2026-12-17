@@ -838,6 +838,19 @@
     "pickedLeft": "بقي {left} من {n}",
     "pickedNow": "اخترنا {n} عشوائيًا. البقية مخفية حتى تختار «اعرض الكل».",
     "hideTray": "أخفِ الصور",
-    "showTray": "اعرض الصور"
+    "showTray": "اعرض الصور",
+    "choose": "اختر بنفسي",
+    "chooseHint": "انقر على الصور التي تريد تصنيفها، ثم اختر «استخدمها».",
+    "chosenCount": "{n, plural, zero {لم تختر شيئًا} one {اخترت صورة واحدة} two {اخترت صورتين} few {اخترت # صور} many {اخترت # صورة} other {اخترت # صورة}}",
+    "useChosen": "استخدمها",
+    "cancelChoose": "إلغاء",
+    "selectShown": "حدّد كل الظاهر",
+    "clearChosen": "امسح التحديد",
+    "chosenNow": "{n, plural, one {صورة واحدة} two {صورتان} few {# صور} many {# صورة} other {# صورة}} للتصنيف. البقية مخفية حتى تختار «اعرض الكل».",
+    "pickHow": "اختر الصور:",
+    "filters": "المرشّحات",
+    "filtersCount": "المرشّحات ({n})",
+    "clearFilters": "امسح المرشّحات",
+    "decadeLabel": "عقد {d}"
   }
 }

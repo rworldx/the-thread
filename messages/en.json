@@ -838,6 +838,19 @@
     "pickedLeft": "{left} of {n} left",
     "pickedNow": "{n} picked at random. The rest are hidden until you choose Show all.",
     "hideTray": "Hide pictures",
-    "showTray": "Show pictures"
+    "showTray": "Show pictures",
+    "choose": "Choose myself",
+    "chooseHint": "Tap the pictures you want to rank, then choose Use these.",
+    "chosenCount": "{n} chosen",
+    "useChosen": "Use these",
+    "cancelChoose": "Cancel",
+    "selectShown": "Select all shown",
+    "clearChosen": "Clear",
+    "chosenNow": "{n, plural, one {# picture} other {# pictures}} to rank. The rest are hidden until you choose Show all.",
+    "pickHow": "Pick pictures:",
+    "filters": "Filters",
+    "filtersCount": "Filters ({n})",
+    "clearFilters": "Clear filters",
+    "decadeLabel": "{d}s"
   }
 }
