@@ -37,7 +37,7 @@ import { onRadioKeys, tabStop } from "./radio-keys";
  *
  * THE BOARD IS KEPT PER KIND in localStorage, so the projects list and the
  * characters list never overwrite each other. Destructive actions — start
- * over, delete a row, a preset, opening a shared link — are not confirmed;
+ * over, delete a row, opening a shared link — are not confirmed;
  * they are undoable for eight seconds instead.
  */
 
@@ -105,34 +105,15 @@ const COLOR_HEX: Record<Color, string> = {
   gray: "#cfcfcf",
 };
 
-const PRESETS = {
-  classic: {
-    labels: "defaultRows",
-    colors: ["red", "orange", "amber", "yellow", "lime", "green"],
-  },
-  full: {
-    labels: "fullRows",
-    colors: [
-      "violet",
-      "pink",
-      "red",
-      "orange",
-      "amber",
-      "yellow",
-      "lime",
-      "green",
-      "cyan",
-    ],
-  },
-  power: {
-    labels: "powerRows",
-    colors: ["red", "orange", "amber", "lime", "cyan", "gray"],
-  },
-} as const satisfies Record<
-  string,
-  { labels: string; colors: readonly Color[] }
->;
-type Preset = keyof typeof PRESETS;
+/** The default rows, S to F, in TierMaker's first six colours. */
+const DEFAULT_COLORS: readonly Color[] = [
+  "red",
+  "orange",
+  "amber",
+  "yellow",
+  "lime",
+  "green",
+];
 
 const POOL = "pool";
 const MAX_ROWS = 12;
@@ -156,9 +137,9 @@ type Wire = { v: 1; r: { l: string; c: string; i: string[] }[]; p?: string[] };
 let rowSeq = 0;
 const newRowId = () => `r${Date.now().toString(36)}${(rowSeq++).toString(36)}`;
 
-function presetBoard(preset: Preset, labelsCsv: string): Board {
+function defaultBoard(labelsCsv: string): Board {
   const labels = labelsCsv.split(",");
-  const colors = PRESETS[preset].colors;
+  const colors = DEFAULT_COLORS;
   /* Fixed ids for the first paint, so the server and the client agree. */
   const rows = labels.map((label, i) => ({
     id: `d${i}`,
@@ -336,7 +317,7 @@ export function TierMaker({
   const known = useMemo(() => new Set(items.map((i) => i.id)), [items]);
 
   const [board, setBoard] = useState<Board>(() =>
-    presetBoard("classic", t("defaultRows")),
+    defaultBoard(t("defaultRows")),
   );
   const [ready, setReady] = useState(false);
   const [held, setHeld] = useState<Held | null>(null);
@@ -971,31 +952,9 @@ export function TierMaker({
     offerUndo(b, t("rowDeleted", { label: row.label }));
   }
 
-  function applyPreset(p: Preset) {
-    const b = boardRef.current;
-    const fresh = presetBoard(p, t(PRESETS[p].labels)).rows.map((r) => ({
-      ...r,
-      id: newRowId(),
-    }));
-    /* A row that keeps its name keeps its pictures: switching from S–F to
-       SSS–F should not throw away everything already in S. */
-    const placed: Record<string, string[]> = {};
-    for (const r of fresh) {
-      const same = b.rows.find((o) => o.label === r.label);
-      placed[r.id] = same ? (b.placed[same.id] ?? []) : [];
-    }
-    setBoard({ ...b, rows: fresh, placed });
-    offerUndo(
-      b,
-      t("presetApplied", {
-        name: t(`preset${p[0]!.toUpperCase()}${p.slice(1)}`),
-      }),
-    );
-  }
-
   function reset() {
     const b = boardRef.current;
-    setBoard(presetBoard("classic", t("defaultRows")));
+    setBoard(defaultBoard(t("defaultRows")));
     setHeld(null);
     offerUndo(b, t("resetDone"));
   }
@@ -1152,21 +1111,6 @@ export function TierMaker({
       data-choosing={choosing ? "true" : undefined}
     >
       <div className="tier-toolbar">
-        <div className="tier-presets" role="group" aria-label={t("rows")}>
-          <span className="tier-presets-label" aria-hidden="true">
-            {t("rows")}
-          </span>
-          {(Object.keys(PRESETS) as Preset[]).map((p) => (
-            <button
-              key={p}
-              type="button"
-              className="chip"
-              onClick={() => applyPreset(p)}
-            >
-              {t(`preset${p[0]!.toUpperCase()}${p.slice(1)}`)}
-            </button>
-          ))}
-        </div>
         <div className="tier-actions">
           <button type="button" className="tier-action" onClick={share}>
             {t("share")}
