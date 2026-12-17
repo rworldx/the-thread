@@ -9924,15 +9924,27 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   font-size: 0.9375rem;
   font-weight: 600;
 }
+/* ON A PHONE THE NAME TAKES THE HEADER'S PLACE, never a row of its own on
+   top of it. Header, name, tabs and views stacked to 200px, a quarter of a
+   390 × 844 screen. The header already steps aside while the reader scrolls
+   down (head-autohide.tsx); the name appears in that same beat and goes
+   again when the header comes back. So the bar is never taller than it was
+   before the name existed: the header's row or the name's, not both. */
 @media (max-width: 40rem) {
-  .page-jump:has(> .page-here[data-shown]) {
+  .page-here[data-shown] {
+    display: none;
+  }
+  :root[data-head-away] .page-here[data-shown] {
+    display: flex;
+  }
+  :root[data-head-away] .page-jump:has(> .page-here[data-shown]) {
     margin-block-end: calc(var(--space-2) - 2.5rem - 1px);
   }
   /* Anchored jumps clear the name row too while it is out. */
-  :root:has(.page-here[data-shown]) {
+  :root[data-head-away]:has(.page-here[data-shown]) {
     --jump-h: calc(var(--jump-tabs-h) + 2.5rem + 1px);
   }
-  :root:has(.page-jump[data-links]):has(.page-here[data-shown]) {
+  :root[data-head-away]:has(.page-jump[data-links]):has(.page-here[data-shown]) {
     --jump-h: calc(var(--jump-tabs-h) + var(--jump-links-h) + 2.5rem + 2px);
   }
 }
