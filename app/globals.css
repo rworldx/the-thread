@@ -8230,8 +8230,10 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
 @media (prefers-reduced-motion: no-preference) {
   /* It arrives from the header, the way the island grows out of the notch:
      a short drop and a scale, on the drawer curve. */
-  .island {
+  .island[data-enter] {
     animation: island-in var(--dur-sheet) var(--ease-drawer) both;
+  }
+  .island {
     transform-origin: 50% 0;
   }
   @keyframes island-in {
@@ -8242,7 +8244,7 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   }
   /* Each tick lands as one pulse of the dot. Remounted per change, so it
      replays; never loops. */
-  .island-dot {
+  .island-dot[data-pulse] {
     animation: island-tick 520ms var(--ease-out);
   }
   @keyframes island-tick {

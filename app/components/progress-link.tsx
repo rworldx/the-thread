@@ -17,6 +17,9 @@ import {
 const SAVED_KEY = "the-thread:saved-code";
 /** Fired by `ProgressRestore` so the island can say what a link brought back. */
 const RESTORED_EVENT = "the-thread:progress-restored";
+/** The code the reader closed the island at. Kept, so a refresh does not undo
+ *  the close; a new tick changes the code, and the island comes back. */
+const CLOSED_KEY = "the-thread:island-closed";
 
 /**
  * THE PROGRESS ISLAND: watched ticks that survive a cleared browser, said
@@ -58,7 +61,16 @@ export function ProgressIsland() {
   const [bump, setBump] = useState(0);
   const lastSize = useRef<number | null>(null);
 
-  useEffect(() => setSavedCode(storageGet(SAVED_KEY)), []);
+  /* LOADING A PAGE IS NOT AN EVENT. The island used to drop in, and its dot
+     pulse, on every refresh, because both animations ran on mount and the
+     island mounts after hydration. Motion here answers a tick: it plays only
+     once the count changes while the reader is on the page. */
+  const live = bump > 0;
+
+  useEffect(() => {
+    setSavedCode(storageGet(SAVED_KEY));
+    setClosedAt(storageGet(CLOSED_KEY));
+  }, []);
 
   useEffect(() => {
     if (!hydrated) return;
@@ -129,10 +141,16 @@ export function ProgressIsland() {
 
   return (
     <div className="island-dock">
-      <div className="island" data-state={state} role="region" aria-label={t("region")}>
+      <div
+        className="island"
+        data-state={state}
+        data-enter={live || undefined}
+        role="region"
+        aria-label={t("region")}
+      >
         {/* THE COUNT, on a dot that is the thread's own station. Red while
             the ticks exist only here; it goes quiet once they are saved. */}
-        <span className="island-dot" aria-hidden="true" key={bump} />
+        <span className="island-dot" data-pulse={live || undefined} aria-hidden="true" key={bump} />
         <p className="island-text" role="status" aria-live="polite">
           {flash ?? (
             <>
@@ -157,6 +175,7 @@ export function ProgressIsland() {
           onClick={() => {
             setFallback(null);
             setClosedAt(code);
+            storageSet(CLOSED_KEY, code);
           }}
           aria-label={t("close")}
         >
