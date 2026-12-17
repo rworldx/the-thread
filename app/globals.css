@@ -73,9 +73,17 @@
   --font-display: var(--font-archivo), system-ui, sans-serif;
   --font-body: var(--font-archivo), system-ui, sans-serif;
   --font-mono: var(--font-plex-mono), ui-monospace, monospace;
-  /* Thmanyah, with Noto behind it so a glyph the family lacks still renders. */
-  --font-ar-display: var(--font-thmanyah-display), var(--font-noto-naskh), serif;
-  --font-ar-body: var(--font-thmanyah-sans), var(--font-noto-sans-arabic), system-ui, sans-serif;
+  /* ARCHIVO FIRST, THEN THMANYAH. Archivo has no Arabic letters, so every
+     Arabic glyph falls through to Thmanyah, while a Latin word, a row label
+     like "S" or a number inside Arabic text is drawn in Archivo, the same as
+     on the English page. With Thmanyah first its own serif Latin letters
+     took over, and the same "S" looked like a different site in each
+     language. Noto stays behind for a glyph Thmanyah lacks.
+     The family is NAMED, not `var(--font-archivo)`: that variable also
+     carries "Archivo Fallback", a local Arial covering every code point,
+     and Arial has Arabic letters, so it would have drawn the Arabic. */
+  --font-ar-display: "Archivo", var(--font-thmanyah-display), var(--font-noto-naskh), serif;
+  --font-ar-body: "Archivo", var(--font-thmanyah-sans), var(--font-noto-sans-arabic), system-ui, sans-serif;
 
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
