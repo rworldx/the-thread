@@ -209,7 +209,9 @@ function merge(t: TitleSource): TitleSource {
  * title was upcoming, so Doomsday said "Out tomorrow" on 17 December to a
  * reader in Riyadh who had seen it the day before. The rule now is the
  * reader's: a title is released from the first day the public saw it,
- * anywhere in the world. So the EARLIER of the two full dates wins.
+ * anywhere in the world. So an earlier TMDB date wins, and so does a later
+ * one: that is a delay, and the nightly sync should carry it without anyone
+ * retyping the date. The typed date stands only when TMDB has none.
  *
  * Within reason. TMDB sometimes holds a festival screening years ahead, or a
  * wrong record (Black Panther's Quest at 2013 against a 2018 premiere). A
@@ -237,7 +239,9 @@ function pickReleaseDate(typed: string, fetched: string | null | undefined): str
   /* Once it is out, TMDB wins, as it always has: for old titles it is usually
      the more careful of the two (a pilot's first airing, not a re-run). */
   if (typed <= new Date().toISOString().slice(0, 10)) return fetched;
-  if (fetched >= typed) return typed;
+  /* A LATER fetched date is a delay, and TMDB hears of those first: the
+     typed date is the one that went stale. The nightly sync carries it. */
+  if (fetched >= typed) return fetched;
   const days = (Date.parse(typed) - Date.parse(fetched)) / 86_400_000;
   return days <= 30 ? fetched : typed;
 }
