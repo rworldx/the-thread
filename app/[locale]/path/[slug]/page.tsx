@@ -17,7 +17,6 @@ import { uiMessages, type UiMessages } from "@/lib/ui-messages";
 import { Poster } from "@/app/components/poster";
 import { SpoilerContext } from "@/app/components/shield";
 import { ThreadProgress, WatchedCheck } from "@/app/components/watched";
-import { ProgressLink } from "@/app/components/progress-link";
 import { Countdown } from "@/app/components/countdown";
 import { Pace } from "@/app/components/pace";
 import { CalendarPlan } from "@/app/components/calendar-plan";
@@ -426,7 +425,6 @@ export default async function PathPage({ params }: Params) {
             title={locale === "ar" ? target.titleAr : target.titleEn}
             showLabel
           />
-          <ProgressLink />
 
           {target.spoilerSafe && (
             <p className="spoiler-safe">{target.spoilerSafe[locale === "ar" ? "ar" : "en"]}</p>

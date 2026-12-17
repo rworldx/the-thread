@@ -11,7 +11,6 @@ import type { UiMessages } from "@/lib/ui-messages";
 import { mentionsOf } from "@/lib/mentions";
 import type { TitleSource } from "@/content/schema";
 import { ThreadProgress, WatchedCheck } from "@/app/components/watched";
-import { ProgressLink } from "@/app/components/progress-link";
 import { HideWatched } from "@/app/components/hide-watched";
 
 /**
@@ -67,7 +66,6 @@ export async function SagaTimeline({
       {/* The watched fill: the line turns solid red up to the furthest title
           you've ticked. It is the reader's progress, not their scroll. */}
       <ThreadProgress ids={mcu.map((x) => x.id)} />
-      <ProgressLink />
       <HideWatched ids={mcu.map((x) => x.id)} />
 
       <ol className="saga-list" role="list">

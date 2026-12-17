@@ -662,12 +662,18 @@
     "mcu": "See the MCU timeline"
   },
   "progressLink": {
+    "region": "Your progress",
+    "count": "{n} watched",
+    "notSaved": "Not saved yet",
+    "isSaved": "Saved",
+    "save": "Save link",
+    "saveAgain": "Copy again",
+    "copied": "Link copied. Open it on any device to bring your ticks back.",
+    "shared": "Sent. Open that link on any device to bring your ticks back.",
+    "close": "Hide until my next tick",
     "copyByHand": "Copy this link and keep it somewhere safe.",
-    "save": "Save my progress",
-    "saved": "Link copied. Open it on any device to bring your ticks back.",
     "shareTitle": "My progress on The Thread",
-    "restored": "{n, plural, one {Restored # watched title from your link.} other {Restored # watched titles from your link.}}",
-    "explain": "Your ticks live in this browser only. Keep this link to restore them anywhere."
+    "restored": "{n, plural, one {Restored # watched title from your link.} other {Restored # watched titles from your link.}}"
   },
   "calendar": {
     "add": "Add this plan to my calendar",

@@ -17,7 +17,7 @@ import { SiteNav } from "@/app/components/site-nav";
 import { HeadSettings } from "@/app/components/head-settings";
 import { ThreadMark } from "@/app/components/thread-mark";
 import { SettingsDismiss } from "@/app/components/settings-dismiss";
-import { ProgressRestore } from "@/app/components/progress-link";
+import { ProgressIsland, ProgressRestore } from "@/app/components/progress-link";
 
 /**
  * One export, not two — Next forbids `metadata` and `generateMetadata` in the
@@ -164,6 +164,7 @@ export default async function RootLayout({
             </div>
           </header>
           <ProgressRestore />
+          <ProgressIsland />
           {children}
           <footer>
             {/* Three columns and one legal line, replacing three stacked
