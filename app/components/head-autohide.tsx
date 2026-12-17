@@ -36,7 +36,11 @@ export function HeadAutoHide() {
       const menuOpen = document.querySelector(
         ".site-head [open], .site-head [aria-expanded='true']",
       );
-      if (!narrow.matches || !document.querySelector(".page-jump") || menuOpen || y < 120) {
+      /* Only once the page's name is ready to take the header's place: it
+         shows when the hero's h1 has gone up under the tab bar. Hiding the
+         header any earlier left the reader with no name at the top at all. */
+      const named = document.querySelector(".page-here[data-shown]");
+      if (!narrow.matches || !named || menuOpen || y < 120) {
         set(false);
       } else if (delta > 8) {
         set(true);
