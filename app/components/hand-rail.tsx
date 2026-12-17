@@ -46,18 +46,28 @@ function seeded(seed: number) {
 }
 
 /** Where each visible station's centre is, in the wrap's own pixels.
- *  `stop` is where the watched line ends: the station of the last ticked
- *  title, or, when "Hide watched" has folded that title away, the next
- *  station still showing, which is where the reader picks up. */
+ *
+ *  `stop` is where the watched line ends, and it follows THE ORDER, not the
+ *  ticks: the line runs through every title watched in an unbroken run from
+ *  the top and stops before the first one still to watch. Loki S1 ticked,
+ *  Logan not, Loki S2 ticked: the line ends at Loki S1, because Logan still
+ *  has to be seen before S2 makes sense. Optional titles never break the run.
+ *
+ *  `null` means nothing is ticked at all, and the line follows the reader. */
 function stations(wrap: HTMLElement): { pts: Pt[]; stop: number | null } {
   const out: Pt[] = [];
   const rows = [...wrap.querySelectorAll<HTMLElement>(ROWS)];
-  let last = -1;
-  rows.forEach((row, i) => {
-    if (row.querySelector('input[type="checkbox"]:checked')) last = i;
-  });
-  let stop: number | null = null;
-  let resumed = false;
+  const seen = rows.map(
+    (row) => row.querySelector('input[type="checkbox"]:checked') !== null,
+  );
+  /* The first title the reader still has to watch. */
+  let next = rows.findIndex(
+    (row, i) => !seen[i] && row.dataset.optional !== "true",
+  );
+  if (next === -1) next = rows.length;
+  const any = seen.some(Boolean);
+  let stop: number | null = any ? 0 : null;
+  let before = 0; // the last station drawn before `next`
   for (const [i, row] of rows.entries()) {
     if (row.offsetParent === null) continue; // hidden by "Hide watched"
     const cs = getComputedStyle(row, "::before");
@@ -77,10 +87,14 @@ function stations(wrap: HTMLElement): { pts: Pt[]; stop: number | null } {
       y += el.offsetTop;
     }
     out.push({ x, y });
-    if (i <= last) stop = y;
-    else if (!resumed && last >= 0 && rows[last]!.offsetParent === null) {
+    if (!any) continue;
+    if (i < next) {
+      before = y;
       stop = y;
-      resumed = true;
+    } else if (i === next && rows[next - 1]?.offsetParent === null) {
+      /* "Hide watched" folded the run away: end halfway to the title the
+         reader picks up at, so the line still points at it. */
+      stop = before + (y - before) / 2;
     }
   }
   return { pts: out, stop };
