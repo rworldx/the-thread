@@ -3304,7 +3304,7 @@ a:has(.portrait):focus-visible {
    name is the only one in full ink. A labelled ruler, not a signal meter. */
 .rank-thread {
   list-style: none;
-  margin: var(--space-3) 0 0;
+  margin: var(--space-2) 0 0;
   padding: 0;
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -3346,10 +3346,13 @@ a:has(.portrait):focus-visible {
 .rank-thread > li:has(~ li[data-here])::before {
   background: var(--color-ink-soft);
 }
+/* The lit node's name is the fact itself, so it is a step larger than the
+   rest of the ruler. */
 .rank-thread > li[data-here] {
   --node: 0.875rem;
   color: var(--color-ink);
-  font-weight: 600;
+  font-size: var(--text-sm);
+  font-weight: 700;
 }
 .rank-thread > li[data-here]::before {
   border: 2px solid var(--color-ink);
@@ -3394,12 +3397,8 @@ a:has(.portrait):focus-visible {
   display: grid;
   gap: var(--space-2) var(--space-4);
 }
-/* Two columns once the sheet is wide enough to keep each line one line. */
-@media (min-width: 30rem) {
-  .power-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
+/* One column at every width: two columns read across then down, so the eye
+   zig-zagged between them. Six short lines cost little height. */
 .power-list > li {
   position: relative;
   padding-inline-start: 1rem;

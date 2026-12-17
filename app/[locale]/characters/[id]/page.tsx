@@ -279,15 +279,17 @@ export default async function CharacterPage({ params }: Params) {
             )}
             {/* THE RANK, a row of the sheet like every other fact, and only
                 for someone who has one. Marvel's own published scale, never a
-                power score invented here. Under the word, the whole scale as a
-                thread of six nodes, lowest first, with this one's node lit. */}
+                power score invented here. The whole scale as a thread of six
+                named nodes, lowest first, with this one's node lit. */}
             {c.mutantClass && (
               <div className="char-rank" data-class={c.mutantClass}>
                 <dt>{t("characters.mutantClass")}</dt>
                 <dd>
-                  <strong>
+                  {/* The word once, on its node. Screen readers get it here
+                      instead of six names in a row. */}
+                  <span className="sr-only">
                     {t(`characters.mutantClass_.${c.mutantClass}`)}
-                  </strong>
+                  </span>
                   <ol className="rank-thread" aria-hidden="true">
                     {RANKS.map((r) => (
                       <li
