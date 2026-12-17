@@ -93,7 +93,8 @@
     "showFewer": "Show fewer",
     "showAll": "Show all {n}",
     "director": "Director",
-    "creator": "Creator"
+    "creator": "Creator",
+    "viewLarger": "View {name} larger"
   },
   "editorNote": {
     "signature": "- Ed."

@@ -93,7 +93,8 @@
     "showFewer": "عرض أقل",
     "showAll": "عرض الكل ({n})",
     "director": "المخرج",
-    "creator": "صانع العمل"
+    "creator": "صانع العمل",
+    "viewLarger": "عرض {name} بحجم أكبر"
   },
   "editorNote": {
     "signature": "- المحرّر"

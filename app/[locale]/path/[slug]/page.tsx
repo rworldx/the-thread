@@ -54,6 +54,7 @@ import {
 import { Trailers } from "@/app/components/trailers";
 import { Ratings } from "@/app/components/ratings";
 import { Gallery } from "@/app/components/gallery";
+import { ImageViewer } from "@/app/components/image-viewer";
 import { Portrait } from "@/app/components/portrait";
 import { Avatar, SplitAvatar } from "@/app/components/avatar";
 import { Collapsible } from "@/app/components/collapsible";
@@ -456,13 +457,37 @@ export default async function PathPage({ params }: Params) {
         )}
         {/* The ONE priority image on this page — the LCP element (§14.5).
             Everything else is native lazy; eight preloads make LCP worse. */}
-        <Poster
-          title={target}
-          posterPath={posterOf(target.id)}
-          size="hero"
-          priority
-          locale={locale}
-        />
+        {/* A press opens the poster large (w780, fetched on open). */}
+        {posterOf(target.id) ? (
+          <ImageViewer
+            className="hero-art"
+            sources={imageSources(
+              `https://image.tmdb.org/t/p/w780${posterOf(target.id)}`,
+              780,
+              [],
+              { exact: true },
+            )}
+            alt={name(target)}
+            width={780}
+            height={1170}
+          >
+            <Poster
+              title={target}
+              posterPath={posterOf(target.id)}
+              size="hero"
+              priority
+              locale={locale}
+            />
+          </ImageViewer>
+        ) : (
+          <Poster
+            title={target}
+            posterPath={posterOf(target.id)}
+            size="hero"
+            priority
+            locale={locale}
+          />
+        )}
 
         <div className="title-hero-body">
           {/* THE TITLE IS THE HEADLINE; "Your path to" is its lead-in. As one

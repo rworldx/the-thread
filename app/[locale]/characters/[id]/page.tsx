@@ -17,6 +17,8 @@ import { CastViewer } from "@/app/components/cast-viewer";
 import { ArrowIcon } from "@/app/components/icons";
 import { BackLink } from "@/app/components/back-link";
 import { PageJump, type ViewOption } from "@/app/components/page-jump";
+import { ImageViewer } from "@/app/components/image-viewer";
+import { imageSources } from "@/image-loader";
 import type { RelationKind } from "@/content/character-schema";
 import { social } from "@/lib/page-meta";
 
@@ -112,9 +114,10 @@ export default async function CharacterPage({ params }: Params) {
           actor: p.actor,
           photo: prev?.photo ?? p.actorPhoto,
           count: (prev?.count ?? 0) + 1,
+          titleIds: [...(prev?.titleIds ?? []), p.titleId],
         });
         return acc;
-      }, new Map<string, { actor: string; photo: string | null; count: number }>())
+      }, new Map<string, { actor: string; photo: string | null; count: number; titleIds: string[] }>())
       .values(),
   ].sort((a, b) => b.count - a.count);
 
@@ -159,16 +162,29 @@ export default async function CharacterPage({ params }: Params) {
       {/**
        * THE SAME HERO AS A TITLE'S PAGE.
        *
-       * The art where the poster stands,, the role as the lead-in above the name (as
+       * The art where the poster stands, the role as the lead-in above the name (as
        * "Your path to" is on a title), and the origin as the hook under it.
        * One layout for both kinds of page, so moving between a film and
        * its people does not feel like changing sites.
        */}
       <header className="title-hero char-hero">
         {/* The ONE priority image on this page, and it is the CHARACTER. */}
-        <div className="char-hero-art">
-          <Avatar src={c.image} name={ar ? c.nameAr : c.nameEn} priority />
-        </div>
+        {/* A press opens the art large. */}
+        {c.image ? (
+          <ImageViewer
+            className="hero-art"
+            sources={largeArt(c.image)}
+            alt={ar ? c.nameAr : c.nameEn}
+            width={780}
+            height={1170}
+          >
+            <Avatar src={c.image} name={ar ? c.nameAr : c.nameEn} priority />
+          </ImageViewer>
+        ) : (
+          <div className="hero-art">
+            <Avatar src={c.image} name={ar ? c.nameAr : c.nameEn} priority />
+          </div>
+        )}
 
         <div className="title-hero-body">
           <h1 className="title-hero-h1">
@@ -406,29 +422,67 @@ export default async function CharacterPage({ params }: Params) {
                 href: null,
               }))}
             >
+              {/**
+               * A ROW PER ACTOR: the face, then the posters of what they
+               * played it in. "5 titles" said how many and not which; the
+               * row answers both, and each poster goes to that title.
+               */}
               <Collapsible
-                className="portrayal-fold"
-                hidden={faces.length - 8}
+                className="face-fold"
+                hidden={faces.length - 4}
                 label={t("title.showAll", { n: faces.length })}
                 openLabel={t("title.showFewer")}
               >
-                <ul className="portrayal-grid" role="list">
+                <ul className="face-rows" role="list">
                   {faces.map((f, i) => (
-                    <li key={f.actor}>
+                    <li key={f.actor} className="face-row">
                       <button
                         type="button"
-                        className="cast-link"
+                        className="cast-link face-row-who"
                         data-cast={i}
                         aria-haspopup="dialog"
                       >
                         <Portrait src={f.photo} alt="" name={f.actor} />
-                        <span className="portrayal-actor">
-                          <bdi>{f.actor}</bdi>
-                        </span>
-                        <span className="portrayal-count tabular">
-                          {t("characters.appearanceCount", { n: f.count })}
+                        <span className="face-row-name">
+                          <span className="portrayal-actor">
+                            <bdi>{f.actor}</bdi>
+                          </span>
+                          <span className="portrayal-count tabular">
+                            {t("characters.appearanceCount", { n: f.count })}
+                          </span>
                         </span>
                       </button>
+                      <ol className="face-titles" role="list">
+                        {[...new Set(f.titleIds)]
+                          .map((id) => byId.get(id))
+                          .filter((x): x is NonNullable<typeof x> => Boolean(x))
+                          .sort((x, y) =>
+                            x.releaseDate.localeCompare(y.releaseDate),
+                          )
+                          .map((x) => (
+                            <li key={x.id}>
+                              <Link
+                                href={`/${locale}/path/${x.id}`}
+                                className="face-title"
+                              >
+                                <Poster
+                                  title={x}
+                                  posterPath={posterOf(x.id)}
+                                  size="panel"
+                                  locale={locale}
+                                />
+                                <span className="face-title-name">
+                                  <bdi lang={ar ? "ar" : "en"}>
+                                    {ar ? x.titleAr : x.titleEn}
+                                  </bdi>
+                                </span>
+                                <span className="face-title-year tabular">
+                                  {x.releaseDate.slice(0, 4)}
+                                </span>
+                              </Link>
+                            </li>
+                          ))}
+                      </ol>
                     </li>
                   ))}
                 </ul>
@@ -477,6 +531,13 @@ export default async function CharacterPage({ params }: Params) {
       )}
     </main>
   );
+}
+
+/* The large art for the viewer. The superhero-api set publishes `lg` beside
+   the `md` the page shows; the smaller one stays as the fallback. */
+function largeArt(src: string): string[] {
+  const lg = src.replace("/api/images/md/", "/api/images/lg/");
+  return imageSources(lg, 780, lg === src ? [] : [src]);
 }
 
 export const generateMetadata = social(
