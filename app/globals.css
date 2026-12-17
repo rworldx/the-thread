@@ -1471,7 +1471,20 @@ a:has(.poster):focus-visible {
   min-inline-size: 0;
 }
 
+/* SMALLER, NOT GONE. The poster used to drop out below 18rem, which is every
+   card on a phone narrower than about 390px: a 360px Android or a 375px
+   iPhone got a thread of bare titles, on a site whose argument is that the
+   posters are the product. It shrinks instead, and only leaves when the card
+   is too narrow for a poster and a readable title side by side. */
 @container card (max-width: 18rem) {
+  .panel-card {
+    gap: var(--space-2);
+  }
+  .panel-card .poster[data-size="panel"] {
+    inline-size: 56px;
+  }
+}
+@container card (max-width: 11rem) {
   .panel-card {
     grid-template-columns: 1fr;
   }
