@@ -5074,19 +5074,31 @@ a:has(.avatar):focus-visible {
    =========================================================================== */
 
 body > footer {
-  padding-block: var(--space-7) var(--space-6);
+  /* Less air above the mark on a phone: it was ~100px of nothing. */
+  padding-block: var(--space-6) var(--space-6);
   margin-block-start: var(--space-7);
   border-block-start: 1px solid var(--color-hairline);
 }
+/* On a phone the mark takes the full width and the two link lists sit side by
+   side under it, instead of stacking into a 180px-longer column. */
 .footer-grid {
   display: grid;
-  gap: var(--space-5);
-  grid-template-columns: 1fr;
+  gap: var(--space-5) var(--space-4);
+  grid-template-columns: 1fr 1fr;
+}
+.footer-grid > :first-child {
+  grid-column: 1 / -1;
 }
 @media (min-width: 48rem) {
   .footer-grid {
     grid-template-columns: 1.4fr 1fr 1fr;
     gap: var(--space-6);
+  }
+  .footer-grid > :first-child {
+    grid-column: auto;
+  }
+  body > footer {
+    padding-block-start: var(--space-7);
   }
 }
 .footer-mark {
@@ -6659,23 +6671,47 @@ body > footer {
  * The rule underneath is the accent, cut to the width of the name: an ink line
  * under a signature, not a border on a box.
  */
+/* The signature at the start, the other language at the end, one row. */
+.footer-end {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-block-start: var(--space-5);
+}
+.footer-lang {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding-inline: var(--space-3);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-control);
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+  text-decoration: none;
+}
+.footer-lang[lang="ar"] {
+  font-family: var(--font-ar-body);
+}
+.footer-lang:hover {
+  color: var(--color-ink);
+  border-color: var(--color-ink-faint);
+}
 .signature {
   display: flex;
   align-items: baseline;
   gap: var(--space-2);
-  margin-block-start: var(--space-5);
+  margin: 0;
 }
+/* Sentence case in the site's own face: the spaced capitals were the label
+   style dropped everywhere else, and read colder than the hand beside them. */
 .signature-lead {
-  font-family: var(--font-mono);
-  font-size: var(--step-data);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  font-size: var(--text-sm);
   color: var(--color-ink-faint);
 }
 .signature-lead:lang(ar) {
   font-family: var(--font-ar-body);
-  text-transform: none;
-  letter-spacing: normal;
 }
 .signature-name {
   font-family: var(--font-signature), cursive;

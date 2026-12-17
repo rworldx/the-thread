@@ -17,6 +17,7 @@ import "../poster-tints.css";
 import { SiteNav } from "@/app/components/site-nav";
 import { HeadSettings } from "@/app/components/head-settings";
 import { ThreadMark } from "@/app/components/thread-mark";
+import { LocaleSwitch } from "@/app/components/locale-switch";
 import { SettingsDismiss } from "@/app/components/settings-dismiss";
 import { ProgressIsland, ProgressRestore } from "@/app/components/progress-link";
 
@@ -207,7 +208,9 @@ export default async function RootLayout({
                 </ul>
               </div>
             </div>
-            <p className="footer-legal">{t("disclaimer")}</p>
+            <p className="footer-legal">
+              {t("copyright", { year: new Date().getFullYear() })} {t("disclaimer")}
+            </p>
 
             {/**
              * THE ONE FIRST-PERSON LINE on the whole site.
@@ -217,10 +220,15 @@ export default async function RootLayout({
              * weight of the same grotesk as the disclaimer above it — the only
              * script face in the type system, used once.
              */}
-            <p className="signature">
-              <span className="signature-lead">{t("designedByLead")}</span>
-              <span className="signature-name">Rashid</span>
-            </p>
+            <div className="footer-end">
+              <p className="signature">
+                <span className="signature-lead">{t("designedByLead")}</span>
+                <span className="signature-name">Rashid</span>
+              </p>
+              {/* The other language, spelled out in itself, where people look
+                  for it: the bottom of the page. */}
+              <LocaleSwitch locale={locale} full />
+            </div>
           </footer>
         </NextIntlClientProvider>
       </body>

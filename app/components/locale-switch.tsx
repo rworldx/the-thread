@@ -23,7 +23,14 @@ import { LOCALES, isLocale, type Locale } from "@/lib/locales";
  * `usePathname` is the only reason this is a client component. It cannot be
  * done on the server because the layout does not know which route rendered it.
  */
-export function LocaleSwitch({ locale }: { locale: string }) {
+export function LocaleSwitch({
+  locale,
+  full = false,
+}: {
+  locale: string;
+  /** The footer spells the language out; the header uses one letter. */
+  full?: boolean;
+}) {
   const t = useTranslations("locale");
   const pathname = usePathname();
   const router = useRouter();
@@ -41,7 +48,7 @@ export function LocaleSwitch({ locale }: { locale: string }) {
 
   return (
     <Link
-      className="locale-switch"
+      className={full ? "footer-lang" : "locale-switch"}
       href={href}
       lang={other}
       hrefLang={other}
@@ -51,7 +58,7 @@ export function LocaleSwitch({ locale }: { locale: string }) {
       {/* The label is the language you would GET, written in that language.
           "AR" set in Latin on an English page tells an Arabic reader nothing;
           "ع" is legible to exactly the person who wants it. */}
-      {other === "ar" ? "ع" : "EN"}
+      {full ? (other === "ar" ? "العربية" : "English") : other === "ar" ? "ع" : "EN"}
     </Link>
   );
 }
