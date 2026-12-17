@@ -2383,11 +2383,18 @@ a:has(.poster):focus-visible {
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  min-block-size: 3.75rem;
-  padding: var(--space-2);
+  /* One inset on every side of the mark, so the logo sits in the tile the
+     way an icon sits in a squircle: 10px above, below and beside it. The
+     tile's height is the logo's plus that, never a min-height that left
+     14px above and 9px beside. */
+  --wtw-inset: 0.625rem;
+  --wtw-mark: 2.25rem;
+  padding: var(--wtw-inset);
   padding-inline-end: 0.75rem;
   border: 1px solid var(--color-hairline);
-  border-radius: var(--radius-control);
+  /* CONCENTRIC: outer radius = the mark's radius + the inset, so the tile's
+     corner and the logo's corner share a centre instead of fighting. */
+  border-radius: calc(var(--wtw-mark) * 0.225 + var(--wtw-inset));
   background: var(--color-surface);
   color: var(--color-ink);
   text-decoration: none;
@@ -2432,15 +2439,18 @@ a.wtw-provider:focus-visible {
     grid-column: 1 / -1;
   }
 }
-.wtw-provider[data-first] .wtw-logo {
-  inline-size: 3rem;
-  block-size: 3rem;
+.wtw-provider[data-first] {
+  --wtw-mark: 3rem;
 }
 .wtw-logo {
   flex: none;
-  inline-size: 2.25rem;
-  block-size: 2.25rem;
-  border-radius: 0.5rem;
+  inline-size: var(--wtw-mark);
+  block-size: var(--wtw-mark);
+  aspect-ratio: 1;
+  /* A PROPORTION, not 8px: an app icon's corner is about 22% of its side,
+     and a fixed radius made the 48px Disney+ mark squarer than the 36px
+     ones beside it. Same shape at every size now. */
+  border-radius: 22.5%;
   object-fit: cover;
   /* Netflix and HBO Max are black squares; on the dark page their edge
      vanished and the tile read as a hole. A hairline inside keeps the shape. */
@@ -2499,9 +2509,11 @@ a.wtw-provider:focus-visible {
   .wtw-out {
     display: none;
   }
-  .wtw-logo {
-    inline-size: 2rem;
-    block-size: 2rem;
+  .wtw-provider {
+    --wtw-mark: 2rem;
+  }
+  .wtw-provider[data-first] {
+    --wtw-mark: 2.75rem;
   }
 }
 .wtw-none,

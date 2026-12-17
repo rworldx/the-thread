@@ -72,6 +72,7 @@ export async function WhereToWatch({
                   <img
                     className="wtw-logo"
                     src={`https://image.tmdb.org/t/p/w92${s.logo}`}
+                    srcSet={`https://image.tmdb.org/t/p/w92${s.logo} 1x, https://image.tmdb.org/t/p/w185${s.logo} 2x`}
                     alt=""
                     width={40}
                     height={40}
