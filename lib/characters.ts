@@ -201,6 +201,15 @@ function build(): Character[] {
             fired.add(`${id}/${t.id}`);
             continue;
           }
+          /* The credit is announced but one of its roles is not: Isaac
+             Robinson-Smith is Bishop in the open and T'Chaka in the finale.
+             The credit stays in the cast; the extra role goes behind the
+             switch, not onto T'Chaka's page. */
+          if (
+            isOut(t.id) &&
+            SURPRISES[t.id]?.some((h) => h.extra && h.actor === credit.actor && h.character === id)
+          )
+            continue;
           if (!seenHere.has(id)) {
             seenHere.add(id);
             appearances.set(id, [...(appearances.get(id) ?? []), t.id]);

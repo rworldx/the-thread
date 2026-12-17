@@ -11,6 +11,8 @@
  * `character` is the corpus character the reveal links to. `actor` must match
  * the TMDB credit's spelling when there is one; when TMDB has no credit, the
  * entry still shows, with the actor's photo from any other title they are in.
+ * An empty `actor` is a silent cameo: the character is on screen and nobody
+ * voices them (X-Men '97's finale), so no "Played by" line is shown.
  *
  * Only a title that is out can have a surprise. A new credit on an unreleased
  * title is news, and the nightly sync catches surprises on new releases on its
@@ -23,6 +25,9 @@ export interface Surprise {
       (Robert Downey Jr. is Doom in Doomsday, and also a Tony Stark). The
       credit stays in the cast; only this role is a surprise. */
   extra?: true;
+  /** Words to cut from that announced credit where it names the surprise
+      ("King T'Chaka" in "Bishop / King T'Chaka (voice)"). */
+  hide?: string;
 }
 
 export const SURPRISES: Record<string, Surprise[]> = {
@@ -32,7 +37,10 @@ export const SURPRISES: Record<string, Surprise[]> = {
   "thor-the-dark-world": [{ character: "the-collector", actor: "Benicio del Toro" },
     { character: "captain-america", actor: "Chris Evans" }],
   "guardians-of-the-galaxy": [{ character: "howard-the-duck", actor: "Seth Green" }],
-  "spider-man-far-from-home": [{ character: "j-jonah-jameson", actor: "J.K. Simmons" }],
+  "spider-man-far-from-home": [
+    { character: "j-jonah-jameson", actor: "J.K. Simmons" },
+    { character: "talos", actor: "Ben Mendelsohn" },
+  ],
   "wandavision-s1": [{ character: "quicksilver", actor: "Evan Peters" }],
   "loki-s1": [{ character: "he-who-remains", actor: "Jonathan Majors" }],
   "shang-chi-and-the-legend-of-the-ten-rings": [
@@ -46,7 +54,10 @@ export const SURPRISES: Record<string, Surprise[]> = {
   ],
   "hawkeye-s1": [{ character: "kingpin", actor: "Vincent D'Onofrio" }],
   venom: [{ character: "carnage", actor: "Woody Harrelson" }],
-  "venom-let-there-be-carnage": [{ character: "spider-man-tom", actor: "Tom Holland" }],
+  "venom-let-there-be-carnage": [
+    { character: "spider-man-tom", actor: "Tom Holland" },
+    { character: "j-jonah-jameson", actor: "J.K. Simmons" },
+  ],
   "spider-man-no-way-home": [
     { character: "spider-man-tobey", actor: "Tobey Maguire" },
     { character: "spider-man-andrew", actor: "Andrew Garfield" },
@@ -66,6 +77,7 @@ export const SURPRISES: Record<string, Surprise[]> = {
   "the-marvels": [
     { character: "kate-bishop", actor: "Hailee Steinfeld" },
     { character: "beast", actor: "Kelsey Grammer" },
+    { character: "binary", actor: "Lashana Lynch" },
   ],
   "deadpool-and-wolverine": [
     { character: "x-23", actor: "Dafne Keen" },
@@ -75,13 +87,23 @@ export const SURPRISES: Record<string, Surprise[]> = {
     { character: "human-torch", actor: "Chris Evans" },
     { character: "wolverine", actor: "Henry Cavill" },
   ],
-  "agatha-all-along-s1": [{ character: "death", actor: "Aubrey Plaza" }],
+  "agatha-all-along-s1": [
+    { character: "death", actor: "Aubrey Plaza" },
+    { character: "wiccan", actor: "Joe Locke" },
+  ],
   "ironheart-s1": [{ character: "mephisto", actor: "Sacha Baron Cohen" }],
   "avengers-doomsday": [
     // The opening scene, beside Wolverine.
     { character: "deadpool", actor: "Ryan Reynolds" },
     // A Tony Stark variant, at the end.
     { character: "iron-man", actor: "Robert Downey Jr.", extra: true },
+    { character: "hulk", actor: "Mark Ruffalo" },
+    { character: "doctor-strange", actor: "Benedict Cumberbatch" },
+    { character: "wong", actor: "Benedict Wong" },
+    { character: "captain-marvel", actor: "Brie Larson" },
+    { character: "monica-rambeau", actor: "Teyonah Parris" },
+    { character: "spider-man-tom", actor: "Tom Holland" },
+    { character: "odin", actor: "Anthony Hopkins" },
   ],
   /* From the deep-research pass (Dec 2026): uncredited mid- and
      post-credits scenes and secret returns, each checked against a source.
@@ -108,7 +130,11 @@ export const SURPRISES: Record<string, Surprise[]> = {
     { character: "loki", actor: "Tom Hiddleston" },
     { character: "mobius", actor: "Owen Wilson" },
   ],
-  "spider-man-brand-new-day": [{ character: "jean-grey", actor: "Sadie Sink" }],
+  "spider-man-brand-new-day": [
+    { character: "jean-grey", actor: "Sadie Sink" },
+    { character: "yelena-belova", actor: "Florence Pugh" },
+    { character: "aunt-may", actor: "Marisa Tomei" },
+  ],
   "x-men-first-class": [
     { character: "wolverine", actor: "Hugh Jackman" },
     { character: "mystique", actor: "Rebecca Romijn" },
@@ -120,4 +146,53 @@ export const SURPRISES: Record<string, Surprise[]> = {
   ],
   "x-men-days-of-future-past": [{ character: "beast", actor: "Kelsey Grammer" }],
   "deadpool-2": [{ character: "vanisher", actor: "Brad Pitt" }],
+  /* From the second research pass: animation, Sony and the TV shows. */
+  "spider-man-across-the-spider-verse": [
+    { character: "prowler", actor: "Donald Glover" },
+    { character: "spider-man-andrew", actor: "Andrew Garfield" },
+    { character: "spider-man-tobey", actor: "Tobey Maguire" },
+    { character: "j-jonah-jameson", actor: "J.K. Simmons" },
+  ],
+  "x-men-97": [
+    { character: "bastion", actor: "Theo James" },
+    { character: "captain-america", actor: "Josh Keaton" },
+    /* Bishop is his announced part; T'Chaka is the finale's surprise. */
+    { character: "tchaka", actor: "Isaac Robinson-Smith", extra: true, hide: "T'Chaka" },
+    { character: "spider-man", actor: "" },
+    { character: "iron-man", actor: "" },
+    { character: "daredevil", actor: "" },
+    { character: "doctor-strange", actor: "" },
+  ],
+  "jessica-jones-s3": [{ character: "luke-cage", actor: "Mike Colter" }],
+  "agent-carter": [{ character: "arnim-zola", actor: "Toby Jones" }],
+  "agents-of-shield": [
+    { character: "nick-fury", actor: "Samuel L. Jackson" },
+    { character: "mister-hyde", actor: "Kyle MacLachlan" },
+  ],
+  /* From the MCU research pass: secret returns, credits scenes and
+     hidden identities (Joe Locke was credited only as "Teen"). */
+  "thor": [
+    { character: "nick-fury", actor: "Samuel L. Jackson" },
+  ],
+  "guardians-of-the-galaxy-vol-2": [
+    { character: "mainframe", actor: "Miley Cyrus" },
+  ],
+  "avengers-endgame": [
+    { character: "alexander-pierce", actor: "Robert Redford" },
+    { character: "the-ancient-one", actor: "Tilda Swinton" },
+    { character: "frigga", actor: "Rene Russo" },
+    { character: "jane-foster", actor: "Natalie Portman" },
+    { character: "howard-stark", actor: "John Slattery" },
+    { character: "peggy-carter", actor: "Hayley Atwell" },
+    { character: "harley-keener", actor: "Ty Simpkins" },
+  ],
+  "the-falcon-and-the-winter-soldier-s1": [
+    { character: "valentina", actor: "Julia Louis-Dreyfus" },
+  ],
+  "captain-america-brave-new-world": [
+    { character: "winter-soldier", actor: "Sebastian Stan" },
+  ],
+  "daredevil-born-again-s2": [
+    { character: "luke-cage", actor: "Mike Colter" },
+  ],
 };

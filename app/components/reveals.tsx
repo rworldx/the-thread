@@ -121,7 +121,7 @@ export function Reveals({
                   <bdi lang={ar ? undefined : "en"}>{ar ? r.ar : r.en}</bdi>
                 </span>
                 <span className="appearance-year tabular">{r.year}</span>
-                <span className="appearance-actor">{line(r.actor, "en")}</span>
+                {r.actor && <span className="appearance-actor">{line(r.actor, "en")}</span>}
               </Link>
             </li>
           ))}
@@ -137,7 +137,8 @@ export function Reveals({
       <div className="reveals" role="region" aria-label={labels.heading}>
         <h3 className="reveals-heading">{labels.heading}</h3>
         <ul className="cast-rail reveals-list" role="list">
-          {list.map((r) => (
+          {/* A silent cameo has a character and no actor, so it is not cast. */}
+          {list.filter((r) => r.actor).map((r) => (
             <li key={`${r.id ?? r.credit}-${r.actor}`} className="cast-credit">
               <Portrait src={r.actorPhoto} alt="" />
               <span className="cast-actor">{r.actor}</span>
@@ -170,7 +171,7 @@ export function Reveals({
               <span className="face-stack-name">{name}</span>
               {/* A performance already names its actor ("Spider-Man (Tobey
                   Maguire)"); saying it twice is noise. */}
-              {!r.baseImage && <span className="reveals-actor">{line(r.actor, "en")}</span>}
+              {!r.baseImage && r.actor && <span className="reveals-actor">{line(r.actor, "en")}</span>}
             </>
           );
           return (

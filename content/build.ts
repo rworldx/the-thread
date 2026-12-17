@@ -461,7 +461,22 @@ export function hasReveals(id: string): boolean {
 
 /** The cast as announced: what a page shows without asking. */
 export function shownCastOf(id: string): CastCredit[] {
-  return castOf(id).filter((c) => !isReveal(id, c.actor));
+  const out = isOut(id);
+  return castOf(id)
+    .filter((c) => !isReveal(id, c.actor))
+    .map((c) => {
+      /* An announced credit can still name the surprise in passing: "Bishop
+         / King T'Chaka (voice)". The announced part stays; the words
+         `hide` names are cut from the line. */
+      const hide = out
+        ? (SURPRISES[id] ?? []).filter((h) => h.extra && h.hide && h.actor === c.actor)
+        : [];
+      if (hide.length === 0) return c;
+      const kept = c.character
+        .split(" / ")
+        .filter((seg) => !hide.some((h) => seg.includes(h.hide!)));
+      return { ...c, character: kept.join(" / ") };
+    });
 }
 
 /** The reveals, in billing order. */

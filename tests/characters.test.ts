@@ -187,10 +187,12 @@ describe("C. the character corpus", () => {
     /* 252. Clea, Death, Starfox and the Vanisher are on screen only as
        surprises — the end of Multiverse of Madness, the end of Agatha, the
        Eternals mid-credits, Brad Pitt's second in Deadpool 2 — and
-       Toussaint, 253, the end of Wakanda Forever — and a
+       Toussaint, 253, the end of Wakanda Forever — and Mister Hyde and
+       Binary, 254, Agents of S.H.I.E.L.D.'s hidden Doctor and the Marvels
+       mid-credits — and a
        surprise is not an appearance (`isReveal`). Their titles are behind
        the spoiler switch on their pages. */
-    expect(offScreen).toHaveLength(253);
+    expect(offScreen).toHaveLength(254);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);
