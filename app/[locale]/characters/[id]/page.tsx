@@ -348,7 +348,7 @@ export default async function CharacterPage({ params }: Params) {
           >
             <Collapsible
               className="portrayal-fold"
-              hidden={faces.length - 6}
+              hidden={faces.length - 8}
               label={t("title.showAll", { n: faces.length })}
               openLabel={t("title.showFewer")}
             >
