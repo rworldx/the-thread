@@ -478,10 +478,6 @@ export default async function CharacterPage({ params }: Params) {
                               <bdi>{f.actor}</bdi>
                             </span>
                           </button>
-                          <ModeTag
-                            mode={mode}
-                            label={t(`characters.mode_.${mode}`)}
-                          />
                           <button
                             type="button"
                             className="face-titles-open tabular"

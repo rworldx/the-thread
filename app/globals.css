@@ -4707,9 +4707,6 @@ a:has(.avatar):focus-visible {
 .mode-tag[data-mode="both"] .mode-tag-icons svg:last-child {
   color: var(--color-red-ink);
 }
-.face-card > .mode-tag {
-  margin-block-start: var(--space-1);
-}
 
 /* The count is the button: text with a chevron and a quiet underline, not a
    second box. Its target still reaches 44px tall. */
@@ -4718,7 +4715,7 @@ a:has(.avatar):focus-visible {
   align-items: center;
   gap: 0.25rem;
   min-block-size: 2.75rem;
-  margin-block-start: -0.375rem;
+  margin-block-start: -0.5rem;
   padding: 0;
   border: 0;
   background: none;
