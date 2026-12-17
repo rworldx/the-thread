@@ -40,7 +40,9 @@ export function BudgetPlanner({
   return (
     <div className="budget">
       <h3 className="budget-heading">{t("heading")}</h3>
-      <p className="budget-lead">{t("lead")}</p>
+      {/* Read out with the question; on screen the chips explain
+          themselves, and a paragraph here made a box out of one row. */}
+      <p className="budget-lead sr-only">{t("lead")}</p>
       <div
         role="radiogroup"
         aria-label={t("heading")}

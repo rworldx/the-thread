@@ -725,7 +725,7 @@
     "name": "Watch plan: {title}"
   },
   "budget": {
-    "heading": "Short on time?",
+    "heading": "How many hours do you have?",
     "lead": "Pick the hours you have. You’ll get what matters most for this one, in watch order, leaving out what you’ve ticked.",
     "option": "{n} hours",
     "summary": "{n, plural, one {# title} other {# titles}} · {h}h {m}m",

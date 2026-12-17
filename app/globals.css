@@ -1244,6 +1244,57 @@ a:has(.poster):focus-visible {
     font-size: var(--text-base, 1rem);
   }
 }
+/* What the reader does to this title, on one row. The context, once opened,
+   is a paragraph, so it takes the full width under the checkbox. */
+.title-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  margin-block-start: var(--space-3);
+}
+.title-hero-actions > * {
+  margin: 0;
+}
+.title-hero-actions > .spoiler-context:not(.is-hidden) {
+  flex-basis: 100%;
+}
+/**
+ * ON A WIDE SCREEN THE HERO IS TWO COLUMNS BESIDE THE POSTER.
+ *
+ * One column of text at 1440 left the right half of the screen empty, and the
+ * verdict sat far below the name. Now what the title IS (names, hook, facts)
+ * reads on the left, and what to DO about it (scores, the verdict, Watched)
+ * on the right, both in the first screen.
+ */
+@media (min-width: 75rem) {
+  .title-hero-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    grid-template-areas:
+      "name ratings"
+      "ar answer"
+      "hook answer"
+      "meta actions"
+      ". actions";
+    grid-template-rows: auto auto auto auto 1fr;
+    column-gap: var(--space-6);
+    align-items: start;
+  }
+  .title-hero-body > .title-hero-h1 { grid-area: name; }
+  .title-hero-body > .panel-title-ar { grid-area: ar; }
+  .title-hero-body > .spoiler-safe { grid-area: hook; }
+  .title-hero-body > .panel-meta { grid-area: meta; }
+  .title-hero-body > .ratings {
+    grid-area: ratings;
+    margin-block-start: 0;
+  }
+  .title-hero-body > .title-answer {
+    grid-area: answer;
+    margin-block-start: 0;
+  }
+  .title-hero-body > .title-hero-actions { grid-area: actions; }
+}
 /* On a wide screen the poster stays beside the column as it scrolls, instead
    of ending halfway down and leaving a hole under it. */
 @media (min-width: 48rem) {
@@ -1278,6 +1329,11 @@ a:has(.poster):focus-visible {
 .title-answer strong {
   font-weight: 600;
 }
+/* The claim takes its own line; the price and the way to the complete path
+   share the next one, instead of a line each. */
+.title-answer-jump {
+  flex-basis: 100%;
+}
 /* The price, BESIDE the claim as a tag rather than a stray line under it. A
    tag wraps whole, so no separator is ever stranded at a line end. Data, so
    it is set as data. */
@@ -1297,8 +1353,7 @@ a:has(.poster):focus-visible {
 /* The way to the complete path, under the short one's price. A quiet second
    option: body size and soft ink, so the essentials stay the answer. */
 .title-answer-alt {
-  display: block;
-  flex-basis: 100%;
+  display: inline;
   font-size: var(--step-body);
   font-weight: 400;
   letter-spacing: 0;
@@ -6292,6 +6347,33 @@ body > footer {
   font-weight: 600;
 }
 
+/* On a wide screen the director stands at the head of the same row as the
+   cast, under their own label, instead of alone on a row of their own. */
+@media (min-width: 48rem) {
+  .cast-people {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: var(--space-5);
+    align-items: start;
+  }
+  .cast-people > .authorship {
+    margin: 0;
+    padding-inline-end: var(--space-5);
+    border-inline-end: 1px solid var(--color-hairline);
+  }
+  .cast-people > .authorship .author-list {
+    flex-direction: column;
+  }
+  .cast-people > .authorship .author-list > li {
+    inline-size: 9rem;
+  }
+  .cast-people .cast-subhead {
+    margin-block-start: 0;
+    padding-block-start: 0;
+    border-block-start: 0;
+    margin-block-end: var(--space-2);
+  }
+}
 /* The split inside the cast section: who made it, then who is in it. The rule
    is what separates them — one section, two claims. */
 .authorship {
@@ -7690,16 +7772,25 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
    plain numbered list. Quiet by design: it sits above the essentials and
    must not compete with them.
    =========================================================================== */
+/* One row, not a box: the question, then the hours. It sat before the list
+   as a framed card with a paragraph, and pushed the first title down. */
 .budget {
-  margin-block: var(--space-4);
-  padding: var(--space-3) var(--space-4);
-  border: 1px solid var(--color-hairline);
-  border-radius: var(--radius-control);
-  background: var(--color-surface-2);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin-block: var(--space-3) var(--space-4);
 }
 .budget-heading {
   margin: 0;
-  font-size: var(--text-lg);
+  font-size: var(--step-body, 1rem);
+  font-weight: 600;
+}
+.budget > .budget-chips {
+  flex: 1 1 18rem;
+}
+.budget > .budget-result {
+  flex-basis: 100%;
 }
 .budget-lead {
   margin-block: var(--space-1) var(--space-3);
@@ -9149,6 +9240,11 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
 /* Each view brings its own section rule; the first one under the switch
    would draw a hairline right beneath it, so it goes. Same for About: its
    first section's rule sat a few pixels under the tab bar's own. */
+.view-lead {
+  margin-block: 0 var(--space-2);
+  color: var(--color-ink-soft);
+  max-inline-size: 60ch;
+}
 .order-switch ~ [id^="view-"] > .title-section:first-child,
 #panel-details > .title-section:first-child {
   border-block-start: 0;

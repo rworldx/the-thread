@@ -47,7 +47,11 @@ import {
   episodesOf,
 } from "@/content/build";
 import { CastViewer } from "@/app/components/cast-viewer";
-import { charactersIn, characterIdForCredit, characterOf } from "@/lib/characters";
+import {
+  charactersIn,
+  characterIdForCredit,
+  characterOf,
+} from "@/lib/characters";
 import { Trailers } from "@/app/components/trailers";
 import { Ratings } from "@/app/components/ratings";
 import { Gallery } from "@/app/components/gallery";
@@ -627,19 +631,26 @@ export default async function PathPage({ params }: Params) {
             )}
           </p>
 
-          <WatchedCheck
-            id={target.id}
-            title={locale === "ar" ? target.titleAr : target.titleEn}
-            showLabel
-          />
+          {/* The two things a reader does to this title, on one row: they
+              stacked as two full-width rows, and on a phone that was a
+              quarter of the first screen spent before the order began. */}
+          <div className="title-hero-actions">
+            <WatchedCheck
+              id={target.id}
+              title={locale === "ar" ? target.titleAr : target.titleEn}
+              showLabel
+            />
 
-          {/* The connective tissue. Not in this page's HTML at all — it is
-              fetched from /context.json only when somebody asks. */}
-          <SpoilerContext
-            id={target.id}
-            locale={locale}
-            available={Boolean(target.context?.[locale === "ar" ? "ar" : "en"])}
-          />
+            {/* The connective tissue. Not in this page's HTML at all — it is
+                fetched from /context.json only when somebody asks. */}
+            <SpoilerContext
+              id={target.id}
+              locale={locale}
+              available={Boolean(
+                target.context?.[locale === "ar" ? "ar" : "en"],
+              )}
+            />
+          </div>
         </div>
       </header>
 
@@ -676,14 +687,14 @@ export default async function PathPage({ params }: Params) {
               className="title-section"
               aria-labelledby="essentials-heading"
             >
-              <h2 id="essentials-heading">{t("path.essentialsHeading")}</h2>
-              <p>{t("path.essentialsLead")}</p>
-              <p>
-                <bdi>
-                  {t("path.titleCount", { n: essentials.length })} ·{" "}
-                  {totalRuntime(essentials, msg)}
-                </bdi>
-              </p>
+              {/* Named for screen readers and the jump links only. On screen
+                  the switch above already says "Essentials 8", and the hero
+                  already gave the count and the hours: a visible heading and
+                  count here said both a third time. */}
+              <h2 id="essentials-heading" className="sr-only">
+                {t("path.essentialsHeading")}
+              </h2>
+              <p className="view-lead">{t("path.essentialsLead")}</p>
               {essentials.some((x) => x.universe !== "mcu") && (
                 <ThreadKey mcu={t("path.keyMcu")} other={t("path.keyOther")} />
               )}
@@ -733,7 +744,9 @@ export default async function PathPage({ params }: Params) {
             className="title-section"
             aria-labelledby="order-heading"
           >
-            <h2 id="order-heading">
+            {/* Named by the tab or the switch above it on screen; see the
+                essentials heading. */}
+            <h2 id="order-heading" className="sr-only">
               {hasEssentials
                 ? t("path.completeHeading")
                 : t("path.orderHeading")}
@@ -746,8 +759,11 @@ export default async function PathPage({ params }: Params) {
                 titles" and this said "93" about the same path. What a reader is
                 being told to watch FIRST is `before`; the destination is the row
                 the thread ends on, not part of the homework. */}
-            {before.length > 0 && !hasEssentials && (
-              <p>
+            {/* With essentials, the hero's line names the short path, so the
+                complete one states its own count. Without, the hero already
+                said exactly this. */}
+            {before.length > 0 && hasEssentials && (
+              <p className="view-lead">
                 <bdi>
                   {t("path.titleCount", { n: before.length })} ·{" "}
                   {totalRuntime(before, msg)}
@@ -1077,62 +1093,75 @@ export default async function PathPage({ params }: Params) {
              * thing; the split says which of them made it and which are in it,
              * without turning one credit into its own section.
              */}
-            {authors.names.length > 0 && (
-              <div className="authorship">
-                <span className="authorship-role">
-                  {t(
-                    `title.${authors.role === "creator" ? "createdBy" : "directedBy"}`,
-                  )}
-                </span>
-                <ul className="author-list" role="list">
-                  {authors.names.map((name, i) => (
-                    <li key={name}>
-                      <Portrait src={authors.photos[i] ?? null} alt="" />
-                      <span className="author-name">{name}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
+            <div className="cast-people">
+              {authors.names.length > 0 && (
+                <div className="authorship">
+                  <span className="authorship-role">
+                    {t(
+                      `title.${authors.role === "creator" ? "createdBy" : "directedBy"}`,
+                    )}
+                  </span>
+                  <ul className="author-list" role="list">
+                    {authors.names.map((name, i) => (
+                      <li key={name}>
+                        <Portrait src={authors.photos[i] ?? null} alt="" />
+                        <span className="author-name">{name}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
 
-            <h3 className="cast-subhead">{t("title.starring")}</h3>
-            {/* Ten, then the rest behind a disclosure. Every credit is still in
+              <div className="cast-starring">
+                <h3 className="cast-subhead">{t("title.starring")}</h3>
+                {/* Ten, then the rest behind a disclosure. Every credit is still in
                 the markup — see the component for why that matters. */}
-            <Collapsible
-              hidden={cast.length - CAST_SHOWN}
-              label={t("title.showMore", { n: cast.length - CAST_SHOWN })}
-            >
-              <CastViewer
-                items={cast.map((c) => {
-                  const id = characterIdForCredit(c, inThis);
-                  return {
-                    actor: c.actor,
-                    character: c.character,
-                    photo: c.actorPhoto,
-                    href: id ? `/${locale}/characters/${id}` : null,
-                  };
-                })}
-              >
-                <ul className="cast-rail" role="list" data-shown={CAST_SHOWN}>
-                  {cast.map((c, i) => (
-                    <li key={`${c.actor}-${c.character}`} className="cast-credit">
-                      {/* A press opens the photo large, with the way on to the
+                <Collapsible
+                  hidden={cast.length - CAST_SHOWN}
+                  label={t("title.showMore", { n: cast.length - CAST_SHOWN })}
+                >
+                  <CastViewer
+                    items={cast.map((c) => {
+                      const id = characterIdForCredit(c, inThis);
+                      return {
+                        actor: c.actor,
+                        character: c.character,
+                        photo: c.actorPhoto,
+                        href: id ? `/${locale}/characters/${id}` : null,
+                      };
+                    })}
+                  >
+                    <ul
+                      className="cast-rail"
+                      role="list"
+                      data-shown={CAST_SHOWN}
+                    >
+                      {cast.map((c, i) => (
+                        <li
+                          key={`${c.actor}-${c.character}`}
+                          className="cast-credit"
+                        >
+                          {/* A press opens the photo large, with the way on to the
                           character inside (cast-viewer.tsx). */}
-                      <button
-                        type="button"
-                        className="cast-link"
-                        data-cast={i}
-                        aria-haspopup="dialog"
-                      >
-                        <Portrait src={c.actorPhoto} alt="" />
-                        <span className="cast-actor">{c.actor}</span>
-                        <span className="cast-character">{c.character}</span>
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              </CastViewer>
-            </Collapsible>
+                          <button
+                            type="button"
+                            className="cast-link"
+                            data-cast={i}
+                            aria-haspopup="dialog"
+                          >
+                            <Portrait src={c.actorPhoto} alt="" />
+                            <span className="cast-actor">{c.actor}</span>
+                            <span className="cast-character">
+                              {c.character}
+                            </span>
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                  </CastViewer>
+                </Collapsible>
+              </div>
+            </div>
             {hasReveals && (
               <Reveals
                 id={target.id}
@@ -1323,7 +1352,11 @@ export default async function PathPage({ params }: Params) {
 
         <WhereToWatch
           providers={providersGlobalOf(target.id)}
-          tmdb={target.tmdbId && target.tmdbType ? { id: target.tmdbId, type: target.tmdbType } : null}
+          tmdb={
+            target.tmdbId && target.tmdbType
+              ? { id: target.tmdbId, type: target.tmdbType }
+              : null
+          }
         />
       </div>
     </main>
