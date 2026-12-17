@@ -42,7 +42,6 @@
     "essentialsHeading": "The essentials",
     "essentialsLead": "Short on time? These are the titles this one leans on hardest. Switch to Full order for everything.",
     "completeHeading": "The complete path",
-    "showComplete": "Show the complete path: {n, plural, one {# title} other {# titles}} · {runtime}",
     "orComplete": "or the complete path: {n, plural, one {# title} other {# titles}} · {runtime}",
     "viewLabel": "Show",
     "viewEssentials": "Essentials",

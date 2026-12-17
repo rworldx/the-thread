@@ -702,86 +702,44 @@ export default async function PathPage({ params }: Params) {
                 </bdi>
               </p>
             )}
-            {!hasEssentials && hasBranch && (
+            {hasBranch && (
               <ThreadKey mcu={t("path.keyMcu")} other={t("path.keyOther")} />
             )}
 
             {minimum.length === 1 && <p>{t("path.nothingFirst")}</p>}
 
-            {hasEssentials ? (
-              /* FOLDED BEHIND THE ESSENTIALS. With a short path above, a 92-row list
-                 open by default buried everything under it and made the page read
-                 as the homework. It is a native <details>: no JS, it opens before
-                 hydration, and Chrome opens it by itself for find-in-page. */
-              <details className="complete-fold">
-                <summary>
-                  <bdi>
-                    {t("path.showComplete", {
-                      n: before.length,
-                      runtime: totalRuntime(before, msg),
-                    })}
-                  </bdi>
-                </summary>
-                {/* The pace goes in the Thread's own `progress` slot, which has existed
+            {/* NOT FOLDED. The complete path used to sit behind a "Show the
+                complete path" disclosure, from before the switch existed; now
+                choosing Full order IS that choice, and a second button under
+                it showed an empty page with a count and another click. */}
+            {/* The pace goes in the Thread's own `progress` slot, which has existed
                     unused since the component was written: "ties progress to the
                     signature element rather than bolting a separate bar onto the page". */}
-                <Thread
-                  progress={
-                    <>
-                      <ThreadProgress items={runtimes(before)} />
-                      <Pace
-                        path={runtimes(before)}
-                        targetName={name(target)}
-                        releaseDate={target.releaseDate}
-                      />
-                      <HideWatched ids={before.map((x) => x.id)} />
-                    </>
-                  }
-                >
-                  {minimum.map((item, i) => (
-                    <Row
-                      key={item.id}
-                      t={item}
-                      n={i + 1}
-                      target={i === minimum.length - 1}
-                      locale={locale}
-                      m={msg}
-                    />
-                  ))}
-                </Thread>
-              </details>
-            ) : (
-              <>
-                {/* The pace goes in the Thread's own `progress` slot, which has existed
-                    unused since the component was written: "ties progress to the
-                    signature element rather than bolting a separate bar onto the page". */}
-                <Thread
-                  progress={
-                    <>
-                      <ThreadProgress items={runtimes(before)} />
-                      <Pace
-                        path={runtimes(before)}
-                        targetName={name(target)}
-                        releaseDate={target.releaseDate}
-                      />
-                      {calendar(before)}
-                      <HideWatched ids={before.map((x) => x.id)} />
-                    </>
-                  }
-                >
-                  {minimum.map((item, i) => (
-                    <Row
-                      key={item.id}
-                      t={item}
-                      n={i + 1}
-                      target={i === minimum.length - 1}
-                      locale={locale}
-                      m={msg}
-                    />
-                  ))}
-                </Thread>
-              </>
-            )}
+            <Thread
+              progress={
+                <>
+                  <ThreadProgress items={runtimes(before)} />
+                  <Pace
+                    path={runtimes(before)}
+                    targetName={name(target)}
+                    releaseDate={target.releaseDate}
+                  />
+                  {calendar(before)}
+                  <HideWatched ids={before.map((x) => x.id)} />
+                </>
+              }
+            >
+              {minimum.map((item, i) => (
+                <Row
+                  key={item.id}
+                  t={item}
+                  n={i + 1}
+                  target={i === minimum.length - 1}
+                  locale={locale}
+                  m={msg}
+                />
+              ))}
+            </Thread>
           </section>
         </div>
         {recommended.length > 0 && (
@@ -1028,11 +986,7 @@ export default async function PathPage({ params }: Params) {
                       };
                     })}
                   >
-                    <ul
-                      className="cast-rail"
-                      role="list"
-                      data-shown="2 rows"
-                    >
+                    <ul className="cast-rail" role="list" data-shown="2 rows">
                       {cast.map((c, i) => (
                         <li
                           key={`${c.actor}-${c.character}`}
@@ -1259,12 +1213,19 @@ export default async function PathPage({ params }: Params) {
         {/* A RE-RELEASE of this same title, at the foot of About: news about
             the film, not part of the answer, so it sits below where to watch. */}
         {target.rerelease && (
-          <section className="title-section rerelease" aria-labelledby="rerelease-heading">
+          <section
+            className="title-section rerelease"
+            aria-labelledby="rerelease-heading"
+          >
             <h2 id="rerelease-heading">
-              {locale === "ar" ? target.rerelease.name.ar : target.rerelease.name.en}
+              {locale === "ar"
+                ? target.rerelease.name.ar
+                : target.rerelease.name.en}
             </h2>
             <p className="rerelease-body">
-              {locale === "ar" ? target.rerelease.body.ar : target.rerelease.body.en}
+              {locale === "ar"
+                ? target.rerelease.body.ar
+                : target.rerelease.body.en}
             </p>
           </section>
         )}

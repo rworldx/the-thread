@@ -9417,7 +9417,10 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   color: var(--color-ink-soft);
   max-inline-size: 60ch;
 }
-.order-switch ~ [id^="view-"] > .title-section:first-child,
+/* The switch moved into the sticky bar (page-jump.tsx), so this keys on the
+   panel itself now; the old `.order-switch ~` selector matched nothing and
+   left a hairline and 112px of padding under the bar. */
+#panel-order > [id^="view-"] > .title-section:first-child,
 #panel-details > .title-section:first-child {
   border-block-start: 0;
   padding-block-start: var(--space-4);

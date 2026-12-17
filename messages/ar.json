@@ -42,7 +42,6 @@
     "essentialsHeading": "الأساسيات",
     "essentialsLead": "وقتك ضيق؟ هذه العناوين يعتمد عليها هذا العمل أكثر من غيرها. اختر «الترتيب الكامل» لترى كل شيء.",
     "completeHeading": "المسار الكامل",
-    "showComplete": "اعرض المسار الكامل: {n, plural, zero {لا عناوين} one {عنوان واحد} two {عنوانان} few {# عناوين} many {# عنوانًا} other {# عنوان}} · {runtime}",
     "orComplete": "أو شاهد المسار الكامل: {n, plural, zero {لا عناوين} one {عنوان واحد} two {عنوانان} few {# عناوين} many {# عنوانًا} other {# عنوان}} · {runtime}",
     "viewLabel": "اعرض",
     "viewEssentials": "الأساسيات",
