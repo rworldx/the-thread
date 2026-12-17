@@ -59,7 +59,7 @@ export function Portrait({
 }
 
 /** "Robert Downey Jr." -> "RD"; "Raza" -> "R". Suffixes are not names. */
-function initials(name: string): string {
+export function initials(name: string): string {
   const parts = name
     .split(/\s+/)
     .filter((w) => w && !/^(jr|sr|ii|iii|iv)\.?$/i.test(w));

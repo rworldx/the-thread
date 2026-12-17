@@ -439,7 +439,13 @@ export interface Character extends CharacterSource {
   /** Title ids, release order. Derived from TMDB cast credits, never typed. */
   appearances: string[];
   /** Who played them, per title. This is where variants become visible. */
-  portrayals: { titleId: string; actor: string; actorPhoto: string | null }[];
+  portrayals: {
+    titleId: string;
+    actor: string;
+    actorPhoto: string | null;
+    /** A voice role, not live action: TMDB's "(voice)", or an animated title. */
+    voice: boolean;
+  }[];
   /** Character ARTWORK, or null where no source has any. Never an actor. */
   image: string | null;
   /** Where that artwork came from, so the page can attribute it. */

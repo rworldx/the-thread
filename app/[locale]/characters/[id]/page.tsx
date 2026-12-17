@@ -91,10 +91,22 @@ export default async function CharacterPage({ params }: Params) {
 
   const byId = new Map(titles.map((x) => [x.id, x]));
   /** Who played them, per title. Several entries for one title is the point. */
-  const playedIn = new Map<string, string[]>();
+  const playedIn = new Map<string, { actor: string; voice: boolean }[]>();
   for (const p of c.portrayals) {
-    playedIn.set(p.titleId, [...(playedIn.get(p.titleId) ?? []), p.actor]);
+    playedIn.set(p.titleId, [
+      ...(playedIn.get(p.titleId) ?? []),
+      { actor: p.actor, voice: p.voice },
+    ]);
   }
+  /* Which titles each actor only VOICED, for the faces' rows. */
+  const voiced = new Set(
+    c.portrayals.filter((p) => p.voice).map((p) => `${p.actor}|${p.titleId}`),
+  );
+  const faceMode = (actor: string, ids: string[]) => {
+    const v = ids.filter((id) => voiced.has(`${actor}|${id}`)).length;
+    return (v === 0 ? "live" : v === ids.length ? "voice" : "both") as
+      "live" | "voice" | "both";
+  };
 
   /** Slash forms are join keys, not names. So is the character's own name. */
   const displayAliases = c.aliases.filter(
@@ -375,8 +387,13 @@ export default async function CharacterPage({ params }: Params) {
                       {/* Several actors for one title is a variant, and it is the
                       reason this page exists rather than a list of titles. */}
                       {actors.map((a) => (
-                        <span key={a} className="appearance-actor">
-                          {t("characters.playedBy", { actor: a })}
+                        <span key={a.actor} className="appearance-actor">
+                          {t(
+                            a.voice
+                              ? "characters.voicedBy"
+                              : "characters.playedBy",
+                            { actor: a.actor },
+                          )}
                         </span>
                       ))}
                     </Link>
@@ -423,68 +440,166 @@ export default async function CharacterPage({ params }: Params) {
               }))}
             >
               {/**
-               * A ROW PER ACTOR: the face, then the posters of what they
-               * played it in. "5 titles" said how many and not which; the
-               * row answers both, and each poster goes to that title.
+               * FACES, AND WHAT EACH OF THEM PLAYED IT IN.
+               *
+               * The grid stays a grid of faces, two rows then "Show all". The
+               * count under a name is the way in: "10 titles" opens a sheet of
+               * those ten posters, release order, each a link. A native
+               * popover, so it works before hydration, dismisses on Escape or
+               * a press outside, and needs no script under this CSP.
                */}
               <Collapsible
-                className="face-fold"
-                hidden={faces.length - 4}
+                className="portrayal-fold"
+                hidden={faces.length - 8}
                 label={t("title.showAll", { n: faces.length })}
                 openLabel={t("title.showFewer")}
               >
-                <ul className="face-rows" role="list">
-                  {faces.map((f, i) => (
-                    <li key={f.actor} className="face-row">
-                      <button
-                        type="button"
-                        className="cast-link face-row-who"
-                        data-cast={i}
-                        aria-haspopup="dialog"
-                      >
-                        <Portrait src={f.photo} alt="" name={f.actor} />
-                        <span className="face-row-name">
-                          <span className="portrayal-actor">
-                            <bdi>{f.actor}</bdi>
-                          </span>
-                          <span className="portrayal-count tabular">
-                            {t("characters.appearanceCount", { n: f.count })}
-                          </span>
-                        </span>
-                      </button>
-                      <ol className="face-titles" role="list">
-                        {[...new Set(f.titleIds)]
-                          .map((id) => byId.get(id))
-                          .filter((x): x is NonNullable<typeof x> => Boolean(x))
-                          .sort((x, y) =>
-                            x.releaseDate.localeCompare(y.releaseDate),
-                          )
-                          .map((x) => (
-                            <li key={x.id}>
-                              <Link
-                                href={`/${locale}/path/${x.id}`}
-                                className="face-title"
+                <ul className="portrayal-grid" role="list">
+                  {faces.map((f, i) => {
+                    const mode = faceMode(f.actor, f.titleIds);
+                    const sheet = `face-titles-${i}`;
+                    const list = [...new Set(f.titleIds)]
+                      .map((id) => byId.get(id))
+                      .filter((x): x is NonNullable<typeof x> => Boolean(x))
+                      .sort((x, y) =>
+                        x.releaseDate.localeCompare(y.releaseDate),
+                      );
+                    return (
+                      <li key={f.actor}>
+                        <div className="face-card">
+                          <button
+                            type="button"
+                            className="cast-link"
+                            data-cast={i}
+                            aria-haspopup="dialog"
+                          >
+                            <Portrait src={f.photo} alt="" name={f.actor} />
+                            <span className="portrayal-actor">
+                              <bdi>{f.actor}</bdi>
+                            </span>
+                          </button>
+                          <ModeTag
+                            mode={mode}
+                            label={t(`characters.mode_.${mode}`)}
+                          />
+                          <button
+                            type="button"
+                            className="face-titles-open tabular"
+                            popoverTarget={sheet}
+                          >
+                            {t("characters.appearanceCount", {
+                              n: list.length,
+                            })}
+                            <svg
+                              viewBox="0 0 16 16"
+                              width="12"
+                              height="12"
+                              aria-hidden="true"
+                            >
+                              <path
+                                d="M4 6l4 4 4-4"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="1.75"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                              />
+                            </svg>
+                          </button>
+                          <div
+                            id={sheet}
+                            popover="auto"
+                            className="face-sheet"
+                            role="dialog"
+                            aria-labelledby={`${sheet}-name`}
+                          >
+                            <div className="face-sheet-head">
+                              <Portrait src={f.photo} alt="" name={f.actor} />
+                              <div className="face-sheet-who">
+                                <p
+                                  id={`${sheet}-name`}
+                                  className="face-sheet-name"
+                                >
+                                  <bdi>{f.actor}</bdi>
+                                </p>
+                                <p className="face-sheet-meta">
+                                  <span className="tabular">
+                                    {t("characters.appearanceCount", {
+                                      n: list.length,
+                                    })}
+                                  </span>
+                                  <ModeTag
+                                    mode={mode}
+                                    label={t(`characters.mode_.${mode}`)}
+                                  />
+                                </p>
+                              </div>
+                              <button
+                                type="button"
+                                className="face-sheet-close"
+                                popoverTarget={sheet}
+                                popoverTargetAction="hide"
+                                aria-label={t("title.closeGallery")}
                               >
-                                <Poster
-                                  title={x}
-                                  posterPath={posterOf(x.id)}
-                                  size="panel"
-                                  locale={locale}
-                                />
-                                <span className="face-title-name">
-                                  <bdi lang={ar ? "ar" : "en"}>
-                                    {ar ? x.titleAr : x.titleEn}
-                                  </bdi>
-                                </span>
-                                <span className="face-title-year tabular">
-                                  {x.releaseDate.slice(0, 4)}
-                                </span>
-                              </Link>
-                            </li>
-                          ))}
-                      </ol>
-                    </li>
-                  ))}
+                                <svg
+                                  viewBox="0 0 24 24"
+                                  width="18"
+                                  height="18"
+                                  aria-hidden="true"
+                                >
+                                  <path
+                                    d="M6 6l12 12M18 6L6 18"
+                                    stroke="currentColor"
+                                    strokeWidth="2"
+                                    strokeLinecap="round"
+                                  />
+                                </svg>
+                              </button>
+                            </div>
+                            <ol className="face-sheet-grid" role="list">
+                              {list.map((x) => (
+                                <li key={x.id}>
+                                  <Link
+                                    href={`/${locale}/path/${x.id}`}
+                                    className="face-title"
+                                  >
+                                    {mode === "both" &&
+                                      voiced.has(`${f.actor}|${x.id}`) && (
+                                        <span
+                                          className="face-title-voice"
+                                          role="img"
+                                          aria-label={t(
+                                            "characters.mode_.voice",
+                                          )}
+                                        >
+                                          <MicIcon />
+                                        </span>
+                                      )}
+                                    <Poster
+                                      title={x}
+                                      posterPath={posterOf(x.id)}
+                                      size="panel"
+                                      locale={locale}
+                                    />
+                                    <span className="face-title-name">
+                                      <bdi lang={ar ? "ar" : "en"}>
+                                        {ar ? x.titleAr : x.titleEn}
+                                      </bdi>
+                                    </span>
+                                    <span className="face-title-year tabular">
+                                      {x.releaseDate.slice(0, 4)}
+                                    </span>
+                                    {/* In a mixed list only the exceptions
+                                      carry a label: the voice roles. */}
+                                  </Link>
+                                </li>
+                              ))}
+                            </ol>
+                          </div>
+                        </div>
+                      </li>
+                    );
+                  })}
                 </ul>
               </Collapsible>
             </CastViewer>
@@ -538,6 +653,55 @@ export default async function CharacterPage({ params }: Params) {
 function largeArt(src: string): string[] {
   const lg = src.replace("/api/images/md/", "/api/images/lg/");
   return imageSources(lg, 780, lg === src ? [] : [src]);
+}
+
+/* VOICE OR LIVE ACTION, as a mark and a word. A microphone for a voice
+   role, a film camera for live action, both for someone who did both. The
+   word is always there: an icon alone would be a puzzle. */
+function MicIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+      <path
+        d="M12 3.5a3 3 0 0 0-3 3V12a3 3 0 0 0 6 0V6.5a3 3 0 0 0-3-3ZM5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+function CameraIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+      <path
+        d="M3.5 7.5h10a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-10a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1ZM14.5 10.5l5-2.5v8l-5-2.5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+function ModeTag({
+  mode,
+  label,
+}: {
+  mode: "live" | "voice" | "both";
+  label: string;
+}) {
+  return (
+    <span className="mode-tag" data-mode={mode}>
+      <span className="mode-tag-icons" aria-hidden="true">
+        {mode !== "voice" && <CameraIcon />}
+        {mode !== "live" && <MicIcon />}
+      </span>
+      {label}
+    </span>
+  );
 }
 
 export const generateMetadata = social(

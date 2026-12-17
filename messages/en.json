@@ -556,6 +556,12 @@
       "appears": "Appearances",
       "faces": "Faces",
       "related": "Connections"
+    },
+    "voicedBy": "Voiced by {actor}",
+    "mode_": {
+      "live": "Live action",
+      "voice": "Voice",
+      "both": "Live + voice"
     }
   },
   "rights": {

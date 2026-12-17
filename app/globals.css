@@ -4066,8 +4066,16 @@ a:has(.portrait):focus-visible {
   max-block-size: calc(100dvh - 13rem);
   max-inline-size: min(100%, 28rem);
 }
+/* No photo: the initials, large, in the frame the photo would fill, so the
+   viewer never opens on an empty dark box. */
 .cast-viewer-gap {
-  display: block;
+  display: grid;
+  place-items: center;
+  background: rgb(244 239 233 / 0.06);
+  font-family: var(--font-mono);
+  font-size: clamp(2.5rem, 12vw, 4.5rem);
+  letter-spacing: 0.04em;
+  color: rgb(244 239 233 / 0.72);
   inline-size: min(60vw, 16rem);
   aspect-ratio: 2 / 3;
   border-radius: var(--radius-media);
@@ -4653,64 +4661,270 @@ a:has(.avatar):focus-visible {
     display: none;
   }
 }
+/* A face card: the photo and name (they open the photo), voice or live
+   action, and the count, which opens the sheet of titles. The layout sits on
+   an inner box: the grid's "show these" rule resets the li's display. */
+.face-card {
+  display: grid;
+  justify-items: start;
+  align-content: start;
+  min-inline-size: 0;
+}
+.mode-tag {
+  align-items: flex-start;
+}
+.mode-tag-icons {
+  margin-block-start: 0.0625rem;
+}
+.face-card > .cast-link {
+  inline-size: 100%;
+}
+
 /**
- * FACES, A ROW EACH: the face and the name at the start, then a strip of the
- * posters of every title they played the part in, scrolling sideways. Four
- * rows, then "Show all". On a phone the strip goes under the face, full
- * width; from a tablet up it sits beside it.
+ * VOICE OR LIVE ACTION: an icon and a word, no box. A pill in a 90px column
+ * wrapped into a bubble, and a bordered label beside the count read as two
+ * buttons. The icon carries the kind at a glance, the word says it; voice
+ * takes the accent so booth roles stand out in a column of suits.
  */
-.face-rows {
+.mode-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3125rem;
+  font-size: var(--step-data);
+  line-height: 1.3;
+  color: var(--color-ink-soft);
+  min-inline-size: 0;
+}
+.mode-tag-icons {
+  display: inline-flex;
+  gap: 0.125rem;
+  flex: none;
+}
+.mode-tag-icons svg {
+  display: block;
+}
+.mode-tag[data-mode="voice"],
+.mode-tag[data-mode="both"] .mode-tag-icons svg:last-child {
+  color: var(--color-red-ink);
+}
+.face-card > .mode-tag {
+  margin-block-start: var(--space-1);
+}
+
+/* The count is the button: text with a chevron and a quiet underline, not a
+   second box. Its target still reaches 44px tall. */
+.face-titles-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-block-size: 2.75rem;
+  margin-block-start: -0.375rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: var(--step-data);
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--color-hairline);
+  text-underline-offset: 0.25em;
+  cursor: pointer;
+  transition: transform 160ms var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .face-titles-open:hover {
+    text-decoration-color: currentColor;
+  }
+}
+.face-titles-open:active {
+  transform: scale(0.97);
+}
+.face-titles-open:focus-visible {
+  outline: 2px solid var(--color-red);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/**
+ * THE SHEET. A native popover in the top layer: a sheet from the bottom edge
+ * on a phone, where the thumb is, and a panel in the middle from a tablet up.
+ * In 220ms ease-out, out in 160ms. Reduced motion: a fade, no travel.
+ */
+.face-sheet {
+  position: fixed;
+  inset: auto 0 0 0;
+  margin: 0;
+  inline-size: 100%;
+  max-inline-size: none;
+  max-block-size: min(80dvh, 40rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-4) var(--space-4) calc(var(--space-5) + env(safe-area-inset-bottom));
+  border: 1px solid var(--color-hairline);
+  border-block-end: 0;
+  border-radius: var(--radius-media) var(--radius-media) 0 0;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-lift);
+  opacity: 0;
+  transform: translateY(1.5rem);
+  transition:
+    opacity 160ms var(--ease-out),
+    transform 160ms var(--ease-out),
+    overlay 160ms allow-discrete,
+    display 160ms allow-discrete;
+}
+.face-sheet:popover-open {
+  opacity: 1;
+  transform: none;
+  transition-duration: 220ms;
+}
+@starting-style {
+  .face-sheet:popover-open {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+}
+.face-sheet::backdrop {
+  background: rgb(10 10 10 / 0);
+  transition:
+    background 220ms var(--ease-out),
+    overlay 220ms allow-discrete,
+    display 220ms allow-discrete;
+}
+.face-sheet:popover-open::backdrop {
+  background: rgb(10 10 10 / 0.45);
+}
+@starting-style {
+  .face-sheet:popover-open::backdrop {
+    background: rgb(10 10 10 / 0);
+  }
+}
+@media (min-width: 48rem) {
+  .face-sheet {
+    inset: 0;
+    margin: auto;
+    inline-size: min(40rem, calc(100vw - 4rem));
+    block-size: fit-content;
+    max-block-size: min(80dvh, 44rem);
+    padding: var(--space-5);
+    border-block-end: 1px solid var(--color-hairline);
+    border-radius: var(--radius-media);
+    transform: translateY(0.75rem) scale(0.98);
+  }
+  @starting-style {
+    .face-sheet:popover-open {
+      transform: translateY(0.75rem) scale(0.98);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .face-sheet,
+  .face-sheet:popover-open {
+    transform: none;
+  }
+  @starting-style {
+    .face-sheet:popover-open {
+      transform: none;
+    }
+  }
+}
+/* The grabber, on a phone only: it says "this is a sheet". */
+@media (max-width: 47.99rem) {
+  .face-sheet::before {
+    content: "";
+    display: block;
+    inline-size: 2.5rem;
+    block-size: 0.25rem;
+    margin: calc(var(--space-2) * -1) auto var(--space-3);
+    border-radius: 999px;
+    background: var(--color-hairline);
+  }
+}
+.face-sheet-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-block-end: var(--space-4);
+}
+.face-sheet-head > .portrait {
+  inline-size: 3rem;
+  flex: none;
+}
+.face-sheet-who {
+  flex: 1;
+  min-inline-size: 0;
+}
+.face-sheet-name {
+  margin: 0;
+  font-weight: 600;
+  font-size: var(--text-lg);
+  line-height: 1.25;
+}
+.face-sheet-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+  margin: var(--space-1) 0 0;
+  font-size: var(--step-data);
+  color: var(--color-ink-soft);
+}
+.face-sheet-close {
+  display: grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  flex: none;
+  padding: 0;
+  border: 1px solid var(--color-hairline);
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  transition: transform 160ms var(--ease-out);
+}
+.face-sheet-close:active {
+  transform: scale(0.95);
+}
+.face-sheet-close:focus-visible {
+  outline: 2px solid var(--color-red);
+  outline-offset: 2px;
+}
+/* 72px posters, the "panel" box, so their `sizes` stays true. */
+.face-sheet-grid {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(4.5rem, 1fr));
+  gap: var(--space-4) var(--space-3);
 }
-.face-row {
+.face-sheet-grid > li {
+  max-inline-size: 4.5rem;
+}
+/* In a mixed list, a round microphone badge in the poster's top corner:
+   the voice roles marked, the live ones left clean. */
+.face-title-voice {
+  position: absolute;
+  inset-block-start: 0.3125rem;
+  inset-inline-end: 0.3125rem;
+  z-index: 1;
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-3);
-  padding-block: var(--space-4);
-  border-block-start: 1px solid var(--color-hairline);
-  max-inline-size: none;
+  place-items: center;
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  border-radius: 50%;
+  background: var(--color-surface);
+  color: var(--color-red-ink);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.25);
 }
-.face-row:first-child {
-  border-block-start: 0;
-  padding-block-start: 0;
-}
-.face-row-who {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  justify-self: start;
-  text-align: start;
-}
-.face-row-who > .portrait {
-  inline-size: 3.5rem;
-  flex: none;
-}
-.face-row-who .portrayal-actor {
-  margin: 0;
-  font-size: var(--text-base, 1rem);
-}
-.face-titles {
-  list-style: none;
-  margin: 0;
-  padding: 0 0 var(--space-2);
-  display: flex;
-  gap: var(--space-3);
-  overflow-x: auto;
-  overscroll-behavior-inline: contain;
-  scroll-snap-type: inline proximity;
-  scrollbar-width: thin;
-}
-.face-titles > li {
-  flex: none;
-  /* 72px: the "panel" poster's own box, so its `sizes` stays true. */
-  inline-size: 4.5rem;
-  scroll-snap-align: start;
-  max-inline-size: none;
+.face-title-voice svg {
+  inline-size: 0.875rem;
+  block-size: 0.875rem;
 }
 .face-title {
+  position: relative;
   display: block;
   color: inherit;
   text-decoration: none;
@@ -4736,19 +4950,6 @@ a:has(.avatar):focus-visible {
   .face-title:hover .face-title-name {
     text-decoration: underline;
   }
-}
-@media (min-width: 48rem) {
-  .face-row {
-    grid-template-columns: 13rem minmax(0, 1fr);
-    align-items: start;
-    gap: var(--space-5);
-  }
-  .face-row-who > .portrait {
-    inline-size: 4.5rem;
-  }
-}
-.face-fold:not(:has(> .collapsible-more[open])) > .face-rows > li:nth-child(n + 5) {
-  display: none;
 }
 .relation-fold {
   container: relations / inline-size;

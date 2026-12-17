@@ -167,6 +167,15 @@ for (const c of parsed) {
  * character records; there is no request-time cost because there are no
  * requests.
  */
+/**
+ * VOICE OR LIVE ACTION. TMDB marks a voice role in the credit itself
+ * ("Iron Man (voice)"), in live-action films too (Groot, Rocket). An animated
+ * title is voice whether or not the credit says so: older series often do not.
+ */
+function isVoice(character: string, t: { type: string; universe: string }): boolean {
+  return /\(voice\)/i.test(character) || t.type === "animation" || t.universe === "animation";
+}
+
 function build(): Character[] {
   const ordered = releaseOrder(titles);
   const appearances = new Map<string, string[]>();
@@ -225,7 +234,12 @@ function build(): Character[] {
           if (!soFar.some((x) => x.titleId === t.id && x.actor === credit.actor)) {
             portrayals.set(id, [
               ...soFar,
-              { titleId: t.id, actor: credit.actor, actorPhoto: credit.actorPhoto },
+              {
+                titleId: t.id,
+                actor: credit.actor,
+                actorPhoto: credit.actorPhoto,
+                voice: isVoice(credit.character, t),
+              },
             ]);
           }
         }
@@ -313,7 +327,12 @@ function build(): Character[] {
       const credit = castOf(t.id).find((x) => x.actor === c.creditedActor);
       if (!credit) continue;
       films.push(t.id);
-      played.push({ titleId: t.id, actor: credit.actor, actorPhoto: credit.actorPhoto });
+      played.push({
+        titleId: t.id,
+        actor: credit.actor,
+        actorPhoto: credit.actorPhoto,
+        voice: isVoice(credit.character, t),
+      });
     }
     /* MERGED WITH `alsoIn`, not written over it. This loop runs after the
        uncredited merge, so assigning here silently dropped the one appearance

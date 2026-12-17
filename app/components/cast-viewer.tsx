@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import { imageSources } from "@/image-loader";
 import { SafeImage } from "./safe-image";
+import { initials } from "./portrait";
 
 /**
  * A CAST PHOTO, LARGE.
@@ -135,7 +136,9 @@ export function CastViewer({ items, children }: { items: CastItem[]; children: R
                   key={c.photo}
                   className="lightbox-img"
                   sources={large(c.photo)}
-                  fallback={<span className="cast-viewer-gap" aria-hidden="true" />}
+                  fallback={<span className="cast-viewer-gap" aria-hidden="true">
+                    {initials(c.actor)}
+                  </span>}
                   alt={c.actor}
                   width={421}
                   height={632}
@@ -143,7 +146,9 @@ export function CastViewer({ items, children }: { items: CastItem[]; children: R
                   draggable={false}
                 />
               ) : (
-                <span className="cast-viewer-gap" aria-hidden="true" />
+                <span className="cast-viewer-gap" aria-hidden="true">
+                    {initials(c.actor)}
+                  </span>
               )}
             </div>
 
