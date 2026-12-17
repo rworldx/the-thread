@@ -430,6 +430,10 @@ export function TierMaker({
       const ox = was.left - now.left;
       const oy = was.top - now.top;
       if (Math.abs(ox) < 1 && Math.abs(oy) < 1) return;
+      /* A card pushed onto the NEXT LINE of the row appears there at once.
+         Gliding it would drag it diagonally back across the whole line,
+         which reads as the card flying away rather than wrapping. */
+      if (Math.abs(oy) > 4) return;
       o.animate(
         [{ transform: `translate(${ox}px, ${oy}px)` }, { transform: "none" }],
         {
