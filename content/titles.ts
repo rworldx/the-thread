@@ -507,6 +507,10 @@ const phase3: Draft[] = [
     essential: true,
     /* Nine of the twenty-one: the films whose characters and stakes Endgame
        pays off directly. The rest are good and on the complete path. */
+    rerelease: {
+      en: "Back in cinemas as Avengers: Endgame Encore (25 September 2026): about four new minutes, a new opening and an end scene that sets up Doomsday, in IMAX and Infinity Vision only.",
+      ar: "عاد إلى السينما في 25 سبتمبر 2026 باسم Avengers: Endgame Encore‏، مع نحو أربع دقائق جديدة: بداية جديدة ومشهد ختامي يمهّد لـ«المنتقمون: يوم الحساب». تُعرض الإضافات في صالات IMAX و‏Infinity Vision فقط.",
+    },
     essentials: [
       "iron-man",
       "the-avengers",

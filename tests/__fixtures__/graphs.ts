@@ -36,6 +36,7 @@ export function node(id: string, over: Partial<TitleSource> = {}): TitleSource {
     essential: false,
     essentials: [],
     editorNote: null,
+    rerelease: null,
     spoilerSafe: { en: `about ${id}`, ar: `عن ${id}` },
     context: null,
     ...over,

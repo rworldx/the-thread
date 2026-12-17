@@ -517,6 +517,12 @@ export default async function PathPage({ params }: Params) {
 
           <Ratings ratings={ratings} />
 
+          {target.rerelease && (
+            <p className="rerelease">
+              {locale === "ar" ? target.rerelease.ar : target.rerelease.en}
+            </p>
+          )}
+
           {/* THE ANSWER. Above everything else, because it is the reason the
               page exists — not a section someone scrolls to find. */}
           {/* The answer is a claim and a price, and they are two lines rather

@@ -4228,6 +4228,28 @@ a:has(.avatar):focus-visible {
   border-color: var(--color-ink);
 }
 
+/* A re-release, under the scores: a plain line with a small red dot, the
+   site's mark for "on now", not a banner. */
+.rerelease {
+  display: flex;
+  gap: var(--space-2);
+  align-items: baseline;
+  margin-block-start: var(--space-3);
+  max-inline-size: 60ch;
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+  text-wrap: pretty;
+}
+.rerelease::before {
+  content: "";
+  flex: none;
+  inline-size: 0.5em;
+  block-size: 0.5em;
+  border-radius: 50%;
+  background: var(--color-red);
+  transform: translateY(-0.1em);
+}
+
 /* --- trailers: small, and every official one ----------------------------- */
 
 /* Wrapped, for the same reason the cast is. Most titles have two or three
