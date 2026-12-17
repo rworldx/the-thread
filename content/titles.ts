@@ -3380,6 +3380,57 @@ const animation: Draft[] = [
       ar: "يواجه فريق إكس مِن، وهم عصبة من المتحولين يسخّرون مواهبهم الخارقة لحماية عالم يكرههم ويخشاهم، تحديًا لم يعرفوا له مثيلًا، ويُرغَمون على مواجهة مستقبل جديد خطير لم يكن في الحسبان.",
     },
   },
+  /**
+   * BIG HERO 6 — MARVEL'S, AND KEPT QUIET ABOUT IT.
+   *
+   * Based on the Marvel team Steve Seagle and Duncan Rouleau created in 1998,
+   * and made by WALT DISNEY ANIMATION STUDIOS, not Marvel Studios: no Marvel
+   * logo before it, one Stan Lee scene after the credits, and no link to any
+   * other Marvel film. It is here on the site's own rule (a real, released,
+   * cast-carrying adaptation of Marvel characters), filed with animation
+   * because that is what it is, and it needs nothing watched before it.
+   *
+   * The series continues the film directly — Hiro starting at SFIT, the team
+   * rebuilt — so it requires the film. Baymax! is six shorts on Disney+ about
+   * Baymax doing his job in San Fransokyo: after the film, asking nothing of
+   * it but the robot, so the film enriches it rather than gates it.
+   */
+  {
+    id: "big-hero-6",
+    titleEn: "Big Hero 6",
+    titleAr: "الأبطال الستة",
+    type: "film",
+    universe: "animation",
+    releaseDate: "2014-11-07",
+    tmdbId: 177572,
+    tmdbType: "movie",
+  },
+  {
+    id: "big-hero-6-the-series",
+    titleEn: "Big Hero 6: The Series",
+    titleAr: "الأبطال الستة: المسلسل",
+    type: "animation",
+    universe: "animation",
+    releaseDate: "2017-11-20",
+    seasons: [1, 2, 3],
+    showId: "big-hero-6-the-series",
+    requires: ["big-hero-6"],
+    tmdbId: 68665,
+    tmdbType: "tv",
+  },
+  {
+    id: "baymax-s1",
+    titleEn: "Baymax!",
+    titleAr: "بايماكس!",
+    type: "animation",
+    universe: "animation",
+    releaseDate: "2022-06-29",
+    seasons: [1],
+    showId: "baymax",
+    enriches: ["big-hero-6"],
+    tmdbId: 114466,
+    tmdbType: "tv",
+  },
 ];
 
 

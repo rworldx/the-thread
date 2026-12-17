@@ -1808,6 +1808,45 @@ function assertOverrideKeys(ids: Set<string>): void {
  * one it finds correctly.
  */
 const PAGE_OVERRIDES: Record<string, { wiki: string; page: string }> = {
+  /**
+   * BIG HERO 6, filed on the Marvel wiki under the film's reality,
+   * Earth-14123, which no name search reaches. Unpinned, six found nothing
+   * and Yokai matched an MCU wiki article for a soldier named Callaghan: a
+   * live-action photograph of somebody else. Callaghan's page leads with the
+   * masked Yokai, not the professor's face, which keeps the film's reveal.
+   */
+  "baymax": {
+    wiki: "https://marvel.fandom.com/api.php",
+    page: "Baymax (Earth-14123)",
+  },
+  "hiro-hamada": {
+    wiki: "https://marvel.fandom.com/api.php",
+    page: "Hiro Hamada (Earth-14123)",
+  },
+  "tadashi-hamada": {
+    wiki: "https://marvel.fandom.com/api.php",
+    page: "Tadashi Hamada (Earth-14123)",
+  },
+  "gogo-tomago": {
+    wiki: "https://marvel.fandom.com/api.php",
+    page: "Go Go Tomago (Earth-14123)",
+  },
+  "wasabi": {
+    wiki: "https://marvel.fandom.com/api.php",
+    page: "Wasabi-No Ginger (Earth-14123)",
+  },
+  "honey-lemon": {
+    wiki: "https://marvel.fandom.com/api.php",
+    page: "Honey Lemon (Earth-14123)",
+  },
+  "fred-big-hero-6": {
+    wiki: "https://marvel.fandom.com/api.php",
+    page: "Frederick Frederickson IV (Earth-14123)",
+  },
+  "yokai": {
+    wiki: "https://marvel.fandom.com/api.php",
+    page: "Robert Callaghan (Earth-14123)",
+  },
   "miles-morales": {
     wiki: "https://marvel.fandom.com/api.php",
     page: "Miles Morales (Earth-1610)",

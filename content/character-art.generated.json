@@ -3493,5 +3493,45 @@
     "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Sydney_Barrett_%28Earth-TRN1067%29_from_Legion_%28TV_series%29_Season_2_7.jpg/revision/latest?cb=20251215001400",
     "source": "chosen",
     "matchedAs": "hand-picked"
+  },
+  "baymax": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9d/Baymax_%28Earth-14123%29_from_Big_Hero_6_%28film%29_poster.jpg/revision/latest?cb=20200813111118",
+    "source": "mcu-wiki",
+    "matchedAs": "Baymax (Earth-14123)"
+  },
+  "hiro-hamada": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8c/Hiro_Hamada_%28Earth-14123%29_from_Big_Hero_6_%28film%29_poster_001.jpg/revision/latest?cb=20141108085545",
+    "source": "mcu-wiki",
+    "matchedAs": "Hiro Hamada (Earth-14123)"
+  },
+  "tadashi-hamada": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a3/Tadashi_Hamada_%28Earth-14123%29_from_Big_Hero_6_%28film%29.jpg/revision/latest?cb=20261027201851",
+    "source": "mcu-wiki",
+    "matchedAs": "Tadashi Hamada (Earth-14123)"
+  },
+  "gogo-tomago": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6a/Go_Go_Tomago_%28Earth-14123%29_from_Big_Hero_6_%28film%29_001.png/revision/latest?cb=20141106014923",
+    "source": "mcu-wiki",
+    "matchedAs": "Go Go Tomago (Earth-14123)"
+  },
+  "wasabi": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5b/Wasabi-No_Ginger_%28Earth-14123%29_from_Big_Hero_6_%28film%29_001.png/revision/latest?cb=20141106014925",
+    "source": "mcu-wiki",
+    "matchedAs": "Wasabi-No Ginger (Earth-14123)"
+  },
+  "honey-lemon": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/34/Honey_Lemon_%28Earth-14123%29_from_Big_Hero_6_%28film%29_poster_001.jpg/revision/latest?cb=20200822183336",
+    "source": "mcu-wiki",
+    "matchedAs": "Honey Lemon (Earth-14123)"
+  },
+  "fred-big-hero-6": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/58/Frederick_Frederickson_IV_%28Earth-14123%29_from_Big_Hero_6_%28film%29_Poster_001.jpg/revision/latest?cb=20141108145215",
+    "source": "mcu-wiki",
+    "matchedAs": "Frederick Frederickson IV (Earth-14123)"
+  },
+  "yokai": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/96/Robert_Callaghan_%28Earth-14123%29_from_Big_Hero_6_%28film%29_001.png/revision/latest?cb=20261027202425",
+    "source": "mcu-wiki",
+    "matchedAs": "Robert Callaghan (Earth-14123)"
   }
 }

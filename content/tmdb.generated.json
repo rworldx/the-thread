@@ -79611,5 +79611,1188 @@
       "Action & Adventure",
       "Sci-Fi & Fantasy"
     ]
+  },
+  "big-hero-6": {
+    "tmdbId": 177572,
+    "tmdbType": "movie",
+    "releaseDate": "2014-10-24",
+    "runtimeMin": 102,
+    "episodes": [],
+    "posterPath": "/2mxS4wUimwlLmI1xp6QW6NSU361.jpg",
+    "posterTint": "#5e4453",
+    "overviewEn": "A special bond develops between plus-sized inflatable robot Baymax, and prodigy Hiro Hamada, who team up with a group of friends to form a band of high-tech heroes.",
+    "overviewAr": "مغامرة رائعة تجمع بين هيرو وباي ماكس الرجل الآلي الذي صنعه شقيقه لمداواة المرضى.",
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt2245084",
+    "rtScore": 90,
+    "metacritic": 74,
+    "tmdbRating": 7.724,
+    "tmdbVotes": 17231,
+    "trailerKey": "8IdMPpKMdcc",
+    "videos": [
+      {
+        "key": "vco0SpSz17g",
+        "name": "UK Teaser Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2014-05-22T16:00:36.000Z"
+      },
+      {
+        "key": "OvgyXKDXdZY",
+        "name": "US Teaser Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2014-05-22T19:00:00.000Z"
+      },
+      {
+        "key": "z3biFxZIJOQ",
+        "name": "Official US Trailer 1",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2014-07-15T14:50:19.000Z"
+      },
+      {
+        "key": "etEkugzg8zA",
+        "name": "UK Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2014-07-15T15:13:55.000Z"
+      },
+      {
+        "key": "8IdMPpKMdcc",
+        "name": "Official US Trailer 2",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2014-09-25T16:00:00.000Z"
+      }
+    ],
+    "posters": [
+      "/rzEmN6l7yWDH9KttH4yXrDftL53.jpg",
+      "/xozrGME58olN1xBhtxmjpOoY0jH.jpg",
+      "/7JEqFZ47vD5Bii3gSZc99uPaX18.jpg",
+      "/q6WZxPlic8hpKzCxnzWOFCCLQfo.jpg",
+      "/2mxS4wUimwlLmI1xp6QW6NSU361.jpg",
+      "/6EhVbHB6anPKk1QU5UOnoJ2GaqA.jpg",
+      "/2thDfH6YpOl45Ba8DidjsBHcIz3.jpg",
+      "/hembx9BadWBX75M0SjfarsqLeZX.jpg"
+    ],
+    "backdrop": "/4s2d3xdyqotiVNHTlTlJjrr3q0H.jpg",
+    "cast": [
+      {
+        "actor": "Scott Adsit",
+        "actorPhoto": "/hhFWlYAasLldXD1fvzwmmzo9X43.jpg",
+        "character": "Baymax (voice)"
+      },
+      {
+        "actor": "Ryan Potter",
+        "actorPhoto": "/f5AwjHKCWFD5K6YbesbMGSHEchs.jpg",
+        "character": "Hiro Hamada (voice)"
+      },
+      {
+        "actor": "Daniel Henney",
+        "actorPhoto": "/elAolohpUG5nS99EZxHZjd44DsS.jpg",
+        "character": "Tadashi Hamada (voice)"
+      },
+      {
+        "actor": "T.J. Miller",
+        "actorPhoto": "/rRrVvBxOkyYM5XdLXimShHR1Itn.jpg",
+        "character": "Fred (voice)"
+      },
+      {
+        "actor": "Jamie Chung",
+        "actorPhoto": "/yoxsUOngA4foomZVHwponNavQpT.jpg",
+        "character": "GoGo Tomago (voice)"
+      },
+      {
+        "actor": "Damon Wayans Jr.",
+        "actorPhoto": "/f6gNg71Js9XqCiXUtyFyXXbJ9ni.jpg",
+        "character": "Wasabi (voice)"
+      },
+      {
+        "actor": "Genesis Rodriguez",
+        "actorPhoto": "/gUI9KADVjfHiI8nMc87hkeaWEF3.jpg",
+        "character": "Honey Lemon (voice)"
+      },
+      {
+        "actor": "James Cromwell",
+        "actorPhoto": "/vpNQQbM5PtxsYmVm4oh79SGFyUK.jpg",
+        "character": "Professor Robert Callaghan (voice)"
+      },
+      {
+        "actor": "Alan Tudyk",
+        "actorPhoto": "/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg",
+        "character": "Alistair Krei (voice)"
+      },
+      {
+        "actor": "Maya Rudolph",
+        "actorPhoto": "/bpEVMFMyHEQ8wLdii9WKB279w8p.jpg",
+        "character": "Aunt Cass (voice)"
+      },
+      {
+        "actor": "Abraham Benrubi",
+        "actorPhoto": "/d5pQ1PCv0XDnYXZTbX2t5r4AMph.jpg",
+        "character": "General (voice)"
+      },
+      {
+        "actor": "Katie Lowes",
+        "actorPhoto": "/5IqYIFfcZu7V4wrbzZKVtpkmuSw.jpg",
+        "character": "Abigail (voice)"
+      },
+      {
+        "actor": "Billy Bush",
+        "actorPhoto": "/b1CYHiB4KpGmx6qOIVhvQSZwCYk.jpg",
+        "character": "Newscaster (voice)"
+      },
+      {
+        "actor": "Daniel Gerson",
+        "actorPhoto": "/amOuK3ytWV7KXeWrpl9joCglRlF.jpg",
+        "character": "Desk Sergeant (voice)"
+      },
+      {
+        "actor": "Paul Briggs",
+        "actorPhoto": "/zikrXrtToA7BEe0Gb1EQKVkfcvx.jpg",
+        "character": "Yama (voice)"
+      },
+      {
+        "actor": "Charlie Adler",
+        "actorPhoto": "/8BTRX2Udz3PWEMuoQX9vUxVKu38.jpg",
+        "character": "Yokai (voice)"
+      },
+      {
+        "actor": "David Shaughnessy",
+        "actorPhoto": "/pjevZtJQKWwwYGQa2pph409ePP3.jpg",
+        "character": "Heathcliff (voice)"
+      },
+      {
+        "actor": "Cam Clarke",
+        "actorPhoto": "/hScRMNVHAFge06mOfFEauKcthtO.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Nicholas Guest",
+        "actorPhoto": "/dSA11Xw5JX7uJ3SSFWc1eimtoY4.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Terri Douglas",
+        "actorPhoto": "/6yRCc5oKalchZuRvVJJbEDNmLEd.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Tim Mertens",
+        "actorPhoto": "/x8wRcwmplL0i9J1J31SgNulfLVG.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Yuri Lowenthal",
+        "actorPhoto": "/aLgXm0kbbIC8I5OBmnsK8TgVKwy.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Sundra Oakley",
+        "actorPhoto": "/2PuJygrefIRfF7TDbcbALR0NAys.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Brian R. Norris",
+        "actorPhoto": "/ngKvtWg0ncGOBJFmxsHah9dQNez.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Stan Lee",
+        "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
+        "character": "Fred's Dad (voice)"
+      },
+      {
+        "actor": "Shane Sweet",
+        "actorPhoto": "/3fVAoIbfMO2XKtMsIOVpo5fkXVq.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Frank Welker",
+        "actorPhoto": "/aC37aQtsfZZDZN5y3paDTLJJHCi.jpg",
+        "character": "Mochi (voice) (uncredited)"
+      },
+      {
+        "actor": "David Cowgill",
+        "actorPhoto": "/A3OFXT1LRCzIjvV7VXe4SDTg5U.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Kirk Baily",
+        "actorPhoto": "/h2jB1FXZvCPiqkGGSf4l1jKKEwI.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Charlotte Gulezian",
+        "actorPhoto": "/cQh2oNAOxeTfao5OVioJboBA1XV.jpg",
+        "character": "Ringleader (voice)"
+      },
+      {
+        "actor": "Reed Buck",
+        "actorPhoto": "/lw3sqTcIRPqg8aPpzkXLVhxFNwP.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Roy Conli",
+        "actorPhoto": "/dGvEOrR2GtGiI95CHVQzgrPH1D5.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Cooper Cowgill",
+        "actorPhoto": null,
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Jackie Gonneau",
+        "actorPhoto": "/kyFKdgHfT3JizvqmC0eFksSijIG.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Marlie Crisafulli",
+        "actorPhoto": "/yfdm5tcKxyF5n6Lkl6D4nmoSOyz.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Bridget Hoffman",
+        "actorPhoto": "/fmA0h836dBXd6Uhh3kqfmbG3X0O.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Kelly Hoover",
+        "actorPhoto": "/sIoUvHr7si2Dpk7nM83xScqAruG.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Leah Latham",
+        "actorPhoto": "/gZDFLHGypGElfyOGeWufLHZjgi8.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "James Taku Leung",
+        "actorPhoto": "/WLXW0hGrHkTwTI33dovxJOVFFi.jpg",
+        "character": "Additional Voice (voice)"
+      },
+      {
+        "actor": "Yumi Mizui",
+        "actorPhoto": "/s09Tk67xL8FfGBXWStLJZnflixo.jpg",
+        "character": "Additional Voice (voice)"
+      }
+    ],
+    "authors": [
+      "Chris Williams",
+      "Don Hall"
+    ],
+    "authorPhotos": [
+      "/eE2NDdeKN1DC3XuV6L4xuEbVaS.jpg",
+      "/wT8rqrI65ROqwuJUGEv1A0rLoE0.jpg"
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Animation",
+      "Action",
+      "Comedy"
+    ]
+  },
+  "big-hero-6-the-series": {
+    "tmdbId": 68665,
+    "tmdbType": "tv",
+    "releaseDate": "2017-11-20",
+    "runtimeMin": 1390,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Baymax Returns",
+        "still": "/xFOahKdDp2BAdt7EUMqQrMawYjX.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Issue 188",
+        "still": "/qI9Tg5iPzlYd9MJLgVUDLu8O2po.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Big Roommates 2",
+        "still": "/1fzP6ar1jFzqd90F7lgVvpAAl6n.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Fred's Bro-Tillion",
+        "still": "/pf61KtfDwYsjYjmibChOjosK0yq.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Food Fight",
+        "still": "/xvmQeia6ZuShxbJjbhhMeVJpIDj.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Muirahara Woods",
+        "still": "/jSKLfwlIfB771TkWwEi3WwpmFqb.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "name": "Failure Mode",
+        "still": "/rIJRAZjI6VPBBuWVJKY4VYsJr9T.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "name": "Aunt Cass Goes Out",
+        "still": "/tz67CtjuKC0aqsQYyzREurCMHRV.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "name": "The Impatient Patient",
+        "still": "/kCj0DRL76zCFkm61XFJEl0vVpnR.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "name": "Mr. Sparkles Loses His Sparkle",
+        "still": "/ogMk401oET05CnIEBgiPBNx1JSj.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "name": "Killer App",
+        "still": "/xQR55Wx2gs4GlnLPJBFc5Q34i5l.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "name": "Small Hiro One",
+        "still": "/ric76KMK7LTjNObnRfq1fDloTMu.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "name": "Kentucky Kaiju",
+        "still": "/hjxAv7Ef2UmTmcastEzU6qWfO2P.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 14,
+        "name": "Rivalry Weak",
+        "still": "/z1aqw0bUby93LoQJZ8DKCzTScLa.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 15,
+        "name": "Fan Friction",
+        "still": "/kAbr3qoHfL6yfMy3nYqZrSOaKRG.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 16,
+        "name": "Mini-Max",
+        "still": "/wPXJDxAgvkyPaR1iv5NbFU6GQP6.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 17,
+        "name": "Big Hero 7",
+        "still": "/vQGRe9K1tLBjr3rc8kPuAXK4cHu.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 18,
+        "name": "Big Problem",
+        "still": "/q1M6yTDlJzW38bEPFXCeMnIJ9Wv.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 19,
+        "name": "Steamer's Revenge",
+        "still": "/7Btv2priWBrQY1yaFrDRSTGthnj.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 20,
+        "name": "The Bot-Fighter",
+        "still": "/1iRuodhM1wk2YBIBazdcgAAizU9.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 21,
+        "name": "Obake Yashiki",
+        "still": "/8o2Ay814Ner8Q4l7Q5PSxtnh7yY.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 1,
+        "number": 22,
+        "name": "Countdown to Catastrophe",
+        "still": "/fjE3TKqj7LQB0qGHeJJLZc2hLDD.jpg",
+        "runtime": 63
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "Internabout",
+        "still": "/66WCzXH4ygUBHG3PojyVihNCoMJ.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "Seventh Wheel",
+        "still": "/jn7zJiWGipxV5zHS9aQfTOpfyF7.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "Prey Date",
+        "still": "/iyOAk7m0nISrHspkju9mZKMKV1W.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "Something's Fishy",
+        "still": "/mdzQ1A8ApXTFXOhbI6OsaG50CrH.jpg",
+        "runtime": 25
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "Nega-Globby",
+        "still": "/kSiBDUjSyB0u0X0be50MNSF8CxP.jpg",
+        "runtime": 25
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "The Fate of the Roommates",
+        "still": "/kFEmWbszNQiXSvtuJaDf1njHRVV.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "Muira-Horror!",
+        "still": "/rLsT4X9B2cHLOd4RUQkjco0sZF4.jpg",
+        "runtime": 25
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "Something Fluffy",
+        "still": "/eUOeK7N0dAhRLha9cZueYCL1VOb.jpg",
+        "runtime": 25
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "name": "Supersonic Sue",
+        "still": "/AgI04l07Umo93YYqCO1b8eKre0P.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "name": "Lie Detector",
+        "still": "/lIf5gWeD2PhO7YNTe915w5fgXBU.jpg",
+        "runtime": 25
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "name": "Write Turn Here",
+        "still": "/kESEyb6770OGaNZIFQtMGqPDdMo.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "name": "City of Monsters (1)",
+        "still": "/zOQq9mwT0Jq1zT9SQiovor2ZtUz.jpg",
+        "runtime": 25
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "name": "City of Monsters (2)",
+        "still": "/fHkl44ZR7DMN18r5zoTQQVT0zja.jpg",
+        "runtime": 25
+      },
+      {
+        "season": 2,
+        "number": 14,
+        "name": "Mini-Maximum Trouble",
+        "still": "/3xn2Z3Rv6nphXsCh1TGVnljpnD9.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 15,
+        "name": "El Fuego",
+        "still": "/slzlndnOImYJFXtdNr8uLu1LnI3.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 16,
+        "name": "The Globby Within",
+        "still": "/lcFcxOwPq0RzdlxsbSzr7jAnHm.jpg",
+        "runtime": 25
+      },
+      {
+        "season": 2,
+        "number": 17,
+        "name": "Hardlight",
+        "still": "/o6runyfRoye3vuxAQE3l5VWGe3l.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 18,
+        "name": "The Present",
+        "still": "/aPrLFruswppxoNB8cbN9oAQwSmM.jpg",
+        "runtime": 25
+      },
+      {
+        "season": 2,
+        "number": 19,
+        "name": "Hiro The Villain",
+        "still": "/vGpKWH2cw2ARukDL8EzZun1quao.jpg",
+        "runtime": 25
+      },
+      {
+        "season": 2,
+        "number": 20,
+        "name": "Portal Enemy",
+        "still": "/vA8wMyoUXzaHM4agYQZ6JR52uab.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 21,
+        "name": "Fred the Fugitive",
+        "still": "/gPSMcwjKADYH5b8waxM6Dd127Kg.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 22,
+        "name": "Major Blast",
+        "still": "/AbMbYuNcoFJqjvLhXLMufoinK1y.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 23,
+        "name": "Fear Not",
+        "still": "/hfJ09iBL1bOIT0dlL8yXVsXZdHE.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 24,
+        "name": "Legacies",
+        "still": "/sszXpvgllRQ1AgURUIQ0AH4cNmu.jpg",
+        "runtime": 42
+      },
+      {
+        "season": 3,
+        "number": 1,
+        "name": "The Hyper-potamus Pizza-Party-torium",
+        "still": "/mqeVnQxjVWXNmNbAC8C3JhZfL2R.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 3,
+        "number": 2,
+        "name": "Mayor for a Day",
+        "still": "/hcPr3J80nwSjSIEtpGL8VNxS8PN.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 3,
+        "name": "The Dog Craze of Summer",
+        "still": "/r8WGJp6E0XoCqmtjRY7YzE3KFHG.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 4,
+        "name": "Trading Chips",
+        "still": "/sPyglb1wHzdSFWCRnlykG75HDZY.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 5,
+        "name": "Mini Noodle Burger Max",
+        "still": "/of7ShMDfwEdb27kjT8fHZwek7vU.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 6,
+        "name": "A Friendly Face",
+        "still": "/mf6XaXwjOMwK6qf1MVDz6VM5EVO.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 7,
+        "name": "Big Chibi 6",
+        "still": "/AgvCBuZndvu8jn8s20UeH0uBW1C.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 8,
+        "name": "Cobra and Mongoose",
+        "still": "/9tOJO2zPftzxQVG6M0AWilEzJHD.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 9,
+        "name": "Better Off Fred",
+        "still": "/vGVs7881lNZ8oiekbc03TPBL1Op.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 10,
+        "name": "Big Hero Battle",
+        "still": "/92ecWUKS4wT7TH4Wqa61LdwOQjE.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 11,
+        "name": "Go Go the Wooweroo",
+        "still": "/cYNs8CwpxVneGw13ywpHpxDDEbl.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 12,
+        "name": "The New Nega-Globby",
+        "still": "/i07S241w9zGejKE0NjdFaG6E5r.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 13,
+        "name": "De-Based",
+        "still": "/517LSaSdxhbg1EHAWy4lsR3QNhg.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 14,
+        "name": "The MiSFIT",
+        "still": "/mhds7alvOamJkonZZm7Jm7WLwYg.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 15,
+        "name": "Return to Sycorax",
+        "still": "/fOpbZTUS1hJB08zXFL7fkZ0iYV9.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 16,
+        "name": "A Fresh Sparkles",
+        "still": "/rj9ZqU46CYbBhgBf7b0IcDaBkdN.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 17,
+        "name": "Noodle Burger Ploy",
+        "still": "/aOoVdcLAe5RHq3DB0Ut34zS3cxU.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 18,
+        "name": "Krei-oke Night",
+        "still": "/iCVCXZgfnF7o7Of8GTbUems3FvM.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 19,
+        "name": "The Mascot Upshot",
+        "still": "/z0K0e5BV4SxphZcnV9bVhmF65JA.jpg",
+        "runtime": 11
+      }
+    ],
+    "posterPath": "/ldG4xXImCPyv5U5gbRmlB8On842.jpg",
+    "posterTint": "#d4bcb7",
+    "overviewEn": "Picking up immediately following the events in the feature film, these are the continuing adventures and friendship of 14-year-old tech genius Hiro and his compassionate, cutting-edge robot Baymax. As the new prodigy at San Fransokyo Institute of Technology, Hiro now faces daunting academic challenges and the social trials of being the little man on campus. Off campus, the stakes are raised for the high-tech heroes as they must protect their city from an array of scientifically enhanced villains.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt5515212",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.569,
+    "tmdbVotes": 109,
+    "trailerKey": "uapgLQveCYM",
+    "videos": [
+      {
+        "key": "fp-R-mmuJtw",
+        "name": "Big Hero 6 The Series - Sneak Peek | Comic-Con 2017  | Disney XD",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2017-07-21T21:45:30.000Z"
+      },
+      {
+        "key": "MB2dBAMdhh0",
+        "name": "Series Teaser | Big Hero 6 The Series | Disney XD",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2017-08-12T07:00:01.000Z"
+      },
+      {
+        "key": "uI6rYkBdmR8",
+        "name": "Sneak Peek | Big Hero 6 The Series | Disney XD",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2017-09-22T22:29:20.000Z"
+      },
+      {
+        "key": "uapgLQveCYM",
+        "name": "Trailer | Big Hero 6 The Series | Disney Channel",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2018-05-25T16:00:15.000Z"
+      }
+    ],
+    "posters": [
+      "/ldG4xXImCPyv5U5gbRmlB8On842.jpg",
+      "/iXPhIZje0X36uATfepGVcbx6vkA.jpg",
+      "/6d0lbTx5uwS6jdGtpEwV7h1OfDv.jpg",
+      "/hOBEWzEbCmCrwxStFpzLCsBq51.jpg",
+      "/hWsgBmVKQl3g2aqABTmE2I5BQPR.jpg",
+      "/fR4oAVSkjgDljpPjLCIzoXIvWlo.jpg"
+    ],
+    "backdrop": "/mCt3coepPkF6QlDQSO9tqI46yIV.jpg",
+    "cast": [
+      {
+        "actor": "Scott Adsit",
+        "actorPhoto": "/hhFWlYAasLldXD1fvzwmmzo9X43.jpg",
+        "character": "Baymax (voice)"
+      },
+      {
+        "actor": "Ryan Potter",
+        "actorPhoto": "/f5AwjHKCWFD5K6YbesbMGSHEchs.jpg",
+        "character": "Hiro (voice)"
+      },
+      {
+        "actor": "Maya Rudolph",
+        "actorPhoto": "/bpEVMFMyHEQ8wLdii9WKB279w8p.jpg",
+        "character": "Aunt Cass (voice)"
+      },
+      {
+        "actor": "Genesis Rodriguez",
+        "actorPhoto": "/gUI9KADVjfHiI8nMc87hkeaWEF3.jpg",
+        "character": "Honey Lemon (voice)"
+      },
+      {
+        "actor": "Khary Payton",
+        "actorPhoto": "/4PgEGuAb2KkaRb7P9PdK40pPeVH.jpg",
+        "character": "Wasabi (voice)"
+      },
+      {
+        "actor": "Brooks Wheelan",
+        "actorPhoto": "/plyNZDh0JwFUhMrDGGPNOGGDB6t.jpg",
+        "character": "Fred (voice)"
+      },
+      {
+        "actor": "Jamie Chung",
+        "actorPhoto": "/yoxsUOngA4foomZVHwponNavQpT.jpg",
+        "character": "Go Go (voice)"
+      },
+      {
+        "actor": "David Shaughnessy",
+        "actorPhoto": "/pjevZtJQKWwwYGQa2pph409ePP3.jpg",
+        "character": "Heathcliff (voice)"
+      },
+      {
+        "actor": "Jeff Bennett",
+        "actorPhoto": "/6Fq3Q1e0Oz0j2J2fnFSl7fKCHd9.jpg",
+        "character": "Baron Von Steamer (voice)"
+      },
+      {
+        "actor": "Mara Wilson",
+        "actorPhoto": "/305mjPnTI7ep8rDJ4i7H6XyvLqP.jpg",
+        "character": "Liv Amara (voice)"
+      },
+      {
+        "actor": "Patton Oswalt",
+        "actorPhoto": "/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg",
+        "character": "Mr. Sparkle (voice)"
+      },
+      {
+        "actor": "Nestor Carbonell",
+        "actorPhoto": "/4Xn03t2qDEMR2ecM7BtLwpvs3J0.jpg",
+        "character": "Chief Cruz (voice)"
+      },
+      {
+        "actor": "Isabella Gómez",
+        "actorPhoto": "/57Rn6oDA1a5CRUCbSGydxwoWD2z.jpg",
+        "character": "Megan (voice)"
+      },
+      {
+        "actor": "Ben Feldman",
+        "actorPhoto": "/neArGlsh50NtcGzUM99Puz6TrFX.jpg",
+        "character": "Chris (voice)"
+      },
+      {
+        "actor": "Katy Mixon",
+        "actorPhoto": "/4JvLDGS4Lqrr39qHENumzQAvVfi.jpg",
+        "character": "Barb (voice)"
+      },
+      {
+        "actor": "Sophie Reynolds",
+        "actorPhoto": "/ssTUuUBXWxVaX84EkgOglm9UZTh.jpg",
+        "character": "Juniper (voice)"
+      },
+      {
+        "actor": "Haley Tju",
+        "actorPhoto": "/aWpL6i7PdGSUXCQCYq75mB1ODTR.jpg",
+        "character": "Karmi (voice)"
+      },
+      {
+        "actor": "Andy Richter",
+        "actorPhoto": "/5Qr7N6TzC8cI0ULxDm6EC5GpZ4C.jpg",
+        "character": "Globby (voice)"
+      },
+      {
+        "actor": "Stan Lee",
+        "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
+        "character": "Fred's Dad (voice)"
+      },
+      {
+        "actor": "Susan Sullivan",
+        "actorPhoto": "/cafgP4eWAKCwPP76qO7xSkbrSUz.jpg",
+        "character": "Fred's Mom (voice)"
+      },
+      {
+        "actor": "Gordon Ramsay",
+        "actorPhoto": "/72LCF6OLi95odUlqtDi8vAcW3zw.jpg",
+        "character": "Bolton Gramercy (voice)"
+      },
+      {
+        "actor": "Alton Brown",
+        "actorPhoto": "/z4luKA44wRxUOb56P7erpTOf7cY.jpg",
+        "character": "Yum Laboughé (voice)"
+      },
+      {
+        "actor": "Alan Tudyk",
+        "actorPhoto": "/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg",
+        "character": "Alistair Krei (voice)"
+      },
+      {
+        "actor": "Sean Giambrone",
+        "actorPhoto": "/aZsln4KlPnQ3CQ85b1aBcofP5K5.jpg",
+        "character": "Richardson Mole (voice)"
+      },
+      {
+        "actor": "Jenifer Lewis",
+        "actorPhoto": "/htrTYcoJQQpSYo6BrRehe3h46vo.jpg",
+        "character": "Professor Granville (voice)"
+      },
+      {
+        "actor": "Patton Oswalt",
+        "actorPhoto": "/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg",
+        "character": "Mr. Sparkle / Dispatch Voice (voice)"
+      },
+      {
+        "actor": "Diedrich Bader",
+        "actorPhoto": "/z7CctykPTuXDfAs7pkAA7vW4b3T.jpg",
+        "character": "Bluff Dunder (voice)"
+      },
+      {
+        "actor": "Daniel Henney",
+        "actorPhoto": "/elAolohpUG5nS99EZxHZjd44DsS.jpg",
+        "character": "Tadashi (voice)"
+      },
+      {
+        "actor": "Christy Carlson Romano",
+        "actorPhoto": "/sU7lBGl6imfU0PaxL0GKIbjU5e2.jpg",
+        "character": "Trina (voice)"
+      },
+      {
+        "actor": "Will Friedle",
+        "actorPhoto": "/Ao3fp9f4loVQ1Vvk6ph8HU5p0Lu.jpg",
+        "character": "Hardlight (voice)"
+      },
+      {
+        "actor": "Jane Lynch",
+        "actorPhoto": "/nye6D17ZfCHQzr9faYZYyz1CPsZ.jpg",
+        "character": "Supersonic Sue (voice)"
+      },
+      {
+        "actor": "Horatio Sanz",
+        "actorPhoto": "/ckz64bpwFOhF1tMu1klDk5AT9Ck.jpg",
+        "character": "El Fuego (voice)"
+      },
+      {
+        "actor": "Kirby Howell-Baptiste",
+        "actorPhoto": "/hXJmhnsi6JwtlTLASj8mUMFzYdW.jpg",
+        "character": "Cobra (voice)"
+      },
+      {
+        "actor": "Nichole Sakura",
+        "actorPhoto": "/pnYsUkrFGvTFwktm9QTmddr4yH1.jpg",
+        "character": "Olivia (voice)"
+      }
+    ],
+    "authors": [
+      "Mark McCorkle",
+      "Bob Schooley"
+    ],
+    "authorPhotos": [
+      "/rkkEkRo0BwxwTOvz1BlKFr1I5f0.jpg",
+      "/avVPgaPYt50FOwpWKT16lXJiDnM.jpg"
+    ],
+    "authorRole": "creator",
+    "genres": [
+      "Action & Adventure",
+      "Animation",
+      "Comedy",
+      "Family",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  "baymax-s1": {
+    "tmdbId": 114466,
+    "tmdbType": "tv",
+    "releaseDate": "2022-06-29",
+    "runtimeMin": 70,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Cass",
+        "still": "/o04MIDckb6b8ONssc4p2CxKkaar.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Kiko",
+        "still": "/grnEckrSvmUZNEWGg2uPZgCUVSg.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Sofia",
+        "still": "/2T4kZg0GgaP8kOseIjYdxhdqC3o.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Mbita",
+        "still": "/cphDanqeisx1SgFxlrlQmhTs741.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Yachi",
+        "still": "/r69tczM3NxyPsB4mCyAhdo9V6JR.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Baymax",
+        "still": "/cgYr64o4ZWXpgXXODuZ6V6NxQFI.jpg",
+        "runtime": 12
+      }
+    ],
+    "posterPath": "/muzgYvvFniQnwiTdAvfMCEkHsT4.jpg",
+    "posterTint": "#55787e",
+    "overviewEn": "Return to the fantastical city of San Fransokyo where the affable, inflatable, inimitable healthcare companion robot, Baymax, sets out to do what he was programmed to do: help others.",
+    "overviewAr": "عودة إلى مدينة سان فرانسوكيو الخيالية حيث ينطلق روبوت الرعاية الصحية المرافق الودود والمطاطي والفريد ، Baymax ، للقيام بما كان مبرمجا للقيام به: مساعدة الآخرين.",
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt13622958",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.505,
+    "tmdbVotes": 295,
+    "trailerKey": "7xidOWnzSu4",
+    "videos": [
+      {
+        "key": "lcYPrMk12zw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2021-11-12T14:05:33.000Z"
+      },
+      {
+        "key": "7xidOWnzSu4",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2022-05-20T14:00:12.000Z"
+      }
+    ],
+    "posters": [
+      "/muzgYvvFniQnwiTdAvfMCEkHsT4.jpg",
+      "/7r07OcVMXB57D4mkCjeccGci9zC.jpg",
+      "/ctvzYX2Lw4bjJW63aeayma4qaPC.jpg",
+      "/7X9jP4n6xVZvKf0c7BH4vqPoU44.jpg",
+      "/l4xQRPMPqK430mmB72sqqFkjphf.jpg",
+      "/dytYgmrNFBDcxSEshXt8MW8ayol.jpg",
+      "/bwNeaSCNn7CIHkcH8IVQ7QfvzvS.jpg",
+      "/yhBqZ1jA716RRfV2vvLNAjSvomG.jpg"
+    ],
+    "backdrop": "/4cc6nqWpwe6V7ivixpcLFWhuiIm.jpg",
+    "cast": [
+      {
+        "actor": "Scott Adsit",
+        "actorPhoto": "/hhFWlYAasLldXD1fvzwmmzo9X43.jpg",
+        "character": "Baymax (voice)"
+      },
+      {
+        "actor": "Ryan Potter",
+        "actorPhoto": "/f5AwjHKCWFD5K6YbesbMGSHEchs.jpg",
+        "character": "Hiro (voice)"
+      },
+      {
+        "actor": "Maya Rudolph",
+        "actorPhoto": "/bpEVMFMyHEQ8wLdii9WKB279w8p.jpg",
+        "character": "Aunt Cass (voice)"
+      },
+      {
+        "actor": "Zeno Robinson",
+        "actorPhoto": "/PyoUSDPm4AiGcp6W2WTBD2zSMt.jpg",
+        "character": "Ali (voice)"
+      },
+      {
+        "actor": "Emily Kuroda",
+        "actorPhoto": "/yaZhAxSsElEaX0az2U6FUBN38ET.jpg",
+        "character": "Kiko (voice)"
+      },
+      {
+        "actor": "Lilimar",
+        "actorPhoto": "/cRerzbUsq0TiWe6z0VGtLHz4JOa.jpg",
+        "character": "Sofia (voice)"
+      },
+      {
+        "actor": "Brian Tee",
+        "actorPhoto": null,
+        "character": "Yukio (voice)"
+      },
+      {
+        "actor": "Jaboukie Young-White",
+        "actorPhoto": "/8OYI8OqsMUpBZica4lM2odjgVH6.jpg",
+        "character": "Mbita (voice)"
+      },
+      {
+        "actor": "Dichen Lachman",
+        "actorPhoto": "/ySRHqthzU1gcEhV5rt7awZCzcwd.jpg",
+        "character": "Additional Voice Talent (voice)"
+      },
+      {
+        "actor": "Sarah-Nicole Robles",
+        "actorPhoto": "/wfk8MRawUfhSpD4v6zwC3EuikIu.jpg",
+        "character": "Additional Voice Talent (voice)"
+      },
+      {
+        "actor": "Carlos Ferro",
+        "actorPhoto": "/7wKF6VsLJbrueqnO6KSdJvz38Gf.jpg",
+        "character": "Additional Voice Talent (voice)"
+      },
+      {
+        "actor": "Angel Parker",
+        "actorPhoto": "/bbdo6p0rPHQQOp867Uel3Gwfrin.jpg",
+        "character": "Additional Voice Talent (voice)"
+      },
+      {
+        "actor": "Alex Blue Davis",
+        "actorPhoto": "/8l8WRaIrBf8sd3yiaxwmpPYK6sd.jpg",
+        "character": "Additional Voice Talent (voice)"
+      },
+      {
+        "actor": "Brandon Scott",
+        "actorPhoto": "/a2c8lAKDLT8j5jVVjpAM66BMNkT.jpg",
+        "character": "Additional Voice Talent (voice)"
+      }
+    ],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ]
   }
 }

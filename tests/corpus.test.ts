@@ -43,7 +43,7 @@ describe("F. regression guards on the real corpus", () => {
   });
 
   it("F1 node count is stable — adding a title is a deliberate diff", () => {
-    expect(titles).toHaveLength(216);
+    expect(titles).toHaveLength(219);
   });
 
   it("F1b universe distribution is stable", () => {
@@ -72,7 +72,7 @@ describe("F. regression guards on the real corpus", () => {
          animations that had been missing entirely. */
       "marvel-tv": 9,
       legacy: 31,
-      animation: 56,
+      animation: 59,
     });
   });
 

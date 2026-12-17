@@ -856,6 +856,18 @@ export const spoilerSafe: Record<string, Line> = {
     en: "The animated series continues, in the same hand-drawn continuity.",
     ar: "يتواصل المسلسل الكرتوني، في الحكاية نفسها المرسومة باليد.",
   },
+  "big-hero-6": {
+    en: "A boy genius, his brother's healthcare robot, and a team built from a university lab.",
+    ar: "فتى عبقري، وروبوت الرعاية الصحية الذي صنعه أخوه، وفريق يولد من مختبر جامعي.",
+  },
+  "big-hero-6-the-series": {
+    en: "Hiro starts university and the team keeps San Fransokyo safe, straight after the film.",
+    ar: "يبدأ هيرو دراسته الجامعية ويحمي الفريق مدينة سان فرانسوكيو، مباشرة بعد أحداث الفيلم.",
+  },
+  "baymax-s1": {
+    en: "Six short stories of Baymax doing his job: looking after whoever needs it.",
+    ar: "ست حكايات قصيرة عن بايماكس وهو يؤدي عمله: يعتني بكل من يحتاج إليه.",
+  },
   "iron-man-1994": {
     en: "Tony Stark and a rotating team of allies, in the Marvel Action Hour.",
     ar: "توني ستارك وفريق من الحلفاء يتبدّل أفراده، ضمن ساعة مارفل.",

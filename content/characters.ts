@@ -27621,6 +27621,196 @@ const sentinelMinds: CharacterDraft[] = [
   },
 ];
 
+/**
+ * BIG HERO 6 — Disney Animation's team, from the 1998 Marvel comic.
+ *
+ * Their own corner: the film, the series and Baymax!, and nothing else in the
+ * corpus. Names follow the credits, which shorten across the three ("Hiro
+ * Hamada" in the film, "Hiro" after; "GoGo Tomago", then "Go Go"), so each
+ * spelling is an alias or the matcher misses two of the three titles.
+ */
+const bigHero6: CharacterDraft[] = [
+  {
+    id: "baymax",
+    nameEn: "Baymax",
+    nameAr: "بايماكس",
+    aliases: ["Baymax"],
+    category: "hero",
+    affiliation: ["Big Hero 6"],
+    universe: ["animation"],
+    species: "Machine",
+    powers: [
+      { en: "Scans and treats any injury", ar: "يفحص أي إصابة ويعالجها" },
+      { en: "Inflatable vinyl body", ar: "جسد مطاطي قابل للنفخ" },
+      { en: "Armour and rocket fists, built by Hiro", ar: "درع وقبضات صاروخية صنعها هيرو" },
+      { en: "Flies, with Hiro on his back", ar: "يطير وهيرو على ظهره" },
+      { en: "Stays until you are satisfied with your care", ar: "يبقى حتى ترضى عن رعايتك" },
+    ],
+    origin: {
+      en: "A soft, inflatable healthcare robot Tadashi Hamada built at university to help people. He activates whenever someone near him says ouch.",
+      ar: "روبوت رعاية صحية ناعم قابل للنفخ صنعه تاداشي هامادا في الجامعة ليساعد الناس. يستيقظ كلما قال أحد قربه: آه.",
+    },
+    related: [
+      { id: "hiro-hamada", kind: "ally" },
+      { id: "tadashi-hamada", kind: "ally" },
+    ],
+  },
+  {
+    id: "hiro-hamada",
+    nameEn: "Hiro Hamada",
+    nameAr: "هيرو هامادا",
+    aliases: ["Hiro Hamada", "Hiro"],
+    category: "hero",
+    affiliation: ["Big Hero 6"],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "A robotics genius at fourteen", ar: "عبقري روبوتات في الرابعة عشرة" },
+      { en: "Microbots he controls with his mind", ar: "روبوتات دقيقة يتحكم بها بعقله" },
+      { en: "Designed the whole team's suits", ar: "صمّم بدلات الفريق كلها" },
+      { en: "Rides Baymax into the air", ar: "يحلّق على ظهر بايماكس" },
+    ],
+    origin: {
+      en: "A San Fransokyo kid who graduated high school at thirteen and spends his nights hustling illegal bot fights, until his big brother shows him a university lab.",
+      ar: "فتى من سان فرانسوكيو أنهى المدرسة الثانوية في الثالثة عشرة، ويقضي لياليه في مباريات روبوتات غير قانونية، حتى يريه أخوه الأكبر مختبرًا جامعيًا.",
+    },
+    related: [
+      { id: "tadashi-hamada", kind: "family" },
+      { id: "baymax", kind: "ally" },
+      { id: "yokai", kind: "enemy" },
+    ],
+  },
+  {
+    id: "tadashi-hamada",
+    nameEn: "Tadashi Hamada",
+    nameAr: "تاداشي هامادا",
+    aliases: ["Tadashi Hamada", "Tadashi"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "Built Baymax", ar: "صنع بايماكس" },
+      { en: "Robotics student at SFIT", ar: "طالب روبوتات في معهد سان فرانسوكيو" },
+      { en: "Always looking out for Hiro", ar: "يرعى هيرو دائمًا" },
+    ],
+    origin: {
+      en: "Hiro's older brother, a robotics student who believes his little brother is wasting a gift, and sets out to steer him toward something better.",
+      ar: "الأخ الأكبر لهيرو، طالب روبوتات يرى أن أخاه الصغير يهدر موهبته، فيسعى ليوجّهه إلى ما هو أفضل.",
+    },
+    related: [
+      { id: "hiro-hamada", kind: "family" },
+      { id: "baymax", kind: "ally" },
+    ],
+  },
+  {
+    id: "gogo-tomago",
+    nameEn: "GoGo Tomago",
+    nameAr: "غوغو توماغو",
+    aliases: ["GoGo Tomago", "GoGo", "Go Go", "Go Go Tomago"],
+    category: "hero",
+    affiliation: ["Big Hero 6"],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "Electromagnetic wheels at her feet", ar: "عجلات كهرومغناطيسية في قدميها" },
+      { en: "Mag-lev discs she throws", ar: "أقراص مغناطيسية تقذفها" },
+      { en: "Fastest of the team", ar: "أسرع أعضاء الفريق" },
+    ],
+    origin: {
+      en: "An engineering student obsessed with speed, short on words and shorter on patience. Her advice to Hiro is two words: woman up.",
+      ar: "طالبة هندسة مهووسة بالسرعة، قليلة الكلام وأقل صبرًا. نصيحتها لهيرو كلمتان: كن قويًا.",
+    },
+    related: [{ id: "hiro-hamada", kind: "ally" }],
+  },
+  {
+    id: "wasabi",
+    nameEn: "Wasabi",
+    nameAr: "واسابي",
+    aliases: ["Wasabi"],
+    category: "hero",
+    affiliation: ["Big Hero 6"],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "Plasma blades on both arms", ar: "شفرات بلازما على ذراعيه" },
+      { en: "Cuts through almost anything", ar: "يقطع كل شيء تقريبًا" },
+      { en: "Precise to a fault", ar: "دقيق إلى حد الهوس" },
+    ],
+    origin: {
+      en: "A physics student who keeps his workspace in perfect order and panics when the world does not. The team's worrier, and its most careful fighter.",
+      ar: "طالب فيزياء يرتّب مكان عمله ترتيبًا تامًا ويرتبك حين لا يكون العالم كذلك. قلِق الفريق، وأكثر مقاتليه حذرًا.",
+    },
+    related: [{ id: "hiro-hamada", kind: "ally" }],
+  },
+  {
+    id: "honey-lemon",
+    nameEn: "Honey Lemon",
+    nameAr: "هَني ليمون",
+    aliases: ["Honey Lemon"],
+    category: "hero",
+    affiliation: ["Big Hero 6"],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "A purse that mixes chemical capsules", ar: "حقيبة تمزج كبسولات كيميائية" },
+      { en: "Ice, foam, glue, whatever the fight needs", ar: "جليد ورغوة وغراء، كل ما تحتاجه المعركة" },
+      { en: "Chemistry genius", ar: "عبقرية في الكيمياء" },
+    ],
+    origin: {
+      en: "A chemistry student and the warmest of the team, who brings a lab in her handbag and a hug to every fight.",
+      ar: "طالبة كيمياء وأدفأ أعضاء الفريق، تحمل مختبرًا في حقيبتها وعناقًا إلى كل معركة.",
+    },
+    related: [{ id: "hiro-hamada", kind: "ally" }],
+  },
+  {
+    id: "fred-big-hero-6",
+    nameEn: "Fred",
+    nameAr: "فريد",
+    /* "Fred" alone, as every Big Hero 6 credit has him. The bare name is
+       safe only because the matcher needs the whole credit to match: Fred
+       Dukes (the Blob) and Fred Flintstone are credited by full name. */
+    aliases: ["Fred", "Fredzilla"],
+    category: "hero",
+    affiliation: ["Big Hero 6"],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "A monster suit that breathes fire", ar: "بدلة وحش تنفث النار" },
+      { en: "Jumps very high", ar: "يقفز عاليًا جدًا" },
+      { en: "Knows every comic book rule", ar: "يعرف كل قواعد القصص المصورة" },
+      { en: "Secretly rich", ar: "ثري في السرّ" },
+    ],
+    origin: {
+      en: "The team's mascot and comics fan, who turns out to live in a mansion. He names the team and wants nothing more than to be in a superhero story.",
+      ar: "تميمة الفريق وعاشق القصص المصورة، ويتبيّن أنه يسكن قصرًا. هو من يسمّي الفريق، ولا يريد شيئًا أكثر من أن يكون في حكاية أبطال خارقين.",
+    },
+    related: [{ id: "hiro-hamada", kind: "ally" }],
+  },
+  {
+    id: "yokai",
+    nameEn: "Yokai",
+    nameAr: "يوكاي",
+    /* "Yokai" ONLY. Aliases print on the page as other names, and the
+       professor's name there would give away the film's reveal. The film
+       credits "Yokai" on its own, so the match still holds. */
+    aliases: ["Yokai"],
+    category: "villain",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "Commands Hiro's stolen microbots", ar: "يتحكم في روبوتات هيرو الدقيقة المسروقة" },
+      { en: "Builds anything out of them, at any size", ar: "يبني منها أي شيء بأي حجم" },
+    ],
+    origin: {
+      en: "A man in a kabuki mask who appears in San Fransokyo with an army of Hiro's microbots, and who seems to know exactly what they can do.",
+      ar: "رجل بقناع كابوكي يظهر في سان فرانسوكيو ومعه جيش من روبوتات هيرو الدقيقة، ويبدو أنه يعرف تمامًا ما تقدر عليه.",
+    },
+    related: [{ id: "hiro-hamada", kind: "enemy" }],
+  },
+];
+
 export const characters: CharacterDraft[] = [
   ...cosmicBeings,
   ...spiderRogues,
@@ -27684,4 +27874,5 @@ export const characters: CharacterDraft[] = [
   ...laterHeroes,
   ...smallScreen,
   ...foxTv,
+  ...bigHero6,
 ];

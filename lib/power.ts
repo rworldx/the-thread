@@ -1245,6 +1245,11 @@ const TIERS: Tier[] = [
          distance, and he explains time with a cake. */
       "ouroboros",
       "harley-keener",
+      /* Beside Harley: the other brilliant kid with a workshop and no powers.
+         He built Baymax, which ranks far above him in tier 7, and that is the
+         right way round. Unnamed, he sorted in after the named list and
+         landed below Stan Lee. */
+      "tadashi-hamada",
       /* THE ONE CIVILIAN HERE WHO MAKES SUPERVILLAINS. He funded the Scorpion,
          printed the story that outed Peter Parker, and has never run a
          correction. Nobody else in this tier changes as many outcomes, and he

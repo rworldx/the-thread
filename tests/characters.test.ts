@@ -36,7 +36,7 @@ describe("C. the character corpus", () => {
   });
 
   it("C3 corpus size is stable — adding a character is a deliberate diff", () => {
-    expect(authored).toHaveLength(699);
+    expect(authored).toHaveLength(707);
   });
 
   /**
@@ -378,6 +378,15 @@ describe("C. the character corpus", () => {
        * is not here because her art is hand-picked, which C20 does not cover.
        */
       "silver-surfer": "Silver Surfer",
+      /* Big Hero 6, pinned to the film's reality (Earth-14123). */
+      baymax: "Baymax (Earth-14123)",
+      "hiro-hamada": "Hiro Hamada (Earth-14123)",
+      "tadashi-hamada": "Tadashi Hamada (Earth-14123)",
+      "gogo-tomago": "Go Go Tomago (Earth-14123)",
+      wasabi: "Wasabi-No Ginger (Earth-14123)",
+      "honey-lemon": "Honey Lemon (Earth-14123)",
+      "fred-big-hero-6": "Frederick Frederickson IV (Earth-14123)",
+      yokai: "Robert Callaghan (Earth-14123)",
     };
     const bare = (x: string) =>
       x
@@ -766,5 +775,20 @@ describe("C. the character corpus", () => {
     expect(of("toxin")).toBe("lineage");
     expect(of("riot")).toBe("spawn");
     expect(of("anti-venom")).toBe("anomaly");
+  });
+});
+
+/**
+ * THE TWO ENDS OF "STRONGEST". Everything between is tiers and judgement;
+ * these two are fixed. The last tier takes anyone no earlier tier matched and
+ * sorts them after its own named list, so a new civilian with no hand-placed
+ * slot lands BELOW Stan Lee unless someone names them. That happened once
+ * (Tadashi Hamada); this keeps it from happening silently again.
+ */
+describe("C. strongest, end to end", () => {
+  it("starts with the One Above All and ends with Stan Lee", async () => {
+    const { powerOrder } = await import("@/lib/power");
+    expect(powerOrder[0]!.c.id).toBe("the-one-above-all");
+    expect(powerOrder[powerOrder.length - 1]!.c.id).toBe("stan-lee");
   });
 });
