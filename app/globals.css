@@ -1934,6 +1934,12 @@ a:has(.poster):focus-visible {
   transform-box: view-box;
   transform-origin: 0 0;
 }
+/* The curve follows the reader by script (hand-rail.tsx), in every browser,
+   so the CSS scroll-timeline draw stands down once the curve is in. */
+.thread-rail[data-hand] .thread-progress {
+  animation: none;
+  stroke-dasharray: none;
+}
 .thread-wrap:has(> .thread-rail[data-hand]) > .thread-fill,
 .saga-wrap:has(> .thread-rail[data-hand]) > .thread-fill {
   display: none;
@@ -1942,6 +1948,10 @@ a:has(.poster):focus-visible {
   .thread-done-clip {
     transition: transform var(--dur-reveal) var(--ease-out);
   }
+}
+/* The reading tip tracks the scroll one to one; easing it would make it lag. */
+.thread-done-clip.thread-tip-clip {
+  transition: none;
 }
 @media (prefers-reduced-motion: no-preference) {
   .thread-fill {

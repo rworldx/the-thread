@@ -45,10 +45,20 @@ function seeded(seed: number) {
   };
 }
 
-/** Where each visible station's centre is, in the wrap's own pixels. */
-function stations(wrap: HTMLElement): Pt[] {
+/** Where each visible station's centre is, in the wrap's own pixels.
+ *  `stop` is where the watched line ends: the station of the last ticked
+ *  title, or, when "Hide watched" has folded that title away, the next
+ *  station still showing, which is where the reader picks up. */
+function stations(wrap: HTMLElement): { pts: Pt[]; stop: number | null } {
   const out: Pt[] = [];
-  for (const row of wrap.querySelectorAll<HTMLElement>(ROWS)) {
+  const rows = [...wrap.querySelectorAll<HTMLElement>(ROWS)];
+  let last = -1;
+  rows.forEach((row, i) => {
+    if (row.querySelector('input[type="checkbox"]:checked')) last = i;
+  });
+  let stop: number | null = null;
+  let resumed = false;
+  for (const [i, row] of rows.entries()) {
     if (row.offsetParent === null) continue; // hidden by "Hide watched"
     const cs = getComputedStyle(row, "::before");
     const left = parseFloat(cs.left);
@@ -67,8 +77,13 @@ function stations(wrap: HTMLElement): Pt[] {
       y += el.offsetTop;
     }
     out.push({ x, y });
+    if (i <= last) stop = y;
+    else if (!resumed && last >= 0 && rows[last]!.offsetParent === null) {
+      stop = y;
+      resumed = true;
+    }
   }
-  return out;
+  return { pts: out, stop };
 }
 
 /**
@@ -111,6 +126,10 @@ export function HandRail({
 }) {
   const ref = useRef<SVGSVGElement>(null);
   const clip = useId();
+  const reading = useId();
+  /* The reading clip's rect, moved straight from the scroll handler: a
+     transform per frame, never a React render. */
+  const tip = useRef<SVGRectElement | null>(null);
   const [geo, setGeo] = useState<Geo | null>(null);
   const [done, setDone] = useState<number | null>(null);
 
@@ -122,7 +141,7 @@ export function HandRail({
     const measure = () => {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
-        const pts = stations(wrap);
+        const { pts, stop } = stations(wrap);
         if (pts.length === 0) return setGeo(null);
         /* The rail's x is where the stations are. Rows pushed off it (an
            off-universe branch on a wide screen) are left to their own spur. */
@@ -133,20 +152,46 @@ export function HandRail({
         const h = wrap.clientHeight;
         const reach = w >= 1024 ? 14 : 9;
         setGeo({ w, h, d: curve([{ x, y: 0 }, ...on, { x, y: h }], reach) });
+        setDone(stop === null ? null : (stop / h) * 100);
       });
     };
 
-    /* The watched fill, which the progress component bucket-sizes on the
-       wrap. The curve carries it now, clipped to the same height. */
-    const readFill = () => {
-      const fill = wrap.querySelector<HTMLElement>(":scope > .thread-fill");
-      const pct = fill?.dataset.pct;
-      setDone(pct === undefined ? null : Number(pct));
+    /* The watched line ends at the last ticked title's station, measured,
+       not at the bucketed percentage the ruled fill uses: 5% of a 17,000px
+       timeline overshot Iron Man by two films. */
+    /* A tick changes the watched list, which rewrites `data-pct` on the
+       wrap's fill. That is the signal; where the line stops is measured. */
+    const readFill = () => measure();
+    wrap.addEventListener("change", measure);
+
+    /* THE LINE FOLLOWS THE READER. Until anything is ticked, the red runs
+       from the top of the thread down to the middle of the screen, wherever
+       that is: scroll down and it comes with you, scroll back and it goes
+       back. This was a CSS scroll timeline, which iOS Safari before 26 and
+       Firefox do not run, so on most phones the line simply sat there fully
+       drawn. Measured here, it works everywhere the curve does. */
+    let tipFrame = 0;
+    const follow = () => {
+      tipFrame = 0;
+      const r = tip.current;
+      if (!r) return;
+      const box = wrap.getBoundingClientRect();
+      const at = window.innerHeight * 0.55 - box.top;
+      const f = Math.max(0, Math.min(1, at / Math.max(1, box.height)));
+      r.style.transform = `scaleY(${f})`;
     };
+    const onScroll = () => {
+      if (!tipFrame) tipFrame = requestAnimationFrame(follow);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
 
     measure();
     readFill();
-    const ro = new ResizeObserver(measure);
+    const ro = new ResizeObserver(() => {
+      measure();
+      onScroll();
+    });
     ro.observe(wrap);
     const mo = new MutationObserver(() => {
       readFill();
@@ -161,6 +206,10 @@ export function HandRail({
     document.fonts?.ready.then(measure);
     return () => {
       cancelAnimationFrame(frame);
+      cancelAnimationFrame(tipFrame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      wrap.removeEventListener("change", measure);
       ro.disconnect();
       mo.disconnect();
     };
@@ -203,7 +252,31 @@ export function HandRail({
       viewBox={`0 0 ${geo.w} ${geo.h}`}
     >
       <path className="thread-track" d={geo.d} />
-      <path className="thread-progress" d={geo.d} pathLength="1" />
+      <clipPath id={reading}>
+        <rect
+          className="thread-done-clip thread-tip-clip"
+          width={geo.w}
+          height={geo.h}
+          ref={(r) => {
+            tip.current = r;
+            if (!r) return;
+            /* Placed at once on mount, so the line never flashes full. */
+            const wrap = r.ownerSVGElement?.parentElement;
+            if (!wrap) return;
+            const box = wrap.getBoundingClientRect();
+            const f = Math.max(
+              0,
+              Math.min(1, (window.innerHeight * 0.55 - box.top) / box.height),
+            );
+            r.style.transform = `scaleY(${f})`;
+          }}
+        />
+      </clipPath>
+      <path
+        className="thread-progress"
+        d={geo.d}
+        clipPath={`url(#${CSS.escape(reading)})`}
+      />
       {done !== null && (
         <>
           <clipPath id={clip}>
