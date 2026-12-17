@@ -851,6 +851,8 @@
     "filters": "Filters",
     "filtersCount": "Filters ({n})",
     "clearFilters": "Clear filters",
-    "decadeLabel": "{d}s"
+    "decadeLabel": "{d}s",
+    "more": "More",
+    "less": "Less"
   }
 }

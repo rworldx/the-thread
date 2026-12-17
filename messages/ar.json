@@ -851,6 +851,8 @@
     "filters": "المرشّحات",
     "filtersCount": "المرشّحات ({n})",
     "clearFilters": "امسح المرشّحات",
-    "decadeLabel": "عقد {d}"
+    "decadeLabel": "عقد {d}",
+    "more": "المزيد",
+    "less": "أقل"
   }
 }

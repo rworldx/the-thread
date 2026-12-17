@@ -315,6 +315,12 @@ export function TierMaker({
   /** Group id to the chip that is on in it. Absent means "any". */
   const [active, setActive] = useState<Record<string, string>>({});
   const [filtersOpen, setFiltersOpen] = useState(false);
+  /**
+   * PHONE ONLY: the tray is a one-line strip of pictures until "More" opens
+   * its search, filters and pick tools. A strip leaves the table nearly the
+   * whole screen; on a desktop the tray is a side panel and this does nothing.
+   */
+  const [expanded, setExpanded] = useState(false);
   const activeChips = Object.values(active);
   const matches = (i: TierItem) => activeChips.every((c) => i.tags.includes(c));
   const [editing, setEditing] = useState<string | null>(null);
@@ -345,6 +351,8 @@ export function TierMaker({
     id: string;
     rect: DOMRect | null;
     focus: boolean;
+    /** Where every OTHER picture in the two rows touched sat before. */
+    others: Map<string, DOMRect>;
   } | null>(null);
   const undoTimer = useRef(0);
   const sheetRef = useRef<HTMLDivElement>(null);
@@ -413,6 +421,23 @@ export function TierMaker({
     if (!el) return;
     if (f.focus) el.focus({ preventScroll: false });
     if (!f.rect || stillMotion()) return;
+    /* THE NEIGHBOURS GLIDE TOO. Without this the moved picture slid while
+       every picture after it jumped a slot, which read as a glitch. */
+    f.others.forEach((was, other) => {
+      const o = document.querySelector<HTMLElement>(itemSel(other));
+      if (!o) return;
+      const now = o.getBoundingClientRect();
+      const ox = was.left - now.left;
+      const oy = was.top - now.top;
+      if (Math.abs(ox) < 1 && Math.abs(oy) < 1) return;
+      o.animate(
+        [{ transform: `translate(${ox}px, ${oy}px)` }, { transform: "none" }],
+        {
+          duration: 260,
+          easing: "cubic-bezier(0.23, 1, 0.32, 1)",
+        },
+      );
+    });
     const r = el.getBoundingClientRect();
     const dx = f.rect.left - r.left;
     const dy = f.rect.top - r.top;
@@ -462,12 +487,28 @@ export function TierMaker({
     const before =
       document.querySelector(itemSel(id))?.getBoundingClientRect() ?? null;
     const next = moveItem(boardRef.current, id, to, index);
+    /* The rows the picture leaves and enters — never the pool, whose
+       hundreds of pictures are not worth measuring for a glide. */
+    const others = new Map<string, DOMRect>();
+    if (!opts.focus) {
+      const from = zoneOf(boardRef.current, id);
+      for (const z of new Set([from, to])) {
+        if (z === POOL) continue;
+        document
+          .querySelectorAll<HTMLElement>(`[data-zone="${z}"] [data-item]`)
+          .forEach((x) => {
+            if (x.dataset.item !== id)
+              others.set(x.dataset.item!, x.getBoundingClientRect());
+          });
+      }
+    }
     /* Keyboard moves (`focus`) do not slide: they repeat dozens of times in a
        row, and an animation on every arrow press would only feel like lag. */
     flip.current = {
       id,
       rect: opts.focus ? null : (opts.rect ?? before),
       focus: !!opts.focus,
+      others,
     };
     boardRef.current = next;
     setBoard(next);
@@ -501,15 +542,15 @@ export function TierMaker({
       .querySelectorAll<HTMLElement>("[data-over]")
       .forEach((el) => el.removeAttribute("data-over"));
     document
-      .querySelectorAll<HTMLElement>("[data-insert]")
-      .forEach((el) => el.removeAttribute("data-insert"));
+      .querySelectorAll<HTMLElement>("[data-shift]")
+      .forEach((el) => el.removeAttribute("data-shift"));
   }
 
   function hitTest(d: Drag) {
-    clearMarks();
     const el = document.elementFromPoint(d.x, d.y);
     const zoneEl = el?.closest<HTMLElement>("[data-zone]");
     if (!el || !zoneEl) {
+      if (d.target) clearMarks();
       d.target = null;
       return;
     }
@@ -517,17 +558,31 @@ export function TierMaker({
     const tiles = [
       ...zoneEl.querySelectorAll<HTMLElement>("[data-item]"),
     ].filter((x) => x !== d.src);
-    let index = tiles.length;
     const tile = el.closest<HTMLElement>("[data-item]");
+    let index = tiles.length;
     if (zone !== POOL && tile && tile !== d.src && zoneEl.contains(tile)) {
       const r = tile.getBoundingClientRect();
       const rtl = getComputedStyle(zoneEl).direction === "rtl";
       const mid = r.left + r.width / 2;
       const after = rtl ? d.x < mid : d.x > mid;
       index = tiles.indexOf(tile) + (after ? 1 : 0);
-      tile.dataset.insert = after ? "after" : "before";
+    } else if (zone !== POOL && d.target?.zone === zone && !tile) {
+      /* In the gap the parted pictures just opened: keep the slot. Recomputing
+         from "nothing under the pointer" would jump to the end of the row and
+         the gap would snap shut and open again every frame. */
+      index = d.target.index;
     }
-    zoneEl.dataset.over = "true";
+    const same = d.target?.zone === zone && d.target.index === index;
+    if (!same) {
+      clearMarks();
+      zoneEl.dataset.over = "true";
+      /* PART THE TWO NEIGHBOURS, so the slot opens where the picture will
+         land instead of being drawn as a line. */
+      if (zone !== POOL) {
+        tiles[index - 1]?.setAttribute("data-shift", "before");
+        tiles[index]?.setAttribute("data-shift", "after");
+      }
+    }
     d.target = { zone, index };
   }
 
@@ -967,6 +1022,7 @@ export function TierMaker({
     setChoosing(new Set(boardRef.current.pick ?? []));
     setHeld(null);
     if (!trayOpen) toggleTray();
+    setExpanded(true);
     announce(t("chooseHint"));
   }
 
@@ -1163,6 +1219,7 @@ export function TierMaker({
         className="tier-pool"
         aria-labelledby="tier-pool-heading"
         data-closed={trayOpen ? undefined : "true"}
+        data-expanded={expanded || choosing ? "true" : undefined}
       >
         <div className="tier-pool-head">
           <h2 id="tier-pool-heading">{t("pool")}</h2>
@@ -1259,6 +1316,16 @@ export function TierMaker({
                 </button>
               </div>
             )}
+            {trayOpen && !choosing && (
+              <button
+                type="button"
+                className="tier-action tier-more"
+                aria-expanded={expanded}
+                onClick={() => setExpanded((x) => !x)}
+              >
+                {expanded ? t("less") : t("more")}
+              </button>
+            )}
             <button
               type="button"
               className="tier-action tier-tray-toggle"
@@ -1266,7 +1333,9 @@ export function TierMaker({
               aria-controls="tier-pool-body"
               onClick={toggleTray}
             >
-              {trayOpen ? t("hideTray") : t("showTray")}
+              <span className="tier-tray-toggle-text">
+                {trayOpen ? t("hideTray") : t("showTray")}
+              </span>
             </button>
           </div>
         </div>

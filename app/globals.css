@@ -10250,6 +10250,10 @@ body > footer a {
  * and one size per breakpoint, so a row of twelve lines up like a shelf.
  */
 .tier-page {
+  /* Two picture sizes: SMALL IN THE ROWS, so six rows fit a laptop screen the
+     way TierMaker's 80px rows do, and bigger in the picker, where a reader
+     has to recognise a poster before choosing it. */
+  --row-tile-w: 2.75rem;
   --tile-w: 3.5rem;
   --label-w: 4.5rem;
   --dir: 1;
@@ -10259,8 +10263,9 @@ body > footer a {
 }
 @media (min-width: 48rem) {
   .tier-page {
-    --tile-w: 4.5rem;
-    --label-w: 6.5rem;
+    --row-tile-w: 3.25rem;
+    --tile-w: 4rem;
+    --label-w: 6rem;
   }
 }
 
@@ -10318,6 +10323,7 @@ body > footer a {
   margin-inline-end: var(--space-1);
 }
 .tier-action {
+  white-space: nowrap;
   min-block-size: 44px;
   padding-inline: var(--space-3);
   border: 1px solid var(--color-hairline);
@@ -10363,7 +10369,10 @@ body > footer a {
 .tier-row {
   display: grid;
   grid-template-columns: var(--label-w) 1fr;
-  min-block-size: calc(var(--tile-w) * 1.5 + 0.5rem);
+  min-block-size: calc(var(--row-tile-w) * 1.5 + 0.5rem);
+}
+.tier-rows .tier-item {
+  inline-size: var(--row-tile-w);
 }
 
 .tier-label {
@@ -10434,7 +10443,7 @@ body > footer a {
   transition: background-color var(--dur-pop) var(--ease-out);
 }
 .tier-items[data-over] {
-  background: color-mix(in srgb, var(--color-elevated) 80%, var(--color-ink));
+  background: color-mix(in srgb, var(--color-elevated) 93%, var(--color-ink));
   outline: 2px dashed var(--color-ink-soft);
   outline-offset: -4px;
 }
@@ -10525,12 +10534,20 @@ body > footer a {
 .tier-item[data-dragging] {
   opacity: 0.3;
 }
-/* The insertion bar: a thick edge on whichever side the picture will land. */
-.tier-item[data-insert="before"] {
-  box-shadow: calc(-5px * var(--dir)) 0 0 0 var(--color-ink);
+/**
+ * THE SLOT OPENS. While a picture hovers between two others they lean apart
+ * — `translate`, its own property, so it never fights the transform the
+ * glide and the press use — and settle back when it moves on.
+ */
+.tier-rows .tier-item {
+  transition: transform var(--dur-press) var(--ease-out), opacity var(--dur-pop) var(--ease-out),
+    translate 200ms var(--ease-out);
 }
-.tier-item[data-insert="after"] {
-  box-shadow: calc(5px * var(--dir)) 0 0 0 var(--color-ink);
+.tier-item[data-shift="before"] {
+  translate: calc(-0.625rem * var(--dir)) 0;
+}
+.tier-item[data-shift="after"] {
+  translate: calc(0.625rem * var(--dir)) 0;
 }
 .tier-item-gap {
   display: grid;
@@ -10978,6 +10995,9 @@ html[data-tier-dragging] * {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .tier-rows .tier-item {
+    transition: none;
+  }
   .tier-ghost {
     scale: 1;
     rotate: 0deg;
@@ -10989,5 +11009,149 @@ html[data-tier-dragging] * {
   }
   .tier-status[data-open] {
     animation: none;
+  }
+}
+
+/* ═══ WHERE THE PICKER LIVES ═══
+ *
+ * The table is the point of the page, so nothing may cover it.
+ *
+ * PHONE AND TABLET: the tray is a one-line strip pinned to the bottom — a
+ * single row of pictures that scrolls sideways — and "More" opens the
+ * search, filters and pick tools only when they are wanted.
+ *
+ * DESKTOP: the picker moves BESIDE the table as a full-height panel that
+ * scrolls on its own. A drag goes sideways into the rows, and every row is
+ * on screen the whole time.
+ */
+@media (max-width: 63.999rem) {
+  /* The strip's header stays one line: Hide becomes its chevron alone, with
+     the words kept for screen readers. */
+  .tier-pool:not([data-closed]) .tier-tray-toggle-text {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .tier-pool:not([data-closed]) .tier-tray-toggle {
+    min-inline-size: 44px;
+    justify-content: center;
+    padding-inline: 0;
+  }
+  .tier-pool:not([data-expanded]) .tier-pool-tools {
+    flex-wrap: nowrap;
+  }
+  .tier-pool:not([data-expanded]) :is(.tier-pick, .tier-pool-filters, .tier-filter-panel) {
+    display: none;
+  }
+  .tier-pool:not([data-expanded]) .tier-pool-items {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-block-size: none;
+    scrollbar-width: thin;
+  }
+  .tier-pool:not([data-expanded]) .tier-pool-items .tier-item {
+    flex: none;
+  }
+}
+@media (min-width: 64rem) {
+  .tier-more {
+    display: none;
+  }
+  .tier-maker {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(19rem, 28vw, 24rem);
+    grid-template-areas:
+      "toolbar toolbar"
+      "board pool"
+      "hint pool";
+    align-items: start;
+    column-gap: var(--space-4);
+  }
+  .tier-maker > * {
+    grid-column: 1 / -1;
+  }
+  .tier-maker > .tier-toolbar {
+    grid-area: toolbar;
+  }
+  .tier-maker > .tier-board {
+    grid-area: board;
+  }
+  .tier-maker > .tier-hint {
+    grid-area: hint;
+  }
+  .tier-maker > .tier-pool {
+    grid-area: pool;
+    position: sticky;
+    inset-block: 5rem auto;
+    display: flex;
+    flex-direction: column;
+    max-block-size: calc(100dvh - 6rem);
+    margin: 0;
+    padding: var(--space-3);
+    border: 1px solid var(--color-hairline);
+    border-radius: var(--radius-media);
+    background: var(--color-surface-2);
+    box-shadow: none;
+  }
+  .tier-maker:has(.tier-pool[data-closed]) {
+    grid-template-columns: minmax(0, 1fr) max-content;
+  }
+  .tier-pool-head {
+    flex: none;
+  }
+  .tier-pool-head {
+    padding-inline-end: 8rem;
+  }
+  .tier-pool-tools {
+    margin-inline-start: 0;
+    justify-content: flex-start;
+    inline-size: 100%;
+  }
+  /* Hide sits in the panel's corner, out of the way of the pick controls. */
+  .tier-maker > .tier-pool .tier-tray-toggle {
+    position: absolute;
+    inset-block-start: var(--space-2);
+    inset-inline-end: var(--space-2);
+  }
+  .tier-pick-label {
+    flex-basis: 100%;
+  }
+  .tier-maker:has(.tier-pool[data-closed]) .tier-pool-head {
+    padding-inline-end: 0;
+  }
+  .tier-maker:has(.tier-pool[data-closed]) .tier-tray-toggle {
+    position: static;
+  }
+  #tier-pool-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-block-size: 0;
+  }
+  #tier-pool-body[hidden] {
+    display: none;
+  }
+  .tier-pool-filters {
+    flex-wrap: wrap;
+  }
+  .tier-search {
+    flex: 1 1 100%;
+  }
+  .tier-band {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .tier-band-label {
+    inline-size: auto;
+  }
+  .tier-pool-items {
+    flex: 1;
+    max-block-size: none;
+    min-block-size: 6rem;
   }
 }
