@@ -9088,7 +9088,9 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
 .order-switch {
   display: inline-flex;
   max-inline-size: 100%;
-  margin-block: var(--space-5) var(--space-1);
+  /* Close under the tabs, so it reads as part of the bar that switches the
+     view, not as a block floating on its own. */
+  margin-block: var(--space-3) var(--space-1);
   padding: 3px;
   border: 1px solid var(--color-hairline);
   border-radius: var(--radius-card);
@@ -9120,13 +9122,15 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   opacity: 0;
   cursor: pointer;
 }
+/* The chosen segment is a tint of ink, not ink itself. A solid ink fill was
+   the brightest thing on the page and outshouted the tabs above it, though
+   this switch only changes the view inside one of them. */
 .order-option:has(input:checked) {
-  background: var(--color-ink);
-  color: var(--color-surface);
+  background: color-mix(in oklab, var(--color-ink) 13%, var(--color-surface));
+  color: var(--color-ink);
 }
 .order-option:has(input:checked) .page-jump-n {
-  color: inherit;
-  opacity: 0.75;
+  color: var(--color-ink-soft);
 }
 .order-option:has(input:focus-visible) {
   outline: 2px solid var(--color-focus, var(--color-ink));
@@ -9145,8 +9149,10 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   }
 }
 /* Each view brings its own section rule; the first one under the switch
-   would draw a hairline right beneath it, so it goes. */
-.order-switch ~ [id^="view-"] > .title-section:first-child {
+   would draw a hairline right beneath it, so it goes. Same for About: its
+   first section's rule sat a few pixels under the tab bar's own. */
+.order-switch ~ [id^="view-"] > .title-section:first-child,
+#panel-details > .title-section:first-child {
   border-block-start: 0;
   padding-block-start: var(--space-4);
 }

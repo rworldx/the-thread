@@ -64,7 +64,7 @@
     "startHere": "ابدأ من هنا، فمن هنا تبدأ الحكاية.",
     "whereToWatch": "أماكن المشاهدة",
     "universeLabel": "الكون",
-    "trailer": "الإعلانات والمقاطع التشويقية",
+    "trailer": "العروض الدعائية والتشويقية",
     "noTrailer": "لا يتوفّر إعلان لهذا العمل.",
     "cast": "طاقم التمثيل",
     "gallery": "الملصقات",
@@ -82,7 +82,7 @@
     "characterPage": "صفحة الشخصية",
     "videoCount": "{n, plural, zero {لا مقاطع} one {مقطع واحد} two {مقطعان} few {# مقاطع} many {# مقطعًا} other {# مقطع}}",
     "videoType": {
-      "trailer": "إعلان",
+      "trailer": "عرض دعائي",
       "teaser": "مقطع تشويقي"
     },
     "ratingsLabel": "التقييمات",
@@ -739,7 +739,7 @@
     "essentials": "الأساسيات",
     "complete": "المسار الكامل",
     "order": "ترتيب المشاهدة",
-    "trailers": "الإعلانات",
+    "trailers": "العروض الدعائية",
     "stone": "الحجر",
     "cast": "طاقم التمثيل",
     "episodes": "الحلقات",

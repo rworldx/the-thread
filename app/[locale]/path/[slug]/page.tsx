@@ -442,7 +442,11 @@ export default async function PathPage({ params }: Params) {
   /* The details tab's own section links. The order tab needs none: its
      switch IS its navigation. */
   const jump: JumpItem[] = [
-    { id: "trailer-heading", label: t("jump.trailers") },
+    {
+      id: "trailer-heading",
+      label: t("jump.trailers"),
+      n: videos.length > 0 ? videos.length : undefined,
+    },
     ...(stone ? [{ id: "stone-heading", label: t("jump.stone") }] : []),
     ...(cast.length > 0
       ? [{ id: "cast-heading", label: t("jump.cast"), n: cast.length }]
@@ -1003,9 +1007,9 @@ export default async function PathPage({ params }: Params) {
         aria-labelledby="panel-details-tab"
         hidden={"until-found" as unknown as boolean}
       >
-        {/* EVERY official teaser and trailer, small, in campaign order, each a
-            direct link to YouTube. Nothing is embedded, so nothing third-party
-            loads unless a reader actually goes there. */}
+        {/* EVERY official teaser and trailer, small, in campaign order. A
+            press plays it on the page; nothing from YouTube loads before that
+            press (trailer-player.tsx). */}
         <section className="title-section" aria-labelledby="trailer-heading">
           <h2 id="trailer-heading">{t("title.trailer")}</h2>
           <Trailers videos={videos} />
