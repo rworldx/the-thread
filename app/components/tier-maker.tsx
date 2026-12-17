@@ -337,6 +337,14 @@ export function TierMaker({
    * whole screen; on a desktop the tray is a side panel and this does nothing.
    */
   const [expanded, setExpanded] = useState(false);
+  const expandedRef = useRef(expanded);
+  expandedRef.current = expanded;
+  /* The opened tray is a BOTTOM SHEET on a phone: it leaves the page flow
+     and rises over the table. The spacer holds the strip's place meanwhile,
+     so the page under the sheet does not jump up by the strip's height. */
+  const poolRef = useRef<HTMLElement>(null);
+  const spacerRef = useRef<HTMLDivElement>(null);
+  const peekHeight = useRef(0);
   const activeChips = Object.values(active);
   const matches = (i: TierItem) => activeChips.every((c) => i.tags.includes(c));
   const [editing, setEditing] = useState<string | null>(null);
@@ -366,6 +374,7 @@ export function TierMaker({
   boardRef.current = board;
   const heldRef = useRef(held);
   heldRef.current = held;
+  const closeSheetRef = useRef(() => {});
   const flip = useRef<{
     id: string;
     rect: DOMRect | null;
@@ -436,6 +445,30 @@ export function TierMaker({
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, []);
+
+  /* WHILE THE SHEET IS UP (phone only): the page behind it holds still,
+     its spacer keeps the strip's place, and Escape closes it — except
+     mid-choosing, which ends only with Use these or Cancel. */
+  const sheetUp = expanded || choosing !== null;
+  useLayoutEffect(() => {
+    if (!sheetUp || !window.matchMedia("(max-width: 63.999rem)").matches)
+      return;
+    if (spacerRef.current)
+      spacerRef.current.style.blockSize = `${peekHeight.current}px`;
+    const root = document.documentElement;
+    root.dataset.tierSheet = "open";
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape" || e.defaultPrevented || choosingRef.current)
+        return;
+      if (document.querySelector(":popover-open, dialog[open]")) return;
+      closeSheetRef.current();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => {
+      delete root.dataset.tierSheet;
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [sheetUp]);
 
   /* SPATIAL CONTINUITY. A picture that changes rows slides from where it was
      to where it lands, so the eye follows it instead of hunting for it. */
@@ -645,6 +678,7 @@ export function TierMaker({
     d.src.dataset.dragging = "true";
     document.documentElement.dataset.tierDragging = "true";
     place(d);
+    closeSheetRef.current();
     if (d.touch) navigator.vibrate?.(8);
     document.addEventListener("touchmove", blockTouch, { passive: false });
     window.addEventListener("keydown", onDragKey);
@@ -770,6 +804,9 @@ export function TierMaker({
       const index = zone === POOL ? 0 : (b.placed[zone] ?? []).indexOf(id);
       setHeld({ id, mode: "tap", zone, index });
       announce(t("selected", { name }));
+      /* Picked from the sheet: it gets out of the way so the rows can be
+         tapped. */
+      if (zone === POOL && isNarrow()) closeSheet();
     },
 
     key(e, id, zone) {
@@ -1051,11 +1088,86 @@ export function TierMaker({
     setHeld(null);
   }
 
+  const isNarrow = () => window.matchMedia("(max-width: 63.999rem)").matches;
+
+  function openSheet() {
+    if (poolRef.current && !expandedRef.current)
+      peekHeight.current = poolRef.current.offsetHeight;
+    setExpanded(true);
+  }
+
+  /** Slides the sheet back down, then folds it to the strip. Instant on a
+      desktop, where there is no sheet, and under reduced motion. */
+  function closeSheet() {
+    if (!expandedRef.current) return;
+    const p = poolRef.current;
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!p || !isNarrow() || still) {
+      setExpanded(false);
+      return;
+    }
+    p.style.transition = "translate 200ms var(--ease-drawer)";
+    p.style.translate = "0 100%";
+    window.setTimeout(() => {
+      p.style.transition = "";
+      p.style.translate = "";
+      setExpanded(false);
+    }, 200);
+  }
+
+  /* THE HANDLE. Drag the sheet down to close it, or the strip up to open
+     it; a plain tap toggles. The sheet follows the finger 1:1 while it is
+     held, and a quick flick counts even when it is short. */
+  closeSheetRef.current = closeSheet;
+
+  function onHandleDown(e: React.PointerEvent<HTMLDivElement>) {
+    const p = poolRef.current;
+    if (!p || !isNarrow()) return;
+    const el = e.currentTarget;
+    el.setPointerCapture(e.pointerId);
+    const y0 = e.clientY;
+    const t0 = performance.now();
+    const open = expandedRef.current;
+    const move = (ev: PointerEvent) => {
+      const dy = ev.clientY - y0;
+      if (open) {
+        p.style.transition = "none";
+        p.style.translate = `0 ${Math.max(0, dy)}px`;
+      }
+    };
+    const up = (ev: PointerEvent) => {
+      el.removeEventListener("pointermove", move);
+      el.removeEventListener("pointerup", up);
+      el.removeEventListener("pointercancel", up);
+      const dy = ev.clientY - y0;
+      const speed = dy / Math.max(1, performance.now() - t0);
+      if (open) {
+        if (dy > 80 || speed > 0.5) {
+          p.style.transition = "";
+          closeSheet();
+        } else if (Math.abs(dy) < 6) {
+          p.style.translate = "";
+          p.style.transition = "";
+          closeSheet();
+        } else {
+          /* Not far enough: back up into place. */
+          p.style.transition = "translate 200ms var(--ease-drawer)";
+          p.style.translate = "";
+        }
+      } else if (dy < -24 || speed < -0.5 || Math.abs(dy) < 6) {
+        openSheet();
+      }
+    };
+    el.addEventListener("pointermove", move);
+    el.addEventListener("pointerup", up);
+    el.addEventListener("pointercancel", up);
+  }
+
   function startChoosing() {
     setChoosing(new Set(boardRef.current.pick ?? []));
     setHeld(null);
     if (!trayOpen) toggleTray();
-    setExpanded(true);
+    openSheet();
     announce(t("chooseHint"));
   }
 
@@ -1242,12 +1354,36 @@ export function TierMaker({
 
       <p className="tier-hint">{t("hint")}</p>
 
+      {sheetUp && (
+        <>
+          <div
+            ref={spacerRef}
+            className="tier-pool-spacer"
+            aria-hidden="true"
+          />
+          <div
+            className="tier-sheet-scrim"
+            aria-hidden="true"
+            onClick={() => {
+              if (!choosingRef.current) closeSheet();
+            }}
+          />
+        </>
+      )}
       <section
+        ref={poolRef}
         className="tier-pool"
         aria-labelledby="tier-pool-heading"
         data-closed={trayOpen ? undefined : "true"}
         data-expanded={expanded || choosing ? "true" : undefined}
       >
+        {trayOpen && (
+          <div
+            className="tier-sheet-handle"
+            aria-hidden="true"
+            onPointerDown={onHandleDown}
+          />
+        )}
         <div className="tier-pool-head">
           <h2 id="tier-pool-heading">{t("pool")}</h2>
           <span className="tier-pool-count tabular">
@@ -1305,7 +1441,7 @@ export function TierMaker({
                 type="button"
                 className="tier-action tier-more"
                 aria-expanded={expanded}
-                onClick={() => setExpanded((x) => !x)}
+                onClick={() => (expanded ? closeSheet() : openSheet())}
               >
                 {expanded ? t("less") : t("more")}
               </button>

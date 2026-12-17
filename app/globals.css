@@ -11117,6 +11117,10 @@ html[data-tier-dragging] * {
   .tier-status[data-open] {
     animation: none;
   }
+  .tier-pool[data-expanded],
+  .tier-sheet-scrim {
+    animation: none;
+  }
 }
 
 /* ═══ WHERE THE PICKER LIVES ═══
@@ -11131,7 +11135,99 @@ html[data-tier-dragging] * {
  * scrolls on its own. A drag goes sideways into the rows, and every row is
  * on screen the whole time.
  */
+/* The sheet parts exist only on a phone or tablet. */
+.tier-sheet-handle,
+.tier-sheet-scrim,
+.tier-pool-spacer {
+  display: none;
+}
+@keyframes tier-sheet-up {
+  from {
+    translate: 0 100%;
+  }
+}
+@keyframes tier-scrim-in {
+  from {
+    opacity: 0;
+  }
+}
 @media (max-width: 63.999rem) {
+  /* ── THE BOTTOM SHEET ──
+   * Closed, the tray is the strip: rounded at the top with a grab handle,
+   * so it reads as a sheet waiting to be pulled up. Opened ("More"), it
+   * leaves the flow and rises over the table from the bottom edge, on a dim
+   * backdrop, and scrolls inside itself. Under the toasts (z 20) and the
+   * dragged picture (z 30), over everything else on the page. */
+  .tier-pool {
+    border-start-start-radius: 1rem;
+    border-start-end-radius: 1rem;
+    padding-block-start: 0;
+  }
+  .tier-sheet-handle {
+    display: block;
+    position: relative;
+    block-size: 1.25rem;
+    touch-action: none;
+    cursor: grab;
+  }
+  .tier-sheet-handle::before {
+    content: "";
+    position: absolute;
+    inset-block-start: 0.5rem;
+    inset-inline-start: 50%;
+    inline-size: 2.25rem;
+    block-size: 0.25rem;
+    margin-inline-start: -1.125rem;
+    border-radius: 999px;
+    background: var(--color-ink-soft);
+    opacity: 0.45;
+  }
+  .tier-pool-spacer {
+    display: block;
+    margin-block-start: var(--space-4);
+  }
+  .tier-sheet-scrim {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 17;
+    background: rgb(0 0 0 / 0.5);
+    animation: tier-scrim-in var(--dur-sheet) var(--ease-out);
+  }
+  .tier-pool[data-expanded] {
+    position: fixed;
+    inset-inline: 0;
+    inset-block-end: 0;
+    z-index: 18;
+    display: flex;
+    flex-direction: column;
+    max-block-size: 85dvh;
+    margin: 0;
+    overflow: hidden;
+    box-shadow: 0 -16px 40px -8px rgb(0 0 0 / 0.4);
+    animation: tier-sheet-up var(--dur-sheet) var(--ease-drawer);
+  }
+  .tier-pool[data-expanded] .tier-pool-head {
+    flex: none;
+    padding-block-end: var(--space-2);
+  }
+  .tier-pool[data-expanded] #tier-pool-body {
+    flex: 1;
+    min-block-size: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  /* One scroller, the sheet's body: the pictures do not scroll on their own
+     inside it. */
+  .tier-pool[data-expanded] .tier-pool-items {
+    max-block-size: none;
+    overflow: visible;
+  }
+  /* The page behind holds still while the sheet is up. */
+  html[data-tier-sheet] {
+    overflow: hidden;
+  }
+
   /* The strip's header stays one line: Hide becomes its chevron alone, with
      the words kept for screen readers. */
   .tier-pool:not([data-closed]) .tier-tray-toggle-text {
