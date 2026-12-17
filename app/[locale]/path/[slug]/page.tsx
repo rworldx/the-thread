@@ -945,46 +945,67 @@ export default async function PathPage({ params }: Params) {
              * thing; the split says which of them made it and which are in it,
              * without turning one credit into its own section.
              */}
-            <div className="cast-people">
-              {authors.names.length > 0 && (
-                <div className="authorship">
-                  <span className="authorship-role">
-                    {t(
-                      `title.${authors.role === "creator" ? "createdBy" : "directedBy"}`,
-                    )}
-                  </span>
-                  <ul className="author-list" role="list">
-                    {authors.names.map((name, i) => (
-                      <li key={name}>
-                        <Portrait src={authors.photos[i] ?? null} alt="" />
-                        <span className="author-name">{name}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
+            {/* ONE VIEWER FOR EVERYONE ON THE CARD. The director's face was a
+                picture you could not open while every actor beside it could;
+                the viewer now holds the directors first, then the cast, so
+                previous and next walk the whole credit list. */}
+            <CastViewer
+              items={[
+                ...authors.names.map((name, i) => ({
+                  actor: name,
+                  character: t(
+                    `title.${authors.role === "creator" ? "creator" : "director"}`,
+                  ),
+                  photo: authors.photos[i] ?? null,
+                  href: null,
+                })),
+                ...cast.map((c) => {
+                  const id = characterIdForCredit(c, inThis);
+                  return {
+                    actor: c.actor,
+                    character: c.character,
+                    photo: c.actorPhoto,
+                    href: id ? `/${locale}/characters/${id}` : null,
+                  };
+                }),
+              ]}
+            >
+              <div className="cast-people">
+                {authors.names.length > 0 && (
+                  <div className="authorship">
+                    <span className="authorship-role">
+                      {t(
+                        `title.${authors.role === "creator" ? "createdBy" : "directedBy"}`,
+                      )}
+                    </span>
+                    <ul className="author-list" role="list">
+                      {authors.names.map((name, i) => (
+                        <li key={name}>
+                          <button
+                            type="button"
+                            className="cast-link"
+                            data-cast={i}
+                            aria-haspopup="dialog"
+                          >
+                            <Portrait src={authors.photos[i] ?? null} alt="" />
+                            <span className="author-name">{name}</span>
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
 
-              <div className="cast-starring">
-                <h3 className="cast-subhead">{t("title.starring")}</h3>
-                {/* Two rows, then the rest behind a disclosure. How many that is
+                <div className="cast-starring">
+                  <h3 className="cast-subhead">{t("title.starring")}</h3>
+                  {/* Two rows, then the rest behind a disclosure. How many that is
                 depends on the width (see .cast-rail), so the control names the
                 whole cast rather than a count of hidden ones it cannot know.
                 Every credit is still in the markup. */}
-                <Collapsible
-                  hidden={cast.length - CAST_MIN_SHOWN}
-                  label={t("title.showAll", { n: cast.length })}
-                  openLabel={t("title.showFewer")}
-                >
-                  <CastViewer
-                    items={cast.map((c) => {
-                      const id = characterIdForCredit(c, inThis);
-                      return {
-                        actor: c.actor,
-                        character: c.character,
-                        photo: c.actorPhoto,
-                        href: id ? `/${locale}/characters/${id}` : null,
-                      };
-                    })}
+                  <Collapsible
+                    hidden={cast.length - CAST_MIN_SHOWN}
+                    label={t("title.showAll", { n: cast.length })}
+                    openLabel={t("title.showFewer")}
                   >
                     <ul className="cast-rail" role="list" data-shown="2 rows">
                       {cast.map((c, i) => (
@@ -997,7 +1018,7 @@ export default async function PathPage({ params }: Params) {
                           <button
                             type="button"
                             className="cast-link"
-                            data-cast={i}
+                            data-cast={i + authors.names.length}
                             aria-haspopup="dialog"
                           >
                             <Portrait src={c.actorPhoto} alt="" />
@@ -1009,10 +1030,10 @@ export default async function PathPage({ params }: Params) {
                         </li>
                       ))}
                     </ul>
-                  </CastViewer>
-                </Collapsible>
+                  </Collapsible>
+                </div>
               </div>
-            </div>
+            </CastViewer>
             {hasReveals && (
               <Reveals
                 id={target.id}

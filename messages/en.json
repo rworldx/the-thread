@@ -91,7 +91,9 @@
     "episodes": "{n} episodes",
     "watchEssentials": "Watch {n, plural, one {this essential} other {these # essentials}} first",
     "showFewer": "Show fewer",
-    "showAll": "Show all {n}"
+    "showAll": "Show all {n}",
+    "director": "Director",
+    "creator": "Creator"
   },
   "editorNote": {
     "signature": "- Ed."
