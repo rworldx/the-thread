@@ -1,4 +1,8 @@
 import { ArrowRight } from "@phosphor-icons/react/dist/ssr/ArrowRight";
+import { ArrowCounterClockwise } from "@phosphor-icons/react/dist/ssr/ArrowCounterClockwise";
+import { Check } from "@phosphor-icons/react/dist/ssr/Check";
+import { DownloadSimple } from "@phosphor-icons/react/dist/ssr/DownloadSimple";
+import { LinkSimple } from "@phosphor-icons/react/dist/ssr/LinkSimple";
 
 /**
  * ICONS — one family, one weight, and no hand-drawn paths.
@@ -28,8 +32,26 @@ const SIZE = "1em";
 
 export function ArrowIcon({ back = false }: { back?: boolean }) {
   return (
-    <span className={back ? "dir-icon dir-icon-back" : "dir-icon"} aria-hidden="true">
+    <span
+      className={back ? "dir-icon dir-icon-back" : "dir-icon"}
+      aria-hidden="true"
+    >
       <ArrowRight size={SIZE} weight="bold" />
     </span>
   );
+}
+
+/* The tier list's three actions. Same family, same weight, decorative: every
+   one sits beside its own words. */
+export function LinkIcon() {
+  return <LinkSimple size={SIZE} weight="bold" aria-hidden="true" />;
+}
+export function DownloadIcon() {
+  return <DownloadSimple size={SIZE} weight="bold" aria-hidden="true" />;
+}
+export function ResetIcon() {
+  return <ArrowCounterClockwise size={SIZE} weight="bold" aria-hidden="true" />;
+}
+export function CheckIcon() {
+  return <Check size={SIZE} weight="bold" aria-hidden="true" />;
 }

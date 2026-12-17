@@ -10273,7 +10273,6 @@ body > footer a {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-2);
-  margin-block: var(--space-4) var(--space-3);
 }
 .tier-kinds a {
   display: inline-flex;
@@ -10304,10 +10303,11 @@ body > footer a {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: flex-end;
-  gap: var(--space-2) var(--space-3);
-  padding-block: var(--space-3);
-  border-block-start: 1px solid var(--color-hairline);
+  /* ONE BAR: what you are ranking on the start side, what you can do with
+     it on the end side. */
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-block: var(--space-4) var(--space-3);
 }
 .tier-actions,
 .tier-sheet-actions {
@@ -10317,6 +10317,10 @@ body > footer a {
   gap: var(--space-2);
 }
 .tier-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
   white-space: nowrap;
   min-block-size: 44px;
   padding-inline: var(--space-3);
@@ -11154,5 +11158,70 @@ html[data-tier-dragging] * {
     flex: 1;
     max-block-size: none;
     min-block-size: 6rem;
+  }
+}
+
+/* ── the three actions ──
+ *
+ * A HIERARCHY, not three equal boxes. Save image is the thing people come to
+ * make, so it is the one filled button. Copy link is the outlined second.
+ * Start over is quiet text, last in reach of a careless click — and undoable
+ * anyway for eight seconds.
+ */
+.tier-actions {
+  gap: var(--space-2);
+}
+.tier-actions .tier-action {
+  font-weight: 600;
+}
+.tier-action svg {
+  flex: none;
+  font-size: 1.05em;
+}
+.tier-quiet {
+  border-color: transparent;
+  color: var(--color-ink-soft);
+}
+@media (hover: hover) and (pointer: fine) {
+  .tier-quiet:hover:not(:disabled) {
+    border-color: transparent;
+    color: var(--color-ink);
+  }
+}
+.tier-primary {
+  background: var(--color-ink);
+  border-color: var(--color-ink);
+  color: var(--color-surface);
+}
+@media (hover: hover) and (pointer: fine) {
+  .tier-primary:hover:not(:disabled) {
+    background: color-mix(in srgb, var(--color-ink) 86%, var(--color-surface));
+    border-color: transparent;
+  }
+}
+.tier-primary[aria-busy="true"] {
+  opacity: 0.7;
+  cursor: progress;
+}
+.tier-action[data-done] {
+  border-color: var(--color-ink);
+}
+/* On a phone the bar becomes two rows, and the three actions share the
+   second one in equal thirds — easy to reach, nothing hanging alone. */
+@media (max-width: 47.999rem) {
+  .tier-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .tier-kinds a {
+    flex: 1;
+    justify-content: center;
+  }
+  .tier-actions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .tier-actions .tier-action {
+    padding-inline: var(--space-2);
   }
 }

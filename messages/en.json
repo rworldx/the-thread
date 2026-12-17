@@ -846,6 +846,7 @@
     "clearFilters": "Clear filters",
     "decadeLabel": "{d}s",
     "more": "More",
-    "less": "Less"
+    "less": "Less",
+    "copiedShort": "Copied"
   }
 }

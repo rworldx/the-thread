@@ -162,23 +162,25 @@ export async function TierPage({
         <h1>{t("tiers.heading")}</h1>
         <p className="page-lede">{t("tiers.lede")}</p>
       </header>
-      <nav className="tier-kinds" aria-label={t("tiers.kind")}>
-        <Link
-          href={`/${locale}/tier-list`}
-          aria-current={kind === "projects" ? "page" : undefined}
-        >
-          {t("tiers.kindProjects")}
-        </Link>
-        <Link
-          href={`/${locale}/tier-list/characters`}
-          aria-current={kind === "characters" ? "page" : undefined}
-        >
-          {t("tiers.kindCharacters")}
-        </Link>
-      </nav>
       <TierMaker
         key={kind}
         kind={kind}
+        kindNav={
+          <nav className="tier-kinds" aria-label={t("tiers.kind")}>
+            <Link
+              href={`/${locale}/tier-list`}
+              aria-current={kind === "projects" ? "page" : undefined}
+            >
+              {t("tiers.kindProjects")}
+            </Link>
+            <Link
+              href={`/${locale}/tier-list/characters`}
+              aria-current={kind === "characters" ? "page" : undefined}
+            >
+              {t("tiers.kindCharacters")}
+            </Link>
+          </nav>
+        }
         items={items}
         filters={filters.filter((f) => f.chips.length)}
         locale={locale}

@@ -846,6 +846,7 @@
     "clearFilters": "امسح المرشّحات",
     "decadeLabel": "عقد {d}",
     "more": "المزيد",
-    "less": "أقل"
+    "less": "أقل",
+    "copiedShort": "نُسخ"
   }
 }

@@ -10,6 +10,7 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
   type MouseEvent as ReactMouseEvent,
   type PointerEvent as ReactPointerEvent,
+  type ReactNode,
   type RefObject,
 } from "react";
 import { useTranslations } from "next-intl";
@@ -18,6 +19,7 @@ import { normalise } from "@/lib/search";
 import { storageGet, storageSet } from "@/lib/storage";
 import { SafeImage } from "./safe-image";
 import { onRadioKeys, tabStop } from "./radio-keys";
+import { CheckIcon, DownloadIcon, LinkIcon, ResetIcon } from "./icons";
 
 /**
  * A TIER LIST: rows you name and colour, pictures you drop into them.
@@ -304,10 +306,14 @@ export function TierMaker({
   items,
   filters,
   locale,
+  kindNav,
 }: {
   kind: Kind;
   items: TierItem[];
   filters: FilterGroup[];
+  /** The Films / Characters switch, rendered by the page and placed here so
+      it shares one line with the actions. */
+  kindNav?: ReactNode;
   locale: string;
 }) {
   const t = useTranslations("tiers");
@@ -340,6 +346,9 @@ export function TierMaker({
     null,
   );
   const [saving, setSaving] = useState(false);
+  /* "Copied" on the button itself for a moment: the live region tells a
+     screen reader, this tells everyone else, right where they clicked. */
+  const [copied, setCopied] = useState(false);
   const [howMany, setHowMany] = useState("20");
   /* The tray folds down to its header line, for a reader who wants the whole
      board on screen — to read it back, or to screenshot it. Remembered. */
@@ -1030,6 +1039,8 @@ export function TierMaker({
     try {
       await navigator.clipboard.writeText(url);
       announce(t("copied"));
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 1800);
     } catch {
       history.replaceState(null, "", url);
       announce(t("copyFailed"));
@@ -1111,21 +1122,34 @@ export function TierMaker({
       data-choosing={choosing ? "true" : undefined}
     >
       <div className="tier-toolbar">
+        {kindNav}
         <div className="tier-actions">
-          <button type="button" className="tier-action" onClick={share}>
-            {t("share")}
+          <button
+            type="button"
+            className="tier-action tier-quiet"
+            onClick={reset}
+          >
+            <ResetIcon />
+            {t("reset")}
           </button>
           <button
             type="button"
             className="tier-action"
+            onClick={share}
+            data-done={copied ? "true" : undefined}
+          >
+            {copied ? <CheckIcon /> : <LinkIcon />}
+            {copied ? t("copiedShort") : t("share")}
+          </button>
+          <button
+            type="button"
+            className="tier-action tier-primary"
             onClick={save}
             aria-busy={saving || undefined}
             aria-disabled={saving || undefined}
           >
+            <DownloadIcon />
             {saving ? t("saving") : t("save")}
-          </button>
-          <button type="button" className="tier-action" onClick={reset}>
-            {t("reset")}
           </button>
         </div>
       </div>
