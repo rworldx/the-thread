@@ -3409,41 +3409,181 @@ a:has(.portrait):focus-visible {
 }
 
 /* A native <dialog>: the focus trap, the Escape key, the inert background and
-   the top layer all come free, and every hand-rolled version is worse. */
+   the top layer all come free, and every hand-rolled version is worse.
+
+   It fills the screen: a bar (count, close) on top, the poster on a stage
+   sized to fit BOTH axes, the arrows below on a phone and at the sides on a
+   wide screen. It used to be a centred box, but the page reset took the
+   dialog's own margin away and pinned it to the top corner, cropped. */
 .lightbox {
+  position: fixed;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100dvh;
+  max-inline-size: none;
+  max-block-size: none;
+  margin: 0;
   border: 0;
   padding: 0;
-  background: none;
-  max-inline-size: min(40rem, 92vw);
-  max-block-size: 92svh;
-  overflow: visible;
+  /* Solid: any see-through left the page's own headings reading through
+     behind the poster and fighting it. */
+  background: #060606;
+  color: #f4efe9;
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+.lightbox[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
 }
 .lightbox::backdrop {
-  background: rgb(0 0 0 / 0.85);
+  background: transparent;
 }
-.lightbox img {
-  inline-size: 100%;
+/* The page underneath stays still while the viewer is open. */
+:root:has(.lightbox[open]) {
+  overflow: hidden;
+}
+.lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: max(var(--space-2), env(safe-area-inset-top)) var(--space-3) var(--space-2);
+}
+.lightbox-count {
+  margin: 0;
+  font-size: var(--step-data);
+  font-variant-numeric: tabular-nums;
+  color: rgb(244 239 233 / 0.72);
+}
+.lightbox-stage {
+  display: grid;
+  place-items: center;
+  min-block-size: 0;
+  padding-inline: var(--space-3);
+  touch-action: pan-y;
+  user-select: none;
+}
+.lightbox .lightbox-img {
+  display: block;
+  inline-size: auto;
   block-size: auto;
-  max-block-size: 86svh;
+  max-inline-size: min(100%, 40rem);
+  /* The room left by the bar and the arrows, spelled out: a percentage of
+     the grid row did not hold, and a tall poster ran off a laptop screen. */
+  max-block-size: calc(100dvh - 10.5rem);
   object-fit: contain;
   border-radius: var(--radius-media);
-  box-shadow: var(--shadow-lift);
+  box-shadow: 0 24px 64px rgb(0 0 0 / 0.5);
+  -webkit-user-drag: none;
 }
-.lightbox-close {
-  display: block;
-  margin: var(--space-3) auto 0;
-  min-block-size: 44px;
-  padding-inline: var(--space-4);
-  background: var(--color-elevated);
-  color: var(--color-ink);
-  border: 1px solid var(--color-hairline);
-  border-radius: var(--radius-control);
-  font: inherit;
+.lightbox-nav {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-3) max(var(--space-3), env(safe-area-inset-bottom));
+}
+.lightbox-close,
+.lightbox-step {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  padding: 0;
+  border: 1px solid rgb(244 239 233 / 0.18);
+  border-radius: 999px;
+  background: rgb(244 239 233 / 0.08);
+  color: inherit;
   cursor: pointer;
+}
+.lightbox-step {
+  inline-size: 48px;
+  block-size: 48px;
+}
+/* The arrow points the way the poster will come from: mirrored in Arabic. */
+.lightbox-step:dir(rtl) svg {
+  transform: scaleX(-1);
+}
+.lightbox-close:focus-visible,
+.lightbox-step:focus-visible {
+  outline: 2px solid #f4efe9;
+  outline-offset: 2px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .lightbox-close:hover,
+  .lightbox-step:hover {
+    background: rgb(244 239 233 / 0.16);
+  }
+}
+/* Wide screens: the arrows move to the sides of the poster, at mid height,
+   where the hand already is. */
+@media (min-width: 48rem) {
+  .lightbox[open] {
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .lightbox-bar {
+    padding-inline: var(--space-5);
+  }
+  .lightbox-stage {
+    padding: 0 6rem var(--space-5);
+  }
+  .lightbox .lightbox-img {
+    max-block-size: calc(100dvh - 6.5rem);
+  }
+  .lightbox-nav {
+    position: absolute;
+    inset-inline: var(--space-5);
+    inset-block-start: 50%;
+    justify-content: space-between;
+    padding: 0;
+    transform: translateY(-50%);
+    pointer-events: none;
+  }
+  .lightbox-step {
+    pointer-events: auto;
+  }
 }
 @media (prefers-reduced-motion: no-preference) {
   .lightbox[open] {
-    animation: sheet-in var(--dur-sheet) var(--ease-drawer) both;
+    animation: lightbox-in 200ms var(--ease-out) both;
+  }
+  .lightbox .lightbox-img {
+    animation: lightbox-img-in 220ms var(--ease-out) both;
+  }
+  .gallery-thumb {
+    transition: transform 160ms var(--ease-out);
+  }
+  .gallery-thumb:active {
+    transform: scale(0.97);
+  }
+  .lightbox-close,
+  .lightbox-step {
+    transition: transform 160ms var(--ease-out), background-color 160ms ease;
+  }
+  .lightbox-close:active,
+  .lightbox-step:active {
+    transform: scale(0.94);
+  }
+  @keyframes lightbox-in {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes lightbox-img-in {
+    from {
+      opacity: 0;
+      transform: scale(0.97);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lightbox[open] {
+    animation: lightbox-fade 150ms ease both;
+  }
+  @keyframes lightbox-fade {
+    from {
+      opacity: 0;
+    }
   }
 }
 

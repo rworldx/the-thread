@@ -71,6 +71,9 @@
     "galleryCount": "{n, plural, one {# poster} other {# posters}}",
     "openPoster": "Open poster {n} of {total}",
     "closeGallery": "Close",
+    "prevPoster": "Previous poster",
+    "nextPoster": "Next poster",
+    "posterOf": "{n} of {total}",
     "videoCount": "{n, plural, one {# video} other {# videos}}",
     "videoType": {
       "trailer": "Trailer",

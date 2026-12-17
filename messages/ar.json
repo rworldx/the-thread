@@ -71,6 +71,9 @@
     "galleryCount": "{n, plural, zero {لا ملصقات} one {ملصق واحد} two {ملصقان} few {# ملصقات} many {# ملصقًا} other {# ملصق}}",
     "openPoster": "افتح الملصق {n} من {total}",
     "closeGallery": "إغلاق",
+    "prevPoster": "الملصق السابق",
+    "nextPoster": "الملصق التالي",
+    "posterOf": "{n} من {total}",
     "videoCount": "{n, plural, zero {لا مقاطع} one {مقطع واحد} two {مقطعان} few {# مقاطع} many {# مقطعًا} other {# مقطع}}",
     "videoType": {
       "trailer": "إعلان",
