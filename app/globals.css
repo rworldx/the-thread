@@ -3268,6 +3268,69 @@ a:has(.portrait):focus-visible {
   grid-template-columns: repeat(auto-fill, minmax(clamp(7rem, 26vw, 9.5rem), 1fr));
   gap: var(--space-4) var(--space-3);
 }
+/**
+ * TWO ROWS, THEN A BUTTON, as on a title page's cast and trailers.
+ *
+ * The appearance list cut at a fixed ten, which is three rows and a stray on
+ * one width and two short rows on another. The columns are now fixed by the
+ * width of the list (3, 4, 5 or 6), and two of those rows show: 6, 8, 10 or
+ * 12. "Show all" holds the rest.
+ */
+.appearance-fold {
+  container: appearances / inline-size;
+}
+.appearance-fold > .appearance-grid {
+  --appearance-cols: 3;
+  grid-template-columns: repeat(var(--appearance-cols), minmax(0, 1fr));
+}
+@container appearances (min-width: 30rem) {
+  .appearance-fold > .appearance-grid {
+    --appearance-cols: 4;
+  }
+}
+@container appearances (min-width: 42rem) {
+  .appearance-fold > .appearance-grid {
+    --appearance-cols: 5;
+  }
+}
+@container appearances (min-width: 54rem) {
+  .appearance-fold > .appearance-grid {
+    --appearance-cols: 6;
+  }
+}
+.appearance-fold:not(:has(> .collapsible-more[open])) > .appearance-grid > li:nth-child(n + 7) {
+  display: none;
+}
+.appearance-fold > .collapsible-more {
+  display: none;
+}
+.appearance-fold:has(> .appearance-grid > li:nth-child(7)) > .collapsible-more {
+  display: block;
+}
+@container appearances (min-width: 30rem) {
+  .appearance-fold:not(:has(> .collapsible-more[open])) > .appearance-grid > li:nth-child(-n + 8) {
+    display: revert;
+  }
+  .appearance-fold:not(:has(> .appearance-grid > li:nth-child(9))) > .collapsible-more {
+    display: none;
+  }
+}
+@container appearances (min-width: 42rem) {
+  .appearance-fold:not(:has(> .collapsible-more[open])) > .appearance-grid > li:nth-child(-n + 10) {
+    display: revert;
+  }
+  .appearance-fold:not(:has(> .appearance-grid > li:nth-child(11))) > .collapsible-more {
+    display: none;
+  }
+}
+@container appearances (min-width: 54rem) {
+  .appearance-fold:not(:has(> .collapsible-more[open])) > .appearance-grid > li:nth-child(-n + 12) {
+    display: revert;
+  }
+  .appearance-fold:not(:has(> .appearance-grid > li:nth-child(13))) > .collapsible-more {
+    display: none;
+  }
+}
 .appearance {
   display: block;
   text-decoration: none;

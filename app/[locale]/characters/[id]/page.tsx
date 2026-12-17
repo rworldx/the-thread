@@ -2,13 +2,18 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { LOCALES } from "@/lib/locales";
-import { allCharacters, characterOf, revealedAppearancesOf } from "@/lib/characters";
+import {
+  allCharacters,
+  characterOf,
+  revealedAppearancesOf,
+} from "@/lib/characters";
 import { Reveals } from "@/app/components/reveals";
 import { titles, posterOf } from "@/content/build";
 import { Poster } from "@/app/components/poster";
 import { Avatar } from "@/app/components/avatar";
 import { Portrait } from "@/app/components/portrait";
 import { Collapsible } from "@/app/components/collapsible";
+import { CastViewer } from "@/app/components/cast-viewer";
 import { ArrowIcon } from "@/app/components/icons";
 import { BackLink } from "@/app/components/back-link";
 import type { RelationKind } from "@/content/character-schema";
@@ -52,7 +57,14 @@ async function baseMetadata({ params }: Params) {
  * the same being as that one?" — with opposite answers, and a reader looking at
  * Jean Grey needs the Phoenix Force near the top, not below her team-mates.
  */
-const KIND_ORDER: RelationKind[] = ["variant", "host", "ally", "enemy", "family", "team"];
+const KIND_ORDER: RelationKind[] = [
+  "variant",
+  "host",
+  "ally",
+  "enemy",
+  "family",
+  "team",
+];
 
 /**
  * next-intl reads `.` as a namespace separator, so "S.H.I.E.L.D." cannot be a
@@ -61,7 +73,10 @@ const KIND_ORDER: RelationKind[] = ["variant", "host", "ally", "enemy", "family"
  * raw English on an Arabic page.
  */
 const slug = (x: string) =>
-  x.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  x
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
 
 export default async function CharacterPage({ params }: Params) {
   const { locale, id } = await params;
@@ -88,16 +103,18 @@ export default async function CharacterPage({ params }: Params) {
    * name the character twice ("Peter Parker / Spider-Man") and because a run of
    * films is one performance, not eight.
    */
-  const faces = [...
-    c.portrayals.reduce((acc, p) => {
-      const prev = acc.get(p.actor);
-      acc.set(p.actor, {
-        actor: p.actor,
-        photo: prev?.photo ?? p.actorPhoto,
-        count: (prev?.count ?? 0) + 1,
-      });
-      return acc;
-    }, new Map<string, { actor: string; photo: string | null; count: number }>()).values(),
+  const faces = [
+    ...c.portrayals
+      .reduce((acc, p) => {
+        const prev = acc.get(p.actor);
+        acc.set(p.actor, {
+          actor: p.actor,
+          photo: prev?.photo ?? p.actorPhoto,
+          count: (prev?.count ?? 0) + 1,
+        });
+        return acc;
+      }, new Map<string, { actor: string; photo: string | null; count: number }>())
+      .values(),
   ].sort((a, b) => b.count - a.count);
 
   const grouped = KIND_ORDER.map((kind) => ({
@@ -178,7 +195,9 @@ export default async function CharacterPage({ params }: Params) {
               does not read as a power score invented for this site. */}
           {c.mutantClass && (
             <p className="mutant-badge" data-class={c.mutantClass}>
-              <span className="mutant-badge-label">{t("characters.mutantClass")}</span>
+              <span className="mutant-badge-label">
+                {t("characters.mutantClass")}
+              </span>
               <strong>{c.mutantClass}</strong>
             </p>
           )}
@@ -191,7 +210,9 @@ export default async function CharacterPage({ params }: Params) {
               <span className="mutant-badge-label">
                 {t("characters.symbioteClass")}
               </span>
-              <strong>{t(`characters.symbioteClass_.${c.symbioteClass}`)}</strong>
+              <strong>
+                {t(`characters.symbioteClass_.${c.symbioteClass}`)}
+              </strong>
             </p>
           )}
         </div>
@@ -238,45 +259,51 @@ export default async function CharacterPage({ params }: Params) {
             {t("characters.appearanceCount", { n: c.appearances.length })}
           </p>
         )}
-        {/* An ORDERED list, because release order is the information. Ten
-            shown, the rest behind a disclosure — the same rule the cast and the
-            trailers follow, and Iron Man is in twenty-eight. */}
+        {/* An ORDERED list, because release order is the information. Two
+            rows shown, the rest behind "Show all": the same cut as the cast
+            and the trailers on a title page (.appearance-fold), and Iron Man
+            is in twenty-eight. */}
         <Collapsible
-          hidden={c.appearances.length - 10}
-          label={t("title.showMore", { n: c.appearances.length - 10 })}
+          className="appearance-fold"
+          hidden={c.appearances.length - 6}
+          label={t("title.showAll", { n: c.appearances.length })}
+          openLabel={t("title.showFewer")}
         >
-        <ol className="appearance-grid" role="list">
-          {c.appearances.map((titleId) => {
-            const title = byId.get(titleId);
-            if (!title) return null;
-            const actors = playedIn.get(titleId) ?? [];
-            return (
-              <li key={titleId}>
-                <Link href={`/${locale}/path/${titleId}`} className="appearance">
-                  <Poster
-                    title={title}
-                    posterPath={posterOf(titleId)}
-                    size="grid"
-                    locale={locale}
-                  />
-                  <span className="appearance-title">
-                    <bdi lang="en">{title.titleEn}</bdi>
-                  </span>
-                  <span className="appearance-year tabular">
-                    {title.releaseDate.slice(0, 4)}
-                  </span>
-                  {/* Several actors for one title is a variant, and it is the
-                      reason this page exists rather than a list of titles. */}
-                  {actors.map((a) => (
-                    <span key={a} className="appearance-actor">
-                      {t("characters.playedBy", { actor: a })}
+          <ol className="appearance-grid" role="list">
+            {c.appearances.map((titleId) => {
+              const title = byId.get(titleId);
+              if (!title) return null;
+              const actors = playedIn.get(titleId) ?? [];
+              return (
+                <li key={titleId}>
+                  <Link
+                    href={`/${locale}/path/${titleId}`}
+                    className="appearance"
+                  >
+                    <Poster
+                      title={title}
+                      posterPath={posterOf(titleId)}
+                      size="grid"
+                      locale={locale}
+                    />
+                    <span className="appearance-title">
+                      <bdi lang="en">{title.titleEn}</bdi>
                     </span>
-                  ))}
-                </Link>
-              </li>
-            );
-          })}
-        </ol>
+                    <span className="appearance-year tabular">
+                      {title.releaseDate.slice(0, 4)}
+                    </span>
+                    {/* Several actors for one title is a variant, and it is the
+                      reason this page exists rather than a list of titles. */}
+                    {actors.map((a) => (
+                      <span key={a} className="appearance-actor">
+                        {t("characters.playedBy", { actor: a })}
+                      </span>
+                    ))}
+                  </Link>
+                </li>
+              );
+            })}
+          </ol>
         </Collapsible>
         {/* Only the fact that there are some reaches the HTML. */}
         {revealedAppearancesOf(c.id).length > 0 && (
@@ -304,17 +331,34 @@ export default async function CharacterPage({ params }: Params) {
       {faces.length > 1 && (
         <section className="char-section" aria-labelledby="faces-heading">
           <h2 id="faces-heading">{t("characters.playedByHeading")}</h2>
-          <ul className="portrayal-grid" role="list">
-            {faces.map((f) => (
-              <li key={f.actor}>
-                <Portrait src={f.photo} alt="" />
-                <span className="portrayal-actor">{f.actor}</span>
-                <span className="portrayal-count tabular">
-                  {t("characters.appearanceCount", { n: f.count })}
-                </span>
-              </li>
-            ))}
-          </ul>
+          {/* A face opens large, as it does in a title's cast. */}
+          <CastViewer
+            items={faces.map((f) => ({
+              actor: f.actor,
+              character: t("characters.appearanceCount", { n: f.count }),
+              photo: f.photo,
+              href: null,
+            }))}
+          >
+            <ul className="portrayal-grid" role="list">
+              {faces.map((f, i) => (
+                <li key={f.actor}>
+                  <button
+                    type="button"
+                    className="cast-link"
+                    data-cast={i}
+                    aria-haspopup="dialog"
+                  >
+                    <Portrait src={f.photo} alt="" />
+                    <span className="portrayal-actor">{f.actor}</span>
+                    <span className="portrayal-count tabular">
+                      {t("characters.appearanceCount", { n: f.count })}
+                    </span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </CastViewer>
         </section>
       )}
 
@@ -327,7 +371,10 @@ export default async function CharacterPage({ params }: Params) {
               <ul className="relation-list" role="list">
                 {g.items.map((r) => (
                   <li key={r.id}>
-                    <Link href={`/${locale}/characters/${r.id}`} className="relation">
+                    <Link
+                      href={`/${locale}/characters/${r.id}`}
+                      className="relation"
+                    >
                       <Avatar src={r.image} name={ar ? r.nameAr : r.nameEn} />
                       <span>{ar ? r.nameAr : r.nameEn}</span>
                     </Link>
@@ -342,4 +389,7 @@ export default async function CharacterPage({ params }: Params) {
   );
 }
 
-export const generateMetadata = social(baseMetadata, (p) => `/characters/${p.id}`);
+export const generateMetadata = social(
+  baseMetadata,
+  (p) => `/characters/${p.id}`,
+);
