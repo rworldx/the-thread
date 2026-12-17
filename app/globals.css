@@ -5890,6 +5890,10 @@ body > footer {
 .universe-web .universe-rail {
   gap: var(--space-5);
 }
+/* Cards paint over the line, so it only shows in the gaps. */
+.universe-web > :is(ul, ol) > li {
+  position: relative;
+}
 .universe-threads {
   position: absolute;
   inset: 0;
