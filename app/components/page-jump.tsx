@@ -365,9 +365,9 @@ export function PageJump({
         undefined
       }
     >
-      {/* HANGS UNDER THE BAR rather than sitting in it, so showing it never
-          changes the bar's height and nothing below it jumps. Hidden from
-          assistive tech: the page's h1 already names the page. */}
+      {/* THE PAGE'S NAME, first, over the tabs that belong to it. Its height
+          is given back in the bar's margin, so nothing below jumps. Hidden
+          from assistive tech: the page's h1 already names the page. */}
       {here && (
         <div
           className="page-here"
