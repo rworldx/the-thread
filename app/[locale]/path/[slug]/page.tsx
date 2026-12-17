@@ -44,6 +44,7 @@ import {
   hasReveals as hasReveals_,
   authorsOf,
   videosOf,
+  backdropOf,
   episodesOf,
 } from "@/content/build";
 import { CastViewer } from "@/app/components/cast-viewer";
@@ -92,6 +93,9 @@ import { Reveals } from "@/app/components/reveals";
 /* Ten, matching the cast rail. Past that it is an archive, not a list. */
 const EPISODES_SHOWN = 10;
 const CAST_SHOWN = 10;
+/* TMDB publishes backdrops at w300, w780, w1280 and original; the loader's
+   width scale is the poster one, so this size is asked for exactly. */
+const TMDB_BACKDROP = "https://image.tmdb.org/t/p/w1280";
 
 export const dynamicParams = false;
 
@@ -304,6 +308,7 @@ export default async function PathPage({ params }: Params) {
   const target = minimum.at(-1)!;
   const ratings = ratingsOf(target.id);
   const videos = videosOf(target.id);
+  const backdrop = backdropOf(target.id);
   const gallery = postersOf(target.id);
   /* The cast as announced. A credit added after release is a surprise and
      lives behind the spoiler switch in Characters, not in this list. */
@@ -511,7 +516,28 @@ export default async function PathPage({ params }: Params) {
     <main id="main" tabIndex={-1}>
       <JsonLd data={structured} />
 
-      <header className="title-hero">
+      <header className="title-hero" data-backdrop={backdrop ? "" : undefined}>
+        {/* THE FILM'S WIDE STILL, behind the hero on a wide screen only. One
+            column of text beside the poster left half of a laptop screen
+            empty; the still fills it the way a film app heads a title, faded
+            into the page so the text never sits on a busy image. Decorative:
+            no alt, hidden from assistive tech, lazy so a phone (where it is
+            not shown) never fetches it. */}
+        {backdrop && (
+          <div className="title-hero-backdrop" aria-hidden="true">
+            <SafeImage
+              sources={imageSources(`${TMDB_BACKDROP}${backdrop}`, 1280, [], {
+                exact: true,
+              })}
+              alt=""
+              width={1280}
+              height={720}
+              sizes="60vw"
+              loading="lazy"
+              fetchPriority="low"
+            />
+          </div>
+        )}
         {/* The ONE priority image on this page — the LCP element (§14.5).
             Everything else is native lazy; eight preloads make LCP worse. */}
         <Poster

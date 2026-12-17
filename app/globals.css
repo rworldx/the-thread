@@ -1181,16 +1181,27 @@ a:has(.poster):focus-visible {
 .title-hero-h1:dir(rtl) .title-hero-name {
   text-align: right;
 }
+/* The Arabic name is the film's other name, not a footnote: at 14px under a
+   60px name it read as a caption. A clear step down, still a name. */
 .title-hero-h1 + .panel-title-ar {
   margin-block-start: var(--space-2);
-}
-/* The tagline, under the names: the hook, in body ink at reading size. */
-.title-hero .spoiler-safe {
-  margin-block: var(--space-3) 0;
   font-size: var(--text-lg);
+  line-height: 1.4;
+}
+/* The tagline, under the names: the hook. It was the same 20px as the
+   "Your path to" lead and sat tight on the facts line, so three lines of
+   near-equal weight ran together. A step smaller than the lead, in ink,
+   with air above (it starts a new thought) and a short measure. */
+.title-hero .spoiler-safe {
+  margin-block: var(--space-4) 0;
+  font-size: 1.0625rem;
   line-height: 1.5;
   color: var(--color-ink);
-  max-inline-size: 42ch;
+  max-inline-size: 38ch;
+  text-wrap: pretty;
+}
+.title-hero .spoiler-safe + .panel-meta {
+  margin-block-start: var(--space-2);
 }
 /**
  * ON A PHONE THE POSTER SITS BESIDE THE NAME, NOT ABOVE IT.
@@ -1260,40 +1271,53 @@ a:has(.poster):focus-visible {
   flex-basis: 100%;
 }
 /**
- * ON A WIDE SCREEN THE HERO IS TWO COLUMNS BESIDE THE POSTER.
- *
- * One column of text at 1440 left the right half of the screen empty, and the
- * verdict sat far below the name. Now what the title IS (names, hook, facts)
- * reads on the left, and what to DO about it (scores, the verdict, Watched)
- * on the right, both in the first screen.
+ * THE BACKDROP. On a wide screen the film's still fills the far side of the
+ * hero, faded into the page on both its inner edge and its foot, so the text
+ * column beside the poster reads on plain ground and the image is mood, not
+ * a surface. Behind everything in the hero (its own stacking context), never
+ * below 80rem, where the text already fills the width.
  */
-@media (min-width: 75rem) {
-  .title-hero-body {
-    display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-    grid-template-areas:
-      "name ratings"
-      "ar answer"
-      "hook answer"
-      "meta actions"
-      ". actions";
-    grid-template-rows: auto auto auto auto 1fr;
-    column-gap: var(--space-6);
-    align-items: start;
+.title-hero-backdrop {
+  display: none;
+}
+/* From 80rem only. Below that the text column reaches into the still's
+   solid part, and the names sat on a face. */
+@media (min-width: 80rem) {
+  .title-hero[data-backdrop] {
+    position: relative;
+    isolation: isolate;
   }
-  .title-hero-body > .title-hero-h1 { grid-area: name; }
-  .title-hero-body > .panel-title-ar { grid-area: ar; }
-  .title-hero-body > .spoiler-safe { grid-area: hook; }
-  .title-hero-body > .panel-meta { grid-area: meta; }
-  .title-hero-body > .ratings {
-    grid-area: ratings;
-    margin-block-start: 0;
+  .title-hero-backdrop {
+    display: block;
+    position: absolute;
+    z-index: -1;
+    inset-block: 0;
+    inset-inline-end: 0;
+    inline-size: 58%;
+    max-block-size: 34rem;
+    overflow: hidden;
+    pointer-events: none;
+    opacity: 0.45;
+    --fade-to: right;
+    mask-image:
+      linear-gradient(to var(--fade-to), transparent 0%, #000 62%),
+      linear-gradient(to bottom, #000 55%, transparent 100%);
+    mask-composite: intersect;
   }
-  .title-hero-body > .title-answer {
-    grid-area: answer;
-    margin-block-start: 0;
+  .title-hero-backdrop:dir(rtl) {
+    --fade-to: left;
   }
-  .title-hero-body > .title-hero-actions { grid-area: actions; }
+  .title-hero-backdrop img {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+  }
+  /* The text keeps to a reading measure, so it stays on the faded side. */
+  .title-hero[data-backdrop] .title-hero-body {
+    max-inline-size: 40rem;
+  }
 }
 /* On a wide screen the poster stays beside the column as it scrolls, instead
    of ending halfway down and leaving a hole under it. */
