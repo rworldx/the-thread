@@ -1,0 +1,228 @@
+"use client";
+
+import { useEffect, useId, useRef, useState } from "react";
+
+/**
+ * THE THREAD, DRAWN BY HAND.
+ *
+ * The rail was a ruled line, which said "list". A thread is not ruled: it
+ * hangs, it drifts a little to one side and comes back. So once the page is
+ * measured, the straight line is swapped for one curve that wanders between
+ * the stations and passes exactly through the centre of every one of them.
+ * The stations stay where they were; only the line between them changes.
+ *
+ * WHY IT HAS TO BE MEASURED. The stations are each row's `::before`, placed
+ * by CSS at a height that depends on the row's content, the font and the
+ * width. A curve drawn in a fixed viewBox would miss them the first time a
+ * title wrapped. Reading the stations' used positions is the only way to
+ * thread through them at every width, in both directions of text.
+ *
+ * WHY IT STAYS STILL BETWEEN RESIZES. The wobble comes from a seeded random
+ * per station, not `Math.random`, so a resize, a ticked title or a hidden row
+ * moves the curve with the layout instead of redrawing a different line.
+ *
+ * NO JAVASCRIPT, NO CURVE. The server renders the old straight rail, so
+ * without the script (or before it runs) the thread is complete and correct,
+ * only ruled. Decoration, `aria-hidden`, never the information.
+ */
+
+const ROWS = ":scope > ol .thread-panel, :scope > ol .saga-row";
+
+interface Pt {
+  x: number;
+  y: number;
+}
+
+/** mulberry32: a small seeded generator, so each station's lean is fixed. */
+function seeded(seed: number) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/** Where each visible station's centre is, in the wrap's own pixels. */
+function stations(wrap: HTMLElement): Pt[] {
+  const out: Pt[] = [];
+  for (const row of wrap.querySelectorAll<HTMLElement>(ROWS)) {
+    if (row.offsetParent === null) continue; // hidden by "Hide watched"
+    const cs = getComputedStyle(row, "::before");
+    const left = parseFloat(cs.left);
+    const top = parseFloat(cs.top);
+    if (Number.isNaN(left) || Number.isNaN(top)) continue;
+    let x = left + parseFloat(cs.marginLeft) + parseFloat(cs.width) / 2;
+    let y = top + parseFloat(cs.marginTop) + parseFloat(cs.height) / 2;
+    /* offsetLeft/Top are relative to the nearest positioned ancestor; walk
+       up to the wrap, since rows sit inside nested lists on the timeline. */
+    for (
+      let el: HTMLElement | null = row;
+      el && el !== wrap;
+      el = el.offsetParent as HTMLElement | null
+    ) {
+      x += el.offsetLeft;
+      y += el.offsetTop;
+    }
+    out.push({ x, y });
+  }
+  return out;
+}
+
+/**
+ * One cubic per gap. Each station gets a small lean (its tangent), and each
+ * gap bows by however far the two leans pull it, capped so the line never
+ * wanders into the cards. Leaning the same way makes an S, opposite ways a
+ * C: the mix is what reads as a hand rather than a formula.
+ */
+function curve(points: Pt[], reach: number): string {
+  const lean = points.map((_, i) =>
+    i === 0 || i === points.length - 1
+      ? 0
+      : (seeded(i * 7919 + 13)() * 2 - 1) * 0.45,
+  );
+  const clamp = (v: number) => Math.max(-reach, Math.min(reach, v));
+  const f = (n: number) => Math.round(n * 10) / 10;
+  const first = points[0]!;
+  let d = `M${f(first.x)} ${f(first.y)}`;
+  for (let i = 1; i < points.length; i++) {
+    const a = points[i - 1]!;
+    const b = points[i]!;
+    const third = (b.y - a.y) / 3;
+    const c1 = { x: a.x + clamp(lean[i - 1]! * third), y: a.y + third };
+    const c2 = { x: b.x - clamp(lean[i]! * third), y: b.y - third };
+    d += ` C${f(c1.x)} ${f(c1.y)} ${f(c2.x)} ${f(c2.y)} ${f(b.x)} ${f(b.y)}`;
+  }
+  return d;
+}
+
+interface Geo {
+  w: number;
+  h: number;
+  d: string;
+}
+
+export function HandRail({
+  className = "thread-rail",
+}: {
+  className?: string;
+}) {
+  const ref = useRef<SVGSVGElement>(null);
+  const clip = useId();
+  const [geo, setGeo] = useState<Geo | null>(null);
+  const [done, setDone] = useState<number | null>(null);
+
+  useEffect(() => {
+    const wrap = ref.current?.parentElement;
+    if (!wrap) return;
+    let frame = 0;
+
+    const measure = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const pts = stations(wrap);
+        if (pts.length === 0) return setGeo(null);
+        /* The rail's x is where the stations are. Rows pushed off it (an
+           off-universe branch on a wide screen) are left to their own spur. */
+        const xs = pts.map((p) => p.x).sort((p, q) => p - q);
+        const x = xs[Math.floor(xs.length / 2)]!;
+        const on = pts.filter((p) => Math.abs(p.x - x) < 3);
+        const w = wrap.clientWidth;
+        const h = wrap.clientHeight;
+        const reach = w >= 1024 ? 14 : 9;
+        setGeo({ w, h, d: curve([{ x, y: 0 }, ...on, { x, y: h }], reach) });
+      });
+    };
+
+    /* The watched fill, which the progress component bucket-sizes on the
+       wrap. The curve carries it now, clipped to the same height. */
+    const readFill = () => {
+      const fill = wrap.querySelector<HTMLElement>(":scope > .thread-fill");
+      const pct = fill?.dataset.pct;
+      setDone(pct === undefined ? null : Number(pct));
+    };
+
+    measure();
+    readFill();
+    const ro = new ResizeObserver(measure);
+    ro.observe(wrap);
+    const mo = new MutationObserver(() => {
+      readFill();
+      measure();
+    });
+    mo.observe(wrap, {
+      subtree: true,
+      childList: true,
+      attributes: true,
+      attributeFilter: ["data-pct"],
+    });
+    document.fonts?.ready.then(measure);
+    return () => {
+      cancelAnimationFrame(frame);
+      ro.disconnect();
+      mo.disconnect();
+    };
+  }, []);
+
+  if (!geo) {
+    return (
+      <svg
+        ref={ref}
+        className={className}
+        aria-hidden="true"
+        focusable="false"
+        preserveAspectRatio="none"
+        viewBox="0 0 4 100"
+      >
+        {/* The track is always present and always complete — the thread exists
+            even before you have scrolled past any of it. */}
+        <line className="thread-track" x1="2" y1="0" x2="2" y2="100" />
+        {/* `pathLength="1"` normalises the dash maths for the scroll draw;
+            hiding it is the enhancement's job, in CSS. */}
+        <line
+          className="thread-progress"
+          x1="2"
+          y1="0"
+          x2="2"
+          y2="100"
+          pathLength="1"
+        />
+      </svg>
+    );
+  }
+
+  return (
+    <svg
+      ref={ref}
+      className={className}
+      data-hand=""
+      aria-hidden="true"
+      focusable="false"
+      viewBox={`0 0 ${geo.w} ${geo.h}`}
+    >
+      <path className="thread-track" d={geo.d} />
+      <path className="thread-progress" d={geo.d} pathLength="1" />
+      {done !== null && (
+        <>
+          <clipPath id={clip}>
+            <rect
+              className="thread-done-clip"
+              width={geo.w}
+              height={geo.h}
+              ref={(r) => {
+                if (r) r.style.transform = `scaleY(${done / 100})`;
+              }}
+            />
+          </clipPath>
+          <path
+            className="thread-done"
+            d={geo.d}
+            clipPath={`url(#${CSS.escape(clip)})`}
+          />
+        </>
+      )}
+    </svg>
+  );
+}

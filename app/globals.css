@@ -1895,6 +1895,41 @@ a:has(.poster):focus-visible {
   z-index: 1;
   pointer-events: none;
 }
+/**
+ * THE HAND-DRAWN RAIL (hand-rail.tsx). Once measured, the rail stops being a
+ * 6px strip on the station line and covers the whole wrap, in its own pixels,
+ * so the curve can lean either side of the stations it threads. The watched
+ * fill rides the curve too, as a clipped copy, so the ruled `.thread-fill`
+ * bar steps aside rather than drawing a straight line over a wavy one.
+ */
+.thread-rail[data-hand] {
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  margin: 0;
+}
+.thread-rail[data-hand] path {
+  fill: none;
+  stroke-linejoin: round;
+}
+.thread-done {
+  stroke: var(--color-red);
+  stroke-width: 4px;
+  stroke-linecap: round;
+}
+.thread-done-clip {
+  transform-box: view-box;
+  transform-origin: 0 0;
+}
+.thread-wrap:has(> .thread-rail[data-hand]) > .thread-fill,
+.saga-wrap:has(> .thread-rail[data-hand]) > .thread-fill {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .thread-done-clip {
+    transition: transform var(--dur-reveal) var(--ease-out);
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
   .thread-fill {
     transition: block-size var(--dur-reveal) var(--ease-out);

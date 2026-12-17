@@ -1,4 +1,5 @@
 import { IntentLink } from "@/app/components/intent-link";
+import { HandRail } from "@/app/components/hand-rail";
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { sagaGroups, isReleased } from "@/lib/saga";
@@ -53,16 +54,7 @@ export async function SagaTimeline({
        * ONE RAIL, for the whole page. Not one per phase and not one per saga.
        * It is the argument.
        */}
-      <svg
-        className="thread-rail saga-rail"
-        aria-hidden="true"
-        focusable="false"
-        preserveAspectRatio="none"
-        viewBox="0 0 4 100"
-      >
-        <line className="thread-track" x1="2" y1="0" x2="2" y2="100" />
-        <line className="thread-progress" x1="2" y1="0" x2="2" y2="100" pathLength="1" />
-      </svg>
+      <HandRail className="thread-rail saga-rail" />
 
       {/* The watched fill: the line turns solid red up to the furthest title
           you've ticked. It is the reader's progress, not their scroll. */}
@@ -162,7 +154,12 @@ function TimelineRow({
       )}
 
       <div className="panel-card" data-soon={released ? undefined : "true"}>
-        <Poster title={t} posterPath={posterOf(t.id)} size="panel" locale={locale} />
+        <Poster
+          title={t}
+          posterPath={posterOf(t.id)}
+          size="panel"
+          locale={locale}
+        />
         <div className="panel-card-body">
           {/* No index number here. On the order pages "#014" is the position
               in a list; on a timeline the YEAR is the marker and a running
@@ -178,7 +175,10 @@ function TimelineRow({
           </span>
           {!released && (
             <p className="panel-soon">
-              <SoonSlip label={m.upcoming} {...soonOf(t.releaseDate, locale, m)} />
+              <SoonSlip
+                label={m.upcoming}
+                {...soonOf(t.releaseDate, locale, m)}
+              />
             </p>
           )}
           <p className="panel-meta">

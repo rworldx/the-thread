@@ -4,6 +4,7 @@ import { imageSources } from "@/image-loader";
 import { SafeImage } from "@/app/components/safe-image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { HandRail } from "@/app/components/hand-rail";
 
 /**
  * THE THREAD — the signature element (brief §4).
@@ -38,7 +39,7 @@ export function Thread({
 }) {
   return (
     <div className="thread-wrap">
-      <ThreadRail />
+      <HandRail />
       {progress}
       {/* `role="list"` is NOT redundant ARIA — do not delete it.
           Safari with VoiceOver drops list semantics entirely when `list-style`
@@ -50,27 +51,6 @@ export function Thread({
         {children}
       </ol>
     </div>
-  );
-}
-
-function ThreadRail() {
-  return (
-    <svg
-      className="thread-rail"
-      aria-hidden="true"
-      focusable="false"
-      preserveAspectRatio="none"
-      viewBox="0 0 4 100"
-    >
-      {/* The track is always present and always complete — the thread exists
-          even before you have scrolled past any of it. */}
-      <line className="thread-track" x1="2" y1="0" x2="2" y2="100" />
-      {/* The progress line is the same object in the same red. `pathLength="1"`
-          normalises the dash maths so it works at any content height, but NO
-          stroke-dashoffset is set here: hiding it is the enhancement's job, in
-          CSS, and only where the enhancement can actually run. */}
-      <line className="thread-progress" x1="2" y1="0" x2="2" y2="100" pathLength="1" />
-    </svg>
   );
 }
 
@@ -86,7 +66,13 @@ export interface PanelProps {
   target?: boolean;
 }
 
-export function ThreadPanel({ children, optional, offUniverse, value, target }: PanelProps) {
+export function ThreadPanel({
+  children,
+  optional,
+  offUniverse,
+  value,
+  target,
+}: PanelProps) {
   return (
     /**
      * NO inline style attribute, deliberately.
@@ -185,7 +171,12 @@ export async function EditorNote({
   en: string;
   ar: string;
   signature: string;
-  mentions?: { id: string; titleEn: string; titleAr: string; poster: string | null }[];
+  mentions?: {
+    id: string;
+    titleEn: string;
+    titleAr: string;
+    poster: string | null;
+  }[];
   locale?: string;
 }) {
   /* The label is computed here rather than passed in: two callers render this
@@ -224,8 +215,16 @@ export async function EditorNote({
                   {m.poster && !m.poster.startsWith("http") ? (
                     <SafeImage
                       plain
-                      sources={imageSources(`https://image.tmdb.org/t/p/w92${m.poster}`, 92)}
-                      fallback={<span className="note-mention-plate" aria-hidden="true" />}
+                      sources={imageSources(
+                        `https://image.tmdb.org/t/p/w92${m.poster}`,
+                        92,
+                      )}
+                      fallback={
+                        <span
+                          className="note-mention-plate"
+                          aria-hidden="true"
+                        />
+                      }
                       alt=""
                       loading="lazy"
                       decoding="async"
