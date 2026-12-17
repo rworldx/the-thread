@@ -1192,6 +1192,58 @@ a:has(.poster):focus-visible {
   color: var(--color-ink);
   max-inline-size: 42ch;
 }
+/**
+ * ON A PHONE THE POSTER SITS BESIDE THE NAME, NOT ABOVE IT.
+ *
+ * Stacked, a 133px poster stood alone on a row with empty space beside it,
+ * and pushed the verdict ("Watch these 15 titles first") under the fold:
+ * the one line the page exists for, a scroll away. Now the poster is a
+ * smaller plate beside the lead-in and the names, the way an app store or a
+ * film app heads an entry, and the tagline, facts, scores and verdict run
+ * the full width under both. `display: contents` lets the body's children
+ * take grid cells of their own without a second copy of the markup.
+ */
+@media (max-width: 47.99rem) {
+  .title-hero {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: var(--space-3);
+    row-gap: 0;
+    align-items: end;
+  }
+  .title-hero > .poster {
+    grid-row: 1 / span 2;
+    inline-size: clamp(5.5rem, 26vw, 7.5rem);
+    align-self: center;
+  }
+  .title-hero-body {
+    display: contents;
+  }
+  .title-hero-body > * {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+  .title-hero-body > .ratings {
+    justify-self: stretch;
+  }
+  .title-hero-body > .title-hero-h1 {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+    margin: 0;
+  }
+  .title-hero-body > .panel-title-ar {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: start;
+  }
+  .title-hero-name {
+    font-size: clamp(1.5rem, 0.9rem + 3.6vw, 2.25rem);
+  }
+  .title-hero-lead {
+    font-size: var(--text-base, 1rem);
+  }
+}
 /* On a wide screen the poster stays beside the column as it scrolls, instead
    of ending halfway down and leaving a hole under it. */
 @media (min-width: 48rem) {
