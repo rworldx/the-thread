@@ -46,6 +46,7 @@ import { stoneIntroducedBy } from "@/content/stones";
 import { social } from "@/lib/page-meta";
 import { JsonLd } from "@/app/components/json-ld";
 import { absolute } from "@/lib/site-url";
+import { PageJump, type JumpItem } from "@/app/components/page-jump";
 
 /**
  * THE TITLE PAGE — and the path IS the title page.
@@ -312,6 +313,36 @@ export default async function PathPage({ params }: Params) {
       : []),
   ];
 
+  /* The bar lists what this page actually has, in the order it has it. A
+     section that is not rendered gets no link: a link to nothing is the one
+     thing worse than no bar. */
+  const jump: JumpItem[] = [
+    ...(hasEssentials
+      ? [{ id: "essentials-heading", label: t("jump.essentials"), n: essentials.length }]
+      : []),
+    {
+      id: "order-heading",
+      label: hasEssentials ? t("jump.complete") : t("jump.order"),
+      n: before.length > 0 ? before.length : undefined,
+    },
+    { id: "trailer-heading", label: t("jump.trailers") },
+    ...(stone ? [{ id: "stone-heading", label: t("jump.stone") }] : []),
+    ...(cast.length > 0 ? [{ id: "cast-heading", label: t("jump.cast"), n: cast.length }] : []),
+    ...(episodes.length > 0
+      ? [{ id: "eps-heading", label: t("jump.episodes"), n: episodes.length }]
+      : []),
+    ...(inThis.length > 0
+      ? [{ id: "chars-heading", label: t("jump.characters"), n: inThis.length }]
+      : []),
+    ...(gallery.length > 1
+      ? [{ id: "gallery-heading", label: t("jump.posters"), n: gallery.length }]
+      : []),
+    { id: "wtw-heading", label: t("jump.watch") },
+    ...(recommended.length > 0
+      ? [{ id: "more-heading", label: t("jump.more"), n: recommended.length }]
+      : []),
+  ];
+
   return (
     <main id="main" tabIndex={-1}>
       <JsonLd data={structured} />
@@ -438,6 +469,8 @@ export default async function PathPage({ params }: Params) {
           />
         </div>
       </header>
+
+      <PageJump items={jump} label={t("jump.label")} />
 
       {/**
        * THE ANSWER COMES SECOND, RIGHT AFTER THE QUESTION.
@@ -834,7 +867,7 @@ export default async function PathPage({ params }: Params) {
 
       {recommended.length > 0 && (
         <>
-          <h2>{t("path.recommendedHeading")}</h2>
+          <h2 id="more-heading">{t("path.recommendedHeading")}</h2>
           {/* The MARGINAL cost is the headline, because that is the number a
               user actually decides on. The grand total is secondary. */}
           <p>

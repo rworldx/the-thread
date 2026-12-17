@@ -695,5 +695,19 @@
     "leftOut": "Leaves out {n, plural, one {# essential} other {# essentials}}.",
     "nothingFits": "Nothing fits in {n} hours. Every essential left is longer than that.",
     "allWatched": "You’ve watched every essential. You’re ready."
+  },
+  "jump": {
+    "label": "On this page",
+    "essentials": "Essentials",
+    "complete": "Complete path",
+    "order": "Order",
+    "trailers": "Trailers",
+    "stone": "Stone",
+    "cast": "Cast",
+    "episodes": "Episodes",
+    "characters": "Characters",
+    "posters": "Posters",
+    "watch": "Where to watch",
+    "more": "Worth adding"
   }
 }

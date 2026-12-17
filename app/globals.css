@@ -8140,3 +8140,125 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
 .poster[data-tint="marvel-zombies-the-winter-soldier"] img {
   object-fit: contain;
 }
+
+/* ===========================================================================
+   ON THIS PAGE — the project page's section bar (app/components/page-jump.tsx)
+
+   An index line, not a tab strip. It reads like the running contents a
+   catalogue prints under an entry: section names in the text face, the count
+   beside each in the data face, and the section you are in set in full ink
+   with a rule under it. No pills, no fills, no red: red is rationed to six
+   things and "you are here" is not one of them.
+
+   Sticky directly under the site header, so it is there wherever the reader
+   is in a ninety-title order. One line at every width: on a phone the line
+   scrolls sideways under a soft edge rather than wrapping into a block that
+   would eat a third of the screen.
+   =========================================================================== */
+:root {
+  --jump-h: 2.75rem;
+}
+.page-jump {
+  position: sticky;
+  inset-block-start: var(--head-h, 3.5rem);
+  z-index: 2;
+  margin-block-end: var(--space-2);
+  background: var(--color-surface);
+  border-block: 1px solid var(--color-hairline);
+}
+.page-jump-list {
+  display: flex;
+  gap: var(--space-4);
+  min-block-size: var(--jump-h);
+  margin: 0;
+  padding: 0 var(--space-1);
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  /* The soft edge says "there is more this way" without an arrow button. */
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 var(--space-3),
+    #000 calc(100% - var(--space-4)),
+    transparent
+  );
+}
+.page-jump-list::-webkit-scrollbar {
+  display: none;
+}
+.page-jump-list > li {
+  flex: none;
+  display: flex;
+}
+.page-jump a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding-inline: var(--space-1);
+  color: var(--color-ink-soft);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  /* The rule sits on the bar's own bottom hairline, as an index tab would. */
+  box-shadow: inset 0 -2px 0 transparent;
+}
+.page-jump-n {
+  font-size: var(--step-data);
+  color: var(--color-ink-soft);
+  opacity: 0.8;
+}
+.page-jump a[aria-current] {
+  color: var(--color-ink);
+  box-shadow: inset 0 -2px 0 var(--color-ink);
+}
+.page-jump a[aria-current] .page-jump-n {
+  opacity: 1;
+}
+@media (hover: hover) {
+  .page-jump a:hover {
+    color: var(--color-ink);
+  }
+}
+/* The focus ring inside the strip, or the list's own overflow clips it. */
+.page-jump a:focus-visible {
+  outline-offset: -3px;
+}
+/* The links live INSIDE the page's scroll padding, since the padding is there
+   to clear this very bar. Without this, tabbing onto one made the browser
+   scroll the whole page down by the padding to "reveal" a link that was
+   already in view. A negative margin cancels the padding for them alone. */
+.page-jump a {
+  scroll-margin-block-start: -100vh;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .page-jump a {
+    transition:
+      color var(--dur-press) var(--ease-out),
+      box-shadow var(--dur-press) var(--ease-out);
+  }
+}
+
+/* Every jump and every focused element stops clear of the header AND the
+   bar: the page's scroll padding (5rem, for the header alone) grows by the
+   bar on the pages that have one, and the headings add a breath on top. */
+:root:has(.page-jump) {
+  scroll-padding-block-start: calc(var(--head-h, 3.5rem) + var(--jump-h));
+}
+/* While the progress island is showing it floats under the bar, and a jump
+   would park the heading behind it. The landing moves down past the pill. */
+:root:has(.page-jump):has(.island-dock .island) {
+  scroll-padding-block-start: calc(var(--head-h, 3.5rem) + var(--jump-h) + 3.75rem + var(--space-2));
+}
+:root:has(.page-jump)
+  :is(.title-section h2[id], #wtw-heading, #more-heading, #order-heading, #essentials-heading, #complete-path) {
+  scroll-margin-block-start: var(--space-4);
+}
+
+/* The progress island floats under the header; on a page with the bar it
+   floats under the bar instead, or it would sit on top of the links. */
+:root:has(.page-jump) .island-dock {
+  inset-block-start: calc(var(--head-h, 3.5rem) + var(--jump-h) + var(--space-2));
+}
