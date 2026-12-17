@@ -3258,15 +3258,15 @@ a:has(.portrait):focus-visible {
 .trailer-play-mark::after {
   content: "";
   position: absolute;
-  inset-block-start: 50%;
-  inset-inline-start: 54%;
+  /* Physical sides on purpose. A play arrow points right in every
+     language (media controls are never mirrored), and a logical start
+     paired with a physical translate threw it out of the circle in RTL. */
+  top: 50%;
+  left: 54%;
   translate: -50% -50%;
-  border-block: 0.75rem solid transparent;
-  border-inline-start: 1.15rem solid #fff;
-  border-inline-end: 0;
-}
-[dir="rtl"] .trailer-play-mark::after {
-  scale: -1 1;
+  border-top: 0.75rem solid transparent;
+  border-bottom: 0.75rem solid transparent;
+  border-left: 1.15rem solid #fff;
 }
 .trailer-play-label {
   font-family: var(--font-mono);
@@ -4069,15 +4069,13 @@ a:has(.avatar):focus-visible {
 .trailer-play-badge::after {
   content: "";
   position: absolute;
-  inset-block-start: 50%;
-  inset-inline-start: 55%;
+  /* Physical sides on purpose: see .trailer-play-mark::after. */
+  top: 50%;
+  left: 55%;
   translate: -50% -50%;
-  border-block: 0.32rem solid transparent;
-  border-inline-start: 0.5rem solid #fff;
-  border-inline-end: 0;
-}
-[dir="rtl"] .trailer-play-badge::after {
-  scale: -1 1;
+  border-top: 0.32rem solid transparent;
+  border-bottom: 0.32rem solid transparent;
+  border-left: 0.5rem solid #fff;
 }
 @media (prefers-reduced-motion: no-preference) {
   .trailer-thumb img,
