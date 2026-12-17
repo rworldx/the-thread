@@ -10628,11 +10628,42 @@ html[data-tier-dragging] * {
   color: var(--color-ink-soft);
   font-size: var(--text-sm);
 }
+.tier-pool-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-1) var(--space-2);
+  margin-inline-start: auto;
+}
 .tier-random {
   display: flex;
   align-items: center;
   gap: var(--space-1);
-  margin-inline-start: auto;
+}
+/* The fold's chevron: points down to fold, up to unfold. */
+.tier-tray-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.tier-tray-toggle::after {
+  content: "";
+  inline-size: 0.45em;
+  block-size: 0.45em;
+  border-block-end: 2px solid currentColor;
+  border-inline-end: 2px solid currentColor;
+  rotate: 45deg;
+  translate: 0 -0.15em;
+  transition: rotate var(--dur-pop) var(--ease-out), translate var(--dur-pop) var(--ease-out);
+}
+.tier-tray-toggle[aria-expanded="false"]::after {
+  rotate: -135deg;
+  translate: 0 0.15em;
+}
+/* Folded, the tray is a slim bar: no shadow pretending it covers anything. */
+.tier-pool[data-closed] {
+  box-shadow: none;
 }
 .tier-random-count {
   inline-size: 4.25rem;

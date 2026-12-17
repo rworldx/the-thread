@@ -93,13 +93,32 @@ const COLOR_HEX: Record<Color, string> = {
 };
 
 const PRESETS = {
-  classic: { labels: "defaultRows", colors: ["red", "orange", "amber", "yellow", "lime", "green"] },
+  classic: {
+    labels: "defaultRows",
+    colors: ["red", "orange", "amber", "yellow", "lime", "green"],
+  },
   full: {
     labels: "fullRows",
-    colors: ["violet", "pink", "red", "orange", "amber", "yellow", "lime", "green", "cyan"],
+    colors: [
+      "violet",
+      "pink",
+      "red",
+      "orange",
+      "amber",
+      "yellow",
+      "lime",
+      "green",
+      "cyan",
+    ],
   },
-  power: { labels: "powerRows", colors: ["red", "orange", "amber", "lime", "cyan", "gray"] },
-} as const satisfies Record<string, { labels: string; colors: readonly Color[] }>;
+  power: {
+    labels: "powerRows",
+    colors: ["red", "orange", "amber", "lime", "cyan", "gray"],
+  },
+} as const satisfies Record<
+  string,
+  { labels: string; colors: readonly Color[] }
+>;
 type Preset = keyof typeof PRESETS;
 
 const POOL = "pool";
@@ -112,7 +131,11 @@ type Row = { id: string; label: string; color: Color };
  * for one. Null means the whole catalogue. It travels with the board, so a
  * shared link carries the same twenty pictures.
  */
-type Board = { rows: Row[]; placed: Record<string, string[]>; pick?: string[] | null };
+type Board = {
+  rows: Row[];
+  placed: Record<string, string[]>;
+  pick?: string[] | null;
+};
 
 /** The wire shape, for storage and the share link: short keys, no ids. */
 type Wire = { v: 1; r: { l: string; c: string; i: string[] }[]; p?: string[] };
@@ -133,13 +156,22 @@ function presetBoard(preset: Preset, labelsCsv: string): Board {
 }
 
 function toWire(b: Board): Wire {
-  const w: Wire = { v: 1, r: b.rows.map((r) => ({ l: r.label, c: r.color, i: b.placed[r.id] ?? [] })) };
+  const w: Wire = {
+    v: 1,
+    r: b.rows.map((r) => ({ l: r.label, c: r.color, i: b.placed[r.id] ?? [] })),
+  };
   if (b.pick) w.p = b.pick;
   return w;
 }
 
 function fromWire(w: unknown, known: ReadonlySet<string>): Board | null {
-  if (!w || typeof w !== "object" || (w as Wire).v !== 1 || !Array.isArray((w as Wire).r)) return null;
+  if (
+    !w ||
+    typeof w !== "object" ||
+    (w as Wire).v !== 1 ||
+    !Array.isArray((w as Wire).r)
+  )
+    return null;
   const seen = new Set<string>();
   const rows: Row[] = [];
   const placed: Record<string, string[]> = {};
@@ -149,19 +181,28 @@ function fromWire(w: unknown, known: ReadonlySet<string>): Board | null {
     rows.push({
       id,
       label: r.l.slice(0, MAX_LABEL),
-      color: (COLORS as readonly string[]).includes(r.c) ? (r.c as Color) : "gray",
+      color: (COLORS as readonly string[]).includes(r.c)
+        ? (r.c as Color)
+        : "gray",
     });
     /* An id that no longer exists — a title renamed, a character merged — is
        dropped rather than kept as an invisible ghost in the row. */
     placed[id] = (Array.isArray(r.i) ? r.i : []).filter(
-      (x): x is string => typeof x === "string" && known.has(x) && !seen.has(x) && !!seen.add(x),
+      (x): x is string =>
+        typeof x === "string" && known.has(x) && !seen.has(x) && !!seen.add(x),
     );
   }
   const p = (w as Wire).p;
   const pick = Array.isArray(p)
-    ? [...new Set(p.filter((x): x is string => typeof x === "string" && known.has(x)))]
+    ? [
+        ...new Set(
+          p.filter((x): x is string => typeof x === "string" && known.has(x)),
+        ),
+      ]
     : null;
-  return rows.length ? { rows, placed, pick: pick?.length ? pick : null } : null;
+  return rows.length
+    ? { rows, placed, pick: pick?.length ? pick : null }
+    : null;
 }
 
 /** base64url of UTF-8 JSON. Arabic row names survive the round trip. */
@@ -174,7 +215,9 @@ function encode(w: Wire): string {
 function decode(s: string): unknown {
   try {
     const bin = atob(s.replace(/-/g, "+").replace(/_/g, "/"));
-    return JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))));
+    return JSON.parse(
+      new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))),
+    );
   } catch {
     return null;
   }
@@ -188,7 +231,8 @@ function zoneOf(b: Board, id: string): string {
 /** `index` counts the destination list WITHOUT the item being moved. */
 function moveItem(b: Board, id: string, to: string, index: number): Board {
   const placed: Record<string, string[]> = {};
-  for (const r of b.rows) placed[r.id] = (b.placed[r.id] ?? []).filter((x) => x !== id);
+  for (const r of b.rows)
+    placed[r.id] = (b.placed[r.id] ?? []).filter((x) => x !== id);
   if (to !== POOL) {
     const list = placed[to] ?? [];
     list.splice(Math.max(0, Math.min(index, list.length)), 0, id);
@@ -202,16 +246,20 @@ function labelAbove(top: string | undefined): string | null {
   return top && /^S{1,5}$/.test(top) ? `${top}S` : null;
 }
 function labelBelow(bottom: string | undefined): string | null {
-  return bottom && /^[A-Y]$/.test(bottom) ? String.fromCharCode(bottom.charCodeAt(0) + 1) : null;
+  return bottom && /^[A-Y]$/.test(bottom)
+    ? String.fromCharCode(bottom.charCodeAt(0) + 1)
+    : null;
 }
 function colorStep(c: Color | undefined, step: number): Color {
   const ring = COLORS.filter((x) => x !== "gray");
-  const i = c && c !== "gray" ? ring.indexOf(c) : step > 0 ? ring.length - 1 : 0;
+  const i =
+    c && c !== "gray" ? ring.indexOf(c) : step > 0 ? ring.length - 1 : 0;
   return ring[(i + step + ring.length) % ring.length]!;
 }
 
 const stillMotion = () =>
-  typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  typeof window !== "undefined" &&
+  window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const itemSel = (id: string) => `[data-item="${CSS.escape(id)}"]`;
 
@@ -220,7 +268,11 @@ type Held = { id: string; mode: "held" | "tap"; zone: string; index: number };
 type Handlers = {
   pointerDown: (e: ReactPointerEvent<HTMLButtonElement>, id: string) => void;
   click: (id: string, zone: string) => void;
-  key: (e: ReactKeyboardEvent<HTMLButtonElement>, id: string, zone: string) => void;
+  key: (
+    e: ReactKeyboardEvent<HTMLButtonElement>,
+    id: string,
+    zone: string,
+  ) => void;
   focus: (id: string, zone: string) => void;
 };
 
@@ -241,7 +293,9 @@ export function TierMaker({
   const itemMap = useMemo(() => new Map(items.map((i) => [i.id, i])), [items]);
   const known = useMemo(() => new Set(items.map((i) => i.id)), [items]);
 
-  const [board, setBoard] = useState<Board>(() => presetBoard("classic", t("defaultRows")));
+  const [board, setBoard] = useState<Board>(() =>
+    presetBoard("classic", t("defaultRows")),
+  );
   const [ready, setReady] = useState(false);
   const [held, setHeld] = useState<Held | null>(null);
   const [q, setQ] = useState("");
@@ -249,15 +303,24 @@ export function TierMaker({
   const [editing, setEditing] = useState<string | null>(null);
   const [focusIn, setFocusIn] = useState<Record<string, string>>({});
   const [live, setLive] = useState("");
-  const [undo, setUndo] = useState<{ board: Board; message: string } | null>(null);
+  const [undo, setUndo] = useState<{ board: Board; message: string } | null>(
+    null,
+  );
   const [saving, setSaving] = useState(false);
   const [howMany, setHowMany] = useState("20");
+  /* The tray folds down to its header line, for a reader who wants the whole
+     board on screen — to read it back, or to screenshot it. Remembered. */
+  const [trayOpen, setTrayOpen] = useState(true);
 
   const boardRef = useRef(board);
   boardRef.current = board;
   const heldRef = useRef(held);
   heldRef.current = held;
-  const flip = useRef<{ id: string; rect: DOMRect | null; focus: boolean } | null>(null);
+  const flip = useRef<{
+    id: string;
+    rect: DOMRect | null;
+    focus: boolean;
+  } | null>(null);
   const undoTimer = useRef(0);
   const sheetRef = useRef<HTMLDivElement>(null);
 
@@ -276,10 +339,15 @@ export function TierMaker({
     if (fromLink) {
       setBoard(fromLink);
       offerUndo(saved ?? boardRef.current, t("sharedOpened"));
-      history.replaceState(null, "", window.location.pathname + window.location.search);
+      history.replaceState(
+        null,
+        "",
+        window.location.pathname + window.location.search,
+      );
     } else if (saved) {
       setBoard(saved);
     }
+    if (storageGet("tier:tray") === "closed") setTrayOpen(false);
     setReady(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -294,9 +362,15 @@ export function TierMaker({
   const restoreRef = useRef<() => void>(() => {});
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (!(e.metaKey || e.ctrlKey) || e.key.toLowerCase() !== "z" || e.shiftKey) return;
+      if (
+        !(e.metaKey || e.ctrlKey) ||
+        e.key.toLowerCase() !== "z" ||
+        e.shiftKey
+      )
+        return;
       const el = document.activeElement;
-      if (el instanceof HTMLInputElement || el instanceof HTMLTextAreaElement) return;
+      if (el instanceof HTMLInputElement || el instanceof HTMLTextAreaElement)
+        return;
       e.preventDefault();
       restoreRef.current();
     };
@@ -318,10 +392,13 @@ export function TierMaker({
     const dx = f.rect.left - r.left;
     const dy = f.rect.top - r.top;
     if (Math.abs(dx) < 1 && Math.abs(dy) < 1) return;
-    el.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: "none" }], {
-      duration: 220,
-      easing: "cubic-bezier(0.23, 1, 0.32, 1)",
-    });
+    el.animate(
+      [{ transform: `translate(${dx}px, ${dy}px)` }, { transform: "none" }],
+      {
+        duration: 220,
+        easing: "cubic-bezier(0.23, 1, 0.32, 1)",
+      },
+    );
   }, [board]);
 
   function announce(message: string) {
@@ -343,7 +420,12 @@ export function TierMaker({
     if (zone === POOL) return t("unranked", { name });
     const row = b.rows.find((r) => r.id === zone)!;
     const list = b.placed[zone] ?? [];
-    return t("placed", { name, row: row.label, pos: list.indexOf(id) + 1, total: list.length });
+    return t("placed", {
+      name,
+      row: row.label,
+      pos: list.indexOf(id) + 1,
+      total: list.length,
+    });
   }
 
   function commit(
@@ -352,11 +434,16 @@ export function TierMaker({
     index: number,
     opts: { rect?: DOMRect | null; focus?: boolean; silent?: boolean } = {},
   ) {
-    const before = document.querySelector(itemSel(id))?.getBoundingClientRect() ?? null;
+    const before =
+      document.querySelector(itemSel(id))?.getBoundingClientRect() ?? null;
     const next = moveItem(boardRef.current, id, to, index);
     /* Keyboard moves (`focus`) do not slide: they repeat dozens of times in a
        row, and an animation on every arrow press would only feel like lag. */
-    flip.current = { id, rect: opts.focus ? null : (opts.rect ?? before), focus: !!opts.focus };
+    flip.current = {
+      id,
+      rect: opts.focus ? null : (opts.rect ?? before),
+      focus: !!opts.focus,
+    };
     boardRef.current = next;
     setBoard(next);
     if (!opts.silent) announce(placedMessage(next, id));
@@ -402,9 +489,9 @@ export function TierMaker({
       return;
     }
     const zone = zoneEl.dataset.zone!;
-    const tiles = [...zoneEl.querySelectorAll<HTMLElement>("[data-item]")].filter(
-      (x) => x !== d.src,
-    );
+    const tiles = [
+      ...zoneEl.querySelectorAll<HTMLElement>("[data-item]"),
+    ].filter((x) => x !== d.src);
     let index = tiles.length;
     const tile = el.closest<HTMLElement>("[data-item]");
     if (zone !== POOL && tile && tile !== d.src && zoneEl.contains(tile)) {
@@ -485,7 +572,8 @@ export function TierMaker({
     /* The click that follows a pointerup must not also select the picture. */
     suppressClick.current = true;
     window.setTimeout(() => (suppressClick.current = false), 0);
-    if (commitDrop && d.target) commit(d.id, d.target.zone, d.target.index, { rect });
+    if (commitDrop && d.target)
+      commit(d.id, d.target.zone, d.target.index, { rect });
   }
 
   function onMove(e: PointerEvent) {
@@ -613,7 +701,9 @@ export function TierMaker({
           const n = order.indexOf(here) + (e.key === "ArrowDown" ? 1 : -1);
           const to = order[n];
           if (!to) return;
-          commit(id, to, to === POOL ? 0 : (b.placed[to] ?? []).length, { focus: true });
+          commit(id, to, to === POOL ? 0 : (b.placed[to] ?? []).length, {
+            focus: true,
+          });
           setHeld((x) => (x ? { ...x } : x));
           return;
         }
@@ -634,10 +724,11 @@ export function TierMaker({
       }
 
       /* Not held: the arrows move FOCUS, one tab stop per row. */
-      const tiles = (z: string) =>
-        [
-          ...document.querySelectorAll<HTMLElement>(`[data-zone="${z}"] [data-item]`),
-        ];
+      const tiles = (z: string) => [
+        ...document.querySelectorAll<HTMLElement>(
+          `[data-zone="${z}"] [data-item]`,
+        ),
+      ];
       if (e.key === forward || e.key === back) {
         const list = tiles(zone);
         const i = list.findIndex((x) => x.dataset.item === id);
@@ -651,8 +742,15 @@ export function TierMaker({
       if (e.key === "ArrowUp" || e.key === "ArrowDown") {
         const step = e.key === "ArrowDown" ? 1 : -1;
         const mine = tiles(zone);
-        const i = Math.max(0, mine.findIndex((x) => x.dataset.item === id));
-        for (let n = order.indexOf(zone) + step; n >= 0 && n < order.length; n += step) {
+        const i = Math.max(
+          0,
+          mine.findIndex((x) => x.dataset.item === id),
+        );
+        for (
+          let n = order.indexOf(zone) + step;
+          n >= 0 && n < order.length;
+          n += step
+        ) {
           const list = tiles(order[n]!);
           if (list.length) {
             e.preventDefault();
@@ -671,14 +769,21 @@ export function TierMaker({
   function zoneClick(e: ReactMouseEvent<HTMLElement>, zone: string) {
     const h = heldRef.current;
     if (!h || (e.target as HTMLElement).closest("[data-item]")) return;
-    commit(h.id, zone, zone === POOL ? 0 : (boardRef.current.placed[zone] ?? []).length);
+    commit(
+      h.id,
+      zone,
+      zone === POOL ? 0 : (boardRef.current.placed[zone] ?? []).length,
+    );
     setHeld(null);
   }
 
   /* ───────────────────────── ROWS ───────────────────────── */
 
   function updateRow(id: string, patch: Partial<Row>) {
-    setBoard((b) => ({ ...b, rows: b.rows.map((r) => (r.id === id ? { ...r, ...patch } : r)) }));
+    setBoard((b) => ({
+      ...b,
+      rows: b.rows.map((r) => (r.id === id ? { ...r, ...patch } : r)),
+    }));
   }
 
   /** A new row at the top, the bottom, or either side of an existing one. */
@@ -686,17 +791,34 @@ export function TierMaker({
     const b = boardRef.current;
     if (b.rows.length >= MAX_ROWS) return;
     const at = anchor ? b.rows.findIndex((r) => r.id === anchor) : -1;
-    const edge = at >= 0 ? b.rows[at] : where === "top" ? b.rows[0] : b.rows[b.rows.length - 1];
+    const edge =
+      at >= 0
+        ? b.rows[at]
+        : where === "top"
+          ? b.rows[0]
+          : b.rows[b.rows.length - 1];
     /* The S-to-SS and F-to-G guesses only make sense at the ends. */
-    const end = at < 0 || (where === "top" ? at === 0 : at === b.rows.length - 1);
-    const guess = end ? (where === "top" ? labelAbove(edge?.label) : labelBelow(edge?.label)) : null;
+    const end =
+      at < 0 || (where === "top" ? at === 0 : at === b.rows.length - 1);
+    const guess = end
+      ? where === "top"
+        ? labelAbove(edge?.label)
+        : labelBelow(edge?.label)
+      : null;
     const row: Row = {
       id: newRowId(),
       label: guess ?? t("newRow"),
       color: colorStep(edge?.color, where === "top" ? -1 : 1),
     };
     const rows = [...b.rows];
-    const i = at >= 0 ? (where === "top" ? at : at + 1) : where === "top" ? 0 : rows.length;
+    const i =
+      at >= 0
+        ? where === "top"
+          ? at
+          : at + 1
+        : where === "top"
+          ? 0
+          : rows.length;
     rows.splice(i, 0, row);
     setBoard({ ...b, rows });
     if (anchor) setEditing(row.id);
@@ -735,7 +857,10 @@ export function TierMaker({
 
   function applyPreset(p: Preset) {
     const b = boardRef.current;
-    const fresh = presetBoard(p, t(PRESETS[p].labels)).rows.map((r) => ({ ...r, id: newRowId() }));
+    const fresh = presetBoard(p, t(PRESETS[p].labels)).rows.map((r) => ({
+      ...r,
+      id: newRowId(),
+    }));
     /* A row that keeps its name keeps its pictures: switching from S–F to
        SSS–F should not throw away everything already in S. */
     const placed: Record<string, string[]> = {};
@@ -744,7 +869,12 @@ export function TierMaker({
       placed[r.id] = same ? (b.placed[same.id] ?? []) : [];
     }
     setBoard({ ...b, rows: fresh, placed });
-    offerUndo(b, t("presetApplied", { name: t(`preset${p[0]!.toUpperCase()}${p.slice(1)}`) }));
+    offerUndo(
+      b,
+      t("presetApplied", {
+        name: t(`preset${p[0]!.toUpperCase()}${p.slice(1)}`),
+      }),
+    );
   }
 
   function reset() {
@@ -775,7 +905,9 @@ export function TierMaker({
     const b = boardRef.current;
     const placedNow = new Set(Object.values(b.placed).flat());
     const from = items
-      .filter((i) => !placedNow.has(i.id) && (group === "all" || i.group === group))
+      .filter(
+        (i) => !placedNow.has(i.id) && (group === "all" || i.group === group),
+      )
       .map((i) => i.id);
     for (let i = from.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -788,6 +920,14 @@ export function TierMaker({
     setQ("");
     setHeld(null);
     announce(t("pickedNow", { n: pick.length }));
+  }
+
+  function toggleTray() {
+    setTrayOpen((open) => {
+      storageSet("tier:tray", open ? "closed" : "open");
+      return !open;
+    });
+    setHeld(null);
   }
 
   function showAll() {
@@ -810,7 +950,9 @@ export function TierMaker({
     setSaving(true);
     try {
       const blob = await renderBoard(board, itemMap, {
-        title: t(kind === "projects" ? "imageTitleProjects" : "imageTitleCharacters"),
+        title: t(
+          kind === "projects" ? "imageTitleProjects" : "imageTitleCharacters",
+        ),
         rtl: rtl(),
       });
       const a = document.createElement("a");
@@ -831,15 +973,22 @@ export function TierMaker({
     () => new Set(Object.values(board.placed).flat()),
     [board.placed],
   );
-  const pickSet = useMemo(() => (board.pick ? new Set(board.pick) : null), [board.pick]);
+  const pickSet = useMemo(
+    () => (board.pick ? new Set(board.pick) : null),
+    [board.pick],
+  );
   /* What is still to rank: everything unplaced, or only the unplaced part of
      the random pick. */
-  const left = items.filter((i) => !placedSet.has(i.id) && (!pickSet || pickSet.has(i.id)));
+  const left = items.filter(
+    (i) => !placedSet.has(i.id) && (!pickSet || pickSet.has(i.id)),
+  );
   const nq = normalise(q.trim());
   const pool = left.filter(
     (i) =>
       (group === "all" || i.group === group) &&
-      (!nq || normalise(i.name).includes(nq) || normalise(i.nameEn).includes(nq)),
+      (!nq ||
+        normalise(i.name).includes(nq) ||
+        normalise(i.nameEn).includes(nq)),
   );
 
   const editRow = board.rows.find((r) => r.id === editing) ?? null;
@@ -847,7 +996,8 @@ export function TierMaker({
 
   const tile = (item: TierItem, zone: string, i: number, list: string[]) => {
     const anchor = focusIn[zone];
-    const tabbable = anchor && list.includes(anchor) ? anchor === item.id : i === 0;
+    const tabbable =
+      anchor && list.includes(anchor) ? anchor === item.id : i === 0;
     return (
       <TierTile
         key={item.id}
@@ -868,7 +1018,12 @@ export function TierMaker({
             {t("rows")}
           </span>
           {(Object.keys(PRESETS) as Preset[]).map((p) => (
-            <button key={p} type="button" className="chip" onClick={() => applyPreset(p)}>
+            <button
+              key={p}
+              type="button"
+              className="chip"
+              onClick={() => applyPreset(p)}
+            >
               {t(`preset${p[0]!.toUpperCase()}${p.slice(1)}`)}
             </button>
           ))}
@@ -910,7 +1065,9 @@ export function TierMaker({
                   type="button"
                   className="tier-label"
                   data-color={row.color}
-                  data-long={/^[A-Za-z0-9+-]{1,4}$/.test(row.label) ? undefined : "true"}
+                  data-long={
+                    /^[A-Za-z0-9+-]{1,4}$/.test(row.label) ? undefined : "true"
+                  }
                   popoverTarget="tier-row-sheet"
                   aria-label={t("editRow", { label: row.label })}
                   onClick={() => setEditing(row.id)}
@@ -945,7 +1102,11 @@ export function TierMaker({
 
       <p className="tier-hint">{t("hint")}</p>
 
-      <section className="tier-pool" aria-labelledby="tier-pool-heading">
+      <section
+        className="tier-pool"
+        aria-labelledby="tier-pool-heading"
+        data-closed={trayOpen ? undefined : "true"}
+      >
         <div className="tier-pool-head">
           <h2 id="tier-pool-heading">{t("pool")}</h2>
           <span className="tier-pool-count tabular">
@@ -953,89 +1114,112 @@ export function TierMaker({
               ? t("pickedLeft", { left: left.length, n: board.pick.length })
               : t("poolCount", { n: left.length })}
           </span>
-          <form
-            className="tier-random"
-            onSubmit={(e) => {
-              e.preventDefault();
-              pickRandom();
-            }}
-          >
-            {board.pick && (
-              <button type="button" className="tier-action" onClick={showAll}>
-                {t("showAll")}
-              </button>
-            )}
-            <input
-              type="number"
-              inputMode="numeric"
-              name="tier-random-count"
-              min={1}
-              max={500}
-              autoComplete="off"
-              className="tier-random-count tabular"
-              aria-label={t("randomCount")}
-              value={howMany}
-              onChange={(e) => setHowMany(e.target.value)}
-            />
-            <button type="submit" className="tier-action">
-              {t("pickRandom")}
-            </button>
-          </form>
-        </div>
-        <div className="tier-pool-filters">
-          <input
-            type="search"
-            className="search-input tier-search"
-            name="tier-search"
-            autoComplete="off"
-            spellCheck={false}
-            aria-label={t("search")}
-            placeholder={t(kind === "projects" ? "searchProjects" : "searchCharacters")}
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
-          />
-          <div
-            className="tier-groups"
-            role="radiogroup"
-            aria-label={t("groups")}
-            onKeyDown={onRadioKeys}
-          >
-            {[{ id: "all", label: t("all") }, ...groups].map((g, i) => (
-              <button
-                key={g.id}
-                type="button"
-                role="radio"
-                className="chip"
-                aria-checked={group === g.id}
-                tabIndex={tabStop(group === g.id, i === 0, true)}
-                onClick={() => setGroup(g.id)}
+          <div className="tier-pool-tools">
+            {trayOpen && (
+              <form
+                className="tier-random"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  pickRandom();
+                }}
               >
-                {g.label}
-              </button>
-            ))}
+                {board.pick && (
+                  <button
+                    type="button"
+                    className="tier-action"
+                    onClick={showAll}
+                  >
+                    {t("showAll")}
+                  </button>
+                )}
+                <input
+                  type="number"
+                  inputMode="numeric"
+                  name="tier-random-count"
+                  min={1}
+                  max={500}
+                  autoComplete="off"
+                  className="tier-random-count tabular"
+                  aria-label={t("randomCount")}
+                  value={howMany}
+                  onChange={(e) => setHowMany(e.target.value)}
+                />
+                <button type="submit" className="tier-action">
+                  {t("pickRandom")}
+                </button>
+              </form>
+            )}
+            <button
+              type="button"
+              className="tier-action tier-tray-toggle"
+              aria-expanded={trayOpen}
+              aria-controls="tier-pool-body"
+              onClick={toggleTray}
+            >
+              {trayOpen ? t("hideTray") : t("showTray")}
+            </button>
           </div>
         </div>
-        <ul
-          className="tier-items tier-pool-items"
-          role="list"
-          data-zone={POOL}
-          aria-label={t("pool")}
-          onClick={(e) => zoneClick(e, POOL)}
-        >
-          {pool.map((item, i) =>
-            tile(
-              item,
-              POOL,
-              i,
-              pool.map((x) => x.id),
-            ),
+        <div id="tier-pool-body" hidden={!trayOpen}>
+          <div className="tier-pool-filters">
+            <input
+              type="search"
+              className="search-input tier-search"
+              name="tier-search"
+              autoComplete="off"
+              spellCheck={false}
+              aria-label={t("search")}
+              placeholder={t(
+                kind === "projects" ? "searchProjects" : "searchCharacters",
+              )}
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+            />
+            <div
+              className="tier-groups"
+              role="radiogroup"
+              aria-label={t("groups")}
+              onKeyDown={onRadioKeys}
+            >
+              {[{ id: "all", label: t("all") }, ...groups].map((g, i) => (
+                <button
+                  key={g.id}
+                  type="button"
+                  role="radio"
+                  className="chip"
+                  aria-checked={group === g.id}
+                  tabIndex={tabStop(group === g.id, i === 0, true)}
+                  onClick={() => setGroup(g.id)}
+                >
+                  {g.label}
+                </button>
+              ))}
+            </div>
+          </div>
+          <ul
+            className="tier-items tier-pool-items"
+            role="list"
+            data-zone={POOL}
+            aria-label={t("pool")}
+            onClick={(e) => zoneClick(e, POOL)}
+          >
+            {pool.map((item, i) =>
+              tile(
+                item,
+                POOL,
+                i,
+                pool.map((x) => x.id),
+              ),
+            )}
+          </ul>
+          {pool.length === 0 && (
+            <p className="tier-pool-empty">
+              {left.length === 0
+                ? t("poolDone")
+                : t("noMatch", { q: q.trim() })}
+            </p>
           )}
-        </ul>
-        {pool.length === 0 && (
-          <p className="tier-pool-empty">
-            {left.length === 0 ? t("poolDone") : t("noMatch", { q: q.trim() })}
-          </p>
-        )}
+        </div>
       </section>
 
       <div
@@ -1044,7 +1228,8 @@ export function TierMaker({
         popover="auto"
         className="tier-sheet"
         onToggle={(e) => {
-          if ((e as unknown as ToggleEvent).newState === "closed") setEditing(null);
+          if ((e as unknown as ToggleEvent).newState === "closed")
+            setEditing(null);
         }}
       >
         {editRow && (
@@ -1055,7 +1240,9 @@ export function TierMaker({
               sheetRef.current?.hidePopover();
             }}
           >
-            <h2 className="tier-sheet-title">{t("editRow", { label: editRow.label })}</h2>
+            <h2 className="tier-sheet-title">
+              {t("editRow", { label: editRow.label })}
+            </h2>
             <label className="tier-field">
               <span>{t("rowName")}</span>
               <input
@@ -1065,7 +1252,9 @@ export function TierMaker({
                 spellCheck={false}
                 maxLength={MAX_LABEL}
                 value={editRow.label}
-                onChange={(e) => updateRow(editRow.id, { label: e.target.value })}
+                onChange={(e) =>
+                  updateRow(editRow.id, { label: e.target.value })
+                }
               />
             </label>
             <fieldset className="tier-swatches">
@@ -1198,7 +1387,8 @@ const TierTile = memo(function TierTile({
         onDragStart={(e) => e.preventDefault()}
         onContextMenu={(e) => {
           /* A long press is the drag on a phone, not a "save image" menu. */
-          if ((e.nativeEvent as PointerEvent).pointerType !== "mouse") e.preventDefault();
+          if ((e.nativeEvent as PointerEvent).pointerType !== "mouse")
+            e.preventDefault();
         }}
       >
         {item.src ? (
@@ -1242,7 +1432,9 @@ async function loadImage(sources: string[]): Promise<HTMLImageElement | null> {
       /* A host that never answers must not hold the whole image hostage. */
       await Promise.race([
         img.decode(),
-        new Promise((_, reject) => setTimeout(() => reject(new Error("timeout")), 6000)),
+        new Promise((_, reject) =>
+          setTimeout(() => reject(new Error("timeout")), 6000),
+        ),
       ]);
       if (img.naturalWidth) return img;
     } catch {
@@ -1280,7 +1472,10 @@ async function renderBoard(
     await Promise.all(
       ids.map(async (id) => {
         const src = itemMap.get(id)?.src;
-        return [id, src ? await loadImage(imageSources(src, 185)) : null] as const;
+        return [
+          id,
+          src ? await loadImage(imageSources(src, 185)) : null,
+        ] as const;
       }),
     ),
   );
@@ -1329,7 +1524,9 @@ async function renderBoard(
     (board.placed[row.id] ?? []).forEach((id, k) => {
       const line = Math.floor(k / perLine);
       const col = k % perLine;
-      const x = rtl ? areaX + inner - gap - (col + 1) * (tw + gap) + gap : areaX + gap + col * (tw + gap);
+      const x = rtl
+        ? areaX + inner - gap - (col + 1) * (tw + gap) + gap
+        : areaX + gap + col * (tw + gap);
       const ty = y + gap + line * (th + gap);
       const img = images.get(id);
       if (img) {
@@ -1337,19 +1534,36 @@ async function renderBoard(
         const r = Math.max(tw / img.naturalWidth, th / img.naturalHeight);
         const sw = tw / r;
         const sh = th / r;
-        ctx.drawImage(img, (img.naturalWidth - sw) / 2, (img.naturalHeight - sh) / 2, sw, sh, x, ty, tw, th);
+        ctx.drawImage(
+          img,
+          (img.naturalWidth - sw) / 2,
+          (img.naturalHeight - sh) / 2,
+          sw,
+          sh,
+          x,
+          ty,
+          tw,
+          th,
+        );
       } else {
         ctx.fillStyle = "#2c2825";
         ctx.fillRect(x, ty, tw, th);
         ctx.fillStyle = "#f3efe8";
         ctx.font = `700 28px ${font}`;
-        ctx.fillText([...(itemMap.get(id)?.name ?? "")][0] ?? "", x + tw / 2, ty + th / 2);
+        ctx.fillText(
+          [...(itemMap.get(id)?.name ?? "")][0] ?? "",
+          x + tw / 2,
+          ty + th / 2,
+        );
       }
     });
     y += h + 2;
   });
 
   return new Promise((resolve, reject) =>
-    canvas.toBlob((b) => (b ? resolve(b) : reject(new Error("toBlob"))), "image/png"),
+    canvas.toBlob(
+      (b) => (b ? resolve(b) : reject(new Error("toBlob"))),
+      "image/png",
+    ),
   );
 }

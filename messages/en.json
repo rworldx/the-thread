@@ -836,6 +836,8 @@
     "pickRandom": "Pick at random",
     "showAll": "Show all",
     "pickedLeft": "{left} of {n} left",
-    "pickedNow": "{n} picked at random. The rest are hidden until you choose Show all."
+    "pickedNow": "{n} picked at random. The rest are hidden until you choose Show all.",
+    "hideTray": "Hide pictures",
+    "showTray": "Show pictures"
   }
 }
