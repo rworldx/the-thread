@@ -5878,6 +5878,52 @@ body > footer {
 .universe-rail > li {
   max-inline-size: none;
 }
+/**
+ * THE THREADS BETWEEN THE UNIVERSES (universe-threads.tsx). Thin, curved, the
+ * ink of the text at low strength, card to card, after thethread.app's line:
+ * a hand, not a diagram. Behind the cards, so each line weaves under them. The gaps open up
+ * a step so a line has room to be seen between two cards.
+ */
+.universe-web {
+  position: relative;
+}
+.universe-web .universe-rail {
+  gap: var(--space-5);
+}
+.universe-threads {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.universe-threads path {
+  fill: none;
+  stroke: var(--color-ink);
+  stroke-opacity: 0.45;
+  stroke-width: 1.5px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .universe-threads path {
+      stroke-dasharray: 1;
+      animation: universe-thread-draw linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 45%;
+    }
+    @keyframes universe-thread-draw {
+      from {
+        stroke-dashoffset: 1;
+      }
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+  }
+}
 .universe-slide {
   position: relative;
   display: block;

@@ -23,6 +23,7 @@ import type { SearchItem } from "@/lib/search";
 import { JsonLd } from "@/app/components/json-ld";
 import { absolute } from "@/lib/site-url";
 import { bandFor, HOME_COLLECTIONS, membersOf } from "@/lib/collections";
+import { UniverseThreads } from "@/app/components/universe-threads";
 
 /**
  * THE HOMEPAGE.
@@ -40,7 +41,11 @@ export function generateStaticParams() {
   return localeParams();
 }
 
-export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
+export default async function Home({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations();
@@ -54,7 +59,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
    * the timeline renders keeps the two from drifting apart again.
    */
   const door = orderedMembers("mcu", "release");
-  const doorHours = Math.round(door.reduce((n, x) => n + (x.runtimeMin ?? 0), 0) / 60);
+  const doorHours = Math.round(
+    door.reduce((n, x) => n + (x.runtimeMin ?? 0), 0) / 60,
+  );
   /** The first four of the MCU proper, which is what the door leads to. */
   const slice = mcuOrder(titles).slice(0, 4);
 
@@ -71,14 +78,16 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const pool: WallItem[] = titles.flatMap((x) => {
     const p = posterOf(x.id);
     if (p === null || p.startsWith("http")) return [];
-    return [{
-      id: x.id,
-      universe: x.universe,
-      releaseDate: x.releaseDate,
-      votes: ratingsOf(x.id)?.tmdb?.votes ?? 0,
-      posterPath: p,
-      tint: tintOf(x.id) ?? "#000000",
-    }];
+    return [
+      {
+        id: x.id,
+        universe: x.universe,
+        releaseDate: x.releaseDate,
+        votes: ratingsOf(x.id)?.tmdb?.votes ?? 0,
+        posterPath: p,
+        tint: tintOf(x.id) ?? "#000000",
+      },
+    ];
   });
 
   /**
@@ -270,9 +279,14 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <section className="door">
               <h2>{t("home.newTitle")}</h2>
               <p className="door-body door-count">
-                <bdi>{t("home.newBody", { n: door.length, hours: doorHours })}</bdi>
+                <bdi>
+                  {t("home.newBody", { n: door.length, hours: doorHours })}
+                </bdi>
               </p>
-              <Link className="cta" href={`/${locale}/universes/mcu/release/timeline`}>
+              <Link
+                className="cta"
+                href={`/${locale}/universes/mcu/release/timeline`}
+              >
                 {t("home.newCta")}
                 <ArrowIcon />
               </Link>
@@ -289,7 +303,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <section className="home-section reveal" aria-labelledby="thread-heading">
         <div className="section-head">
           <h2 id="thread-heading">{t("order.mcu")}</h2>
-          <Link className="section-link" href={`/${locale}/universes/mcu/release/timeline`}>
+          <Link
+            className="section-link"
+            href={`/${locale}/universes/mcu/release/timeline`}
+          >
             {t("home.seeThread")}
             <ArrowIcon />
           </Link>
@@ -313,7 +330,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                * the existing component rather than a fifth way of drawing a
                * title.
                */}
-              <div className="panel-card" data-soon={isReleased(x) ? undefined : "true"}>
+              <div
+                className="panel-card"
+                data-soon={isReleased(x) ? undefined : "true"}
+              >
                 <Poster
                   title={x}
                   posterPath={posterOf(x.id)}
@@ -329,12 +349,17 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   />
                   {!isReleased(x) && (
                     <p className="panel-soon">
-                      <SoonSlip label={msg.upcoming} {...soonOf(x.releaseDate, locale, msg)} />
+                      <SoonSlip
+                        label={msg.upcoming}
+                        {...soonOf(x.releaseDate, locale, msg)}
+                      />
                     </p>
                   )}
                   <p className="panel-meta">
                     {isReleased(x) && (
-                      <span className="tabular">{x.releaseDate.slice(0, 4)}</span>
+                      <span className="tabular">
+                        {x.releaseDate.slice(0, 4)}
+                      </span>
                     )}
                     {x.runtimeMin !== null && (
                       <span className="runtime">
@@ -349,7 +374,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </Thread>
       </section>
 
-      <section className="home-section reveal" aria-labelledby="universes-heading">
+      <section
+        className="home-section reveal"
+        aria-labelledby="universes-heading"
+      >
         <div className="section-head">
           <h2 id="universes-heading">{t("home.universesHeading")}</h2>
           {/* This pointed at /rights, which is a different page about who
@@ -373,54 +401,62 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
          * It wraps. There is no `overflow-x` and never was one, despite what
          * the name says: all of them are visible without a gesture.
          */}
-        <ul className="universe-rail" role="list">
-          {HOME_COLLECTIONS.map((id) => {
-            const own = membersOf(id);
-            return (
-              <li key={id}>
-                <Link
-                  className="universe-slide poster-scrim"
-                  href={`/${locale}/universes/${id}`}
-                >
-                  {/**
-                   * FOUR POSTERS, NOT ONE.
-                   *
-                   * The tile showed a single lead poster, which said "here is a
-                   * film" where it meant "here is a body of work" — and the tile
-                   * next to it, for a different universe, looked identical in
-                   * kind. A strip of real artwork from inside the collection is
-                   * the difference: you should be able to tell the X-Men tile
-                   * from the animation tile with the type covered up.
-                   *
-                   * FOUR rather than the six /universes uses, because these
-                   * tiles are half the width. Six here would be slivers.
-                   */}
-                  <span className="universe-slide-band" aria-hidden="true">
-                    {bandFor(id, 4).map((p) => (
-                      <SafeImage
-                        plain
-                        key={p}
-                        sources={imageSources(`https://image.tmdb.org/t/p/w342${p}`, 342)}
-                        srcSet={`https://image.tmdb.org/t/p/w342${p} 1x, https://image.tmdb.org/t/p/w500${p} 2x`}
-                        alt=""
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    ))}
-                  </span>
-                  <span className="universe-slide-body">
-                    <span className="universe-slide-name">
-                      {t(`universes.name.${id}`)}
+        {/* Thin curved threads in the gaps, card to card: every universe
+            strung on one line. */}
+        <div className="universe-web">
+          <UniverseThreads />
+          <ul className="universe-rail" role="list">
+            {HOME_COLLECTIONS.map((id) => {
+              const own = membersOf(id);
+              return (
+                <li key={id} data-universe={id}>
+                  <Link
+                    className="universe-slide poster-scrim"
+                    href={`/${locale}/universes/${id}`}
+                  >
+                    {/**
+                     * FOUR POSTERS, NOT ONE.
+                     *
+                     * The tile showed a single lead poster, which said "here is a
+                     * film" where it meant "here is a body of work" — and the tile
+                     * next to it, for a different universe, looked identical in
+                     * kind. A strip of real artwork from inside the collection is
+                     * the difference: you should be able to tell the X-Men tile
+                     * from the animation tile with the type covered up.
+                     *
+                     * FOUR rather than the six /universes uses, because these
+                     * tiles are half the width. Six here would be slivers.
+                     */}
+                    <span className="universe-slide-band" aria-hidden="true">
+                      {bandFor(id, 4).map((p) => (
+                        <SafeImage
+                          plain
+                          key={p}
+                          sources={imageSources(
+                            `https://image.tmdb.org/t/p/w342${p}`,
+                            342,
+                          )}
+                          srcSet={`https://image.tmdb.org/t/p/w342${p} 1x, https://image.tmdb.org/t/p/w500${p} 2x`}
+                          alt=""
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      ))}
                     </span>
-                    <span className="universe-slide-count">
-                      <bdi>{t("projects.count", { n: own.length })}</bdi>
+                    <span className="universe-slide-body">
+                      <span className="universe-slide-name">
+                        {t(`universes.name.${id}`)}
+                      </span>
+                      <span className="universe-slide-count">
+                        <bdi>{t("projects.count", { n: own.length })}</bdi>
+                      </span>
                     </span>
-                  </span>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
       </section>
 
       {/* CHARACTERS — the door the previous build did not have. A person is a
@@ -437,12 +473,17 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             the corpus passed it, which is exactly the rot a hardcoded number
             invites. Western digits in both locales, matching the ratings. */}
         <p className="section-lede">
-          {t("characters.lede", { count: shownCharacters.length.toLocaleString("en") })}
+          {t("characters.lede", {
+            count: shownCharacters.length.toLocaleString("en"),
+          })}
         </p>
         <ul className="face-rail" role="list">
           {faces.map((c) => (
             <li key={c.id}>
-              <Link className="char-tile" href={`/${locale}/characters/${c.id}`}>
+              <Link
+                className="char-tile"
+                href={`/${locale}/characters/${c.id}`}
+              >
                 <Avatar
                   src={c.image}
                   name={locale === "ar" ? c.nameAr : c.nameEn}
@@ -451,7 +492,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   <span className="char-tile-name">
                     {locale === "ar" ? c.nameAr : c.nameEn}
                   </span>
-                  <span className="char-tile-meta tabular">{c.appearances.length}</span>
+                  <span className="char-tile-meta tabular">
+                    {c.appearances.length}
+                  </span>
                 </span>
               </Link>
             </li>
