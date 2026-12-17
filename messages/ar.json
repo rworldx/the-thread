@@ -77,6 +77,9 @@
     "prevVideo": "المقطع السابق",
     "nextVideo": "المقطع التالي",
     "onYouTube": "شاهده على يوتيوب",
+    "prevItem": "السابق",
+    "nextItem": "التالي",
+    "characterPage": "صفحة الشخصية",
     "videoCount": "{n, plural, zero {لا مقاطع} one {مقطع واحد} two {مقطعان} few {# مقاطع} many {# مقطعًا} other {# مقطع}}",
     "videoType": {
       "trailer": "إعلان",

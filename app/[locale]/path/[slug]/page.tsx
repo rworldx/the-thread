@@ -46,6 +46,7 @@ import {
   videosOf,
   episodesOf,
 } from "@/content/build";
+import { CastViewer } from "@/app/components/cast-viewer";
 import { charactersIn, characterIdForCredit, characterOf } from "@/lib/characters";
 import { Trailers } from "@/app/components/trailers";
 import { Ratings } from "@/app/components/ratings";
@@ -1097,31 +1098,36 @@ export default async function PathPage({ params }: Params) {
               hidden={cast.length - CAST_SHOWN}
               label={t("title.showMore", { n: cast.length - CAST_SHOWN })}
             >
-              <ul className="cast-rail" role="list" data-shown={CAST_SHOWN}>
-                {cast.map((c) => {
-                  /* A credit whose character is on this page links to that
-                     character; the rest stay plain, never a dead link. */
+              <CastViewer
+                items={cast.map((c) => {
                   const id = characterIdForCredit(c, inThis);
-                  const body = (
-                    <>
-                      <Portrait src={c.actorPhoto} alt="" />
-                      <span className="cast-actor">{c.actor}</span>
-                      <span className="cast-character">{c.character}</span>
-                    </>
-                  );
-                  return (
-                    <li key={`${c.actor}-${c.character}`} className="cast-credit">
-                      {id ? (
-                        <Link className="cast-link" href={`/${locale}/characters/${id}`}>
-                          {body}
-                        </Link>
-                      ) : (
-                        body
-                      )}
-                    </li>
-                  );
+                  return {
+                    actor: c.actor,
+                    character: c.character,
+                    photo: c.actorPhoto,
+                    href: id ? `/${locale}/characters/${id}` : null,
+                  };
                 })}
-              </ul>
+              >
+                <ul className="cast-rail" role="list" data-shown={CAST_SHOWN}>
+                  {cast.map((c, i) => (
+                    <li key={`${c.actor}-${c.character}`} className="cast-credit">
+                      {/* A press opens the photo large, with the way on to the
+                          character inside (cast-viewer.tsx). */}
+                      <button
+                        type="button"
+                        className="cast-link"
+                        data-cast={i}
+                        aria-haspopup="dialog"
+                      >
+                        <Portrait src={c.actorPhoto} alt="" />
+                        <span className="cast-actor">{c.actor}</span>
+                        <span className="cast-character">{c.character}</span>
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </CastViewer>
             </Collapsible>
             {hasReveals && (
               <Reveals

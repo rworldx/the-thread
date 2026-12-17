@@ -77,6 +77,9 @@
     "prevVideo": "Previous video",
     "nextVideo": "Next video",
     "onYouTube": "Watch on YouTube",
+    "prevItem": "Previous",
+    "nextItem": "Next",
+    "characterPage": "Character page",
     "videoCount": "{n, plural, one {# video} other {# videos}}",
     "videoType": {
       "trailer": "Trailer",
