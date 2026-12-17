@@ -89,6 +89,7 @@
     "votes": "{n} votes",
     "tomatometer": "Tomatometer",
     "outOf": "out of {n}",
+    "scale": "/{n}",
     "directedBy": "Directed by",
     "createdBy": "Created by",
     "showMore": "{n, plural, one {Show # more} other {Show # more}}",

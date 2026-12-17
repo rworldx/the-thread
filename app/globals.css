@@ -1275,14 +1275,16 @@ a:has(.poster):focus-visible {
  * hero, faded into the page on both its inner edge and its foot, so the text
  * column beside the poster reads on plain ground and the image is mood, not
  * a surface. Behind everything in the hero (its own stacking context), never
- * below 80rem, where the text already fills the width.
+ * below 72rem, where the text already fills the width.
  */
 .title-hero-backdrop {
   display: none;
 }
-/* From 80rem only. Below that the text column reaches into the still's
-   solid part, and the names sat on a face. */
-@media (min-width: 80rem) {
+/* From 72rem. Below that the text column reaches into the still's solid
+   part and the names sat on a face. It was 80rem, which a 1280 screen with a
+   side panel, a scrollbar or 110% zoom fell just under, so the same screen
+   showed it one visit and not the next. */
+@media (min-width: 72rem) {
   .title-hero[data-backdrop] {
     position: relative;
     isolation: isolate;
@@ -1300,12 +1302,21 @@ a:has(.poster):focus-visible {
     opacity: 0.45;
     --fade-to: right;
     mask-image:
-      linear-gradient(to var(--fade-to), transparent 0%, #000 62%),
+      linear-gradient(to var(--fade-to), transparent 12%, #000 72%),
       linear-gradient(to bottom, #000 55%, transparent 100%);
     mask-composite: intersect;
   }
   .title-hero-backdrop:dir(rtl) {
     --fade-to: left;
+  }
+  /* Fades in once painted instead of popping in late: it loads lazily, after
+     the poster, which is the page's one priority image. */
+  .title-hero-backdrop img {
+    opacity: 0;
+    transition: opacity 400ms var(--ease-out);
+  }
+  .title-hero-backdrop img[data-loaded] {
+    opacity: 1;
   }
   .title-hero-backdrop img {
     display: block;
@@ -4041,13 +4052,21 @@ a:has(.avatar):focus-visible {
 .rating-source {
   align-self: end;
 }
-.rating:dir(rtl) .rating-score {
-  text-align: right;
+.rating-score {
+  display: flex;
+  align-items: baseline;
+  gap: 0.05em;
+}
+/* In Arabic the scale is a word ("من 10"), which needs a word space. */
+.rating-score:dir(rtl) {
+  gap: 0.25em;
+}
+.rating-num {
+  font-variant-numeric: tabular-nums;
 }
 /* The scale beside the number: what it is out of, small and soft, sitting on
    the number's baseline. */
 .rating-scale {
-  margin-inline-start: 0.1em;
   font-family: var(--font-body);
   font-size: 0.5em;
   font-weight: 500;

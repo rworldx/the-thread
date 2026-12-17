@@ -32,8 +32,10 @@ import type { Ratings as RatingSet } from "@/content/build";
  * the three read on three different rules. The scale now sits next to each
  * number, small and soft, and the line under it is kept only where it adds
  * something: IMDb's vote count. "Critics" under the Tomatometer only repeated
- * its name. The scale is set left-to-right so "/10" never flips in Arabic,
- * and screen readers hear "out of 10", not "slash 10".
+ * its name. Number and scale are two boxes in a row that follows the page,
+ * so in Arabic the number stays on the reading edge under its name and the
+ * scale follows it in words ("8.1 من 10"): a "/10" beside it in a
+ * right-to-left row read as "/108.1". Screen readers hear "out of 10".
  */
 export async function Ratings({ ratings }: { ratings: RatingSet }) {
   const t = await getTranslations("title");
@@ -50,11 +52,13 @@ export async function Ratings({ ratings }: { ratings: RatingSet }) {
       {imdb && (
         <div className="rating" role="listitem" data-source="imdb">
           <span className="rating-source">IMDb</span>
-          <span className="rating-score tabular" dir="ltr">
-            {imdb.score.toFixed(1)}
-            <span className="rating-scale" aria-hidden="true">/10</span>
-            <span className="sr-only"> {t("outOf", { n: 10 })}</span>
+          <span className="rating-score">
+            <bdi className="rating-num">{imdb.score.toFixed(1)}</bdi>
+            <span className="rating-scale" aria-hidden="true">
+              {t("scale", { n: 10 })}
+            </span>
           </span>
+          <span className="sr-only">{t("outOf", { n: 10 })}</span>
           <span className="rating-votes">
             {t("votes", { n: compact.format(imdb.votes) })}
           </span>
@@ -66,8 +70,8 @@ export async function Ratings({ ratings }: { ratings: RatingSet }) {
           <span className="rating-source">{t("tomatometer")}</span>
           {/* The number is stored as a number and the unit is added here, so
               the shape of OMDb's "85%" never leaks past the sync. */}
-          <span className="rating-score tabular" dir="ltr">
-            {rt}
+          <span className="rating-score">
+            <bdi className="rating-num">{rt}</bdi>
             <span className="rating-scale">%</span>
           </span>
         </div>
@@ -76,11 +80,13 @@ export async function Ratings({ ratings }: { ratings: RatingSet }) {
       {metacritic !== null && (
         <div className="rating" role="listitem" data-source="metacritic">
           <span className="rating-source">Metacritic</span>
-          <span className="rating-score tabular" dir="ltr">
-            {metacritic}
-            <span className="rating-scale" aria-hidden="true">/100</span>
-            <span className="sr-only"> {t("outOf", { n: 100 })}</span>
+          <span className="rating-score">
+            <bdi className="rating-num">{metacritic}</bdi>
+            <span className="rating-scale" aria-hidden="true">
+              {t("scale", { n: 100 })}
+            </span>
           </span>
+          <span className="sr-only">{t("outOf", { n: 100 })}</span>
         </div>
       )}
     </div>
