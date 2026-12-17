@@ -26,8 +26,11 @@ export type GraphNode = Pick<
  * Each opens a corner rather than continuing one: Moon Knight is an Egyptian
  * god and a man with dissociative identity disorder, the Eternals were here
  * before any of it, the Fantastic Four are a different universe outright,
- * Wonder Man is about making television, and Your Friendly Neighborhood
- * Spider-Man restarts him animated. Somebody can be handed any of these cold.
+ * Wonder Man is about making television, Your Friendly Neighborhood
+ * Spider-Man restarts him animated, Werewolf by Night is a black-and-white
+ * monster hour with nobody from the saga in it, and Ghost Rider (2028)
+ * introduces a hero the films have never met. Somebody can be handed any of
+ * these cold, and their pages said "watch these 43 (or 93) titles first".
  *
  * STANDALONE MEANS "NEEDS NOTHING", NOT "IS NEEDED BY NOTHING". Each of these
  * still sits on the line behind everything released after it — the Eternals
@@ -40,6 +43,8 @@ export const MCU_STANDALONE = new Set([
   "the-fantastic-four-first-steps",
   "wonder-man-s1",
   "your-friendly-neighborhood-spider-man",
+  "werewolf-by-night",
+  "ghost-rider-2028",
 ]);
 
 export class CycleError extends Error {
