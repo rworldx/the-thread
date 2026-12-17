@@ -66,6 +66,10 @@ const phase1: Draft[] = [
     saga: "infinity",
     phase: 1,
     releaseDate: "2010",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-man",
+    ],
     storyYear: 2011,
     essential: true,
     requires: ["iron-man"],
@@ -82,6 +86,11 @@ const phase1: Draft[] = [
     saga: "infinity",
     phase: 1,
     releaseDate: "2011",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-man",
+      "iron-man-2",
+    ],
     storyYear: 2011,
     essential: true,
     context: {
@@ -97,6 +106,11 @@ const phase1: Draft[] = [
     saga: "infinity",
     phase: 1,
     releaseDate: "2011",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-man-2",
+      "thor",
+    ],
     storyYear: 1943,
     essential: true,
     context: {
@@ -112,6 +126,13 @@ const phase1: Draft[] = [
     saga: "infinity",
     phase: 1,
     releaseDate: "2012",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-man",
+      "the-incredible-hulk",
+      "thor",
+      "captain-america-the-first-avenger",
+    ],
     storyYear: 2012,
     essential: true,
     requires: [
@@ -139,6 +160,12 @@ const phase2: Draft[] = [
     saga: "infinity",
     phase: 2,
     releaseDate: "2013",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-man",
+      "iron-man-2",
+      "the-avengers",
+    ],
     storyYear: 2012,
     essential: true,
     requires: ["iron-man-2", "the-avengers"],
@@ -155,6 +182,11 @@ const phase2: Draft[] = [
     saga: "infinity",
     phase: 2,
     releaseDate: "2013",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "thor",
+      "the-avengers",
+    ],
     storyYear: 2013,
     essential: true,
     requires: ["thor", "the-avengers"],
@@ -171,6 +203,11 @@ const phase2: Draft[] = [
     saga: "infinity",
     phase: 2,
     releaseDate: "2014",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "captain-america-the-first-avenger",
+      "the-avengers",
+    ],
     storyYear: 2014,
     essential: true,
     requires: ["captain-america-the-first-avenger", "the-avengers"],
@@ -187,6 +224,11 @@ const phase2: Draft[] = [
     saga: "infinity",
     phase: 2,
     releaseDate: "2014",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-avengers",
+      "thor-the-dark-world",
+    ],
     storyYear: 2014,
     essential: true,
     context: {
@@ -202,6 +244,13 @@ const phase2: Draft[] = [
     saga: "infinity",
     phase: 2,
     releaseDate: "2015",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-avengers",
+      "iron-man-3",
+      "thor-the-dark-world",
+      "captain-america-the-winter-soldier",
+    ],
     storyYear: 2015,
     essential: true,
     requires: [
@@ -223,6 +272,11 @@ const phase2: Draft[] = [
     saga: "infinity",
     phase: 2,
     releaseDate: "2015",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-avengers",
+      "avengers-age-of-ultron",
+    ],
     storyYear: 2015,
     essential: true,
     requires: ["avengers-age-of-ultron"],
@@ -242,6 +296,14 @@ const phase3: Draft[] = [
     saga: "infinity",
     phase: 3,
     releaseDate: "2016",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "captain-america-the-first-avenger",
+      "the-avengers",
+      "captain-america-the-winter-soldier",
+      "avengers-age-of-ultron",
+      "ant-man",
+    ],
     storyYear: 2016,
     essential: true,
     requires: ["avengers-age-of-ultron", "captain-america-the-winter-soldier"],
@@ -258,6 +320,10 @@ const phase3: Draft[] = [
     saga: "infinity",
     phase: 3,
     releaseDate: "2016",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-avengers",
+    ],
     storyYear: 2016,
     essential: true,
     context: {
@@ -273,6 +339,12 @@ const phase3: Draft[] = [
     saga: "infinity",
     phase: 3,
     releaseDate: "2017",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-man",
+      "the-avengers",
+      "captain-america-civil-war",
+    ],
     storyYear: 2016,
     essential: true,
     requires: ["captain-america-civil-war"],
@@ -289,6 +361,10 @@ const phase3: Draft[] = [
     saga: "infinity",
     phase: 3,
     releaseDate: "2017",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "guardians-of-the-galaxy",
+    ],
     storyYear: 2014,
     essential: true,
     requires: ["guardians-of-the-galaxy"],
@@ -305,6 +381,14 @@ const phase3: Draft[] = [
     saga: "infinity",
     phase: 3,
     releaseDate: "2017",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "thor",
+      "the-avengers",
+      "thor-the-dark-world",
+      "avengers-age-of-ultron",
+      "doctor-strange",
+    ],
     storyYear: 2017,
     essential: true,
     requires: [
@@ -325,6 +409,11 @@ const phase3: Draft[] = [
     saga: "infinity",
     phase: 3,
     releaseDate: "2018",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+    ],
     storyYear: 2016,
     essential: true,
     requires: ["captain-america-civil-war"],
@@ -373,6 +462,11 @@ const phase3: Draft[] = [
     saga: "infinity",
     phase: 3,
     releaseDate: "2018",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "ant-man",
+      "captain-america-civil-war",
+    ],
     storyYear: 2018,
     essential: true,
     requires: ["ant-man", "captain-america-civil-war"],
@@ -389,6 +483,11 @@ const phase3: Draft[] = [
     saga: "infinity",
     phase: 3,
     releaseDate: "2019",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-avengers",
+      "avengers-infinity-war",
+    ],
     storyYear: 1995,
     essential: true,
     context: {
@@ -438,6 +537,14 @@ const phase3: Draft[] = [
     saga: "infinity",
     phase: 3,
     releaseDate: "2019",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-man",
+      "captain-america-civil-war",
+      "spider-man-homecoming",
+      "avengers-infinity-war",
+      "avengers-endgame",
+    ],
     storyYear: 2024,
     essential: true,
     requires: ["avengers-endgame", "spider-man-homecoming"],
@@ -461,6 +568,13 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2021",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+      "avengers-infinity-war",
+      "avengers-endgame",
+    ],
     storyYear: 2023,
     seasons: [1],
     showId: "wandavision",
@@ -478,6 +592,14 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2021",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "captain-america-the-first-avenger",
+      "captain-america-the-winter-soldier",
+      "captain-america-civil-war",
+      "avengers-infinity-war",
+      "avengers-endgame",
+    ],
     storyYear: 2024,
     seasons: [1],
     showId: "the-falcon-and-the-winter-soldier",
@@ -496,6 +618,14 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2021",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "thor",
+      "the-avengers",
+      "thor-ragnarok",
+      "avengers-infinity-war",
+      "avengers-endgame",
+    ],
     storyYear: 2012,
     seasons: [1],
     showId: "loki",
@@ -513,6 +643,13 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2021",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-avengers",
+      "captain-america-the-winter-soldier",
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+    ],
     storyYear: 2016,
     requires: ["captain-america-civil-war"],
     context: {
@@ -528,6 +665,13 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2021",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-avengers",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "loki-s1",
+    ],
     storyYear: 2023,
     seasons: [1],
     showId: "what-if",
@@ -545,6 +689,12 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2021",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-man",
+      "iron-man-3",
+      "avengers-endgame",
+    ],
     storyYear: 2024,
     requires: ["avengers-endgame"],
     context: {
@@ -582,6 +732,13 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2021",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-avengers",
+      "avengers-age-of-ultron",
+      "black-widow",
+      "avengers-endgame",
+    ],
     storyYear: 2024,
     seasons: [1],
     showId: "hawkeye",
@@ -741,6 +898,11 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2022",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "captain-marvel",
+      "avengers-endgame",
+    ],
     storyYear: 2025,
     seasons: [1],
     showId: "ms-marvel",
@@ -758,6 +920,14 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2022",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "thor",
+      "guardians-of-the-galaxy",
+      "thor-ragnarok",
+      "avengers-infinity-war",
+      "avengers-endgame",
+    ],
     storyYear: 2025,
     requires: ["thor-ragnarok", "avengers-endgame"],
     context: {
@@ -773,6 +943,13 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2022",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "guardians-of-the-galaxy",
+      "guardians-of-the-galaxy-vol-2",
+      "avengers-infinity-war",
+      "avengers-endgame",
+    ],
     storyYear: 2025,
     requires: ["guardians-of-the-galaxy-vol-2", "avengers-endgame"],
     context: {
@@ -788,6 +965,11 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2022",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "guardians-of-the-galaxy",
+      "guardians-of-the-galaxy-vol-2",
+    ],
     storyYear: 2025,
     seasons: [1],
     showId: "i-am-groot",
@@ -805,6 +987,13 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2022",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-incredible-hulk",
+      "the-avengers",
+      "avengers-endgame",
+      "shang-chi-and-the-legend-of-the-ten-rings",
+    ],
     storyYear: 2025,
     seasons: [1],
     showId: "she-hulk-attorney-at-law",
@@ -845,6 +1034,13 @@ const phase4: Draft[] = [
     saga: "multiverse",
     phase: 4,
     releaseDate: "2022",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "captain-america-civil-war",
+      "black-panther",
+      "avengers-infinity-war",
+      "avengers-endgame",
+    ],
     storyYear: 2025,
     requires: ["black-panther", "avengers-endgame"],
     context: {
@@ -863,6 +1059,13 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2023",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "ant-man",
+      "ant-man-and-the-wasp",
+      "avengers-endgame",
+      "loki-s1",
+    ],
     storyYear: 2026,
     requires: ["ant-man-and-the-wasp", "loki-s1", "avengers-endgame"],
     context: {
@@ -878,6 +1081,14 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2023",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "guardians-of-the-galaxy",
+      "guardians-of-the-galaxy-vol-2",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "the-guardians-of-the-galaxy-holiday-special",
+    ],
     storyYear: 2025,
     requires: [
       "guardians-of-the-galaxy-vol-2",
@@ -896,6 +1107,14 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2023",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-avengers",
+      "captain-marvel",
+      "avengers-endgame",
+      "spider-man-far-from-home",
+      "the-falcon-and-the-winter-soldier-s1",
+    ],
     storyYear: 2026,
     seasons: [1],
     showId: "secret-invasion",
@@ -913,6 +1132,12 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2023",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "guardians-of-the-galaxy",
+      "guardians-of-the-galaxy-vol-2",
+      "i-am-groot-s1",
+    ],
     storyYear: 2025,
     seasons: [2],
     showId: "i-am-groot",
@@ -930,6 +1155,14 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2023",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-avengers",
+      "thor-ragnarok",
+      "avengers-endgame",
+      "loki-s1",
+      "ant-man-and-the-wasp-quantumania",
+    ],
     storyYear: 2012,
     seasons: [2],
     showId: "loki",
@@ -975,6 +1208,12 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2023",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "avengers-endgame",
+      "loki-s1",
+      "what-if-s1",
+    ],
     storyYear: 2023,
     seasons: [2],
     showId: "what-if",
@@ -994,6 +1233,12 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2024",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "daredevil-s1",
+      "avengers-endgame",
+      "hawkeye-s1",
+    ],
     storyYear: 2025,
     seasons: [1],
     showId: "echo",
@@ -1075,6 +1320,13 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2024",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "avengers-age-of-ultron",
+      "avengers-endgame",
+      "wandavision-s1",
+      "doctor-strange-in-the-multiverse-of-madness",
+    ],
     storyYear: 2026,
     seasons: [1],
     showId: "agatha-all-along",
@@ -1092,6 +1344,13 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2024",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "avengers-endgame",
+      "loki-s1",
+      "what-if-s1",
+      "what-if-s2",
+    ],
     storyYear: 2023,
     seasons: [3],
     showId: "what-if",
@@ -1126,6 +1385,10 @@ const phase5: Draft[] = [
     phase: 6,
     /* Dated by Marvel Animation for Disney+. */
     releaseDate: "2027-01-13",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "your-friendly-neighborhood-spider-man",
+    ],
     seasons: [2],
     showId: "your-friendly-neighborhood-spider-man",
     requires: ["your-friendly-neighborhood-spider-man"],
@@ -1239,6 +1502,12 @@ const phase5: Draft[] = [
     saga: "multiverse",
     phase: 5,
     releaseDate: "2025",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "black-panther",
+      "avengers-endgame",
+      "black-panther-wakanda-forever",
+    ],
     storyYear: 2026,
     seasons: [1],
     showId: "ironheart",
@@ -1273,6 +1542,10 @@ const phase6: Draft[] = [
     saga: "multiverse",
     phase: 6,
     releaseDate: "2025",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "black-panther",
+    ],
     storyYear: -1000,
     seasons: [1],
     showId: "eyes-of-wakanda",
@@ -1290,6 +1563,12 @@ const phase6: Draft[] = [
     saga: "multiverse",
     phase: 6,
     releaseDate: "2025",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "avengers-endgame",
+      "what-if-s1",
+      "what-if-s3",
+    ],
     storyYear: 2023,
     seasons: [1],
     showId: "marvel-zombies",
@@ -1311,6 +1590,11 @@ const phase6: Draft[] = [
     saga: "multiverse",
     phase: 6,
     releaseDate: "2027-10",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "what-if-s1",
+      "marvel-zombies-s1",
+    ],
     enriches: ["marvel-zombies-s1"],
     /* Supplied by hand: TMDB has no record of it yet. Marvel's NYCC 2026
        reveal poster, as the MCU wiki hosts it. When TMDB lists the special
@@ -1344,6 +1628,13 @@ const phase6: Draft[] = [
     phase: 6,
     // Ran 2026-03-24 to 2026-05-05. The corpus had 2025, which was wrong.
     releaseDate: "2026-03-24",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "daredevil-s1",
+      "daredevil-s2",
+      "daredevil-s3",
+      "daredevil-born-again-s1",
+    ],
     storyYear: 2027,
     seasons: [2],
     showId: "daredevil-born-again",
@@ -1363,6 +1654,14 @@ const phase6: Draft[] = [
     /* The final season, eight episodes, confirmed for 2027 with no day yet.
        A bare year until Marvel names one; the sync picks it up then. */
     releaseDate: "2027",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "daredevil-s1",
+      "daredevil-s2",
+      "daredevil-s3",
+      "daredevil-born-again-s1",
+      "daredevil-born-again-s2",
+    ],
     seasons: [3],
     showId: "daredevil-born-again",
     requires: ["daredevil-born-again-s2"],
@@ -1376,6 +1675,13 @@ const phase6: Draft[] = [
     saga: "multiverse",
     phase: 6,
     releaseDate: "2026",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "daredevil-s2",
+      "the-punisher-s1",
+      "the-punisher-s2",
+      "daredevil-born-again-s1",
+    ],
     storyYear: 2027,
     requires: ["daredevil-born-again-s2"],
     // Frank's own two Netflix seasons: better with them, not lost without.
@@ -1513,6 +1819,15 @@ const phase6: Draft[] = [
     saga: "multiverse",
     phase: 6,
     releaseDate: "2028-05-05",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "avengers-endgame",
+      "the-marvels",
+      "deadpool-and-wolverine",
+      "the-fantastic-four-first-steps",
+      "avengers-doomsday",
+      "avengers-secret-wars",
+    ],
     requires: ["avengers-secret-wars"],
   },
   {
@@ -1909,6 +2224,10 @@ const defenders: Draft[] = [
     type: "season",
     universe: "defenders",
     releaseDate: "2017",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "daredevil-s2",
+    ],
     seasons: [1],
     showId: "the-punisher",
     requires: ["daredevil-s2"],
@@ -1923,6 +2242,11 @@ const defenders: Draft[] = [
     type: "season",
     universe: "defenders",
     releaseDate: "2018",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "jessica-jones-s1",
+      "the-defenders-s1",
+    ],
     seasons: [2],
     showId: "jessica-jones",
     requires: ["the-defenders-s1"],
@@ -1937,6 +2261,11 @@ const defenders: Draft[] = [
     type: "season",
     universe: "defenders",
     releaseDate: "2018",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "luke-cage-s1",
+      "the-defenders-s1",
+    ],
     seasons: [2],
     showId: "luke-cage",
     requires: ["the-defenders-s1"],
@@ -1951,6 +2280,11 @@ const defenders: Draft[] = [
     type: "season",
     universe: "defenders",
     releaseDate: "2018",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-fist-s1",
+      "the-defenders-s1",
+    ],
     seasons: [2],
     showId: "iron-fist",
     requires: ["the-defenders-s1"],
@@ -1965,6 +2299,12 @@ const defenders: Draft[] = [
     type: "season",
     universe: "defenders",
     releaseDate: "2018",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "daredevil-s1",
+      "daredevil-s2",
+      "the-defenders-s1",
+    ],
     seasons: [3],
     showId: "daredevil",
     requires: ["the-defenders-s1", "the-punisher-s1"],
@@ -1979,6 +2319,11 @@ const defenders: Draft[] = [
     type: "season",
     universe: "defenders",
     releaseDate: "2019",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "daredevil-s2",
+      "the-punisher-s1",
+    ],
     seasons: [2],
     showId: "the-punisher",
     requires: ["the-punisher-s1"],
@@ -1993,6 +2338,11 @@ const defenders: Draft[] = [
     type: "season",
     universe: "defenders",
     releaseDate: "2019",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "jessica-jones-s1",
+      "jessica-jones-s2",
+    ],
     seasons: [3],
     showId: "jessica-jones",
     requires: ["jessica-jones-s2"],
@@ -2087,6 +2437,11 @@ const xmen: Draft[] = [
     type: "film",
     universe: "fox",
     releaseDate: "2013",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "x-men",
+      "x-men-the-last-stand",
+    ],
     storyRank: 9,
     requires: ["x-men-the-last-stand"],
     context: {
@@ -2100,6 +2455,13 @@ const xmen: Draft[] = [
     type: "film",
     universe: "fox",
     releaseDate: "2014",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "x-men",
+      "x2",
+      "x-men-the-last-stand",
+      "x-men-first-class",
+    ],
     storyRank: 10,
     requires: ["x-men-first-class", "x-men-the-last-stand", "the-wolverine"],
     context: {
@@ -2113,6 +2475,11 @@ const xmen: Draft[] = [
     type: "film",
     universe: "fox",
     releaseDate: "2016",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "x-men-first-class",
+      "x-men-days-of-future-past",
+    ],
     storyRank: 11,
     requires: ["x-men-days-of-future-past"],
     // Hand-authored by the Arabic review — replacing the ar-SA seed.
@@ -2127,6 +2494,12 @@ const xmen: Draft[] = [
     type: "film",
     universe: "fox",
     releaseDate: "2019",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "x-men-first-class",
+      "x-men-days-of-future-past",
+      "x-men-apocalypse",
+    ],
     storyRank: 12,
     requires: ["x-men-apocalypse"],
     context: {
@@ -2177,6 +2550,12 @@ const xmen: Draft[] = [
     type: "film",
     universe: "fox",
     releaseDate: "2017",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "x-men",
+      "x2",
+      "x-men-days-of-future-past",
+    ],
     storyRank: 16,
     requires: ["x-men-days-of-future-past"],
     context: {
@@ -2197,6 +2576,11 @@ const series: Draft[] = [
     type: "series",
     universe: "marvel-tv",
     releaseDate: "2013",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-man",
+      "the-avengers",
+    ],
     seasons: [1, 2, 3, 4, 5, 6, 7],
     showId: "agents-of-shield",
     requires: ["captain-america-the-winter-soldier"],
@@ -2239,6 +2623,10 @@ const series: Draft[] = [
     type: "season",
     universe: "marvel-tv",
     releaseDate: "2017",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "agents-of-shield",
+    ],
     seasons: [1],
     showId: "marvels-inhumans",
     requires: ["agents-of-shield"],
@@ -3527,6 +3915,11 @@ const oneShots: Draft[] = [
     saga: "infinity",
     phase: 1,
     releaseDate: "2011",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-man-2",
+      "the-incredible-hulk",
+    ],
     optional: true,
     // `enriches`, not `requires`: The Incredible Hulk is itself optional, and a
     // hard edge into an optional title makes the graph claim something false.
@@ -3541,6 +3934,11 @@ const oneShots: Draft[] = [
     saga: "infinity",
     phase: 1,
     releaseDate: "2011",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-man-2",
+      "thor",
+    ],
     optional: true,
     requires: ["thor"],
   },
@@ -3553,6 +3951,10 @@ const oneShots: Draft[] = [
     saga: "infinity",
     phase: 2,
     releaseDate: "2012",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "the-avengers",
+    ],
     optional: true,
     requires: ["the-avengers"],
   },
@@ -3565,6 +3967,10 @@ const oneShots: Draft[] = [
     saga: "infinity",
     phase: 2,
     releaseDate: "2013",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "captain-america-the-first-avenger",
+    ],
     optional: true,
     requires: ["captain-america-the-first-avenger"],
   },
@@ -3577,6 +3983,11 @@ const oneShots: Draft[] = [
     saga: "infinity",
     phase: 2,
     releaseDate: "2014",
+    // Hand-picked short path (see `essentials` in content/schema.ts).
+    essentials: [
+      "iron-man",
+      "iron-man-3",
+    ],
     optional: true,
     requires: ["iron-man-3"],
   },
