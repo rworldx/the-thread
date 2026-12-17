@@ -46,7 +46,7 @@ import {
   videosOf,
   episodesOf,
 } from "@/content/build";
-import { charactersIn, characterOf } from "@/lib/characters";
+import { charactersIn, characterIdForCredit, characterOf } from "@/lib/characters";
 import { Trailers } from "@/app/components/trailers";
 import { Ratings } from "@/app/components/ratings";
 import { Gallery } from "@/app/components/gallery";
@@ -1098,13 +1098,29 @@ export default async function PathPage({ params }: Params) {
               label={t("title.showMore", { n: cast.length - CAST_SHOWN })}
             >
               <ul className="cast-rail" role="list" data-shown={CAST_SHOWN}>
-                {cast.map((c) => (
-                  <li key={`${c.actor}-${c.character}`} className="cast-credit">
-                    <Portrait src={c.actorPhoto} alt="" />
-                    <span className="cast-actor">{c.actor}</span>
-                    <span className="cast-character">{c.character}</span>
-                  </li>
-                ))}
+                {cast.map((c) => {
+                  /* A credit whose character is on this page links to that
+                     character; the rest stay plain, never a dead link. */
+                  const id = characterIdForCredit(c, inThis);
+                  const body = (
+                    <>
+                      <Portrait src={c.actorPhoto} alt="" />
+                      <span className="cast-actor">{c.actor}</span>
+                      <span className="cast-character">{c.character}</span>
+                    </>
+                  );
+                  return (
+                    <li key={`${c.actor}-${c.character}`} className="cast-credit">
+                      {id ? (
+                        <Link className="cast-link" href={`/${locale}/characters/${id}`}>
+                          {body}
+                        </Link>
+                      ) : (
+                        body
+                      )}
+                    </li>
+                  );
+                })}
               </ul>
             </Collapsible>
             {hasReveals && (

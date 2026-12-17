@@ -32,6 +32,7 @@ const SHOWN = 10;
 
 export async function Trailers({ videos }: { videos: TitleVideo[] }) {
   const t = await getTranslations("title");
+  const tw = await getTranslations("watch");
 
   if (videos.length === 0) {
     return (
@@ -75,6 +76,9 @@ export async function Trailers({ videos }: { videos: TitleVideo[] }) {
               </span>
               <span className="trailer-kind">{t(`videoType.${v.type.toLowerCase()}`)}</span>
               <span className="trailer-name">{v.name}</span>
+              {/* The card leaves for YouTube in a new tab; say so before the
+                  tap, not after the page has gone. */}
+              <span className="sr-only"> {tw("newTab")}</span>
             </a>
           </li>
         ))}

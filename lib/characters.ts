@@ -790,3 +790,32 @@ export const CHIPS = [
 ] as const;
 
 export type ChipId = (typeof CHIPS)[number]["id"];
+
+/**
+ * WHICH CHARACTER A CAST CREDIT PLAYS, among the characters a page shows.
+ *
+ * The cast rail on a title page named "Tom Holland, Peter Parker /
+ * Spider-Man" and went nowhere, while the Characters row under it linked the
+ * same person. This joins the two with the same matching `charactersIn` uses,
+ * so a credit links exactly when its character is on the page already.
+ *
+ * A PERFORMANCE wins over the shared character: Tom Holland's credit goes to
+ * his Spider-Man, not to the Spider-Man all three actors share. Only ids in
+ * `pool` are returned, so a hidden surprise is never reached through a credit.
+ */
+export function characterIdForCredit(
+  credit: { actor: string; character: string },
+  pool: readonly Character[],
+): string | null {
+  const segs = segments(credit.character);
+  const named = new Set(segs.flatMap((s) => aliasIndex.get(s) ?? []));
+  const performance = pool.find(
+    (c) => c.performerOf?.actor === credit.actor && named.has(c.performerOf.character),
+  );
+  if (performance) return performance.id;
+  const ids = new Set(pool.map((c) => c.id));
+  for (const s of segs) {
+    for (const id of aliasIndex.get(s) ?? []) if (ids.has(id)) return id;
+  }
+  return null;
+}

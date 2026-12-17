@@ -3334,6 +3334,27 @@ a:has(.portrait):focus-visible {
 .cast-credit {
   max-inline-size: none;
 }
+.cast-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  border-radius: var(--radius-media);
+}
+@media (hover: hover) and (pointer: fine) {
+  .cast-link:hover .cast-actor {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cast-link:active .portrait {
+    transform: scale(0.97);
+  }
+  .cast-link .portrait {
+    transition: transform 160ms var(--ease-out);
+  }
+}
 .cast-actor {
   display: block;
   font-weight: 600;
