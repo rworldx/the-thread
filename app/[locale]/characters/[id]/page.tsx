@@ -184,7 +184,9 @@ export default async function CharacterPage({ params }: Params) {
               <div>
                 <dt>{t("characters.aliases")}</dt>
                 <dd>
-                  <bdi lang="en">{displayAliases.slice(0, 4).join(", ")}</bdi>
+                  <bdi lang="en">
+                    {displayAliases.slice(0, 4).join(ar ? "، " : ", ")}
+                  </bdi>
                 </dd>
               </div>
             )}
@@ -287,7 +289,11 @@ export default async function CharacterPage({ params }: Params) {
                       locale={locale}
                     />
                     <span className="appearance-title">
-                      <bdi lang="en">{title.titleEn}</bdi>
+                      {ar ? (
+                        <bdi lang="ar">{title.titleAr}</bdi>
+                      ) : (
+                        <bdi lang="en">{title.titleEn}</bdi>
+                      )}
                     </span>
                     <span className="appearance-year tabular">
                       {title.releaseDate.slice(0, 4)}
@@ -340,24 +346,33 @@ export default async function CharacterPage({ params }: Params) {
               href: null,
             }))}
           >
-            <ul className="portrayal-grid" role="list">
-              {faces.map((f, i) => (
-                <li key={f.actor}>
-                  <button
-                    type="button"
-                    className="cast-link"
-                    data-cast={i}
-                    aria-haspopup="dialog"
-                  >
-                    <Portrait src={f.photo} alt="" />
-                    <span className="portrayal-actor">{f.actor}</span>
-                    <span className="portrayal-count tabular">
-                      {t("characters.appearanceCount", { n: f.count })}
-                    </span>
-                  </button>
-                </li>
-              ))}
-            </ul>
+            <Collapsible
+              className="portrayal-fold"
+              hidden={faces.length - 6}
+              label={t("title.showAll", { n: faces.length })}
+              openLabel={t("title.showFewer")}
+            >
+              <ul className="portrayal-grid" role="list">
+                {faces.map((f, i) => (
+                  <li key={f.actor}>
+                    <button
+                      type="button"
+                      className="cast-link"
+                      data-cast={i}
+                      aria-haspopup="dialog"
+                    >
+                      <Portrait src={f.photo} alt="" name={f.actor} />
+                      <span className="portrayal-actor">
+                        <bdi>{f.actor}</bdi>
+                      </span>
+                      <span className="portrayal-count tabular">
+                        {t("characters.appearanceCount", { n: f.count })}
+                      </span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </Collapsible>
           </CastViewer>
         </section>
       )}
@@ -368,19 +383,28 @@ export default async function CharacterPage({ params }: Params) {
           {grouped.map((g) => (
             <div key={g.kind} className="relation-group">
               <h3>{t(`characters.kind.${g.kind}`)}</h3>
-              <ul className="relation-list" role="list">
-                {g.items.map((r) => (
-                  <li key={r.id}>
-                    <Link
-                      href={`/${locale}/characters/${r.id}`}
-                      className="relation"
-                    >
-                      <Avatar src={r.image} name={ar ? r.nameAr : r.nameEn} />
-                      <span>{ar ? r.nameAr : r.nameEn}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+              {/* Two rows a group, the rest behind "Show all": Iron Man has
+                  twenty-one allies, which was seven rows of faces on a phone. */}
+              <Collapsible
+                className="relation-fold"
+                hidden={g.items.length - 6}
+                label={t("title.showAll", { n: g.items.length })}
+                openLabel={t("title.showFewer")}
+              >
+                <ul className="relation-list" role="list">
+                  {g.items.map((r) => (
+                    <li key={r.id}>
+                      <Link
+                        href={`/${locale}/characters/${r.id}`}
+                        className="relation"
+                      >
+                        <Avatar src={r.image} name={ar ? r.nameAr : r.nameEn} />
+                        <span>{ar ? r.nameAr : r.nameEn}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </Collapsible>
             </div>
           ))}
         </section>

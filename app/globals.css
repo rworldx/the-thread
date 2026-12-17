@@ -2255,10 +2255,15 @@ a:has(.poster):focus-visible {
  * scale makes, applied to rhythm.
  */
 .home-section:lang(ar),
-.char-section:lang(ar),
-.title-section:lang(ar),
 .page-head:lang(ar) {
   padding-block: calc(var(--space-8) + var(--space-3));
+}
+/* The page's inner sections sit on 3rem in English; the correction for
+   them is one step, not the home page's: 6rem + 1rem was 112px a side, so
+   on a phone each Arabic heading floated in a screen of empty space. */
+.char-section:lang(ar),
+.title-section:lang(ar) {
+  padding-block: calc(var(--space-6) + var(--space-3));
 }
 .home-section:first-of-type {
   border-block-start: 0;
@@ -3115,6 +3120,14 @@ a.wtw-provider:focus-visible {
 }
 .portrait-empty {
   border: 1px solid var(--color-hairline);
+  display: grid;
+  place-items: center;
+}
+.portrait-initials {
+  font-family: var(--font-mono);
+  font-size: var(--text-lg);
+  letter-spacing: 0.04em;
+  color: var(--color-ink-soft);
 }
 @media (prefers-reduced-motion: no-preference) {
   .portrait img {
@@ -4509,6 +4522,117 @@ a:has(.avatar):focus-visible {
 .portrayal-count {
   display: block;
   font-size: var(--step-data);
+}
+/* Faces and relations: two rows, then "Show all", as everywhere else on
+   the site. Columns are fixed by the width of the list itself. */
+.portrayal-fold {
+  container: faces / inline-size;
+}
+.portrayal-fold > .portrayal-grid {
+  --faces-cols: 3;
+  grid-template-columns: repeat(var(--faces-cols), minmax(0, 1fr));
+}
+.portrayal-fold:not(:has(> .collapsible-more[open])) > .portrayal-grid > li:nth-child(n + 7) {
+  display: none;
+}
+.portrayal-fold > .collapsible-more {
+  display: none;
+}
+.portrayal-fold:has(> .portrayal-grid > li:nth-child(7)) > .collapsible-more {
+  display: block;
+}
+@container faces (min-width: 30rem) {
+  .portrayal-fold > .portrayal-grid {
+    --faces-cols: 4;
+  }
+  .portrayal-fold:not(:has(> .collapsible-more[open])) > .portrayal-grid > li:nth-child(-n + 8) {
+    display: revert;
+  }
+  .portrayal-fold:not(:has(> .portrayal-grid > li:nth-child(9))) > .collapsible-more {
+    display: none;
+  }
+}
+@container faces (min-width: 42rem) {
+  .portrayal-fold > .portrayal-grid {
+    --faces-cols: 6;
+  }
+  .portrayal-fold:not(:has(> .collapsible-more[open])) > .portrayal-grid > li:nth-child(-n + 12) {
+    display: revert;
+  }
+  .portrayal-fold:not(:has(> .portrayal-grid > li:nth-child(13))) > .collapsible-more {
+    display: none;
+  }
+}
+@container faces (min-width: 60rem) {
+  .portrayal-fold > .portrayal-grid {
+    --faces-cols: 8;
+  }
+  .portrayal-fold:not(:has(> .collapsible-more[open])) > .portrayal-grid > li:nth-child(-n + 16) {
+    display: revert;
+  }
+  .portrayal-fold:not(:has(> .portrayal-grid > li:nth-child(17))) > .collapsible-more {
+    display: none;
+  }
+}
+.relation-fold {
+  container: relations / inline-size;
+}
+.relation-fold > .relation-list {
+  --relations-cols: 3;
+  grid-template-columns: repeat(var(--relations-cols), minmax(0, 1fr));
+}
+.relation-fold:not(:has(> .collapsible-more[open])) > .relation-list > li:nth-child(n + 7) {
+  display: none;
+}
+.relation-fold > .collapsible-more {
+  display: none;
+}
+.relation-fold:has(> .relation-list > li:nth-child(7)) > .collapsible-more {
+  display: block;
+}
+@container relations (min-width: 26rem) {
+  .relation-fold > .relation-list {
+    --relations-cols: 4;
+  }
+  .relation-fold:not(:has(> .collapsible-more[open])) > .relation-list > li:nth-child(-n + 8) {
+    display: revert;
+  }
+  .relation-fold:not(:has(> .relation-list > li:nth-child(9))) > .collapsible-more {
+    display: none;
+  }
+}
+@container relations (min-width: 40rem) {
+  .relation-fold > .relation-list {
+    --relations-cols: 6;
+  }
+  .relation-fold:not(:has(> .collapsible-more[open])) > .relation-list > li:nth-child(-n + 12) {
+    display: revert;
+  }
+  .relation-fold:not(:has(> .relation-list > li:nth-child(13))) > .collapsible-more {
+    display: none;
+  }
+}
+@container relations (min-width: 52rem) {
+  .relation-fold > .relation-list {
+    --relations-cols: 8;
+  }
+  .relation-fold:not(:has(> .collapsible-more[open])) > .relation-list > li:nth-child(-n + 16) {
+    display: revert;
+  }
+  .relation-fold:not(:has(> .relation-list > li:nth-child(17))) > .collapsible-more {
+    display: none;
+  }
+}
+@container relations (min-width: 64rem) {
+  .relation-fold > .relation-list {
+    --relations-cols: 10;
+  }
+  .relation-fold:not(:has(> .collapsible-more[open])) > .relation-list > li:nth-child(-n + 20) {
+    display: revert;
+  }
+  .relation-fold:not(:has(> .relation-list > li:nth-child(21))) > .collapsible-more {
+    display: none;
+  }
 }
 
 

@@ -987,8 +987,14 @@ export default async function PathPage({ params }: Params) {
                             data-cast={i}
                             aria-haspopup="dialog"
                           >
-                            <Portrait src={authors.photos[i] ?? null} alt="" />
-                            <span className="author-name">{name}</span>
+                            <Portrait
+                              src={authors.photos[i] ?? null}
+                              alt=""
+                              name={name}
+                            />
+                            <span className="author-name">
+                              <bdi>{name}</bdi>
+                            </span>
                           </button>
                         </li>
                       ))}
@@ -1021,8 +1027,14 @@ export default async function PathPage({ params }: Params) {
                             data-cast={i + authors.names.length}
                             aria-haspopup="dialog"
                           >
-                            <Portrait src={c.actorPhoto} alt="" />
-                            <span className="cast-actor">{c.actor}</span>
+                            <Portrait
+                              src={c.actorPhoto}
+                              alt=""
+                              name={c.actor}
+                            />
+                            <span className="cast-actor">
+                              <bdi>{c.actor}</bdi>
+                            </span>
                             <span className="cast-character">
                               {c.character}
                             </span>
