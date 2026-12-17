@@ -28,6 +28,7 @@ const ITEMS = [
   { key: "universes", href: (l: string) => `/${l}/universes` },
   { key: "projects", href: (l: string) => `/${l}/projects` },
   { key: "characters", href: (l: string) => `/${l}/characters` },
+  { key: "tierList", href: (l: string) => `/${l}/tier-list` },
   { key: "rights", href: (l: string) => `/${l}/what-is-marvel` },
 ] as const;
 
@@ -38,6 +39,7 @@ function activeKey(pathname: string, locale: string): string | null {
   if (p.startsWith(`/${locale}/universes`)) return "universes";
   if (p.startsWith(`/${locale}/projects`)) return "projects";
   if (p.startsWith(`/${locale}/characters`)) return "characters";
+  if (p.startsWith(`/${locale}/tier-list`)) return "tierList";
   if (p.startsWith(`/${locale}/what-is-marvel`)) return "rights";
   /* Title pages belong to no section. Marking one would be a guess about how
      the reader got there, and they can arrive from any of five places. */

@@ -6,6 +6,7 @@ import { releaseOrder } from "@/lib/graph";
 import { formatRuntimeIntl } from "@/lib/runtime";
 import { uiMessages } from "@/lib/ui-messages";
 import { isReleased } from "@/lib/saga";
+import { categoryOf } from "@/lib/categories";
 import { soonOf } from "@/app/components/soon-slip";
 import { ProjectBrowser, type ProjectCard } from "@/app/components/project-browser";
 import { ArrowIcon } from "@/app/components/icons";
@@ -38,16 +39,6 @@ async function baseMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "projects" });
   return { title: t("metaTitle"), description: t("metaDescription", { n: titles.length }) };
-}
-
-/** The reader-facing grouping, derived rather than authored on every title. */
-function categoryOf(t: { id: string; universe: string; type: string }): string {
-  if (t.type === "animation") return "animated";
-  if (t.universe === "sony") return "spider-verse";
-  if (t.universe === "fox") {
-    return t.id.startsWith("fantastic-four") ? "fantastic-four" : "x-men";
-  }
-  return t.universe;
 }
 
 export default async function ProjectsPage({
