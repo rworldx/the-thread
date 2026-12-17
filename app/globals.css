@@ -1148,6 +1148,58 @@ a:has(.poster):focus-visible {
   flex: 1 1 16rem;
   min-inline-size: 0;
 }
+/* The lead-in, quiet, then the name in its own case. The site's h1 is a
+   capitalised plate everywhere else; here the plate is the film's name, and
+   a three-line run of capitals was slower to read than the name itself. */
+.title-hero-h1,
+.title-hero-h1 bdi:lang(en) {
+  text-transform: none;
+}
+.title-hero-lead {
+  display: block;
+  margin-block-end: var(--space-1);
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.3;
+  color: var(--color-ink-soft);
+}
+.title-hero-lead:lang(ar) {
+  font-family: var(--font-ar-body);
+}
+.title-hero-name {
+  display: block;
+  font-size: clamp(2rem, 1.2rem + 3.4vw, 3.75rem);
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+/* The bdi runs left-to-right so "Spider-Man:" keeps its colon, which also
+   made the block align left on an Arabic page while everything around it
+   aligned right. The text inside stays LTR; the block lines up with the page. */
+.title-hero-h1:dir(rtl) .title-hero-name {
+  text-align: right;
+}
+.title-hero-h1 + .panel-title-ar {
+  margin-block-start: var(--space-2);
+}
+/* The tagline, under the names: the hook, in body ink at reading size. */
+.title-hero .spoiler-safe {
+  margin-block: var(--space-3) 0;
+  font-size: var(--text-lg);
+  line-height: 1.5;
+  color: var(--color-ink);
+  max-inline-size: 42ch;
+}
+/* On a wide screen the poster stays beside the column as it scrolls, instead
+   of ending halfway down and leaving a hole under it. */
+@media (min-width: 48rem) {
+  .title-hero > .poster {
+    position: sticky;
+    inset-block-start: calc(var(--head-h, 3.5rem) + var(--space-4));
+  }
+}
 
 /* THE ANSWER. It sits above everything else because it is the reason the page
    exists — not a section to scroll for.
@@ -1157,17 +1209,33 @@ a:has(.poster):focus-visible {
    block needs to look important. The weight and the measure do that job here,
    and the count above it is the data. */
 .title-answer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
   margin-block: var(--space-4) var(--space-3);
   font-size: var(--text-xl);
   font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.25;
-  max-inline-size: 26ch;
+  max-inline-size: 34rem;
 }
-/* The price, under the claim. Data, so it is set as data. */
+/* One step under the title, never over it. `strong` inside a 600 line asked
+   for "bolder", which Archivo answered with its 900 black, so the verdict
+   out-shouted the film's own name. */
+.title-answer strong {
+  font-weight: 600;
+}
+/* The price, BESIDE the claim as a tag rather than a stray line under it. A
+   tag wraps whole, so no separator is ever stranded at a line end. Data, so
+   it is set as data. */
 .title-answer-cost {
-  display: block;
-  margin-block-start: var(--space-1);
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 1.75rem;
+  padding-inline: 0.625rem;
+  border: 1px solid var(--color-hairline);
+  border-radius: 999px;
   font-family: var(--font-mono);
   font-size: var(--step-data);
   font-weight: 400;
@@ -1178,7 +1246,7 @@ a:has(.poster):focus-visible {
    option: body size and soft ink, so the essentials stay the answer. */
 .title-answer-alt {
   display: block;
-  margin-block-start: var(--space-2);
+  flex-basis: 100%;
   font-size: var(--step-body);
   font-weight: 400;
   letter-spacing: 0;
@@ -3511,51 +3579,54 @@ a:has(.avatar):focus-visible {
  * produced it, because they are different populations.
  */
 .ratings {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
-  margin-block: var(--space-4) var(--space-3);
-}
-.rating {
   display: grid;
-  grid-template-columns: auto auto;
-  grid-template-rows: auto auto;
-  gap: 0 var(--space-2);
-  align-items: baseline;
-  padding: var(--space-2) var(--space-3);
-  background: var(--color-elevated);
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  max-inline-size: 30rem;
+  margin-block: var(--space-4) var(--space-4);
   border: 1px solid var(--color-hairline);
   border-radius: var(--radius-control);
+  background: var(--color-elevated);
 }
+.rating {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.15rem;
+  min-inline-size: 0;
+  padding: var(--space-2) var(--space-3);
+}
+.rating + .rating {
+  border-inline-start: 1px solid var(--color-hairline);
+}
+/* Whose number it is, in plain words: no tracked capitals, which turned
+   "IMDb" into "IMDB" and made three labels read like a template. */
 .rating-source {
-  grid-column: 1 / -1;
-  font-family: var(--font-mono);
   font-size: var(--step-data);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  font-weight: 500;
   color: var(--color-ink-soft);
-}
-.rating-source:lang(ar) {
-  font-family: var(--font-ar-body);
-  text-transform: none;
-  letter-spacing: normal;
+  /* Wraps, never truncates: "مقياس الطماطم" is wider than its cell on a
+     phone, and an ellipsis hid whose score it was. */
+  line-height: 1.3;
 }
 .rating-score {
   font-family: var(--font-display);
   font-weight: 700;
   font-size: var(--text-xl);
+  line-height: 1.1;
   letter-spacing: -0.03em;
   color: var(--color-ink);
-}
-/* The accent marks the headline score and nothing else. If all three were red
-   the colour would stop meaning "this is the number". */
-.rating[data-source="imdb"] .rating-score {
-  color: var(--color-red-ink);
 }
 .rating-votes {
   font-size: var(--step-data);
   font-variant-numeric: tabular-nums;
+  line-height: 1.3;
   color: var(--color-ink-soft);
+}
+@media (max-width: 24rem) {
+  .rating {
+    padding-inline: var(--space-2);
+  }
 }
 
 /* --- the locale switch --------------------------------------------------- */
@@ -4685,14 +4756,6 @@ body > footer {
   border-block-start: 1px solid var(--color-hairline);
 }
 
-/* Each critic score gets its own accent so the three read as three sources
-   rather than one number repeated. Red stays on IMDb, the headline. */
-.rating[data-source="rt"] .rating-score {
-  color: var(--color-ink);
-}
-.rating[data-source="metacritic"] .rating-score {
-  color: var(--color-ink);
-}
 
 /* ===========================================================================
    THE SAGA TIMELINE — eighteen years on one line

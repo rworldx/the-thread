@@ -53,7 +53,8 @@
     "viewEssentials": "Essentials",
     "viewFull": "Full order",
     "viewDirect": "Right before",
-    "directNothing": "Nothing has to come right before this one. You can start here, and use Full order if you want the whole story first."
+    "directNothing": "Nothing has to come right before this one. You can start here, and use Full order if you want the whole story first.",
+    "lead": "Your path to"
   },
   "title": {
     "optional": "optional",
@@ -728,7 +729,7 @@
     "label": "On this page",
     "essentials": "Essentials",
     "complete": "Complete path",
-    "order": "Order",
+    "order": "Watch order",
     "trailers": "Trailers",
     "stone": "Stone",
     "cast": "Cast",
@@ -737,6 +738,6 @@
     "posters": "Posters",
     "watch": "Where to watch",
     "more": "Worth adding",
-    "details": "Details"
+    "details": "About"
   }
 }

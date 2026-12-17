@@ -1,4 +1,4 @@
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import type { Ratings as RatingSet } from "@/content/build";
 
 /**
@@ -19,11 +19,23 @@ import type { Ratings as RatingSet } from "@/content/build";
  * critics aggregate films far more than seasons. That is a real state, not a
  * gap to paper over, so a title with one score renders one card at full size
  * rather than one card and two empty slots.
+ *
+ * ONE STRIP, NOT THREE CARDS. Three boxes of different widths wrapped 2 + 1
+ * and left Metacritic alone on a line. They are now equal cells of one
+ * strip, split by hairlines, so two or three scores always make one row.
+ * Every score is the same ink: IMDb's in red read as a warning, not as the
+ * headline. The vote count is compact ("851K votes"), because the full
+ * number pushed the cell wider than its neighbours.
  */
 export async function Ratings({ ratings }: { ratings: RatingSet }) {
   const t = await getTranslations("title");
+  const locale = await getLocale();
   const { imdb, rt, metacritic } = ratings;
   if (!imdb && rt === null && metacritic === null) return null;
+  const compact = new Intl.NumberFormat(locale === "ar" ? "ar-u-nu-latn" : "en", {
+    notation: "compact",
+    maximumFractionDigits: 0,
+  });
 
   return (
     <div className="ratings" role="list" aria-label={t("ratingsLabel")}>
@@ -32,7 +44,7 @@ export async function Ratings({ ratings }: { ratings: RatingSet }) {
           <span className="rating-source">IMDb</span>
           <span className="rating-score tabular">{imdb.score.toFixed(1)}</span>
           <span className="rating-votes">
-            {t("votes", { n: imdb.votes.toLocaleString("en") })}
+            {t("votes", { n: compact.format(imdb.votes) })}
           </span>
         </div>
       )}

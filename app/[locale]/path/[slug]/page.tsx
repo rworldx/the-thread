@@ -514,17 +514,29 @@ export default async function PathPage({ params }: Params) {
         />
 
         <div className="title-hero-body">
-          <h1>
-            {/* rich() needs TAG syntax in the message — `<title></title>`, not
-                `{title}`. A function passed to a simple placeholder is handed
-                straight to React, which cannot render it. */}
-            {t.rich("path.heading", {
-              title: () => <bdi lang="en">{target.titleEn}</bdi>,
-            })}
+          {/* THE TITLE IS THE HEADLINE; "Your path to" is its lead-in. As one
+              capitalised sentence the phrase took as much room as the film,
+              and "YOUR PATH TO SPIDER-MAN: HOMECOMING" ran to three lines of
+              capitals. The lead is a quiet line above, and the name is set
+              in its own case, where word shapes read. One h1, so the
+              accessible name is still the whole sentence. */}
+          <h1 className="title-hero-h1">
+            <span className="title-hero-lead">{t("path.lead")}</span>{" "}
+            <bdi lang="en" className="title-hero-name">
+              {target.titleEn}
+            </bdi>
           </h1>
           <p className="panel-title-ar">
             <bdi lang="ar">{target.titleAr}</bdi>
           </p>
+
+          {/* The hook, straight under the name: it is what the title is
+              about, and it was sitting under the Watched box. */}
+          {target.spoilerSafe && (
+            <p className="spoiler-safe">
+              {target.spoilerSafe[locale === "ar" ? "ar" : "en"]}
+            </p>
+          )}
 
           <p className="panel-meta">
             <span className="tabular">{target.releaseDate.slice(0, 4)}</span>
@@ -616,11 +628,6 @@ export default async function PathPage({ params }: Params) {
             showLabel
           />
 
-          {target.spoilerSafe && (
-            <p className="spoiler-safe">
-              {target.spoilerSafe[locale === "ar" ? "ar" : "en"]}
-            </p>
-          )}
           {/* The connective tissue. Not in this page's HTML at all — it is
               fetched from /context.json only when somebody asks. */}
           <SpoilerContext
