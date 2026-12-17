@@ -3405,8 +3405,9 @@ a:has(.portrait):focus-visible {
   line-height: 1.45;
   max-inline-size: none;
 }
-/* A small red dot, the thread's node at the size of a bullet: the open
-   ring at 10px out-shouted the words beside it. */
+/* A small soft-ink dot, the thread's node at the size of a bullet. Not
+   red: red on this page means Omega or a villain, and six red dots on
+   every character would spend it. */
 .power-list > li::before {
   content: "";
   position: absolute;
@@ -3415,7 +3416,7 @@ a:has(.portrait):focus-visible {
   inline-size: 0.375rem;
   block-size: 0.375rem;
   border-radius: 50%;
-  background: var(--color-red);
+  background: var(--color-ink-soft);
 }
 
 .appearance-grid {
