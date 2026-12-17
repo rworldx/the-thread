@@ -10974,6 +10974,73 @@ html[data-tier-dragging] * {
   margin-inline-start: auto;
 }
 
+/* ── the confirm ──
+ * A small centred question before a big loss: Start over, or deleting a row
+ * that holds pictures. Cancel is first and focused; the destructive button
+ * is the only red fill on the page. */
+.tier-confirm {
+  inline-size: min(24rem, 100vw - 2rem);
+  margin: auto;
+  padding: var(--space-4);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-media);
+  background: var(--color-elevated);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-lift);
+  opacity: 0;
+  scale: 0.97;
+  transition: opacity 140ms var(--ease-out), scale 140ms var(--ease-out),
+    overlay 140ms allow-discrete, display 140ms allow-discrete;
+}
+.tier-confirm[open] {
+  opacity: 1;
+  scale: 1;
+  transition: opacity var(--dur-menu) var(--ease-out), scale var(--dur-menu) var(--ease-out),
+    overlay var(--dur-menu) allow-discrete, display var(--dur-menu) allow-discrete;
+  @starting-style {
+    opacity: 0;
+    scale: 0.97;
+  }
+}
+.tier-confirm::backdrop {
+  background: rgb(0 0 0 / 0.5);
+}
+.tier-confirm-title {
+  margin: 0;
+  font-size: var(--text-lg);
+  text-wrap: balance;
+}
+.tier-confirm-body {
+  margin: var(--space-2) 0 0;
+  color: var(--color-ink-soft);
+  text-wrap: pretty;
+}
+.tier-confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  margin-block-start: var(--space-4);
+}
+.tier-confirm-go {
+  background: var(--color-red-fill);
+  border-color: var(--color-red-fill);
+  color: #fff;
+  font-weight: 600;
+}
+@media (hover: hover) and (pointer: fine) {
+  .tier-confirm-go:hover:not(:disabled) {
+    background: color-mix(in srgb, var(--color-red-fill) 88%, #000);
+    border-color: transparent;
+    color: #fff;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tier-confirm,
+  .tier-confirm[open] {
+    scale: 1;
+  }
+}
+
 /* ── status and undo ── */
 .tier-status:not([data-open]) .tier-live {
   position: absolute;

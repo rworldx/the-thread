@@ -375,6 +375,13 @@ export function TierMaker({
   } | null>(null);
   const undoTimer = useRef(0);
   const sheetRef = useRef<HTMLDivElement>(null);
+  /* THE ASK BEFORE A BIG LOSS. Undo still follows, but wiping a finished
+     board or a full row deserves a question first: the toast is easy to
+     miss. A small loss (an empty row) is still one click. */
+  const confirmRef = useRef<HTMLDialogElement>(null);
+  const [confirm, setConfirm] = useState<
+    { kind: "reset" } | { kind: "delete"; id: string } | null
+  >(null);
 
   /* LOAD once, after hydration: a shared link wins over the saved board, and
      the saved board is offered back through Undo rather than lost. */
@@ -949,6 +956,38 @@ export function TierMaker({
     offerUndo(b, t("rowEmptied", { label: row.label }));
   }
 
+  function askDeleteRow(id: string) {
+    const b = boardRef.current;
+    if ((b.placed[id] ?? []).length === 0) return deleteRow(id);
+    sheetRef.current?.hidePopover();
+    setConfirm({ kind: "delete", id });
+  }
+
+  function askReset() {
+    const b = boardRef.current;
+    if (!Object.values(b.placed).some((l) => l.length)) return reset();
+    setConfirm({ kind: "reset" });
+  }
+
+  /* Open the dialog once its words are rendered; showModal traps focus and
+     Escape closes it. */
+  useEffect(() => {
+    const d = confirmRef.current;
+    if (confirm && d && !d.open) d.showModal();
+  }, [confirm]);
+
+  function closeConfirm() {
+    confirmRef.current?.close();
+  }
+
+  function confirmGo() {
+    const c = confirm;
+    closeConfirm();
+    if (!c) return;
+    if (c.kind === "reset") reset();
+    else deleteRow(c.id);
+  }
+
   function deleteRow(id: string) {
     const b = boardRef.current;
     const row = b.rows.find((r) => r.id === id);
@@ -1127,7 +1166,7 @@ export function TierMaker({
           <button
             type="button"
             className="tier-action tier-quiet"
-            onClick={reset}
+            onClick={askReset}
           >
             <ResetIcon />
             {t("reset")}
@@ -1556,7 +1595,7 @@ export function TierMaker({
                 type="button"
                 className="tier-action tier-danger"
                 disabled={board.rows.length <= 1}
-                onClick={() => deleteRow(editRow.id)}
+                onClick={() => askDeleteRow(editRow.id)}
               >
                 {t("deleteRow")}
               </button>
@@ -1567,6 +1606,53 @@ export function TierMaker({
           </form>
         )}
       </div>
+
+      <dialog
+        ref={confirmRef}
+        className="tier-confirm"
+        aria-labelledby="tier-confirm-title"
+        aria-describedby="tier-confirm-body"
+        onClose={() => setConfirm(null)}
+      >
+        {confirm && (
+          <>
+            <h2 id="tier-confirm-title" className="tier-confirm-title">
+              {confirm.kind === "reset"
+                ? t("confirmResetTitle")
+                : t("confirmDeleteTitle", {
+                    label:
+                      board.rows.find((r) => r.id === confirm.id)?.label ?? "",
+                  })}
+            </h2>
+            <p id="tier-confirm-body" className="tier-confirm-body">
+              {confirm.kind === "reset"
+                ? t("confirmResetBody")
+                : t("confirmDeleteBody", {
+                    n: (board.placed[confirm.id] ?? []).length,
+                  })}
+            </p>
+            <div className="tier-confirm-actions">
+              {/* Cancel first and focused: Enter on a stray keypress keeps
+                  the board. */}
+              <button
+                type="button"
+                className="tier-action"
+                autoFocus
+                onClick={closeConfirm}
+              >
+                {t("cancel")}
+              </button>
+              <button
+                type="button"
+                className="tier-action tier-confirm-go"
+                onClick={confirmGo}
+              >
+                {confirm.kind === "reset" ? t("reset") : t("deleteRow")}
+              </button>
+            </div>
+          </>
+        )}
+      </dialog>
 
       <div className="tier-status" data-open={undo ? "true" : undefined}>
         <p role="status" aria-live="polite" className="tier-live">
