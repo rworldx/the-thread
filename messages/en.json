@@ -43,17 +43,9 @@
     "completeHeading": "The complete path",
     "showComplete": "Show the complete path: {n, plural, one {# title} other {# titles}} · {runtime}",
     "orComplete": "or the complete path: {n, plural, one {# title} other {# titles}} · {runtime}",
-    "directHeading": "Right before it",
-    "directLead": "Only what this one builds on directly. Open any of them to see what comes before that.",
-    "directNeeded": "You need these",
-    "directHelps": "These help, but you can skip them",
-    "directNone": "Nothing before it. Start here.",
-    "directNeeds": "{n, plural, one {Needs # title before it} other {Needs # titles before it}}",
     "viewLabel": "Show",
     "viewEssentials": "Essentials",
     "viewFull": "Full order",
-    "viewDirect": "Right before",
-    "directNothing": "Nothing has to come right before this one. You can start here, and use Full order if you want the whole story first.",
     "lead": "Your path to"
   },
   "title": {
@@ -734,7 +726,6 @@
     "allWatched": "You’ve watched every essential. You’re ready."
   },
   "jump": {
-    "direct": "Right before",
     "label": "On this page",
     "essentials": "Essentials",
     "complete": "Complete path",

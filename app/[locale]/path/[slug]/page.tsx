@@ -138,69 +138,6 @@ async function baseMetadata({ params }: Params) {
   };
 }
 
-/**
- * A step back, as cards that are links. The WHOLE card is the target: on a
- * phone the poster is the thing a thumb reaches for. The last line says what
- * is behind THAT title, so the reader can see before tapping whether the
- * chain goes on or stops there.
- */
-function StepList({
-  label,
-  items,
-  locale,
-  m,
-  chain,
-}: {
-  label: string;
-  items: TitleSource[];
-  locale: string;
-  m: UiMessages;
-  chain: (t: TitleSource) => string;
-}) {
-  return (
-    <div className="step-group">
-      <h3 className="step-label">{label}</h3>
-      <ul className="step-list" role="list">
-        {items.map((x) => (
-          <li key={x.id}>
-            <Link className="step-card" href={`/${locale}/path/${x.id}`}>
-              <Poster
-                title={x}
-                posterPath={posterOf(x.id)}
-                size="panel"
-                locale={locale}
-              />
-              <span className="step-body">
-                <span className="step-title">
-                  <bdi lang="en">{x.titleEn}</bdi>
-                </span>
-                <span className="step-ar">
-                  <bdi lang="ar">{x.titleAr}</bdi>
-                </span>
-                <span className="step-meta">
-                  <span className="tabular">{x.releaseDate.slice(0, 4)}</span>{" "}
-                  {seasonLabel(x, m) && <span>{seasonLabel(x, m)}</span>}{" "}
-                  {x.runtimeMin !== null && (
-                    <span>
-                      <bdi>{formatRuntimeIntl(x.runtimeMin, m)}</bdi>
-                    </span>
-                  )}
-                </span>
-                <span
-                  className="step-chain"
-                  data-end={x.requires.length === 0 || undefined}
-                >
-                  {chain(x)}
-                </span>
-              </span>
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-}
-
 function Row({
   t,
   n,
@@ -348,25 +285,6 @@ export default async function PathPage({ params }: Params) {
   // The same set, grouped by what suggests each one and priced. Test D18b
   // asserts these two views account for exactly the same titles.
   const recommendations = recommendationsFor(titles, slug);
-  /**
-   * ONE STEP BACK, NOT THE WHOLE ROAD.
-   *
-   * The complete path for Doomsday is eighty-seven titles, and the reader who
-   * wants to know "what does THIS one build on" had to read it backwards. The
-   * graph already knows the answer: the title's own `requires` (you will be
-   * lost without them) and `enriches` (better with them). Each one links to
-   * its own page, which shows ITS step back, so the chain is walked one link
-   * at a time instead of swallowed whole.
-   */
-  const byRelease = (a: TitleSource, b: TitleSource) =>
-    releaseSortKey(a.releaseDate).localeCompare(releaseSortKey(b.releaseDate));
-  const stepOf = (ids: readonly string[]) =>
-    ids.flatMap((id) => (byId.has(id) ? [byId.get(id)!] : [])).sort(byRelease);
-  const needed = stepOf(target.requires);
-  const helps = stepOf(
-    target.enriches.filter((id) => !target.requires.includes(id)),
-  );
-  const hasStep = needed.length + helps.length > 0;
   /** Everything before the destination — the number the answer line quotes. */
   const before = minimum.slice(0, -1);
   /**
@@ -498,15 +416,6 @@ export default async function PathPage({ params }: Params) {
       label: t("path.viewFull"),
       n: before.length > 0 ? before.length : undefined,
     },
-    ...(hasStep || before.length > 0
-      ? [
-          {
-            id: "view-direct",
-            label: t("path.viewDirect"),
-            n: needed.length + helps.length,
-          },
-        ]
-      : []),
   ];
   const defaultView = views[0]!.id;
   /* Server render: only the default view shows. `until-found` keeps the rest
@@ -881,40 +790,6 @@ export default async function PathPage({ params }: Params) {
               </>
             )}
           </section>
-        </div>
-        <div id="view-direct" {...hideUnless("view-direct")}>
-          {(hasStep || before.length > 0) && (
-            <section className="title-section" aria-labelledby="direct-heading">
-              <h2 id="direct-heading">{t("path.directHeading")}</h2>
-              <p>{hasStep ? t("path.directLead") : t("path.directNothing")}</p>
-              {needed.length > 0 && (
-                <StepList
-                  label={t("path.directNeeded")}
-                  items={needed}
-                  locale={locale}
-                  m={msg}
-                  chain={(x) =>
-                    x.requires.length === 0
-                      ? t("path.directNone")
-                      : t("path.directNeeds", { n: x.requires.length })
-                  }
-                />
-              )}
-              {helps.length > 0 && (
-                <StepList
-                  label={t("path.directHelps")}
-                  items={helps}
-                  locale={locale}
-                  m={msg}
-                  chain={(x) =>
-                    x.requires.length === 0
-                      ? t("path.directNone")
-                      : t("path.directNeeds", { n: x.requires.length })
-                  }
-                />
-              )}
-            </section>
-          )}
         </div>
         {recommended.length > 0 && (
           <section className="title-section" aria-labelledby="more-heading">
