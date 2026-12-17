@@ -550,7 +550,12 @@
     "revealCastHeading": "طاقم المفاجآت",
     "revealTitlesShow": "اعرض الظهور المفاجئ",
     "revealTitlesHint": "حرق للأحداث: أعمال ظهرت فيها هذه الشخصية دون إعلان",
-    "notAnnounced": "ليست في أي طاقم مُعلَن بعد."
+    "notAnnounced": "ليست في أي طاقم مُعلَن بعد.",
+    "tab_": {
+      "appears": "الظهور",
+      "faces": "الوجوه",
+      "related": "الصلات"
+    }
   },
   "rights": {
     "metaTitle": "من ملك ماذا، ومتى",

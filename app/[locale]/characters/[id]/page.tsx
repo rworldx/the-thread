@@ -16,6 +16,7 @@ import { Collapsible } from "@/app/components/collapsible";
 import { CastViewer } from "@/app/components/cast-viewer";
 import { ArrowIcon } from "@/app/components/icons";
 import { BackLink } from "@/app/components/back-link";
+import { PageJump, type ViewOption } from "@/app/components/page-jump";
 import type { RelationKind } from "@/content/character-schema";
 import { social } from "@/lib/page-meta";
 
@@ -125,6 +126,28 @@ export default async function CharacterPage({ params }: Params) {
       .filter((x): x is NonNullable<typeof x> => Boolean(x)),
   })).filter((g) => g.items.length > 0);
 
+  /* Only the lists this character has. A tab that opens on nothing is a
+     dead end; with one list left there is no bar at all. */
+  const tabs: ViewOption[] = [
+    { id: "panel-appears", label: t("characters.tab_.appears") },
+    ...(faces.length > 1
+      ? [{ id: "panel-faces", label: t("characters.tab_.faces") }]
+      : []),
+    ...(grouped.length > 0
+      ? [{ id: "panel-related", label: t("characters.tab_.related") }]
+      : []),
+  ];
+  /* Server render: the first panel shows; `until-found` keeps the rest
+     reachable by find-in-page, which opens the tab it lands in. */
+  const panel = (id: string) => ({
+    id,
+    role: tabs.length > 1 ? "tabpanel" : undefined,
+    "aria-labelledby": tabs.length > 1 ? `${id}-tab` : undefined,
+    ...(tabs.length > 1 && id !== tabs[0]!.id
+      ? { hidden: "until-found" as unknown as boolean }
+      : {}),
+  });
+
   return (
     <main id="main" tabIndex={-1} className="character-page">
       <p className="back-link">
@@ -133,14 +156,37 @@ export default async function CharacterPage({ params }: Params) {
         </BackLink>
       </p>
 
-      <header className="char-hero">
+      {/**
+       * THE SAME HERO AS A TITLE'S PAGE.
+       *
+       * The art where the poster stands,, the role as the lead-in above the name (as
+       * "Your path to" is on a title), and the origin as the hook under it.
+       * One layout for both kinds of page, so moving between a film and
+       * its people does not feel like changing sites.
+       */}
+      <header className="title-hero char-hero">
         {/* The ONE priority image on this page, and it is the CHARACTER. */}
-        <Avatar src={c.image} name={ar ? c.nameAr : c.nameEn} priority />
+        <div className="char-hero-art">
+          <Avatar src={c.image} name={ar ? c.nameAr : c.nameEn} priority />
+        </div>
 
-        <div className="char-hero-body">
-          <h1>{ar ? c.nameAr : c.nameEn}</h1>
-          <p className="char-hero-alt">
+        <div className="title-hero-body">
+          <h1 className="title-hero-h1">
+            <span
+              className="title-hero-lead char-role"
+              data-category={c.category}
+            >
+              {t(`characters.category_.${c.category}`)}
+            </span>{" "}
+            <bdi lang={ar ? "ar" : "en"} className="title-hero-name">
+              {ar ? c.nameAr : c.nameEn}
+            </bdi>
+          </h1>
+          <p className="panel-title-ar">
             <bdi lang={ar ? "en" : "ar"}>{ar ? c.nameEn : c.nameAr}</bdi>
+          </p>
+          <p className="spoiler-safe char-origin">
+            {ar ? c.origin.ar : c.origin.en}
           </p>
 
           <dl className="char-facts">
@@ -156,10 +202,6 @@ export default async function CharacterPage({ params }: Params) {
              * not say so. It goes first because "is this a hero" is the
              * question a reader has before "what species is this".
              */}
-            <div>
-              <dt>{t("characters.role")}</dt>
-              <dd>{t(`characters.category_.${c.category}`)}</dd>
-            </div>
             {c.species && (
               <div>
                 <dt>{t("characters.species")}</dt>
@@ -217,117 +259,134 @@ export default async function CharacterPage({ params }: Params) {
               </strong>
             </p>
           )}
+
+          <section className="char-powers" aria-labelledby="powers-heading">
+            <h2 id="powers-heading">{t("characters.powers")}</h2>
+            {/* A LIST, NOT CHIPS. Bordered pills of whole sentences read as
+                buttons nobody could press. Each ability is a line on the thread
+                instead: a node, then the words. */}
+            <ul className="power-list" role="list">
+              {c.powers.map((p) => (
+                <li key={p.en}>{ar ? p.ar : p.en}</li>
+              ))}
+            </ul>
+          </section>
         </div>
       </header>
 
-      <section className="char-section" aria-labelledby="powers-heading">
-        <h2 id="powers-heading">{t("characters.powers")}</h2>
-        <ul className="power-chips" role="list">
-          {c.powers.map((p) => (
-            <li key={p.en} className="power-chip">
-              {ar ? p.ar : p.en}
-            </li>
-          ))}
-        </ul>
-      </section>
+      {/**
+       * THE REST, ONE TAB AT A TIME.
+       *
+       * Who this is lives in the hero. What is left is three lists, and as
+       * one scroll they were three walls of pictures: Iron Man ran to six
+       * thousand pixels on a phone. The same bar as a title's page holds
+       * them, stuck under the header, so moving between a film and its
+       * people works the same way. Every panel is still in the HTML.
+       */}
+      {tabs.length > 1 && (
+        <PageJump
+          tabs={tabs}
+          items={[]}
+          label={t("jump.label")}
+          views={[]}
+          defaultView=""
+        />
+      )}
 
-      <section className="char-section" aria-labelledby="origin-heading">
-        <h2 id="origin-heading">{t("characters.origin")}</h2>
-        <p className="char-origin">{ar ? c.origin.ar : c.origin.en}</p>
-      </section>
-
-      <section className="char-section" aria-labelledby="appears-heading">
-        <h2 id="appears-heading">{t("characters.appearsIn")}</h2>
-        {/**
-         * NOT YET ON SCREEN is an answer, and an empty list is not.
-         *
-         * Twenty-one of these people have never been credited in any of the
-         * 167 titles here — Eternity, the Living Tribunal, Mister Sinister,
-         * the Beyonder. They have pages because a reader looking one up
-         * deserves better than "no results", and this is the line that makes
-         * the page honest rather than broken-looking: the count is zero
-         * because they have not been cast, not because the data is missing.
-         */}
-        {c.appearances.length === 0 ? (
-          <p className="char-offscreen">
-            {/* "Not on screen yet" would be false for a character who is only
+      <div {...panel("panel-appears")}>
+        <section className="char-section" aria-labelledby="appears-heading">
+          <h2 id="appears-heading">{t("characters.appearsIn")}</h2>
+          {/**
+           * NOT YET ON SCREEN is an answer, and an empty list is not.
+           *
+           * Twenty-one of these people have never been credited in any of the
+           * 167 titles here — Eternity, the Living Tribunal, Mister Sinister,
+           * the Beyonder. They have pages because a reader looking one up
+           * deserves better than "no results", and this is the line that makes
+           * the page honest rather than broken-looking: the count is zero
+           * because they have not been cast, not because the data is missing.
+           */}
+          {c.appearances.length === 0 ? (
+            <p className="char-offscreen">
+              {/* "Not on screen yet" would be false for a character who is only
                 ever a surprise, and the true reason would spoil it. */}
-            {revealedAppearancesOf(c.id).length > 0
-              ? t("characters.notAnnounced")
-              : t("characters.notOnScreen", { n: titles.length })}
-          </p>
-        ) : (
-          <p className="char-count tabular">
-            {t("characters.appearanceCount", { n: c.appearances.length })}
-          </p>
-        )}
-        {/* An ORDERED list, because release order is the information. Two
+              {revealedAppearancesOf(c.id).length > 0
+                ? t("characters.notAnnounced")
+                : t("characters.notOnScreen", { n: titles.length })}
+            </p>
+          ) : (
+            <p className="char-count tabular">
+              {t("characters.appearanceCount", { n: c.appearances.length })}
+            </p>
+          )}
+          {/* An ORDERED list, because release order is the information. Two
             rows shown, the rest behind "Show all": the same cut as the cast
             and the trailers on a title page (.appearance-fold), and Iron Man
             is in twenty-eight. */}
-        <Collapsible
-          className="appearance-fold"
-          hidden={c.appearances.length - 6}
-          label={t("title.showAll", { n: c.appearances.length })}
-          openLabel={t("title.showFewer")}
-        >
-          <ol className="appearance-grid" role="list">
-            {c.appearances.map((titleId) => {
-              const title = byId.get(titleId);
-              if (!title) return null;
-              const actors = playedIn.get(titleId) ?? [];
-              return (
-                <li key={titleId}>
-                  <Link
-                    href={`/${locale}/path/${titleId}`}
-                    className="appearance"
-                  >
-                    <Poster
-                      title={title}
-                      posterPath={posterOf(titleId)}
-                      size="grid"
-                      locale={locale}
-                    />
-                    <span className="appearance-title">
-                      {ar ? (
-                        <bdi lang="ar">{title.titleAr}</bdi>
-                      ) : (
-                        <bdi lang="en">{title.titleEn}</bdi>
-                      )}
-                    </span>
-                    <span className="appearance-year tabular">
-                      {title.releaseDate.slice(0, 4)}
-                    </span>
-                    {/* Several actors for one title is a variant, and it is the
-                      reason this page exists rather than a list of titles. */}
-                    {actors.map((a) => (
-                      <span key={a} className="appearance-actor">
-                        {t("characters.playedBy", { actor: a })}
+          <Collapsible
+            className="appearance-fold"
+            hidden={c.appearances.length - 6}
+            label={t("title.showAll", { n: c.appearances.length })}
+            openLabel={t("title.showFewer")}
+          >
+            <ol className="appearance-grid" role="list">
+              {c.appearances.map((titleId) => {
+                const title = byId.get(titleId);
+                if (!title) return null;
+                const actors = playedIn.get(titleId) ?? [];
+                return (
+                  <li key={titleId}>
+                    <Link
+                      href={`/${locale}/path/${titleId}`}
+                      className="appearance"
+                    >
+                      <Poster
+                        title={title}
+                        posterPath={posterOf(titleId)}
+                        size="grid"
+                        locale={locale}
+                      />
+                      <span className="appearance-title">
+                        {ar ? (
+                          <bdi lang="ar">{title.titleAr}</bdi>
+                        ) : (
+                          <bdi lang="en">{title.titleEn}</bdi>
+                        )}
                       </span>
-                    ))}
-                  </Link>
-                </li>
-              );
-            })}
-          </ol>
-        </Collapsible>
-        {/* Only the fact that there are some reaches the HTML. */}
-        {revealedAppearancesOf(c.id).length > 0 && (
-          <Reveals
-            id={c.id}
-            locale={locale}
-            variant="titles"
-            labels={{
-              show: t("characters.revealTitlesShow"),
-              hint: t("characters.revealTitlesHint"),
-              loading: t("shield.loading"),
-              heading: t("characters.revealHeading"),
-              line: t("characters.playedBy", { actor: "{actor}" }),
-            }}
-          />
-        )}
-        <p className="char-note">{t("characters.artNote")}</p>
-      </section>
+                      <span className="appearance-year tabular">
+                        {title.releaseDate.slice(0, 4)}
+                      </span>
+                      {/* Several actors for one title is a variant, and it is the
+                      reason this page exists rather than a list of titles. */}
+                      {actors.map((a) => (
+                        <span key={a} className="appearance-actor">
+                          {t("characters.playedBy", { actor: a })}
+                        </span>
+                      ))}
+                    </Link>
+                  </li>
+                );
+              })}
+            </ol>
+          </Collapsible>
+          {/* Only the fact that there are some reaches the HTML. */}
+          {revealedAppearancesOf(c.id).length > 0 && (
+            <Reveals
+              id={c.id}
+              locale={locale}
+              variant="titles"
+              labels={{
+                show: t("characters.revealTitlesShow"),
+                hint: t("characters.revealTitlesHint"),
+                loading: t("shield.loading"),
+                heading: t("characters.revealHeading"),
+                line: t("characters.playedBy", { actor: "{actor}" }),
+              }}
+            />
+          )}
+          <p className="char-note">{t("characters.artNote")}</p>
+        </section>
+      </div>
 
       {/* THE OTHER PICTURES OF THIS CHARACTER.
           Not more artwork: the FACES. Every distinct actor who has played them,
@@ -335,79 +394,86 @@ export default async function CharacterPage({ params }: Params) {
           it is a voice actor and Hugh Jackman. A single avatar cannot say that,
           and it is the most interesting thing on the page. */}
       {faces.length > 1 && (
-        <section className="char-section" aria-labelledby="faces-heading">
-          <h2 id="faces-heading">{t("characters.playedByHeading")}</h2>
-          {/* A face opens large, as it does in a title's cast. */}
-          <CastViewer
-            items={faces.map((f) => ({
-              actor: f.actor,
-              character: t("characters.appearanceCount", { n: f.count }),
-              photo: f.photo,
-              href: null,
-            }))}
-          >
-            <Collapsible
-              className="portrayal-fold"
-              hidden={faces.length - 8}
-              label={t("title.showAll", { n: faces.length })}
-              openLabel={t("title.showFewer")}
+        <div {...panel("panel-faces")}>
+          <section className="char-section" aria-labelledby="faces-heading">
+            <h2 id="faces-heading">{t("characters.playedByHeading")}</h2>
+            {/* A face opens large, as it does in a title's cast. */}
+            <CastViewer
+              items={faces.map((f) => ({
+                actor: f.actor,
+                character: t("characters.appearanceCount", { n: f.count }),
+                photo: f.photo,
+                href: null,
+              }))}
             >
-              <ul className="portrayal-grid" role="list">
-                {faces.map((f, i) => (
-                  <li key={f.actor}>
-                    <button
-                      type="button"
-                      className="cast-link"
-                      data-cast={i}
-                      aria-haspopup="dialog"
-                    >
-                      <Portrait src={f.photo} alt="" name={f.actor} />
-                      <span className="portrayal-actor">
-                        <bdi>{f.actor}</bdi>
-                      </span>
-                      <span className="portrayal-count tabular">
-                        {t("characters.appearanceCount", { n: f.count })}
-                      </span>
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </Collapsible>
-          </CastViewer>
-        </section>
-      )}
-
-      {grouped.length > 0 && (
-        <section className="char-section" aria-labelledby="related-heading">
-          <h2 id="related-heading">{t("characters.related")}</h2>
-          {grouped.map((g) => (
-            <div key={g.kind} className="relation-group">
-              <h3>{t(`characters.kind.${g.kind}`)}</h3>
-              {/* Two rows a group, the rest behind "Show all": Iron Man has
-                  twenty-one allies, which was seven rows of faces on a phone. */}
               <Collapsible
-                className="relation-fold"
-                hidden={g.items.length - 6}
-                label={t("title.showAll", { n: g.items.length })}
+                className="portrayal-fold"
+                hidden={faces.length - 8}
+                label={t("title.showAll", { n: faces.length })}
                 openLabel={t("title.showFewer")}
               >
-                <ul className="relation-list" role="list">
-                  {g.items.map((r) => (
-                    <li key={r.id}>
-                      <Link
-                        href={`/${locale}/characters/${r.id}`}
-                        className="relation"
+                <ul className="portrayal-grid" role="list">
+                  {faces.map((f, i) => (
+                    <li key={f.actor}>
+                      <button
+                        type="button"
+                        className="cast-link"
+                        data-cast={i}
+                        aria-haspopup="dialog"
                       >
-                        <Avatar src={r.image} name={ar ? r.nameAr : r.nameEn} />
-                        <span>{ar ? r.nameAr : r.nameEn}</span>
-                      </Link>
+                        <Portrait src={f.photo} alt="" name={f.actor} />
+                        <span className="portrayal-actor">
+                          <bdi>{f.actor}</bdi>
+                        </span>
+                        <span className="portrayal-count tabular">
+                          {t("characters.appearanceCount", { n: f.count })}
+                        </span>
+                      </button>
                     </li>
                   ))}
                 </ul>
               </Collapsible>
-            </div>
-          ))}
-        </section>
+            </CastViewer>
+          </section>
+        </div>
+      )}
+
+      {grouped.length > 0 && (
+        <div {...panel("panel-related")}>
+          <section className="char-section" aria-labelledby="related-heading">
+            <h2 id="related-heading">{t("characters.related")}</h2>
+            {grouped.map((g) => (
+              <div key={g.kind} className="relation-group">
+                <h3>{t(`characters.kind.${g.kind}`)}</h3>
+                {/* Two rows a group, the rest behind "Show all": Iron Man has
+                  twenty-one allies, which was seven rows of faces on a phone. */}
+                <Collapsible
+                  className="relation-fold"
+                  hidden={g.items.length - 6}
+                  label={t("title.showAll", { n: g.items.length })}
+                  openLabel={t("title.showFewer")}
+                >
+                  <ul className="relation-list" role="list">
+                    {g.items.map((r) => (
+                      <li key={r.id}>
+                        <Link
+                          href={`/${locale}/characters/${r.id}`}
+                          className="relation"
+                        >
+                          <Avatar
+                            src={r.image}
+                            name={ar ? r.nameAr : r.nameEn}
+                          />
+                          <span>{ar ? r.nameAr : r.nameEn}</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </Collapsible>
+              </div>
+            ))}
+          </section>
+        </div>
       )}
     </main>
   );

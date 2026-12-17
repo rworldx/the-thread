@@ -3156,36 +3156,93 @@ a:has(.portrait):focus-visible {
 
 /* --- one character ------------------------------------------------------- */
 
-.char-hero {
-  display: grid;
-  gap: var(--space-5);
-  grid-template-columns: 1fr;
-  padding-block: var(--space-5) var(--space-6);
+/* The character page wears the title page's hero (.title-hero): the art
+   takes the poster's place and size, on a phone and on a wide screen. */
+.char-hero-art {
+  inline-size: clamp(7.5rem, 34vw, 17.5rem);
+  flex: none;
+}
+@media (max-width: 47.99rem) {
+  .title-hero > .char-hero-art {
+    grid-row: 1 / span 2;
+    inline-size: clamp(5.5rem, 26vw, 7.5rem);
+    align-self: center;
+  }
 }
 @media (min-width: 48rem) {
-  .char-hero {
-    grid-template-columns: minmax(0, 16rem) 1fr;
-    gap: var(--space-6);
-    align-items: start;
+  .title-hero > .char-hero-art {
+    position: sticky;
+    inset-block-start: calc(var(--head-h, 3.5rem) + var(--space-4));
   }
 }
-/* On a phone the 2:3 portrait was taller than the screen, so the name sat
-   below the fold. Capped, it crops (the image is `cover`, face-weighted) and
-   the name arrives on the first screen. */
-@media (max-width: 47.99rem) {
-  .char-hero > .avatar {
-    max-block-size: 55svh;
-  }
+/* The role is the lead-in. Villains take the accent; every other role
+   stays soft ink, or the colour would stop meaning anything. */
+.char-role:is([data-category="villain"], [data-category="antivillain"]) {
+  color: var(--color-red-ink);
 }
-.char-hero-alt {
+.char-hero .char-origin {
+  max-inline-size: 46ch;
+}
+.char-hero .char-facts {
+  margin-block-start: var(--space-4);
+}
+.title-hero-body > .char-facts {
+  justify-self: stretch;
+}
+/* Abilities belong to "who is this", so they sit in the hero, under the
+   facts: a small label, then the list. */
+.char-powers {
+  margin-block-start: var(--space-2);
+}
+.title-hero-body > .char-powers {
+  justify-self: stretch;
+}
+.mutant-badge + .char-powers {
+  margin-block-start: var(--space-5);
+}
+.char-powers h2 {
+  margin: 0 0 var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--step-data);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
   color: var(--color-ink-soft);
-  margin-block: var(--space-1) var(--space-4);
 }
-
+.char-powers h2:lang(ar) {
+  font-family: var(--font-ar-body);
+  text-transform: none;
+  letter-spacing: normal;
+}
+/* Under the tab bar a section needs no rule of its own above it: the bar
+   is that rule. */
+.character-page [role="tabpanel"] > .char-section {
+  border-block-start: 0;
+  padding-block-start: var(--space-4);
+}
+/* The tab already names the panel; a second, larger name under it was the
+   same word twice. Kept for screen readers and the outline. */
+.character-page [role="tabpanel"] > .char-section > h2 {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+/* The facts as a sheet: two columns, each on its own hairline. */
 .char-facts {
   display: grid;
-  gap: var(--space-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-4);
   margin: 0 0 var(--space-4);
+  max-inline-size: 40rem;
+}
+.char-facts > div {
+  padding-block: var(--space-3);
+  border-block-start: 1px solid var(--color-hairline);
+  min-inline-size: 0;
 }
 .char-facts dt {
   font-family: var(--font-mono);
@@ -3201,6 +3258,7 @@ a:has(.portrait):focus-visible {
 }
 .char-facts dd {
   margin: var(--space-1) 0 0;
+  overflow-wrap: anywhere;
 }
 
 /* THE RANK. Only for someone who has one, and labelled as the published
@@ -3246,31 +3304,42 @@ a:has(.portrait):focus-visible {
 .char-section h2 {
   margin-block: 0 var(--space-4);
 }
-.char-origin {
-  font-size: var(--text-lg);
-  max-inline-size: 62ch;
-}
 .char-note {
   font-size: var(--text-sm);
   color: var(--color-ink-soft);
   margin-block-start: var(--space-4);
 }
 
-.power-chips {
+/* Abilities: a line each, on a node of the thread. One column on a phone,
+   two once a line has room to stay one line. */
+.power-list {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
+  display: grid;
+  gap: var(--space-3) var(--space-6);
 }
-.power-chip {
-  padding: var(--space-2) var(--space-3);
-  background: var(--color-elevated);
-  border: 1px solid var(--color-hairline);
-  border-radius: var(--radius-control);
-  font-size: var(--text-sm);
-  max-inline-size: none;
+@media (min-width: 48rem) {
+  .power-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.power-list > li {
+  position: relative;
+  padding-inline-start: var(--space-5);
+  max-inline-size: 46ch;
+  line-height: 1.5;
+}
+.power-list > li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0.125rem;
+  inset-block-start: 0.5em;
+  inline-size: 0.625rem;
+  block-size: 0.625rem;
+  border: 2px solid var(--color-red);
+  border-radius: 50%;
+  background: var(--color-surface);
 }
 
 .appearance-grid {

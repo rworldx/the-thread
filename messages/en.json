@@ -550,7 +550,12 @@
     "revealCastHeading": "Surprise cast",
     "revealTitlesShow": "Show surprise appearances",
     "revealTitlesHint": "Spoilers: titles where this character turned up unannounced",
-    "notAnnounced": "Not in any announced cast yet."
+    "notAnnounced": "Not in any announced cast yet.",
+    "tab_": {
+      "appears": "Appearances",
+      "faces": "Faces",
+      "related": "Connections"
+    }
   },
   "rights": {
     "metaTitle": "Who owned what, and when",
