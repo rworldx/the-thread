@@ -508,8 +508,14 @@ const phase3: Draft[] = [
     /* Nine of the twenty-one: the films whose characters and stakes Endgame
        pays off directly. The rest are good and on the complete path. */
     rerelease: {
-      en: "Back in cinemas as Avengers: Endgame Encore (25 September 2026): about four new minutes, a new opening and an end scene that sets up Doomsday, in IMAX and Infinity Vision only.",
-      ar: "عاد إلى السينما في 25 سبتمبر 2026 باسم Avengers: Endgame Encore‏، مع نحو أربع دقائق جديدة: بداية جديدة ومشهد ختامي يمهّد لـ«المنتقمون: يوم الحساب». تُعرض الإضافات في صالات IMAX و‏Infinity Vision فقط.",
+      name: {
+        en: "Avengers: Endgame Encore",
+        ar: "المنتقمون: نهاية اللعبة – إنكور",
+      },
+      body: {
+        en: "The same film, back in cinemas on 25 September 2026 with about four extra minutes: a new opening, and an end scene that sets up Avengers: Doomsday. The longer cut played only in IMAX and Infinity Vision cinemas, and it has been on Disney+ since 13 November 2026. It takes Endgame's place in the order: there is no need to watch both.",
+        ar: "الفيلم نفسه، عاد إلى صالات السينما في 25 سبتمبر 2026 مع نحو أربع دقائق إضافية: افتتاحية جديدة، ومشهد ختامي يمهّد لفيلم «المنتقمون: يوم الحساب». عُرضت النسخة الأطول في صالات آيماكس وإنفينيتي فيجن فقط، وهي متاحة على ديزني بلس منذ 13 نوفمبر 2026. تأخذ مكان «نهاية اللعبة» في الترتيب، فلا حاجة لمشاهدة النسختين.",
+      },
     },
     essentials: [
       "iron-man",

@@ -395,6 +395,9 @@ export default async function PathPage({ params }: Params) {
       ? [{ id: "gallery-heading", label: t("jump.posters"), n: gallery.length }]
       : []),
     { id: "wtw-heading", label: t("jump.watch") },
+    ...(target.rerelease
+      ? [{ id: "rerelease-heading", label: t("jump.encore") }]
+      : []),
   ];
   const tabs: ViewOption[] = [
     {
@@ -516,12 +519,6 @@ export default async function PathPage({ params }: Params) {
               be a claim nobody made. */}
 
           <Ratings ratings={ratings} />
-
-          {target.rerelease && (
-            <p className="rerelease">
-              {locale === "ar" ? target.rerelease.ar : target.rerelease.en}
-            </p>
-          )}
 
           {/* THE ANSWER. Above everything else, because it is the reason the
               page exists — not a section someone scrolls to find. */}
@@ -1260,6 +1257,19 @@ export default async function PathPage({ params }: Params) {
               : null
           }
         />
+
+        {/* A RE-RELEASE of this same title, at the foot of About: news about
+            the film, not part of the answer, so it sits below where to watch. */}
+        {target.rerelease && (
+          <section className="title-section rerelease" aria-labelledby="rerelease-heading">
+            <h2 id="rerelease-heading">
+              {locale === "ar" ? target.rerelease.name.ar : target.rerelease.name.en}
+            </h2>
+            <p className="rerelease-body">
+              {locale === "ar" ? target.rerelease.body.ar : target.rerelease.body.en}
+            </p>
+          </section>
+        )}
       </div>
     </main>
   );

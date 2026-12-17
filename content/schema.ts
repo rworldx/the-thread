@@ -297,9 +297,13 @@ export const TitleSource = z.object({
    * Endgame: Encore (2026) is Endgame with about four new minutes and a
    * Doomsday tag. TMDB files it under Endgame's own id, and a second entry in
    * the order would put the same film on every Doomsday path twice. So it
-   * lives here: hand-written, in both languages, shown under the scores.
+   * lives here: its own section at the foot of the About tab, hand-written,
+   * every word of the Arabic in Arabic (names included).
    */
-  rerelease: Bilingual.nullable().default(null),
+  rerelease: z
+    .object({ name: Bilingual, body: Bilingual })
+    .nullable()
+    .default(null),
 
   /**
    * One line, shown ALWAYS — shield up or down, to everyone.
