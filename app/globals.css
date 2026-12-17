@@ -9849,6 +9849,68 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   background: var(--color-surface);
   border-block: 1px solid var(--color-hairline);
 }
+/* YOU ARE HERE. A slim strip that hangs under the bar once the page's h1 has
+   scrolled away: a small poster and the name, so ninety titles down an order
+   the reader still knows whose order it is. Absolutely placed, so appearing
+   never changes the bar's height and nothing under it moves. */
+.page-here {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 2.5rem;
+  padding: 0.25rem var(--space-2);
+  background: var(--color-surface);
+  border-block-end: 1px solid var(--color-hairline);
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-4px);
+  pointer-events: none;
+}
+.page-here[data-shown] {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .page-here {
+    transition:
+      opacity 180ms var(--ease-out),
+      transform 180ms var(--ease-out),
+      visibility 0s linear 180ms;
+  }
+  .page-here[data-shown] {
+    transition:
+      opacity 180ms var(--ease-out),
+      transform 180ms var(--ease-out),
+      visibility 0s;
+  }
+}
+.page-here-art {
+  flex: none;
+  inline-size: 1.25rem;
+  block-size: 1.875rem;
+  object-fit: cover;
+  border-radius: 2px;
+}
+.page-here-name {
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+/* Anchored jumps clear the strip too while it is out. */
+:root:has(.page-here[data-shown]) {
+  --jump-h: calc(var(--jump-tabs-h) + 2.5rem);
+}
+:root:has(.page-jump[data-links]):has(.page-here[data-shown]) {
+  --jump-h: calc(var(--jump-tabs-h) + var(--jump-links-h) + 2.5rem + 1px);
+}
 /* THE TABS' ROW. It never scrolls: the two tabs are the way back to the
    order, and a way back that can slide off the screen is not one. */
 .page-tabs {

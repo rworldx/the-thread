@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { SafeImage } from "@/app/components/safe-image";
 
 export interface JumpItem {
   /** The id of the section's h2. Every section here is labelled by its h2. */
@@ -9,6 +10,14 @@ export interface JumpItem {
   /** A count worth knowing before the tap: 38 cast, 12 characters. */
   /** Unused: tabs carry no counts (they read as noise beside every label). */
   n?: number;
+}
+
+/** What this page is about, for the "you are here" strip under the bar. */
+export interface Here {
+  name: string;
+  lang: string;
+  /** Image candidates, smallest useful size first. */
+  image?: string[];
 }
 
 export interface ViewOption {
@@ -125,6 +134,7 @@ export function PageJump({
   viewOptions,
   viewLabel,
   viewsFor,
+  here,
 }: {
   /** [order, details]: the panel ids and their labels. */
   tabs: ViewOption[];
@@ -139,6 +149,8 @@ export function PageJump({
   viewLabel?: string;
   /** The tab whose second row holds `viewOptions`. The first tab by default. */
   viewsFor?: string;
+  /** Shown under the bar once the page's own heading has scrolled away. */
+  here?: Here;
 }) {
   const viewTab = viewsFor ?? tabs[0]!.id;
   const bar = useRef<HTMLElement>(null);
@@ -213,6 +225,40 @@ export function PageJump({
       document.removeEventListener("beforematch", onMatch, true);
     };
   }, [tabs, views, defaultView, viewOptions]);
+
+  /* YOU ARE HERE. Once the page's h1 has gone up under the bar, the bar says
+     whose page this is: ninety titles into an order, or three screens into a
+     character's appearances, the hero is long gone and nothing else on
+     screen names the page. One rect on a frame where the page scrolled. */
+  const [away, setAway] = useState(false);
+  useEffect(() => {
+    if (!here) return;
+    const h1 = document.querySelector("main h1");
+    if (!h1) return;
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
+      const el = bar.current;
+      if (!el) return;
+      const box = el.getBoundingClientRect();
+      /* Only while the bar is stuck: before that it sits under the hero,
+         below the h1, and the h1 is on screen anyway. */
+      const stuck = box.top <= parseFloat(getComputedStyle(el).top) + 1;
+      const gone = stuck && h1.getBoundingClientRect().bottom < box.bottom;
+      setAway((prev) => (prev === gone ? prev : gone));
+    };
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(measure);
+    };
+    measure();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      if (frame) cancelAnimationFrame(frame);
+    };
+  }, [here]);
 
   /* The section in view, for the details tab's links. One rect per section on
      a frame where the page scrolled; nothing written unless it changed. */
@@ -319,6 +365,32 @@ export function PageJump({
         undefined
       }
     >
+      {/* HANGS UNDER THE BAR rather than sitting in it, so showing it never
+          changes the bar's height and nothing below it jumps. Hidden from
+          assistive tech: the page's h1 already names the page. */}
+      {here && (
+        <div
+          className="page-here"
+          data-shown={away || undefined}
+          aria-hidden="true"
+        >
+          {here.image && here.image.length > 0 && (
+            <SafeImage
+              plain
+              className="page-here-art"
+              sources={here.image}
+              alt=""
+              width={24}
+              height={36}
+              loading="lazy"
+              decoding="async"
+            />
+          )}
+          <bdi lang={here.lang} className="page-here-name">
+            {here.name}
+          </bdi>
+        </div>
+      )}
       {/* TWO ROWS, NOT ONE LINE. The tabs and the details' section links
           used to share one sideways-scrolling line, so on a phone scrolling
           to "Where to watch" pushed "Order" off the screen and cut labels in

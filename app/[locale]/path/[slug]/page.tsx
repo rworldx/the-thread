@@ -629,6 +629,14 @@ export default async function PathPage({ params }: Params) {
         defaultView={defaultView}
         viewOptions={views}
         viewLabel={t("path.viewLabel")}
+        here={{
+          name: locale === "ar" ? target.titleAr : target.titleEn,
+          lang: locale === "ar" ? "ar" : "en",
+          image:
+            poster && !poster.startsWith("http")
+              ? imageSources(`https://image.tmdb.org/t/p/w92${poster}`, 92)
+              : undefined,
+        }}
       />
 
       {/* TAB 1: THE ORDER, one view at a time. */}

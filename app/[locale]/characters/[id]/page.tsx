@@ -350,6 +350,11 @@ export default async function CharacterPage({ params }: Params) {
           viewOptions={groupViews.length > 1 ? groupViews : undefined}
           viewLabel={t("characters.related")}
           viewsFor="panel-related"
+          here={{
+            name: ar ? c.nameAr : c.nameEn,
+            lang: ar ? "ar" : "en",
+            image: c.image ? imageSources(c.image, 92) : undefined,
+          }}
         />
       )}
 
