@@ -8177,21 +8177,44 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   overscroll-behavior-x: contain;
   scrollbar-width: none;
   /* The soft edge says "there is more this way" without an arrow button. */
-  mask-image: linear-gradient(
-    to right,
-    transparent,
-    #000 var(--space-3),
-    #000 calc(100% - var(--space-4)),
-    transparent
-  );
+  mask-image: linear-gradient(to right, #000 calc(100% - var(--space-5)), transparent);
+}
+/* Fade only the FAR end, in reading order: the first tab is never dimmed. */
+.page-jump-list:dir(rtl) {
+  mask-image: linear-gradient(to left, #000 calc(100% - var(--space-5)), transparent);
 }
 .page-jump-list::-webkit-scrollbar {
   display: none;
 }
-.page-jump-list > li {
+.page-tabs,
+.page-links {
+  display: flex;
+  flex: none;
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* The links belong to the open tab, so a hairline sets them apart from the
+   tabs themselves: two levels, told apart without a second colour. */
+.page-links {
+  padding-inline-start: var(--space-4);
+  border-inline-start: 1px solid var(--color-hairline);
+  margin-block: var(--space-2);
+}
+.page-links > li {
   flex: none;
   display: flex;
 }
+.page-tab {
+  appearance: none;
+  background: none;
+  border: 0;
+  margin: 0;
+  font: inherit;
+  cursor: pointer;
+}
+.page-tab,
 .page-jump a {
   display: inline-flex;
   align-items: center;
@@ -8210,19 +8233,28 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   color: var(--color-ink-soft);
   opacity: 0.8;
 }
-.page-jump a[aria-current] {
+.page-jump a[aria-current],
+.page-tab[aria-selected="true"] {
   color: var(--color-ink);
   box-shadow: inset 0 -2px 0 var(--color-ink);
 }
-.page-jump a[aria-current] .page-jump-n {
+/* The tabs are the bar's first level: a step heavier than the links. */
+.page-tab {
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.page-jump a[aria-current] .page-jump-n,
+.page-tab[aria-selected="true"] .page-jump-n {
   opacity: 1;
 }
 @media (hover: hover) {
+  .page-tab:hover,
   .page-jump a:hover {
     color: var(--color-ink);
   }
 }
 /* The focus ring inside the strip, or the list's own overflow clips it. */
+.page-tab:focus-visible,
 .page-jump a:focus-visible {
   outline-offset: -3px;
 }
@@ -8230,10 +8262,12 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
    to clear this very bar. Without this, tabbing onto one made the browser
    scroll the whole page down by the padding to "reveal" a link that was
    already in view. A negative margin cancels the padding for them alone. */
+.page-tab,
 .page-jump a {
   scroll-margin-block-start: -100vh;
 }
 @media (prefers-reduced-motion: no-preference) {
+  .page-tab,
   .page-jump a {
     transition:
       color var(--dur-press) var(--ease-out),
@@ -8261,4 +8295,198 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
    floats under the bar instead, or it would sit on top of the links. */
 :root:has(.page-jump) .island-dock {
   inset-block-start: calc(var(--head-h, 3.5rem) + var(--jump-h) + var(--space-2));
+}
+
+/* ===========================================================================
+   RIGHT BEFORE IT — the project page's one step back.
+
+   Cards that are links, poster and three lines: what it is, when, and what is
+   behind it in turn. The last line is the chain: "Needs 2 titles before it"
+   reads as a door to the next page, "Nothing before it" as the end of the
+   road. The two are told apart by ink, not colour.
+   =========================================================================== */
+.step-group + .step-group {
+  margin-block-start: var(--space-5);
+}
+.step-label {
+  margin-block: var(--space-4) var(--space-3);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+}
+.step-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.step-list .step-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-3);
+  align-items: start;
+  block-size: 100%;
+  padding: var(--space-3);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-card, 0.5rem);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+.step-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-inline-size: 0;
+}
+.step-title {
+  font-weight: 600;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+.step-ar,
+.step-meta {
+  color: var(--color-ink-soft);
+  font-size: 0.875rem;
+}
+.step-ar {
+  font-family: var(--font-ar-body);
+}
+.step-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.6em;
+}
+.step-chain {
+  margin-block-start: auto;
+  padding-block-start: var(--space-2);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.step-chain:not([data-end])::after {
+  content: " \2192";
+}
+.step-chain:not([data-end]):dir(rtl)::after {
+  content: " \2190";
+}
+.step-chain[data-end] {
+  color: var(--color-ink-soft);
+}
+@media (hover: hover) {
+  .step-card:hover {
+    border-color: var(--color-ink-soft);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .step-card {
+    transition: border-color var(--dur-press) var(--ease-out);
+  }
+}
+:root:has(.page-jump) #direct-heading {
+  scroll-margin-block-start: var(--space-4);
+}
+
+/* Optional extras carry their poster at the row's start edge; the title,
+   price and "needs first" line sit in the columns after it. */
+.rec-list .rec-row {
+  grid-template-columns: auto 1fr auto;
+  align-items: start;
+}
+.rec-list .rec-poster {
+  display: block;
+  grid-row: span 2;
+}
+.rec-list .rec-needs {
+  grid-column: 2 / -1;
+}
+
+/* ===========================================================================
+   THE ORDER SWITCH — essentials, full order, right before it.
+
+   One control, three answers to one question, so it reads as a single
+   segmented strip: hairline frame, the chosen segment set solid in ink. Real
+   radios underneath, so arrow keys, forms and screen readers already know it.
+   =========================================================================== */
+.order-switch {
+  display: inline-flex;
+  max-inline-size: 100%;
+  margin-block: var(--space-5) var(--space-1);
+  padding: 3px;
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-card);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.order-switch::-webkit-scrollbar {
+  display: none;
+}
+.order-option {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.4em;
+  min-block-size: 2.5rem;
+  padding-inline: var(--space-3);
+  border-radius: calc(var(--radius-card) - 3px);
+  color: var(--color-ink-soft);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.order-option input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.order-option:has(input:checked) {
+  background: var(--color-ink);
+  color: var(--color-surface);
+}
+.order-option:has(input:checked) .page-jump-n {
+  color: inherit;
+  opacity: 0.75;
+}
+.order-option:has(input:focus-visible) {
+  outline: 2px solid var(--color-focus, var(--color-ink));
+  outline-offset: 2px;
+}
+@media (hover: hover) {
+  .order-option:not(:has(input:checked)):hover {
+    color: var(--color-ink);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .order-option {
+    transition:
+      background-color var(--dur-press) var(--ease-out),
+      color var(--dur-press) var(--ease-out);
+  }
+}
+/* Each view brings its own section rule; the first one under the switch
+   would draw a hairline right beneath it, so it goes. */
+.order-switch ~ [id^="view-"] > .title-section:first-child {
+  border-block-start: 0;
+  padding-block-start: var(--space-4);
+}
+/* On a phone three columns leave the title a word wide. The price drops
+   under the title, still at the row's reading edge. */
+@media (max-width: 40rem) {
+  .rec-list .rec-row {
+    grid-template-columns: auto 1fr;
+  }
+  .rec-list .rec-poster {
+    grid-row: span 3;
+  }
+  .rec-list .rec-price {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .rec-list .rec-needs {
+    grid-column: 2;
+  }
 }

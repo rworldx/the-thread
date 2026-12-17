@@ -1,74 +1,225 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 
 export interface JumpItem {
   /** The id of the section's h2. Every section here is labelled by its h2. */
   id: string;
   label: string;
-  /** A count worth knowing before the tap: 90 titles, 12 characters. */
+  /** A count worth knowing before the tap: 38 cast, 12 characters. */
+  n?: number;
+}
+
+export interface ViewOption {
+  /** The id of the server-rendered wrapper this option shows. */
+  id: string;
+  label: string;
   n?: number;
 }
 
 /**
- * ON THIS PAGE — one bar of links to the sections a project page has.
+ * TWO TABS AND A SWITCH, ON ONE PAGE.
  *
- * A path to Doomsday lists ninety titles before the cast and the characters,
- * and those were only reachable by scrolling past every one of them. Tabs
- * would have hidden the sections from find-in-page and from search, and lost
- * the reader's place on Back. A bar keeps one page and makes every section
- * one tap away.
+ * A project page was one long scroll: ninety titles of order before the cast
+ * and the characters. It is now two tabs, the ORDER and the DETAILS, and the
+ * order itself is one view at a time: the essentials first, the full order a
+ * tap away, and the one step back for a reader who only wants that.
  *
- * WITHOUT JAVASCRIPT these are plain fragment links and work as they are.
- * With it, three things change, each for a reason:
+ * Every panel is in the HTML. The ones not showing carry
+ * `hidden="until-found"`, so find-in-page and search engines still see the
+ * whole page, and a find that lands in a hidden panel opens it (the
+ * `beforematch` event below). Without JavaScript the first tab and the
+ * default view are what the reader gets, and every in-page link still works.
  *
- *   - The jump REPLACES the history entry instead of pushing one. A fragment
- *     link pushes, so after three taps Back walked up and down this page
- *     instead of leaving it, which is not what Back means to anyone.
- *   - Focus moves to the section heading (without a second scroll), so a
- *     keyboard or screen-reader user carries on from where they landed.
- *   - The link for the section in view is marked `aria-current`, and the bar
- *     scrolls itself so that link stays visible on a phone.
- *
- * Reading positions is one rect per section on a frame where the page
- * scrolled, and nothing is written unless the section changed, so the scroll
- * itself never waits on this.
+ * WHICH TAB AND VIEW IS OPEN LIVES IN THE HISTORY ENTRY (`history.state`),
+ * merged beside Next's own keys. Back to this page reopens what the reader
+ * had open, at the same scroll position; a fresh visit opens the defaults.
  */
-export function PageJump({ items, label }: { items: JumpItem[]; label: string }) {
-  const [active, setActive] = useState<string | null>(null);
-  const bar = useRef<HTMLElement>(null);
 
+type State = { tab: string; view: string };
+const KEY = "__threadViews";
+
+let state: State = { tab: "", view: "" };
+let defaults: State = { tab: "", view: "" };
+const listeners = new Set<() => void>();
+const subscribe = (fn: () => void) => {
+  listeners.add(fn);
+  return () => listeners.delete(fn);
+};
+
+function show(id: string, on: boolean) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  if (on) el.removeAttribute("hidden");
+  else el.setAttribute("hidden", "until-found");
+}
+
+function apply(
+  next: State,
+  tabs: readonly string[],
+  views: readonly string[],
+  remember = true,
+) {
+  state = next;
+  for (const id of tabs) show(id, id === next.tab);
+  for (const id of views) show(id, id === next.view);
+  if (remember) {
+    window.history.replaceState({ ...window.history.state, [KEY]: next }, "");
+  }
+  listeners.forEach((fn) => fn());
+}
+
+/* Ids registered by the components on this page, for `apply`. */
+let TABS: string[] = [];
+let VIEWS: string[] = [];
+
+const set = (patch: Partial<State>) =>
+  apply({ ...state, ...patch }, TABS, VIEWS);
+
+/** Open whichever tab and view contain this element, then report if it moved. */
+function reveal(el: Element): boolean {
+  const tab = TABS.find((id) => document.getElementById(id)?.contains(el));
+  const view = VIEWS.find((id) => document.getElementById(id)?.contains(el));
+  const next = { tab: tab ?? state.tab, view: view ?? state.view };
+  if (next.tab === state.tab && next.view === state.view) return false;
+  apply(next, TABS, VIEWS);
+  return true;
+}
+
+const reduce = () =>
+  window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/** Bring the top of the open panels to just under the bar, if the reader is
+ *  below it: a switch made at the foot of a long list should not leave them
+ *  staring at the foot of a short one. */
+function toPanels(bar: HTMLElement | null) {
+  const first = document.getElementById(TABS[0] ?? "");
+  const host = first?.parentElement;
+  if (!bar || !host) return;
+  const top = (
+    document.getElementById(state.tab) ?? first
+  ).getBoundingClientRect().top;
+  const line = bar.getBoundingClientRect().bottom;
+  if (top < line) {
+    window.scrollTo({
+      top: window.scrollY + top - line,
+      behavior: "instant" as ScrollBehavior,
+    });
+  }
+}
+
+export function PageJump({
+  tabs,
+  items,
+  label,
+  views,
+  defaultView,
+}: {
+  /** [order, details]: the panel ids and their labels. */
+  tabs: ViewOption[];
+  /** Section links, shown while the DETAILS tab is open. */
+  items: JumpItem[];
+  label: string;
+  /** Every order view's id, so the bar can restore and reveal them. */
+  views: string[];
+  defaultView: string;
+}) {
+  const bar = useRef<HTMLElement>(null);
+  const [active, setActive] = useState<string | null>(null);
+  const current = useSyncExternalStore(
+    subscribe,
+    () => state.tab || tabs[0]!.id,
+    () => tabs[0]!.id,
+  );
+
+  /* Register, restore this history entry's choice, and follow every in-page
+     link and every find-in-page into whatever panel holds its target. */
   useEffect(() => {
+    TABS = tabs.map((x) => x.id);
+    VIEWS = views;
+    defaults = { tab: tabs[0]!.id, view: defaultView };
+    const saved = window.history.state?.[KEY] as State | undefined;
+    const valid =
+      saved && TABS.includes(saved.tab) && VIEWS.concat("").includes(saved.view)
+        ? saved
+        : null;
+    apply(valid ?? defaults, TABS, VIEWS, false);
+    const hashed = location.hash
+      ? document.getElementById(decodeURIComponent(location.hash.slice(1)))
+      : null;
+    if (hashed && reveal(hashed)) hashed.scrollIntoView({ block: "start" });
+
+    const onClick = (e: MouseEvent) => {
+      if (
+        e.defaultPrevented ||
+        e.button !== 0 ||
+        e.metaKey ||
+        e.ctrlKey ||
+        e.shiftKey ||
+        e.altKey
+      )
+        return;
+      const a = (e.target as Element).closest?.('a[href^="#"]');
+      if (!a) return;
+      const target = document.getElementById(
+        decodeURIComponent(a.getAttribute("href")!.slice(1)),
+      );
+      if (!target || !reveal(target)) return;
+      /* The target was hidden a moment ago; the browser's own jump measured
+         it at zero. Do the jump ourselves, now that it has a place. */
+      e.preventDefault();
+      target.scrollIntoView({
+        behavior: reduce() ? "auto" : "smooth",
+        block: "start",
+      });
+      window.history.replaceState(
+        window.history.state,
+        "",
+        a.getAttribute("href")!,
+      );
+    };
+    const onMatch = (e: Event) => reveal(e.target as Element);
+    document.addEventListener("click", onClick);
+    document.addEventListener("beforematch", onMatch, true);
+    return () => {
+      document.removeEventListener("click", onClick);
+      document.removeEventListener("beforematch", onMatch, true);
+    };
+  }, [tabs, views, defaultView]);
+
+  /* The section in view, for the details tab's links. One rect per section on
+     a frame where the page scrolled; nothing written unless it changed. */
+  useEffect(() => {
+    if (current !== tabs[1]?.id) {
+      setActive(null);
+      return;
+    }
     const heads = items
       .map((x) => document.getElementById(x.id))
       .filter((h): h is HTMLElement => h !== null);
     if (heads.length === 0) return;
-
     let frame = 0;
     const measure = () => {
       frame = 0;
       const box = bar.current?.getBoundingClientRect();
-      /* A section is current once its top passes a line 30% down the space
-         under the bar: a jump parks the heading just below the bar, well
-         past it, and a section the reader is merely approaching does not
-         light early. */
       const under = box?.bottom ?? 0;
       const line = under + Math.max(32, (window.innerHeight - under) * 0.3);
-      let current: string | null = null;
-      /* Above the fold the bar is still in the flow, under the header block,
-         and the reader is in none of its sections yet. */
-      const stuck = box !== undefined && box.top <= parseFloat(getComputedStyle(bar.current!).top) + 1;
+      const stuck =
+        box !== undefined &&
+        box.top <= parseFloat(getComputedStyle(bar.current!).top) + 1;
+      let now: string | null = null;
       for (const h of heads) {
-        const section = h.closest("section") ?? h;
-        if (section.getBoundingClientRect().top <= line) current = h.id;
+        if ((h.closest("section") ?? h).getBoundingClientRect().top <= line)
+          now = h.id;
       }
-      /* At the very foot of the page the last short sections can never reach
-         the line; the last one wins there, or its link could never light. */
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
-        current = heads.at(-1)!.id;
+      if (
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 2
+      ) {
+        now = heads.at(-1)!.id;
       }
-      if (!stuck) current = null;
-      setActive((prev) => (prev === current ? prev : current));
+      if (!stuck) now = null;
+      setActive((prev) => (prev === now ? prev : now));
     };
     const onScroll = () => {
       if (!frame) frame = requestAnimationFrame(measure);
@@ -81,61 +232,161 @@ export function PageJump({ items, label }: { items: JumpItem[]; label: string })
       window.removeEventListener("resize", onScroll);
       if (frame) cancelAnimationFrame(frame);
     };
-  }, [items]);
+  }, [items, current, tabs]);
 
-  /* Keep the current link inside the bar's own visible strip on a phone.
-     Scrolls the BAR, never the page. */
+  /* Keep the current link inside the bar's visible strip on a phone. */
   useEffect(() => {
     const nav = bar.current;
     if (!nav || !active) return;
     const strip = nav.querySelector<HTMLElement>(".page-jump-list");
-    const link = nav.querySelector<HTMLElement>(`a[href="#${CSS.escape(active)}"]`);
+    const link = nav.querySelector<HTMLElement>(
+      `a[href="#${CSS.escape(active)}"]`,
+    );
     if (!strip || !link) return;
     const s = strip.getBoundingClientRect();
     const l = link.getBoundingClientRect();
     if (l.left >= s.left && l.right <= s.right) return;
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     strip.scrollBy({
       left: l.left - s.left - (s.width - l.width) / 2,
-      behavior: reduce ? "auto" : "smooth",
+      behavior: reduce() ? "auto" : "smooth",
     });
   }, [active]);
 
+  const choose = (id: string) => {
+    if (id === state.tab) return;
+    set({ tab: id });
+    toPanels(bar.current);
+  };
+
   return (
     <nav className="page-jump" aria-label={label} ref={bar}>
-      <ol className="page-jump-list" role="list">
-        {items.map((x) => (
-          <li key={x.id}>
-            <a
-              href={`#${x.id}`}
-              aria-current={active === x.id ? "location" : undefined}
-              onClick={(e) => {
-                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-                const head = document.getElementById(x.id);
-                if (!head) return;
+      <div className="page-jump-list">
+        <div className="page-tabs" role="tablist">
+          {tabs.map((x, i) => (
+            <button
+              key={x.id}
+              type="button"
+              role="tab"
+              id={`${x.id}-tab`}
+              aria-controls={x.id}
+              aria-selected={current === x.id}
+              tabIndex={current === x.id ? 0 : -1}
+              className="page-tab"
+              onClick={() => choose(x.id)}
+              onKeyDown={(e) => {
+                /* Arrow keys move between tabs, the WAI-ARIA tabs pattern.
+                   Left and right follow the reading direction. */
+                const rtl =
+                  getComputedStyle(e.currentTarget).direction === "rtl";
+                const step =
+                  e.key === "ArrowRight"
+                    ? rtl
+                      ? -1
+                      : 1
+                    : e.key === "ArrowLeft"
+                      ? rtl
+                        ? 1
+                        : -1
+                      : 0;
+                if (!step) return;
                 e.preventDefault();
-                const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-                /* scroll-margin on the heading already allows for the header
-                   and this bar, so the browser computes the stop. */
-                head.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
-                if (!head.hasAttribute("tabindex")) head.setAttribute("tabindex", "-1");
-                head.focus({ preventScroll: true });
-                /* Next keeps its router state in history.state: carried over,
-                   or Back to this entry would reload the page. */
-                window.history.replaceState(window.history.state, "", `#${x.id}`);
-                setActive(x.id);
+                const next = tabs[(i + step + tabs.length) % tabs.length];
+                choose(next!.id);
+                document.getElementById(`${next!.id}-tab`)?.focus();
               }}
             >
               <span className="page-jump-label">{x.label}</span>
               {x.n !== undefined && (
-                <span className="page-jump-n tabular">
-                  {x.n}
-                </span>
+                <span className="page-jump-n tabular">{x.n}</span>
               )}
-            </a>
-          </li>
-        ))}
-      </ol>
+            </button>
+          ))}
+        </div>
+        {current === tabs[1]?.id && items.length > 0 && (
+          <ol className="page-links" role="list">
+            {items.map((x) => (
+              <li key={x.id}>
+                <a
+                  href={`#${x.id}`}
+                  aria-current={active === x.id ? "location" : undefined}
+                  onClick={(e) => {
+                    if (
+                      e.metaKey ||
+                      e.ctrlKey ||
+                      e.shiftKey ||
+                      e.altKey ||
+                      e.button !== 0
+                    )
+                      return;
+                    const head = document.getElementById(x.id);
+                    if (!head) return;
+                    e.preventDefault();
+                    head.scrollIntoView({
+                      behavior: reduce() ? "auto" : "smooth",
+                      block: "start",
+                    });
+                    if (!head.hasAttribute("tabindex"))
+                      head.setAttribute("tabindex", "-1");
+                    head.focus({ preventScroll: true });
+                    /* Replace, never push: Back leaves the page, as it should. */
+                    window.history.replaceState(
+                      window.history.state,
+                      "",
+                      `#${x.id}`,
+                    );
+                    setActive(x.id);
+                  }}
+                >
+                  <span className="page-jump-label">{x.label}</span>
+                  {x.n !== undefined && (
+                    <span className="page-jump-n tabular">{x.n}</span>
+                  )}
+                </a>
+              </li>
+            ))}
+          </ol>
+        )}
+      </div>
     </nav>
+  );
+}
+
+/**
+ * The order's own switch: essentials, full order, one step back. A radio
+ * group in look and in semantics, since exactly one is always chosen.
+ */
+export function OrderSwitch({
+  options,
+  label,
+}: {
+  options: ViewOption[];
+  label: string;
+}) {
+  const view = useSyncExternalStore(
+    subscribe,
+    () => state.view || defaults.view || options[0]!.id,
+    () => options[0]!.id,
+  );
+  return (
+    <div className="order-switch" role="radiogroup" aria-label={label}>
+      {options.map((x) => (
+        <label key={x.id} className="order-option">
+          <input
+            type="radio"
+            name="order-view"
+            value={x.id}
+            checked={view === x.id}
+            onChange={() => {
+              set({ view: x.id });
+              toPanels(document.querySelector<HTMLElement>(".page-jump"));
+            }}
+          />
+          <span className="page-jump-label">{x.label}</span>
+          {x.n !== undefined && (
+            <span className="page-jump-n tabular">{x.n}</span>
+          )}
+        </label>
+      ))}
+    </div>
   );
 }

@@ -31,7 +31,7 @@
     "keyMcu": "Marvel Studios",
     "keyOther": "Outside the MCU",
     "nothingFirst": "Nothing to watch first. This is a starting point, so you can watch it tonight.",
-    "recommendedHeading": "Also recommended",
+    "recommendedHeading": "Optional extras",
     "moreCount": "{n, plural, one {# more} other {# more}}",
     "notRequired": "Not required. Skipping these will not leave you lost.",
     "fullExperience": "The full experience: {n, plural, one {# title} other {# titles}} · {runtime}",
@@ -39,10 +39,21 @@
     "suggestedBy": "suggested by {title}",
     "noExtra": "no extra",
     "essentialsHeading": "The essentials",
-    "essentialsLead": "Short on time? These are the titles this one leans on hardest. Everything else is on the complete path below.",
+    "essentialsLead": "Short on time? These are the titles this one leans on hardest. Switch to Full order for everything.",
     "completeHeading": "The complete path",
     "showComplete": "Show the complete path: {n, plural, one {# title} other {# titles}} · {runtime}",
-    "orComplete": "or the complete path: {n, plural, one {# title} other {# titles}} · {runtime}"
+    "orComplete": "or the complete path: {n, plural, one {# title} other {# titles}} · {runtime}",
+    "directHeading": "Right before it",
+    "directLead": "Only what this one builds on directly. Open any of them to see what comes before that.",
+    "directNeeded": "You need these",
+    "directHelps": "These help, but you can skip them",
+    "directNone": "Nothing before it. Start here.",
+    "directNeeds": "{n, plural, one {Needs # title before it} other {Needs # titles before it}}",
+    "viewLabel": "Show",
+    "viewEssentials": "Essentials",
+    "viewFull": "Full order",
+    "viewDirect": "Right before it",
+    "directNothing": "Nothing has to come right before this one. You can start here, and use Full order if you want the whole story first."
   },
   "title": {
     "optional": "optional",
@@ -697,6 +708,7 @@
     "allWatched": "You’ve watched every essential. You’re ready."
   },
   "jump": {
+    "direct": "Right before",
     "label": "On this page",
     "essentials": "Essentials",
     "complete": "Complete path",
@@ -708,6 +720,7 @@
     "characters": "Characters",
     "posters": "Posters",
     "watch": "Where to watch",
-    "more": "Worth adding"
+    "more": "Worth adding",
+    "details": "Details"
   }
 }

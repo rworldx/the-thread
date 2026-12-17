@@ -4,12 +4,22 @@ import Link from "next/link";
 import { collectionOf } from "@/lib/collections";
 import { notFound } from "next/navigation";
 import { titles, byId } from "@/content/build";
-import { pathTo, recommendationsFor, UnknownTitleError } from "@/lib/graph";
+import {
+  pathTo,
+  recommendationsFor,
+  releaseSortKey,
+  UnknownTitleError,
+} from "@/lib/graph";
 import { formatRuntimeIntl } from "@/lib/runtime";
 import { formatCost, seasonLabel, totalRuntime } from "@/lib/describe";
 import { mentionsOf } from "@/lib/mentions";
 import type { TitleSource } from "@/content/schema";
-import { EditorNote, PanelTitle, Thread, ThreadPanel } from "@/app/components/thread";
+import {
+  EditorNote,
+  PanelTitle,
+  Thread,
+  ThreadPanel,
+} from "@/app/components/thread";
 import { LOCALES } from "@/lib/locales";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { DescribeMessages } from "@/lib/describe";
@@ -46,7 +56,12 @@ import { stoneIntroducedBy } from "@/content/stones";
 import { social } from "@/lib/page-meta";
 import { JsonLd } from "@/app/components/json-ld";
 import { absolute } from "@/lib/site-url";
-import { PageJump, type JumpItem } from "@/app/components/page-jump";
+import {
+  OrderSwitch,
+  PageJump,
+  type JumpItem,
+  type ViewOption,
+} from "@/app/components/page-jump";
 
 /**
  * THE TITLE PAGE — and the path IS the title page.
@@ -86,7 +101,9 @@ export const revalidate = 3600;
 
 export function generateStaticParams() {
   // locale × slug. Adding "ar" to LOCALES doubles this array and nothing else.
-  return LOCALES.flatMap((locale) => titles.map((t) => ({ locale, slug: t.id })));
+  return LOCALES.flatMap((locale) =>
+    titles.map((t) => ({ locale, slug: t.id })),
+  );
 }
 
 /** Next 15: `params` is a Promise and must be awaited. Reading it synchronously
@@ -99,11 +116,76 @@ async function baseMetadata({ params }: Params) {
   if (!node) return { title: "Not found" };
   const t = await getTranslations({ locale, namespace: "path" });
   return {
-    title: t("metaTitle", { title: locale === "ar" ? node.titleAr : node.titleEn }),
+    title: t("metaTitle", {
+      title: locale === "ar" ? node.titleAr : node.titleEn,
+    }),
     description: t("metaDescription", {
       title: locale === "ar" ? node.titleAr : node.titleEn,
     }),
   };
+}
+
+/**
+ * A step back, as cards that are links. The WHOLE card is the target: on a
+ * phone the poster is the thing a thumb reaches for. The last line says what
+ * is behind THAT title, so the reader can see before tapping whether the
+ * chain goes on or stops there.
+ */
+function StepList({
+  label,
+  items,
+  locale,
+  m,
+  chain,
+}: {
+  label: string;
+  items: TitleSource[];
+  locale: string;
+  m: UiMessages;
+  chain: (t: TitleSource) => string;
+}) {
+  return (
+    <div className="step-group">
+      <h3 className="step-label">{label}</h3>
+      <ul className="step-list" role="list">
+        {items.map((x) => (
+          <li key={x.id}>
+            <Link className="step-card" href={`/${locale}/path/${x.id}`}>
+              <Poster
+                title={x}
+                posterPath={posterOf(x.id)}
+                size="panel"
+                locale={locale}
+              />
+              <span className="step-body">
+                <span className="step-title">
+                  <bdi lang="en">{x.titleEn}</bdi>
+                </span>
+                <span className="step-ar">
+                  <bdi lang="ar">{x.titleAr}</bdi>
+                </span>
+                <span className="step-meta">
+                  <span className="tabular">{x.releaseDate.slice(0, 4)}</span>{" "}
+                  {seasonLabel(x, m) && <span>{seasonLabel(x, m)}</span>}{" "}
+                  {x.runtimeMin !== null && (
+                    <span>
+                      <bdi>{formatRuntimeIntl(x.runtimeMin, m)}</bdi>
+                    </span>
+                  )}
+                </span>
+                <span
+                  className="step-chain"
+                  data-end={x.requires.length === 0 || undefined}
+                >
+                  {chain(x)}
+                </span>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
 }
 
 function Row({
@@ -133,29 +215,39 @@ function Row({
       offUniverse={t.universe !== "mcu"}
     >
       <div className="panel-card">
-        <Poster title={t} posterPath={posterOf(t.id)} size="panel" locale={locale} />
+        <Poster
+          title={t}
+          posterPath={posterOf(t.id)}
+          size="panel"
+          locale={locale}
+        />
         <div className="panel-card-body">
-          <PanelTitle href={`/${locale}/path/${t.id}`} en={t.titleEn} ar={t.titleAr} index={n} />
-      <span className="panel-meta">
-        <span className="tabular">{t.releaseDate.slice(0, 4)}</span>
-        <span>{m.universe(t.universe)}</span>
-        {/* A collapsed range must carry its size everywhere it appears. Seven
+          <PanelTitle
+            href={`/${locale}/path/${t.id}`}
+            en={t.titleEn}
+            ar={t.titleAr}
+            index={n}
+          />
+          <span className="panel-meta">
+            <span className="tabular">{t.releaseDate.slice(0, 4)}</span>
+            <span>{m.universe(t.universe)}</span>
+            {/* A collapsed range must carry its size everywhere it appears. Seven
             seasons rendered as one bare line beside Blade misprices the list. */}
-        {seasons && <span>{seasons}</span>}
-        {/* Through the message layer, and bidi-isolated. "1س 44د" reordered in
+            {seasons && <span>{seasons}</span>}
+            {/* Through the message layer, and bidi-isolated. "1س 44د" reordered in
             RTL to read as 44 hours and 1 minute: a bare letter unit does not
             bind to its number, so the algorithm is free to move the clauses. */}
-        {/* NOT `tabular`. That class is --font-mono (IBM Plex Mono), which has
+            {/* NOT `tabular`. That class is --font-mono (IBM Plex Mono), which has
             no Arabic coverage — "ساعة واحدة و44 دقيقة" would render its digits
             in Plex and its words in a fallback, on every row of every AR page.
             Tabular exists to align digit columns, and a wrapping flex row has no
             column to align. The year keeps it; the runtime is a phrase now. */}
-        {t.runtimeMin !== null && (
-          <span className="runtime">
-            <bdi>{formatRuntimeIntl(t.runtimeMin, m)}</bdi>
-          </span>
-        )}
-        {t.optional && <span>{m.optional}</span>}
+            {t.runtimeMin !== null && (
+              <span className="runtime">
+                <bdi>{formatRuntimeIntl(t.runtimeMin, m)}</bdi>
+              </span>
+            )}
+            {t.optional && <span>{m.optional}</span>}
           </span>
           {/* The tick lives in the card, under the line it describes. It used
               to float beside the rail node, across the line from its own
@@ -239,6 +331,25 @@ export default async function PathPage({ params }: Params) {
   // The same set, grouped by what suggests each one and priced. Test D18b
   // asserts these two views account for exactly the same titles.
   const recommendations = recommendationsFor(titles, slug);
+  /**
+   * ONE STEP BACK, NOT THE WHOLE ROAD.
+   *
+   * The complete path for Doomsday is eighty-seven titles, and the reader who
+   * wants to know "what does THIS one build on" had to read it backwards. The
+   * graph already knows the answer: the title's own `requires` (you will be
+   * lost without them) and `enriches` (better with them). Each one links to
+   * its own page, which shows ITS step back, so the chain is walked one link
+   * at a time instead of swallowed whole.
+   */
+  const byRelease = (a: TitleSource, b: TitleSource) =>
+    releaseSortKey(a.releaseDate).localeCompare(releaseSortKey(b.releaseDate));
+  const stepOf = (ids: readonly string[]) =>
+    ids.flatMap((id) => (byId.has(id) ? [byId.get(id)!] : [])).sort(byRelease);
+  const needed = stepOf(target.requires);
+  const helps = stepOf(
+    target.enriches.filter((id) => !target.requires.includes(id)),
+  );
+  const hasStep = needed.length + helps.length > 0;
   /** Everything before the destination — the number the answer line quotes. */
   const before = minimum.slice(0, -1);
   /**
@@ -251,7 +362,8 @@ export default async function PathPage({ params }: Params) {
    */
   const picked = new Set(target.essentials);
   const essentials = full.filter((x) => picked.has(x.id) && x.id !== target.id);
-  const hasEssentials = essentials.length > 0 && essentials.length < before.length;
+  const hasEssentials =
+    essentials.length > 0 && essentials.length < before.length;
   // Blue nodes mean "outside the MCU". Nothing said so; the key only shows
   // when the path actually has one.
   const hasBranch = before.some((x) => x.universe !== "mcu");
@@ -288,11 +400,16 @@ export default async function PathPage({ params }: Params) {
       name: target.titleEn,
       alternateName: target.titleAr,
       url: absolute(`/${locale}/path/${target.id}`),
-      ...(/^\d{4}-\d{2}-\d{2}$/.test(target.releaseDate) && !target.releaseDate.endsWith("-01-01")
+      ...(/^\d{4}-\d{2}-\d{2}$/.test(target.releaseDate) &&
+      !target.releaseDate.endsWith("-01-01")
         ? { datePublished: target.releaseDate }
         : {}),
       ...(poster
-        ? { image: poster.startsWith("http") ? poster : `https://image.tmdb.org/t/p/w500${poster}` }
+        ? {
+            image: poster.startsWith("http")
+              ? poster
+              : `https://image.tmdb.org/t/p/w500${poster}`,
+          }
         : {}),
     },
     ...(answer.length > 0
@@ -316,18 +433,14 @@ export default async function PathPage({ params }: Params) {
   /* The bar lists what this page actually has, in the order it has it. A
      section that is not rendered gets no link: a link to nothing is the one
      thing worse than no bar. */
+  /* The details tab's own section links. The order tab needs none: its
+     switch IS its navigation. */
   const jump: JumpItem[] = [
-    ...(hasEssentials
-      ? [{ id: "essentials-heading", label: t("jump.essentials"), n: essentials.length }]
-      : []),
-    {
-      id: "order-heading",
-      label: hasEssentials ? t("jump.complete") : t("jump.order"),
-      n: before.length > 0 ? before.length : undefined,
-    },
     { id: "trailer-heading", label: t("jump.trailers") },
     ...(stone ? [{ id: "stone-heading", label: t("jump.stone") }] : []),
-    ...(cast.length > 0 ? [{ id: "cast-heading", label: t("jump.cast"), n: cast.length }] : []),
+    ...(cast.length > 0
+      ? [{ id: "cast-heading", label: t("jump.cast"), n: cast.length }]
+      : []),
     ...(episodes.length > 0
       ? [{ id: "eps-heading", label: t("jump.episodes"), n: episodes.length }]
       : []),
@@ -338,10 +451,47 @@ export default async function PathPage({ params }: Params) {
       ? [{ id: "gallery-heading", label: t("jump.posters"), n: gallery.length }]
       : []),
     { id: "wtw-heading", label: t("jump.watch") },
-    ...(recommended.length > 0
-      ? [{ id: "more-heading", label: t("jump.more"), n: recommended.length }]
+  ];
+  const tabs: ViewOption[] = [
+    {
+      id: "panel-order",
+      label: t("jump.order"),
+      n: before.length > 0 ? before.length : undefined,
+    },
+    { id: "panel-details", label: t("jump.details") },
+  ];
+  /* The order's views, essentials first when an editor picked them. A view
+     with nothing in it is not offered. */
+  const views: ViewOption[] = [
+    ...(hasEssentials
+      ? [
+          {
+            id: "view-essentials",
+            label: t("path.viewEssentials"),
+            n: essentials.length,
+          },
+        ]
+      : []),
+    {
+      id: "view-full",
+      label: t("path.viewFull"),
+      n: before.length > 0 ? before.length : undefined,
+    },
+    ...(hasStep || before.length > 0
+      ? [
+          {
+            id: "view-direct",
+            label: t("path.viewDirect"),
+            n: needed.length + helps.length,
+          },
+        ]
       : []),
   ];
+  const defaultView = views[0]!.id;
+  /* Server render: only the default view shows. `until-found` keeps the rest
+     reachable by find-in-page. */
+  const hideUnless = (id: string) =>
+    id === defaultView ? {} : { hidden: "until-found" as unknown as boolean };
 
   return (
     <main id="main" tabIndex={-1}>
@@ -377,7 +527,9 @@ export default async function PathPage({ params }: Params) {
             <Link href={`/${locale}/universes/${collectionOf(target)}`}>
               {t(`universe.name.${target.universe}`)}
             </Link>
-            {seasonLabel(target, msg) && <span>{seasonLabel(target, msg)}</span>}
+            {seasonLabel(target, msg) && (
+              <span>{seasonLabel(target, msg)}</span>
+            )}
             {target.runtimeMin !== null && (
               <span className="runtime">
                 <bdi>{formatRuntimeIntl(target.runtimeMin, msg)}</bdi>
@@ -426,7 +578,9 @@ export default async function PathPage({ params }: Params) {
                  */}
                 <a
                   className="title-answer-jump"
-                  href={hasEssentials ? "#essentials-heading" : "#order-heading"}
+                  href={
+                    hasEssentials ? "#essentials-heading" : "#order-heading"
+                  }
                 >
                   <strong>
                     {hasEssentials
@@ -458,7 +612,9 @@ export default async function PathPage({ params }: Params) {
           />
 
           {target.spoilerSafe && (
-            <p className="spoiler-safe">{target.spoilerSafe[locale === "ar" ? "ar" : "en"]}</p>
+            <p className="spoiler-safe">
+              {target.spoilerSafe[locale === "ar" ? "ar" : "en"]}
+            </p>
           )}
           {/* The connective tissue. Not in this page's HTML at all — it is
               fetched from /context.json only when somebody asks. */}
@@ -470,500 +626,637 @@ export default async function PathPage({ params }: Params) {
         </div>
       </header>
 
-      <PageJump items={jump} label={t("jump.label")} />
+      <PageJump
+        tabs={tabs}
+        items={jump}
+        label={t("jump.label")}
+        views={views.map((x) => x.id)}
+        defaultView={defaultView}
+      />
 
-      {/**
-       * THE ANSWER COMES SECOND, RIGHT AFTER THE QUESTION.
-       *
-       * The header names the destination and says how many titles stand before
-       * it; the list of those titles is the page's whole reason to exist. It
-       * used to sit below the trailers, cast, characters, posters and streaming
-       * services, so on a phone the answer was six sections down. Everything
-       * about the destination itself now follows the path rather than burying
-       * it. The section keeps `order-heading`, so the answer line's jump link
-       * and its scroll margin still work.
-       */}
-      {/* THE SHORT PATH, ABOVE THE COMPLETE ONE. Only when an editor picked
-          one and it is actually shorter. Its rows drop the editor's note,
-          which explains the complete path, not this one. */}
-      {hasEssentials && (
-        <section className="title-section" aria-labelledby="essentials-heading">
-          <h2 id="essentials-heading">{t("path.essentialsHeading")}</h2>
-          <p>{t("path.essentialsLead")}</p>
-          <p>
-            <bdi>
-              {t("path.titleCount", { n: essentials.length })} · {totalRuntime(essentials, msg)}
-            </bdi>
-          </p>
-          {essentials.some((x) => x.universe !== "mcu") && (
-            <ThreadKey mcu={t("path.keyMcu")} other={t("path.keyOther")} />
-          )}
-          <BudgetPlanner
-            items={planOf(essentials)}
-            ranked={rankForBudget(target, essentials, byId)}
-            locale={locale}
-          />
-          <Thread
-            progress={
-              <>
-                <ThreadProgress ids={[...essentials, target].map((x) => x.id)} />
-                {/* Pace here too: the reader told to watch these 15 is the
-                    one who most needs to know if they will make it. */}
-                <Pace
-                  path={[...essentials, target].map((x) => ({
-                    id: x.id,
-                    runtimeMin: x.runtimeMin,
-                  }))}
-                  releaseDate={target.releaseDate}
-                />
-                {calendar(essentials)}
-                <HideWatched ids={essentials.map((x) => x.id)} />
-              </>
-            }
-          >
-            {[...essentials, target].map((item, i) => (
-              <Row
-                key={item.id}
-                t={item}
-                n={i + 1}
-                target={item.id === target.id}
+      {/* TAB 1: THE ORDER, one view at a time. */}
+      <div id="panel-order" role="tabpanel" aria-labelledby="panel-order-tab">
+        {views.length > 1 && (
+          <OrderSwitch options={views} label={t("path.viewLabel")} />
+        )}
+        <div id="view-essentials" {...hideUnless("view-essentials")}>
+          {/**
+           * THE ANSWER COMES SECOND, RIGHT AFTER THE QUESTION.
+           *
+           * The header names the destination and says how many titles stand before
+           * it; the list of those titles is the page's whole reason to exist. It
+           * used to sit below the trailers, cast, characters, posters and streaming
+           * services, so on a phone the answer was six sections down. Everything
+           * about the destination itself now follows the path rather than burying
+           * it. The section keeps `order-heading`, so the answer line's jump link
+           * and its scroll margin still work.
+           */}
+          {/* THE SHORT PATH, ABOVE THE COMPLETE ONE. Only when an editor picked
+              one and it is actually shorter. Its rows drop the editor's note,
+              which explains the complete path, not this one. */}
+          {hasEssentials && (
+            <section
+              className="title-section"
+              aria-labelledby="essentials-heading"
+            >
+              <h2 id="essentials-heading">{t("path.essentialsHeading")}</h2>
+              <p>{t("path.essentialsLead")}</p>
+              <p>
+                <bdi>
+                  {t("path.titleCount", { n: essentials.length })} ·{" "}
+                  {totalRuntime(essentials, msg)}
+                </bdi>
+              </p>
+              {essentials.some((x) => x.universe !== "mcu") && (
+                <ThreadKey mcu={t("path.keyMcu")} other={t("path.keyOther")} />
+              )}
+              <BudgetPlanner
+                items={planOf(essentials)}
+                ranked={rankForBudget(target, essentials, byId)}
                 locale={locale}
-                m={msg}
-                note={false}
               />
-            ))}
-          </Thread>
-        </section>
-      )}
+              <Thread
+                progress={
+                  <>
+                    <ThreadProgress
+                      ids={[...essentials, target].map((x) => x.id)}
+                    />
+                    {/* Pace here too: the reader told to watch these 15 is the
+                        one who most needs to know if they will make it. */}
+                    <Pace
+                      path={[...essentials, target].map((x) => ({
+                        id: x.id,
+                        runtimeMin: x.runtimeMin,
+                      }))}
+                      releaseDate={target.releaseDate}
+                    />
+                    {calendar(essentials)}
+                    <HideWatched ids={essentials.map((x) => x.id)} />
+                  </>
+                }
+              >
+                {[...essentials, target].map((item, i) => (
+                  <Row
+                    key={item.id}
+                    t={item}
+                    n={i + 1}
+                    target={item.id === target.id}
+                    locale={locale}
+                    m={msg}
+                    note={false}
+                  />
+                ))}
+              </Thread>
+            </section>
+          )}
+        </div>
+        <div id="view-full" {...hideUnless("view-full")}>
+          <section
+            id={hasEssentials ? "complete-path" : undefined}
+            className="title-section"
+            aria-labelledby="order-heading"
+          >
+            <h2 id="order-heading">
+              {hasEssentials
+                ? t("path.completeHeading")
+                : t("path.orderHeading")}
+            </h2>
+            {/* Bidi-isolated: an unisolated "34 titles · 75h 26m" in an RTL paragraph
+                reorders to "titles · 75h 26m 34", because the leading number is a
+                weak-direction run pulled to the paragraph's start edge. */}
+            {/* THE SAME NUMBER AS THE ANSWER LINE. This used to count `minimum`,
+                which ends with the destination itself, so the header said "92
+                titles" and this said "93" about the same path. What a reader is
+                being told to watch FIRST is `before`; the destination is the row
+                the thread ends on, not part of the homework. */}
+            {before.length > 0 && !hasEssentials && (
+              <p>
+                <bdi>
+                  {t("path.titleCount", { n: before.length })} ·{" "}
+                  {totalRuntime(before, msg)}
+                </bdi>
+              </p>
+            )}
+            {!hasEssentials && hasBranch && (
+              <ThreadKey mcu={t("path.keyMcu")} other={t("path.keyOther")} />
+            )}
 
-      <section
-        id={hasEssentials ? "complete-path" : undefined}
-        className="title-section"
-        aria-labelledby="order-heading"
-      >
-        <h2 id="order-heading">
-          {hasEssentials ? t("path.completeHeading") : t("path.orderHeading")}
-        </h2>
-        {/* Bidi-isolated: an unisolated "34 titles · 75h 26m" in an RTL paragraph
-            reorders to "titles · 75h 26m 34", because the leading number is a
-            weak-direction run pulled to the paragraph's start edge. */}
-        {/* THE SAME NUMBER AS THE ANSWER LINE. This used to count `minimum`,
-            which ends with the destination itself, so the header said "92
-            titles" and this said "93" about the same path. What a reader is
-            being told to watch FIRST is `before`; the destination is the row
-            the thread ends on, not part of the homework. */}
-        {before.length > 0 && !hasEssentials && (
-          <p>
-            <bdi>
-              {t("path.titleCount", { n: before.length })} · {totalRuntime(before, msg)}
-            </bdi>
-          </p>
-        )}
-        {!hasEssentials && hasBranch && (
-          <ThreadKey mcu={t("path.keyMcu")} other={t("path.keyOther")} />
-        )}
+            {minimum.length === 1 && <p>{t("path.nothingFirst")}</p>}
 
-        {minimum.length === 1 && (
-          <p>{t("path.nothingFirst")}</p>
-        )}
-
-        {hasEssentials ? (
-          /* FOLDED BEHIND THE ESSENTIALS. With a short path above, a 92-row list
-             open by default buried everything under it and made the page read
-             as the homework. It is a native <details>: no JS, it opens before
-             hydration, and Chrome opens it by itself for find-in-page. */
-          <details className="complete-fold">
-            <summary>
+            {hasEssentials ? (
+              /* FOLDED BEHIND THE ESSENTIALS. With a short path above, a 92-row list
+                 open by default buried everything under it and made the page read
+                 as the homework. It is a native <details>: no JS, it opens before
+                 hydration, and Chrome opens it by itself for find-in-page. */
+              <details className="complete-fold">
+                <summary>
+                  <bdi>
+                    {t("path.showComplete", {
+                      n: before.length,
+                      runtime: totalRuntime(before, msg),
+                    })}
+                  </bdi>
+                </summary>
+                {/* The pace goes in the Thread's own `progress` slot, which has existed
+                    unused since the component was written: "ties progress to the
+                    signature element rather than bolting a separate bar onto the page". */}
+                <Thread
+                  progress={
+                    <>
+                      <ThreadProgress ids={minimum.map((x) => x.id)} />
+                      <Pace
+                        path={minimum.map((x) => ({
+                          id: x.id,
+                          runtimeMin: x.runtimeMin,
+                        }))}
+                        releaseDate={target.releaseDate}
+                      />
+                      <HideWatched ids={before.map((x) => x.id)} />
+                    </>
+                  }
+                >
+                  {minimum.map((item, i) => (
+                    <Row
+                      key={item.id}
+                      t={item}
+                      n={i + 1}
+                      target={i === minimum.length - 1}
+                      locale={locale}
+                      m={msg}
+                    />
+                  ))}
+                </Thread>
+              </details>
+            ) : (
+              <>
+                {/* The pace goes in the Thread's own `progress` slot, which has existed
+                    unused since the component was written: "ties progress to the
+                    signature element rather than bolting a separate bar onto the page". */}
+                <Thread
+                  progress={
+                    <>
+                      <ThreadProgress ids={minimum.map((x) => x.id)} />
+                      <Pace
+                        path={minimum.map((x) => ({
+                          id: x.id,
+                          runtimeMin: x.runtimeMin,
+                        }))}
+                        releaseDate={target.releaseDate}
+                      />
+                      {calendar(before)}
+                      <HideWatched ids={before.map((x) => x.id)} />
+                    </>
+                  }
+                >
+                  {minimum.map((item, i) => (
+                    <Row
+                      key={item.id}
+                      t={item}
+                      n={i + 1}
+                      target={i === minimum.length - 1}
+                      locale={locale}
+                      m={msg}
+                    />
+                  ))}
+                </Thread>
+              </>
+            )}
+          </section>
+        </div>
+        <div id="view-direct" {...hideUnless("view-direct")}>
+          {(hasStep || before.length > 0) && (
+            <section className="title-section" aria-labelledby="direct-heading">
+              <h2 id="direct-heading">{t("path.directHeading")}</h2>
+              <p>{hasStep ? t("path.directLead") : t("path.directNothing")}</p>
+              {needed.length > 0 && (
+                <StepList
+                  label={t("path.directNeeded")}
+                  items={needed}
+                  locale={locale}
+                  m={msg}
+                  chain={(x) =>
+                    x.requires.length === 0
+                      ? t("path.directNone")
+                      : t("path.directNeeds", { n: x.requires.length })
+                  }
+                />
+              )}
+              {helps.length > 0 && (
+                <StepList
+                  label={t("path.directHelps")}
+                  items={helps}
+                  locale={locale}
+                  m={msg}
+                  chain={(x) =>
+                    x.requires.length === 0
+                      ? t("path.directNone")
+                      : t("path.directNeeds", { n: x.requires.length })
+                  }
+                />
+              )}
+            </section>
+          )}
+        </div>
+        {recommended.length > 0 && (
+          <section className="title-section" aria-labelledby="more-heading">
+            <h2 id="more-heading">{t("path.recommendedHeading")}</h2>
+            {/* The MARGINAL cost is the headline, because that is the number a
+                user actually decides on. The grand total is secondary. */}
+            <p>
               <bdi>
-                {t("path.showComplete", {
-                  n: before.length,
-                  runtime: totalRuntime(before, msg),
+                {t("path.moreCount", { n: recommended.length })} ·{" "}
+                {totalRuntime(recommended, msg)}
+              </bdi>{" "}
+              {t("path.notRequired")}
+            </p>
+            <p>
+              <bdi>
+                {t("path.fullExperience", {
+                  /* Everything before the target, like every other count on
+                     this page. `full` ends with the target itself. */
+                  n: full.length - 1,
+                  runtime: totalRuntime(full.slice(0, -1), msg),
                 })}
               </bdi>
-            </summary>
-            {/* The pace goes in the Thread's own `progress` slot, which has existed
-                unused since the component was written: "ties progress to the
-                signature element rather than bolting a separate bar onto the page". */}
-            <Thread
-              progress={
-                <>
-                  <ThreadProgress ids={minimum.map((x) => x.id)} />
-                  <Pace
-                    path={minimum.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))}
-                    releaseDate={target.releaseDate}
-                  />
-                  <HideWatched ids={before.map((x) => x.id)} />
-                </>
-              }
-            >
-              {minimum.map((item, i) => (
-                <Row
-                  key={item.id}
-                  t={item}
-                  n={i + 1}
-                  target={i === minimum.length - 1}
-                  locale={locale}
-                  m={msg}
-                />
-              ))}
-            </Thread>
-          </details>
-        ) : (
-          <>
-            {/* The pace goes in the Thread's own `progress` slot, which has existed
-                unused since the component was written: "ties progress to the
-                signature element rather than bolting a separate bar onto the page". */}
-            <Thread
-              progress={
-                <>
-                  <ThreadProgress ids={minimum.map((x) => x.id)} />
-                  <Pace
-                    path={minimum.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))}
-                    releaseDate={target.releaseDate}
-                  />
-                  {calendar(before)}
-                  <HideWatched ids={before.map((x) => x.id)} />
-                </>
-              }
-            >
-              {minimum.map((item, i) => (
-                <Row
-                  key={item.id}
-                  t={item}
-                  n={i + 1}
-                  target={i === minimum.length - 1}
-                  locale={locale}
-                  m={msg}
-                />
-              ))}
-            </Thread>
-          </>
-        )}
-      </section>
+            </p>
 
-      {/* EVERY official teaser and trailer, small, in campaign order, each a
-          direct link to YouTube. Nothing is embedded, so nothing third-party
-          loads unless a reader actually goes there. */}
-      <section className="title-section" aria-labelledby="trailer-heading">
-        <h2 id="trailer-heading">{t("title.trailer")}</h2>
-        <Trailers videos={videos} />
-      </section>
+            {/* Never a flat list. One recommendation can cost a hundred hours and
+                another can cost nothing, and a bullet each makes them look equal.
 
-      {/**
-       * THE STONE THIS FILM INTRODUCES.
-       *
-       * Six of the 167 titles have one. A viewer is handed six objects across
-       * eleven years and expected to work out that the blue cube, the sceptre,
-       * the red smoke, the orb, the necklace and the orange rock are the same
-       * kind of thing — and nothing on screen says so until the gauntlet.
-       */}
-      {stone && (
-        <section className="title-section stone-panel" aria-labelledby="stone-heading">
-          <h2 id="stone-heading">{t("title.stoneHeading")}</h2>
-          <div className="stone">
+                The class is load-bearing for the tests: R13 used to find its
+                subject by scanning every <li> on the page, which worked until the
+                editor's note grew a list of the titles it mentions and one of
+                those chips started matching first. */}
             {/**
-             * Through `SafeImage`, and the reason is the CDN.
+             * A BILL, NOT A BULLET LIST.
              *
-             * A plain tag makes the BROWSER fetch it, which sends a `Referer`
-             * of this site — and Wikia's CDN rejects hotlinks, intermittently,
-             * with a 404. The stone rendered on one load and vanished on the
-             * next, which is exactly the "the images don't show" report.
+             * This section answers one question — is this detour worth it — and
+             * the answer is a price. Blade costs two hours and Marvel's Inhumans
+             * costs a hundred and fourteen, and the old markup gave them a bullet
+             * each and ran the numbers together in prose, which is the exact
+             * failure the comment above it warned about and did not fix.
              *
-             * `SafeImage` sends no Referer at all, which Wikia accepts, and
-             * falls back through two image proxies if it ever stops.
+             * So it is set as a ledger: what you are buying on the left, what it
+             * costs on the right, hairline between rows, figures in tabular
+             * numerals so the column reads as a column. Anything with
+             * prerequisites carries them underneath as the reason for its price.
+             *
+             * NO RED. The palette spends red on exactly five things and a price
+             * that is merely large is not one of them — the number is loud enough
+             * set in the same ink as everything else.
              */}
-            <SafeImage
-              className="stone-art"
-              sources={imageSources(stone.image, 342)}
-              alt=""
-              width={300}
-              height={300}
-              sizes="(max-width: 48rem) 26vw, 160px"
-              loading="lazy"
-            />
-            <div className="stone-body">
-              <p className="stone-name">{locale === "ar" ? stone.nameAr : stone.nameEn}</p>
-              <p className="stone-vessel">{locale === "ar" ? stone.vesselAr : stone.vesselEn}</p>
-              <p className="stone-power">{locale === "ar" ? stone.powerAr : stone.powerEn}</p>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {cast.length > 0 && (
-        <section className="title-section" aria-labelledby="cast-heading">
-          <h2 id="cast-heading">{t("title.cast")}</h2>
-
-          {/**
-           * THE DIRECTOR SITS WITH THE CAST, ABOVE IT, BEHIND A RULE.
-           *
-           * It was up in the hero, which put it a long way from the only other
-           * list of people on the page. These are all the people who made the
-           * thing; the split says which of them made it and which are in it,
-           * without turning one credit into its own section.
-           */}
-          {authors.names.length > 0 && (
-            <div className="authorship">
-              <span className="authorship-role">
-                {t(`title.${authors.role === "creator" ? "createdBy" : "directedBy"}`)}
-              </span>
-              <ul className="author-list" role="list">
-                {authors.names.map((name, i) => (
-                  <li key={name}>
-                    <Portrait src={authors.photos[i] ?? null} alt="" />
-                    <span className="author-name">{name}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-
-          <h3 className="cast-subhead">{t("title.starring")}</h3>
-          {/* Ten, then the rest behind a disclosure. Every credit is still in
-              the markup — see the component for why that matters. */}
-          <Collapsible hidden={cast.length - CAST_SHOWN} label={t("title.showMore", { n: cast.length - CAST_SHOWN })}>
-            <ul className="cast-rail" role="list" data-shown={CAST_SHOWN}>
-              {cast.map((c) => (
-                <li key={`${c.actor}-${c.character}`} className="cast-credit">
-                  <Portrait src={c.actorPhoto} alt="" />
-                  <span className="cast-actor">{c.actor}</span>
-                  <span className="cast-character">{c.character}</span>
+            <ul className="rec-list">
+              {recommendations.map(({ rec, via, cost }) => (
+                <li key={rec.id} className="rec-row">
+                  {/* The poster too: a row of bare titles read as a footnote,
+                    and a reader deciding on a detour wants to see it. */}
+                  <Link
+                    className="rec-poster"
+                    href={`/${locale}/path/${rec.id}`}
+                    tabIndex={-1}
+                    aria-hidden="true"
+                  >
+                    <Poster
+                      title={rec}
+                      posterPath={posterOf(rec.id)}
+                      size="panel"
+                      locale={locale}
+                    />
+                  </Link>
+                  <span className="rec-main">
+                    <Link
+                      className="rec-title"
+                      href={`/${locale}/path/${rec.id}`}
+                    >
+                      <bdi lang="en">{rec.titleEn}</bdi>
+                    </Link>{" "}
+                    {/* REAL SPACES BETWEEN THE FACTS, not only the CSS middot.
+                        Flex gaps and a `::before` separator look right and read
+                        as one word to anything that walks the text: without
+                        these the row is "2002legacy", which is what a screen
+                        reader announces and what the render tests parse. */}
+                    <span className="rec-meta">
+                      {/* Same bidi isolation as the thread panels — a `dir` here
+                          would flip start/end and break in the AR locale. */}
+                      <bdi lang="ar">{rec.titleAr}</bdi>{" "}
+                      <span className="tabular">
+                        {rec.releaseDate.slice(0, 4)}
+                      </span>{" "}
+                      <span>{msg.universe(rec.universe)}</span>{" "}
+                      {seasonLabel(rec, msg) && (
+                        <span>{seasonLabel(rec, msg)}</span>
+                      )}{" "}
+                      {rec.optional && <span>{t("title.optional")}</span>}{" "}
+                      {via.id !== target.id && (
+                        <span>
+                          {t("path.suggestedBy", { title: via.titleEn })}
+                        </span>
+                      )}
+                    </span>
+                  </span>
+                  {/* THE PRICE IS THE WHOLE COST, not just the homework: what the
+                      reader spends is this title plus anything it drags in. */}
+                  <span className="rec-price">
+                    <bdi>{totalRuntime([rec, ...cost], msg)}</bdi>
+                  </span>
+                  {cost.length > 0 && (
+                    <p className="rec-needs">
+                      {/* Runtime leads. "1 title" for Agents of S.H.I.E.L.D. reads
+                          cheaper than "2 titles" for the Blade films while costing
+                          about 25× the hours — the count is the wrong headline. */}
+                      {t("path.needsFirst", {
+                        list: cost
+                          .map((c) => {
+                            const s = seasonLabel(c, msg);
+                            return s ? `${c.titleEn} (${s})` : c.titleEn;
+                          })
+                          .join(", "),
+                        cost: formatCost(cost, msg),
+                      })}
+                    </p>
+                  )}
                 </li>
               ))}
             </ul>
-          </Collapsible>
-        </section>
-      )}
+          </section>
+        )}
+      </div>
 
-      {/**
-       * THE EPISODES — a still and a name each, which is what a season IS.
-       *
-       * The page said "9 episodes, 5h 47m" and stopped. That is a receipt, not
-       * a look at the thing: it tells you what a season costs and nothing about
-       * what is in it. Every streaming service shows this list because it is
-       * the only view that answers "what am I actually about to watch".
-       *
-       * NO SYNOPSES, deliberately. An episode overview is a spoiler with a
-       * title on it, and this whole site is built on refusing those — the
-       * title lines are spoiler-safe by rule and the shield exists for the rest.
-       * A still and a name say what an episode is without saying what happens.
-       *
-       * Collapsed past ten, the same as the cast and the trailers, because a
-       * seven-season node would otherwise bury everything under it.
-       */}
-      {episodes.length > 0 && (
-        <section className="title-section" aria-labelledby="eps-heading">
-          <h2 id="eps-heading">{t("title.episodes", { n: episodes.length })}</h2>
-          {/* Ten, then the rest behind the same disclosure the cast uses —
-              every episode stays in the markup, and CSS hides the overflow. */}
-          <Collapsible
-            hidden={episodes.length - EPISODES_SHOWN}
-            label={t("title.showMore", { n: episodes.length - EPISODES_SHOWN })}
+      {/* TAB 2: EVERYTHING ABOUT THE TITLE ITSELF. Hidden until opened, or
+          until find-in-page lands in it. */}
+      <div
+        id="panel-details"
+        role="tabpanel"
+        aria-labelledby="panel-details-tab"
+        hidden={"until-found" as unknown as boolean}
+      >
+        {/* EVERY official teaser and trailer, small, in campaign order, each a
+            direct link to YouTube. Nothing is embedded, so nothing third-party
+            loads unless a reader actually goes there. */}
+        <section className="title-section" aria-labelledby="trailer-heading">
+          <h2 id="trailer-heading">{t("title.trailer")}</h2>
+          <Trailers videos={videos} />
+        </section>
+
+        {/**
+         * THE STONE THIS FILM INTRODUCES.
+         *
+         * Six of the 167 titles have one. A viewer is handed six objects across
+         * eleven years and expected to work out that the blue cube, the sceptre,
+         * the red smoke, the orb, the necklace and the orange rock are the same
+         * kind of thing — and nothing on screen says so until the gauntlet.
+         */}
+        {stone && (
+          <section
+            className="title-section stone-panel"
+            aria-labelledby="stone-heading"
           >
-            <ol className="episode-grid" role="list" data-shown={EPISODES_SHOWN}>
-              {episodes.map((ep) => (
-                <li key={`${ep.season}x${ep.number}`}>
-                  <span className="episode-still">
-                    {ep.still ? (
-                      /**
-                       * `unoptimized`, like every other image here — this one
-                       * was missed when the rest moved off Vercel's optimiser,
-                       * so all 1,934 episode stills kept requesting a quota
-                       * that was already spent and rendered as nothing.
-                       *
-                       * And NOT through `remoteSrc`: that maps a TMDB path
-                       * onto the POSTER width ladder, which would ask for
-                       * w342. Stills are published at w92/w185/w300/original
-                       * and a poster width 404s on them. w300 is already the
-                       * right size, so the URL is used as written — `exact`.
-                       */
-                      <SafeImage
-                        sources={imageSources(`https://image.tmdb.org/t/p/w300${ep.still}`, 300, [], {
-                          exact: true,
-                        })}
-                        fallback={<span className="episode-still-empty" aria-hidden="true" />}
-                        alt=""
-                        width={300}
-                        height={169}
-                        sizes="(max-width: 48rem) 45vw, 220px"
-                        loading="lazy"
+            <h2 id="stone-heading">{t("title.stoneHeading")}</h2>
+            <div className="stone">
+              {/**
+               * Through `SafeImage`, and the reason is the CDN.
+               *
+               * A plain tag makes the BROWSER fetch it, which sends a `Referer`
+               * of this site — and Wikia's CDN rejects hotlinks, intermittently,
+               * with a 404. The stone rendered on one load and vanished on the
+               * next, which is exactly the "the images don't show" report.
+               *
+               * `SafeImage` sends no Referer at all, which Wikia accepts, and
+               * falls back through two image proxies if it ever stops.
+               */}
+              <SafeImage
+                className="stone-art"
+                sources={imageSources(stone.image, 342)}
+                alt=""
+                width={300}
+                height={300}
+                sizes="(max-width: 48rem) 26vw, 160px"
+                loading="lazy"
+              />
+              <div className="stone-body">
+                <p className="stone-name">
+                  {locale === "ar" ? stone.nameAr : stone.nameEn}
+                </p>
+                <p className="stone-vessel">
+                  {locale === "ar" ? stone.vesselAr : stone.vesselEn}
+                </p>
+                <p className="stone-power">
+                  {locale === "ar" ? stone.powerAr : stone.powerEn}
+                </p>
+              </div>
+            </div>
+          </section>
+        )}
+
+        {cast.length > 0 && (
+          <section className="title-section" aria-labelledby="cast-heading">
+            <h2 id="cast-heading">{t("title.cast")}</h2>
+
+            {/**
+             * THE DIRECTOR SITS WITH THE CAST, ABOVE IT, BEHIND A RULE.
+             *
+             * It was up in the hero, which put it a long way from the only other
+             * list of people on the page. These are all the people who made the
+             * thing; the split says which of them made it and which are in it,
+             * without turning one credit into its own section.
+             */}
+            {authors.names.length > 0 && (
+              <div className="authorship">
+                <span className="authorship-role">
+                  {t(
+                    `title.${authors.role === "creator" ? "createdBy" : "directedBy"}`,
+                  )}
+                </span>
+                <ul className="author-list" role="list">
+                  {authors.names.map((name, i) => (
+                    <li key={name}>
+                      <Portrait src={authors.photos[i] ?? null} alt="" />
+                      <span className="author-name">{name}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            <h3 className="cast-subhead">{t("title.starring")}</h3>
+            {/* Ten, then the rest behind a disclosure. Every credit is still in
+                the markup — see the component for why that matters. */}
+            <Collapsible
+              hidden={cast.length - CAST_SHOWN}
+              label={t("title.showMore", { n: cast.length - CAST_SHOWN })}
+            >
+              <ul className="cast-rail" role="list" data-shown={CAST_SHOWN}>
+                {cast.map((c) => (
+                  <li key={`${c.actor}-${c.character}`} className="cast-credit">
+                    <Portrait src={c.actorPhoto} alt="" />
+                    <span className="cast-actor">{c.actor}</span>
+                    <span className="cast-character">{c.character}</span>
+                  </li>
+                ))}
+              </ul>
+            </Collapsible>
+          </section>
+        )}
+
+        {/**
+         * THE EPISODES — a still and a name each, which is what a season IS.
+         *
+         * The page said "9 episodes, 5h 47m" and stopped. That is a receipt, not
+         * a look at the thing: it tells you what a season costs and nothing about
+         * what is in it. Every streaming service shows this list because it is
+         * the only view that answers "what am I actually about to watch".
+         *
+         * NO SYNOPSES, deliberately. An episode overview is a spoiler with a
+         * title on it, and this whole site is built on refusing those — the
+         * title lines are spoiler-safe by rule and the shield exists for the rest.
+         * A still and a name say what an episode is without saying what happens.
+         *
+         * Collapsed past ten, the same as the cast and the trailers, because a
+         * seven-season node would otherwise bury everything under it.
+         */}
+        {episodes.length > 0 && (
+          <section className="title-section" aria-labelledby="eps-heading">
+            <h2 id="eps-heading">
+              {t("title.episodes", { n: episodes.length })}
+            </h2>
+            {/* Ten, then the rest behind the same disclosure the cast uses —
+                every episode stays in the markup, and CSS hides the overflow. */}
+            <Collapsible
+              hidden={episodes.length - EPISODES_SHOWN}
+              label={t("title.showMore", {
+                n: episodes.length - EPISODES_SHOWN,
+              })}
+            >
+              <ol
+                className="episode-grid"
+                role="list"
+                data-shown={EPISODES_SHOWN}
+              >
+                {episodes.map((ep) => (
+                  <li key={`${ep.season}x${ep.number}`}>
+                    <span className="episode-still">
+                      {ep.still ? (
+                        /**
+                         * `unoptimized`, like every other image here — this one
+                         * was missed when the rest moved off Vercel's optimiser,
+                         * so all 1,934 episode stills kept requesting a quota
+                         * that was already spent and rendered as nothing.
+                         *
+                         * And NOT through `remoteSrc`: that maps a TMDB path
+                         * onto the POSTER width ladder, which would ask for
+                         * w342. Stills are published at w92/w185/w300/original
+                         * and a poster width 404s on them. w300 is already the
+                         * right size, so the URL is used as written — `exact`.
+                         */
+                        <SafeImage
+                          sources={imageSources(
+                            `https://image.tmdb.org/t/p/w300${ep.still}`,
+                            300,
+                            [],
+                            {
+                              exact: true,
+                            },
+                          )}
+                          fallback={
+                            <span
+                              className="episode-still-empty"
+                              aria-hidden="true"
+                            />
+                          }
+                          alt=""
+                          width={300}
+                          height={169}
+                          sizes="(max-width: 48rem) 45vw, 220px"
+                          loading="lazy"
+                        />
+                      ) : (
+                        <span
+                          className="episode-still-empty"
+                          aria-hidden="true"
+                        />
+                      )}
+                      <span className="episode-number tabular">
+                        {ep.season}×{ep.number}
+                      </span>
+                    </span>
+                    <span className="episode-name">{ep.name}</span>
+                    {/* Minutes, and only where TMDB actually has them. A missing
+                        runtime prints nothing rather than the show average, which
+                        would look like a fact and be a guess.
+
+                        NOT `tabular` — see the note on the runtime above. That
+                        class is Plex Mono, which has no Arabic coverage, and a
+                        formatted runtime is a phrase, not a digit column. */}
+                    {ep.runtime !== null && (
+                      <span className="episode-runtime">
+                        <bdi>{formatRuntimeIntl(ep.runtime, msg)}</bdi>
+                      </span>
+                    )}
+                  </li>
+                ))}
+              </ol>
+            </Collapsible>
+          </section>
+        )}
+
+        {/* Characters, linked. The title page and the character page read the
+            same relation from two directions, and C16 asserts they agree. */}
+        {inThis.length > 0 && (
+          <section className="title-section" aria-labelledby="chars-heading">
+            <h2 id="chars-heading">{t("characters.inThisTitle")}</h2>
+            {/* Circular, overlapping, and each one lifts clear of the row on
+                hover. A rank of faces reads as a cast in a way a row of text
+                chips never did. */}
+            <ul className="face-stack" role="list">
+              {inThis.map((c) => (
+                <li key={c.id}>
+                  <Link
+                    className="face-stack-item"
+                    href={`/${locale}/characters/${c.id}`}
+                  >
+                    {/* THE ONE PLACE THE SPLIT BELONGS. On a project page the question
+                        is "who is in this", and for No Way Home the answer is three
+                        Peter Parkers whose names are near-identical. A half-and-half
+                        frame separates them at a glance, which is the only place that
+                        distinction has to be made instantly. */}
+                    {c.performerOf ? (
+                      <SplitAvatar
+                        characterSrc={
+                          characterOf(c.performerOf.character)?.image ?? null
+                        }
+                        actorSrc={c.image}
+                        name={locale === "ar" ? c.nameAr : c.nameEn}
                       />
                     ) : (
-                      <span className="episode-still-empty" aria-hidden="true" />
+                      <Avatar
+                        src={c.image}
+                        name={locale === "ar" ? c.nameAr : c.nameEn}
+                      />
                     )}
-                    <span className="episode-number tabular">
-                      {ep.season}×{ep.number}
+                    <span className="face-stack-name">
+                      {locale === "ar" ? c.nameAr : c.nameEn}
                     </span>
-                  </span>
-                  <span className="episode-name">{ep.name}</span>
-                  {/* Minutes, and only where TMDB actually has them. A missing
-                      runtime prints nothing rather than the show average, which
-                      would look like a fact and be a guess.
-
-                      NOT `tabular` — see the note on the runtime above. That
-                      class is Plex Mono, which has no Arabic coverage, and a
-                      formatted runtime is a phrase, not a digit column. */}
-                  {ep.runtime !== null && (
-                    <span className="episode-runtime">
-                      <bdi>{formatRuntimeIntl(ep.runtime, msg)}</bdi>
-                    </span>
-                  )}
+                  </Link>
                 </li>
               ))}
-            </ol>
-          </Collapsible>
-        </section>
-      )}
+            </ul>
+          </section>
+        )}
 
-      {/* Characters, linked. The title page and the character page read the
-          same relation from two directions, and C16 asserts they agree. */}
-      {inThis.length > 0 && (
-        <section className="title-section" aria-labelledby="chars-heading">
-          <h2 id="chars-heading">{t("characters.inThisTitle")}</h2>
-          {/* Circular, overlapping, and each one lifts clear of the row on
-              hover. A rank of faces reads as a cast in a way a row of text
-              chips never did. */}
-          <ul className="face-stack" role="list">
-            {inThis.map((c) => (
-              <li key={c.id}>
-                <Link className="face-stack-item" href={`/${locale}/characters/${c.id}`}>
-                  {/* THE ONE PLACE THE SPLIT BELONGS. On a project page the question
-                      is "who is in this", and for No Way Home the answer is three
-                      Peter Parkers whose names are near-identical. A half-and-half
-                      frame separates them at a glance, which is the only place that
-                      distinction has to be made instantly. */}
-                  {c.performerOf ? (
-                    <SplitAvatar
-                      characterSrc={characterOf(c.performerOf.character)?.image ?? null}
-                      actorSrc={c.image}
-                      name={locale === "ar" ? c.nameAr : c.nameEn}
-                    />
-                  ) : (
-                    <Avatar src={c.image} name={locale === "ar" ? c.nameAr : c.nameEn} />
-                  )}
-                  <span className="face-stack-name">
-                    {locale === "ar" ? c.nameAr : c.nameEn}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+        {gallery.length > 1 && (
+          <section className="title-section" aria-labelledby="gallery-heading">
+            <h2 id="gallery-heading">{t("title.gallery")}</h2>
+            {/* Prose containing a number, not a data field: it reads
+                "8 ملصقات" in Arabic. R21 again, third instance. */}
+            <p className="section-lede section-count">
+              {t("title.galleryCount", { n: gallery.length })}
+            </p>
+            <Gallery posters={gallery} title={target.titleEn} />
+          </section>
+        )}
 
-      {gallery.length > 1 && (
-        <section className="title-section" aria-labelledby="gallery-heading">
-          <h2 id="gallery-heading">{t("title.gallery")}</h2>
-          {/* Prose containing a number, not a data field: it reads
-              "8 ملصقات" in Arabic. R21 again, third instance. */}
-          <p className="section-lede section-count">
-            {t("title.galleryCount", { n: gallery.length })}
-          </p>
-          <Gallery posters={gallery} title={target.titleEn} />
-        </section>
-      )}
-
-      <WhereToWatch providers={providersGlobalOf(target.id)} />
-
-      {recommended.length > 0 && (
-        <>
-          <h2 id="more-heading">{t("path.recommendedHeading")}</h2>
-          {/* The MARGINAL cost is the headline, because that is the number a
-              user actually decides on. The grand total is secondary. */}
-          <p>
-            <bdi>
-              {t("path.moreCount", { n: recommended.length })} ·{" "}
-              {totalRuntime(recommended, msg)}
-            </bdi>{" "}
-            {t("path.notRequired")}
-          </p>
-          <p>
-            <bdi>
-              {t("path.fullExperience", {
-                /* Everything before the target, like every other count on
-                   this page. `full` ends with the target itself. */
-                n: full.length - 1,
-                runtime: totalRuntime(full.slice(0, -1), msg),
-              })}
-            </bdi>
-          </p>
-
-          {/* Never a flat list. One recommendation can cost a hundred hours and
-              another can cost nothing, and a bullet each makes them look equal.
-
-              The class is load-bearing for the tests: R13 used to find its
-              subject by scanning every <li> on the page, which worked until the
-              editor's note grew a list of the titles it mentions and one of
-              those chips started matching first. */}
-          {/**
-           * A BILL, NOT A BULLET LIST.
-           *
-           * This section answers one question — is this detour worth it — and
-           * the answer is a price. Blade costs two hours and Marvel's Inhumans
-           * costs a hundred and fourteen, and the old markup gave them a bullet
-           * each and ran the numbers together in prose, which is the exact
-           * failure the comment above it warned about and did not fix.
-           *
-           * So it is set as a ledger: what you are buying on the left, what it
-           * costs on the right, hairline between rows, figures in tabular
-           * numerals so the column reads as a column. Anything with
-           * prerequisites carries them underneath as the reason for its price.
-           *
-           * NO RED. The palette spends red on exactly five things and a price
-           * that is merely large is not one of them — the number is loud enough
-           * set in the same ink as everything else.
-           */}
-          <ul className="rec-list">
-            {recommendations.map(({ rec, via, cost }) => (
-              <li key={rec.id} className="rec-row">
-                <span className="rec-main">
-                  <Link className="rec-title" href={`/${locale}/path/${rec.id}`}>
-                    <bdi lang="en">{rec.titleEn}</bdi>
-                  </Link>{" "}
-                  {/* REAL SPACES BETWEEN THE FACTS, not only the CSS middot.
-                      Flex gaps and a `::before` separator look right and read
-                      as one word to anything that walks the text: without
-                      these the row is "2002legacy", which is what a screen
-                      reader announces and what the render tests parse. */}
-                  <span className="rec-meta">
-                    {/* Same bidi isolation as the thread panels — a `dir` here
-                        would flip start/end and break in the AR locale. */}
-                    <bdi lang="ar">{rec.titleAr}</bdi>{" "}
-                    <span className="tabular">{rec.releaseDate.slice(0, 4)}</span>{" "}
-                    <span>{msg.universe(rec.universe)}</span>{" "}
-                    {seasonLabel(rec, msg) && <span>{seasonLabel(rec, msg)}</span>}{" "}
-                    {rec.optional && <span>{t("title.optional")}</span>}{" "}
-                    {via.id !== target.id && (
-                      <span>{t("path.suggestedBy", { title: via.titleEn })}</span>
-                    )}
-                  </span>
-                </span>
-                {/* THE PRICE IS THE WHOLE COST, not just the homework: what the
-                    reader spends is this title plus anything it drags in. */}
-                <span className="rec-price">
-                  <bdi>{totalRuntime([rec, ...cost], msg)}</bdi>
-                </span>
-                {cost.length > 0 && (
-                  <p className="rec-needs">
-                    {/* Runtime leads. "1 title" for Agents of S.H.I.E.L.D. reads
-                        cheaper than "2 titles" for the Blade films while costing
-                        about 25× the hours — the count is the wrong headline. */}
-                    {t("path.needsFirst", {
-                      list: cost
-                        .map((c) => {
-                          const s = seasonLabel(c, msg);
-                          return s ? `${c.titleEn} (${s})` : c.titleEn;
-                        })
-                        .join(", "),
-                      cost: formatCost(cost, msg),
-                    })}
-                  </p>
-                )}
-              </li>
-            ))}
-          </ul>
-        </>
-      )}
+        <WhereToWatch providers={providersGlobalOf(target.id)} />
+      </div>
     </main>
   );
 }
@@ -984,7 +1277,10 @@ function ThreadKey({ mcu, other }: { mcu: string; other: string }) {
         {mcu}
       </span>
       <span className="thread-key-item">
-        <span className="thread-key-dot thread-key-dot-branch" aria-hidden="true" />
+        <span
+          className="thread-key-dot thread-key-dot-branch"
+          aria-hidden="true"
+        />
         {other}
       </span>
     </p>
