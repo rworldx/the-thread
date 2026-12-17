@@ -7,6 +7,7 @@ export interface JumpItem {
   id: string;
   label: string;
   /** A count worth knowing before the tap: 38 cast, 12 characters. */
+  /** Unused: tabs carry no counts (they read as noise beside every label). */
   n?: number;
 }
 
@@ -14,6 +15,7 @@ export interface ViewOption {
   /** The id of the server-rendered wrapper this option shows. */
   id: string;
   label: string;
+  /** Unused: tabs carry no counts (they read as noise beside every label). */
   n?: number;
 }
 
@@ -327,9 +329,6 @@ export function PageJump({
             }}
           >
             <span className="page-jump-label">{x.label}</span>
-            {x.n !== undefined && (
-              <span className="page-jump-n tabular">{x.n}</span>
-            )}
           </button>
         ))}
       </div>
@@ -370,9 +369,6 @@ export function PageJump({
                   }}
                 >
                   <span className="page-jump-label">{x.label}</span>
-                  {x.n !== undefined && (
-                    <span className="page-jump-n tabular">{x.n}</span>
-                  )}
                 </a>
               </li>
             ))}
@@ -414,9 +410,6 @@ export function OrderSwitch({
             }}
           />
           <span className="page-jump-label">{x.label}</span>
-          {x.n !== undefined && (
-            <span className="page-jump-n tabular">{x.n}</span>
-          )}
         </label>
       ))}
     </div>
