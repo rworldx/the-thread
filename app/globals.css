@@ -2385,7 +2385,7 @@ a:has(.poster):focus-visible {
   gap: var(--space-2);
   min-block-size: 3.75rem;
   padding: var(--space-2);
-  padding-inline-end: var(--space-3);
+  padding-inline-end: 0.75rem;
   border: 1px solid var(--color-hairline);
   border-radius: var(--radius-control);
   background: var(--color-surface);
@@ -2438,8 +2438,8 @@ a.wtw-provider:focus-visible {
 }
 .wtw-logo {
   flex: none;
-  inline-size: 2.5rem;
-  block-size: 2.5rem;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
   border-radius: 0.5rem;
   object-fit: cover;
   /* Netflix and HBO Max are black squares; on the dark page their edge
@@ -2457,6 +2457,7 @@ a.wtw-provider:focus-visible {
 .wtw-name {
   font-weight: 600;
   font-size: var(--text-sm);
+  white-space: nowrap;
 }
 .wtw-provider[data-first] .wtw-name {
   font-size: var(--text-base, 1rem);
@@ -2465,14 +2466,14 @@ a.wtw-provider:focus-visible {
   font-size: var(--step-data);
   color: var(--color-ink-soft);
 }
-/* The arrow says "this leaves the site" before the click does. It points
-   the way the line reads, and on hover it moves the way it points. */
+/* The arrow says "this leaves the site" before the click does. It is IN the
+   row, centred at the end, never laid over the corner: an absolutely placed
+   arrow sat on long names and on Disney+'s second line. It points the way
+   the line reads, and on hover it moves the way it points. */
 .wtw-out {
-  position: absolute;
-  inset-block-start: 0.45rem;
-  inset-inline-end: 0.45rem;
-  inline-size: 0.8rem;
-  block-size: 0.8rem;
+  flex: none;
+  inline-size: 0.875rem;
+  block-size: 0.875rem;
   color: var(--color-ink-soft);
 }
 .wtw-provider:dir(rtl) .wtw-out {
@@ -2488,6 +2489,19 @@ a.wtw-provider:focus-visible {
   }
   a.wtw-provider:dir(rtl):hover .wtw-out {
     transform: scaleX(-1) translate(2px, -2px);
+  }
+}
+/* BELOW 375px THE ARROW COSTS THE NAME. At 320 the tile is 140px and the
+   arrow pushed "Prime Video" onto two lines and split "StarzPlay" in the
+   middle. The whole tile is the link and the note line still carries an
+   arrow, so here it goes, and the mark steps down a size. */
+@media (max-width: 23.4rem) {
+  .wtw-out {
+    display: none;
+  }
+  .wtw-logo {
+    inline-size: 2rem;
+    block-size: 2rem;
   }
 }
 .wtw-none,
