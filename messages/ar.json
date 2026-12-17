@@ -149,7 +149,7 @@
   "search": {
     "open": "بحث",
     "close": "إغلاق",
-    "label": "ابحث عن عنوان",
+    "label": "ابحث باسم العمل",
     "placeholder": "ابحث عن عمل أو شخصية…",
     "hint": "اكتب اسم عمل أو شخصية.",
     "resultCount": "{n, plural, =0 {لا نتائج} zero {لا نتائج} one {نتيجة واحدة} two {نتيجتان} few {# نتائج} many {# نتيجة} other {# نتيجة}}",
@@ -184,14 +184,14 @@
     "hiddenCount": "{n, plural, one {عمل واحد مخفي} two {عملان مخفيان} few {# أعمال مخفية} many {# عملًا مخفيًا} other {# عمل مخفي}}"
   },
   "home": {
-    "newTitle": "كل هذا جديد عليّ",
-    "newBody": "{n, plural, zero {لا عناوين} one {عنوان واحد} two {عنوانان} few {# عناوين} many {# عنوانًا} other {# عنوان}} بترتيب العرض · نحو {hours} ساعة",
+    "newTitle": "أول مرة أتابع مارفل",
+    "newBody": "{n, plural, zero {لا أعمال} one {عمل واحد} two {عملان} few {# أعمال} many {# عملًا} other {# عمل}} بترتيب العرض · نحو {hours} ساعة",
     "newCta": "ابدأ من هنا",
-    "knowTitle": "في بالي عمل بعينه",
+    "knowTitle": "في بالي عمل محدد",
     "universesHeading": "كل الأكوان",
     "seeThread": "اعرض الخيط كاملًا",
     "doorsHeadingA": "أمسك طرف الخيط.",
-    "doorsHeadingB": "وشاهده بالترتيب."
+    "doorsHeadingB": "والباقي علينا."
   },
   "previously": {
     "heading": "…في الحلقة السابقة",
