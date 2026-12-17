@@ -2079,8 +2079,10 @@ a:has(.poster):focus-visible {
   align-items: flex-start;
   text-align: start;
 }
+/* 20ch: room for "Pick up the thread." on one line at desktop size, so the
+   headline is two sentences on two lines. Narrower screens wrap it. */
 .hero-display {
-  max-inline-size: 14ch;
+  max-inline-size: 20ch;
 }
 /* Each sentence on its own line. See the component for why this is structural
    rather than a per-script measure. */
