@@ -39,7 +39,12 @@ export function Collapsible({
   /** Extra class on the wrapper, for a list that sets its own cut. */
   className?: string;
 }) {
-  if (hidden <= 0) return <>{children}</>;
+  /* Nothing to fold: no button, but the wrapper stays when it has a class,
+     because callers hang layout on it (the trailers' container query). With
+     three videos the bare list lost its container and fell back to two huge
+     columns. */
+  if (hidden <= 0)
+    return className ? <div className={className}>{children}</div> : <>{children}</>;
 
   return (
     <div className={className ? `collapsible ${className}` : "collapsible"}>
