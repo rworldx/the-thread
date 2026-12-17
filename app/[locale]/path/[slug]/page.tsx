@@ -90,7 +90,10 @@ import { Reveals } from "@/app/components/reveals";
     is a wall between the reader and the rest of the page. */
 /* Ten, matching the cast rail. Past that it is an archive, not a list. */
 const EPISODES_SHOWN = 10;
-const CAST_SHOWN = 10;
+/* Two rows at the narrowest grid (three a row on a phone). Wider screens show
+   two rows of four, five or six, in CSS; this only decides whether there is a
+   control at all. */
+const CAST_MIN_SHOWN = 6;
 /* TMDB publishes backdrops at w300, w780, w1280 and original; the loader's
    width scale is the poster one, so this size is asked for exactly. w780:
    the still is faded to under half strength, where w1280's extra detail is
@@ -1004,11 +1007,14 @@ export default async function PathPage({ params }: Params) {
 
               <div className="cast-starring">
                 <h3 className="cast-subhead">{t("title.starring")}</h3>
-                {/* Ten, then the rest behind a disclosure. Every credit is still in
-                the markup — see the component for why that matters. */}
+                {/* Two rows, then the rest behind a disclosure. How many that is
+                depends on the width (see .cast-rail), so the control names the
+                whole cast rather than a count of hidden ones it cannot know.
+                Every credit is still in the markup. */}
                 <Collapsible
-                  hidden={cast.length - CAST_SHOWN}
-                  label={t("title.showMore", { n: cast.length - CAST_SHOWN })}
+                  hidden={cast.length - CAST_MIN_SHOWN}
+                  label={t("title.showAllCast", { n: cast.length })}
+                  openLabel={t("title.showFewer")}
                 >
                   <CastViewer
                     items={cast.map((c) => {
@@ -1024,7 +1030,7 @@ export default async function PathPage({ params }: Params) {
                     <ul
                       className="cast-rail"
                       role="list"
-                      data-shown={CAST_SHOWN}
+                      data-shown="2 rows"
                     >
                       {cast.map((c, i) => (
                         <li

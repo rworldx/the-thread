@@ -25,6 +25,7 @@ export function Collapsible({
   children,
   hidden,
   label,
+  openLabel,
 }: {
   /** The complete list. Every item, always. */
   children: ReactNode;
@@ -32,6 +33,8 @@ export function Collapsible({
   hidden: number;
   /** "+30 more", already translated and pluralised by the caller. */
   label: string;
+  /** What the control says once open ("Show fewer"). Omit to keep `label`. */
+  openLabel?: string;
 }) {
   if (hidden <= 0) return <>{children}</>;
 
@@ -41,7 +44,18 @@ export function Collapsible({
       {/* AFTER the list in the DOM, which is also where it belongs on screen:
           the control that reveals more sits at the end of what it reveals. */}
       <details className="collapsible-more">
-        <summary>{label}</summary>
+        <summary>
+          {openLabel ? (
+            <>
+              {/* Both in the markup, one shown: the summary is server-rendered
+                  and the open state is CSS (`[open]`), so no hydration. */}
+              <span className="collapsible-closed">{label}</span>
+              <span className="collapsible-open">{openLabel}</span>
+            </>
+          ) : (
+            label
+          )}
+        </summary>
       </details>
     </div>
   );

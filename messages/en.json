@@ -89,7 +89,9 @@
     "starring": "Starring",
     "stoneHeading": "The Infinity Stone this one introduces",
     "episodes": "{n} episodes",
-    "watchEssentials": "Watch {n, plural, one {this essential} other {these # essentials}} first"
+    "watchEssentials": "Watch {n, plural, one {this essential} other {these # essentials}} first",
+    "showAllCast": "Show all {n}",
+    "showFewer": "Show fewer"
   },
   "editorNote": {
     "signature": "- Ed."

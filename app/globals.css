@@ -3438,20 +3438,84 @@ a:has(.portrait):focus-visible {
  * all. The tiles keep their size, so nothing about the design changes except
  * that you can see it.
  */
+/**
+ * TWO ROWS, THEN A BUTTON.
+ *
+ * Endgame credits 36 people, and on a phone that was twelve rows and 3,178px
+ * of faces between the reader and everything below. The "Show more" control
+ * was there and did nothing: the generic rule reaches `.collapsible > ul`,
+ * and this list sits one wrapper deeper, inside the cast viewer.
+ *
+ * So the columns are FIXED per width of the column itself (a container query,
+ * because beside the director the cast gets less than the page), and the
+ * cut is two of those rows: 3, 4, 5 or 6 a row, so 6, 8, 10 or 12 shown.
+ */
+.cast-starring {
+  container: cast / inline-size;
+}
 .cast-rail {
+  --cast-cols: 3;
   list-style: none;
   margin: 0;
   padding: 0 0 var(--space-3);
   display: grid;
-  /* Floors in rem, not vw: the vw clamp resolved to 171px on a 390px phone,
-     two giant portraits a row and 2,100px of scrolling for forty names.
-     Three a row on a phone, wider plates from a tablet up. */
-  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  grid-template-columns: repeat(var(--cast-cols), minmax(0, 1fr));
   gap: var(--space-4) var(--space-3);
 }
-@media (min-width: 48rem) {
+@container cast (min-width: 30rem) {
   .cast-rail {
-    grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+    --cast-cols: 4;
+  }
+}
+@container cast (min-width: 42rem) {
+  .cast-rail {
+    --cast-cols: 5;
+  }
+}
+@container cast (min-width: 54rem) {
+  .cast-rail {
+    --cast-cols: 6;
+  }
+}
+.cast-starring .collapsible:not(:has(> .collapsible-more[open]))
+  .cast-rail
+  > li:nth-child(n + 7) {
+  display: none;
+}
+.cast-starring .collapsible-more {
+  display: none;
+}
+.cast-starring .collapsible:has(.cast-rail > li:nth-child(7)) > .collapsible-more {
+  display: block;
+}
+@container cast (min-width: 30rem) {
+  .cast-starring .collapsible:not(:has(> .collapsible-more[open]))
+    .cast-rail
+    > li:nth-child(-n + 8) {
+    display: revert;
+  }
+  .cast-starring .collapsible:not(:has(.cast-rail > li:nth-child(9))) > .collapsible-more {
+    display: none;
+  }
+}
+@container cast (min-width: 42rem) {
+  .cast-starring .collapsible:not(:has(> .collapsible-more[open]))
+    .cast-rail
+    > li:nth-child(-n + 10) {
+    display: revert;
+  }
+  .cast-starring .collapsible:not(:has(.cast-rail > li:nth-child(11))) > .collapsible-more {
+    display: none;
+  }
+}
+@container cast (min-width: 54rem) {
+  .cast-starring .collapsible:not(:has(> .collapsible-more[open]))
+    .cast-rail
+    > li:nth-child(-n + 12) {
+    display: revert;
+  }
+  .cast-starring .collapsible:not(:has(.cast-rail > li:nth-child(13))) > .collapsible-more {
+    display: none;
   }
 }
 .cast-credit {
@@ -6205,6 +6269,13 @@ body > footer {
 }
 .collapsible-more[open] > summary::after {
   transform: rotate(-135deg);
+}
+.collapsible-more .collapsible-open,
+.collapsible-more[open] .collapsible-closed {
+  display: none;
+}
+.collapsible-more[open] .collapsible-open {
+  display: inline;
 }
 .collapsible-more > summary:hover {
   color: var(--color-ink);
