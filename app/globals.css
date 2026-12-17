@@ -7098,12 +7098,14 @@ details[open] .episode-grid[data-shown="10"] > li:nth-child(n + 11) {
   content: "";
   position: absolute;
   inset-inline: -0.2em -0.3em;
-  inset-block-end: -0.12em;
-  block-size: 0.5em;
+  inset-block-end: -0.16em;
+  /* Taller than the stroke itself, so the press, the drift and the flick at
+     the end have room; the mask is stretched to the words, not the row. */
+  block-size: 0.6em;
   background: var(--color-red);
   pointer-events: none;
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 16' preserveAspectRatio='none'%3E%3Cpath d='M3 10.6C28 8.4 54 7.2 86 8.4 120 9.8 150 6.4 186 6.6 224 6.8 256 9.2 297 5.4 298.6 5.3 299.4 7 298 7.8 258 12 224 10.4 186 10.2 152 10 122 13.4 86 12.4 56 11.6 30 12.6 4.4 13.6 2 13.7 1.4 10.8 3 10.6Z' fill='black'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 16' preserveAspectRatio='none'%3E%3Cpath d='M3 10.6C28 8.4 54 7.2 86 8.4 120 9.8 150 6.4 186 6.6 224 6.8 256 9.2 297 5.4 298.6 5.3 299.4 7 298 7.8 258 12 224 10.4 186 10.2 152 10 122 13.4 86 12.4 56 11.6 30 12.6 4.4 13.6 2 13.7 1.4 10.8 3 10.6Z' fill='black'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 20' preserveAspectRatio='none'%3E%3Cpath d='M5 13.2C22 11.9 44 11.2 70 11.5 C98 11.8 120 10.6 150 10.4 C182 10.2 206 11.1 236 10.3C264 9.6 292 9.4 318 9.1 C344 8.8 364 8.2 382 6.9 C388 6.4 393 5.2 396.5 4.1C397.6 3.8 398.4 4.6 397.6 5.4 C394 7.4 389 9 383 9.7C364 11.4 344 11.4 318 11.6 C292 11.8 266 12 238 12.9 C208 13.9 184 13.2 152 13.5C122 13.8 98 14.9 70 15.3 C46 15.7 24 16.2 7.5 17.1C3.6 17.3 2.2 13.6 5 13.2Z' fill='black'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 20' preserveAspectRatio='none'%3E%3Cpath d='M5 13.2C22 11.9 44 11.2 70 11.5 C98 11.8 120 10.6 150 10.4 C182 10.2 206 11.1 236 10.3C264 9.6 292 9.4 318 9.1 C344 8.8 364 8.2 382 6.9 C388 6.4 393 5.2 396.5 4.1C397.6 3.8 398.4 4.6 397.6 5.4 C394 7.4 389 9 383 9.7C364 11.4 344 11.4 318 11.6 C292 11.8 266 12 238 12.9 C208 13.9 184 13.2 152 13.5C122 13.8 98 14.9 70 15.3 C46 15.7 24 16.2 7.5 17.1C3.6 17.3 2.2 13.6 5 13.2Z' fill='black'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
 /* Drawn in the reading direction: in Arabic the pen starts on the right. */
 .title-answer-jump:dir(rtl) strong::after {
