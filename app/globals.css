@@ -8303,12 +8303,19 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
    things and "you are here" is not one of them.
 
    Sticky directly under the site header, so it is there wherever the reader
-   is in a ninety-title order. One line at every width: on a phone the line
-   scrolls sideways under a soft edge rather than wrapping into a block that
-   would eat a third of the screen.
+   is in a ninety-title order. Two rows while Details is open: the tabs, which
+   never scroll, and under them that tab's section links, which scroll
+   sideways under a soft edge rather than wrapping into a block.
    =========================================================================== */
 :root {
-  --jump-h: 2.75rem;
+  --jump-tabs-h: 2.75rem;
+  --jump-links-h: 2.75rem;
+  --jump-h: var(--jump-tabs-h);
+}
+/* The bar is two rows while Details is open, and every offset that clears it
+   (scroll padding, the island's dock) reads this one variable. */
+:root:has(.page-jump[data-links]) {
+  --jump-h: calc(var(--jump-tabs-h) + var(--jump-links-h) + 1px);
 }
 .page-jump {
   position: sticky;
@@ -8318,45 +8325,97 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   background: var(--color-surface);
   border-block: 1px solid var(--color-hairline);
 }
-.page-jump-list {
+/* THE TABS' ROW. It never scrolls: the two tabs are the way back to the
+   order, and a way back that can slide off the screen is not one. */
+.page-tabs {
   display: flex;
   gap: var(--space-4);
-  min-block-size: var(--jump-h);
+  min-block-size: var(--jump-tabs-h);
   margin: 0;
   padding: 0 var(--space-1);
-  list-style: none;
+}
+.page-tabs > .page-tab {
+  flex: none;
+}
+/* On a phone the two tabs split the width, the way a native tab bar does:
+   each is a 195px target instead of a 60px word, and the rule under the open
+   one reads as half of the bar rather than a mark under a word. */
+@media (max-width: 40rem) {
+  .page-tabs {
+    gap: 0;
+    padding: 0;
+  }
+  .page-tabs > .page-tab {
+    flex: 1 1 0;
+    justify-content: center;
+  }
+}
+
+/* THE LINKS' ROW, only while Details is open: a second level, so a second
+   form. Quiet pills, the one you are on filled, in their own strip that
+   scrolls sideways under a soft far edge. */
+.page-links-strip {
+  border-block-start: 1px solid var(--color-hairline);
   overflow-x: auto;
   overscroll-behavior-x: contain;
   scrollbar-width: none;
-  /* The soft edge says "there is more this way" without an arrow button. */
-  mask-image: linear-gradient(to right, #000 calc(100% - var(--space-5)), transparent);
+  scroll-padding-inline: var(--space-3);
+  --fade-start: 0px;
+  --fade-end: 0px;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 var(--fade-start),
+    #000 calc(100% - var(--fade-end)),
+    transparent
+  );
 }
-/* Fade only the FAR end, in reading order: the first tab is never dimmed. */
-.page-jump-list:dir(rtl) {
-  mask-image: linear-gradient(to left, #000 calc(100% - var(--space-5)), transparent);
+.page-links-strip[data-more-start] {
+  --fade-start: var(--space-5);
 }
-.page-jump-list::-webkit-scrollbar {
+.page-links-strip[data-more-end] {
+  --fade-end: var(--space-5);
+}
+.page-links-strip:dir(rtl) {
+  mask-image: linear-gradient(
+    to left,
+    transparent,
+    #000 var(--fade-start),
+    #000 calc(100% - var(--fade-end)),
+    transparent
+  );
+}
+.page-links-strip::-webkit-scrollbar {
   display: none;
 }
-.page-tabs,
 .page-links {
   display: flex;
-  flex: none;
-  gap: var(--space-4);
+  gap: var(--space-1);
+  min-block-size: var(--jump-links-h);
+  align-items: center;
   margin: 0;
-  padding: 0;
+  padding: 0 var(--space-5) 0 0;
   list-style: none;
 }
-/* The links belong to the open tab, so a hairline sets them apart from the
-   tabs themselves: two levels, told apart without a second colour. */
-.page-links {
-  padding-inline-start: var(--space-4);
-  border-inline-start: 1px solid var(--color-hairline);
-  margin-block: var(--space-2);
+.page-links:dir(rtl) {
+  padding: 0 0 0 var(--space-5);
 }
 .page-links > li {
   flex: none;
   display: flex;
+}
+@media (prefers-reduced-motion: no-preference) {
+  /* The row arrives with the tab that owns it: a fade and a short drop,
+     opacity and transform only, so nothing below it is animated. */
+  .page-links-strip {
+    animation: links-in 220ms var(--ease-out);
+  }
+  @keyframes links-in {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+  }
 }
 .page-tab {
   appearance: none;
@@ -8379,6 +8438,17 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   white-space: nowrap;
   /* The rule sits on the bar's own bottom hairline, as an index tab would. */
   box-shadow: inset 0 -2px 0 transparent;
+}
+.page-jump .page-links a {
+  min-block-size: 2.125rem;
+  padding-inline: 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  box-shadow: none;
+}
+.page-jump .page-links a[aria-current] {
+  background: var(--color-surface-2);
+  box-shadow: inset 0 0 0 1px var(--color-hairline);
 }
 .page-jump-n {
   font-size: var(--step-data);

@@ -234,11 +234,34 @@ export function PageJump({
     };
   }, [items, current, tabs]);
 
+  /* SAY WHICH WAY THERE IS MORE. The strip fades only at an edge that has
+     links past it, so a pill cut by the edge reads as "more this way" and the
+     first pill is never dimmed when there is nothing before it. Works in both
+     directions: in RTL scrollLeft runs negative, so only its size counts. */
+  const showLinks = current === tabs[1]?.id && items.length > 0;
+  useEffect(() => {
+    const strip = bar.current?.querySelector<HTMLElement>(".page-links-strip");
+    if (!strip) return;
+    const edges = () => {
+      const max = strip.scrollWidth - strip.clientWidth;
+      const at = Math.abs(strip.scrollLeft);
+      strip.toggleAttribute("data-more-start", at > 1);
+      strip.toggleAttribute("data-more-end", max - at > 1);
+    };
+    edges();
+    strip.addEventListener("scroll", edges, { passive: true });
+    window.addEventListener("resize", edges, { passive: true });
+    return () => {
+      strip.removeEventListener("scroll", edges);
+      window.removeEventListener("resize", edges);
+    };
+  }, [showLinks]);
+
   /* Keep the current link inside the bar's visible strip on a phone. */
   useEffect(() => {
     const nav = bar.current;
     if (!nav || !active) return;
-    const strip = nav.querySelector<HTMLElement>(".page-jump-list");
+    const strip = nav.querySelector<HTMLElement>(".page-links-strip");
     const link = nav.querySelector<HTMLElement>(
       `a[href="#${CSS.escape(active)}"]`,
     );
@@ -259,50 +282,59 @@ export function PageJump({
   };
 
   return (
-    <nav className="page-jump" aria-label={label} ref={bar}>
-      <div className="page-jump-list">
-        <div className="page-tabs" role="tablist">
-          {tabs.map((x, i) => (
-            <button
-              key={x.id}
-              type="button"
-              role="tab"
-              id={`${x.id}-tab`}
-              aria-controls={x.id}
-              aria-selected={current === x.id}
-              tabIndex={current === x.id ? 0 : -1}
-              className="page-tab"
-              onClick={() => choose(x.id)}
-              onKeyDown={(e) => {
-                /* Arrow keys move between tabs, the WAI-ARIA tabs pattern.
+    <nav
+      className="page-jump"
+      aria-label={label}
+      ref={bar}
+      data-links={(current === tabs[1]?.id && items.length > 0) || undefined}
+    >
+      {/* TWO ROWS, NOT ONE LINE. The tabs and the details' section links
+          used to share one sideways-scrolling line, so on a phone scrolling
+          to "Where to watch" pushed "Order" off the screen and cut labels in
+          half. The tabs now hold their row and never move; the links get a
+          row of their own, under them, only while Details is open. */}
+      <div className="page-tabs" role="tablist">
+        {tabs.map((x, i) => (
+          <button
+            key={x.id}
+            type="button"
+            role="tab"
+            id={`${x.id}-tab`}
+            aria-controls={x.id}
+            aria-selected={current === x.id}
+            tabIndex={current === x.id ? 0 : -1}
+            className="page-tab"
+            onClick={() => choose(x.id)}
+            onKeyDown={(e) => {
+              /* Arrow keys move between tabs, the WAI-ARIA tabs pattern.
                    Left and right follow the reading direction. */
-                const rtl =
-                  getComputedStyle(e.currentTarget).direction === "rtl";
-                const step =
-                  e.key === "ArrowRight"
+              const rtl = getComputedStyle(e.currentTarget).direction === "rtl";
+              const step =
+                e.key === "ArrowRight"
+                  ? rtl
+                    ? -1
+                    : 1
+                  : e.key === "ArrowLeft"
                     ? rtl
-                      ? -1
-                      : 1
-                    : e.key === "ArrowLeft"
-                      ? rtl
-                        ? 1
-                        : -1
-                      : 0;
-                if (!step) return;
-                e.preventDefault();
-                const next = tabs[(i + step + tabs.length) % tabs.length];
-                choose(next!.id);
-                document.getElementById(`${next!.id}-tab`)?.focus();
-              }}
-            >
-              <span className="page-jump-label">{x.label}</span>
-              {x.n !== undefined && (
-                <span className="page-jump-n tabular">{x.n}</span>
-              )}
-            </button>
-          ))}
-        </div>
-        {current === tabs[1]?.id && items.length > 0 && (
+                      ? 1
+                      : -1
+                    : 0;
+              if (!step) return;
+              e.preventDefault();
+              const next = tabs[(i + step + tabs.length) % tabs.length];
+              choose(next!.id);
+              document.getElementById(`${next!.id}-tab`)?.focus();
+            }}
+          >
+            <span className="page-jump-label">{x.label}</span>
+            {x.n !== undefined && (
+              <span className="page-jump-n tabular">{x.n}</span>
+            )}
+          </button>
+        ))}
+      </div>
+      {current === tabs[1]?.id && items.length > 0 && (
+        <div className="page-links-strip">
           <ol className="page-links" role="list">
             {items.map((x) => (
               <li key={x.id}>
@@ -345,8 +377,8 @@ export function PageJump({
               </li>
             ))}
           </ol>
-        )}
-      </div>
+        </div>
+      )}
     </nav>
   );
 }
