@@ -59,7 +59,7 @@
     "galleryCount": "{n, plural, zero {لا ملصقات} one {ملصق واحد} two {ملصقان} few {# ملصقات} many {# ملصقًا} other {# ملصق}}",
     "openPoster": "افتح الملصق {n} من {total}",
     "closeGallery": "إغلاق",
-    "videoCount": "{n, plural, zero {لا مقاطع رسمية} one {مقطع رسمي واحد} two {مقطعان رسميان} few {# مقاطع رسمية} many {# مقطعًا رسميًا} other {# مقطع رسمي}}",
+    "videoCount": "{n, plural, zero {لا مقاطع} one {مقطع واحد} two {مقطعان} few {# مقاطع} many {# مقطعًا} other {# مقطع}}",
     "videoType": {
       "trailer": "إعلان",
       "teaser": "مقطع تشويقي"

@@ -474,6 +474,22 @@ async function seasonRuntime(
   return { minutes, airDate: detail.air_date ?? null, guessed, episodes };
 }
 
+/**
+ * Whether YouTube will play this video in an embed today. oEmbed answers 200
+ * for a public, embeddable video and 401/404 for a private, deleted or
+ * embed-blocked one. Keyless.
+ */
+async function youtubeLive(key: string): Promise<boolean> {
+  try {
+    const res = await fetch(
+      `https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(`https://www.youtube.com/watch?v=${key}`)}`,
+    );
+    return res.ok;
+  } catch {
+    return false;
+  }
+}
+
 async function fetchOne(t: TitleSource): Promise<SyncedFields> {
   const resolved = await resolveId(t);
   const blank: SyncedFields = {
@@ -574,8 +590,28 @@ async function fetchOne(t: TitleSource): Promise<SyncedFields> {
    * then trailer, then the final one.
    */
   const WANTED = new Set(["Teaser", "Trailer"]);
-  const videos: TitleVideo[] = (en.videos?.results ?? [])
-    .filter((v) => v.site === "YouTube" && v.official && WANTED.has(v.type))
+  const candidates = (en.videos?.results ?? []).filter(
+    (v) => v.site === "YouTube" && WANTED.has(v.type),
+  );
+  /**
+   * NO OFFICIAL TRAILER IS NOT THE SAME AS NO TRAILER.
+   *
+   * Marvel never re-uploaded most of its pre-2012 campaigns, so for Iron Man
+   * TMDB's only trailer is an upload marked `official: false`, and 79 of 224
+   * titles were showing none at all. Unofficial uploads come in ONLY when
+   * there is no official one, only as Trailer or Teaser (never a clip or a
+   * reaction), and only once YouTube itself confirms the video is public and
+   * embeddable, so a dead or blocked fan upload never reaches the page.
+   */
+  const official = candidates.filter((v) => v.official);
+  const pool = official.length
+    ? official
+    : (
+        await Promise.all(
+          candidates.map(async (v) => ((await youtubeLive(v.key)) ? v : null)),
+        )
+      ).filter((v): v is NonNullable<typeof v> => v !== null);
+  const videos: TitleVideo[] = pool
     .map((v) => ({
       key: v.key,
       name: v.name ?? v.type,

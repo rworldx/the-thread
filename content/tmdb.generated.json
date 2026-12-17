@@ -28,8 +28,16 @@
     "metacritic": null,
     "tmdbRating": 7.669,
     "tmdbVotes": 29463,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "8ugaeA-nMTc",
+    "videos": [
+      {
+        "key": "8ugaeA-nMTc",
+        "name": "Trailer #1",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2018-04-23T17:21:55.000Z"
+      }
+    ],
     "posters": [
       "/dMc96Rn0XutMaIYJNwkJ5yO9oTh.jpg",
       "/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
@@ -32624,8 +32632,16 @@
     "metacritic": null,
     "tmdbRating": 5.816,
     "tmdbVotes": 10424,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "QIx2jkXYu34",
+    "videos": [
+      {
+        "key": "QIx2jkXYu34",
+        "name": "Fantastic Four (2005) Original Trailer [FHD]",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2021-11-20T14:43:07.000Z"
+      }
+    ],
     "posters": [
       "/4YMcYEFS8sFuW3soP1HVmgR3cSm.jpg",
       "/5qLP3JVg8NE3zdZd48lqhx7iN5Q.jpg",
@@ -32883,8 +32899,30 @@
     "metacritic": null,
     "tmdbRating": 5.64,
     "tmdbVotes": 8747,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "7whodtti908",
+    "videos": [
+      {
+        "key": "uvDMfWrNywU",
+        "name": "Fantastic Four: Rise of the Silver Surfer (2007) Trailer B",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2016-12-18T23:09:25.000Z"
+      },
+      {
+        "key": "Wiu5eZ_7vSY",
+        "name": "Fantastic Four: Rise of the Silver Surfer (2007) Trailer #1 | Movieclips Classic Trailers",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2019-07-19T16:00:11.000Z"
+      },
+      {
+        "key": "7whodtti908",
+        "name": "Fantastic Four: Rise of the Silver Surfer (2007) Original Trailer [FHD]",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2024-05-08T13:00:13.000Z"
+      }
+    ],
     "posters": [
       "/9wRfzTcMyyzkQxVDqBHv8RwuZOv.jpg",
       "/pyk3c1a4U6nxRJPljPQbP8elTSU.jpg",
@@ -42161,8 +42199,16 @@
     "metacritic": null,
     "tmdbRating": 7.027,
     "tmdbVotes": 12869,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "s4Wqw8tqgdM",
+    "videos": [
+      {
+        "key": "s4Wqw8tqgdM",
+        "name": "X-Men (2000) Original Trailer [HD 1080p]",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2023-07-19T18:30:53.000Z"
+      }
+    ],
     "posters": [
       "/yB6Tui7DU82jRwusjgG00kdV0pM.jpg",
       "/bRDAc4GogyS9ci3ow7UnInOcriN.jpg",
@@ -42433,8 +42479,44 @@
     "metacritic": null,
     "tmdbRating": 7.051,
     "tmdbVotes": 11481,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "yVzqz_zpP20",
+    "videos": [
+      {
+        "key": "KjzPi5hfv9c",
+        "name": "X-Men 2 (2003) Official Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2012-11-08T09:41:35.000Z"
+      },
+      {
+        "key": "QiUqd_dwork",
+        "name": "X2: X-Men United (2003) Trailer A",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2021-09-11T00:56:59.000Z"
+      },
+      {
+        "key": "-mFKFf9OzgM",
+        "name": "X2: X-Men United (2003) Trailer B",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2021-09-11T01:00:39.000Z"
+      },
+      {
+        "key": "yVzqz_zpP20",
+        "name": "X2: X-Men United (2003) Trailer C",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2021-09-11T01:02:18.000Z"
+      },
+      {
+        "key": "kEyWPB9ndao",
+        "name": "Adult Swim DVD Promo",
+        "type": "Teaser",
+        "official": false,
+        "publishedAt": "2025-08-31T05:52:59.000Z"
+      }
+    ],
     "posters": [
       "/bst4alFUXCxISwdRUKSMhhkrX1M.jpg",
       "/bWMw0FMsY8DICgrQnrTSWbzEgtr.jpg",
@@ -42687,8 +42769,16 @@
     "metacritic": null,
     "tmdbRating": 6.429,
     "tmdbVotes": 10929,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "X8ozc_dQprk",
+    "videos": [
+      {
+        "key": "X8ozc_dQprk",
+        "name": "X-Men: The Last Stand (2006) Original Trailer [FHD]",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2021-11-30T19:08:28.000Z"
+      }
+    ],
     "posters": [
       "/rjTCsb3Zn2QelefR48I9ueRnOxa.jpg",
       "/sNSvwqiNXjEvDSeQFsJAGPEP7Gl.jpg",
@@ -52259,8 +52349,16 @@
     "metacritic": null,
     "tmdbRating": 6.576,
     "tmdbVotes": 5567,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "fcCQ7xk8zzM",
+    "videos": [
+      {
+        "key": "fcCQ7xk8zzM",
+        "name": "Blade 2 Trailer HD",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2009-08-13T17:57:25.000Z"
+      }
+    ],
     "posters": [
       "/wAn6VYamKbnOtfyTZ6arVtkMzDv.jpg",
       "/yDHwo3eWcMiy5LnnEnlGV9iLu9k.jpg",
@@ -52551,8 +52649,23 @@
     "metacritic": null,
     "tmdbRating": 5.302,
     "tmdbVotes": 5729,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "t3Xc6FjRfoA",
+    "videos": [
+      {
+        "key": "3fYLMnSzP9A",
+        "name": "Daredevil (2003) Teaser",
+        "type": "Teaser",
+        "official": false,
+        "publishedAt": "2019-11-11T01:26:09.000Z"
+      },
+      {
+        "key": "t3Xc6FjRfoA",
+        "name": "Daredevil (2003) Original Trailer [FHD]",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2021-11-20T14:26:22.000Z"
+      }
+    ],
     "posters": [
       "/oCDBwSkntYamuw8VJIxMRCtDBmi.jpg",
       "/aDiPb3dh0MqtlaKtXRmp6PniwBz.jpg",
@@ -52805,8 +52918,30 @@
     "metacritic": null,
     "tmdbRating": 5.601,
     "tmdbVotes": 6621,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "2ErnLuJKQA4",
+    "videos": [
+      {
+        "key": "3tpRDs0z3zc",
+        "name": "Teaser Trailer",
+        "type": "Teaser",
+        "official": false,
+        "publishedAt": "2010-12-16T23:37:03.000Z"
+      },
+      {
+        "key": "hNw5I-SPPS0",
+        "name": "Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2012-03-09T01:27:56.000Z"
+      },
+      {
+        "key": "2ErnLuJKQA4",
+        "name": "Hulk (2003) Official Trailer #1 - Erica Bana Movie HD",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2013-02-23T06:01:57.000Z"
+      }
+    ],
     "posters": [
       "/UllIft2jLSBaay3zQyMV4GNdfy.jpg",
       "/q5DpZHIhNJ93Wa4PqM9DwruGcgi.jpg",
@@ -53342,8 +53477,23 @@
     "metacritic": null,
     "tmdbRating": 6.389,
     "tmdbVotes": 3390,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "TqVSFchQEyM",
+    "videos": [
+      {
+        "key": "jNT92z4NGSQ",
+        "name": "The Punisher Trailer HQ (2004)",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2008-07-11T04:33:38.000Z"
+      },
+      {
+        "key": "TqVSFchQEyM",
+        "name": "The Punisher (2004) Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2017-12-10T18:31:22.000Z"
+      }
+    ],
     "posters": [
       "/7rmA1HwYp2GKM85BL0cVwCaosGr.jpg",
       "/islG1HgQfrOBMqV2viOQHIpKBQn.jpg",
@@ -54224,8 +54374,16 @@
     "metacritic": null,
     "tmdbRating": 5.2,
     "tmdbVotes": 37,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "Q7GtCsXn1yE",
+    "videos": [
+      {
+        "key": "Q7GtCsXn1yE",
+        "name": "Captain America Serial 1944 - Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2013-05-10T18:45:01.000Z"
+      }
+    ],
     "posters": [
       "/nBRcChS66NohR3x6KVYMp6Obutt.jpg",
       "/b15xz96lSiH1JC7uYKofXJz0HTD.jpg",
@@ -56268,8 +56426,16 @@
     "metacritic": null,
     "tmdbRating": 7.875,
     "tmdbVotes": 253,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "Ef5KrsUQAIg",
+    "videos": [
+      {
+        "key": "Ef5KrsUQAIg",
+        "name": "Spider-Man 1967 cartoon DVD trailer - 2004",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2012-05-16T13:48:27.000Z"
+      }
+    ],
     "posters": [
       "/y85QOYMhcZsEfHbrntBv5SZXH1w.jpg",
       "/qE4agmPVDsegIjZecxct1FfIHcQ.jpg",
@@ -56363,8 +56529,16 @@
     "metacritic": null,
     "tmdbRating": 6.29,
     "tmdbVotes": 221,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "Ryhn3m474DY",
+    "videos": [
+      {
+        "key": "Ryhn3m474DY",
+        "name": "Spider Man (1977) Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2014-04-21T14:58:52.000Z"
+      }
+    ],
     "posters": [
       "/jNxRHZ2cxVkNRtxgHuCtv7GY4JP.jpg",
       "/e7pbfh9GWn2oj72aEpUG8IH31dH.jpg",
@@ -56793,8 +56967,16 @@
     "metacritic": null,
     "tmdbRating": 7.231,
     "tmdbVotes": 534,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "vKu2V7pEVas",
+    "videos": [
+      {
+        "key": "vKu2V7pEVas",
+        "name": "CBS promo The Incredible Hulk WJKW 1979",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2014-01-22T05:45:34.000Z"
+      }
+    ],
     "posters": [
       "/8q7uFuNuMWTWfcpnCpBuZa3KZXx.jpg",
       "/w1zkgS4gDq1lSlcir2RErd4Nbx1.jpg",
@@ -57338,8 +57520,16 @@
     "metacritic": null,
     "tmdbRating": 6,
     "tmdbVotes": 124,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "u4SWirU14p0",
+    "videos": [
+      {
+        "key": "u4SWirU14p0",
+        "name": "Dr. Strange (1978) Original Trailer [FHD]",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2024-09-21T11:23:55.000Z"
+      }
+    ],
     "posters": [
       "/hEyHVgBE28Jl13h2Qpbr3LH77sP.jpg",
       "/uMoUh0cgZmAfbVF1aF9WGRfXKoh.jpg",
@@ -57546,8 +57736,16 @@
     "metacritic": null,
     "tmdbRating": 6.3,
     "tmdbVotes": 33,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "g1PePr8hAsc",
+    "videos": [
+      {
+        "key": "g1PePr8hAsc",
+        "name": "Japanese Spider-Man Opening",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2016-06-09T08:54:03.000Z"
+      }
+    ],
     "posters": [
       "/hi98SQoZgxBMHmWsbhxyh5tNQcB.jpg",
       "/42m2DnUS1bOMjvDSq0Fjvzggb3X.jpg",
@@ -57653,8 +57851,16 @@
     "metacritic": null,
     "tmdbRating": 3.899,
     "tmdbVotes": 94,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "LD6UJ6hdT7g",
+    "videos": [
+      {
+        "key": "LD6UJ6hdT7g",
+        "name": "Captain America trailer 1979",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2018-06-07T00:27:25.000Z"
+      }
+    ],
     "posters": [
       "/gNGq4u0cymxZqGADZrx7AWrSB5m.jpg",
       "/algGoBR8Smev6JDQJLJbwKnYxqi.jpg",
@@ -57804,8 +58010,16 @@
     "metacritic": null,
     "tmdbRating": 3.7,
     "tmdbVotes": 69,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "ST9AXa_XQ-I",
+    "videos": [
+      {
+        "key": "ST9AXa_XQ-I",
+        "name": "Captain America II: Death Too Soon - (1979) Official Teaser Trailer [HD]",
+        "type": "Teaser",
+        "official": false,
+        "publishedAt": "2016-03-01T19:56:19.000Z"
+      }
+    ],
     "posters": [
       "/pocmh0P8Ddf5w33pP3Vuqm0JRP9.jpg",
       "/eeGFt0EI8Aa0STFX0pVkO2Z7lCe.jpg",
@@ -59355,8 +59569,16 @@
     "metacritic": null,
     "tmdbRating": 5.9,
     "tmdbVotes": 18,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "b1qrbAGsEOw",
+    "videos": [
+      {
+        "key": "b1qrbAGsEOw",
+        "name": "X-Men 'Pryde of the X-Men' Intro",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2010-02-05T23:12:31.000Z"
+      }
+    ],
     "posters": [
       "/hM5e3Pw2xdY3SKtFXbUqPlPJI3T.jpg",
       "/oGKmJYzKfmpXhY6Sqou52UJvf8A.jpg",
@@ -62409,8 +62631,16 @@
     "metacritic": null,
     "tmdbRating": 7.4,
     "tmdbVotes": 98,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "h_ej7ZlS2oQ",
+    "videos": [
+      {
+        "key": "h_ej7ZlS2oQ",
+        "name": "Marvel Anime Iron Man teaser",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2009-07-25T01:15:47.000Z"
+      }
+    ],
     "posters": [
       "/zH3on6SA9D2EkTbB0qnQLo8fUof.jpg",
       "/zOTJT7JbzSrMBX2OCGPqUnkQA4y.jpg",
@@ -63113,8 +63343,16 @@
     "metacritic": null,
     "tmdbRating": 6.431,
     "tmdbVotes": 175,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "thTmIcLY3O0",
+    "videos": [
+      {
+        "key": "thTmIcLY3O0",
+        "name": "Iron Man And Captain America Heroes United 2015 Theatrical Trailer Videos",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2016-02-11T01:51:34.000Z"
+      }
+    ],
     "posters": [
       "/CX7eRlaxFXiW3UGQBdQUoSVZRi.jpg",
       "/vyRfE2ZDCYVBA8KzgCN4VWOItKt.jpg",
@@ -63862,8 +64100,16 @@
     "metacritic": null,
     "tmdbRating": 6.661,
     "tmdbVotes": 202,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "e1yNhPGrOFY",
+    "videos": [
+      {
+        "key": "e1yNhPGrOFY",
+        "name": "Powers Trailer - NYCC 2014",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2014-10-11T23:17:48.000Z"
+      }
+    ],
     "posters": [
       "/7imMR8ySLCPG3LsNlGej8GGtXBg.jpg",
       "/bHRx8AGqxHIWGs72YlCmvmLKRtf.jpg",
@@ -64354,8 +64600,16 @@
     "metacritic": null,
     "tmdbRating": 6.625,
     "tmdbVotes": 100,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "ji-Ez0svgYs",
+    "videos": [
+      {
+        "key": "ji-Ez0svgYs",
+        "name": "Hulk: Where Monsters Dwell - trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2020-05-26T22:00:19.000Z"
+      }
+    ],
     "posters": [
       "/udUnSnQKzYddDpU6WNdTMB5XVEE.jpg",
       "/luT68rZr9wtrvn22VnRl82dkWTY.jpg",
@@ -66013,8 +66267,30 @@
     "metacritic": null,
     "tmdbRating": 5.443,
     "tmdbVotes": 1209,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "yeU4UlDWfKI",
+    "videos": [
+      {
+        "key": "ll6HwvEiVK4",
+        "name": "Howard the Duck 1986 TV trailer",
+        "type": "Teaser",
+        "official": false,
+        "publishedAt": "2011-12-01T22:52:51.000Z"
+      },
+      {
+        "key": "yeU4UlDWfKI",
+        "name": "Howard the Duck Official Trailer #2 - Tim Robbins Movie (1986) HD",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2012-01-10T07:13:39.000Z"
+      },
+      {
+        "key": "ghsR1rYytGo",
+        "name": "Howard the Duck Official Trailer #1 - Tim Robbins, Lea Thompson Movie (1986) HD",
+        "type": "Teaser",
+        "official": false,
+        "publishedAt": "2012-01-10T07:20:40.000Z"
+      }
+    ],
     "posters": [
       "/30tnH0hy6S5FjGCfCdnkBd3wqS2.jpg",
       "/eU0dWo8PJgsSAZFbcyHiUpuLSyW.jpg",
@@ -66517,8 +66793,16 @@
     "metacritic": null,
     "tmdbRating": 4.5,
     "tmdbVotes": 476,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "cs8rFsmhNTc",
+    "videos": [
+      {
+        "key": "cs8rFsmhNTc",
+        "name": "\"Captain America\" (1990) Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2009-02-06T22:59:28.000Z"
+      }
+    ],
     "posters": [
       "/vdHrLFfHcJX9nlvUfG3LK2a2hq4.jpg",
       "/rgMb8WPFDNPCS8DzIvHxGhG7Z2z.jpg",
@@ -66962,8 +67246,16 @@
     "metacritic": null,
     "tmdbRating": 4.6,
     "tmdbVotes": 105,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "JNBRum247m0",
+    "videos": [
+      {
+        "key": "JNBRum247m0",
+        "name": "Nick Fury Agent of SHIELD 1998 - Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2013-05-05T20:00:41.000Z"
+      }
+    ],
     "posters": [
       "/4T0YjvnBaMASZkkRKxMIe6IoWO0.jpg",
       "/prjiM1Xq0A5NWo9QQTlGakNKcx5.jpg",
@@ -67102,8 +67394,16 @@
     "metacritic": null,
     "tmdbRating": 4.3,
     "tmdbVotes": 238,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "RTUL1GWbrRw",
+    "videos": [
+      {
+        "key": "RTUL1GWbrRw",
+        "name": "Man-Thing 2005 (The Movie) Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2007-07-26T06:03:37.000Z"
+      }
+    ],
     "posters": [
       "/kfPPnOygXSGaBFpsCUyu7xQdkoO.jpg",
       "/jcCNfw58NlLYOVYLtrhKxN4rH44.jpg",
@@ -67324,8 +67624,16 @@
     "metacritic": null,
     "tmdbRating": 6.4,
     "tmdbVotes": 93,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "wjgHNDO3kLY",
+    "videos": [
+      {
+        "key": "wjgHNDO3kLY",
+        "name": "Blade - The Series - Trailer (Clear)",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2013-04-09T03:47:23.000Z"
+      }
+    ],
     "posters": [
       "/e3pnvrKkwgX3GKI0vzgQ0igFt0l.jpg",
       "/zUNJirSo9977SxUcOvvGHjqKkCu.jpg",
@@ -67423,8 +67731,16 @@
     "metacritic": null,
     "tmdbRating": 6.332,
     "tmdbVotes": 683,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "5fqkhw1jiZI",
+    "videos": [
+      {
+        "key": "5fqkhw1jiZI",
+        "name": "Marvel One-Shot: The Consultant - comics - 2011 - clip - Robert Downey Jr., William Hurt",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2021-10-18T22:00:01.000Z"
+      }
+    ],
     "posters": [
       "/xqNLXUUvBnfVk6m3QFGGU0Grgs7.jpg",
       "/3W4YAxlVwCMTAwj9wsl1GRjerjs.jpg",
@@ -67666,8 +67982,16 @@
     "metacritic": null,
     "tmdbRating": 7.24,
     "tmdbVotes": 980,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "hsmexv78GMg",
+    "videos": [
+      {
+        "key": "hsmexv78GMg",
+        "name": "Marvel One-Shot: Agent Carter Official Movie Clip - Action Peggy (2013) - Short Film HD",
+        "type": "Teaser",
+        "official": false,
+        "publishedAt": "2013-07-23T17:29:50.000Z"
+      }
+    ],
     "posters": [
       "/4vFKKWPvCVDJTOWiwReBfpAMScP.jpg",
       "/liuShDwIUGZegViSIBwQh2zrSef.jpg",
@@ -69986,8 +70310,16 @@
     "metacritic": null,
     "tmdbRating": 8.622,
     "tmdbVotes": 962,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "wkbKbeEEr0s",
+    "videos": [
+      {
+        "key": "wkbKbeEEr0s",
+        "name": "The Spectacular Spider-Man - DVD Trailer.",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2012-02-26T21:02:24.000Z"
+      }
+    ],
     "posters": [
       "/6qrt3xfMzkIYDWgGjrxxl1k2G7T.jpg",
       "/gZW6uJR2f6pLmjRWABfEY4Q7VuQ.jpg",
@@ -72514,8 +72846,16 @@
     "metacritic": null,
     "tmdbRating": 6.633,
     "tmdbVotes": 251,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "MlnmZDvkZ8k",
+    "videos": [
+      {
+        "key": "MlnmZDvkZ8k",
+        "name": "Hulk Vs. (2009) | trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2025-06-10T19:11:48.000Z"
+      }
+    ],
     "posters": [
       "/cjUNXJIXBHmKjpI0oH5MmEKgOTt.jpg",
       "/gQw25SDF8vQYC7JRD3xW0V6YCjR.jpg",
@@ -72611,8 +72951,16 @@
     "metacritic": null,
     "tmdbRating": 6.869,
     "tmdbVotes": 420,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "IQ9QjHVaurM",
+    "videos": [
+      {
+        "key": "IQ9QjHVaurM",
+        "name": "Ultimate Avengers The Movie - Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2017-03-13T17:51:42.000Z"
+      }
+    ],
     "posters": [
       "/d0L6YBbpOsPLJfawDzDDu2R2hOU.jpg",
       "/iMCkGHVrYRdqKROPRPmVaJVSlg3.jpg",
@@ -72712,8 +73060,16 @@
     "metacritic": null,
     "tmdbRating": 6.8,
     "tmdbVotes": 338,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "gl4jsZcYt9k",
+    "videos": [
+      {
+        "key": "gl4jsZcYt9k",
+        "name": "\"Ultimate Avengers 2\" (2006) Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2009-02-05T20:27:40.000Z"
+      }
+    ],
     "posters": [
       "/sMFyYZR9krqcQC99G6jnb10Zv4P.jpg",
       "/h1PKqtjuTifmTU0EqM4W0Br2pHX.jpg",
@@ -72830,8 +73186,16 @@
     "metacritic": null,
     "tmdbRating": 7.126,
     "tmdbVotes": 581,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "l1Y88nfJhDM",
+    "videos": [
+      {
+        "key": "l1Y88nfJhDM",
+        "name": "Planet Hulk - Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2014-08-07T00:07:46.000Z"
+      }
+    ],
     "posters": [
       "/5wCzY3sAs6zHIzzHIcTKN2g0pu8.jpg",
       "/6tB34rAXEliXQ9JJaVJTu8Zq4Q6.jpg",
@@ -72963,8 +73327,16 @@
     "metacritic": null,
     "tmdbRating": 6.731,
     "tmdbVotes": 363,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "L4kCgHvsACo",
+    "videos": [
+      {
+        "key": "L4kCgHvsACo",
+        "name": "Doctor Strange (2007) Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2018-12-29T22:26:41.000Z"
+      }
+    ],
     "posters": [
       "/7ygcpWXsWmEc83j7zE8P0lvC0Q.jpg",
       "/kP5ihakYGSTZ7FQDXBSbqla9men.jpg",
@@ -73041,8 +73413,16 @@
     "metacritic": null,
     "tmdbRating": 7.059,
     "tmdbVotes": 323,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "swn4H4sqm1A",
+    "videos": [
+      {
+        "key": "swn4H4sqm1A",
+        "name": "Next Avengers Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2008-07-30T21:03:11.000Z"
+      }
+    ],
     "posters": [
       "/1y4J9HZJoTIMdt77wCq80uXaQJ.jpg",
       "/nbwvR5cfvxMtvWowIiwazVaaTVz.jpg",
@@ -73142,8 +73522,16 @@
     "metacritic": null,
     "tmdbRating": 6.283,
     "tmdbVotes": 200,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "bT6XvIPAN04",
+    "videos": [
+      {
+        "key": "bT6XvIPAN04",
+        "name": "Thor Tales of Asgard - Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2011-10-22T12:06:38.000Z"
+      }
+    ],
     "posters": [
       "/pWW9wKJT7k8GlnKE9YaPxt7kuiJ.jpg",
       "/nM2rBqEMrAFiNFHXKWOhUgdKK45.jpg",
@@ -73876,8 +74264,16 @@
     "metacritic": null,
     "tmdbRating": 6.835,
     "tmdbVotes": 127,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "petzGfv4ctw",
+    "videos": [
+      {
+        "key": "petzGfv4ctw",
+        "name": "Iron Man: The Animated Series (1994) - Intro Season 1&2 | 4K | Remastered",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2022-10-18T19:49:06.000Z"
+      }
+    ],
     "posters": [
       "/i8bNw4L6PkEn9hkIVX3oxNISrr9.jpg",
       "/nTQWWH6CFtl37x1nPx8HRwbwvGn.jpg",
@@ -75271,8 +75667,16 @@
     "metacritic": null,
     "tmdbRating": 7.949,
     "tmdbVotes": 559,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "7Z7chBBJx1o",
+    "videos": [
+      {
+        "key": "7Z7chBBJx1o",
+        "name": "X-Men Evolution Season 1 DVD Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2012-08-04T18:55:20.000Z"
+      }
+    ],
     "posters": [
       "/At5aZIKkN8zHTAXOnQR9D3b7usW.jpg",
       "/HEzbwsX1VniBSwZ4LrxwlfWhfW.jpg",
@@ -75781,8 +76185,16 @@
     "metacritic": null,
     "tmdbRating": 7.603,
     "tmdbVotes": 319,
-    "trailerKey": null,
-    "videos": [],
+    "trailerKey": "g6YZF1usS4M",
+    "videos": [
+      {
+        "key": "g6YZF1usS4M",
+        "name": "Wolverine and the X-Men (Trailer) HQ",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2008-12-12T19:11:00.000Z"
+      }
+    ],
     "posters": [
       "/oSeJ2nESB77iC6SLo4qcqoadjdt.jpg",
       "/ky3Z2lzRayWOR9N6f48e6eSw1Si.jpg",

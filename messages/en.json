@@ -59,7 +59,7 @@
     "galleryCount": "{n, plural, one {# poster} other {# posters}}",
     "openPoster": "Open poster {n} of {total}",
     "closeGallery": "Close",
-    "videoCount": "{n, plural, one {# official video} other {# official videos}}",
+    "videoCount": "{n, plural, one {# video} other {# videos}}",
     "videoType": {
       "trailer": "Trailer",
       "teaser": "Teaser"
