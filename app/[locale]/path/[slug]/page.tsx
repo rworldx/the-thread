@@ -40,7 +40,8 @@ import {
   providersGlobalOf,
   ratingsOf,
   postersOf,
-  castOf,
+  shownCastOf,
+  hasReveals as hasReveals_,
   authorsOf,
   videosOf,
   episodesOf,
@@ -62,6 +63,7 @@ import {
   type JumpItem,
   type ViewOption,
 } from "@/app/components/page-jump";
+import { Reveals } from "@/app/components/reveals";
 
 /**
  * THE TITLE PAGE — and the path IS the title page.
@@ -298,7 +300,10 @@ export default async function PathPage({ params }: Params) {
   const ratings = ratingsOf(target.id);
   const videos = videosOf(target.id);
   const gallery = postersOf(target.id);
-  const cast = castOf(target.id);
+  /* The cast as announced. A credit added after release is a surprise and
+     lives behind the spoiler switch in Characters, not in this list. */
+  const cast = shownCastOf(target.id);
+  const hasReveals = hasReveals_(target.id);
   const authors = authorsOf(target.id);
   const stone = stoneIntroducedBy(target.id);
   /**
@@ -444,7 +449,7 @@ export default async function PathPage({ params }: Params) {
     ...(episodes.length > 0
       ? [{ id: "eps-heading", label: t("jump.episodes"), n: episodes.length }]
       : []),
-    ...(inThis.length > 0
+    ...(inThis.length > 0 || hasReveals
       ? [{ id: "chars-heading", label: t("jump.characters"), n: inThis.length }]
       : []),
     ...(gallery.length > 1
@@ -1201,7 +1206,7 @@ export default async function PathPage({ params }: Params) {
 
         {/* Characters, linked. The title page and the character page read the
             same relation from two directions, and C16 asserts they agree. */}
-        {inThis.length > 0 && (
+        {(inThis.length > 0 || hasReveals) && (
           <section className="title-section" aria-labelledby="chars-heading">
             <h2 id="chars-heading">{t("characters.inThisTitle")}</h2>
             {/* Circular, overlapping, and each one lifts clear of the row on
@@ -1240,6 +1245,19 @@ export default async function PathPage({ params }: Params) {
                 </li>
               ))}
             </ul>
+            {hasReveals && (
+              <Reveals
+                titleId={target.id}
+                locale={locale}
+                labels={{
+                  show: t("characters.revealShow"),
+                  hint: t("characters.revealHint"),
+                  loading: t("shield.loading"),
+                  heading: t("characters.revealHeading"),
+                  playedBy: t("characters.revealPlayedBy", { actor: "{actor}" }),
+                }}
+              />
+            )}
           </section>
         )}
 

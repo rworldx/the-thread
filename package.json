@@ -9,6 +9,7 @@
     "check:publishable": "tsx scripts/check-publishable.ts",
     "dev": "next dev",
     "gen:context": "tsx scripts/gen-context.ts",
+    "gen:reveals": "tsx scripts/gen-reveals.ts",
     "gen:copy-todo": "tsx scripts/gen-copy-todo.ts",
     "gen:icons": "tsx scripts/gen-icons.ts",
     "gen:power": "tsx scripts/gen-power-tiers.ts",

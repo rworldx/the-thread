@@ -5,6 +5,7 @@ import generatedRaw from "./tmdb.generated.json";
  * "IMDb" and mean it.
  */
 import imdbRaw from "./imdb.generated.json";
+import announcedRaw from "./announced-cast.json";
 import { titles as authored } from "./titles";
 import { spoilerSafe as authoredCopy } from "./copy";
 import { Title, type TitleSource } from "./schema";
@@ -419,6 +420,65 @@ export function backdropOf(id: string): string | null {
 /** Top 12 by billing order. */
 export function castOf(id: string): CastCredit[] {
   return generated[id]?.cast ?? [];
+}
+
+const announced = announcedRaw as Record<string, string[]>;
+
+/**
+ * A SURPRISE: credited now, but not on the cast list before the title came
+ * out. The sync freezes that list at release (scripts/sync-tmdb.ts), so a
+ * credit that arrived after it is the film's reveal, and every page keeps it
+ * behind a spoiler switch instead of printing it beside the leads.
+ *
+ * No entry means no snapshot was ever taken, and then nothing is a surprise.
+ */
+export function isReveal(titleId: string, actor: string, now = new Date()): boolean {
+  const list = announced[titleId];
+  if (list === undefined || list.includes(actor)) return false;
+  /* Before release a new credit is an ANNOUNCEMENT, which is news the site
+     should carry. It only becomes a reveal once the title is out. Partial
+     dates count as out only when their whole span is past. */
+  const date = byIdLate().get(titleId)?.releaseDate;
+  if (!date) return false;
+  const today = now.toISOString().slice(0, 10);
+  if (/^\d{4}$/.test(date)) return date < today.slice(0, 4);
+  if (/^\d{4}-\d{2}$/.test(date)) return date < today.slice(0, 7);
+  return date <= today;
+}
+/* `byId` is declared further down this module; read it lazily. */
+const byIdLate = () => byId;
+
+/**
+ * SURPRISES NO CREDIT LIST HAS YET, typed by hand.
+ *
+ * TMDB fills a film's cast in over weeks, and the last credits to arrive are
+ * exactly the ones a film hid. These were seen on screen and are not on TMDB
+ * yet. Each names the corpus character and who played them; the actor's
+ * photo comes from any credit they have elsewhere. Drop an entry once TMDB
+ * credits it: the automatic rule then takes over, and a duplicate is merged.
+ */
+export const HAND_REVEALS: Record<string, { character: string; actor: string }[]> = {
+  "avengers-doomsday": [
+    // The opening scene, beside Wolverine.
+    { character: "deadpool", actor: "Ryan Reynolds" },
+    // A Tony Stark variant, at the end.
+    { character: "iron-man", actor: "Robert Downey Jr." },
+  ],
+};
+
+/** Does this title have anything behind the spoiler switch? */
+export function hasReveals(id: string): boolean {
+  return (HAND_REVEALS[id]?.length ?? 0) > 0 || revealCastOf(id).length > 0;
+}
+
+/** The cast as announced: what a page shows without asking. */
+export function shownCastOf(id: string): CastCredit[] {
+  return castOf(id).filter((c) => !isReveal(id, c.actor));
+}
+
+/** The reveals, in billing order. */
+export function revealCastOf(id: string): CastCredit[] {
+  return castOf(id).filter((c) => isReveal(id, c.actor));
 }
 
 /**

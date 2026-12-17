@@ -858,7 +858,7 @@ export const spoilerSafe: Record<string, Line> = {
   },
   "your-friendly-neighborhood-spider-man-s2": {
     en: "Peter's first years as Spider-Man go on, in the same animated world.",
-    ar: "تتواصل سنوات بيتر الأولى بصفته سبايدر مان، في العالم الكرتوني نفسه.",
+    ar: "تتواصل سنوات بيتر الأولى بطلًا، في العالم الكرتوني نفسه.",
   },
   "daredevil-born-again-s3": {
     en: "The final season of Matt Murdock and Wilson Fisk in New York.",
@@ -869,12 +869,12 @@ export const spoilerSafe: Record<string, Line> = {
     ar: "حلقة خاصة بعيد الهالوين في عالم الزومبي، تتبع هذه المرة باكي بارنز.",
   },
   "x-men-2028": {
-    en: "Marvel Studios' first X-Men film, after Secret Wars.",
-    ar: "أول فيلم إكس مِن من مارفل ستوديوز، بعد حروب سرية.",
+    en: "Marvel Studios' first film about the mutant team.",
+    ar: "أول فيلم من مارفل ستوديوز عن فريق المتحوّلين.",
   },
   "x-men-97-s3": {
     en: "The animated X-Men continue, in the same hand-drawn continuity.",
-    ar: "يتواصل مسلسل إكس مِن الكرتوني، في الحكاية نفسها المرسومة باليد.",
+    ar: "يتواصل المسلسل الكرتوني، في الحكاية نفسها المرسومة باليد.",
   },
   "big-hero-6": {
     en: "A boy genius, his brother's healthcare robot, and a team built from a university lab.",

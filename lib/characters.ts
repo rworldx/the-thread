@@ -1,7 +1,7 @@
 import { characters as authored } from "@/content/characters";
 import { CharacterSource } from "@/content/character-schema";
 import type { Character, Relation } from "@/content/character-schema";
-import { titles, castOf } from "@/content/build";
+import { titles, castOf, isReveal, HAND_REVEALS } from "@/content/build";
 import { releaseOrder } from "@/lib/graph";
 import artRaw from "@/content/character-art.generated.json";
 
@@ -181,6 +181,10 @@ function build(): Character[] {
      */
     const seenHere = new Set<string>();
     for (const credit of castOf(t.id)) {
+      /* A reveal is not an appearance: it would print the surprise on the
+         character's page, in its title count and in search. It is kept
+         apart, for `revealsIn` and the spoiler switch alone. */
+      if (isReveal(t.id, credit.actor)) continue;
       for (const seg of segments(credit.character)) {
         for (const id of matchesFor(seg)) {
           /* See `notIn` on the schema: the credit uses the word for somebody
@@ -666,6 +670,54 @@ export function charactersIn(titleId: string): Character[] {
         cameo(a) - cameo(b) ||
         (rank.get(a.id) ?? 1e6) - (rank.get(b.id) ?? 1e6),
     );
+}
+
+/**
+ * THE SURPRISES IN A TITLE: who its reveal credits play, one entry each.
+ *
+ * Matched the same way an appearance is (alias, then exclusion), and a
+ * PERFORMANCE replaces the character it is a performance of, as it does in
+ * the open list: Tobey Maguire's credit in Doomsday is "Spider-Man (Tobey
+ * Maguire)", not a second plain Spider-Man. A reveal that matches nobody in
+ * the corpus still comes back, as its bare credit, so nothing the film
+ * revealed is dropped for want of a record.
+ */
+export function revealsIn(
+  titleId: string,
+): { character: Character | null; credit: ReturnType<typeof castOf>[number] }[] {
+  const out: { character: Character | null; credit: ReturnType<typeof castOf>[number] }[] = [];
+  const seen = new Set<string>();
+  for (const credit of castOf(titleId)) {
+    if (!isReveal(titleId, credit.actor)) continue;
+    const ids = new Set<string>();
+    for (const seg of segments(credit.character)) {
+      for (const id of aliasIndex.get(seg) ?? []) if (!isExcluded(id, titleId)) ids.add(id);
+    }
+    const performance = allCharacters.find(
+      (c) => c.performerOf && ids.has(c.performerOf.character) && c.performerOf.actor === credit.actor,
+    );
+    const picked = performance ? [performance] : allCharacters.filter((c) => ids.has(c.id));
+    if (picked.length === 0) {
+      out.push({ character: null, credit });
+      continue;
+    }
+    for (const c of picked) {
+      if (seen.has(c.id)) continue;
+      seen.add(c.id);
+      out.push({ character: c, credit });
+    }
+  }
+  /* The hand-typed ones, after the credited reveals, skipping any TMDB has
+     since credited. The photo is the actor's from any other credit. */
+  for (const h of HAND_REVEALS[titleId] ?? []) {
+    const c = characterOf(h.character);
+    if (!c || seen.has(c.id)) continue;
+    seen.add(c.id);
+    const photo =
+      titles.flatMap((t) => castOf(t.id)).find((x) => x.actor === h.actor)?.actorPhoto ?? null;
+    out.push({ character: c, credit: { actor: h.actor, actorPhoto: photo, character: c.nameEn } });
+  }
+  return out;
 }
 
 /**

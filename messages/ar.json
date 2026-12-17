@@ -528,7 +528,11 @@
       "anomaly": "شذوذ معكوس",
       "ancient": "سلالة عتيقة",
       "gestalt": "كيان جمعي"
-    }
+    },
+    "revealShow": "اعرض الظهور المفاجئ",
+    "revealHint": "حرق للأحداث: شخصيات أُخفيت حتى صدور العمل",
+    "revealHeading": "ظهور مفاجئ",
+    "revealPlayedBy": "أدّاه {actor}"
   },
   "rights": {
     "metaTitle": "من ملك ماذا، ومتى",

@@ -528,7 +528,11 @@
       "anomaly": "Inverted anomaly",
       "ancient": "Ancient strain",
       "gestalt": "Gestalt"
-    }
+    },
+    "revealShow": "Show surprise appearances",
+    "revealHint": "Spoilers: characters kept secret until the film came out",
+    "revealHeading": "Surprise appearances",
+    "revealPlayedBy": "Played by {actor}"
   },
   "rights": {
     "metaTitle": "Who owned what, and when",

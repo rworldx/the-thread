@@ -64,6 +64,7 @@ jobs:
           npm run gen:tints
           npm run gen:search
           npm run gen:context
+          npm run gen:reveals
 
       - name: Anything changed?
         id: diff

@@ -1031,6 +1031,35 @@ async function main() {
     JSON.stringify(out, null, 2) + "\n",
   );
 
+  /**
+   * THE CAST AS ANNOUNCED, frozen at release.
+   *
+   * A surprise appearance is a credit that was not public before the film
+   * came out: Tobey Maguire was not on Doomsday's cast list until the day it
+   * opened. So while a title is unreleased every run records who it credits,
+   * and once it is out the list stops growing. Anything credited after that
+   * is a reveal, and the site keeps it behind a spoiler switch (see
+   * `isReveal` in content/build.ts).
+   *
+   * A title with no announced cast gets no entry, rather than an empty one:
+   * an empty list would turn the whole cast into "surprises" the day it opens.
+   */
+  const announcedUrl = new URL("../content/announced-cast.json", import.meta.url);
+  const announced: Record<string, string[]> = JSON.parse(await readFile(announcedUrl, "utf8"));
+  const today = new Date().toISOString().slice(0, 10);
+  const released = (d: string) =>
+    /^\d{4}$/.test(d) ? d < today.slice(0, 4) : /^\d{4}-\d{2}$/.test(d) ? d < today.slice(0, 7) : d <= today;
+  for (const t of todo) {
+    if (released(t.releaseDate)) continue;
+    const actors = (out[t.id]?.cast ?? []).map((c) => c.actor);
+    if (actors.length === 0) continue;
+    announced[t.id] = [...new Set([...(announced[t.id] ?? []), ...actors])].sort();
+  }
+  await writeFile(
+    announcedUrl,
+    JSON.stringify(Object.fromEntries(Object.entries(announced).sort()), null, 2) + "\n",
+  );
+
   console.log(`\n  synced      ${titles.length - noMatch.length}/${titles.length}`);
   console.log(`  no match    ${noMatch.length}${noMatch.length ? ` — ${noMatch.join(", ")}` : ""}`);
   console.log(`  no poster   ${noPoster.length}${noPoster.length ? ` — ${noPoster.join(", ")}` : ""}`);
@@ -1077,7 +1106,7 @@ async function main() {
   console.log(`  cast credits          ${castTotal}`);
   const tints = await generateTintStylesheet(out);
   console.log(`  poster tints          ${tints.rules} rules, ${tints.distinct} distinct colours`);
-  console.log("\n  wrote content/tmdb.generated.json and app/poster-tints.css — commit both.\n");
+  console.log("\n  wrote content/tmdb.generated.json, content/announced-cast.json and app/poster-tints.css — commit all three.\n");
 }
 
 main().catch((e) => {

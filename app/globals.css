@@ -8511,3 +8511,75 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
     line-height: 1.2;
   }
 }
+
+/* ===========================================================================
+   SURPRISE APPEARANCES — the characters a film kept secret.
+
+   Closed, it is one dashed slot under the cast of faces: the same dashed
+   rule the site uses for every "not shown yet" (the unreleased card, the
+   context reveal), so it reads as withheld, not missing. A name and a line
+   saying why it is closed. Open, it is the same face row as the open cast,
+   with a hairline above and the actor under each name.
+   =========================================================================== */
+.reveals {
+  margin-block-start: var(--space-5);
+}
+.reveals-toggle {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  inline-size: 100%;
+  max-inline-size: 32rem;
+  min-block-size: 44px;
+  padding: var(--space-3) var(--space-4);
+  border: 1px dashed var(--color-hairline);
+  border-radius: var(--radius-control);
+  background: none;
+  color: var(--color-ink);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.reveals-toggle-label {
+  font-weight: 600;
+}
+.reveals-toggle-hint {
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+}
+@media (hover: hover) {
+  .reveals-toggle:hover {
+    border-color: var(--color-ink-soft);
+  }
+}
+.reveals:not(.is-hidden) {
+  padding-block-start: var(--space-4);
+  border-block-start: 1px solid var(--color-hairline);
+}
+.reveals-heading {
+  margin-block: 0 var(--space-3);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+}
+.reveals-actor {
+  display: block;
+  margin-block-start: 0.15rem;
+  color: var(--color-ink-faint, var(--color-ink-soft));
+  font-size: var(--step-data);
+  line-height: 1.2;
+  text-align: center;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reveals:not(.is-hidden) .reveals-list {
+    animation: reveals-in var(--dur-hover) var(--ease-out);
+  }
+}
+@keyframes reveals-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
