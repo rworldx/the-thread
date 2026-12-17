@@ -29,7 +29,8 @@ export const SURPRISES: Record<string, Surprise[]> = {
   "iron-man": [{ character: "nick-fury", actor: "Samuel L. Jackson" }],
   "the-incredible-hulk": [{ character: "iron-man", actor: "Robert Downey Jr." }],
   "the-avengers": [{ character: "thanos", actor: "Damion Poitier" }],
-  "thor-the-dark-world": [{ character: "the-collector", actor: "Benicio del Toro" }],
+  "thor-the-dark-world": [{ character: "the-collector", actor: "Benicio del Toro" },
+    { character: "captain-america", actor: "Chris Evans" }],
   "guardians-of-the-galaxy": [{ character: "howard-the-duck", actor: "Seth Green" }],
   "spider-man-far-from-home": [{ character: "j-jonah-jameson", actor: "J.K. Simmons" }],
   "wandavision-s1": [{ character: "quicksilver", actor: "Evan Peters" }],
@@ -82,4 +83,40 @@ export const SURPRISES: Record<string, Surprise[]> = {
     // A Tony Stark variant, at the end.
     { character: "iron-man", actor: "Robert Downey Jr.", extra: true },
   ],
+  /* From the deep-research pass (Dec 2026): uncredited mid- and
+     post-credits scenes and secret returns, each checked against a source.
+     Brad Pitt and Sadie Sink are credited, but were kept out of every
+     trailer and announcement. */
+  "iron-man-3": [{ character: "hulk", actor: "Mark Ruffalo" }],
+  "captain-america-the-winter-soldier": [
+    { character: "scarlet-witch", actor: "Elizabeth Olsen" },
+    { character: "quicksilver", actor: "Aaron Taylor-Johnson" },
+  ],
+  "ant-man": [
+    { character: "captain-america", actor: "Chris Evans" },
+    { character: "winter-soldier", actor: "Sebastian Stan" },
+  ],
+  "doctor-strange": [{ character: "thor", actor: "Chris Hemsworth" }],
+  "black-panther": [{ character: "winter-soldier", actor: "Sebastian Stan" }],
+  "avengers-infinity-war": [
+    { character: "red-skull", actor: "Ross Marquand" },
+    { character: "nick-fury", actor: "Samuel L. Jackson" },
+    { character: "maria-hill", actor: "Cobie Smulders" },
+  ],
+  "ant-man-and-the-wasp-quantumania": [
+    { character: "loki", actor: "Tom Hiddleston" },
+    { character: "mobius", actor: "Owen Wilson" },
+  ],
+  "spider-man-brand-new-day": [{ character: "jean-grey", actor: "Sadie Sink" }],
+  "x-men-first-class": [
+    { character: "wolverine", actor: "Hugh Jackman" },
+    { character: "mystique", actor: "Rebecca Romijn" },
+  ],
+  "x-men-origins-wolverine": [{ character: "professor-x", actor: "Patrick Stewart" }],
+  "the-wolverine": [
+    { character: "professor-x", actor: "Patrick Stewart" },
+    { character: "magneto", actor: "Ian McKellen" },
+  ],
+  "x-men-days-of-future-past": [{ character: "beast", actor: "Kelsey Grammer" }],
+  "deadpool-2": [{ character: "vanisher", actor: "Brad Pitt" }],
 };

@@ -274,7 +274,13 @@ function build(): Character[] {
   const releaseIndex = new Map(ordered.map((t, i) => [t.id, i]));
   for (const c of parsed) {
     if (c.alsoIn.length === 0) continue;
-    const merged = new Set([...(appearances.get(c.id) ?? []), ...c.alsoIn]);
+    /* A hand-listed surprise wins over `alsoIn`: the Stonekeeper is both
+       uncredited AND the secret of Infinity War, and the second fact decides
+       where he is shown — behind the spoiler switch, not in the open. */
+    const open = c.alsoIn.filter(
+      (t) => !(isOut(t) && SURPRISES[t]?.some((h) => h.character === c.id && !h.extra)),
+    );
+    const merged = new Set([...(appearances.get(c.id) ?? []), ...open]);
     appearances.set(
       c.id,
       [...merged].sort(

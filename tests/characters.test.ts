@@ -183,11 +183,12 @@ describe("C. the character corpus", () => {
        Toad and Ka-Zar off the off-screen list entirely. */
     /* 246. Maestro is a comics character with no screen credit anywhere, the
        same shape as Kubik, Zom and Logos, so adding him moves this by one. */
-    /* 251. Clea, Death and Starfox are on screen only as surprises — the
-       end of Multiverse of Madness, the end of Agatha, the Eternals
-       mid-credits — and a surprise is not an appearance (`isReveal`). Their
-       titles are behind the spoiler switch on their pages. */
-    expect(offScreen).toHaveLength(251);
+    /* 252. Clea, Death, Starfox and the Vanisher are on screen only as
+       surprises — the end of Multiverse of Madness, the end of Agatha, the
+       Eternals mid-credits, Brad Pitt's second in Deadpool 2 — and a
+       surprise is not an appearance (`isReveal`). Their titles are behind
+       the spoiler switch on their pages. */
+    expect(offScreen).toHaveLength(252);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);
