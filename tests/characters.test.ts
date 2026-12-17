@@ -37,7 +37,8 @@ describe("C. the character corpus", () => {
   });
 
   it("C3 corpus size is stable — adding a character is a deliberate diff", () => {
-    expect(authored).toHaveLength(714);
+    /* 715: Toussaint, T'Challa's son, the end of Wakanda Forever. */
+    expect(authored).toHaveLength(715);
   });
 
   /**
@@ -185,10 +186,11 @@ describe("C. the character corpus", () => {
        same shape as Kubik, Zom and Logos, so adding him moves this by one. */
     /* 252. Clea, Death, Starfox and the Vanisher are on screen only as
        surprises — the end of Multiverse of Madness, the end of Agatha, the
-       Eternals mid-credits, Brad Pitt's second in Deadpool 2 — and a
+       Eternals mid-credits, Brad Pitt's second in Deadpool 2 — and
+       Toussaint, 253, the end of Wakanda Forever — and a
        surprise is not an appearance (`isReveal`). Their titles are behind
        the spoiler switch on their pages. */
-    expect(offScreen).toHaveLength(252);
+    expect(offScreen).toHaveLength(253);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);

@@ -1266,6 +1266,10 @@ const TIERS: Tier[] = [
       "robbie-robertson",
       "aunt-may",
       "morgan-stark",
+      /* Beside Morgan, and for the same reason: a child kept out of the
+         fight who is the whole point of the ending. He is the next Black
+         Panther by blood, which is a future, not a power. */
+      "toussaint",
       "ben-parker",
       "glory-grant",
       "randy-robertson",

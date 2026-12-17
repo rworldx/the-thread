@@ -3226,6 +3226,34 @@ const villains: CharacterDraft[] = [
     },
   },
   {
+    id: "toussaint",
+    nameEn: "Toussaint",
+    nameAr: "توسان",
+    aliases: ["Toussaint", "T'Challa II", "Prince T'Challa"],
+    /* Wakanda Forever's ending, and kept out of every trailer and cast list
+       before it opened. The credit is uncredited, so the title comes from
+       SURPRISES, behind the spoiler switch, never from a match here. */
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "No powers whatsoever", ar: "بلا قدرات خارقة على الإطلاق" },
+      { en: "Six years old", ar: "في السادسة من عمره" },
+      { en: "Heir to the Black Panther", ar: "وريث النمر الأسود" },
+      { en: "Raised in Haiti, kept secret", ar: "نشأ في هايتي سرًّا" },
+    ],
+    origin: {
+      en: "T'Challa and Nakia's son, raised in Haiti away from the throne and the war his father fought. His name in Wakanda is T'Challa, and he learns it the day his aunt comes to find him.",
+      ar: "ابن تشالا وناكيا، نشأ في هايتي بعيدًا عن العرش وعن الحرب التي خاضها أبوه. اسمه في واكاندا تشالا، ويعرفه يوم تأتي عمّته للبحث عنه.",
+    },
+    related: [
+      { id: "black-panther", kind: "family" },
+      { id: "nakia", kind: "family" },
+      { id: "shuri", kind: "family" },
+    ],
+  },
+  {
     id: "killmonger",
     nameEn: "Killmonger",
     nameAr: "كيلمونجر",

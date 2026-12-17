@@ -88,6 +88,7 @@ export const SURPRISES: Record<string, Surprise[]> = {
      Brad Pitt and Sadie Sink are credited, but were kept out of every
      trailer and announcement. */
   "iron-man-3": [{ character: "hulk", actor: "Mark Ruffalo" }],
+  "black-panther-wakanda-forever": [{ character: "toussaint", actor: "Divine Love Konadu-Sun" }],
   "captain-america-the-winter-soldier": [
     { character: "scarlet-witch", actor: "Elizabeth Olsen" },
     { character: "quicksilver", actor: "Aaron Taylor-Johnson" },
