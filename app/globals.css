@@ -4013,26 +4013,46 @@ a:has(.avatar):focus-visible {
  * people check, so it gets weight, and each one wears the name of whoever
  * produced it, because they are different populations.
  */
+/* No frame and no rules: the scores are part of the hero, not a card set on
+   it. Three equal columns and a gap. Hairlines between them ran the full
+   height of the shared rows, down past the empty row under the two critic
+   scores, and on a phone "Tomatometer" touched its line. */
 .ratings {
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: minmax(0, 1fr);
-  max-inline-size: 30rem;
+  column-gap: var(--space-4);
+  max-inline-size: 26rem;
   margin-block: var(--space-4) var(--space-4);
-  border: 1px solid var(--color-hairline);
-  border-radius: var(--radius-control);
-  background: var(--color-elevated);
+}
+/* Three shared rows (name, score, votes) so every score sits on one line
+   even when a name wraps: "مقياس الطماطم" takes two lines on a phone, and
+   its score dropped below the other two. Names sit on the score row's edge. */
+.ratings {
+  grid-template-rows: auto auto auto;
 }
 .rating {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  gap: 0.15rem;
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  row-gap: 0.15rem;
   min-inline-size: 0;
-  padding: var(--space-2) var(--space-3);
 }
-.rating + .rating {
-  border-inline-start: 1px solid var(--color-hairline);
+.rating-source {
+  align-self: end;
+}
+.rating:dir(rtl) .rating-score {
+  text-align: right;
+}
+/* The scale beside the number: what it is out of, small and soft, sitting on
+   the number's baseline. */
+.rating-scale {
+  margin-inline-start: 0.1em;
+  font-family: var(--font-body);
+  font-size: 0.5em;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--color-ink-soft);
 }
 /* Whose number it is, in plain words: no tracked capitals, which turned
    "IMDb" into "IMDB" and made three labels read like a template. */
@@ -4059,8 +4079,8 @@ a:has(.avatar):focus-visible {
   color: var(--color-ink-soft);
 }
 @media (max-width: 24rem) {
-  .rating {
-    padding-inline: var(--space-2);
+  .ratings {
+    column-gap: var(--space-3);
   }
 }
 
