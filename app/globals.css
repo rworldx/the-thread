@@ -7079,11 +7079,35 @@ details[open] .episode-grid[data-shown="10"] > li:nth-child(n + 11) {
    accent so it reads as the one thing on that line you can act on, and given
    `scroll-margin` so the heading lands clear of the sticky header instead of
    under it. */
+/* THE LINE IS DRAWN, NOT RULED. A stroke with a little wobble and a pen's
+   taper at both ends, as if underlined by hand under the verdict. The shape is
+   an SVG mask (data: is allowed by the CSP) and the colour is the site's red,
+   so it follows the theme; stretched to the link's width, fixed in height. */
 .title-answer-jump {
   color: inherit;
   text-decoration: none;
-  border-block-end: 2px solid var(--color-red);
   transition: color var(--dur-hover) var(--ease-out);
+}
+/* Under the words, not the whole row: a pen stops where the sentence does. */
+.title-answer-jump strong {
+  position: relative;
+  display: inline-block;
+  padding-block-end: 0.3em;
+}
+.title-answer-jump strong::after {
+  content: "";
+  position: absolute;
+  inset-inline: -0.2em -0.3em;
+  inset-block-end: -0.12em;
+  block-size: 0.5em;
+  background: var(--color-red);
+  pointer-events: none;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 16' preserveAspectRatio='none'%3E%3Cpath d='M3 10.6C28 8.4 54 7.2 86 8.4 120 9.8 150 6.4 186 6.6 224 6.8 256 9.2 297 5.4 298.6 5.3 299.4 7 298 7.8 258 12 224 10.4 186 10.2 152 10 122 13.4 86 12.4 56 11.6 30 12.6 4.4 13.6 2 13.7 1.4 10.8 3 10.6Z' fill='black'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 16' preserveAspectRatio='none'%3E%3Cpath d='M3 10.6C28 8.4 54 7.2 86 8.4 120 9.8 150 6.4 186 6.6 224 6.8 256 9.2 297 5.4 298.6 5.3 299.4 7 298 7.8 258 12 224 10.4 186 10.2 152 10 122 13.4 86 12.4 56 11.6 30 12.6 4.4 13.6 2 13.7 1.4 10.8 3 10.6Z' fill='black'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+/* Drawn in the reading direction: in Arabic the pen starts on the right. */
+.title-answer-jump:dir(rtl) strong::after {
+  transform: scaleX(-1);
 }
 .title-answer-jump:hover,
 .title-answer-jump:focus-visible {
