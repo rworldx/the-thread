@@ -202,23 +202,34 @@ function merge(t: TitleSource): TitleSource {
 }
 
 /**
- * WHICH RELEASE DATE, for a title not out yet.
+ * WHICH RELEASE DATE: THE FIRST DAY ANYONE COULD WATCH IT.
  *
- * TMDB's single `release_date` is its EARLIEST worldwide date. For an upcoming
- * film that is a premiere or an early market: Doomsday is 2026-12-15 there,
- * three days before the 2026-12-18 opening, and it was flipping "upcoming",
- * Pace's deadline and the runtime totals early. So while a title is still to
- * come, a full date someone typed (the opening this site counts down to) wins.
+ * TMDB's single `release_date` is its EARLIEST worldwide date: a premiere or
+ * the first market to open. That used to lose to a typed US date while a
+ * title was upcoming, so Doomsday said "Out tomorrow" on 17 December to a
+ * reader in Riyadh who had seen it the day before. The rule now is the
+ * reader's: a title is released from the first day the public saw it,
+ * anywhere in the world. So the EARLIER of the two full dates wins.
  *
- * Once it is out, TMDB wins again, as it always has: for old titles it is
- * usually the more careful of the two. A bare year, or a 1 January that only
- * stands in for one, is a placeholder and never beats a real day.
+ * Within reason. TMDB sometimes holds a festival screening years ahead, or a
+ * wrong record (Black Panther's Quest at 2013 against a 2018 premiere). A
+ * fetched date more than 30 days before the typed one is not "the same
+ * release, opened sooner", and the typed date stands.
+ *
+ * Once a title is out, TMDB's date stands, as it always has. A bare year, or
+ * a 1 January that only stands in for one, is a placeholder and never beats a
+ * real day.
  */
 function pickReleaseDate(typed: string, fetched: string | null | undefined): string {
   if (!fetched) return typed;
   const full = /^\d{4}-\d{2}-\d{2}$/.test(typed) && !typed.endsWith("-01-01");
-  const upcoming = typed > new Date().toISOString().slice(0, 10);
-  return full && upcoming ? typed : fetched;
+  if (!full) return fetched;
+  /* Once it is out, TMDB wins, as it always has: for old titles it is usually
+     the more careful of the two (a pilot's first airing, not a re-run). */
+  if (typed <= new Date().toISOString().slice(0, 10)) return fetched;
+  if (fetched >= typed) return typed;
+  const days = (Date.parse(typed) - Date.parse(fetched)) / 86_400_000;
+  return days <= 30 ? fetched : typed;
 }
 
 const merged = authored.map(merge);

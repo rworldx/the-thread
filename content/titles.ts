@@ -1349,6 +1349,9 @@ const phase6: Draft[] = [
     universe: "mcu",
     saga: "multiverse",
     phase: 6,
+    /* The US opening. The site counts from TMDB's earlier date (2026-12-15),
+       the first public showing anywhere; see pickReleaseDate in build.ts. It
+       opened in Saudi Arabia and the UAE on the 16th. */
     releaseDate: "2026-12-18",
     storyYear: 2028,
     requires: ["avengers-endgame", "the-fantastic-four-first-steps"],
