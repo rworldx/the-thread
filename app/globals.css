@@ -8490,3 +8490,24 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
     grid-column: 2;
   }
 }
+/* On a narrow phone the three options do not fit one line, and a switch that
+   scrolls hides the choice it is offering. Equal segments instead, label
+   over count, every option in sight at 320px. */
+@media (max-width: 30rem) {
+  .order-switch {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    inline-size: 100%;
+  }
+  .order-option {
+    flex-direction: column;
+    justify-content: center;
+    gap: 0;
+    padding: var(--space-1) var(--space-2);
+    min-block-size: 3rem;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.2;
+  }
+}
