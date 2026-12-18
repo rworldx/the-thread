@@ -664,9 +664,19 @@ export function TierMaker({
     d.ghost.style.transform = `translate3d(${d.x - d.offX}px, ${d.y - d.offY}px, 0)`;
   }
 
-  const blockTouch = (e: TouchEvent) => {
-    if (drag.current?.started) e.preventDefault();
-  };
+  /* THE FINGER KEEPS THE PICTURE. Once a held picture lifts, the page must
+     not scroll under it, or the browser takes the touch back and cancels
+     the drag. The listener is registered for the life of the board, not
+     when the drag begins: a touch listener added mid-gesture is ignored on
+     iOS, and Chrome only honours preventDefault from listeners that were
+     blocking when the touch started. */
+  useEffect(() => {
+    const blockTouch = (e: TouchEvent) => {
+      if (drag.current?.started && e.cancelable) e.preventDefault();
+    };
+    document.addEventListener("touchmove", blockTouch, { passive: false });
+    return () => document.removeEventListener("touchmove", blockTouch);
+  }, []);
 
   function tick() {
     const d = drag.current;
@@ -700,7 +710,6 @@ export function TierMaker({
     place(d);
     closeSheetRef.current();
     if (d.touch) navigator.vibrate?.(8);
-    document.addEventListener("touchmove", blockTouch, { passive: false });
     window.addEventListener("keydown", onDragKey);
     setHeld(null);
     d.raf = requestAnimationFrame(tick);
@@ -716,7 +725,6 @@ export function TierMaker({
     window.removeEventListener("pointerup", onUp);
     window.removeEventListener("pointercancel", onCancel);
     window.removeEventListener("keydown", onDragKey);
-    document.removeEventListener("touchmove", blockTouch);
     clearMarks();
     delete d.src.dataset.dragging;
     delete document.documentElement.dataset.tierDragging;

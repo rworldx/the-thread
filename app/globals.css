@@ -10489,8 +10489,10 @@ body > footer a {
   /* Two picture sizes: SMALL IN THE ROWS, so six rows fit a laptop screen the
      way TierMaker's 80px rows do, and bigger in the picker, where a reader
      has to recognise a poster before choosing it. */
-  --row-tile-w: 2.75rem;
-  --tile-w: 3.5rem;
+  /* A phone shows the posters big enough to tell apart; the rows grow
+     taller rather than the pictures shrinking to stamps. */
+  --row-tile-w: 3.75rem;
+  --tile-w: 4.5rem;
   --label-w: 4.5rem;
   --dir: 1;
 }
