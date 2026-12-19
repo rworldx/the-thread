@@ -1184,6 +1184,131 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     }
   ],
+  "drax": [
+    {
+      "slug": "classic",
+      "nameEn": "Classic Drax the Destroyer",
+      "nameAr": "دراكس المدمّر الكلاسيكي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ae/Arthur_Douglas_%28Earth-616%29_from_Official_Handbook_of_the_Marvel_Universe_Vol_2_17_0001.jpg/revision/latest?cb=20111020074655",
+      "species": "Artificial being",
+      "powers": [
+        {
+          "en": "Lifts about 40 tons, in a body made of earth",
+          "ar": "يرفع نحو أربعين طنًا بجسد صُنع من التراب"
+        },
+        {
+          "en": "Cosmic energy blasts that shatter meteors",
+          "ar": "طاقة كونية من يديه تحطّم النيازك"
+        },
+        {
+          "en": "Flies between stars, and lives in open space",
+          "ar": "يطير بين النجوم ويعيش في الفضاء المفتوح"
+        },
+        {
+          "en": "Telepathy: fought Thanos in a mind-war",
+          "ar": "تخاطر ذهني نازل به ثانوس في حرب العقول"
+        },
+        {
+          "en": "Fought Captain Marvel, and neither gave in",
+          "ar": "قاتل كابتن مارفل ولم يستسلم أيٌّ منهما"
+        },
+        {
+          "en": "Made by Kronos for one purpose: kill Thanos",
+          "ar": "صنعه كرونوس لغاية واحدة: قتل ثانوس"
+        }
+      ],
+      "origin": {
+        "en": "Thanos killed Arthur Douglas and his family on a desert road. Mentor and Kronos caught his spirit and set it in a powerful body shaped from the earth, made for one job: destroying Thanos.",
+        "ar": "قتل ثانوس آرثر دوغلاس وعائلته على طريق صحراوي، فالتقط مينتور وكرونوس روحه ووضعاها في جسد جبّار صيغ من التراب، صُنع لمهمة واحدة: القضاء على ثانوس."
+      },
+      "titles": [],
+      "placement": {
+        "above": "phyla-vell"
+      }
+    },
+    {
+      "slug": "infinity-watch",
+      "nameEn": "Drax, Keeper of the Power Gem",
+      "nameAr": "دراكس حارس حجر القوة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0d/Drax_Vol_1_2_Marvel_%2792_Variant_Textless.jpg/revision/latest?cb=20150917021745",
+      "species": "Artificial being",
+      "powers": [
+        {
+          "en": "The Power Gem: strength with almost no limit",
+          "ar": "حجر القوة: قوة جسدية تكاد لا تُحدّ"
+        },
+        {
+          "en": "Still lifts over 100 tons without the Gem",
+          "ar": "يرفع أكثر من مئة طن حتى من دون الحجر"
+        },
+        {
+          "en": "Flies close to light speed; runs at 65 mph",
+          "ar": "يطير بما يقارب سرعة الضوء، ويعدو بسرعة كبيرة"
+        },
+        {
+          "en": "His biggest body: 7'4\" and 1,050 pounds",
+          "ar": "أضخم أجساده: قرابة مترين وربع ونصف طن"
+        },
+        {
+          "en": "Fought the Hulk; Thor beat him for the Gem",
+          "ar": "نازل هالك، وهزمه ثور وانتزع منه الحجر"
+        },
+        {
+          "en": "A child's mind, broken by his own daughter",
+          "ar": "عقل طفل، بعدما حطّمته ابنته نفسها"
+        }
+      ],
+      "origin": {
+        "en": "Kronos raised Drax again to face a resurrected Thanos, with far more raw power but a mind his daughter had broken. Adam Warlock then made him keeper of the Power Gem in the Infinity Watch.",
+        "ar": "أعاد كرونوس دراكس إلى الحياة ليواجه ثانوس العائد، بقوة جسدية أعظم بكثير وعقل حطّمته ابنته، ثم جعله آدم وارلوك حارسًا لحجر القوة ضمن حرّاس اللانهاية."
+      },
+      "titles": [],
+      "placement": {
+        "above": "she-hulk"
+      }
+    },
+    {
+      "slug": "annihilation",
+      "nameEn": "Annihilation Drax",
+      "nameAr": "دراكس حرب الإبادة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ec/Drax_the_Destroyer_Vol_1_4_Textless.jpg/revision/latest?cb=20130222211439",
+      "species": "Artificial being",
+      "powers": [
+        {
+          "en": "Lifts about 50 tons, in a smaller, faster body",
+          "ar": "يرفع نحو خمسين طنًا بجسد أصغر وأسرع"
+        },
+        {
+          "en": "Punched through Thanos and tore out his heart",
+          "ar": "اخترق صدر ثانوس وانتزع قلبه"
+        },
+        {
+          "en": "A killing aura flares when Thanos is near",
+          "ar": "تتّقد حوله هالة قاتلة حين يقترب ثانوس"
+        },
+        {
+          "en": "Superhuman smell; tracks Thanos anywhere",
+          "ar": "حاسة شمّ خارقة، ويتعقّب ثانوس أينما كان"
+        },
+        {
+          "en": "Heals fatal wounds; needs no air or food",
+          "ar": "يشفى من جراح قاتلة، ولا يحتاج هواءً ولا طعامًا"
+        },
+        {
+          "en": "No flight or cosmic blasts now: twin knives",
+          "ar": "لا طيران ولا طاقة كونية بعد الآن، بل سكّينان"
+        }
+      ],
+      "origin": {
+        "en": "Killed by fellow escaped prisoners in Alaska, Drax's body smouldered for hours and rose again smaller, sharper and less cosmic, just before the Annihilation Wave hit.",
+        "ar": "قتله سجناء فارّون معه في ألاسكا، فظلّ جسده يدخّن ساعات ثم نهض من جديد أصغر وأذكى وأقل قوة كونية، قبيل وصول موجة الإبادة."
+      },
+      "titles": [],
+      "placement": {
+        "above": "gamora"
+      }
+    }
+  ],
   "emma-frost": [
     {
       "slug": "phoenix-five",
@@ -2022,7 +2147,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "knull"
+        "above": "eon"
       }
     },
     {
