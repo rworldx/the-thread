@@ -1656,6 +1656,89 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "rocket"
       }
+    },
+    {
+      "slug": "grown-groot",
+      "nameEn": "Grown Groot",
+      "nameAr": "جروت البالغ",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a2/Groot_II_%28Earth-199999%29_from_Guardians_of_the_Galaxy_Vol._3_%28film%29_001.jpeg/revision/latest?cb=20230425131100",
+      "species": "Flora colossus",
+      "powers": [
+        {
+          "en": "Full-grown again, taller than the team",
+          "ar": "بلغ أشدّه من جديد، أطول من رفاقه كلهم"
+        },
+        {
+          "en": "Sprouts extra arms in the middle of a fight",
+          "ar": "تنبت له أذرع إضافية وسط القتال"
+        },
+        {
+          "en": "Spiked bark that turns blades and gunfire",
+          "ar": "لحاء شائك يردّ النصال والرصاص"
+        },
+        {
+          "en": "Stretches his limbs to grab and to carry",
+          "ar": "يمدّ أطرافه ليمسك ويحمل"
+        },
+        {
+          "en": "Regrows from a single twig",
+          "ar": "ينبت من جديد من غصن واحد"
+        },
+        {
+          "en": "Finally said it plainly: \"I love you guys\"",
+          "ar": "قالها أخيرًا بوضوح: «أحبكم يا رفاق»"
+        }
+      ],
+      "origin": {
+        "en": "The twig from the first film, grown all the way back to a full Flora colossus by the third, and fighting for Rocket's life alongside the rest of the Guardians.",
+        "ar": "الغصن الذي بدأ في الفيلم الأول، وقد عاد إلى كامل حجمه كواحد من «فلورا كولوسس» في الفيلم الثالث، يقاتل مع بقية الحرّاس لإنقاذ حياة روكيت."
+      },
+      "titles": [
+        "the-guardians-of-the-galaxy-holiday-special",
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "placement": {
+        "below": "groot"
+      }
+    },
+    {
+      "slug": "giant-groot",
+      "nameEn": "Giant Groot",
+      "nameAr": "جروت العملاق",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/55/Groot_II_%28Earth-199999%29_from_Guardians_of_the_Galaxy_Vol._3_%28film%29_002.jpg/revision/latest?cb=20250617202006",
+      "species": "Flora colossus",
+      "powers": [
+        {
+          "en": "Grown to tower over everyone around him",
+          "ar": "صار عملاقًا يعلو كل من حوله"
+        },
+        {
+          "en": "Bark armour in thick, layered plates",
+          "ar": "درع من لحاء بصفائح سميكة متراكبة"
+        },
+        {
+          "en": "The new Guardians' heavy hitter",
+          "ar": "الضارب الأقوى في الحرّاس الجدد"
+        },
+        {
+          "en": "Defends a planet's people from a beast",
+          "ar": "يحمي أهل كوكب من وحش"
+        },
+        {
+          "en": "Regrows from a single twig",
+          "ar": "ينبت من جديد من غصن واحد"
+        }
+      ],
+      "origin": {
+        "en": "Groot as the last scene of Vol. 3 leaves him: grown to a giant, armoured in bark, the muscle of the new Guardians that Rocket now leads.",
+        "ar": "جروت كما يتركه آخر مشهد في الفيلم الثالث: عملاق مدرّع باللحاء، وعضلات فريق الحرّاس الجديد الذي يقوده روكيت الآن."
+      },
+      "titles": [
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "placement": {
+        "above": "groot"
+      }
     }
   ],
   "hela": [
