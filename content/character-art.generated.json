@@ -1564,6 +1564,11 @@
     "source": "chosen",
     "matchedAs": "hand-picked"
   },
+  "nomad": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c8/Captain_America_Vol_1_180.jpg/revision/latest?cb=20171226162158",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
   "thor": {
     "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/659-thor.jpg",
     "source": "chosen",

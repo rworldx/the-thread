@@ -42,7 +42,7 @@ describe("C. the character corpus", () => {
        Fiers, Mrs. Chen, and Powers' Zora and Krispin Stockley.
        726: Sam Wilson as Captain America, and Joaquin Torres as the Falcon.
        727: Devil Dinosaur, half the title of his own show. */
-    expect(authored).toHaveLength(727);
+    expect(authored).toHaveLength(728);
   });
 
   /**
@@ -199,8 +199,9 @@ describe("C. the character corpus", () => {
        the spoiler switch on their pages. */
     // 252: the 40-credit cut on films stopped dropping characters billed
     // past it, and Selene, Glob Herman, Lady Deadpool and the Jackal each
-    // gained their real first title.
-    expect(offScreen).toHaveLength(252);
+    // gained their real first title. 253: Nomad, whose only appearances are
+    // surprises, so none count as on screen.
+    expect(offScreen).toHaveLength(253);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);

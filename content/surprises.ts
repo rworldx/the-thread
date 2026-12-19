@@ -124,6 +124,14 @@ export const SURPRISES: Record<string, Surprise[]> = {
     { character: "monica-rambeau", actor: "Teyonah Parris" },
     { character: "spider-man-tom", actor: "Tom Holland" },
     { character: "odin", actor: "Anthony Hopkins" },
+    // Steve, called Nomad at the end. His Steve Rogers credit stays in the cast.
+    { character: "nomad", actor: "Chris Evans", extra: true },
+  ],
+  /* Secret Wars is not out, so this waits: TMDB already credits Chris Evans
+     as "Nomad", and the Nomad record matches no credit, so nothing shows it
+     until release turns this into a surprise. */
+  "avengers-secret-wars": [
+    { character: "nomad", actor: "Chris Evans", extra: true },
   ],
   /* From the deep-research pass (Dec 2026): uncredited mid- and
      post-credits scenes and secret returns, each checked against a source.

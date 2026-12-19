@@ -117,6 +117,39 @@ const avengers: CharacterDraft[] = [
     ],
   },
   {
+    id: "nomad",
+    /* NO ALIASES, ON PURPOSE. Steve answers to Nomad at the end of Doomsday,
+       and TMDB credits Chris Evans as "Nomad" on Secret Wars. Matching that
+       credit would put the reveal on this page before anyone had seen it. The record is searchable by its name like
+       any other; its appearances are surprises (content/surprises.ts), held
+       behind the switch on each title. */
+    nameEn: "Nomad",
+    nameAr: "نوماد",
+    aliases: [],
+    /* The record's own name still matches TMDB's "Nomad" credit on Secret
+       Wars; this keeps it off until the surprise entry takes over. */
+    notIn: ["avengers-secret-wars"],
+    category: "hero",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Enhanced human",
+    powers: [
+      { en: "The super-soldier serum", ar: "مصل الجندي الخارق" },
+      {
+        en: "Peak strength, speed and reflexes",
+        ar: "ذروة القوة والسرعة وردود الفعل",
+      },
+      { en: "Master hand-to-hand combatant", ar: "بارع في القتال الأعزل" },
+      { en: "Heals fast and barely ages", ar: "يشفى بسرعة ولا يكاد يشيخ" },
+      { en: "Tactical command", ar: "قيادة تكتيكية" },
+    ],
+    origin: {
+      en: "The man without a country: a soldier who gives up the flag he fought under and keeps fighting anyway, under a name that belongs to nowhere.",
+      ar: "رجل بلا وطن: جندي يتخلّى عن الراية التي قاتل تحتها ويواصل القتال رغم ذلك، باسم لا ينتمي إلى أي مكان.",
+    },
+    related: [],
+  },
+  {
     id: "thor",
     nameEn: "Thor",
     nameAr: "ثور",

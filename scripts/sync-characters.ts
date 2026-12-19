@@ -1452,6 +1452,10 @@ const IMAGE_OVERRIDES: Record<string, string> = {
      variant, Lunella riding on his head. */
   "devil-dinosaur":
     "https://static.wikia.nocookie.net/marveldatabase/images/b/be/U.S.Avengers_Vol_1_5_ResurrXion_Variant_Textless.jpg/revision/latest?cb=20170124183202",
+  /* Nomad's first cover, Captain America #180 (1974): Steve in the blue
+     cape, the costume he took when he gave up the flag. */
+  "nomad":
+    "https://static.wikia.nocookie.net/marveldatabase/images/c/c8/Captain_America_Vol_1_180.jpg/revision/latest?cb=20171226162158",
   "captain-america-sam-wilson":
     "https://static.wikia.nocookie.net/marveldatabase/images/4/44/Captain_America_Vol_13_6_Black_History_Month_Variant_Textless.jpg/revision/latest?cb=20240801013216",
   "falcon-joaquin-torres":
