@@ -6559,7 +6559,9 @@ const ensemble: CharacterDraft[] = [
     id: "hank-pym",
     nameEn: "Hank Pym",
     nameAr: "هانك بيم",
-    aliases: ["Hank Pym", "Dr. Hank Pym"],
+    /* The first Ant-Man and Giant-Man: findable by those names, while the
+       cards called Ant-Man and Wasp stay Scott and Hope. */
+    aliases: ["Hank Pym", "Dr. Hank Pym", "Original Ant-Man", "Giant-Man"],
     category: "supporting",
     /* S.H.I.E.L.D., which he actually was: the 1989 flashback is Hank
        resigning from it. An empty affiliation was dropping him into the
@@ -6606,7 +6608,8 @@ const ensemble: CharacterDraft[] = [
     id: "janet-van-dyne",
     nameEn: "Janet van Dyne",
     nameAr: "جانيت فان دين",
-    aliases: ["Janet Van Dyne", "Janet van Dyne"],
+    /* The first Wasp; see Hank Pym. */
+    aliases: ["Janet Van Dyne", "Janet van Dyne", "Original Wasp"],
     category: "hero",
     affiliation: [],
     universe: ["mcu"],
