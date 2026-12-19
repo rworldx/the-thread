@@ -1,7 +1,7 @@
 "use client";
 
 import { onRadioKeys, tabStop } from "./radio-keys";
-import { useMemo } from "react";
+import { useEffect, useMemo } from "react";
 import { useUrlState } from "@/lib/use-url-state";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
@@ -61,6 +61,9 @@ export interface CharacterCard {
 
 
 /** Module-level, so the hook's mount effect runs once per mount. */
+/** The card last opened from the grid, for the way back. Per tab. */
+const RETURN_KEY = "chars:return";
+
 const CHAR_DEFAULTS: { chip: string; q: string; sort: string } = {
   chip: "all",
   q: "",
@@ -214,6 +217,37 @@ export function CharacterBrowser({
       (a, b) => dir * a.name.localeCompare(b.name, locale),
     );
   }, [index, chip, query, haystack, sort, locale, versions, choices]);
+
+  /**
+   * BACK TO THE CARD YOU LEFT FROM, where it is NOW. Turning the Hulk into
+   * Host of the One Below All moves his card from 117th to 28th in Strongest,
+   * so the browser's own scroll restore lands on whoever took his old place.
+   * The card clicked is remembered for the tab; when the grid next renders,
+   * it is scrolled to and focused. Re-armed on every render of the list, so
+   * it waits out the saved forms arriving after hydration.
+   */
+  useEffect(() => {
+    let id: string | null = null;
+    try {
+      id = sessionStorage.getItem(RETURN_KEY);
+    } catch {
+      return;
+    }
+    if (!id) return;
+    const timer = setTimeout(() => {
+      const li = document.querySelector<HTMLElement>(`[data-char="${CSS.escape(id!)}"]`);
+      if (li) {
+        li.scrollIntoView({ block: "center" });
+        li.querySelector<HTMLElement>("a")?.focus({ preventScroll: true });
+      }
+      try {
+        sessionStorage.removeItem(RETURN_KEY);
+      } catch {
+                    /* Storage refused: the way back just lands where the browser puts it. */
+                  }
+    }, 200);
+    return () => clearTimeout(timer);
+  }, [shown]);
 
   return (
     <>
@@ -451,10 +485,17 @@ export function CharacterBrowser({
                the base, so the card keeps its place. */
             const face = versions[c.id]?.[choices[c.id] ?? ""];
             return (
-            <li key={c.id}>
+            <li key={c.id} data-char={c.id}>
               <Link
                 className="char-tile"
                 href={face ? face.href : `/${locale}/characters/${c.id}`}
+                onClick={() => {
+                  try {
+                    sessionStorage.setItem(RETURN_KEY, c.id);
+                  } catch {
+                    /* Storage refused: the way back just lands where the browser puts it. */
+                  }
+                }}
               >
                 {/**
                  * A FILTER ASKS A DIFFERENT QUESTION FROM A SEARCH, so the

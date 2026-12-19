@@ -61,6 +61,25 @@ export function versionParams(): { id: string; version: string }[] {
   );
 }
 
+/**
+ * THE RECORD-LINKED VERSIONS' PAGES. Maestro is a record of his own, and is
+ * also one of the Hulk's forms, so picking him from the Hulk's menu opens
+ * /characters/hulk/maestro: Maestro's page, still inside the Hulk's menu,
+ * rather than leaving for /characters/maestro. Not in versionParams, so the
+ * search index and the sitemap keep one row each for him (his own page).
+ */
+export function existingVersionParams(): { id: string; version: string }[] {
+  return Object.entries(SHOWN_VERSIONS).flatMap(([id, list]) =>
+    list.flatMap((v) => (isNew(v) ? [] : [{ id, version: v.slug }])),
+  );
+}
+
+/** The record a record-linked version slug stands for, if it is one. */
+export function existingOf(baseId: string, slug: string): string | null {
+  const v = SHOWN_VERSIONS[baseId]?.find((x) => x.slug === slug);
+  return v && !isNew(v) && characterOf(v.existing) ? v.existing : null;
+}
+
 export function versionOf(baseId: string, slug: string): NewVersion | null {
   const v = SHOWN_VERSIONS[baseId]?.find((x) => x.slug === slug);
   return v && isNew(v) ? v : null;
@@ -146,8 +165,11 @@ export function switcherFor(
   locale: string,
   id: string,
   slug?: string,
+  /** The menu to show, when a record is the form of more than one base
+      (Cosmic Ghost Rider is the Punisher's and Ghost Rider's). */
+  menuBase?: string,
 ): SwitcherItem[] | null {
-  const baseId = baseIdOf(id);
+  const baseId = menuBase ?? baseIdOf(id);
   if (!baseId) return null;
   const base = characterOf(baseId);
   if (!base) return null;
@@ -180,7 +202,7 @@ export function switcherFor(
       if (!c) continue;
       items.push({
         key: c.id,
-        href: `/${locale}/characters/${c.id}`,
+        href: `/${locale}/characters/${baseId}/${v.slug}`,
         nameEn: c.nameEn,
         nameAr: c.nameAr,
         image: c.image,

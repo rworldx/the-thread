@@ -1483,6 +1483,10 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "hela"
       }
+    },
+    {
+      "slug": "cosmic-ghost-rider",
+      "existing": "cosmic-ghost-rider"
     }
   ],
   "gorr": [
@@ -2860,6 +2864,53 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "miles-morales"
       }
+    }
+  ],
+  "mister-fantastic": [
+    {
+      "slug": "beyonder-powered",
+      "nameEn": "Beyonder-Powered Reed",
+      "nameAr": "ريد بقوة البيوندرز",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3a/Secret_Wars_Vol_1_9_Textless.jpg/revision/latest?cb=20191224163521",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "The Beyonders' power, handed to him whole",
+          "ar": "قوة البيوندرز، انتقلت إليه كاملة"
+        },
+        {
+          "en": "The power that killed the Living Tribunal",
+          "ar": "القوة نفسها التي قتلت المحكمة الحيّة"
+        },
+        {
+          "en": "Rebuilt Earth and everyone who lived on it",
+          "ar": "أعاد بناء الأرض وكل من عاش عليها"
+        },
+        {
+          "en": "Brought his dead wife and children back",
+          "ar": "أعاد زوجته وطفليه من الموت"
+        },
+        {
+          "en": "Remade the multiverse, with Franklin",
+          "ar": "أعاد صنع الأكوان المتعددة مع فرانكلين"
+        },
+        {
+          "en": "Healed Doom's face, and rewrote his memory",
+          "ar": "شفى وجه دووم، وأعاد كتابة ذاكرته"
+        }
+      ],
+      "origin": {
+        "en": "At the end of Secret Wars, Reed fought God Emperor Doom on even ground, and the Molecule Man took the Beyonders' power from Doom and gave it to him. Reed used it to rebuild the reality Doom had held together as Battleworld.",
+        "ar": "في نهاية حروب سرية، واجه ريد الإمبراطور الإله دووم ندًّا لند، فانتزع رجل الجزيئات قوة البيوندرز من دووم ووهبها له. واستعملها ريد ليعيد بناء الواقع الذي أبقاه دووم متماسكًا في صورة عالم المعركة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "the-one-below-all"
+      }
+    },
+    {
+      "slug": "the-maker",
+      "existing": "the-maker"
     }
   ],
   "mister-sinister": [

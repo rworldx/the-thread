@@ -1,7 +1,7 @@
 import { LOCALES } from "@/lib/locales";
 import { characterOf } from "@/lib/characters";
 import { social } from "@/lib/page-meta";
-import { versionOf, versionParams } from "@/lib/versions";
+import { existingOf, existingVersionParams, versionOf, versionParams } from "@/lib/versions";
 import { renderCharacter } from "../page";
 
 /**
@@ -13,16 +13,20 @@ import { renderCharacter } from "../page";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return LOCALES.flatMap((locale) => versionParams().map((p) => ({ locale, ...p })));
+  const all = [...versionParams(), ...existingVersionParams()];
+  return LOCALES.flatMap((locale) => all.map((p) => ({ locale, ...p })));
 }
 
 type Params = { params: Promise<{ locale: string; id: string; version: string }> };
 
 async function baseMetadata({ params }: Params) {
   const { locale, id, version } = await params;
+  const ar = locale === "ar";
+  const ex = existingOf(id, version);
+  const exc = ex ? characterOf(ex) : null;
+  if (exc) return { title: ar ? exc.nameAr : exc.nameEn };
   const v = versionOf(id, version);
   if (!characterOf(id) || !v) return { title: "Not found" };
-  const ar = locale === "ar";
   return {
     title: ar ? v.nameAr : v.nameEn,
     description: ar ? v.origin.ar : v.origin.en,
@@ -36,5 +40,9 @@ export default async function VersionPage({ params }: Params) {
 
 export const generateMetadata = social(
   baseMetadata,
-  (p) => `/characters/${p.id}/${p.version}`,
+  /* A record-linked form's canonical is the record's own page. */
+  (p) => {
+    const ex = existingOf(p.id, p.version);
+    return ex ? `/characters/${ex}` : `/characters/${p.id}/${p.version}`;
+  },
 );

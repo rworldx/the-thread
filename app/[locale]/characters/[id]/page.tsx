@@ -26,6 +26,7 @@ import { powerRankOf } from "@/lib/power";
 import {
   asVersion,
   baseIdOf,
+  existingOf,
   switcherFor,
   versionOf,
   versionRank,
@@ -101,14 +102,23 @@ export default async function CharacterPage({ params }: Params) {
  * page turned into that form (see content/character-versions.ts): its art,
  * name, abilities, origin and rank, and only the titles it is on screen in.
  */
-export async function renderCharacter(locale: string, id: string, versionSlug?: string) {
+export async function renderCharacter(
+  locale: string,
+  id: string,
+  versionSlug?: string,
+  menuBase?: string,
+) {
+  /* A record-linked form (the Hulk's Maestro) is that record's own page, at
+     the base's address so the menu around it stays the base's. */
+  const existing = versionSlug ? existingOf(id, versionSlug) : null;
+  if (existing) return renderCharacter(locale, existing, undefined, id);
   const base = characterOf(id);
   if (!base) notFound();
   const version = versionSlug ? versionOf(id, versionSlug) : null;
   if (versionSlug && !version) notFound();
   const c = version ? asVersion(base, version) : base;
   const rank = version ? versionRank(version) : powerRankOf(c.id);
-  const switcher = switcherFor(locale, id, versionSlug);
+  const switcher = switcherFor(locale, id, versionSlug, menuBase);
   const anchor = version
     ? characterOf(
         "above" in version.placement ? version.placement.above : version.placement.below,
@@ -263,7 +273,7 @@ export async function renderCharacter(locale: string, id: string, versionSlug?: 
               a version can be linked and shared; the base comes first. */}
           {switcher && (
             <VersionPicker
-              baseId={baseIdOf(id)!}
+              baseId={menuBase ?? baseIdOf(id)!}
               label={t("characters.versions")}
               count={t("characters.versionCount", { n: switcher.length })}
               rankLabel={t("characters.versionRank", { n: "{n}" })}
