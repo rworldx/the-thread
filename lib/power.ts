@@ -982,6 +982,10 @@ const TIERS: Tier[] = [
            that act arrive on the `category` clause above; the assistants are
            all `supporting` and stay where they are. */
         "Machine",
+        /* DEVIL DINOSAUR, a mutant tyrannosaur: Marvel's handbook gives him
+           superhuman strength and a bulletproof hide. Superhuman and bounded
+           is this tier's gloss word for word. */
+        "Tyrannosaurus",
         "Cyborg",
         "Clone",
         "Vampire",
@@ -2010,6 +2014,10 @@ export const OUTRANKS: string[][] = [
      three points and no further, because the scorer counts abilities and
      cannot weigh "walks through you" against "carries a shield". */
   ["ghost", "john-walker"],
+  /* Sam's Falcon under John Walker: the serum, and in The Falcon and the
+     Winter Soldier Walker holds off Sam and Bucky together. Read alone, the
+     scorer had Sam a place above him on a longer ability list. */
+  ["john-walker", "falcon"],
   /**
    * THE GUARDIANS, reordered once all eleven records finally said what the
    * characters do. The old order was written when most of them had three

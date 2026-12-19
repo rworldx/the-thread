@@ -395,16 +395,19 @@ const avengers: CharacterDraft[] = [
     affiliation: ["Avengers", "Team Captain America"],
     universe: ["mcu"],
     species: "Human",
+    /* The MCU kit, from the MCU wiki: the EXO-7 Falcon is a US Air Force
+       rig, and the Wakandan wings only arrive with the shield (they are on
+       his Captain America record). The bird telepathy is the comics', not
+       this record's. */
     powers: [
       {
-        en: "A winged flight rig, Wakandan-built",
-        ar: "أجنحة طيران من صنع واكاندا",
+        en: "The EXO-7 Falcon, a winged flight rig",
+        ar: "جهاز «إكسو-7 فالكون»، أجنحة للطيران",
       },
       {
-        en: "Sees through a bird's eyes at a distance",
-        ar: "يرى بعيني طائر من بعيد",
+        en: "Combat goggles that see far and across spectra",
+        ar: "نظارة قتالية ترى بعيدًا وبأطياف متعددة",
       },
-      { en: "Directs birds with his mind", ar: "يوجّه الطيور بعقله" },
       {
         en: "Redwing, a drone that scouts and strikes",
         ar: "ريدوينغ، طائرة مسيّرة تستطلع وتهاجم",
@@ -442,22 +445,27 @@ const avengers: CharacterDraft[] = [
     affiliation: ["Avengers"],
     universe: ["mcu"],
     species: "Human",
+    /* From the MCU wiki. No serum: everything superhuman is the suit. */
     powers: [
       {
-        en: "The vibranium shield, and no serum",
-        ar: "درع الفيبرانيوم، من دون أي مصل",
+        en: "Steve's vibranium shield, and no serum",
+        ar: "درع ستيف من الفيبرانيوم، من دون أي مصل",
       },
       {
-        en: "A Wakandan flight suit with vibranium wings",
-        ar: "بدلة طيران من واكاندا بأجنحة من الفيبرانيوم",
+        en: "A Wakandan flight rig with vibranium wings",
+        ar: "جهاز طيران من واكاندا بأجنحة من الفيبرانيوم",
+      },
+      {
+        en: "Wings that soak up a blow and throw it back",
+        ar: "أجنحة تمتص الضربة وتردّها",
       },
       {
         en: "Redwing, a drone that scouts and strikes",
         ar: "ريدوينغ، طائرة مسيّرة تستطلع وتهاجم",
       },
       {
-        en: "Peak conditioning, and pararescue-trained",
-        ar: "لياقة عالية وتدريب على الإنقاذ الجوي",
+        en: "Air Force pararescue: fighter, pilot, marksman",
+        ar: "إنقاذ جوي في سلاح الجو: مقاتل وطيّار ورامٍ",
       },
       { en: "Tactical command", ar: "قيادة تكتيكية" },
     ],
@@ -485,14 +493,19 @@ const avengers: CharacterDraft[] = [
     affiliation: ["Avengers"],
     universe: ["mcu"],
     species: "Human",
+    /* From the MCU wiki: no powers of his own, Sam's EXO-7 rig. */
     powers: [
       {
-        en: "Sam's wings and flight rig, handed down",
-        ar: "أجنحة سام وعدّة طيرانه، انتقلت إليه",
+        en: "Sam's EXO-7 flight rig, fast as a jet",
+        ar: "جهاز «إكسو-7» لسام، بسرعة طائرة نفاثة",
       },
       {
-        en: "Air Force officer, combat-trained",
-        ar: "ضابط في سلاح الجو، مدرّب على القتال",
+        en: "Combat goggles that see far and across spectra",
+        ar: "نظارة قتالية ترى بعيدًا وبأطياف متعددة",
+      },
+      {
+        en: "Air Force lieutenant: fighter and marksman",
+        ar: "ملازم في سلاح الجو: مقاتل ورامٍ",
       },
       {
         en: "Field intelligence and reconnaissance",
@@ -5747,20 +5760,26 @@ const supporting: CharacterDraft[] = [
     affiliation: [],
     universe: ["animation"],
     species: "Tyrannosaurus",
+    /* Marvel's Official Handbook (A to Z #14), via the Marvel Database. The
+       mind swap is Lunella's power, on her record, not his. */
     powers: [
-      { en: "A full-grown tyrannosaur", ar: "تيرانوصور مكتمل النمو" },
       {
-        en: "Jaws and a tail that go through walls",
-        ar: "فكّان وذيل يخترقان الجدران",
+        en: "Superhuman strength: lifts 25 tons in his jaws",
+        ar: "قوة خارقة: يرفع 25 طنًا بفكّيه",
       },
       {
-        en: "Shares a mind with Lunella",
-        ar: "يتشارك العقل مع لونيلا",
+        en: "Bulletproof hide over super-dense bones",
+        ar: "جلد لا يخترقه الرصاص فوق عظام فائقة الكثافة",
       },
       {
-        en: "Smarter than he looks, and loyal",
-        ar: "أذكى مما يبدو، ووفيّ",
+        en: "Leaps over twenty feet from a standstill",
+        ar: "يقفز أكثر من ستة أمتار من وقفة ثابتة",
       },
+      {
+        en: "Thinks like a person, and lays traps",
+        ar: "يفكّر كإنسان، وينصب الفخاخ",
+      },
+      { en: "Tracks anyone by scent", ar: "يتعقّب أيًّا كان من رائحته" },
     ],
     origin: {
       en: "A red tyrannosaur pulled out of his own time through a portal a thirteen-year-old built in her basement. He lands in present-day New York, too big for every room in it, and stays for her.",
