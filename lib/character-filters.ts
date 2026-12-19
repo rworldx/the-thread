@@ -82,6 +82,9 @@ export const GROUPS: {
       { id: "villain", match: (c) => c.category === "villain" },
       { id: "antihero", match: (c) => c.category === "antihero" },
       { id: "antivillain", match: (c) => c.category === "antivillain" },
+      /* Every role a record can carry has a chip; Supporting was the one
+         missing, so the aunts, reporters and lab partners had no door. */
+      { id: "supporting", match: (c) => c.category === "supporting" },
     ],
   },
   {
