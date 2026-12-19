@@ -61,6 +61,13 @@ export function remoteSrc(src: string, width: number): string {
     return `${base}w${pick}${file}`;
   }
 
+  /* Wikia scales on its own CDN when asked in the path. Without it a 32px
+     face in the versions menu downloaded a 1,800px cover. */
+  const wikia = src.match(
+    /^(https:\/\/static\.wikia\.nocookie\.net\/.+\/revision\/latest)(\?.*)?$/,
+  );
+  if (wikia) return `${wikia[1]}/scale-to-width-down/${width}${wikia[2] ?? ""}`;
+
   return src;
 }
 

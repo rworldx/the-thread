@@ -3419,7 +3419,9 @@ a:has(.portrait):focus-visible {
   inset-block: 8px;
   inset-inline: 0;
   border: 1px solid var(--color-hairline);
-  border-radius: 999px;
+  /* The site's control radius, the same as the filter chips: one shape for
+     every small control on the page. */
+  border-radius: var(--radius-control);
   pointer-events: none;
 }
 .version-menu > summary::-webkit-details-marker {
@@ -3477,6 +3479,13 @@ a:has(.portrait):focus-visible {
     inline-size: auto;
     margin-block-start: var(--space-2);
   }
+}
+/* The base, then its forms: a hairline under the first row says the list
+   is "this person" and then "this person, otherwise". */
+.version-menu-list > li:first-child {
+  padding-block-end: var(--space-1);
+  margin-block-end: var(--space-1);
+  border-block-end: 1px solid var(--color-hairline);
 }
 .version-menu-item {
   display: grid;
