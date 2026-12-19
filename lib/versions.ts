@@ -225,6 +225,10 @@ export interface VersionFace {
   /** Its power rank as shown, and the place it takes in the Strongest sort. */
   rank: number;
   sortRank: number;
+  /** Set when the form is a character of its own (Maestro, Infinity Ultron):
+      the id of that record, whose own card then stands down so the form is
+      not listed twice. */
+  record?: string;
 }
 
 /**
@@ -249,6 +253,11 @@ export function versionFaces(locale: string): Record<string, Record<string, Vers
             href: i.href,
             rank: i.rank,
             sortRank: i.sortRank,
+            ...(SHOWN_VERSIONS[baseId]!.some(
+              (v) => "existing" in v && v.existing === i.key,
+            )
+              ? { record: i.key }
+              : {}),
           },
         ]),
     );

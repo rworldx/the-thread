@@ -195,7 +195,17 @@ export function CharacterBrowser({
             return kept.filter((c) => !replaced.has(c.id));
           })()
         : kept;
-    if (sort === "fame") return merged;
+    /* A FORM THAT IS ITS OWN RECORD appears once: when the reader turns
+       Ultron into Infinity Ultron, Ultron's card already is Infinity Ultron
+       and links to its page, so Infinity Ultron's own card stands down. */
+    const taken = new Set(
+      Object.entries(choices).flatMap(([base, key]) => {
+        const r = versions[base]?.[key]?.record;
+        return r ? [r] : [];
+      }),
+    );
+    const single = taken.size ? merged.filter((c) => !taken.has(c.id)) : merged;
+    if (sort === "fame") return single;
     /* STRONGEST FIRST, and the rank is precomputed rather than compared here:
        it is a total order over the whole corpus, so a filtered view stays in
        the same relative order as the unfiltered one. */
@@ -204,7 +214,7 @@ export function CharacterBrowser({
     if (sort === "power") {
       const powerOf = (c: CharacterCard) =>
         versions[c.id]?.[choices[c.id] ?? ""]?.sortRank ?? c.power;
-      return [...merged].sort((a, b) => powerOf(a) - powerOf(b));
+      return [...single].sort((a, b) => powerOf(a) - powerOf(b));
     }
     /**
      * ONE COMPARISON, NEGATED, rather than two sorts kept in step. And
@@ -213,7 +223,7 @@ export function CharacterBrowser({
      * the language the page is written in.
      */
     const dir = sort === "za" ? -1 : 1;
-    return [...merged].sort(
+    return [...single].sort(
       (a, b) => dir * a.name.localeCompare(b.name, locale),
     );
   }, [index, chip, query, haystack, sort, locale, versions, choices]);

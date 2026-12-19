@@ -54,7 +54,10 @@ export type TierItem = {
   /** A year, for titles. Shown to screen readers, not on the tile. */
   note: string | null;
   /** A character's forms, by the key a pick is saved under. */
-  versions?: Record<string, { name: string; nameEn: string; image: string | null }>;
+  versions?: Record<
+    string,
+    { name: string; nameEn: string; image: string | null; record?: string }
+  >;
 };
 
 type Kind = "projects" | "characters";
@@ -351,14 +354,22 @@ export function TierMaker({
    * tile where it was. Picking another form updates the board in place.
    */
   const choices = useVersionChoices();
-  const items = useMemo(
-    () =>
-      baseItems.map((i) => {
+  const items = useMemo(() => {
+    /* A form that is its own character (Infinity Ultron) is already on the
+       board as the tile it was picked on, so its own tile stands down. */
+    const taken = new Set(
+      baseItems.flatMap((i) => {
+        const r = i.versions?.[choices[i.id] ?? ""]?.record;
+        return r ? [r] : [];
+      }),
+    );
+    return baseItems
+      .filter((i) => !taken.has(i.id))
+      .map((i) => {
         const v = i.versions?.[choices[i.id] ?? ""];
         return v ? { ...i, name: v.name, nameEn: v.nameEn, src: v.image } : i;
-      }),
-    [baseItems, choices],
-  );
+      });
+  }, [baseItems, choices]);
 
   const itemMap = useMemo(() => new Map(items.map((i) => [i.id, i])), [items]);
   const known = useMemo(() => new Set(items.map((i) => i.id)), [items]);
