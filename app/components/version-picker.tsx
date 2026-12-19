@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { Avatar } from "@/app/components/avatar";
+import { chooseVersion } from "@/lib/version-choice";
 
 /**
  * VERSIONS, AS A MENU OF LINKS.
@@ -23,18 +24,21 @@ import { Avatar } from "@/app/components/avatar";
  * <details> does neither on its own (see settings-dismiss.tsx).
  */
 export function VersionPicker({
+  baseId,
   label,
   count,
   rankLabel,
   items,
   lang,
 }: {
+  /** The character the forms belong to: the key a pick is saved under. */
+  baseId: string;
   label: string;
   /** "7 versions": the summary says how many forms there are to find. */
   count: string;
   /** "#{n}", already localised, with {n} to fill. */
   rankLabel: string;
-  items: { href: string; name: string; image: string | null; rank: number; current: boolean }[];
+  items: { key: string; href: string; name: string; image: string | null; rank: number; current: boolean }[];
   lang: string;
 }) {
   const ref = useRef<HTMLDetailsElement>(null);
@@ -85,6 +89,7 @@ export function VersionPicker({
                 href={i.href}
                 className="version-menu-item"
                 aria-current={i.current ? "page" : undefined}
+                onClick={() => chooseVersion(baseId, i.key)}
               >
                 <Avatar src={i.image} name={i.name} />
                 <bdi lang={lang} className="version-menu-name">

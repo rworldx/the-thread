@@ -5,6 +5,7 @@ import { releaseOrder } from "@/lib/graph";
 import { isReleased } from "@/lib/saga";
 import { categoriesOf, CATEGORY_ORDER } from "@/lib/categories";
 import { shownCharacters } from "@/lib/characters";
+import { versionFaces } from "@/lib/versions";
 import {
   TierMaker,
   type TierItem,
@@ -53,6 +54,7 @@ export async function TierPage({
     ),
   );
   const ar = locale === "ar";
+  const faces = kind === "characters" ? versionFaces(locale) : {};
 
   const items: TierItem[] =
     kind === "projects"
@@ -92,6 +94,8 @@ export async function TierPage({
                than shipped as rules to the browser. */
             tags: chipsOf({ ...c, spiderVerse: c.universe.includes("sony") }),
             note: null,
+            /* Its forms, so the tile can wear the one the reader picked. */
+            versions: faces[c.id],
           }));
 
   const present = new Set(items.flatMap((i) => i.tags));

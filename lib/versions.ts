@@ -47,7 +47,7 @@ export const SHOWN_VERSIONS: Record<string, AnyVersion[]> = Object.fromEntries(
 );
 
 /** The base a character belongs to, if it is a base or an existing version. */
-function baseIdOf(id: string): string | null {
+export function baseIdOf(id: string): string | null {
   if (SHOWN_VERSIONS[id]?.length) return id;
   for (const [base, list] of Object.entries(SHOWN_VERSIONS))
     if (list.some((v) => !isNew(v) && v.existing === id)) return base;
@@ -113,6 +113,9 @@ export function asVersion(base: Character, v: NewVersion): Character {
 }
 
 export interface SwitcherItem {
+  /** What a reader's pick is saved as: "" for the base, a new version's
+      slug, or an existing version's own id. See lib/version-choice.ts. */
+  key: string;
   href: string;
   nameEn: string;
   nameAr: string;
@@ -138,6 +141,7 @@ export function switcherFor(
   if (!base) return null;
   const items: SwitcherItem[] = [
     {
+      key: "",
       href: `/${locale}/characters/${baseId}`,
       nameEn: base.nameEn,
       nameAr: base.nameAr,
@@ -149,6 +153,7 @@ export function switcherFor(
   for (const v of SHOWN_VERSIONS[baseId]!) {
     if (isNew(v)) {
       items.push({
+        key: v.slug,
         href: `/${locale}/characters/${baseId}/${v.slug}`,
         nameEn: v.nameEn,
         nameAr: v.nameAr,
@@ -160,6 +165,7 @@ export function switcherFor(
       const c = characterOf(v.existing);
       if (!c) continue;
       items.push({
+        key: c.id,
         href: `/${locale}/characters/${c.id}`,
         nameEn: c.nameEn,
         nameAr: c.nameAr,
@@ -170,6 +176,36 @@ export function switcherFor(
     }
   }
   return items;
+}
+
+/** One form as a card shows it: on the characters grid and the tier board. */
+export interface VersionFace {
+  name: string;
+  nameEn: string;
+  image: string | null;
+  href: string;
+}
+
+/**
+ * EVERY BASE'S FORMS, keyed the way a pick is saved (SwitcherItem.key), so a
+ * card can trade its base face for the form the reader last picked.
+ */
+export function versionFaces(locale: string): Record<string, Record<string, VersionFace>> {
+  const ar = locale === "ar";
+  const out: Record<string, Record<string, VersionFace>> = {};
+  for (const baseId of Object.keys(SHOWN_VERSIONS)) {
+    const items = switcherFor(locale, baseId);
+    if (!items) continue;
+    out[baseId] = Object.fromEntries(
+      items
+        .filter((i) => i.key !== "")
+        .map((i) => [
+          i.key,
+          { name: ar ? i.nameAr : i.nameEn, nameEn: i.nameEn, image: i.image, href: i.href },
+        ]),
+    );
+  }
+  return out;
 }
 
 /** The number of characters a rank is out of. */

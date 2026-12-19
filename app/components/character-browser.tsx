@@ -10,6 +10,8 @@ import { Avatar, SplitAvatar } from "@/app/components/avatar";
 import type { MutantClass } from "@/content/character-schema";
 import { dismissOnEnter } from "./keyboard";
 import { GROUPS, CHIPS } from "@/lib/character-filters";
+import { useVersionChoices } from "@/lib/version-choice";
+import type { VersionFace } from "@/lib/versions";
 
 /**
  * The grid, its chips and its search, in one client leaf.
@@ -68,11 +70,15 @@ const CHAR_DEFAULTS: { chip: string; q: string; sort: string } = {
 export function CharacterBrowser({
   index,
   locale,
+  versions,
 }: {
   index: CharacterCard[];
   locale: string;
+  /** Each base's forms, so a card can wear the one the reader picked. */
+  versions: Record<string, Record<string, VersionFace>>;
 }) {
   const t = useTranslations("characters");
+  const choices = useVersionChoices();
   /* In the URL, so back restores it. See `lib/use-url-state.ts`. */
   const [{ chip, q: query, sort }, set] = useUrlState(CHAR_DEFAULTS);
   const setChip = (v: string) => set({ chip: v });
@@ -433,11 +439,16 @@ export function CharacterBrowser({
         <p className="char-empty">{t("empty", { query })}</p>
       ) : (
         <ul className="char-grid" role="list">
-          {shown.map((c, i) => (
+          {shown.map((c, i) => {
+            /* The form the reader last picked for this character, if any:
+               its art, its name and its page. Sorting and search stay on
+               the base, so the card keeps its place. */
+            const face = versions[c.id]?.[choices[c.id] ?? ""];
+            return (
             <li key={c.id}>
               <Link
                 className="char-tile"
-                href={`/${locale}/characters/${c.id}`}
+                href={face ? face.href : `/${locale}/characters/${c.id}`}
               >
                 {/**
                  * A FILTER ASKS A DIFFERENT QUESTION FROM A SEARCH, so the
@@ -459,7 +470,9 @@ export function CharacterBrowser({
                     {query.trim() === "" ? i + 1 : c.power}
                   </span>
                 )}
-                {c.performerOf && c.baseImage ? (
+                {face ? (
+                  <Avatar src={face.image} name={face.name} />
+                ) : c.performerOf && c.baseImage ? (
                   <SplitAvatar
                     characterSrc={c.baseImage}
                     actorSrc={c.image}
@@ -469,14 +482,15 @@ export function CharacterBrowser({
                   <Avatar src={c.image} name={c.name} />
                 )}
                 <span className="char-tile-body">
-                  <span className="char-tile-name">{c.name}</span>
+                  <span className="char-tile-name">{face ? face.name : c.name}</span>
                   <span className="char-tile-meta tabular">
                     {c.appearances}
                   </span>
                 </span>
               </Link>
             </li>
-          ))}
+            );
+          })}
         </ul>
       )}
     </>

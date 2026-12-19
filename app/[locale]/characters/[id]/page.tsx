@@ -25,6 +25,7 @@ import { VersionPicker } from "@/app/components/version-picker";
 import { powerRankOf } from "@/lib/power";
 import {
   asVersion,
+  baseIdOf,
   switcherFor,
   versionOf,
   versionRank,
@@ -262,11 +263,13 @@ export async function renderCharacter(locale: string, id: string, versionSlug?: 
               a version can be linked and shared; the base comes first. */}
           {switcher && (
             <VersionPicker
+              baseId={baseIdOf(id)!}
               label={t("characters.versions")}
               count={t("characters.versionCount", { n: switcher.length })}
               rankLabel={t("characters.versionRank", { n: "{n}" })}
               lang={ar ? "ar" : "en"}
               items={switcher.map((s) => ({
+                key: s.key,
                 href: s.href,
                 name: ar ? s.nameAr : s.nameEn,
                 image: s.image,

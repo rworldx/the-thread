@@ -18,6 +18,7 @@ import { imageSources } from "@/image-loader";
 import { normalise } from "@/lib/search";
 import { storageGet, storageSet } from "@/lib/storage";
 import { SafeImage } from "./safe-image";
+import { useVersionChoices } from "@/lib/version-choice";
 import { onRadioKeys, tabStop } from "./radio-keys";
 import { CheckIcon, DownloadIcon, LinkIcon, ResetIcon } from "./icons";
 
@@ -52,6 +53,8 @@ export type TierItem = {
   tags: string[];
   /** A year, for titles. Shown to screen readers, not on the tile. */
   note: string | null;
+  /** A character's forms, by the key a pick is saved under. */
+  versions?: Record<string, { name: string; nameEn: string; image: string | null }>;
 };
 
 type Kind = "projects" | "characters";
@@ -324,7 +327,7 @@ type Handlers = {
 
 export function TierMaker({
   kind,
-  items,
+  items: baseItems,
   filters,
   locale,
   kindNav,
@@ -342,6 +345,20 @@ export function TierMaker({
 }) {
   const t = useTranslations("tiers");
   const storeKey = `tier:v1:${kind}`;
+  /**
+   * EACH CHARACTER IN THE FORM THE READER PICKED on its page: the art and
+   * the name change, the id does not, so a board already sorted keeps every
+   * tile where it was. Picking another form updates the board in place.
+   */
+  const choices = useVersionChoices();
+  const items = useMemo(
+    () =>
+      baseItems.map((i) => {
+        const v = i.versions?.[choices[i.id] ?? ""];
+        return v ? { ...i, name: v.name, nameEn: v.nameEn, src: v.image } : i;
+      }),
+    [baseItems, choices],
+  );
 
   const itemMap = useMemo(() => new Map(items.map((i) => [i.id, i])), [items]);
   const known = useMemo(() => new Set(items.map((i) => i.id)), [items]);

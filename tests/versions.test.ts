@@ -3,6 +3,7 @@ import { VERSIONS } from "@/content/character-versions";
 import { characterOf } from "@/lib/characters";
 import { titles } from "@/content/build";
 import {
+  versionFaces,
   SHOWN_VERSIONS,
   asVersion,
   switcherFor,
@@ -67,5 +68,16 @@ describe("V. character versions", () => {
       for (const v of list)
         if (!("existing" in v) && !shown.has(`${base}/${v.slug}`))
           expect(SHOWN_VERSIONS[base]!.some((x) => x.slug === v.slug)).toBe(false);
+  });
+
+  it("V7 a saved pick names a face the switcher offers, under the same key", () => {
+    const faces = versionFaces("en");
+    for (const base of Object.keys(SHOWN_VERSIONS)) {
+      const items = switcherFor("en", base)!;
+      const keys = items.filter((i) => i.key !== "").map((i) => i.key).sort();
+      expect(Object.keys(faces[base] ?? {}).sort()).toEqual(keys);
+      for (const i of items.slice(1)) expect(faces[base]![i.key]!.href).toBe(i.href);
+    }
+    expect(faces.hulk!["immortal-hulk"]!.href).toBe("/en/characters/hulk/immortal-hulk");
   });
 });
