@@ -3424,6 +3424,15 @@ a:has(.portrait):focus-visible {
   border-radius: var(--radius-control);
   pointer-events: none;
 }
+/* THE RING SITS ON THE CHIP YOU SEE, not on the 44px target around it:
+   the global outline drew a box wider and taller than the chip. */
+.version-menu > summary:focus-visible {
+  outline-color: transparent;
+}
+.version-menu > summary:focus-visible::before {
+  outline: 2px solid var(--color-red);
+  outline-offset: 2px;
+}
 .version-menu > summary::-webkit-details-marker {
   display: none;
 }
@@ -3505,6 +3514,13 @@ a:has(.portrait):focus-visible {
 .version-menu-item:focus-visible {
   background: var(--color-elevated);
   color: var(--color-ink);
+}
+/* Inset, on the row's own rounded shape: an outside ring was cut off by
+   the scrolling panel's edge. */
+.version-menu-item:focus-visible {
+  outline: 2px solid var(--color-red);
+  outline-offset: -2px;
+  border-radius: var(--radius-control);
 }
 .version-menu-item[aria-current="page"] {
   background: var(--color-elevated);

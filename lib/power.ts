@@ -2035,18 +2035,19 @@ export const OUTRANKS: string[][] = [
    * entirely to "trail it" on a record that read "Kree physiology / Raised in
    * a cage / Newest of the team".
    *
-   * Phyla-Vell first: the Quantum Bands, a sword of solid light, cosmic
-   * awareness and an absorb-and-return that makes shooting her a mistake.
-   * Then Groot, who lifts a hundred tons, commands every plant on a world and
+   * Groot first, who lifts a hundred tons, commands every plant on a world and
    * grows back entire from a twig. Then Gamora, then Drax, the two built by
    * Thanos to kill things. Star-Lord channels a star, but late and briefly.
    * Mantis stuns Thor with a nerve strike. Nebula and Rocket are an assassin
    * and an engineer. Cosmo is a dog who stops a ship. Kraglin has a whistle.
    *
+   * Phyla is not in this group: the record is the film's child, a Star Child
+   * with energy she has barely shown, and she scores a tier below. Her
+   * Quantum Bands and Oblivion's blade are comics forms, kept as versions.
+   *
    * Adam Warlock leads from tier 5 and is not in this group.
    */
   [
-    "phyla-vell",
     "groot",
     "gamora",
     "drax",

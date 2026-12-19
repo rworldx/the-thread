@@ -13371,20 +13371,20 @@ const knowhere: CharacterDraft[] = [
     category: "hero",
     affiliation: ["Guardians of the Galaxy"],
     universe: ["mcu"],
-    species: "Kree",
+    species: "Engineered being",
+    /* THE FILM'S PHYLA, not the comics': a High Evolutionary Star Child
+       with no tie to Mar-Vell. The Quantum Bands, the sword and Oblivion's
+       blade are her comics forms, which are her versions. */
     powers: [
-      { en: "Absorbs any blast and fires it back", ar: "تمتص أي ضربة وتعيدها" },
       {
-        en: "The Quantum Bands, and a sword of light",
-        ar: "أساور الكم، وسيف من ضوء",
+        en: "Bred by the High Evolutionary, a Star Child",
+        ar: "استولدها المُطوِّر الأعلى، إحدى «أطفال النجوم»",
       },
-      {
-        en: "Flight, strength and cosmic awareness",
-        ar: "الطيران والقوة والوعي الكوني",
-      },
-      { en: "Teleports through the Quantum Zone", ar: "تنتقل عبر منطقة الكم" },
-      { en: "Carried Oblivion's own blade", ar: "حملت نصل العدم ذاته" },
-      { en: "Mar-Vell's daughter", ar: "ابنة مار-فيل" },
+      { en: "A mind well ahead of a child's", ar: "عقل يسبق عمر طفلة بكثير" },
+      { en: "Stamina past any human's", ar: "قدرة تحمّل تفوق أي بشري" },
+      { en: "Projects energy", ar: "تطلق طاقة" },
+      { en: "Climbs walls", ar: "تتسلق الجدران" },
+      { en: "Rides with Rocket's new Guardians", ar: "ترافق حرّاس روكيت الجدد" },
     ],
     origin: {
       en: "One of the children the High Evolutionary bred and kept, taken off his ship by people who had been kept the same way. She stays with them because there is nowhere she came from to go back to.",

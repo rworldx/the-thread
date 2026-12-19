@@ -1223,7 +1223,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "phyla-vell"
+        "below": "stakar-ogord"
       }
     },
     {
@@ -3419,6 +3419,131 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "placement": {
         "below": "war-machine"
+      }
+    }
+  ],
+  "phyla-vell": [
+    {
+      "slug": "captain-marvel",
+      "nameEn": "Captain Marvel (Phyla-Vell)",
+      "nameAr": "كابتن مارفل (فيلا-فيل)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/56/Phyla-Vell_%28Earth-616%29_from_Captain_Marvel_Vol_5_21_001.jpg/revision/latest?cb=20220905094045",
+      "species": "Kree",
+      "powers": [
+        {
+          "en": "Lifted about 5 tons at first, and kept rising",
+          "ar": "رفعت نحو خمسة أطنان أولًا، وظلّت قوتها تزداد"
+        },
+        {
+          "en": "Nega-Bands: absorbs energy and turns it back",
+          "ar": "أساور النيغا: تمتص الطاقة وتردّها"
+        },
+        {
+          "en": "Cosmic awareness, a share of her father's",
+          "ar": "وعي كوني، نصيب من وعي أبيها"
+        },
+        {
+          "en": "Flies, and runs at superhuman speed",
+          "ar": "تطير وتنطلق بسرعة تفوق البشر"
+        },
+        {
+          "en": "Rated a Continental threat by the Nova Corps",
+          "ar": "صنّفها فيلق نوفا خطرًا بحجم قارّة"
+        },
+        {
+          "en": "Sword and fists, trained by her mother Elysius",
+          "ar": "سيف وقتال يدوي، درّبتها أمها إليسيوس"
+        }
+      ],
+      "origin": {
+        "en": "Engineered on Titan from Mar-Vell's genes and aged straight into adulthood, she was given the name Captain Marvel by her mother and sent to stop her brother Genis when his cosmic awareness drove him mad.",
+        "ar": "صُنعت على تيتان من جينات مار-فيل وكبرت فورًا إلى سن الرشد، فمنحتها أمها لقب كابتن مارفل وأرسلتها لإيقاف أخيها جينيس حين أفقده وعيه الكوني عقله."
+      },
+      "titles": [],
+      "placement": {
+        "below": "she-hulk"
+      }
+    },
+    {
+      "slug": "quasar",
+      "nameEn": "Quasar (Phyla-Vell)",
+      "nameAr": "كوازار (فيلا-فيل)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/81/Annihilation_Conquest_Prologue_Vol_1_1_Textless.jpg/revision/latest?cb=20150214040608",
+      "species": "Kree",
+      "powers": [
+        {
+          "en": "The Quantum Bands, taken back from Annihilus",
+          "ar": "أساور الكم، انتزعتها من أنيهيلوس"
+        },
+        {
+          "en": "Flies past light speed, survives open space",
+          "ar": "تطير أسرع من الضوء، وتنجو في الفضاء المفتوح"
+        },
+        {
+          "en": "The Quantum Sword: blasts that cleave anything",
+          "ar": "سيف الكم: موجات تشقّ أي شيء"
+        },
+        {
+          "en": "Hurled a Phalanx force into a star in a shield",
+          "ar": "قذفت قوة من الفالانكس إلى نجم داخل درع"
+        },
+        {
+          "en": "Constructs that beat the Super-Adaptoid",
+          "ar": "تشكيلات من طاقة هزمت السوبر-أدابتويد"
+        },
+        {
+          "en": "Cut Ultron in half, with Kree souls behind her",
+          "ar": "شطرت ألترون نصفين، بقوة أرواح الكري"
+        }
+      ],
+      "origin": {
+        "en": "In the last fight of the Annihilation War she pulled the Quantum Bands off Annihilus, and took up Wendell Vaughn's name and post as Protector of the Universe.",
+        "ar": "في آخر معارك حرب الإبادة انتزعت أساور الكم من أنيهيلوس، وحملت اسم ويندل فون ومهمته حاميةً للكون."
+      },
+      "titles": [],
+      "placement": {
+        "above": "ultron"
+      }
+    },
+    {
+      "slug": "martyr",
+      "nameEn": "Martyr (Phyla-Vell)",
+      "nameAr": "الشهيدة (فيلا-فيل)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/74/Guardians_of_the_Galaxy_Vol_2_12_Textless.jpg/revision/latest?cb=20241217110042",
+      "species": "Kree",
+      "powers": [
+        {
+          "en": "Oblivion's chosen avatar of death",
+          "ar": "الأفاتار الذي اختاره العدم للموت"
+        },
+        {
+          "en": "New powers that dwarfed her Quasar days",
+          "ar": "قوى جديدة تفوق ما كان لها ككوازار"
+        },
+        {
+          "en": "Punched her way out of the Dragon of the Moon",
+          "ar": "شقّت بطن تنين القمر بلكمة وخرجت"
+        },
+        {
+          "en": "Pulled Moondragon's soul out of the Dragon",
+          "ar": "انتزعت روح موندراغون من جوف التنين"
+        },
+        {
+          "en": "The Oblivion Sword. Ran Adam Warlock through",
+          "ar": "سيف العدم، طعنت به آدم وارلوك"
+        },
+        {
+          "en": "Her own flight, strength and speed remain",
+          "ar": "يبقى لها طيرانها وقوتها وسرعتها"
+        }
+      ],
+      "origin": {
+        "en": "Trapped in Oblivion after losing the Quantum Bands, she struck a deal to save Moondragon's soul: she would serve Oblivion as his avatar, and kill the Avatar of Life when the time came.",
+        "ar": "علقت في عالم العدم بعد أن فقدت أساور الكم، فعقدت صفقة لإنقاذ روح موندراغون: أن تخدم العدم أفاتارًا له، وتقتل أفاتار الحياة حين يحين الوقت."
+      },
+      "titles": [],
+      "placement": {
+        "above": "sam-alexander"
       }
     }
   ],
