@@ -90,6 +90,11 @@ export function VersionPicker({
                 className="version-menu-item"
                 aria-current={i.current ? "page" : undefined}
                 onClick={() => chooseVersion(baseId, i.key)}
+                /* REPLACE, not push: switching form is changing this page,
+                   not going somewhere. Pushed, "All characters" (a history
+                   back) walked through every form picked before reaching the
+                   grid. */
+                replace
               >
                 <Avatar src={i.image} name={i.name} />
                 <bdi lang={lang} className="version-menu-name">
