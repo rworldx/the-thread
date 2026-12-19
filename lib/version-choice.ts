@@ -41,6 +41,12 @@ export function chooseVersion(baseId: string, key: string): void {
   window.dispatchEvent(new Event(EVENT));
 }
 
+/** Every character back to its base form: the Settings menu's reset. */
+export function resetVersions(): void {
+  storageSet(KEY, "{}");
+  window.dispatchEvent(new Event(EVENT));
+}
+
 function subscribe(cb: () => void): () => void {
   /* `storage` carries a pick made in another tab; the custom event, one
      made in this tab, which `storage` never reports to its own page. */

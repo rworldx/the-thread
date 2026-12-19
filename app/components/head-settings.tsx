@@ -3,6 +3,7 @@ import { LocaleSwitch } from "@/app/components/locale-switch";
 import { ThemeSwitch } from "@/app/components/theme-switch";
 import { ShieldToggle } from "@/app/components/shield";
 import { SettingsNav } from "@/app/components/site-nav";
+import { VersionReset } from "@/app/components/version-reset";
 
 /**
  * LANGUAGE, THEME AND SPOILERS, BEHIND ONE CONTROL.
@@ -65,6 +66,7 @@ export async function HeadSettings({ locale }: { locale: string }) {
         <LocaleSwitch locale={locale} />
         <ThemeSwitch />
         <ShieldToggle />
+        <VersionReset />
       </div>
     </details>
   );

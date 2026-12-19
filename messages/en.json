@@ -21,6 +21,9 @@
     "settings": "Settings",
     "sections": "Sections",
     "menu": "Menu",
+    "resetVersions": "Reset versions",
+    "resetVersionsHint": "Every character back to its usual form",
+    "resetVersionsNone": "Every character is in its usual form",
     "tierList": "Tier list"
   },
   "index": {},

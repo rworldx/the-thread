@@ -21,6 +21,9 @@
     "settings": "الإعدادات",
     "sections": "الأقسام",
     "menu": "القائمة",
+    "resetVersions": "إعادة النسخ",
+    "resetVersionsHint": "إرجاع كل شخصية إلى شكلها المعتاد",
+    "resetVersionsNone": "كل الشخصيات بشكلها المعتاد",
     "tierList": "التصنيف"
   },
   "index": {},
