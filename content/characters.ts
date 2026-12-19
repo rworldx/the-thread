@@ -11782,6 +11782,8 @@ const others: CharacterDraft[] = [
     nameEn: "Mobius M. Mobius",
     nameAr: "موبيوس إم. موبيوس",
     aliases: ["Mobius M. Mobius", "Mobius"],
+    /* TMDB lists the TVA in Endgame's cast; they are not in it. */
+    notIn: ["avengers-endgame"],
     category: "supporting",
     affiliation: ["TVA"],
     universe: ["mcu"],
@@ -11826,6 +11828,8 @@ const others: CharacterDraft[] = [
     nameEn: "Ouroboros",
     nameAr: "أوروبوروس",
     aliases: ["Ouroboros 'OB'", "Ouroboros", "O.B."],
+    /* TMDB lists the TVA in Endgame's cast; they are not in it. */
+    notIn: ["avengers-endgame"],
     category: "supporting",
     affiliation: ["TVA"],
     universe: ["mcu"],
@@ -11870,6 +11874,8 @@ const others: CharacterDraft[] = [
     nameEn: "Miss Minutes",
     nameAr: "الآنسة مينتس",
     aliases: ["Miss Minutes"],
+    /* TMDB lists the TVA in Endgame's cast; they are not in it. */
+    notIn: ["avengers-endgame"],
     category: "villain",
     affiliation: ["TVA"],
     universe: ["mcu"],

@@ -36,7 +36,11 @@ export const SURPRISES: Record<string, Surprise[]> = {
   "the-avengers": [{ character: "thanos", actor: "Damion Poitier" }],
   "thor-the-dark-world": [{ character: "the-collector", actor: "Benicio del Toro" },
     { character: "captain-america", actor: "Chris Evans" }],
-  "guardians-of-the-galaxy": [{ character: "howard-the-duck", actor: "Seth Green" }],
+  "guardians-of-the-galaxy": [
+    { character: "howard-the-duck", actor: "Seth Green" },
+    // Uncredited.
+    { character: "thanos", actor: "Josh Brolin" },
+  ],
   "spider-man-far-from-home": [
     { character: "j-jonah-jameson", actor: "J.K. Simmons" },
     { character: "talos", actor: "Ben Mendelsohn" },
@@ -53,7 +57,12 @@ export const SURPRISES: Record<string, Surprise[]> = {
     { character: "blade", actor: "Mahershala Ali" },
   ],
   "hawkeye-s1": [{ character: "kingpin", actor: "Vincent D'Onofrio" }],
-  venom: [{ character: "carnage", actor: "Woody Harrelson" }],
+  venom: [
+    { character: "carnage", actor: "Woody Harrelson" },
+    // The Spider-Verse scene after the credits.
+    { character: "spider-man", actor: "Jake Johnson" },
+    { character: "miles-morales", actor: "Shameik Moore" },
+  ],
   "venom-let-there-be-carnage": [
     { character: "spider-man-tom", actor: "Tom Holland" },
     { character: "j-jonah-jameson", actor: "J.K. Simmons" },
@@ -87,6 +96,16 @@ export const SURPRISES: Record<string, Surprise[]> = {
     { character: "gambit", actor: "Channing Tatum" },
     { character: "human-torch", actor: "Chris Evans" },
     { character: "wolverine", actor: "Henry Cavill" },
+    // Thor in tears, and Cassandra's Void army.
+    // Uncredited; the sync used to cut them at 40 credits, so nothing hid them.
+    { character: "thor", actor: "Chris Hemsworth" },
+    { character: "arclight", actor: "Jessica Walker" },
+    { character: "azazel", actor: "Eduardo Gago Muñoz" },
+    { character: "toad", actor: "Daniel Medina Ramos" },
+    { character: "psylocke", actor: "Ayesha Hussain" },
+    { character: "callisto", actor: "Chloe Kibble" },
+    { character: "lady-deathstrike", actor: "Jade Lye" },
+    { character: "bullseye", actor: "Curtis Rowland Small" },
   ],
   "agatha-all-along-s1": [
     { character: "death", actor: "Aubrey Plaza" },
@@ -145,8 +164,23 @@ export const SURPRISES: Record<string, Surprise[]> = {
     { character: "professor-x", actor: "Patrick Stewart" },
     { character: "magneto", actor: "Ian McKellen" },
   ],
-  "x-men-days-of-future-past": [{ character: "beast", actor: "Kelsey Grammer" }],
-  "deadpool-2": [{ character: "vanisher", actor: "Brad Pitt" }],
+  "x-men-days-of-future-past": [
+    { character: "beast", actor: "Kelsey Grammer" },
+    // After the credits.
+    { character: "apocalypse", actor: "Brendan Pedder" },
+  ],
+  "deadpool-2": [
+    { character: "vanisher", actor: "Brad Pitt" },
+    // The X-Men behind the mansion door, and Peters in X-Force.
+    // Uncredited; the sync used to cut them at 40 credits, so nothing hid them.
+    { character: "quicksilver", actor: "Evan Peters" },
+    { character: "wolverine", actor: "Hugh Jackman" },
+    { character: "professor-x", actor: "James McAvoy" },
+    { character: "storm", actor: "Alexandra Shipp" },
+    { character: "cyclops", actor: "Tye Sheridan" },
+    { character: "beast", actor: "Nicholas Hoult" },
+    { character: "nightcrawler", actor: "Kodi Smit-McPhee" },
+  ],
   /* From the second research pass: animation, Sony and the TV shows. */
   "spider-man-across-the-spider-verse": [
     { character: "prowler", actor: "Donald Glover" },
@@ -174,9 +208,13 @@ export const SURPRISES: Record<string, Surprise[]> = {
      hidden identities (Joe Locke was credited only as "Teen"). */
   "thor": [
     { character: "nick-fury", actor: "Samuel L. Jackson" },
+    // On the crater, with a bow.
+    { character: "hawkeye", actor: "Jeremy Renner" },
   ],
   "guardians-of-the-galaxy-vol-2": [
     { character: "mainframe", actor: "Miley Cyrus" },
+    // In the credits.
+    { character: "grandmaster", actor: "Jeff Goldblum" },
   ],
   "avengers-endgame": [
     { character: "alexander-pierce", actor: "Robert Redford" },
@@ -186,6 +224,8 @@ export const SURPRISES: Record<string, Surprise[]> = {
     { character: "howard-stark", actor: "John Slattery" },
     { character: "peggy-carter", actor: "Hayley Atwell" },
     { character: "harley-keener", actor: "Ty Simpkins" },
+    // Howard's butler in 1970.
+    { character: "jarvis", actor: "James D'Arcy" },
   ],
   "the-falcon-and-the-winter-soldier-s1": [
     { character: "valentina", actor: "Julia Louis-Dreyfus" },
@@ -195,5 +235,42 @@ export const SURPRISES: Record<string, Surprise[]> = {
   ],
   "daredevil-born-again-s2": [
     { character: "luke-cage", actor: "Mike Colter" },
+  ],
+  // The mid-credits scene.
+    // Uncredited; the sync used to cut them at 40 credits, so nothing hid them.
+  "captain-marvel": [
+    { character: "captain-america", actor: "Chris Evans" },
+    { character: "hulk", actor: "Mark Ruffalo" },
+    { character: "black-widow", actor: "Scarlett Johansson" },
+    { character: "war-machine", actor: "Don Cheadle" },
+  ],
+  // The fitness videos at school.
+  "spider-man-homecoming": [
+    { character: "captain-america", actor: "Chris Evans" },
+  ],
+  // Clint's voice on the phone, and the post-credits scene.
+  "black-widow": [
+    { character: "hawkeye", actor: "Jeremy Renner" },
+    { character: "valentina", actor: "Julia Louis-Dreyfus" },
+  ],
+  // Weapon X, uncredited.
+  "x-men-apocalypse": [
+    { character: "wolverine", actor: "Hugh Jackman" },
+  ],
+  // The Expo kid, named Peter Parker years later.
+  "iron-man-2": [
+    { character: "spider-man", actor: "Max Favreau" },
+  ],
+  // The mid-credits scene.
+  "avengers-age-of-ultron": [
+    { character: "thanos", actor: "Josh Brolin" },
+  ],
+  // Stacy's ghost, uncredited.
+  "the-amazing-spider-man-2": [
+    { character: "george-stacy", actor: "Denis Leary" },
+  ],
+  // The man in the shadows, after the credits.
+  "the-amazing-spider-man": [
+    { character: "gustav-fiers", actor: "Michael Massee" },
   ],
 };

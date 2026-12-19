@@ -5234,6 +5234,24 @@ a:has(.avatar):focus-visible {
 .face-stack-item .avatar img {
   object-position: center 18%;
 }
+/* A credit with no character page (Valeria von Doom in Doomsday) shows the
+   actor's portrait. It is a 2:3 plate everywhere else; in the stack it is a
+   face like the rest, or it reads as a stray card in a row of circles. */
+.face-stack-item .portrait {
+  display: block;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow:
+    0 0 0 3px var(--color-surface),
+    var(--shadow-card);
+}
+.face-stack-item .portrait img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
 .face-stack-name {
   display: block;
   margin-block-start: var(--space-2);
