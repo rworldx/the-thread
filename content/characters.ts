@@ -257,9 +257,13 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "hawkeye",
-    nameEn: "Hawkeye",
-    nameAr: "هوك آي",
+    /* TWO HAWKEYES, so the name carries the archer, the way the two Captains
+       and the two Falcons do. Kate Bishop shares "Hawkeye" and is told apart
+       by her own name in the credit; see `creditWith` on the schema. */
+    nameEn: "Hawkeye (Clint Barton)",
+    nameAr: "هوك آي (كلينت بارتون)",
     aliases: ["Clint Barton", "Hawkeye", "Ronin"],
+    creditWithout: ["Kate Bishop"],
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
@@ -1125,9 +1129,13 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "kate-bishop",
-    nameEn: "Kate Bishop",
-    nameAr: "كيت بيشوب",
-    aliases: ["Kate Bishop"],
+    /* Clint hands her the name at the end of Hawkeye. TMDB credits her as
+       "Kate Bishop" everywhere, so a bare "Hawkeye" credit stays Clint's and
+       only one that names her is hers. */
+    nameEn: "Hawkeye (Kate Bishop)",
+    nameAr: "هوك آي (كيت بيشوب)",
+    aliases: ["Kate Bishop", "Hawkeye"],
+    creditWith: ["Kate Bishop"],
     category: "hero",
     affiliation: ["Young Avengers"],
     universe: ["mcu"],

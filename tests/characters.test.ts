@@ -556,6 +556,15 @@ describe("C. the character corpus", () => {
     expect(joaquin.appearances).toContain("the-falcon-and-the-winter-soldier-s1");
     expect(joaquin.appearances).not.toContain("captain-america-the-winter-soldier");
     expect(samFalcon.appearances.length).toBeGreaterThan(5);
+
+    // Two Hawkeyes: Kate keeps her own credits, the bare "Hawkeye" cartoon
+    // credits stay Clint's.
+    const clint = characterOf("hawkeye")!;
+    const kate = characterOf("kate-bishop")!;
+    expect(kate.appearances).toContain("hawkeye-s1");
+    expect(kate.appearances).not.toContain("avengers-earths-mightiest-heroes");
+    expect(clint.appearances).toContain("avengers-earths-mightiest-heroes");
+    expect([...actors(clint)]).not.toContain("Hailee Steinfeld");
   });
 
   it("C19 the LEAD ACTOR is the one people picture, not the earliest credit", () => {
