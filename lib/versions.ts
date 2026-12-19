@@ -1,0 +1,176 @@
+import type { Character } from "@/content/character-schema";
+import {
+  VERSIONS,
+  type AnyVersion,
+  type NewVersion,
+} from "@/content/character-versions";
+import { allCharacters, characterOf } from "@/lib/characters";
+import { titles as allTitles } from "@/content/build";
+
+/** Every title id, in the order the corpus releases them. */
+const titleOrder = [...allTitles]
+  .sort((a, b) => (a.releaseDate < b.releaseDate ? -1 : a.releaseDate > b.releaseDate ? 1 : 0))
+  .map((t) => t.id);
+import { powerRankOf } from "@/lib/power";
+import { SURPRISES } from "@/content/surprises";
+
+/**
+ * THE VERSION SWITCHER'S MODEL. See content/character-versions.ts for what a
+ * version is and is not.
+ */
+
+const isNew = (v: AnyVersion): v is NewVersion => !("existing" in v);
+
+/**
+ * A FORM THAT IS ONLY A SURPRISE IS NOT SHOWN. The Illuminati Xavier exists on
+ * screen only as the cameo Multiverse of Madness hides behind the spoiler
+ * switch; a version page, a switcher pill or a search row naming him would
+ * give it away. So a version whose every title is one of its person's
+ * surprises is left out everywhere.
+ */
+function onlySurprise(baseId: string, v: NewVersion): boolean {
+  if (v.titles.length === 0) return false;
+  const base = characterOf(baseId);
+  return v.titles.every(
+    (t) =>
+      !base?.appearances.includes(t) &&
+      (SURPRISES[t] ?? []).some((h) => h.character === baseId),
+  );
+}
+
+/** The versions shown, per base: VERSIONS without the surprise-only forms. */
+export const SHOWN_VERSIONS: Record<string, AnyVersion[]> = Object.fromEntries(
+  Object.entries(VERSIONS).map(([id, list]) => [
+    id,
+    list.filter((v) => !isNew(v) || !onlySurprise(id, v)),
+  ]),
+);
+
+/** The base a character belongs to, if it is a base or an existing version. */
+function baseIdOf(id: string): string | null {
+  if (SHOWN_VERSIONS[id]?.length) return id;
+  for (const [base, list] of Object.entries(SHOWN_VERSIONS))
+    if (list.some((v) => !isNew(v) && v.existing === id)) return base;
+  return null;
+}
+
+/** Every new version's page, for generateStaticParams. */
+export function versionParams(): { id: string; version: string }[] {
+  return Object.entries(SHOWN_VERSIONS).flatMap(([id, list]) =>
+    list.filter(isNew).map((v) => ({ id, version: v.slug })),
+  );
+}
+
+export function versionOf(baseId: string, slug: string): NewVersion | null {
+  const v = SHOWN_VERSIONS[baseId]?.find((x) => x.slug === slug);
+  return v && isNew(v) ? v : null;
+}
+
+/**
+ * THE RANK A VERSION WOULD HOLD. Placed beside a named character: "above X"
+ * takes X's place, "below X" the place after it. The base list does not
+ * move, so the number answers "where would this form sit", not "who drops".
+ */
+export function versionRank(v: NewVersion): number {
+  const p = v.placement;
+  return "above" in p ? powerRankOf(p.above) : powerRankOf(p.below) + 1;
+}
+
+/**
+ * THE PAGE AS THAT FORM: the base record with the version's own art, name,
+ * abilities, origin and species, and only the titles this form is on screen
+ * in. Connections stay the base's: it is the same person.
+ */
+export function asVersion(base: Character, v: NewVersion): Character {
+  /* The form's own titles, in release order. A title the base is not
+     credited in still counts (Victor Timely's credit belongs to He Who
+     Remains), unless it is one of this person's surprises: a version page
+     must not give away a cameo the base page hides. */
+  const hidden = (t: string) =>
+    !base.appearances.includes(t) &&
+    (SURPRISES[t] ?? []).some((h) => h.character === base.id);
+  const order = new Map(titleOrder.map((t, i) => [t, i]));
+  const appearances = v.titles
+    .filter((t) => order.has(t) && !hidden(t))
+    .sort((x, y) => order.get(x)! - order.get(y)!);
+  const titles = new Set(appearances);
+  return {
+    ...base,
+    nameEn: v.nameEn,
+    nameAr: v.nameAr,
+    aliases: [],
+    spoilerNames: [],
+    species: v.species,
+    mutantClass: null,
+    symbioteClass: null,
+    powers: v.powers,
+    origin: v.origin,
+    image: v.image,
+    artSource: "chosen",
+    appearances,
+    portrayals: base.portrayals.filter((p) => titles.has(p.titleId)),
+  };
+}
+
+export interface SwitcherItem {
+  href: string;
+  nameEn: string;
+  nameAr: string;
+  image: string | null;
+  /** Its place in the power ranking: the form's own slot for a version. */
+  rank: number;
+  current: boolean;
+}
+
+/**
+ * THE SWITCHER for a page: the base first, then each version in its listed
+ * order. Null for a character with no versions. `current` is the page being
+ * shown: the base id, an existing version's id, or a new version's slug.
+ */
+export function switcherFor(
+  locale: string,
+  id: string,
+  slug?: string,
+): SwitcherItem[] | null {
+  const baseId = baseIdOf(id);
+  if (!baseId) return null;
+  const base = characterOf(baseId);
+  if (!base) return null;
+  const items: SwitcherItem[] = [
+    {
+      href: `/${locale}/characters/${baseId}`,
+      nameEn: base.nameEn,
+      nameAr: base.nameAr,
+      image: base.image,
+      rank: powerRankOf(base.id),
+      current: id === baseId && !slug,
+    },
+  ];
+  for (const v of SHOWN_VERSIONS[baseId]!) {
+    if (isNew(v)) {
+      items.push({
+        href: `/${locale}/characters/${baseId}/${v.slug}`,
+        nameEn: v.nameEn,
+        nameAr: v.nameAr,
+        image: v.image,
+        rank: versionRank(v),
+        current: id === baseId && slug === v.slug,
+      });
+    } else {
+      const c = characterOf(v.existing);
+      if (!c) continue;
+      items.push({
+        href: `/${locale}/characters/${c.id}`,
+        nameEn: c.nameEn,
+        nameAr: c.nameAr,
+        image: c.image,
+        rank: powerRankOf(c.id),
+        current: id === c.id,
+      });
+    }
+  }
+  return items;
+}
+
+/** The number of characters a rank is out of. */
+export const RANKED_COUNT = allCharacters.length;

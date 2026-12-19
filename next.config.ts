@@ -90,6 +90,13 @@ const config: NextConfig = {
   async redirects() {
     return [
       { source: "/", destination: `/${DEFAULT_LOCALE}`, permanent: false },
+      /* Agent Venom became a version of Flash Thompson: the old page is the
+         version's page now. */
+      {
+        source: "/:locale(en|ar)/characters/agent-venom",
+        destination: "/:locale/characters/flash-thompson/agent-venom",
+        permanent: true,
+      },
     ];
   },
 

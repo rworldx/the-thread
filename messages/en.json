@@ -510,6 +510,14 @@
       "secret-warriors": "Secret Warriors",
       "oscorp": "Oscorp"
     },
+    "versions": "Versions",
+    "powerRank": "Power rank",
+    "powerRankValue": "#{n} of {total}",
+    "notInThisForm": "Not on screen in this form yet.",
+    "versionAbove": "just above {name}",
+    "versionBelow": "just below {name}",
+    "versionCount": "{n, plural, one {# form} other {# forms}}",
+    "versionRank": "#{n}",
     "artNote": "The picture at the top is character artwork; the photographs of the faces are the actors who played them.",
     "playedByHeading": "The faces that played them",
     "chipGroup": {

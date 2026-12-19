@@ -3358,6 +3358,151 @@ a:has(.portrait):focus-visible {
   margin: var(--space-1) 0 0;
   overflow-wrap: anywhere;
 }
+.char-power-rank a {
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--color-hairline);
+  text-underline-offset: 0.2em;
+}
+.char-power-rank a:hover {
+  text-decoration-color: currentColor;
+}
+
+/**
+ * VERSIONS: a menu under the name (app/components/version-picker.tsx).
+ *
+ * The summary reads like the site's select controls: the current form, how
+ * many there are, a caret. The panel is the Settings panel's surface, and
+ * each row is a small ladder step: the form's art, its name, its rank in
+ * the site's own numbers, so "which one is strongest" is answered in the
+ * menu itself. The current page carries the selected state of a chip.
+ */
+.version-menu-wrap {
+  display: grid;
+  gap: var(--space-1);
+  margin-block: var(--space-3) var(--space-4);
+  max-inline-size: 24rem;
+}
+/* On a phone the hero's children start-align to their content; this one
+   stretches, or the menu was as narrow as the current form's name. */
+.title-hero-body > .version-menu-wrap {
+  justify-self: stretch;
+}
+.version-menu-label {
+  font-family: var(--font-mono);
+  font-size: var(--step-data);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-ink-soft);
+}
+.version-menu-label:lang(ar),
+[lang="ar"] .version-menu-label {
+  font-family: var(--font-ar-body);
+  text-transform: none;
+  letter-spacing: normal;
+}
+.version-menu {
+  position: relative;
+}
+.version-menu > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-block-size: 44px;
+  padding-inline: var(--space-3);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-control);
+  background: var(--color-elevated);
+  color: var(--color-ink);
+  cursor: pointer;
+  list-style: none;
+}
+.version-menu > summary::-webkit-details-marker {
+  display: none;
+}
+.version-menu > summary:hover,
+.version-menu[open] > summary {
+  border-color: var(--color-ink-faint);
+}
+.version-menu-current {
+  flex: 1;
+  min-inline-size: 0;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.version-menu-count {
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+  white-space: nowrap;
+}
+.version-menu[open] .settings-caret {
+  transform: rotate(-135deg) translate(-0.1em, -0.1em);
+}
+.version-menu-list {
+  position: absolute;
+  z-index: 4;
+  inset-block-start: calc(100% + var(--space-2));
+  inset-inline: 0;
+  margin: 0;
+  padding: var(--space-2);
+  list-style: none;
+  max-block-size: min(26rem, 60dvh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-card);
+  background: var(--color-surface-2);
+  box-shadow: var(--shadow-card);
+}
+.version-menu-item {
+  display: grid;
+  grid-template-columns: 2rem 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-block-size: 48px;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-control);
+  color: var(--color-ink-soft);
+  text-decoration: none;
+}
+.version-menu-item .avatar {
+  inline-size: 2rem;
+}
+.version-menu-item:hover,
+.version-menu-item:focus-visible {
+  background: var(--color-elevated);
+  color: var(--color-ink);
+}
+.version-menu-item[aria-current="page"] {
+  background: var(--color-elevated);
+  color: var(--color-ink);
+  font-weight: 600;
+}
+.version-menu-name {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.version-menu-rank {
+  color: var(--color-ink-faint);
+  font-size: var(--text-sm);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .version-menu-list {
+    transition:
+      opacity 160ms var(--ease-out),
+      transform 160ms var(--ease-out);
+  }
+  @starting-style {
+    .version-menu[open] .version-menu-list {
+      opacity: 0;
+      transform: translateY(-0.35rem);
+    }
+  }
+}
 
 /* THE RANK, a row of the facts sheet across both columns: the label, the
    word in the display face, and a six-step ladder under it. Only Omega gets

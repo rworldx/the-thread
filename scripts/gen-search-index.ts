@@ -10,6 +10,7 @@
  *   npm run gen:search
  */
 
+import { SHOWN_VERSIONS as VERSIONS } from "../lib/versions";
 import { writeFile } from "node:fs/promises";
 import { titles, posterOf, isAbsolutePoster, ratingsOf } from "../content/build";
 import { pathTo } from "../lib/graph";
@@ -102,7 +103,34 @@ const characterRows: SearchItem[] = shownCharacters.map((c) => ({
   minutes: null,
 }));
 
-const index: SearchItem[] = [...titleRows, ...characterRows];
+/**
+ * VERSIONS, searchable like the people they are forms of. The id carries the
+ * path ("hulk/world-breaker"), so a result opens that form's page.
+ */
+const versionRows: SearchItem[] = Object.entries(VERSIONS).flatMap(([baseId, list]) => {
+  const base = shownCharacters.find((c) => c.id === baseId);
+  if (!base) return [];
+  return list.flatMap((v) =>
+    "existing" in v
+      ? []
+      : [
+          {
+            id: `${baseId}/${v.slug}`,
+            titleEn: v.nameEn,
+            titleAr: v.nameAr,
+            year: "",
+            universe: base.universe[0] ?? "mcu",
+            kind: "character" as const,
+            image: v.image,
+            aliases: [],
+            pathLength: v.titles.length,
+            minutes: null,
+          },
+        ],
+  );
+});
+
+const index: SearchItem[] = [...titleRows, ...characterRows, ...versionRows];
 
 await writeFile(
   new URL("../content/search-index.json", import.meta.url),

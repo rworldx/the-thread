@@ -1,0 +1,71 @@
+import { describe, expect, it } from "vitest";
+import { VERSIONS } from "@/content/character-versions";
+import { characterOf } from "@/lib/characters";
+import { titles } from "@/content/build";
+import {
+  SHOWN_VERSIONS,
+  asVersion,
+  switcherFor,
+  versionOf,
+  versionParams,
+  versionRank,
+} from "@/lib/versions";
+import { powerRankOf } from "@/lib/power";
+
+const titleIds = new Set(titles.map((t) => t.id));
+
+describe("V. character versions", () => {
+  it("V1 every base, link, anchor and title is a real id", () => {
+    for (const [base, list] of Object.entries(VERSIONS)) {
+      expect(characterOf(base), base).toBeDefined();
+      const slugs = new Set<string>();
+      for (const v of list) {
+        expect(slugs.has(v.slug), `${base}/${v.slug} twice`).toBe(false);
+        slugs.add(v.slug);
+        if ("existing" in v) {
+          expect(characterOf(v.existing), `${base} -> ${v.existing}`).toBeDefined();
+          continue;
+        }
+        const anchor = "above" in v.placement ? v.placement.above : v.placement.below;
+        expect(characterOf(anchor), `${base}/${v.slug} anchor ${anchor}`).toBeDefined();
+        for (const t of v.titles) expect(titleIds.has(t), `${base}/${v.slug} ${t}`).toBe(true);
+      }
+    }
+  });
+
+  it("V2 art comes from the hosts the CSP allows", () => {
+    for (const list of Object.values(VERSIONS))
+      for (const v of list)
+        if (!("existing" in v))
+          expect(v.image, v.slug).toMatch(/^https:\/\/static\.wikia\.nocookie\.net\//);
+  });
+
+  it("V3 God Emperor Doom sits directly below the One Below All", () => {
+    const doom = versionOf("doctor-doom", "god-emperor")!;
+    expect(versionRank(doom)).toBe(powerRankOf("the-one-below-all") + 1);
+  });
+
+  it("V4 a version page is the base in another form, with only its own titles", () => {
+    const hulk = characterOf("hulk")!;
+    const wb = asVersion(hulk, versionOf("hulk", "world-breaker")!);
+    expect(wb.id).toBe("hulk");
+    expect(wb.nameEn).toBe("World Breaker Hulk");
+    expect(wb.appearances.every((t) => titleIds.has(t))).toBe(true);
+  });
+
+  it("V5 the switcher starts with the base and marks exactly one page", () => {
+    for (const { id, version } of versionParams()) {
+      const s = switcherFor("en", id, version)!;
+      expect(s[0]!.href).toBe(`/en/characters/${id}`);
+      expect(s.filter((x) => x.current)).toHaveLength(1);
+    }
+  });
+
+  it("V6 a form seen only as a hidden cameo is not shown", () => {
+    const shown = new Set(versionParams().map((v) => `${v.id}/${v.version}`));
+    for (const [base, list] of Object.entries(VERSIONS))
+      for (const v of list)
+        if (!("existing" in v) && !shown.has(`${base}/${v.slug}`))
+          expect(SHOWN_VERSIONS[base]!.some((x) => x.slug === v.slug)).toBe(false);
+  });
+});

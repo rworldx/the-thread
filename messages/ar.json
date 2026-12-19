@@ -510,6 +510,14 @@
       "secret-warriors": "المحاربون السريون",
       "oscorp": "أوسكورب"
     },
+    "versions": "النسخ",
+    "powerRank": "ترتيب القوة",
+    "powerRankValue": "رقم {n} من {total}",
+    "notInThisForm": "لم يظهر على الشاشة بهذا الشكل بعد.",
+    "versionAbove": "فوق {name} مباشرة",
+    "versionBelow": "تحت {name} مباشرة",
+    "versionCount": "{n, plural, one {شكل واحد} two {شكلان} few {# أشكال} many {# شكلًا} other {# شكل}}",
+    "versionRank": "رقم {n}",
     "artNote": "الصورة في الأعلى رسم للشخصية، أما صور الوجوه فهي للممثلين الذين أدّوا الدور.",
     "playedByHeading": "الوجوه التي جسّدتها",
     "chipGroup": {

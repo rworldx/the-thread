@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { titles } from "@/content/build";
 import { allCharacters } from "@/lib/characters";
+import { versionParams } from "@/lib/versions";
 import { COLLECTIONS } from "@/lib/collections";
 import { absolute } from "@/lib/site-url";
 
@@ -35,6 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/projects", 0.6),
     entry("/characters", 0.6),
     ...allCharacters.map((c) => entry(`/characters/${c.id}`, 0.5)),
+    ...versionParams().map((v) => entry(`/characters/${v.id}/${v.version}`, 0.4)),
     entry("/what-is-marvel", 0.5),
     entry("/rights", 0.3),
   ];

@@ -1,3 +1,4 @@
+import { versionParams } from "@/lib/versions";
 import { describe, expect, it } from "vitest";
 import { titles } from "@/content/build";
 import { shownCharacters } from "@/lib/characters";
@@ -23,7 +24,17 @@ describe("S. search", () => {
        character row is not a title row and a single length assertion would let
        one silently cover for the other. */
     const titleRows = ITEMS.filter((i) => i.kind !== "character");
-    const characterRows = ITEMS.filter((i) => i.kind === "character");
+    /* A version row ("hulk/world-breaker") is a character row too, but it
+       belongs to its base, not to the corpus count. */
+    const characterRows = ITEMS.filter(
+      (i) => i.kind === "character" && !i.id.includes("/"),
+    );
+    const versionRows = ITEMS.filter(
+      (i) => i.kind === "character" && i.id.includes("/"),
+    );
+    expect(versionRows.map((i) => i.id).sort()).toEqual(
+      versionParams().map((v) => `${v.id}/${v.version}`).sort(),
+    );
 
     expect(titleRows).toHaveLength(titles.length);
     const indexedTitles = new Set(titleRows.map((i) => i.id));

@@ -738,7 +738,7 @@ const avengers: CharacterDraft[] = [
     id: "doctor-strange",
     nameEn: "Doctor Strange",
     nameAr: "دكتور سترينج",
-    aliases: ["Stephen Strange", "Doctor Strange", "Dr. Stephen Strange"],
+    aliases: ["Stephen Strange", "Doctor Strange", "Dr. Stephen Strange", "Doctor Stephen Strange"],
     category: "hero",
     /* Strange Supreme on the team, and the same record: this corpus holds ONE record per character across every universe they appear in, which is why Thor carries Revengers from Ragnarok and Team Iron Man from Civil War on the same line. */
     affiliation: [
@@ -1012,30 +1012,12 @@ const avengers: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Human",
     powers: [
-      {
-        en: "The Rescue armour, built for her",
-        ar: "درع ريسكيو، صُنع خصيصًا لها",
-      },
-      {
-        en: "Repulsors, finger lasers, sonic disruptors",
-        ar: "دافعات وليزر في الأصابع ومشوّشات صوتية",
-      },
-      {
-        en: "A force field that stops what comes",
-        ar: "حقل قوة يصدّ كل ما يأتي",
-      },
-      {
-        en: "Flight, and wings that caught a plane",
-        ar: "طيران، وأجنحة أمسكت طائرة",
-      },
-      {
-        en: "An arc reactor in her chest",
-        ar: "مفاعل قوسي في صدرها",
-      },
-      {
-        en: "Runs the company",
-        ar: "تدير الشركة",
-      },
+      { en: "CEO of Stark Industries, handed it by Tony", ar: "الرئيسة التنفيذية لستارك إندستريز بتسليم من توني" },
+      { en: "Spotted an accounting error, rose from secretary", ar: "ترقّت من سكرتيرة بعدما كشفت خطأً محاسبيًا" },
+      { en: "Trained in business administration", ar: "دارسة لإدارة الأعمال" },
+      { en: "Kickboxer; held off ninjas without armour", ar: "تجيد الكيك بوكسينغ، وصدّت نينجا بلا درع" },
+      { en: "Blew the reactor that destroyed Stane's suit", ar: "فجّرت المفاعل الذي دمّر بذلة ستين" },
+      { en: "Extremis, once: survived a fall, killed Killian", ar: "إكستريمس مرة: نجت من سقطة قاتلة وقتلت كيليان" },
     ],
     origin: {
       en: "The assistant who became the chief executive, and the one person willing to tell a billionaire he is wrong to his face.",
@@ -1569,7 +1551,10 @@ const xmen: CharacterDraft[] = [
     id: "professor-x",
     nameEn: "Professor X",
     nameAr: "بروفيسور إكس",
-    aliases: ["Charles Xavier", "Professor X", "Professor Charles Xavier"],
+    /* "Charles" alone is how Logan credits Patrick Stewart. Two other titles
+       credit a different Charles, so they are shut out below. */
+    aliases: ["Charles Xavier", "Professor X", "Professor Charles Xavier", "Charles"],
+    notIn: ["spider-man-homecoming", "the-punisher-one-last-kill"],
     category: "hero",
     affiliation: ["X-Men", "Illuminati"],
     universe: ["fox", "mcu"],
@@ -13728,41 +13713,33 @@ const laterHeroes: CharacterDraft[] = [
     related: [{ id: "professor-x", kind: "ally" }],
   },
   {
-    id: "agent-venom",
+    id: "flash-thompson",
     /**
-     * NAMED AGENT VENOM, as asked, and the caveat is worth keeping.
+     * FLASH THE MAN; AGENT VENOM IS HIS VERSION.
      *
-     * Nine appearances derive from "Flash Thompson" credits, and five of those
-     * are live action — Spider-Man, Spider-Man 3, The Amazing Spider-Man, Far
-     * From Home, No Way Home. In every one of them he is the school bully, not
-     * Agent Venom, who has never been on screen in live action. He becomes
-     * Agent Venom in the comics and in Ultimate Spider-Man.
-     *
-     * One person, two names: the record carries the identity people search for
-     * and the alias the credits actually use, so the films stay derived.
+     * Every screen appearance is the school athlete and bully, never the
+     * symbiote soldier, so the record is the person the credits show and Agent
+     * Venom lives on as a version of him (content/character-versions.ts). The
+     * alias stays so a credit naming Agent Venom still lands here.
      */
-    nameEn: "Agent Venom",
-    nameAr: "الوكيل فينوم",
-    aliases: ["Agent Venom", "Flash Thompson"],
-    category: "antihero",
+    nameEn: "Flash Thompson",
+    nameAr: "فلاش تومسون",
+    aliases: ["Flash Thompson", "Agent Venom"],
+    category: "supporting",
     affiliation: ["New Warriors"],
     universe: ["mcu", "sony", "fox", "animation"],
-    species: "Symbiote host",
-    /* The strain he carries is the VENOM symbiote itself, so it sits in the
-       natural lineage. The class describes the symbiote, not the man. */
-    symbioteClass: "lineage",
+    species: "Human",
     powers: [
-      {
-        en: "Bonded to the symbiote, in print",
-        ar: "اتّحد بالسيمبيوت في القصص المصوّرة",
-      },
-      { en: "Military training", ar: "تدريب عسكري" },
-      { en: "Idolises Spider-Man", ar: "يتّخذ سبايدر مان مثلًا أعلى" },
-      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزّقان السيمبيوت" },
+      { en: "Midtown's star athlete, on a college scholarship", ar: "نجم رياضة في ميدتاون، دخل الجامعة بمنحة" },
+      { en: "Trained boxer and hand-to-hand fighter", ar: "ملاكم مدرَّب ومقاتل بارع بالأيدي" },
+      { en: "Army corporal and trained marksman", ar: "عريف في الجيش ورامٍ ماهر" },
+      { en: "Lost both legs in Iraq saving a comrade", ar: "فقد ساقيه في العراق وهو ينقذ رفيقه" },
+      { en: "Medal of Honor, for that same mission", ar: "نال وسام الشرف عن تلك المهمة نفسها" },
+      { en: "Walks on prosthetic legs", ar: "يمشي على ساقين اصطناعيتين" },
     ],
     origin: {
-      en: "The boy who spent school shoving Peter Parker into lockers while worshipping Spider-Man, without ever working out they were the same person. He comes back from a war with two legs missing and is offered a suit.",
-      ar: "الفتى الذي أمضى سنوات المدرسة يدفع بيتر باركر إلى الخزائن وهو يقدّس سبايدر مان، دون أن يدرك يومًا أنهما الشخص نفسه. يعود من الحرب فاقدًا ساقيه، فتُعرض عليه بذلة.",
+      en: "Midtown High's football star, who shoved Peter Parker around while idolising Spider-Man, never knowing they were the same boy. After school he joins the army.",
+      ar: "نجم كرة القدم في ثانوية ميدتاون، كان يتنمّر على بيتر باركر وهو يقدّس سبايدر مان، دون أن يعرف أنهما الفتى نفسه. وبعد المدرسة يلتحق بالجيش.",
     },
     related: [
       { id: "spider-man", kind: "ally" },

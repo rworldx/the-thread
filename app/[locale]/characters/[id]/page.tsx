@@ -21,6 +21,15 @@ import { ImageViewer } from "@/app/components/image-viewer";
 import { imageSources } from "@/image-loader";
 import type { RelationKind } from "@/content/character-schema";
 import { social } from "@/lib/page-meta";
+import { VersionPicker } from "@/app/components/version-picker";
+import { powerRankOf } from "@/lib/power";
+import {
+  asVersion,
+  switcherFor,
+  versionOf,
+  versionRank,
+  RANKED_COUNT,
+} from "@/lib/versions";
 
 /**
  * ONE CHARACTER.
@@ -83,8 +92,27 @@ const slug = (x: string) =>
 
 export default async function CharacterPage({ params }: Params) {
   const { locale, id } = await params;
-  const c = characterOf(id);
-  if (!c) notFound();
+  return renderCharacter(locale, id);
+}
+
+/**
+ * THE PAGE, for a character or for one of its versions. A version is the same
+ * page turned into that form (see content/character-versions.ts): its art,
+ * name, abilities, origin and rank, and only the titles it is on screen in.
+ */
+export async function renderCharacter(locale: string, id: string, versionSlug?: string) {
+  const base = characterOf(id);
+  if (!base) notFound();
+  const version = versionSlug ? versionOf(id, versionSlug) : null;
+  if (versionSlug && !version) notFound();
+  const c = version ? asVersion(base, version) : base;
+  const rank = version ? versionRank(version) : powerRankOf(c.id);
+  const switcher = switcherFor(locale, id, versionSlug);
+  const anchor = version
+    ? characterOf(
+        "above" in version.placement ? version.placement.above : version.placement.below,
+      )
+    : undefined;
   setRequestLocale(locale);
   const t = await getTranslations();
   const ar = locale === "ar";
@@ -230,6 +258,23 @@ export default async function CharacterPage({ params }: Params) {
           <p className="panel-title-ar">
             <bdi lang={ar ? "en" : "ar"}>{ar ? c.nameEn : c.nameAr}</bdi>
           </p>
+          {/* VERSIONS: the same person in another form. Each is a page, so
+              a version can be linked and shared; the base comes first. */}
+          {switcher && (
+            <VersionPicker
+              label={t("characters.versions")}
+              count={t("characters.versionCount", { n: switcher.length })}
+              rankLabel={t("characters.versionRank", { n: "{n}" })}
+              lang={ar ? "ar" : "en"}
+              items={switcher.map((s) => ({
+                href: s.href,
+                name: ar ? s.nameAr : s.nameEn,
+                image: s.image,
+                rank: s.rank,
+                current: s.current,
+              }))}
+            />
+          )}
           <p className="spoiler-safe char-origin">
             {ar ? c.origin.ar : c.origin.en}
           </p>
@@ -273,7 +318,7 @@ export default async function CharacterPage({ params }: Params) {
                 <dd>
                   <bdi lang="en">
                     {displayAliases.slice(0, 4).join(ar ? "، " : ", ")}
-                    {c.spoilerNames.length > 0 && (
+                    {!version && c.spoilerNames.length > 0 && (
                       <RevealedNames id={c.id} separator={ar ? "، " : ", "} />
                     )}
                   </bdi>
@@ -284,6 +329,30 @@ export default async function CharacterPage({ params }: Params) {
                 for someone who has one. Marvel's own published scale, never a
                 power score invented here. The whole scale as a thread of six
                 named nodes, lowest first, with this one's node lit. */}
+            {/* WHERE THIS ONE SITS in the site's power ranking, the same
+                number the Strongest sort uses. A version shows the place
+                that form would take. */}
+            <div className="char-power-rank">
+              <dt>{t("characters.powerRank")}</dt>
+              <dd>
+                <Link href={`/${locale}/characters?sort=power`}>
+                  {t("characters.powerRankValue", { n: rank, total: RANKED_COUNT })}
+                  {/* A version's number is a slot beside someone, and two
+                      forms can share it: the neighbour says which side. */}
+                  {version && anchor && (
+                    <>
+                      {" · "}
+                      {t(
+                        "above" in version.placement
+                          ? "characters.versionAbove"
+                          : "characters.versionBelow",
+                        { name: ar ? anchor.nameAr : anchor.nameEn },
+                      )}
+                    </>
+                  )}
+                </Link>
+              </dd>
+            </div>
             {c.mutantClass && (
               <div className="char-rank" data-class={c.mutantClass}>
                 <dt>{t("characters.mutantClass")}</dt>
@@ -379,7 +448,9 @@ export default async function CharacterPage({ params }: Params) {
             <p className="char-offscreen">
               {/* "Not on screen yet" would be false for a character who is only
                 ever a surprise, and the true reason would spoil it. */}
-              {revealedAppearancesOf(c.id).length > 0
+              {version
+                ? t("characters.notInThisForm")
+                : revealedAppearancesOf(c.id).length > 0
                 ? t("characters.notAnnounced")
                 : t("characters.notOnScreen", { n: titles.length })}
             </p>
@@ -444,7 +515,7 @@ export default async function CharacterPage({ params }: Params) {
             </ol>
           </Collapsible>
           {/* Only the fact that there are some reaches the HTML. */}
-          {revealedAppearancesOf(c.id).length > 0 && (
+          {!version && revealedAppearancesOf(c.id).length > 0 && (
             <Reveals
               id={c.id}
               locale={locale}
@@ -560,7 +631,7 @@ export default async function CharacterPage({ params }: Params) {
                                   <bdi>{f.actor}</bdi>
                                 </p>
                                 <p className="face-sheet-meta">
-                                  <span className="tabular">
+                                  <span >
                                     {t("characters.appearanceCount", {
                                       n: list.length,
                                     })}

@@ -1171,11 +1171,11 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marveldatabase/images/c/c8/Mister_Negative_%28Earth-616%29_from_Amazing_Spider-Man_Vol_5_59_001.jpg/revision/latest?cb=20210321042930",
   magik:
     "https://static.wikia.nocookie.net/marveldatabase/images/e/e6/Illyana_Rasputina_%28Earth-616%29_from_Extraordinary_X-Men_Vol_1_19_cover_001.jpg/revision/latest?cb=20170315030840",
-  /* The automatic match found `Flash_Thompson.png` on the MCU wiki — Tony
-     Revolori as the high-school bully, which is the right PERSON and entirely
-     the wrong character. Agent Venom is what he becomes. */
-  "agent-venom":
-    "https://static.wikia.nocookie.net/marveldatabase/images/0/0c/Extreme_Carnage_Alpha_Vol_1_1_616_Comics_and_Jolzar_Collectibles_Exclusive_Variant_Textless.jpg/revision/latest?cb=20210901232245",
+  /* Flash himself, out of the suit: the record is the man the screen shows,
+     and Agent Venom is his version. Comic art, not the MCU wiki's
+     `Flash_Thompson.png`, which is an actor still. */
+  "flash-thompson":
+    "https://static.wikia.nocookie.net/marveldatabase/images/f/f7/Eugene_Thompson_%28Earth-616%29_from_Venom_Vol_3_3_001.jpg/revision/latest?cb=20170125084259",
   northstar:
     "https://i.pinimg.com/736x/66/c4/70/66c4704583b875c6933296de905325fc.jpg",
   quicksilver:
@@ -1647,7 +1647,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   "peggy-carter":
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6b/Peggy_Carter_Infobox.png/revision/latest?cb=20250209154948",
   "pepper-potts":
-    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d4/Rescue_Infobox.png/revision/latest?cb=20231025192612",
+    "https://static.wikia.nocookie.net/marveldatabase/images/a/a1/Virginia_Potts_%28Earth-616%29_from_Superior_Iron_Man_Vol_1_1_001.jpg/revision/latest?cb=20141112234032",
   "phil-coulson":
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/98/Phil_Coulson_Infobox.jpg/revision/latest?cb=20250203215516",
   "phyla-vell":
