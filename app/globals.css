@@ -3951,7 +3951,11 @@ a:has(.portrait):focus-visible {
  * because beside the director the cast gets less than the page), and the
  * cut is two of those rows: 3, 4, 5 or 6 a row, so 6, 8, 10 or 12 shown.
  */
-.cast-starring {
+.cast-starring,
+/* The surprise cast sits outside .cast-starring, so without its own
+   container it fell back to three columns across the whole page and each
+   face filled a third of the screen. */
+.reveals:has(> .cast-rail) {
   container: cast / inline-size;
 }
 .cast-rail {
