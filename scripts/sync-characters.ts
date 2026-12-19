@@ -1445,6 +1445,13 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b8/Eternity_Infobox.jpg/revision/latest?cb=20241027222001",
   falcon:
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/251-falcon.jpg",
+  /* The two records that share a name with Steve's and Sam's, from the
+     Marvel Database lead images: Sam with the shield and his wings, and
+     Joaquin in the Falcon suit. */
+  "captain-america-sam-wilson":
+    "https://static.wikia.nocookie.net/marveldatabase/images/4/44/Captain_America_Vol_13_6_Black_History_Month_Variant_Textless.jpg/revision/latest?cb=20240801013216",
+  "falcon-joaquin-torres":
+    "https://static.wikia.nocookie.net/marveldatabase/images/3/32/Joaqu%C3%ADn_Torres_%28Earth-616%29_from_Captain_America_Sam_Wilson_Vol_1_17_001.jpg/revision/latest?cb=20170110014026",
   firelord:
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/258-firelord.jpg",
   floor:

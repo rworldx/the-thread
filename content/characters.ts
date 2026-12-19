@@ -76,9 +76,13 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "captain-america",
-    nameEn: "Captain America",
-    nameAr: "كابتن أمريكا",
+    /* TWO CAPTAINS, so the name carries the man. Sam Wilson has his own
+       record below; see `creditWith` on the schema for how the credits that
+       read "Sam Wilson / Captain America" stay off this one. */
+    nameEn: "Captain America (Steve Rogers)",
+    nameAr: "كابتن أمريكا (ستيف روجرز)",
     aliases: ["Steve Rogers", "Captain America", "Steven Rogers"],
+    creditWithout: ["Sam Wilson"],
     category: "hero",
     affiliation: ["Avengers", "Team Captain America", "Original Six"],
     universe: ["mcu"],
@@ -105,6 +109,7 @@ const avengers: CharacterDraft[] = [
     related: [
       { id: "winter-soldier", kind: "family" },
       { id: "falcon", kind: "ally" },
+      { id: "captain-america-sam-wilson", kind: "ally" },
       { id: "iron-man", kind: "ally" },
       { id: "red-skull", kind: "enemy" },
     ],
@@ -363,16 +368,23 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "falcon",
-    nameEn: "Falcon",
-    nameAr: "فالكون",
     /**
-     * NOT "Captain America". Sam Wilson takes the name later, but an alias is a
-     * JOIN KEY against TMDB cast credits, and Steve Rogers is credited as
-     * "Steve Rogers / Captain America" in eight films. Sharing the alias gave
-     * Sam eight of Steve's credits and put Chris Evans's photograph on Sam's
-     * tile. His own credits all carry "Sam Wilson", which is enough.
+     * SAM WILSON AS THE FALCON, up to the day he takes the shield. Two people
+     * have worn these wings and Sam has also carried the shield, so there are
+     * four records across the two names: Steve and Sam as Captain America, Sam
+     * and Joaquin Torres as the Falcon.
+     *
+     * NOT "Captain America" among the aliases: an alias is a JOIN KEY against
+     * TMDB cast credits, and sharing it once gave Sam eight of Steve's credits
+     * and Chris Evans's photograph on his tile. The credits that read "Sam
+     * Wilson / Captain America" belong to his Captain America record, and the
+     * ones that read "Joaquin Torres" to the other Falcon, so this record
+     * refuses both.
      */
+    nameEn: "Falcon (Sam Wilson)",
+    nameAr: "فالكون (سام ويلسون)",
     aliases: ["Sam Wilson", "Falcon"],
+    creditWithout: ["Captain America", "Joaquin Torres"],
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
@@ -392,8 +404,8 @@ const avengers: CharacterDraft[] = [
       },
       { en: "Directs birds with his mind", ar: "يوجّه الطيور بعقله" },
       {
-        en: "Carries the vibranium shield now",
-        ar: "يحمل درع الفيبرانيوم الآن",
+        en: "Redwing, a drone that scouts and strikes",
+        ar: "ريدوينغ، طائرة مسيّرة تستطلع وتهاجم",
       },
       {
         en: "Peak conditioning, and pararescue-trained",
@@ -411,6 +423,86 @@ const avengers: CharacterDraft[] = [
     related: [
       { id: "captain-america", kind: "ally" },
       { id: "winter-soldier", kind: "ally" },
+      { id: "falcon-joaquin-torres", kind: "ally" },
+    ],
+  },
+  {
+    id: "captain-america-sam-wilson",
+    /* SAM WILSON WITH THE SHIELD. TMDB credits him "Sam Wilson / Captain
+       America" from Brave New World on, and only a credit reading both names
+       is his: plain "Captain America" is Steve, plain "Sam Wilson" is the
+       Falcon. */
+    nameEn: "Captain America (Sam Wilson)",
+    nameAr: "كابتن أمريكا (سام ويلسون)",
+    aliases: ["Sam Wilson", "Captain America"],
+    creditWith: ["Sam Wilson", "Captain America"],
+    category: "hero",
+    affiliation: ["Avengers"],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      {
+        en: "The vibranium shield, and no serum",
+        ar: "درع الفيبرانيوم، من دون أي مصل",
+      },
+      {
+        en: "A Wakandan flight suit with vibranium wings",
+        ar: "بدلة طيران من واكاندا بأجنحة من الفيبرانيوم",
+      },
+      {
+        en: "Redwing, a drone that scouts and strikes",
+        ar: "ريدوينغ، طائرة مسيّرة تستطلع وتهاجم",
+      },
+      {
+        en: "Peak conditioning, and pararescue-trained",
+        ar: "لياقة عالية وتدريب على الإنقاذ الجوي",
+      },
+      { en: "Tactical command", ar: "قيادة تكتيكية" },
+    ],
+    origin: {
+      en: "Steve Rogers handed him the shield and he gave it to a museum, sure nobody would accept a Black man carrying it. He watched someone else take it, took it back, and became Captain America with no serum in his blood.",
+      ar: "سلّمه ستيف روجرز الدرع فأهداه إلى متحف، مقتنعًا بأن أحدًا لن يقبل رجلًا أسود يحمله. رأى غيره يأخذه، فاستعاده وصار كابتن أمريكا من دون أي مصل في دمه.",
+    },
+    related: [
+      { id: "captain-america", kind: "ally" },
+      { id: "falcon-joaquin-torres", kind: "ally" },
+      { id: "winter-soldier", kind: "ally" },
+    ],
+  },
+  {
+    id: "falcon-joaquin-torres",
+    /* THE SECOND FALCON. TMDB credits him "Joaquin Torres" in every title,
+       never "Falcon", so the record needs that name in the credit: Sam's
+       "Sam Wilson / Falcon" credits must not land here. */
+    nameEn: "Falcon (Joaquin Torres)",
+    nameAr: "فالكون (خواكين توريس)",
+    aliases: ["Joaquin Torres", "Falcon"],
+    creditWith: ["Joaquin Torres"],
+    category: "hero",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      {
+        en: "Sam's wings and flight rig, handed down",
+        ar: "أجنحة سام وعدّة طيرانه، انتقلت إليه",
+      },
+      {
+        en: "Air Force officer, combat-trained",
+        ar: "ضابط في سلاح الجو، مدرّب على القتال",
+      },
+      {
+        en: "Field intelligence and reconnaissance",
+        ar: "استخبارات ميدانية واستطلاع",
+      },
+    ],
+    origin: {
+      en: "An Air Force lieutenant who ran intelligence and flew support for Sam Wilson while Sam was still the Falcon. When Sam picked up the shield, the wings went to him.",
+      ar: "ملازم في سلاح الجو كان يتولّى الاستخبارات ويساند سام ويلسون في الجو أيام كان سام لا يزال فالكون. وحين حمل سام الدرع، انتقلت الأجنحة إليه.",
+    },
+    related: [
+      { id: "captain-america-sam-wilson", kind: "ally" },
+      { id: "falcon", kind: "ally" },
     ],
   },
   {
@@ -12673,7 +12765,9 @@ const whiteVision: CharacterDraft[] = [
        her. T'Nia Miller plays her in VisionQuest. */
     aliases: ["Jocasta"],
     category: "hero",
-    affiliation: ["Avengers"],
+    /* No team on screen: she has not been an Avenger in anything this site
+       covers. */
+    affiliation: [],
     universe: ["mcu", "legacy"],
     species: "Artificial intelligence",
     powers: [

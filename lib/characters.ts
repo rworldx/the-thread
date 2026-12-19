@@ -160,6 +160,23 @@ for (const c of parsed) {
 }
 
 /**
+ * See `creditWith` on the schema: when two records share a name, the rest of
+ * the credit decides which one it is. Checked at every place a credit is
+ * matched to a record, so the title page and the character page cannot
+ * disagree about who is in a film.
+ */
+const creditRules = new Map(
+  parsed
+    .filter((c) => c.creditWith.length || c.creditWithout.length)
+    .map((c) => [c.id, { with: c.creditWith.map(normalise), without: c.creditWithout.map(normalise) }] as const),
+);
+function creditAllows(id: string, segs: ReadonlySet<string>): boolean {
+  const r = creditRules.get(id);
+  if (!r) return true;
+  return r.with.every((w) => segs.has(w)) && !r.without.some((w) => segs.has(w));
+}
+
+/**
  * Every character the corpus knows of, with appearances and portrayals filled
  * in from the cast, in release order.
  *
@@ -202,8 +219,11 @@ function build(): Character[] {
             if (ids.has(t.id) && matchesFor(seg).includes(id)) fired.add(`${id}/${t.id}`);
         continue;
       }
-      for (const seg of segments(credit.character)) {
+      const segs = segments(credit.character);
+      const segSet = new Set(segs);
+      for (const seg of segs) {
         for (const id of matchesFor(seg)) {
+          if (!creditAllows(id, segSet)) continue;
           /* See `notIn` on the schema: the credit uses the word for somebody
              else. Recorded as fired, so a stale exclusion cannot hide. */
           if (isExcluded(id, t.id)) {
@@ -681,9 +701,11 @@ export function charactersIn(titleId: string): Character[] {
 
   const rank = new Map<string, number>();
   credits.forEach((credit, i) => {
-    for (const seg of segments(credit.character)) {
+    const segs = segments(credit.character);
+    const segSet = new Set(segs);
+    for (const seg of segs) {
       for (const id of aliasIndex.get(seg) ?? []) {
-        if (!rank.has(id) && !isExcluded(id, titleId)) rank.set(id, i);
+        if (!rank.has(id) && !isExcluded(id, titleId) && creditAllows(id, segSet)) rank.set(id, i);
       }
     }
   });
@@ -748,8 +770,11 @@ export function revealsIn(
       continue;
     }
     const ids = new Set<string>();
-    for (const seg of segments(credit.character)) {
-      for (const id of aliasIndex.get(seg) ?? []) if (!isExcluded(id, titleId)) ids.add(id);
+    const segs = segments(credit.character);
+    const segSet = new Set(segs);
+    for (const seg of segs) {
+      for (const id of aliasIndex.get(seg) ?? [])
+        if (!isExcluded(id, titleId) && creditAllows(id, segSet)) ids.add(id);
     }
     const performance = allCharacters.find(
       (c) => c.performerOf && ids.has(c.performerOf.character) && c.performerOf.actor === credit.actor,
@@ -827,14 +852,17 @@ export function characterIdForCredit(
   pool: readonly Character[],
 ): string | null {
   const segs = segments(credit.character);
-  const named = new Set(segs.flatMap((s) => aliasIndex.get(s) ?? []));
+  const segSet = new Set(segs);
+  const named = new Set(
+    segs.flatMap((s) => (aliasIndex.get(s) ?? []).filter((id) => creditAllows(id, segSet))),
+  );
   const performance = pool.find(
     (c) => c.performerOf?.actor === credit.actor && named.has(c.performerOf.character),
   );
   if (performance) return performance.id;
   const ids = new Set(pool.map((c) => c.id));
   for (const s of segs) {
-    for (const id of aliasIndex.get(s) ?? []) if (ids.has(id)) return id;
+    for (const id of aliasIndex.get(s) ?? []) if (ids.has(id) && creditAllows(id, segSet)) return id;
   }
   return null;
 }

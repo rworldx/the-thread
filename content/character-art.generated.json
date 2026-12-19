@@ -1599,6 +1599,16 @@
     "source": "chosen",
     "matchedAs": "hand-picked"
   },
+  "captain-america-sam-wilson": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/44/Captain_America_Vol_13_6_Black_History_Month_Variant_Textless.jpg/revision/latest?cb=20240801013216",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "falcon-joaquin-torres": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/32/Joaqu%C3%ADn_Torres_%28Earth-616%29_from_Captain_America_Sam_Wilson_Vol_1_17_001.jpg/revision/latest?cb=20170110014026",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
   "winter-soldier": {
     "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/714-winter-soldier.jpg",
     "source": "chosen",

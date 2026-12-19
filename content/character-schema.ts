@@ -372,6 +372,27 @@ export const CharacterSource = z.object({
   notIn: z.array(z.string().trim().min(1)).default([]),
 
   /**
+   * ONE NAME, TWO PEOPLE — told apart by the rest of the credit.
+   *
+   * Captain America is Steve Rogers in eight films and Sam Wilson from Brave
+   * New World on, and TMDB credits the second as "Sam Wilson / Captain
+   * America". The matcher reads that as two names, so the one credit used to
+   * land on Steve's record (through "Captain America") AND on Sam's Falcon
+   * record (through "Sam Wilson"): Steve's page listed Anthony Mackie's films.
+   * `notIn` cannot help, because Steve really is in Doomsday and Secret Wars,
+   * credited on his own line.
+   *
+   * So a record may say what else the SAME credit must read for it to count
+   * (`creditWith`, every name listed) and what it must not read
+   * (`creditWithout`, none of them). Sam's Captain America needs both "Sam
+   * Wilson" and "Captain America"; Steve's refuses "Sam Wilson". These are the
+   * only way two records may share an alias, and C18 checks that the sharing
+   * records really do exclude each other.
+   */
+  creditWith: z.array(z.string().trim().min(1)).default([]),
+  creditWithout: z.array(z.string().trim().min(1)).default([]),
+
+  /**
    * CREDITED AS A DIFFERENT NAME EVERY TIME — join on the actor instead.
    *
    * Stan Lee is in 28 titles here and the character name is different in all

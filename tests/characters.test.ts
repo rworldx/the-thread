@@ -39,8 +39,9 @@ describe("C. the character corpus", () => {
   it("C3 corpus size is stable — adding a character is a deliberate diff", () => {
     /* 715: Toussaint, T'Challa's son, the end of Wakanda Forever.
        724: Lady Deadpool, Quake, Pip, George Stacy, Richard Parker, Gustav
-       Fiers, Mrs. Chen, and Powers' Zora and Krispin Stockley. */
-    expect(authored).toHaveLength(724);
+       Fiers, Mrs. Chen, and Powers' Zora and Krispin Stockley.
+       726: Sam Wilson as Captain America, and Joaquin Torres as the Falcon. */
+    expect(authored).toHaveLength(726);
   });
 
   /**
@@ -505,10 +506,55 @@ describe("C. the character corpus", () => {
         owners.get(k)!.add(c.id);
       }
     }
+    /**
+     * ONE EXCEPTION, and it has to prove itself. Two people really do share
+     * "Captain America" and "Falcon", and the credit tells them apart: see
+     * `creditWith` on the schema. A shared alias passes only when at most one
+     * owner takes it bare, and that one refuses (`creditWithout`) a name each
+     * of the others needs (`creditWith`) and does not itself answer to.
+     */
+    const byId = new Map(allCharacters.map((c) => [c.id, c]));
+    const separated = (ids: Set<string>) => {
+      const recs = [...ids].map((id) => byId.get(id)!);
+      const bare = recs.filter((c) => c.creditWith.length === 0);
+      if (bare.length > 1) return false;
+      const base = bare[0];
+      if (!base) return true;
+      const own = new Set([base.nameEn, ...base.aliases].map(norm));
+      const refused = new Set(base.creditWithout.map(norm));
+      return recs
+        .filter((c) => c !== base)
+        .every((c) => c.creditWith.some((w) => refused.has(norm(w)) && !own.has(norm(w))));
+    };
     const shared = [...owners.entries()]
-      .filter(([, ids]) => ids.size > 1)
+      .filter(([, ids]) => ids.size > 1 && !separated(ids))
       .map(([alias, ids]) => `${alias}: ${[...ids].join(" + ")}`);
     expect(shared).toEqual([]);
+  });
+
+  it("C18b two Captains and two Falcons, each with only their own credits", () => {
+    const steve = characterOf("captain-america")!;
+    const samCap = characterOf("captain-america-sam-wilson")!;
+    const samFalcon = characterOf("falcon")!;
+    const joaquin = characterOf("falcon-joaquin-torres")!;
+    const actors = (c: typeof steve) => new Set(c.portrayals.filter((p) => !p.voice).map((p) => p.actor));
+
+    // Brave New World is Sam's Captain America film, and only his.
+    expect(samCap.appearances).toContain("captain-america-brave-new-world");
+    expect(steve.appearances).not.toContain("captain-america-brave-new-world");
+    expect(samFalcon.appearances).not.toContain("captain-america-brave-new-world");
+    // Steve is in Doomsday on his own line; Sam's Captain America is too.
+    expect(steve.appearances).toContain("avengers-doomsday");
+    expect(samCap.appearances).toContain("avengers-doomsday");
+    expect([...actors(steve)]).not.toContain("Anthony Mackie");
+    expect([...actors(samCap)]).toEqual(["Anthony Mackie"]);
+    // Sam's Falcon years stay with the Falcon.
+    expect(samFalcon.appearances).toContain("captain-america-the-winter-soldier");
+    expect(samCap.appearances).not.toContain("captain-america-the-winter-soldier");
+    // Joaquin has only Joaquin's credits.
+    expect(joaquin.appearances).toContain("the-falcon-and-the-winter-soldier-s1");
+    expect(joaquin.appearances).not.toContain("captain-america-the-winter-soldier");
+    expect(samFalcon.appearances.length).toBeGreaterThan(5);
   });
 
   it("C19 the LEAD ACTOR is the one people picture, not the earliest credit", () => {
