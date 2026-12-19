@@ -651,8 +651,8 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "ant-man",
-    nameEn: "Ant-Man",
-    nameAr: "أنت مان",
+    nameEn: "Ant-Man (Scott Lang)",
+    nameAr: "أنت مان (سكوت لانغ)",
     aliases: ["Scott Lang", "Ant-Man"],
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
@@ -695,8 +695,8 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "wasp",
-    nameEn: "Wasp",
-    nameAr: "واسب",
+    nameEn: "Wasp (Hope van Dyne)",
+    nameAr: "واسب (هوب فان دين)",
     aliases: ["Hope van Dyne", "Wasp", "Hope Van Dyne"],
     category: "hero",
     affiliation: ["Avengers"],
@@ -6557,10 +6557,9 @@ const ensemble: CharacterDraft[] = [
   },
   {
     id: "hank-pym",
-    nameEn: "Hank Pym",
-    nameAr: "هانك بيم",
-    /* The first Ant-Man and Giant-Man: findable by those names, while the
-       cards called Ant-Man and Wasp stay Scott and Hope. */
+    nameEn: "Ant-Man (Hank Pym)",
+    nameAr: "أنت مان (هانك بيم)",
+    /* The first Ant-Man, named like the two Caps: "Ant-Man (Hank Pym)". */
     aliases: ["Hank Pym", "Dr. Hank Pym", "Original Ant-Man", "Giant-Man"],
     category: "supporting",
     /* S.H.I.E.L.D., which he actually was: the 1989 flashback is Hank
@@ -6606,9 +6605,8 @@ const ensemble: CharacterDraft[] = [
   },
   {
     id: "janet-van-dyne",
-    nameEn: "Janet van Dyne",
-    nameAr: "جانيت فان دين",
-    /* The first Wasp; see Hank Pym. */
+    nameEn: "Wasp (Janet van Dyne)",
+    nameAr: "واسب (جانيت فان دين)",
     aliases: ["Janet Van Dyne", "Janet van Dyne", "Original Wasp"],
     category: "hero",
     affiliation: [],
