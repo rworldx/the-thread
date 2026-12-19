@@ -3399,39 +3399,28 @@ a:has(.portrait):focus-visible {
   font-family: var(--font-ar-body);
 }
 .version-menu > summary {
+  /* A real box, sized to its text, the filter chips' border and radius:
+     the old outline was a pseudo-element shorter than the label, so the
+     words hung out of it. 36px to see, 44px to hit (the ::after below). */
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
-  /* Small to look at, 44px to hit: the padding block grows the target, the
-     negative margin keeps the line height of the name beside it. */
-  min-block-size: 44px;
-  margin-block: -10px;
-  padding-inline: var(--space-3);
-  cursor: pointer;
-  list-style: none;
+  block-size: 2.25rem;
+  padding-inline: var(--space-3) calc(var(--space-3) - 2px);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-control);
   color: var(--color-ink-soft);
   font-size: var(--text-sm);
   line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
 }
-.version-menu > summary::before {
+.version-menu > summary::after {
   content: "";
   position: absolute;
-  inset-block: 8px;
-  inset-inline: 0;
-  border: 1px solid var(--color-hairline);
-  /* The site's control radius, the same as the filter chips: one shape for
-     every small control on the page. */
-  border-radius: var(--radius-control);
-  pointer-events: none;
-}
-/* THE RING SITS ON THE CHIP YOU SEE, not on the 44px target around it:
-   the global outline drew a box wider and taller than the chip. */
-.version-menu > summary:focus-visible {
-  outline-color: transparent;
-}
-.version-menu > summary:focus-visible::before {
-  outline: 2px solid var(--color-red);
-  outline-offset: 2px;
+  inset: -4px 0;
 }
 .version-menu > summary::-webkit-details-marker {
   display: none;
@@ -3439,10 +3428,17 @@ a:has(.portrait):focus-visible {
 .version-menu > summary:hover,
 .version-menu[open] > summary {
   color: var(--color-ink);
-}
-.version-menu > summary:hover::before,
-.version-menu[open] > summary::before {
   border-color: var(--color-ink-faint);
+}
+.version-menu[open] > summary {
+  background: var(--color-elevated);
+}
+/* A lighter caret than the header's: this label is smaller. */
+.version-menu .settings-caret {
+  inline-size: 0.4em;
+  block-size: 0.4em;
+  border-inline-end-width: 1.5px;
+  border-block-end-width: 1.5px;
 }
 .version-menu-count {
   white-space: nowrap;
