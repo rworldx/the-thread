@@ -1243,7 +1243,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "en": "Flies close to light speed; runs at 65 mph",
-          "ar": "يطير بما يقارب سرعة الضوء، ويعدو بسرعة كبيرة"
+          "ar": "يطير قرب سرعة الضوء ويعدو مئة كيلومتر بالساعة"
         },
         {
           "en": "His biggest body: 7'4\" and 1,050 pounds",
@@ -2098,6 +2098,10 @@ const drafts: Record<string, VersionDraft[]> = {
         {
           "en": "Walks back through the Green Door",
           "ar": "يعود عبر البوابة الخضراء"
+        },
+        {
+          "en": "Torn apart by the Avengers, and regrew",
+          "ar": "مزّقه المنتقمون، فعاد ونما من جديد"
         }
       ],
       "origin": {
@@ -2106,7 +2110,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "hulk"
+        "above": "thanos"
       }
     },
     {
