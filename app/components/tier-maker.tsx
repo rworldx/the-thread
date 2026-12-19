@@ -18,7 +18,7 @@ import { imageSources } from "@/image-loader";
 import { normalise } from "@/lib/search";
 import { storageGet, storageSet } from "@/lib/storage";
 import { SafeImage } from "./safe-image";
-import { useVersionChoices } from "@/lib/version-choice";
+import { singleRecords, useVersionChoices } from "@/lib/version-choice";
 import { onRadioKeys, tabStop } from "./radio-keys";
 import { CheckIcon, DownloadIcon, LinkIcon, ResetIcon } from "./icons";
 
@@ -353,8 +353,12 @@ export function TierMaker({
    * the name change, the id does not, so a board already sorted keeps every
    * tile where it was. Picking another form updates the board in place.
    */
-  const choices = useVersionChoices();
+  const saved = useVersionChoices();
   const items = useMemo(() => {
+    const byId = new Map(baseItems.map((i) => [i.id, i]));
+    const choices = singleRecords(saved, (b, k) =>
+      Boolean(byId.get(b)?.versions?.[k]?.record),
+    );
     /* A form that is its own character (Infinity Ultron) is already on the
        board as the tile it was picked on, so its own tile stands down. */
     const taken = new Set(
@@ -369,7 +373,7 @@ export function TierMaker({
         const v = i.versions?.[choices[i.id] ?? ""];
         return v ? { ...i, name: v.name, nameEn: v.nameEn, src: v.image } : i;
       });
-  }, [baseItems, choices]);
+  }, [baseItems, saved]);
 
   const itemMap = useMemo(() => new Map(items.map((i) => [i.id, i])), [items]);
   const known = useMemo(() => new Set(items.map((i) => i.id)), [items]);

@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { VERSIONS } from "@/content/character-versions";
 import { characterOf } from "@/lib/characters";
@@ -38,7 +40,11 @@ describe("V. character versions", () => {
     for (const list of Object.values(VERSIONS))
       for (const v of list)
         if (!("existing" in v))
-          expect(v.image, v.slug).toMatch(/^https:\/\/static\.wikia\.nocookie\.net\//);
+          /* Wikia, or the site's own /art/ (same origin, so the CSP allows it,
+             and the file must exist). */
+          if (v.image.startsWith("/art/"))
+            expect(existsSync(join("public", v.image)), v.slug).toBe(true);
+          else expect(v.image, v.slug).toMatch(/^https:\/\/static\.wikia\.nocookie\.net\//);
   });
 
   it("V3 God Emperor Doom sits directly below the One Below All", () => {

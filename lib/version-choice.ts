@@ -33,12 +33,43 @@ function read(): Record<string, string> {
   return cacheValue;
 }
 
-export function chooseVersion(baseId: string, key: string): void {
+/**
+ * `record` marks a form that is a character of its own. One record is one
+ * card, so it can be picked on one base at a time: Cosmic Ghost Rider is a
+ * form of both the Punisher and Ghost Rider, and picking him on one puts the
+ * other back to its base rather than showing him twice.
+ */
+export function chooseVersion(baseId: string, key: string, record = false): void {
   const next = { ...read() };
+  if (record) {
+    for (const [b, k] of Object.entries(next)) if (k === key && b !== baseId) delete next[b];
+  }
   if (key) next[baseId] = key;
   else delete next[baseId];
   storageSet(KEY, JSON.stringify(next));
   window.dispatchEvent(new Event(EVENT));
+}
+
+/**
+ * The picks with any record claimed twice kept on its first base only: a
+ * guard for picks saved before chooseVersion enforced it.
+ */
+export function singleRecords(
+  choices: Record<string, string>,
+  isRecord: (baseId: string, key: string) => boolean,
+): Record<string, string> {
+  const seen = new Set<string>();
+  let out: Record<string, string> | null = null;
+  for (const [b, k] of Object.entries(choices)) {
+    if (!isRecord(b, k)) continue;
+    if (!seen.has(k)) {
+      seen.add(k);
+      continue;
+    }
+    out ??= { ...choices };
+    delete out[b];
+  }
+  return out ?? choices;
 }
 
 /** Every character back to its base form: the Settings menu's reset. */

@@ -35,7 +35,9 @@ const NewVersion = z
     slug: z.string().regex(/^[a-z0-9-]+$/), // ascii-ok: a URL segment
     nameEn: z.string().trim().min(1),
     nameAr: z.string().trim().min(1),
-    image: z.string().url(),
+    /* A remote URL, or art the site hosts itself under /art/ when no host
+       has a clean copy (Rune King Thor). */
+    image: z.union([z.string().url(), z.string().regex(/^\/art\/[a-z0-9-]+\.jpg$/)]), // ascii-ok: a file name
     species: z.string().trim().min(1),
     powers: z.array(Power).min(1).max(6),
     origin: Bilingual,
@@ -5001,7 +5003,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "slug": "rune-king",
       "nameEn": "Rune King Thor",
       "nameAr": "ثور ملك الرونات",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3a/Thor_Odinson_%28Earth-616%29_from_Thor_Vol_2_85_001.jpg/revision/latest?cb=20090630112936",
+      "image": "/art/rune-king-thor.jpg",
       "species": "Asgardian",
       "powers": [
         {

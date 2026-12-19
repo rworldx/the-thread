@@ -155,6 +155,8 @@ export interface SwitcherItem {
   /** Its place in the power ranking: the form's own slot for a version. */
   rank: number;
   current: boolean;
+  /** A form that is a character of its own: its key is that record's id. */
+  record?: true;
 }
 
 /**
@@ -210,6 +212,7 @@ export function switcherFor(
         rank: powerRankOf(c.id),
         sortRank: powerRankOf(c.id),
         current: id === c.id,
+        record: true,
       });
     }
   }
@@ -253,11 +256,7 @@ export function versionFaces(locale: string): Record<string, Record<string, Vers
             href: i.href,
             rank: i.rank,
             sortRank: i.sortRank,
-            ...(SHOWN_VERSIONS[baseId]!.some(
-              (v) => "existing" in v && v.existing === i.key,
-            )
-              ? { record: i.key }
-              : {}),
+            ...(i.record ? { record: i.key } : {}),
           },
         ]),
     );

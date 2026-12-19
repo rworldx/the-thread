@@ -10,7 +10,7 @@ import { Avatar, SplitAvatar } from "@/app/components/avatar";
 import type { MutantClass } from "@/content/character-schema";
 import { dismissOnEnter } from "./keyboard";
 import { GROUPS, CHIPS } from "@/lib/character-filters";
-import { useVersionChoices } from "@/lib/version-choice";
+import { singleRecords, useVersionChoices } from "@/lib/version-choice";
 import type { VersionFace } from "@/lib/versions";
 
 /**
@@ -81,7 +81,11 @@ export function CharacterBrowser({
   versions: Record<string, Record<string, VersionFace>>;
 }) {
   const t = useTranslations("characters");
-  const choices = useVersionChoices();
+  const saved = useVersionChoices();
+  const choices = useMemo(
+    () => singleRecords(saved, (b, k) => Boolean(versions[b]?.[k]?.record)),
+    [saved, versions],
+  );
   /* In the URL, so back restores it. See `lib/use-url-state.ts`. */
   const [{ chip, q: query, sort }, set] = useUrlState(CHAR_DEFAULTS);
   const setChip = (v: string) => set({ chip: v });

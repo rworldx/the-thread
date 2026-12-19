@@ -38,7 +38,15 @@ export function VersionPicker({
   count: string;
   /** "#{n}", already localised, with {n} to fill. */
   rankLabel: string;
-  items: { key: string; href: string; name: string; image: string | null; rank: number; current: boolean }[];
+  items: {
+    key: string;
+    href: string;
+    name: string;
+    image: string | null;
+    rank: number;
+    current: boolean;
+    record?: boolean;
+  }[];
   lang: string;
 }) {
   const ref = useRef<HTMLDetailsElement>(null);
@@ -88,7 +96,7 @@ export function VersionPicker({
               href={i.href}
               className="version-menu-item"
               aria-current={i.current ? "page" : undefined}
-              onClick={() => chooseVersion(baseId, i.key)}
+              onClick={() => chooseVersion(baseId, i.key, i.record)}
               /* REPLACE, not push: switching form is changing this page,
                  not going somewhere. Pushed, "All characters" (a history
                  back) walked through every form picked before reaching the

@@ -285,6 +285,7 @@ export async function renderCharacter(
                   image: s.image,
                   rank: s.rank,
                   current: s.current,
+                  record: s.record,
                 }))}
               />
             )}
