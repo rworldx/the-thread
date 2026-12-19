@@ -40,10 +40,11 @@ function onlySurprise(baseId: string, v: NewVersion): boolean {
 
 /** The versions shown, per base: VERSIONS without the surprise-only forms. */
 export const SHOWN_VERSIONS: Record<string, AnyVersion[]> = Object.fromEntries(
-  Object.entries(VERSIONS).map(([id, list]) => [
-    id,
-    list.filter((v) => !isNew(v) || !onlySurprise(id, v)),
-  ]),
+  Object.entries(VERSIONS)
+    .map(([id, list]) => [id, list.filter((v) => !isNew(v) || !onlySurprise(id, v))] as const)
+    /* A character researched and found to have no forms (Squirrel Girl)
+       has an empty list, and gets no menu. */
+    .filter(([, list]) => list.length > 0),
 );
 
 /** The base a character belongs to, if it is a base or an existing version. */

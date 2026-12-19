@@ -3509,6 +3509,134 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     }
   ],
+  "red-skull": [
+    {
+      "slug": "red-onslaught",
+      "nameEn": "Red Onslaught",
+      "nameAr": "أونسلوت الأحمر",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/97/Avengers_%26_X-Men_AXIS_Vol_1_1_Young_Guns_Variant_Textless.jpg/revision/latest?cb=20140915204905",
+      "species": "Psychic entity",
+      "powers": [
+        {
+          "en": "Xavier's telepathy and mind control, worldwide",
+          "ar": "تخاطر إكزافييه وسيطرته على العقول، عالميًا"
+        },
+        {
+          "en": "Spread hate across Earth: World War Hate",
+          "ar": "نشر الكراهية في الأرض كلها: حرب الكراهية"
+        },
+        {
+          "en": "Taps the astral plane to reshape matter",
+          "ar": "يستمد من المستوى النجمي ليعيد تشكيل المادة"
+        },
+        {
+          "en": "A giant psionic body, armour and tendrils",
+          "ar": "جسد نفسي عملاق، بدرع ومجسّات"
+        },
+        {
+          "en": "Ran two Stark Sentinels with his mind",
+          "ar": "حرّك اثنين من سنتينلز ستارك بعقله"
+        },
+        {
+          "en": "Took a spell by Doom and Wanda to stop",
+          "ar": "لم توقفه إلا تعويذة دووم والساحرة القرمزية"
+        }
+      ],
+      "origin": {
+        "en": "A clone of the Red Skull grafted Professor X's brain onto his own to take his telepathy. When Magneto killed him, that stolen power broke loose as the Red Onslaught.",
+        "ar": "زرع مستنسخ الجمجمة الحمراء دماغ بروفيسور إكس في دماغه ليستولي على تخاطره. وحين قتله ماغنيتو، انفلتت تلك القوة المسروقة في هيئة أونسلوت الأحمر."
+      },
+      "titles": [],
+      "placement": {
+        "below": "cassandra-nova"
+      }
+    },
+    {
+      "slug": "cosmic-cube",
+      "nameEn": "Red Skull with the Cosmic Cube",
+      "nameAr": "الجمجمة الحمراء والمكعب الكوني",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d5/Bring_on_the_Bad_Guys_Red_Skull_Vol_1_1_Iconic_Variant.jpg/revision/latest?cb=20250816164016",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "The Cosmic Cube bends reality to his wish",
+          "ar": "المكعب الكوني يطوّع الواقع لرغبته"
+        },
+        {
+          "en": "Conquered Earth in 1943, killed its heroes",
+          "ar": "غزا الأرض عام 1943 وقتل أبطالها"
+        },
+        {
+          "en": "Swapped bodies with Captain America",
+          "ar": "تبادل الأجساد مع كابتن أمريكا"
+        },
+        {
+          "en": "Made a living warrior out of an island's soil",
+          "ar": "صنع محاربًا حيًا من تراب جزيرة"
+        },
+        {
+          "en": "Teleports anyone, even to an alien world",
+          "ar": "ينقل أي أحد في لحظة، حتى إلى عالم غريب"
+        },
+        {
+          "en": "Loses it each time Cap knocks it loose",
+          "ar": "يفقده كلما أسقطه كابتن أمريكا من يده"
+        }
+      ],
+      "origin": {
+        "en": "A.I.M. built the first Cosmic Cube, and the Red Skull stole it from them in his first fight with Captain America after the war. He has chased one, or built his own, ever since.",
+        "ar": "صنعت منظمة «آيم» أول مكعب كوني، فسرقه الجمجمة الحمراء منها في أول مواجهة له مع كابتن أمريكا بعد الحرب. ومنذ ذلك الحين وهو يطارد مكعبًا، أو يصنع واحدًا لنفسه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "captain-marvel"
+      }
+    },
+    {
+      "slug": "stonekeeper",
+      "nameEn": "Red Skull, Keeper of the Soul Stone",
+      "nameAr": "الجمجمة الحمراء، حارس حجر الروح",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/22/Johann_Schmidt_%28Earth-199999%29_from_Avengers_Infinity_War_001.png/revision/latest?cb=20220205171943",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Bound to Vormir as the Soul Stone's guide",
+          "ar": "مقيّد بفورمير دليلًا إلى حجر الروح"
+        },
+        {
+          "en": "Knows every visitor's name and family",
+          "ar": "يعرف اسم كل زائر وأهله"
+        },
+        {
+          "en": "Knows the price: a soul for a soul",
+          "ar": "يعرف الثمن: روح مقابل روح"
+        },
+        {
+          "en": "Floats, untouched by cold or time",
+          "ar": "يطفو، لا يمسّه برد ولا زمن"
+        },
+        {
+          "en": "Cannot take the Stone he guards",
+          "ar": "لا يستطيع أخذ الحجر الذي يحرسه"
+        },
+        {
+          "en": "Guided Thanos, then Clint and Natasha",
+          "ar": "أرشد ثانوس، ثم كلينت وناتاشا"
+        }
+      ],
+      "origin": {
+        "en": "When he touched the Tesseract in 1945 it flung him across the universe to Vormir, where he was made to guard a Stone he can never hold. He guided Thanos to it in Infinity War, and Clint and Natasha in Endgame.",
+        "ar": "حين لمس التيسراكت عام 1945 قذفه عبر الكون إلى فورمير، وهناك صار حارسًا لحجر لا يستطيع أن يمسكه أبدًا. أرشد ثانوس إليه في «حرب اللانهاية»، ثم كلينت وناتاشا في «نهاية اللعبة»."
+      },
+      "titles": [
+        "avengers-infinity-war",
+        "avengers-endgame"
+      ],
+      "placement": {
+        "below": "red-skull"
+      }
+    }
+  ],
   "richard-rider": [
     {
       "slug": "human-rocket",
@@ -4286,6 +4414,56 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "wolfsbane"
       }
+    }
+  ],
+  "squirrel-girl": [],
+  "star-lord": [
+    {
+      "slug": "celestial",
+      "nameEn": "Celestial Star-Lord",
+      "nameAr": "ستار لورد السماوي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c4/Peter_Quill_%28Earth-199999%29_and_Ego_%28Earth-199999%29_from_Guardians_of_the_Galaxy_Vol._2_%28film%29_002.png/revision/latest?cb=20230415000058",
+      "species": "Human hybrid",
+      "powers": [
+        {
+          "en": "Ego's Celestial light, drawn from his core",
+          "ar": "نور إيغو السماوي، يستمده من نواته"
+        },
+        {
+          "en": "Energy constructs, even a giant Pac-Man",
+          "ar": "مجسّمات من الطاقة، حتى باك مان عملاق"
+        },
+        {
+          "en": "Flies, and raises the planet's rock to fight",
+          "ar": "يطير، ويرفع صخور الكوكب ليقاتل بها"
+        },
+        {
+          "en": "Matched Ego at the core of his own planet",
+          "ar": "جارى إيغو في قلب كوكبه نفسه"
+        },
+        {
+          "en": "Immortal while the light at Ego's core lasts",
+          "ar": "خالد ما دام النور في نواة إيغو"
+        },
+        {
+          "en": "The only child of Ego's who could wield it",
+          "ar": "الوحيد من أبناء إيغو القادر على حمله"
+        }
+      ],
+      "origin": {
+        "en": "On Ego's planet Peter learned his father was a Celestial, and that he alone of Ego's children could draw on the light at its core. He turned it on Ego the moment he learned Ego had killed his mother.",
+        "ar": "على كوكب إيغو عرف بيتر أن أباه سماوي، وأنه وحده من بين أبنائه يقدر على استمداد النور الكامن في نواته. ثم وجّهه ضد إيغو في اللحظة التي عرف فيها أنه قتل أمه."
+      },
+      "titles": [
+        "guardians-of-the-galaxy-vol-2"
+      ],
+      "placement": {
+        "below": "ikaris"
+      }
+    },
+    {
+      "slug": "tchalla",
+      "existing": "star-lord-tchalla"
     }
   ],
   "storm": [

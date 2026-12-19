@@ -3377,72 +3377,63 @@ a:has(.portrait):focus-visible {
 }
 
 /**
- * VERSIONS: a menu under the name (app/components/version-picker.tsx).
- *
- * The summary reads like the site's select controls: the current form, how
- * many there are, a caret. The panel is the Settings panel's surface, and
- * each row is a small ladder step: the form's art, its name, its rank in
- * the site's own numbers, so "which one is strongest" is answered in the
- * menu itself. The current page carries the selected state of a chip.
+ * VERSIONS: a small chip on the other-language name line
+ * (app/components/version-picker.tsx). It adds no row, so a character with
+ * forms has the same page shape as one without. The panel opens below it,
+ * each row a ladder step: the form's art, its name, its rank. The current
+ * page carries the selected state of a chip.
  */
-.version-menu-wrap {
-  display: grid;
-  gap: var(--space-1);
-  margin-block: var(--space-3) var(--space-4);
-  max-inline-size: 24rem;
-}
-/* On a phone the hero's children start-align to their content; this one
-   stretches, or the menu was as narrow as the current form's name. */
-.title-hero-body > .version-menu-wrap {
-  justify-self: stretch;
-}
-.version-menu-label {
-  font-family: var(--font-mono);
-  font-size: var(--step-data);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--color-ink-soft);
-}
-.version-menu-label:lang(ar),
-[lang="ar"] .version-menu-label {
-  font-family: var(--font-ar-body);
-  text-transform: none;
-  letter-spacing: normal;
+.char-alt-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--space-3);
+  row-gap: var(--space-1);
 }
 .version-menu {
   position: relative;
+  display: inline-block;
+  font-family: var(--font-body);
+}
+:lang(ar) .version-menu {
+  font-family: var(--font-ar-body);
 }
 .version-menu > summary {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--space-2);
+  /* Small to look at, 44px to hit: the padding block grows the target, the
+     negative margin keeps the line height of the name beside it. */
   min-block-size: 44px;
+  margin-block: -10px;
   padding-inline: var(--space-3);
-  border: 1px solid var(--color-hairline);
-  border-radius: var(--radius-control);
-  background: var(--color-elevated);
-  color: var(--color-ink);
   cursor: pointer;
   list-style: none;
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+  line-height: 1;
+}
+.version-menu > summary::before {
+  content: "";
+  position: absolute;
+  inset-block: 8px;
+  inset-inline: 0;
+  border: 1px solid var(--color-hairline);
+  border-radius: 999px;
+  pointer-events: none;
 }
 .version-menu > summary::-webkit-details-marker {
   display: none;
 }
 .version-menu > summary:hover,
 .version-menu[open] > summary {
+  color: var(--color-ink);
+}
+.version-menu > summary:hover::before,
+.version-menu[open] > summary::before {
   border-color: var(--color-ink-faint);
 }
-.version-menu-current {
-  flex: 1;
-  min-inline-size: 0;
-  font-weight: 600;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
 .version-menu-count {
-  color: var(--color-ink-soft);
-  font-size: var(--text-sm);
   white-space: nowrap;
 }
 .version-menu[open] .settings-caret {
@@ -3451,8 +3442,10 @@ a:has(.portrait):focus-visible {
 .version-menu-list {
   position: absolute;
   z-index: 4;
-  inset-block-start: calc(100% + var(--space-2));
-  inset-inline: 0;
+  inset-block-start: calc(100% + var(--space-1));
+  inset-inline-start: 0;
+  inline-size: min(22rem, calc(100vw - 2 * var(--space-4)));
+  line-height: 1.4;
   margin: 0;
   padding: var(--space-2);
   list-style: none;
@@ -3463,6 +3456,27 @@ a:has(.portrait):focus-visible {
   border-radius: var(--radius-card);
   background: var(--color-surface-2);
   box-shadow: var(--shadow-card);
+}
+/* On a phone the name line is a narrow column beside the art, too narrow
+   for the panel. There the panel spans the hero instead: the hero is its
+   containing block across, and its top is left to the flow, which puts it
+   right under the chip. */
+@media (max-width: 47.99rem) {
+  .title-hero:has(.version-menu) {
+    position: relative;
+  }
+  .version-menu {
+    position: static;
+  }
+  .version-menu > summary {
+    position: relative;
+  }
+  .version-menu-list {
+    inset-block-start: auto;
+    inset-inline: 0;
+    inline-size: auto;
+    margin-block-start: var(--space-2);
+  }
 }
 .version-menu-item {
   display: grid;

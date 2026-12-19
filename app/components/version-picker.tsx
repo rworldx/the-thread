@@ -70,44 +70,42 @@ export function VersionPicker({
   }, []);
 
   return (
-    <div className="version-menu-wrap">
-      <span className="version-menu-label" id="version-menu-label">
-        {label}
-      </span>
-      <details ref={ref} className="version-menu">
-        <summary aria-describedby="version-menu-label">
-          <span className="version-menu-current">
-            <bdi lang={lang}>{current.name}</bdi>
-          </span>
-          <span className="version-menu-count">{count}</span>
-          <span className="settings-caret" aria-hidden="true" />
-        </summary>
-        <ul className="version-menu-list" role="list">
-          {items.map((i) => (
-            <li key={i.href}>
-              <Link
-                href={i.href}
-                className="version-menu-item"
-                aria-current={i.current ? "page" : undefined}
-                onClick={() => chooseVersion(baseId, i.key)}
-                /* REPLACE, not push: switching form is changing this page,
-                   not going somewhere. Pushed, "All characters" (a history
-                   back) walked through every form picked before reaching the
-                   grid. */
-                replace
-              >
-                <Avatar src={i.image} name={i.name} />
-                <bdi lang={lang} className="version-menu-name">
-                  {i.name}
-                </bdi>
-                <span className="version-menu-rank tabular">
-                  {rankLabel.replace("{n}", String(i.rank))}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </details>
-    </div>
+    <details ref={ref} className="version-menu">
+      {/* A small chip, the count of forms. Its accessible name says what it
+          is and which form is showing; the visible text stays short so it
+          fits on the name line. */}
+      <summary>
+        <span className="sr-only">
+          {label}: <bdi lang={lang}>{current.name}</bdi>,{" "}
+        </span>
+        <span className="version-menu-count">{count}</span>
+        <span className="settings-caret" aria-hidden="true" />
+      </summary>
+      <ul className="version-menu-list" role="list">
+        {items.map((i) => (
+          <li key={i.href}>
+            <Link
+              href={i.href}
+              className="version-menu-item"
+              aria-current={i.current ? "page" : undefined}
+              onClick={() => chooseVersion(baseId, i.key)}
+              /* REPLACE, not push: switching form is changing this page,
+                 not going somewhere. Pushed, "All characters" (a history
+                 back) walked through every form picked before reaching the
+                 grid. */
+              replace
+            >
+              <Avatar src={i.image} name={i.name} />
+              <bdi lang={lang} className="version-menu-name">
+                {i.name}
+              </bdi>
+              <span className="version-menu-rank tabular">
+                {rankLabel.replace("{n}", String(i.rank))}
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </details>
   );
 }

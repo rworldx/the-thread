@@ -266,28 +266,29 @@ export async function renderCharacter(
               {ar ? c.nameAr : c.nameEn}
             </bdi>
           </h1>
-          <p className="panel-title-ar">
+          {/* The other-language name, and VERSIONS beside it as a small
+              chip: a character with forms gets no extra row, so every
+              character page keeps the same shape. Each form is a page. */}
+          <div className="panel-title-ar char-alt-row">
             <bdi lang={ar ? "en" : "ar"}>{ar ? c.nameEn : c.nameAr}</bdi>
-          </p>
-          {/* VERSIONS: the same person in another form. Each is a page, so
-              a version can be linked and shared; the base comes first. */}
-          {switcher && (
-            <VersionPicker
-              baseId={menuBase ?? baseIdOf(id)!}
-              label={t("characters.versions")}
-              count={t("characters.versionCount", { n: switcher.length })}
-              rankLabel={t("characters.versionRank", { n: "{n}" })}
-              lang={ar ? "ar" : "en"}
-              items={switcher.map((s) => ({
-                key: s.key,
-                href: s.href,
-                name: ar ? s.nameAr : s.nameEn,
-                image: s.image,
-                rank: s.rank,
-                current: s.current,
-              }))}
-            />
-          )}
+            {switcher && (
+              <VersionPicker
+                baseId={menuBase ?? baseIdOf(id)!}
+                label={t("characters.versions")}
+                count={t("characters.versionCount", { n: switcher.length })}
+                rankLabel={t("characters.versionRank", { n: "{n}" })}
+                lang={ar ? "ar" : "en"}
+                items={switcher.map((s) => ({
+                  key: s.key,
+                  href: s.href,
+                  name: ar ? s.nameAr : s.nameEn,
+                  image: s.image,
+                  rank: s.rank,
+                  current: s.current,
+                }))}
+              />
+            )}
+          </div>
           <p className="spoiler-safe char-origin">
             {ar ? c.origin.ar : c.origin.en}
           </p>
