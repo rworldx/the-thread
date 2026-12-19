@@ -9849,14 +9849,27 @@ const moreSpider: CharacterDraft[] = [
     affiliation: ["Sinister Six", "New Warriors"],
     universe: ["sony"],
     species: "Human mutate",
+    /* THE NUMBERS, from the Marvel Database: gamma treatments, about 75
+       tons, a 70 mph charge, and days on end against the Hulk. "Enormous
+       strength" said none of it, and he ranked below a 25-ton dinosaur. */
     powers: [
-      { en: "A charge that goes through walls", ar: "اندفاعة تخترق الجدران" },
       {
-        en: "Enormous strength, and a hide to match",
-        ar: "قوة هائلة، وجلد بالمتانة نفسها",
+        en: "Superhuman strength: lifts about 75 tons",
+        ar: "قوة خارقة: يرفع نحو 75 طنًا",
+      },
+      {
+        en: "Charges at 70 mph, through walls",
+        ar: "يندفع بسرعة 110 كم/س عبر الجدران",
       },
       { en: "Bullets do not reach the skin", ar: "الرصاص لا يصل إلى جلده" },
-      { en: "Once moving, he is hard to turn", ar: "متى انطلق صعب تغيير اتجاهه" },
+      {
+        en: "Holds his own against the Hulk for days",
+        ar: "يصمد أمام هالك أيامًا متواصلة",
+      },
+      {
+        en: "Fights a full day before he tires",
+        ar: "يقاتل يومًا كاملًا قبل أن يتعب",
+      },
       { en: "The suit does not come off", ar: "البذلة لا تُخلع" },
     ],
     origin: {
