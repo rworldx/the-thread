@@ -40,8 +40,9 @@ describe("C. the character corpus", () => {
     /* 715: Toussaint, T'Challa's son, the end of Wakanda Forever.
        724: Lady Deadpool, Quake, Pip, George Stacy, Richard Parker, Gustav
        Fiers, Mrs. Chen, and Powers' Zora and Krispin Stockley.
-       726: Sam Wilson as Captain America, and Joaquin Torres as the Falcon. */
-    expect(authored).toHaveLength(726);
+       726: Sam Wilson as Captain America, and Joaquin Torres as the Falcon.
+       727: Devil Dinosaur, half the title of his own show. */
+    expect(authored).toHaveLength(727);
   });
 
   /**

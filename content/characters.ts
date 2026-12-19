@@ -83,6 +83,8 @@ const avengers: CharacterDraft[] = [
     nameAr: "كابتن أمريكا (ستيف روجرز)",
     aliases: ["Steve Rogers", "Captain America", "Steven Rogers"],
     creditWithout: ["Sam Wilson"],
+    /* Doomsday's ending: on Battleworld the arena crowd knows him as Nomad. */
+    spoilerNames: [{ name: "Nomad", title: "avengers-doomsday" }],
     category: "hero",
     affiliation: ["Avengers", "Team Captain America", "Original Six"],
     universe: ["mcu"],
@@ -479,7 +481,8 @@ const avengers: CharacterDraft[] = [
     aliases: ["Joaquin Torres", "Falcon"],
     creditWith: ["Joaquin Torres"],
     category: "hero",
-    affiliation: [],
+    /* Joins the Avengers in Doomsday, beside Sam. */
+    affiliation: ["Avengers"],
     universe: ["mcu"],
     species: "Human",
     powers: [
@@ -828,7 +831,8 @@ const avengers: CharacterDraft[] = [
     nameAr: "شانغ تشي",
     aliases: ["Shang-Chi", "Shaun"],
     category: "hero",
-    affiliation: [],
+    /* An Avenger in Doomsday. */
+    affiliation: ["Avengers"],
     universe: ["mcu"],
     /* NOT an ordinary human. He wields the Ten Rings by the end, and the chi was never ordinary. */
     species: "Enhanced human",
@@ -5729,7 +5733,40 @@ const supporting: CharacterDraft[] = [
       en: "A thirteen-year-old on the Lower East Side who is cleverer than everyone she has ever met and cannot get any of them to listen, and the red tyrannosaur she pulled through a portal she built herself.",
       ar: "فتاة في الثالثة عشرة من الجانب الشرقي السفلي، أذكى من كل من عرفتهم ولا يصغي إليها أحد منهم، ومعها التيرانوصور الأحمر الذي سحبته عبر بوابة صنعتها بنفسها.",
     },
-    related: [],
+    related: [{ id: "devil-dinosaur", kind: "ally" }],
+  },
+
+  {
+    id: "devil-dinosaur",
+    /* HALF THE TITLE OF HIS OWN SHOW and missing from the corpus, while TMDB
+       credits him in it (Fred Tatasciore, voice). */
+    nameEn: "Devil Dinosaur",
+    nameAr: "ديفل ديناصور",
+    aliases: ["Devil Dinosaur", "Devil"],
+    category: "hero",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Tyrannosaurus",
+    powers: [
+      { en: "A full-grown tyrannosaur", ar: "تيرانوصور مكتمل النمو" },
+      {
+        en: "Jaws and a tail that go through walls",
+        ar: "فكّان وذيل يخترقان الجدران",
+      },
+      {
+        en: "Shares a mind with Lunella",
+        ar: "يتشارك العقل مع لونيلا",
+      },
+      {
+        en: "Smarter than he looks, and loyal",
+        ar: "أذكى مما يبدو، ووفيّ",
+      },
+    ],
+    origin: {
+      en: "A red tyrannosaur pulled out of his own time through a portal a thirteen-year-old built in her basement. He lands in present-day New York, too big for every room in it, and stays for her.",
+      ar: "تيرانوصور أحمر سُحب من زمنه عبر بوابة بنتها فتاة في الثالثة عشرة في قبو بيتها. يهبط في نيويورك اليوم، أكبر من كل غرفة فيها، ويبقى من أجلها.",
+    },
+    related: [{ id: "moon-girl", kind: "ally" }],
   },
 
   {

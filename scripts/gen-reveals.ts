@@ -13,7 +13,7 @@
  */
 
 import { writeFile } from "node:fs/promises";
-import { titles, byId, posterOf } from "../content/build";
+import { titles, byId, posterOf, isOut } from "../content/build";
 import { allCharacters, characterOf, revealedAppearancesOf, revealsIn } from "../lib/characters";
 
 export interface Reveal {
@@ -44,6 +44,8 @@ export interface RevealedAppearance {
 export interface RevealsFile {
   titles: Record<string, Reveal[]>;
   characters: Record<string, RevealedAppearance[]>;
+  /** A character's spoiler names (see `spoilerNames`), for titles that are out. */
+  names: Record<string, string[]>;
 }
 
 const out: Record<string, Reveal[]> = {};
@@ -81,7 +83,15 @@ for (const c of allCharacters) {
   if (list.length) characters[c.id] = list;
 }
 
-const file: RevealsFile = { titles: out, characters };
+const names: Record<string, string[]> = {};
+for (const c of allCharacters) {
+  for (const n of c.spoilerNames) {
+    if (!byId.has(n.title)) throw new Error(`${c.id}: spoiler name for unknown title ${n.title}`);
+    if (isOut(n.title)) (names[c.id] ??= []).push(n.name);
+  }
+}
+
+const file: RevealsFile = { titles: out, characters, names };
 await writeFile(new URL("../public/reveals.json", import.meta.url), JSON.stringify(file) + "\n");
 console.log(
   `  wrote public/reveals.json — ${Object.keys(out).length} titles, ${Object.values(out).flat().length} reveals, ${Object.keys(characters).length} characters, fetched on tap only`,

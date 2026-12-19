@@ -393,6 +393,18 @@ export const CharacterSource = z.object({
   creditWithout: z.array(z.string().trim().min(1)).default([]),
 
   /**
+   * A NAME A FILM GIVES THEM AT ITS END. Steve Rogers is "Nomad" by the close
+   * of Doomsday, and printing that on his page or finding him by it in search
+   * would hand over the ending. So it is no alias: it matches no credit, is not
+   * indexed for search, and never sits in the page's HTML. It ships only in
+   * `public/reveals.json`, once `title` is out, and appears beside the other
+   * names when the reader has the spoiler shield off.
+   */
+  spoilerNames: z
+    .array(z.object({ name: z.string().trim().min(1), title: Id }))
+    .default([]),
+
+  /**
    * CREDITED AS A DIFFERENT NAME EVERY TIME — join on the actor instead.
    *
    * Stan Lee is in 28 titles here and the character name is different in all

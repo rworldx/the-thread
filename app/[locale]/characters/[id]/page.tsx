@@ -7,7 +7,7 @@ import {
   characterOf,
   revealedAppearancesOf,
 } from "@/lib/characters";
-import { Reveals } from "@/app/components/reveals";
+import { Reveals, RevealedNames } from "@/app/components/reveals";
 import { titles, posterOf } from "@/content/build";
 import { Poster } from "@/app/components/poster";
 import { Avatar } from "@/app/components/avatar";
@@ -273,6 +273,9 @@ export default async function CharacterPage({ params }: Params) {
                 <dd>
                   <bdi lang="en">
                     {displayAliases.slice(0, 4).join(ar ? "، " : ", ")}
+                    {c.spoilerNames.length > 0 && (
+                      <RevealedNames id={c.id} separator={ar ? "، " : ", "} />
+                    )}
                   </bdi>
                 </dd>
               </div>

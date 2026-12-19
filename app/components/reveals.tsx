@@ -190,3 +190,23 @@ export function Reveals({
     </div>
   );
 }
+
+/**
+ * A SPOILER NAME beside the others, only with the shield off: Steve is
+ * "Nomad" at the end of Doomsday. The name is not in the page's HTML; it
+ * comes from /reveals.json, the same file and the same rule as the surprise
+ * appearances above. Renders the separator too, so the static list reads on
+ * as one line.
+ */
+export function RevealedNames({ id, separator }: { id: string; separator: string }) {
+  const shielded = useShield();
+  const [names, setNames] = useState<string[] | null>(null);
+  if (!shielded && names === null) void loadReveals().then((f) => setNames(f.names?.[id] ?? []));
+  if (shielded || !names?.length) return null;
+  return (
+    <>
+      {separator}
+      {names.join(separator)}
+    </>
+  );
+}
