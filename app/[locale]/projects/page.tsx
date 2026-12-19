@@ -6,7 +6,7 @@ import { releaseOrder } from "@/lib/graph";
 import { formatRuntimeIntl } from "@/lib/runtime";
 import { uiMessages } from "@/lib/ui-messages";
 import { isReleased } from "@/lib/saga";
-import { categoryOf } from "@/lib/categories";
+import { categoriesOf } from "@/lib/categories";
 import { soonOf } from "@/app/components/soon-slip";
 import { ProjectBrowser, type ProjectCard } from "@/app/components/project-browser";
 import { ArrowIcon } from "@/app/components/icons";
@@ -57,7 +57,7 @@ export default async function ProjectsPage({
     titleAr: x.titleAr,
     year: x.releaseDate.slice(0, 4),
     universe: x.universe,
-    category: categoryOf(x),
+    categories: categoriesOf(x),
     type: x.type,
     episodic: episodesOf(x.id).length > 0,
     genres: genresOf(x.id),

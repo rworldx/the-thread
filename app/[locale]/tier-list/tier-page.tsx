@@ -3,7 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { titles, posterOf } from "@/content/build";
 import { releaseOrder } from "@/lib/graph";
 import { isReleased } from "@/lib/saga";
-import { categoryOf, CATEGORY_ORDER } from "@/lib/categories";
+import { categoriesOf, CATEGORY_ORDER } from "@/lib/categories";
 import { shownCharacters } from "@/lib/characters";
 import {
   TierMaker,
@@ -12,6 +12,7 @@ import {
 } from "@/app/components/tier-maker";
 import { GROUPS, chipsOf } from "@/lib/character-filters";
 import { episodesOf } from "@/content/build";
+import { LOCALES } from "@/lib/locales";
 
 export type TierKind = "projects" | "characters";
 
@@ -44,6 +45,13 @@ export async function TierPage({
   kind: TierKind;
 }) {
   const t = await getTranslations();
+  /* Every language's starting row names, so a board saved in one language
+     shows the other's names until the reader renames a row. */
+  const defaultRowSets = await Promise.all(
+    LOCALES.map(async (l) =>
+      (await getTranslations({ locale: l, namespace: "tiers" }))("defaultRows"),
+    ),
+  );
   const ar = locale === "ar";
 
   const items: TierItem[] =
@@ -64,7 +72,7 @@ export async function TierPage({
               /* Every chip this title answers to, prefixed by its group so a
                  category and a kind can never share an id. */
               tags: [
-                `cat:${categoryOf(x)}`,
+                ...categoriesOf(x).map((c) => `cat:${c}`),
                 `kind:${kindOf(x)}`,
                 `dec:${x.releaseDate.slice(0, 3)}0`,
               ],
@@ -165,6 +173,7 @@ export async function TierPage({
       <TierMaker
         key={kind}
         kind={kind}
+        defaultRowSets={defaultRowSets}
         kindNav={
           <nav className="tier-kinds" aria-label={t("tiers.kind")}>
             <Link

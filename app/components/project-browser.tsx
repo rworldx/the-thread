@@ -29,7 +29,8 @@ export interface ProjectCard {
   titleAr: string;
   year: string;
   universe: string;
-  category: string;
+  /** Its own category first; a Spider-Man title also carries "spider-verse". */
+  categories: string[];
   type: string;
   /** Whether TMDB lists episodes for it. See KINDS — this, not `type`, is
       what makes something a show. */
@@ -171,7 +172,7 @@ export function ProjectBrowser({
     const kept = index.filter(
       (x) =>
         (kind === "all" || (KINDS[kind]?.(x) ?? true)) &&
-        (cat === "all" || x.category === cat) &&
+        (cat === "all" || x.categories.includes(cat)) &&
         (studio === "all" || x.universe === studio) &&
         (genre === "all" || x.genres.includes(genre)) &&
         (decade === "all" || x.year.startsWith(decade.slice(0, 3))) &&

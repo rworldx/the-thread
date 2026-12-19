@@ -151,6 +151,27 @@ function defaultBoard(labelsCsv: string): Board {
   return { rows, placed: {} };
 }
 
+/**
+ * A ROW STILL CARRYING A STARTING NAME speaks the reader's language. A board
+ * saved on the Arabic page and opened on the English one (or the reverse)
+ * would otherwise keep the first language's names. Only a name that is some
+ * language's default for that same position is swapped; a renamed row, or a
+ * default name moved to another position, is the reader's own and stays.
+ */
+function localiseDefaults(b: Board, current: string, all: string[]): Board {
+  const here = current.split(",");
+  const sets = all.map((csv) => csv.split(","));
+  let changed = false;
+  const rows = b.rows.map((r, i) => {
+    const mine = here[i];
+    if (!mine || r.label === mine) return r;
+    if (!sets.some((set) => set[i] === r.label)) return r;
+    changed = true;
+    return { ...r, label: mine };
+  });
+  return changed ? { ...b, rows } : b;
+}
+
 function toWire(b: Board): Wire {
   const w: Wire = {
     v: 1,
@@ -307,8 +328,11 @@ export function TierMaker({
   filters,
   locale,
   kindNav,
+  defaultRowSets = [],
 }: {
   kind: Kind;
+  /** Every language's `defaultRows`, to translate untouched row names. */
+  defaultRowSets?: string[];
   items: TierItem[];
   filters: FilterGroup[];
   /** The Films / Characters switch, rendered by the page and placed here so
@@ -403,7 +427,12 @@ export function TierMaker({
       /* A corrupt save is the same as no save. */
     }
     const shared = /^#b=([A-Za-z0-9_-]+)$/.exec(window.location.hash);
-    const fromLink = shared ? fromWire(decode(shared[1]!), known) : null;
+    const fromLinkRaw = shared ? fromWire(decode(shared[1]!), known) : null;
+    const fromLink =
+      fromLinkRaw &&
+      localiseDefaults(fromLinkRaw, t("defaultRows"), defaultRowSets);
+    if (saved)
+      saved = localiseDefaults(saved, t("defaultRows"), defaultRowSets);
     if (fromLink) {
       setBoard(fromLink);
       offerUndo(saved ?? boardRef.current, t("sharedOpened"));

@@ -6442,6 +6442,10 @@ body > footer {
   font-size: var(--step-data);
   line-height: 1.5;
   white-space: nowrap;
+  /* On the narrowest phones state and date do not fit one row: the date
+     drops under the state instead of pushing the page sideways. */
+  flex-wrap: wrap;
+  max-inline-size: 100%;
 }
 .soon-label {
   font-family: var(--font-mono);
@@ -11696,5 +11700,21 @@ html[data-tier-dragging] * {
   }
   .tier-actions .tier-action {
     padding-inline: var(--space-2);
+  }
+  /* A flex or grid item will not shrink below its text unless told to; at
+     320px the tabs and the three actions did not fit and the page scrolled
+     sideways. They may break onto a second line instead. */
+  .tier-kinds a,
+  .tier-actions .tier-action {
+    min-inline-size: 0;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.15;
+  }
+}
+/* The smallest phones: the words carry the actions, the icons step aside. */
+@media (max-width: 22.5rem) {
+  .tier-actions .tier-action svg {
+    display: none;
   }
 }
