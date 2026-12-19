@@ -263,7 +263,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   "shalla-bal":
     "https://static.wikia.nocookie.net/marveldatabase/images/5/5e/Shalla-Bal_%28Earth-828%29_from_The_Fantastic_Four_First_Steps_promotional_material_002.jpg/revision/latest?cb=20250711075836",
   "ms-marvel":
-    "https://www.hollywoodreporter.com/wp-content/uploads/2018/12/ms._marvel_38_-_publicity_-_p_2018.jpg",
+    "https://static.wikia.nocookie.net/marveldatabase/images/4/43/Ms._Marvel_Vol_4_38_Textless.jpg/revision/latest?cb=20181122202211",
   echo: "https://static.wikia.nocookie.net/p__/images/0/0d/Maya_Lopez_%28Earth-616%29_from_Daredevil_Vol_2_10_cover.jpg/revision/latest?cb=20240109231654&path-prefix=protagonist",
   ultron: "https://upload.wikimedia.org/wikipedia/en/5/5e/Ultron_%28MCU%29.png",
   okoye:
@@ -1452,10 +1452,11 @@ const IMAGE_OVERRIDES: Record<string, string> = {
      variant, Lunella riding on his head. */
   "devil-dinosaur":
     "https://static.wikia.nocookie.net/marveldatabase/images/b/be/U.S.Avengers_Vol_1_5_ResurrXion_Variant_Textless.jpg/revision/latest?cb=20170124183202",
-  /* Nomad's first cover, Captain America #180 (1974): Steve in the blue
-     cape, the costume he took when he gave up the flag. */
+  /* Planet Hulk (2015): Steve as "the Captain" in Doom's Killiseum on
+     Battleworld, Devil Dinosaur over his shoulder. The look Doomsday's
+     ending points at, not the 1974 cape. */
   "nomad":
-    "https://static.wikia.nocookie.net/marveldatabase/images/c/c8/Captain_America_Vol_1_180.jpg/revision/latest?cb=20171226162158",
+    "https://64.media.tumblr.com/cd9b842ea626ae12f5442cd82fecdee2/tumblr_nq1t4eLLrI1qdcj3zo1_1280.jpg",
   "captain-america-sam-wilson":
     "https://static.wikia.nocookie.net/marveldatabase/images/4/44/Captain_America_Vol_13_6_Black_History_Month_Variant_Textless.jpg/revision/latest?cb=20240801013216",
   "falcon-joaquin-torres":

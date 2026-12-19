@@ -64,6 +64,12 @@ const config: NextConfig = {
       { protocol: "https", hostname: "playcontestofchampions.com", pathname: "/wp-content/**" },
       { protocol: "https", hostname: "i.redd.it", pathname: "/**" },
       { protocol: "https", hostname: "media.zenfs.com", pathname: "/**" },
+      /* Nomad: the Planet Hulk (2015) Killiseum page, from one Tumblr post. */
+      {
+        protocol: "https",
+        hostname: "64.media.tumblr.com",
+        pathname: "/cd9b842ea626ae12f5442cd82fecdee2/**",
+      },
       { protocol: "https", hostname: "www.superherotoystore.com", pathname: "/cdn/**" },
       { protocol: "https", hostname: "oyster.ignimgs.com", pathname: "/wordpress/**" },
       { protocol: "https", hostname: "comicvine.gamespot.com", pathname: "/a/uploads/**" },
@@ -195,7 +201,7 @@ const config: NextConfig = {
       `script-src 'self' 'unsafe-inline'${devEval}`,
       "style-src 'self' 'unsafe-inline'",
       // Posters are hotlinked from TMDB and re-hosted nowhere (§14.2).
-      "img-src 'self' blob: data: https://image.tmdb.org https://cdn.jsdelivr.net https://i.ytimg.com https://static.wikia.nocookie.net https://m.media-amazon.com https://www.hollywoodreporter.com https://upload.wikimedia.org https://i.pinimg.com https://cdn.marvel.com https://images.squarespace-cdn.com https://static.comicvine.com https://blogger.googleusercontent.com https://theronin.org https://playcontestofchampions.com https://i.redd.it https://media.zenfs.com https://comicvine.gamespot.com https://www.superherotoystore.com https://oyster.ignimgs.com https://images.weserv.nl https://i0.wp.com",
+      "img-src 'self' blob: data: https://image.tmdb.org https://cdn.jsdelivr.net https://i.ytimg.com https://static.wikia.nocookie.net https://m.media-amazon.com https://www.hollywoodreporter.com https://upload.wikimedia.org https://i.pinimg.com https://cdn.marvel.com https://images.squarespace-cdn.com https://static.comicvine.com https://blogger.googleusercontent.com https://theronin.org https://playcontestofchampions.com https://i.redd.it https://media.zenfs.com https://64.media.tumblr.com https://comicvine.gamespot.com https://www.superherotoystore.com https://oyster.ignimgs.com https://images.weserv.nl https://i0.wp.com",
       "font-src 'self'",
       // The spoiler context is fetched from our own origin; nothing else is.
       "connect-src 'self'",
