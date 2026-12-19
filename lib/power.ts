@@ -1132,6 +1132,12 @@ const TIERS: Tier[] = [
       "black-cat",
       "silver-sable",
       "ka-zar",
+      /* HOWARD THE DUCK, named because two rules lifted him a tier: one
+         storyline in "Iron Duck armour" read as powered armour, and his
+         species is counted as powered. He sat at 448, above Pepper in the
+         Rescue suit and Sam with the shield. What he has is Quack-Fu, a
+         gun and a temper: a fighter with no powers, below the trained ones. */
+      "howard-the-duck",
       /* He talked Thanos out of the snap, which is not a fight and is the
          single largest thing anyone in this tier has done. */
       "star-lord-tchalla",
@@ -1152,7 +1158,6 @@ const TIERS: Tier[] = [
       "william-stryker",
       "mole-man",
       "everett-ross",
-      "shuri",
     ],
     /* Belonging to an organisation counts. Filing Nick Fury with the aunts and
        reporters was the tell that `category` alone was the wrong test: he is
@@ -2018,6 +2023,10 @@ export const OUTRANKS: string[][] = [
      Winter Soldier Walker holds off Sam and Bucky together. Read alone, the
      scorer had Sam a place above him on a longer ability list. */
   ["john-walker", "falcon"],
+  /* SHANG-CHI OVER STEVE AND TONY. With the Ten Rings he beat Wenwu, who had
+     held them a thousand years, and killed the Dweller-in-Darkness. Read
+     alone, the scorer put him a place under both on a shorter list. */
+  ["shang-chi", "captain-america", "iron-man"],
   /**
    * THE GUARDIANS, reordered once all eleven records finally said what the
    * characters do. The old order was written when most of them had three
@@ -2233,6 +2242,31 @@ export const OUTRANKS: string[][] = [
      landing at the foot of the tier below both of them. Johnny Royalle last:
      he teleports and sells power, and fights neither of them. */
   ["wolfe", "retro-girl", "johnny-royalle"],
+  /* SHURI DIRECTLY UNDER HER BROTHER. The same herb, a suit she built, and
+     Namor beaten in single combat; read alone, the scorer put her under
+     Spider-Man and the Goblin. The rest keep their order, one place down.
+     LAST IN THE LIST on purpose: it reseats the final order, so the groups
+     above must already have run. */
+  [
+    "black-panther",
+    "shuri",
+    "ant-man",
+    "star-lord",
+    "magma",
+    "jubilee",
+    "sentinels",
+    "zeitgeist",
+    "marrow",
+    "attuma",
+    "jack-o-lantern",
+    "ghost",
+    "velocidad",
+    "wolfsbane",
+    "green-goblin",
+    "spider-man",
+    "kaine",
+    "banshee",
+  ],
 ];
 
 /** Ordered strongest to weakest, every character exactly once. */

@@ -445,6 +445,9 @@ const avengers: CharacterDraft[] = [
     nameAr: "كابتن أمريكا (سام ويلسون)",
     aliases: ["Sam Wilson", "Captain America"],
     creditWith: ["Sam Wilson", "Captain America"],
+    /* Real and uncredited: he takes the shield and the name in the last
+       episode, and TMDB credits the whole season as "Sam Wilson / Falcon". */
+    alsoIn: ["the-falcon-and-the-winter-soldier-s1"],
     category: "hero",
     affiliation: ["Avengers"],
     universe: ["mcu"],
@@ -751,9 +754,13 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "black-panther",
-    nameEn: "Black Panther",
-    nameAr: "بلاك بانثر",
+    /* TWO BLACK PANTHERS, so the name carries the king, the way the two
+       Captains, Falcons and Hawkeyes do. Shuri shares "Black Panther" and is
+       told apart by her own name in the credit; see `creditWith`. */
+    nameEn: "Black Panther (T'Challa)",
+    nameAr: "بلاك بانثر (تشالا)",
     aliases: ["T'Challa", "Black Panther", "King T'Challa"],
+    creditWithout: ["Shuri"],
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
@@ -964,7 +971,9 @@ const avengers: CharacterDraft[] = [
     id: "pepper-potts",
     nameEn: "Pepper Potts",
     nameAr: "بيبر بوتس",
-    aliases: ["Pepper Potts", "Virginia Potts"],
+    /* "Rescue" is the armour Tony built her and her name in it; no TMDB
+       credit uses the word, so it is safe as a join key. */
+    aliases: ["Pepper Potts", "Virginia Potts", "Rescue"],
     category: "supporting",
     affiliation: ["Avengers", "Stark Industries"],
     universe: ["mcu"],
@@ -1003,21 +1012,36 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "shuri",
-    nameEn: "Shuri",
-    nameAr: "شوري",
-    aliases: ["Shuri"],
+    /* The Black Panther from Wakanda Forever on: she remakes the heart-shaped
+       herb, takes it, and beats Namor. TMDB credits her as "Shuri" every
+       time, so a bare "Black Panther" credit stays T'Challa's and only one
+       that names her is hers. */
+    nameEn: "Black Panther (Shuri)",
+    nameAr: "بلاك بانثر (شوري)",
+    aliases: ["Shuri", "Black Panther"],
+    creditWith: ["Shuri"],
     category: "hero",
     affiliation: ["Wakandans"],
     universe: ["mcu"],
-    species: "Human",
+    /* NOT plain Human since Wakanda Forever: the herb she remade gives her
+       the strength, speed and senses it gave her brother. */
+    species: "Enhanced human",
     powers: [
+      {
+        en: "The herb: superhuman strength, speed, senses",
+        ar: "العشبة: قوة وسرعة وحواس خارقة",
+      },
+      {
+        en: "A vibranium Panther suit of her own make",
+        ar: "بدلة نمر من الفيبرانيوم من صنعها",
+      },
+      {
+        en: "Beat Namor hand to hand",
+        ar: "هزمت نامور في قتال مباشر",
+      },
       {
         en: "Leading engineer of Wakanda",
         ar: "كبيرة مهندسي واكاندا",
-      },
-      {
-        en: "Built the Panther habit, and improved it",
-        ar: "صمّمت بدلة النمر وطوّرتها",
       },
       {
         en: "Sonic blasters built into the sleeves",
@@ -1026,14 +1050,6 @@ const avengers: CharacterDraft[] = [
       {
         en: "Smarter than anyone in the room",
         ar: "أذكى من في الغرفة",
-      },
-      {
-        en: "Fights in the field, in her own gear",
-        ar: "تقاتل في الميدان بعتاد من صنعها",
-      },
-      {
-        en: "Took the mantle herself",
-        ar: "حملت الراية بنفسها",
       },
     ],
     origin: {
@@ -10772,7 +10788,8 @@ const others: CharacterDraft[] = [
     id: "werewolf-by-night",
     nameEn: "Werewolf by Night",
     nameAr: "ذئب الليل",
-    aliases: ["Werewolf by Night", "Jack Russell", "Jack"],
+    /* No bare "Jack": three films credit a "Jack" who is someone else. */
+    aliases: ["Werewolf by Night", "Jack Russell"],
     category: "antihero",
     affiliation: ["Midnight Sons"],
     universe: ["mcu"],

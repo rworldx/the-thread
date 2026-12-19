@@ -587,6 +587,18 @@ export const allCharacters: Character[] = build();
 
 const byId = new Map(allCharacters.map((c) => [c.id, c]));
 
+/**
+ * Does this credit string name a character the corpus has a record for? The
+ * TMDB sync asks, so that a cut on billing order never drops one: Endgame
+ * bills Gwyneth Paltrow 50th, past the 40 a film keeps, and Pepper Potts was
+ * missing from the film she fights in.
+ */
+export function namesKnownCharacter(credit: string): boolean {
+  const segs = segments(credit);
+  const segSet = new Set(segs);
+  return segs.some((s) => matchesFor(s).some((id) => creditAllows(id, segSet)));
+}
+
 export function characterOf(id: string): Character | undefined {
   return byId.get(id);
 }

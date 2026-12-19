@@ -197,7 +197,10 @@ describe("C. the character corpus", () => {
        and a
        surprise is not an appearance (`isReveal`). Their titles are behind
        the spoiler switch on their pages. */
-    expect(offScreen).toHaveLength(256);
+    // 252: the 40-credit cut on films stopped dropping characters billed
+    // past it, and Selene, Glob Herman, Lady Deadpool and the Jackal each
+    // gained their real first title.
+    expect(offScreen).toHaveLength(252);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);
@@ -549,6 +552,8 @@ describe("C. the character corpus", () => {
     expect(samCap.appearances).toContain("avengers-doomsday");
     expect([...actors(steve)]).not.toContain("Anthony Mackie");
     expect([...actors(samCap)]).toEqual(["Anthony Mackie"]);
+    // He takes the name in the series' last episode, uncredited as such.
+    expect(samCap.appearances[0]).toBe("the-falcon-and-the-winter-soldier-s1");
     // Sam's Falcon years stay with the Falcon.
     expect(samFalcon.appearances).toContain("captain-america-the-winter-soldier");
     expect(samCap.appearances).not.toContain("captain-america-the-winter-soldier");

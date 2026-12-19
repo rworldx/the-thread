@@ -28,6 +28,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { generateTintStylesheet } from "./gen-tints";
 import { titles } from "../content/titles";
+import { namesKnownCharacter } from "../lib/characters";
 import type { TitleSource } from "../content/schema";
 
 const TOKEN = process.env.TMDB_READ_TOKEN;
@@ -806,7 +807,13 @@ async function fetchOne(t: TitleSource): Promise<SyncedFields> {
   const ranked = eligible.sort((a, b) => a.order - b.order);
   const top = ranked.slice(0, kind === "tv" ? 100 : 40);
   const kept = new Set(top);
-  for (const c of ranked) if (ALWAYS_KEEP.has(c.name)) kept.add(c);
+  /* THE CUT IS FOR EXTRAS, not for characters. A big ensemble bills its
+     cast past the limit: Endgame has 108 credits and Gwyneth Paltrow is the
+     50th, so Pepper Potts was missing from the film she fights in. A credit
+     that names a character the corpus knows is kept wherever it is billed. */
+  for (const c of ranked)
+    if (ALWAYS_KEEP.has(c.name) || (kind === "movie" && namesKnownCharacter(c.character)))
+      kept.add(c);
 
   const cast: CastCredit[] = ranked
     .filter((c) => kept.has(c))

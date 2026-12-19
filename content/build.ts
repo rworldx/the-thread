@@ -6,6 +6,7 @@ import generatedRaw from "./tmdb.generated.json";
  */
 import imdbRaw from "./imdb.generated.json";
 import { SURPRISES } from "./surprises";
+import { characters as characterDrafts } from "./characters";
 import announcedRaw from "./announced-cast.json";
 import { titles as authored } from "./titles";
 import { spoilerSafe as authoredCopy } from "./copy";
@@ -459,11 +460,29 @@ export function hasReveals(id: string): boolean {
   return (SURPRISES[id]?.length ?? 0) > 0 && isOut(id) || revealCastOf(id).length > 0;
 }
 
+/**
+ * NAMES THAT ARE THEMSELVES THE SPOILER (`spoilerNames` on a character):
+ * Steve answers to "Nomad" at the end of Doomsday. TMDB then credited Chris
+ * Evans as "Nomad" on Secret Wars, so a cast list would print the reveal
+ * before anyone had seen it. Every cast line drops those words, everywhere.
+ */
+const SPOILER_NAMES = new Set(
+  characterDrafts.flatMap((c) => (c.spoilerNames ?? []).map((n) => n.name)),
+);
+
 /** The cast as announced: what a page shows without asking. */
 export function shownCastOf(id: string): CastCredit[] {
   const out = isOut(id);
   return castOf(id)
     .filter((c) => !isReveal(id, c.actor))
+    .map((c) => ({
+      ...c,
+      character: c.character
+        .split(" / ")
+        .filter((seg) => !SPOILER_NAMES.has(seg.trim()))
+        .join(" / "),
+    }))
+    .filter((c) => c.character !== "")
     .map((c) => {
       /* An announced credit can still name the surprise in passing: "Bishop
          / King T'Chaka (voice)". The announced part stays; the words

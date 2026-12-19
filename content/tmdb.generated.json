@@ -27,7 +27,7 @@
     "rtScore": 94,
     "metacritic": 79,
     "tmdbRating": 7.669,
-    "tmdbVotes": 29480,
+    "tmdbVotes": 29496,
     "trailerKey": "8ugaeA-nMTc",
     "videos": [
       {
@@ -40,8 +40,8 @@
     ],
     "posters": [
       "/dMc96Rn0XutMaIYJNwkJ5yO9oTh.jpg",
-      "/8sxDCrdn0UcBa3hjs0m50XT3R44.jpg",
       "/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+      "/8sxDCrdn0UcBa3hjs0m50XT3R44.jpg",
       "/zDN5cF6nATORm4EMUSuuwJ97DuK.jpg",
       "/3o2TSP446Scw0d0m6qXlR8MYFO9.jpg",
       "/75CyGj7XjM3duSh0ykuX9v4GtMD.jpg",
@@ -254,6 +254,11 @@
         "actor": "Stan Lee",
         "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
         "character": "Stan Lee"
+      },
+      {
+        "actor": "Samuel L. Jackson",
+        "actorPhoto": "/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg",
+        "character": "Nick Fury (uncredited)"
       }
     ],
     "authors": [
@@ -296,7 +301,7 @@
     "rtScore": 68,
     "metacritic": 61,
     "tmdbRating": 6.267,
-    "tmdbVotes": 13468,
+    "tmdbVotes": 13473,
     "trailerKey": "dz6eBeW19Lg",
     "videos": [
       {
@@ -326,7 +331,7 @@
       },
       {
         "actor": "Liv Tyler",
-        "actorPhoto": "/rC6f9NoDN9l2tMgiEocIvnJi2tW.jpg",
+        "actorPhoto": "/hXFKqlOPVjtfBSPlmQwFnJvhvmU.jpg",
         "character": "Betty Ross"
       },
       {
@@ -356,7 +361,7 @@
       },
       {
         "actor": "Peter Mensah",
-        "actorPhoto": "/72L6LbeF5ZqRdLmhibNqysQNQRg.jpg",
+        "actorPhoto": "/2MIJcPMn5JgtMKYaXmvxanoKAmD.jpg",
         "character": "General Joe Greller"
       },
       {
@@ -523,6 +528,31 @@
         "actor": "Stan Lee",
         "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
         "character": "Milwaukee Man Drinking from Bottle (uncredited)"
+      },
+      {
+        "actor": "Robert Downey Jr.",
+        "actorPhoto": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
+        "character": "Tony Stark (uncredited)"
+      },
+      {
+        "actor": "JB Blanc",
+        "actorPhoto": "/fHLyXboPlBDo1aoAl085YqaPjO8.jpg",
+        "character": "The Hulk/Abomination (voice) (uncredited)"
+      },
+      {
+        "actor": "J.D. Hall",
+        "actorPhoto": "/jLGstYeedFAdQpVJGcbcDv5vUe5.jpg",
+        "character": "The Hulk/Abomination (voice) (uncredited)"
+      },
+      {
+        "actor": "Jonathan Lipow",
+        "actorPhoto": "/mSy3SCQYg4QP1BU86w56MRmBbqD.jpg",
+        "character": "The Hulk/Abonimation (voice) (uncredited)"
+      },
+      {
+        "actor": "Fred Tatasciore",
+        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
+        "character": "The Hulk / Abomination (voice) (uncredited)"
       }
     ],
     "authors": [
@@ -563,7 +593,7 @@
     "rtScore": 72,
     "metacritic": 57,
     "tmdbRating": 6.857,
-    "tmdbVotes": 23412,
+    "tmdbVotes": 23419,
     "trailerKey": "5fUQkLdJ2kE",
     "videos": [
       {
@@ -603,7 +633,7 @@
       },
       {
         "actor": "Scarlett Johansson",
-        "actorPhoto": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg",
+        "actorPhoto": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
         "character": "Natalie Rushman / Natasha Romanoff"
       },
       {
@@ -785,6 +815,16 @@
         "actor": "Brian Schaeffer",
         "actorPhoto": "/3zfFEUYkzSJCJd9SWUlyLhaaMGu.jpg",
         "character": "Hammer Expo Tech"
+      },
+      {
+        "actor": "Jack White",
+        "actorPhoto": "/1bk9fZkuD7uDfh5lz90V4ngGR6M.jpg",
+        "character": "Jack"
+      },
+      {
+        "actor": "Max Favreau",
+        "actorPhoto": "/sgmhqF0kJ1ZrqG4Eabkn9iyTouq.jpg",
+        "character": "Peter Parker / Expo Kid (uncredited)"
       }
     ],
     "authors": [
@@ -825,7 +865,7 @@
     "rtScore": 77,
     "metacritic": 57,
     "tmdbRating": 6.772,
-    "tmdbVotes": 23226,
+    "tmdbVotes": 23233,
     "trailerKey": "uHBnrJowBZE",
     "videos": [
       {
@@ -1096,6 +1136,26 @@
         "actor": "Carrie Lazar",
         "actorPhoto": "/2VhYNAfQRGiJCuTesUsuoX8Xeex.jpg",
         "character": "Viking Mother"
+      },
+      {
+        "actor": "Dakota Goyo",
+        "actorPhoto": "/xHfxZDILa8JRZu5OoaXKiDa781o.jpg",
+        "character": "Young Thor"
+      },
+      {
+        "actor": "Ted Allpress",
+        "actorPhoto": "/aBgkpIFfOBDmNZvASJElHyAGjgx.jpg",
+        "character": "Young Loki"
+      },
+      {
+        "actor": "Jeremy Renner",
+        "actorPhoto": "/yB84D1neTYXfWBaV0QOE9RF2VCu.jpg",
+        "character": "Clint Barton / Hawkeye (uncredited)"
+      },
+      {
+        "actor": "Samuel L. Jackson",
+        "actorPhoto": "/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg",
+        "character": "Nick Fury (uncredited)"
       }
     ],
     "authors": [
@@ -1135,8 +1195,8 @@
     "imdbId": "tt0458339",
     "rtScore": 80,
     "metacritic": 66,
-    "tmdbRating": 7,
-    "tmdbVotes": 23690,
+    "tmdbRating": 7.014,
+    "tmdbVotes": 23702,
     "trailerKey": "W4DlMggBPvc",
     "videos": [
       {
@@ -1445,15 +1505,6 @@
     "overviewEn": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
     "overviewAr": "يجب على أقوى أبطال الأرض أن يتحدوا ويتعلموا القتال كفريق واحد إذا أرادوا إيقاف لوكي الشرير وجيشه الفضائي من استعباد البشرية.",
     "providers": {
-      "AE": [
-        "STARZPLAY"
-      ],
-      "SA": [
-        "STARZPLAY"
-      ],
-      "EG": [
-        "STARZPLAY"
-      ],
       "GB": [
         "Disney Plus"
       ],
@@ -1462,14 +1513,13 @@
       ]
     },
     "providersGlobal": [
-      "Disney+",
-      "StarzPlay"
+      "Disney+"
     ],
     "imdbId": "tt0848228",
     "rtScore": 91,
     "metacritic": 69,
     "tmdbRating": 8.088,
-    "tmdbVotes": 40703,
+    "tmdbVotes": 40744,
     "trailerKey": "hIR8Ar-Z4hw",
     "videos": [
       {
@@ -1584,7 +1634,7 @@
       },
       {
         "actor": "Scarlett Johansson",
-        "actorPhoto": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg",
+        "actorPhoto": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
         "character": "Natasha Romanoff / Black Widow"
       },
       {
@@ -1766,6 +1816,11 @@
         "actor": "Stan Lee",
         "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
         "character": "Stan Lee"
+      },
+      {
+        "actor": "Lou Ferrigno",
+        "actorPhoto": "/obTtRrm8EbDzuiKpLjAd9s1i9v5.jpg",
+        "character": "The Hulk (voice) (uncredited)"
       }
     ],
     "authors": [
@@ -1806,7 +1861,7 @@
     "rtScore": 79,
     "metacritic": 62,
     "tmdbRating": 6.933,
-    "tmdbVotes": 24341,
+    "tmdbVotes": 24354,
     "trailerKey": "YLorLVa95Xo",
     "videos": [
       {
@@ -2047,6 +2102,11 @@
         "actor": "Stan Lee",
         "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
         "character": "Pageant Judge"
+      },
+      {
+        "actor": "Mark Ruffalo",
+        "actorPhoto": "/iYzEb3Aaz294F9QwXjqwNfXjLiG.jpg",
+        "character": "Bruce Banner (uncredited)"
       }
     ],
     "authors": [
@@ -2087,7 +2147,7 @@
     "rtScore": 67,
     "metacritic": 54,
     "tmdbRating": 6.503,
-    "tmdbVotes": 19124,
+    "tmdbVotes": 19134,
     "trailerKey": "npvJ9FTgZbM",
     "videos": [
       {
@@ -2379,6 +2439,11 @@
         "actor": "Tony Curran",
         "actorPhoto": "/s50kh2ubcoCV6rvXobebvcyNALE.jpg",
         "character": "Bor (uncredited)"
+      },
+      {
+        "actor": "Benicio del Toro",
+        "actorPhoto": "/aYomJWx0B2B8ra6Rmgt8lr0XCrw.jpg",
+        "character": "Taneleer Tivan / The Collector (uncredited)"
       }
     ],
     "authors": [
@@ -2418,8 +2483,8 @@
     "imdbId": "tt1843866",
     "rtScore": 90,
     "metacritic": 70,
-    "tmdbRating": 7.651,
-    "tmdbVotes": 20894,
+    "tmdbRating": 7.65,
+    "tmdbVotes": 20907,
     "trailerKey": "7SlILk2WMTI",
     "videos": [
       {
@@ -2461,7 +2526,7 @@
       },
       {
         "actor": "Scarlett Johansson",
-        "actorPhoto": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg",
+        "actorPhoto": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
         "character": "Natasha Romanoff / Black Widow"
       },
       {
@@ -2648,6 +2713,16 @@
         "actor": "Abigail Marlowe",
         "actorPhoto": "/2hsCcJ7UFJ1Rw66mv8KQMlvsYy2.jpg",
         "character": "SHIELD Tech"
+      },
+      {
+        "actor": "Elizabeth Olsen",
+        "actorPhoto": "/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg",
+        "character": "Wanda Maximoff / Scarlet Witch (uncredited)"
+      },
+      {
+        "actor": "Aaron Taylor-Johnson",
+        "actorPhoto": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg",
+        "character": "Pietro Maximoff / Quicksilver (uncredited)"
       }
     ],
     "authors": [
@@ -2690,7 +2765,7 @@
     "rtScore": 91,
     "metacritic": 76,
     "tmdbRating": 7.906,
-    "tmdbVotes": 30852,
+    "tmdbVotes": 30865,
     "trailerKey": "3CqymRQ1uUU",
     "videos": [
       {
@@ -2996,6 +3071,16 @@
         "actor": "Keeley Forsyth",
         "actorPhoto": "/IJx6BvpEWUnF5ZsnVCa4ZKoQ26.jpg",
         "character": "Mottled Prisoner"
+      },
+      {
+        "actor": "Josh Brolin",
+        "actorPhoto": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg",
+        "character": "Thanos (uncredited)"
+      },
+      {
+        "actor": "Seth Green",
+        "actorPhoto": "/l4No5Eu6j0U80hCIkaSn17AOWrj.jpg",
+        "character": "Howard the Duck (voice) (uncredited)"
       }
     ],
     "authors": [
@@ -3052,7 +3137,7 @@
     "rtScore": 75,
     "metacritic": 66,
     "tmdbRating": 7.276,
-    "tmdbVotes": 25547,
+    "tmdbVotes": 25568,
     "trailerKey": "JAUoeqvedMo",
     "videos": [
       {
@@ -3153,7 +3238,7 @@
       },
       {
         "actor": "Scarlett Johansson",
-        "actorPhoto": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg",
+        "actorPhoto": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
         "character": "Natasha Romanoff / Black Widow"
       },
       {
@@ -3330,6 +3415,21 @@
         "actor": "Harriet Manamela",
         "actorPhoto": "/cxLm4NeOnbRGyRgctDaPPuXoR1u.jpg",
         "character": "Johannesburg Onlooker"
+      },
+      {
+        "actor": "Kerry Condon",
+        "actorPhoto": "/bLP627Ar30kSqy5ZIYVJioCprOH.jpg",
+        "character": "Friday (voice)"
+      },
+      {
+        "actor": "Josh Brolin",
+        "actorPhoto": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg",
+        "character": "Thanos (uncredited)"
+      },
+      {
+        "actor": "Lou Ferrigno",
+        "actorPhoto": "/obTtRrm8EbDzuiKpLjAd9s1i9v5.jpg",
+        "character": "Hulk (voice) (uncredited)"
       }
     ],
     "authors": [
@@ -3377,7 +3477,7 @@
     "rtScore": 83,
     "metacritic": 64,
     "tmdbRating": 7.066,
-    "tmdbVotes": 21623,
+    "tmdbVotes": 21633,
     "trailerKey": "cx3joJnXydc",
     "videos": [
       {
@@ -3674,6 +3774,16 @@
         "actor": "Stan Lee",
         "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
         "character": "Bartender"
+      },
+      {
+        "actor": "Chris Evans",
+        "actorPhoto": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
+        "character": "Steve Rogers / Captain America (uncredited)"
+      },
+      {
+        "actor": "Sebastian Stan",
+        "actorPhoto": "/v20RLWst39klatsqUgSrwHxhwee.jpg",
+        "character": "James 'Bucky' Barnes / Winter Soldier (uncredited)"
       }
     ],
     "authors": [
@@ -3713,8 +3823,8 @@
     "imdbId": "tt3498820",
     "rtScore": 90,
     "metacritic": 75,
-    "tmdbRating": 7.456,
-    "tmdbVotes": 25046,
+    "tmdbRating": 7.455,
+    "tmdbVotes": 25056,
     "trailerKey": "dKrVegVI0Us",
     "videos": [
       {
@@ -3791,7 +3901,7 @@
       },
       {
         "actor": "Scarlett Johansson",
-        "actorPhoto": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg",
+        "actorPhoto": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
         "character": "Natasha Romanoff / Black Widow"
       },
       {
@@ -3983,6 +4093,11 @@
         "actor": "Stan Lee",
         "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
         "character": "FedEx Driver"
+      },
+      {
+        "actor": "Kerry Condon",
+        "actorPhoto": "/bLP627Ar30kSqy5ZIYVJioCprOH.jpg",
+        "character": "Friday (voice)"
       }
     ],
     "authors": [
@@ -4025,8 +4140,8 @@
     "imdbId": "tt1211837",
     "rtScore": 89,
     "metacritic": 72,
-    "tmdbRating": 7.4,
-    "tmdbVotes": 24389,
+    "tmdbRating": 7.425,
+    "tmdbVotes": 24400,
     "trailerKey": "HSzx-zryEgM",
     "videos": [
       {
@@ -4269,6 +4384,11 @@
         "actor": "Clem So",
         "actorPhoto": "/elyNvdqbWo2v2teDKFQ3jpoapU0.jpg",
         "character": "Kamar-Taj Disciple (uncredited)"
+      },
+      {
+        "actor": "Chris Hemsworth",
+        "actorPhoto": "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg",
+        "character": "Thor (uncredited)"
       }
     ],
     "authors": [
@@ -4346,8 +4466,8 @@
     "imdbId": "tt2250912",
     "rtScore": 92,
     "metacritic": 73,
-    "tmdbRating": 7.333,
-    "tmdbVotes": 24430,
+    "tmdbRating": 7.332,
+    "tmdbVotes": 24442,
     "trailerKey": "xEvV3OsE2WM",
     "videos": [
       {
@@ -4709,6 +4829,16 @@
         "actor": "Stan Lee",
         "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
         "character": "Gary"
+      },
+      {
+        "actor": "Chris Evans",
+        "actorPhoto": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
+        "character": "Steve Rogers / Captain America"
+      },
+      {
+        "actor": "Kerry Condon",
+        "actorPhoto": "/bLP627Ar30kSqy5ZIYVJioCprOH.jpg",
+        "character": "Friday (voice)"
       }
     ],
     "authors": [
@@ -4748,8 +4878,8 @@
     "imdbId": "tt3896198",
     "rtScore": 85,
     "metacritic": 67,
-    "tmdbRating": 7.6,
-    "tmdbVotes": 23929,
+    "tmdbRating": 7.606,
+    "tmdbVotes": 23940,
     "trailerKey": "wUn05hdkhjM",
     "videos": [
       {
@@ -4868,7 +4998,7 @@
       },
       {
         "actor": "Sylvester Stallone",
-        "actorPhoto": "/gn3pDWthJqR0VDYGViGD3048og7.jpg",
+        "actorPhoto": "/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg",
         "character": "Stakar Ogord"
       },
       {
@@ -5020,6 +5150,21 @@
         "actor": "Jim Gunn Sr.",
         "actorPhoto": null,
         "character": "Weird Old Man"
+      },
+      {
+        "actor": "Wyatt Oleff",
+        "actorPhoto": "/wEka1IzC5OtkKGGhlMmItAfDUqW.jpg",
+        "character": "Young Peter Quill"
+      },
+      {
+        "actor": "Miley Cyrus",
+        "actorPhoto": "/7slnMlDLR1O65U3Hr8gcOmxDlZz.jpg",
+        "character": "Mainframe (voice) (uncredited)"
+      },
+      {
+        "actor": "Jeff Goldblum",
+        "actorPhoto": "/ceSmXnD0FUSTaq2WIrnZu9caL0t.jpg",
+        "character": "En Dwi Gast / Grandmaster (uncredited)"
       }
     ],
     "authors": [
@@ -5059,8 +5204,8 @@
     "imdbId": "tt3501632",
     "rtScore": 93,
     "metacritic": 74,
-    "tmdbRating": 7.6,
-    "tmdbVotes": 22946,
+    "tmdbRating": 7.576,
+    "tmdbVotes": 22957,
     "trailerKey": "ue80QwXMRHg",
     "videos": [
       {
@@ -5294,6 +5439,11 @@
         "actor": "Stan Lee",
         "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
         "character": "Barber (uncredited)"
+      },
+      {
+        "actor": "Sam Hargrave",
+        "actorPhoto": "/mq7KgHiyuwFOvxuEg8p0Z30pybY.jpg",
+        "character": "Gladiator (uncredited)"
       }
     ],
     "authors": [
@@ -5335,7 +5485,7 @@
     "rtScore": 96,
     "metacritic": 88,
     "tmdbRating": 7.357,
-    "tmdbVotes": 24422,
+    "tmdbVotes": 24432,
     "trailerKey": "xjDjIWPwcPU",
     "videos": [
       {
@@ -5405,7 +5555,7 @@
       "/4ALXq4XkhWBm6fa6tVaqW6hlWod.jpg",
       "/kNNtazn7jrfPs4eTlpPMdl8sUm0.jpg"
     ],
-    "backdrop": "/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+    "backdrop": "/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
     "cast": [
       {
         "actor": "Chadwick Boseman",
@@ -5606,6 +5756,16 @@
         "actor": "Jalil Jay Lynch",
         "actorPhoto": "/jntS01iuTmxNmOJR1ijl1V9cK3H.jpg",
         "character": "Nigerian Militant #1"
+      },
+      {
+        "actor": "Seth Carr",
+        "actorPhoto": "/eXaSk9kGCNPBYXwfKbxsNhvThGS.jpg",
+        "character": "Young Killmonger"
+      },
+      {
+        "actor": "Sebastian Stan",
+        "actorPhoto": "/v20RLWst39klatsqUgSrwHxhwee.jpg",
+        "character": "James 'Bucky' Barnes / Winter Soldier (uncredited)"
       }
     ],
     "authors": [
@@ -5647,8 +5807,8 @@
     "imdbId": "tt4154756",
     "rtScore": 85,
     "metacritic": 68,
-    "tmdbRating": 8.2,
-    "tmdbVotes": 33670,
+    "tmdbRating": 8.245,
+    "tmdbVotes": 33696,
     "trailerKey": "QwievZ1Tx-8",
     "videos": [
       {
@@ -5733,7 +5893,7 @@
       },
       {
         "actor": "Scarlett Johansson",
-        "actorPhoto": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg",
+        "actorPhoto": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
         "character": "Natasha Romanoff / Black Widow"
       },
       {
@@ -5905,15 +6065,35 @@
         "actor": "Isabella Amara",
         "actorPhoto": "/hz2uP4Qjucj5my9rLc0FO9aWV2E.jpg",
         "character": "Sally"
+      },
+      {
+        "actor": "Ariana Greenblatt",
+        "actorPhoto": "/uceWMFx07NSoSIEbkzXvKmQHdoN.jpg",
+        "character": "Young Gamora"
+      },
+      {
+        "actor": "Ross Marquand",
+        "actorPhoto": "/2CxkVPimin0c2v7fUK3MGjgEnLt.jpg",
+        "character": "Red Skull (Stonekeeper)"
+      },
+      {
+        "actor": "Samuel L. Jackson",
+        "actorPhoto": "/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg",
+        "character": "Nick Fury (uncredited)"
+      },
+      {
+        "actor": "Cobie Smulders",
+        "actorPhoto": "/1b0mYokcGsfFRge4bjXlS5ihtek.jpg",
+        "character": "Maria Hill (uncredited)"
       }
     ],
     "authors": [
-      "Anthony Russo",
-      "Joe Russo"
+      "Joe Russo",
+      "Anthony Russo"
     ],
     "authorPhotos": [
-      "/adZKicRealrYLH3iuXclnqUqX1O.jpg",
-      "/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg"
+      "/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg",
+      "/adZKicRealrYLH3iuXclnqUqX1O.jpg"
     ],
     "authorRole": "director",
     "genres": [
@@ -5947,7 +6127,7 @@
     "rtScore": 87,
     "metacritic": 70,
     "tmdbRating": 6.889,
-    "tmdbVotes": 14829,
+    "tmdbVotes": 14836,
     "trailerKey": "UUkn-enk2RU",
     "videos": [
       {
@@ -6223,7 +6403,7 @@
     "rtScore": 79,
     "metacritic": 64,
     "tmdbRating": 6.759,
-    "tmdbVotes": 17510,
+    "tmdbVotes": 17519,
     "trailerKey": "GX33bIOA5aA",
     "videos": [
       {
@@ -6564,6 +6744,26 @@
         "actor": "Sharon Blynn",
         "actorPhoto": "/m3lzrdrNc0lleW9Tva64flZ8Fah.jpg",
         "character": "Soren"
+      },
+      {
+        "actor": "Chris Evans",
+        "actorPhoto": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
+        "character": "Steve Rogers / Captain America (uncredited)"
+      },
+      {
+        "actor": "Scarlett Johansson",
+        "actorPhoto": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
+        "character": "Natasha Romanoff / Black Widow (uncredited)"
+      },
+      {
+        "actor": "Don Cheadle",
+        "actorPhoto": "/umhTmcVF26qZKEpSfG1ZNpcbs9D.jpg",
+        "character": "James 'Rhodey' Rhodes / War Machine (uncredited)"
+      },
+      {
+        "actor": "Mark Ruffalo",
+        "actorPhoto": "/iYzEb3Aaz294F9QwXjqwNfXjLiG.jpg",
+        "character": "Bruce Banner / The Hulk (uncredited)"
       }
     ],
     "authors": [
@@ -6608,7 +6808,7 @@
     "rtScore": 94,
     "metacritic": 78,
     "tmdbRating": 8.245,
-    "tmdbVotes": 29737,
+    "tmdbVotes": 29764,
     "trailerKey": "L2NAh3CIdig",
     "videos": [
       {
@@ -6870,7 +7070,7 @@
       },
       {
         "actor": "Scarlett Johansson",
-        "actorPhoto": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg",
+        "actorPhoto": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
         "character": "Natasha Romanoff / Black Widow"
       },
       {
@@ -7049,9 +7249,129 @@
         "character": "M'Baku"
       },
       {
+        "actor": "Frank Grillo",
+        "actorPhoto": "/kuEco4vo1xrsM8DyrNSZUEi593P.jpg",
+        "character": "Brock Rumlow"
+      },
+      {
+        "actor": "Tom Vaughan-Lawlor",
+        "actorPhoto": "/uYUhoGHNpGW1UEmzo5qgIOuQWnM.jpg",
+        "character": "Ebony Maw"
+      },
+      {
+        "actor": "James D'Arcy",
+        "actorPhoto": "/6CInTvBeLwXLx2id9TgaULaVEO4.jpg",
+        "character": "Jarvis"
+      },
+      {
+        "actor": "Jacob Batalon",
+        "actorPhoto": "/53YhaL4xw4Sb1ssoHkeSSBaO29c.jpg",
+        "character": "Ned"
+      },
+      {
+        "actor": "Vin Diesel",
+        "actorPhoto": "/nZdVry7lnUkE24PnXakok9okvL4.jpg",
+        "character": "Groot (voice)"
+      },
+      {
+        "actor": "Bradley Cooper",
+        "actorPhoto": "/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg",
+        "character": "Rocket (voice)"
+      },
+      {
+        "actor": "Gwyneth Paltrow",
+        "actorPhoto": "/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg",
+        "character": "Pepper Potts"
+      },
+      {
+        "actor": "Robert Redford",
+        "actorPhoto": "/m5ayL8ASLdaaFYzqJZNYvrKRuhD.jpg",
+        "character": "Alexander Pierce"
+      },
+      {
+        "actor": "Chris Pratt",
+        "actorPhoto": "/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg",
+        "character": "Peter Quill / Star-Lord"
+      },
+      {
+        "actor": "Samuel L. Jackson",
+        "actorPhoto": "/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg",
+        "character": "Nick Fury"
+      },
+      {
+        "actor": "Lexi Rabe",
+        "actorPhoto": "/o7AO3YXAFrtQgmP4qG4TGyTlMa6.jpg",
+        "character": "Morgan Stark"
+      },
+      {
+        "actor": "Ross Marquand",
+        "actorPhoto": "/2CxkVPimin0c2v7fUK3MGjgEnLt.jpg",
+        "character": "Red Skull (Stonekeeper)"
+      },
+      {
+        "actor": "Emma Fuhrmann",
+        "actorPhoto": "/1pBlOmuCdRuLY9LbnzNuPD6Cu67.jpg",
+        "character": "Cassie Lang"
+      },
+      {
+        "actor": "Michael James Shaw",
+        "actorPhoto": "/djaWcSCBpXBV2wirtH4YX6t0YqT.jpg",
+        "character": "Corvus Glaive"
+      },
+      {
+        "actor": "Kerry Condon",
+        "actorPhoto": "/bLP627Ar30kSqy5ZIYVJioCprOH.jpg",
+        "character": "Friday (voice)"
+      },
+      {
         "actor": "Stan Lee",
         "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
         "character": "Driver"
+      },
+      {
+        "actor": "Ty Simpkins",
+        "actorPhoto": "/wrcCDIekFJhdWxqMdPFSiO8zjkK.jpg",
+        "character": "Harley Keener"
+      },
+      {
+        "actor": "Jackson A. Dunn",
+        "actorPhoto": "/xtqXTJgfWl9lfoUylaVmVTllrNv.jpg",
+        "character": "Scott Lang (12 Y.O.)"
+      },
+      {
+        "actor": "Lee Moore",
+        "actorPhoto": "/uj7NTG4EyHrabyi3kxVvAst1l2X.jpg",
+        "character": "Scott Lang (93 Y.O.)"
+      },
+      {
+        "actor": "Bazlo LeClair",
+        "actorPhoto": null,
+        "character": "Scott Lang (Baby)"
+      },
+      {
+        "actor": "Loen LeClair",
+        "actorPhoto": null,
+        "character": "Scott Lang (Baby)"
+      },
+      {
+        "actor": "John Michael Morris",
+        "actorPhoto": "/nSXqbe6DDQ8Y5HybqkGvtyJH2Sd.jpg",
+        "character": "Young Hank Pym"
+      },
+      {
+        "actor": "Owen Wilson",
+        "actorPhoto": "/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg",
+        "character": "Mobius"
+      },
+      {
+        "actor": "Ke Huy Quan",
+        "actorPhoto": "/iestHyn7PLuVowj5Jaa1SGPboQ4.jpg",
+        "character": "Ouroboros 'O.B'"
+      },
+      {
+        "actor": "Tara Strong",
+        "actorPhoto": "/Cm3X7CCSuYbjW1ZKJ8vxCj4SI7.jpg",
+        "character": "Miss Minutes (voice)"
       }
     ],
     "authors": [
@@ -7130,8 +7450,8 @@
     "imdbId": "tt6320628",
     "rtScore": 91,
     "metacritic": 69,
-    "tmdbRating": 7.384,
-    "tmdbVotes": 18090,
+    "tmdbRating": 7.383,
+    "tmdbVotes": 18101,
     "trailerKey": "LFoz8ZJWmPs",
     "videos": [
       {
@@ -7444,6 +7764,16 @@
         "actor": "Petr Opava",
         "actorPhoto": null,
         "character": "Opera Singer"
+      },
+      {
+        "actor": "Ben Mendelsohn",
+        "actorPhoto": "/uRB2ufOpCNun8G1LPsZJPnfhavb.jpg",
+        "character": "Talos (uncredited)"
+      },
+      {
+        "actor": "Jeff Bridges",
+        "actorPhoto": "/xms1RAY6q7Lzp7wNeRCB0kzhucn.jpg",
+        "character": "Obadiah Stane (archive footage)"
       }
     ],
     "authors": [
@@ -7550,7 +7880,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 8.177,
-    "tmdbVotes": 13122,
+    "tmdbVotes": 13123,
     "trailerKey": "UBhlqe2OTt4",
     "videos": [
       {
@@ -7644,21 +7974,21 @@
       {
         "actor": "David Lengel",
         "actorPhoto": "/paRZPvkTXF3oc1UbHTFB2syEe9M.jpg",
-        "character": "Harold Proctor / Phil Jones / Phil Jones"
+        "character": "Phil Jones / Harold Proctor / Phil Jones"
       },
       {
         "actor": "David A Payton",
         "actorPhoto": "/x9CIWGa0VBRPFiidHQwveGa6AOS.jpg",
-        "character": "John Collins / Herb / Herb"
+        "character": "Herb / John Collins / Herb"
       },
       {
         "actor": "Amos Glick",
         "actorPhoto": "/t15BfK1o0yHKYILihju5vKv1wNz.jpg",
-        "character": "Pizza Delivery Man / Dennis the Mailman / Dennis the Delivery Man / The Delivery Man / Dennis"
+        "character": "Dennis the Mailman / Dennis the Delivery Man / Pizza Delivery Man / The Delivery Man / Dennis"
       },
       {
         "actor": "Ithamar Enriquez",
-        "actorPhoto": "/eWNfRWi4ltFZYCS26XqDMBXcueq.jpg",
+        "actorPhoto": null,
         "character": "Commercial Man"
       },
       {
@@ -7674,7 +8004,7 @@
       {
         "actor": "Asif Ali",
         "actorPhoto": "/akQ83JhkZ1IW6kg3x85FQsijn1a.jpg",
-        "character": "Abilash Tandon / Norm / Norm"
+        "character": "Norm / Abilash Tandon / Norm"
       },
       {
         "actor": "Debra Jo Rupp",
@@ -7694,7 +8024,7 @@
       {
         "actor": "Emma Caulfield Ford",
         "actorPhoto": "/Ap3DUyETtng7XqhirydOpo0YgM5.jpg",
-        "character": "Sarah Proctor / Dottie / Dottie"
+        "character": "Dottie / Sarah Proctor / Dottie"
       },
       {
         "actor": "Evan Peters",
@@ -7724,7 +8054,7 @@
       {
         "actor": "Jolene Purdy",
         "actorPhoto": "/hq66UInEJuDjS3M4aCqgTFEcIzA.jpg",
-        "character": "Isabel Matsueda / Beverly / Beverly"
+        "character": "Beverly / Isabel Matsueda / Beverly"
       },
       {
         "actor": "Kate Forbes",
@@ -7739,7 +8069,7 @@
       {
         "actor": "Zac Henry",
         "actorPhoto": "/jA1D9wgIcAOQImA12AjRncvUBnx.jpg",
-        "character": "SWORD Agent / SWORD Agent / Beekeeper"
+        "character": "SWORD Agent / Beekeeper / SWORD Agent"
       },
       {
         "actor": "Yuuki Luna",
@@ -8117,8 +8447,8 @@
     "imdbId": "tt9208876",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.577,
-    "tmdbVotes": 9134,
+    "tmdbRating": 7.576,
+    "tmdbVotes": 9138,
     "trailerKey": "ojGHE581lsM",
     "videos": [
       {
@@ -8748,8 +9078,8 @@
     "imdbId": "tt9140554",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.2,
-    "tmdbVotes": 13013,
+    "tmdbRating": 8.183,
+    "tmdbVotes": 13022,
     "trailerKey": "nW948Va-l10",
     "videos": [
       {
@@ -9172,7 +9502,7 @@
     "rtScore": 79,
     "metacritic": 68,
     "tmdbRating": 7.133,
-    "tmdbVotes": 11967,
+    "tmdbVotes": 11973,
     "trailerKey": "Fp9pNPdNwjI",
     "videos": [
       {
@@ -9393,7 +9723,7 @@
     "cast": [
       {
         "actor": "Scarlett Johansson",
-        "actorPhoto": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg",
+        "actorPhoto": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
         "character": "Natasha Romanoff / Black Widow"
       },
       {
@@ -9572,6 +9902,11 @@
         "character": "Widow"
       },
       {
+        "actor": "Svetlana Rumi",
+        "actorPhoto": null,
+        "character": "Widow"
+      },
+      {
         "actor": "Ione Butler",
         "actorPhoto": "/sZd7r2I0DU0BB5dn1AsBFPu1HJ3.jpg",
         "character": "Widow"
@@ -9587,9 +9922,14 @@
         "character": "Ross Lieutenant"
       },
       {
-        "actor": "Douglas Robson",
-        "actorPhoto": "/A7dwhMhzmpk0o6tPW16ePZRaLjo.jpg",
-        "character": "Ohio Agent"
+        "actor": "Julia Louis-Dreyfus",
+        "actorPhoto": "/iEfHQNrVbVFesDPjdySom9nqsFg.jpg",
+        "character": "Contessa Valentina Allegra de Fontaine (uncredited)"
+      },
+      {
+        "actor": "Jeremy Renner",
+        "actorPhoto": "/yB84D1neTYXfWBaV0QOE9RF2VCu.jpg",
+        "character": "Clint Barton / Hawkeye (voice) (uncredited)"
       }
     ],
     "authors": [
@@ -9694,7 +10034,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 8.017,
-    "tmdbVotes": 4801,
+    "tmdbVotes": 4804,
     "trailerKey": "x9D0uUKJ5KI",
     "videos": [
       {
@@ -9753,7 +10093,7 @@
       {
         "actor": "Chadwick Boseman",
         "actorPhoto": "/nL16SKfyP1b7Hk6LsuWiqMfbdb8.jpg",
-        "character": "T'Challa / Black Panther (voice) / Star Lord T'Challa (voice)"
+        "character": "Star Lord T'Challa (voice) / T'Challa / Black Panther (voice)"
       },
       {
         "actor": "Samuel L. Jackson",
@@ -9768,7 +10108,7 @@
       {
         "actor": "Josh Keaton",
         "actorPhoto": "/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg",
-        "character": "Skinny Steve Rogers (voice) / Steve Rogers / Captain America (voice)"
+        "character": "Steve Rogers / Captain America (voice) / Skinny Steve Rogers (voice)"
       },
       {
         "actor": "Danai Gurira",
@@ -9778,7 +10118,7 @@
       {
         "actor": "Ross Marquand",
         "actorPhoto": "/2CxkVPimin0c2v7fUK3MGjgEnLt.jpg",
-        "character": "Ultron (voice) / Johann Schmidt / Red Skull (voice) / Ultron / Sub-Ultron Sentries (voice)"
+        "character": "Johann Schmidt / Red Skull (voice) / Ultron / Sub-Ultron Sentries (voice) / Ultron (voice)"
       },
       {
         "actor": "Jeremy Renner",
@@ -9813,7 +10153,7 @@
       {
         "actor": "Benedict Cumberbatch",
         "actorPhoto": "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg",
-        "character": "Doctor Strange / Strange-Supreme (voice) / Doctor Strange (voice) / Doctor Strange / Strange Supreme (voice)"
+        "character": "Doctor Strange (voice) / Doctor Strange / Strange Supreme (voice) / Doctor Strange / Strange-Supreme (voice)"
       },
       {
         "actor": "Mark Ruffalo",
@@ -9828,7 +10168,7 @@
       {
         "actor": "Paul Bettany",
         "actorPhoto": "/awlH20l93cgHOIDPNP6FCnGuIJy.jpg",
-        "character": "Jarvis (voice) / Vision (voice)"
+        "character": "Vision (voice) / Jarvis (voice)"
       },
       {
         "actor": "Tom Vaughan-Lawlor",
@@ -10149,8 +10489,8 @@
     "imdbId": "tt9376612",
     "rtScore": 92,
     "metacritic": 71,
-    "tmdbRating": 7.5,
-    "tmdbVotes": 11123,
+    "tmdbRating": 7.471,
+    "tmdbVotes": 11136,
     "trailerKey": "8YjFbMbfXaQ",
     "videos": [
       {
@@ -10568,13 +10908,23 @@
         "actor": "Tim Roth",
         "actorPhoto": "/qSizF2i9gz6c6DbAC5RoIq8sVqX.jpg",
         "character": "Emil Blonsky / Abomination (voice) (uncredited)"
+      },
+      {
+        "actor": "Mark Ruffalo",
+        "actorPhoto": "/iYzEb3Aaz294F9QwXjqwNfXjLiG.jpg",
+        "character": "Bruce Banner / Hulk (uncredited)"
+      },
+      {
+        "actor": "Brie Larson",
+        "actorPhoto": "/xSGvMwNNJcEQvVcjiIUTyxyMfkZ.jpg",
+        "character": "Carol Danvers / Captain Marvel (uncredited)"
       }
     ],
     "authors": [
       "Destin Daniel Cretton"
     ],
     "authorPhotos": [
-      "/wtA2EtkvCyxu4oWECzqAF7G8IZH.jpg"
+      "/s8uAUG9egZlRIU0PKNkTkIz9E6g.jpg"
     ],
     "authorRole": "director",
     "genres": [
@@ -10607,8 +10957,8 @@
     "imdbId": "tt9032400",
     "rtScore": 48,
     "metacritic": 52,
-    "tmdbRating": 6.731,
-    "tmdbVotes": 9688,
+    "tmdbRating": 6.7,
+    "tmdbVotes": 9692,
     "trailerKey": "x_me3xsvDgk",
     "videos": [
       {
@@ -10776,12 +11126,12 @@
     "posters": [
       "/zp85WEn9YKM3Cajk4m4ZDcbCHpp.jpg",
       "/lFByFSLV5WDJEv3KabbdAF959F2.jpg",
-      "/bcCBq9N1EMo3daNIjWJ8kYvrQm6.jpg",
       "/zByhtBvX99ZiCQhac1sh9d9r6nb.jpg",
       "/AaChCi6dpAS5fufNDHfzmDIKeM2.jpg",
       "/s0LmUgcZWck9bmBtQOWAqFBiHNQ.jpg",
       "/hf2YIzPT6zc9ueNNlQpYp0Z1nFK.jpg",
-      "/5L7bclqxXtsqsitP83KpkZbgTQ3.jpg"
+      "/5L7bclqxXtsqsitP83KpkZbgTQ3.jpg",
+      "/6AdXwFTRTAzggD2QUTt5B7JFGKL.jpg"
     ],
     "backdrop": "/c6H7Z4u73ir3cIoCteuhJh7UCAR.jpg",
     "cast": [
@@ -10984,6 +11334,11 @@
         "actor": "Priyanka Chauhan",
         "actorPhoto": null,
         "character": "Bollywood Dancer"
+      },
+      {
+        "actor": "Mahershala Ali",
+        "actorPhoto": "/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg",
+        "character": "Eric Brooks / Blade (voice) (uncredited)"
       }
     ],
     "authors": [
@@ -11067,7 +11422,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 7.762,
-    "tmdbVotes": 3965,
+    "tmdbVotes": 3967,
     "trailerKey": "5VYb3B1ETlk",
     "videos": [
       {
@@ -11139,7 +11494,7 @@
       },
       {
         "actor": "Hailee Steinfeld",
-        "actorPhoto": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg",
+        "actorPhoto": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg",
         "character": "Kate Bishop"
       },
       {
@@ -11309,7 +11664,7 @@
       },
       {
         "actor": "Scarlett Johansson",
-        "actorPhoto": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg",
+        "actorPhoto": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
         "character": "Natasha Romanoff / Black Widow (archive footage) (uncredited)"
       },
       {
@@ -11631,8 +11986,8 @@
     "imdbId": "tt10872600",
     "rtScore": 93,
     "metacritic": 71,
-    "tmdbRating": 7.9,
-    "tmdbVotes": 23793,
+    "tmdbRating": 7.942,
+    "tmdbVotes": 23806,
     "trailerKey": "1mTjfMFyPi8",
     "videos": [
       {
@@ -11959,6 +12314,16 @@
         "actor": "Mallory Hoff",
         "actorPhoto": "/SIKtZAXP3YmaBPrmSu1GhBIet0.jpg",
         "character": "Reporter"
+      },
+      {
+        "actor": "Tom Hardy",
+        "actorPhoto": "/d81K0RH8UX7tZj49tZaQhZ9ewH.jpg",
+        "character": "Eddie Brock / Venom (uncredited)"
+      },
+      {
+        "actor": "Jake Gyllenhaal",
+        "actorPhoto": "/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg",
+        "character": "Quentin Beck / Mysterio (archive footage)"
       }
     ],
     "authors": [
@@ -12041,8 +12406,8 @@
     "imdbId": "tt10234724",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.632,
-    "tmdbVotes": 3854,
+    "tmdbRating": 7.633,
+    "tmdbVotes": 3858,
     "trailerKey": "x7Krla_UxRg",
     "videos": [
       {
@@ -12481,7 +12846,7 @@
     "rtScore": 73,
     "metacritic": 60,
     "tmdbRating": 7.213,
-    "tmdbVotes": 11322,
+    "tmdbVotes": 11336,
     "trailerKey": "Rf8LAYJSOL8",
     "videos": [
       {
@@ -12753,7 +13118,7 @@
       },
       {
         "actor": "Patrick Stewart",
-        "actorPhoto": "/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg",
+        "actorPhoto": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg",
         "character": "Professor Charles Xavier"
       },
       {
@@ -12968,7 +13333,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 6.248,
-    "tmdbVotes": 1595,
+    "tmdbVotes": 1597,
     "trailerKey": "m9EX0f6V11Y",
     "videos": [
       {
@@ -13042,7 +13407,7 @@
     "cast": [
       {
         "actor": "Iman Vellani",
-        "actorPhoto": "/ojt4pq4x9zINjgBfMEKGGtCoOaC.jpg",
+        "actorPhoto": "/jD2TNIyJQmdqijGTzhvdiYabYix.jpg",
         "character": "Kamala Khan"
       },
       {
@@ -13178,12 +13543,12 @@
       {
         "actor": "Cheslee Duke",
         "actorPhoto": null,
-        "character": "Girl Student #1 / Student #1"
+        "character": "Student #1 / Girl Student #1"
       },
       {
         "actor": "Jada Keche Howard",
         "actorPhoto": null,
-        "character": "Girl Student #2 / Student #2"
+        "character": "Student #2 / Girl Student #2"
       },
       {
         "actor": "Yash Gajera",
@@ -13513,8 +13878,8 @@
     "imdbId": "tt10648342",
     "rtScore": 64,
     "metacritic": 57,
-    "tmdbRating": 6.3,
-    "tmdbVotes": 9301,
+    "tmdbRating": 6.341,
+    "tmdbVotes": 9310,
     "trailerKey": "Go8nTmfrQd8",
     "videos": [
       {
@@ -13834,6 +14199,21 @@
         "actor": "Jonny Brugh",
         "actorPhoto": "/5iKh2jMEsx83z4Gz4pDA8deRRux.jpg",
         "character": "Rapu"
+      },
+      {
+        "actor": "Chanique Greyling",
+        "actorPhoto": null,
+        "character": "Young Frigga"
+      },
+      {
+        "actor": "Cameron Chapek",
+        "actorPhoto": null,
+        "character": "Baby Thor"
+      },
+      {
+        "actor": "Tristan Hemsworth",
+        "actorPhoto": null,
+        "character": "Kid Thor"
       }
     ],
     "authors": [
@@ -13874,7 +14254,7 @@
     "rtScore": 95,
     "metacritic": null,
     "tmdbRating": 7.066,
-    "tmdbVotes": 2585,
+    "tmdbVotes": 2588,
     "trailerKey": "OYhFFQl4fLs",
     "videos": [
       {
@@ -14295,7 +14675,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 6.035,
-    "tmdbVotes": 2680,
+    "tmdbVotes": 2682,
     "trailerKey": "u7JsKhI2An0",
     "videos": [
       {
@@ -14462,7 +14842,7 @@
       {
         "actor": "Justin Eaton",
         "actorPhoto": "/oA7mVeD9ShNCORJn2n4CmjnozAN.jpg",
-        "character": "DODC Officer / Thunderball"
+        "character": "Thunderball / DODC Officer"
       },
       {
         "actor": "Benedict Wong",
@@ -14532,7 +14912,7 @@
       {
         "actor": "Brandon Stanley",
         "actorPhoto": "/26wYqLBknyVfXQoLw1RSbhPeDV.jpg",
-        "character": "Leapfrog / Eugene Patilio"
+        "character": "Eugene Patilio / Leapfrog"
       },
       {
         "actor": "Charlie Cox",
@@ -14601,7 +14981,7 @@
       },
       {
         "actor": "Krystin Goodwin",
-        "actorPhoto": "/tOgst4BvSOtinyHsTXOBm9ZTJCY.jpg",
+        "actorPhoto": "/qveS7rDix8j0MdFUOKouDbSHmOt.jpg",
         "character": "LA Reporter"
       },
       {
@@ -14911,8 +15291,8 @@
     "imdbId": "tt15318872",
     "rtScore": 90,
     "metacritic": null,
-    "tmdbRating": 6.965,
-    "tmdbVotes": 1679,
+    "tmdbRating": 6.962,
+    "tmdbVotes": 1681,
     "trailerKey": "kyaCzFvWbdM",
     "videos": [
       {
@@ -14988,7 +15368,7 @@
       },
       {
         "actor": "Daniel J. Watts",
-        "actorPhoto": "/yzsburXAHWg7XOvWeBtYNnm5giD.jpg",
+        "actorPhoto": null,
         "character": "Barasso"
       },
       {
@@ -15064,8 +15444,8 @@
     "imdbId": "tt9114286",
     "rtScore": 84,
     "metacritic": 67,
-    "tmdbRating": 6.971,
-    "tmdbVotes": 8085,
+    "tmdbRating": 6.972,
+    "tmdbVotes": 8096,
     "trailerKey": "_Z3QKkl1WyM",
     "videos": [
       {
@@ -15448,6 +15828,16 @@
         "actor": "Judd Wild",
         "actorPhoto": "/6uHVZ7oYwJLb7IsxVm795mosY3F.jpg",
         "character": "Jackson"
+      },
+      {
+        "actor": "Manuel Chavez",
+        "actorPhoto": "/4ao1ogN1f80ig1HIZGy5ylWIXUT.jpg",
+        "character": "Young Namor"
+      },
+      {
+        "actor": "Divine Love Konadu-Sun",
+        "actorPhoto": "/faRf9Iu3Y7MptDS8k7CiRqBe0BA.jpg",
+        "character": "Toussaint"
       }
     ],
     "authors": [
@@ -15488,7 +15878,7 @@
     "rtScore": 46,
     "metacritic": 48,
     "tmdbRating": 6.186,
-    "tmdbVotes": 6376,
+    "tmdbVotes": 6385,
     "trailerKey": "5WfTEZJnv_8",
     "videos": [
       {
@@ -15822,6 +16212,16 @@
         "actor": "Mark Oliver Everett",
         "actorPhoto": "/cEf9FFlJu06HVWIs5tpLP7xKbIf.jpg",
         "character": "Jogger with Dog"
+      },
+      {
+        "actor": "Tom Hiddleston",
+        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "character": "Loki (uncredited)"
+      },
+      {
+        "actor": "Owen Wilson",
+        "actorPhoto": "/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg",
+        "character": "Mobius M. Mobius (uncredited)"
       }
     ],
     "authors": [
@@ -15862,7 +16262,7 @@
     "rtScore": 82,
     "metacritic": 64,
     "tmdbRating": 7.93,
-    "tmdbVotes": 9287,
+    "tmdbVotes": 9297,
     "trailerKey": "AAE5VZktooM",
     "videos": [
       {
@@ -16101,7 +16501,7 @@
       },
       {
         "actor": "Sylvester Stallone",
-        "actorPhoto": "/gn3pDWthJqR0VDYGViGD3048og7.jpg",
+        "actorPhoto": "/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg",
         "character": "Stakar Ogord"
       },
       {
@@ -16238,6 +16638,21 @@
         "actor": "Joe Daru",
         "actorPhoto": "/hPrdKNpxeM1Gm4jF1rzlIfS9pZX.jpg",
         "character": "Security Assistant"
+      },
+      {
+        "actor": "Kai Zen",
+        "actorPhoto": "/tZYjiqO9A0Zc5yyvfzu2HUmNUzj.jpg",
+        "character": "Phyla"
+      },
+      {
+        "actor": "Seth Green",
+        "actorPhoto": "/l4No5Eu6j0U80hCIkaSn17AOWrj.jpg",
+        "character": "Howard the Duck (voice)"
+      },
+      {
+        "actor": "Michael Rooker",
+        "actorPhoto": "/ngOuHNIAGrKyY1O7F0f9C5Q9ONg.jpg",
+        "character": "Yondu"
       }
     ],
     "authors": [
@@ -16320,8 +16735,8 @@
     "imdbId": "tt13157618",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.41,
-    "tmdbVotes": 1532,
+    "tmdbRating": 6.407,
+    "tmdbVotes": 1533,
     "trailerKey": "Tp_YZNqNBhw",
     "videos": [
       {
@@ -16552,7 +16967,7 @@
       {
         "actor": "Nisha Aaliya",
         "actorPhoto": "/zcKmS2rhRPGKDQBLuMJy3TIU81P.jpg",
-        "character": "Raava / Rhodey Skrull / Raava"
+        "character": "Rhodey Skrull / Raava / Raava"
       },
       {
         "actor": "Andrei Nova",
@@ -17041,8 +17456,8 @@
     "imdbId": "tt9140554",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.2,
-    "tmdbVotes": 13013,
+    "tmdbRating": 8.183,
+    "tmdbVotes": 13022,
     "trailerKey": "nW948Va-l10",
     "videos": [
       {
@@ -17364,8 +17779,8 @@
     "imdbId": "tt10676048",
     "rtScore": 63,
     "metacritic": 50,
-    "tmdbRating": 5.889,
-    "tmdbVotes": 3842,
+    "tmdbRating": 5.888,
+    "tmdbVotes": 3848,
     "trailerKey": "uwmDH12MAA4",
     "videos": [
       {
@@ -17512,7 +17927,7 @@
       },
       {
         "actor": "Iman Vellani",
-        "actorPhoto": "/ojt4pq4x9zINjgBfMEKGGtCoOaC.jpg",
+        "actorPhoto": "/jD2TNIyJQmdqijGTzhvdiYabYix.jpg",
         "character": "Kamala Khan / Ms. Marvel"
       },
       {
@@ -17642,7 +18057,7 @@
       },
       {
         "actor": "Hailee Steinfeld",
-        "actorPhoto": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg",
+        "actorPhoto": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg",
         "character": "Kate Bishop"
       },
       {
@@ -17768,7 +18183,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 8.017,
-    "tmdbVotes": 4801,
+    "tmdbVotes": 4804,
     "trailerKey": "x9D0uUKJ5KI",
     "videos": [
       {
@@ -17827,37 +18242,37 @@
       {
         "actor": "Hayley Atwell",
         "actorPhoto": "/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg",
-        "character": "Peggy Carter (voice) / Peggy Carter / Captain Carter (voice)"
+        "character": "Peggy Carter / Captain Carter (voice) / Peggy Carter (voice)"
       },
       {
         "actor": "Josh Keaton",
         "actorPhoto": "/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg",
-        "character": "Steve Rogers (voice) / Steve Rogers / Rogers Hood (voice) / Steve Rogers / Captain America (voice) / Steve Rogers / The Hydra Stomper (voice)"
+        "character": "Steve Rogers / Captain America (voice) / Steve Rogers / The Hydra Stomper (voice) / Steve Rogers / Rogers Hood (voice) / Steve Rogers (voice)"
       },
       {
         "actor": "Sebastian Stan",
         "actorPhoto": "/v20RLWst39klatsqUgSrwHxhwee.jpg",
-        "character": "Bucky Barnes / The Winter Soldier (voice) / Bucky Barnes (voice)"
+        "character": "Bucky Barnes (voice) / Bucky Barnes / The Winter Soldier (voice)"
       },
       {
         "actor": "Benedict Cumberbatch",
         "actorPhoto": "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg",
-        "character": "Strange Supreme / Demon Strange (voice) / Doctor Strange (voice)"
+        "character": "Doctor Strange (voice) / Strange Supreme / Demon Strange (voice)"
       },
       {
         "actor": "Lake Bell",
         "actorPhoto": "/sITVdq39jtR1l3VohWYDyxorx1v.jpg",
-        "character": "Natasha Romanoff (voice) / Natasha Romanoff / Black Widow (voice)"
+        "character": "Natasha Romanoff / Black Widow (voice) / Natasha Romanoff (voice)"
       },
       {
         "actor": "Mick Wingert",
         "actorPhoto": "/2Apga68BihekhCSPHNk5pXqC5Gq.jpg",
-        "character": "Tony Stark (voice) / Tony Stark / Iron Man (voice)"
+        "character": "Tony Stark / Iron Man (voice) / Tony Stark (voice)"
       },
       {
         "actor": "Chris Hemsworth",
         "actorPhoto": "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg",
-        "character": "King Thor Odinson (voice) / Thor (voice)"
+        "character": "Thor (voice) / King Thor Odinson (voice)"
       },
       {
         "actor": "Taika Waititi",
@@ -17877,7 +18292,7 @@
       {
         "actor": "Samuel L. Jackson",
         "actorPhoto": "/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg",
-        "character": "Sir Fury (voice) / Nick Fury (voice)"
+        "character": "Nick Fury (voice) / Sir Fury (voice)"
       },
       {
         "actor": "Elizabeth Olsen",
@@ -17892,7 +18307,7 @@
       {
         "actor": "Jon Favreau",
         "actorPhoto": "/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg",
-        "character": "Sir Harold 'The Happy' Hogan / Happy 'The Freak' Hogan (voice) / Happy Hogan / Happy 'The Freak' Hogan (voice)"
+        "character": "Happy Hogan / Happy 'The Freak' Hogan (voice) / Sir Harold 'The Happy' Hogan / Happy 'The Freak' Hogan (voice)"
       },
       {
         "actor": "Jeff Bergman",
@@ -17907,7 +18322,7 @@
       {
         "actor": "Feodor Chin",
         "actorPhoto": "/fbyQN0Hjk640yny5ZWqUZDBa8xq.jpg",
-        "character": "Wenwu (voice) / Xu Wenwu (voice)"
+        "character": "Xu Wenwu (voice) / Wenwu (voice)"
       },
       {
         "actor": "Stanley Tucci",
@@ -18174,7 +18589,7 @@
     "imdbId": "tt13966962",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.015,
+    "tmdbRating": 6,
     "tmdbVotes": 704,
     "trailerKey": "g0f1o-KGWPM",
     "videos": [
@@ -18243,7 +18658,7 @@
       "/gtHhFLxT8kkyNc66O8nQCyYLAWe.jpg",
       "/unqmQTgD0U8vivqqMiOeSYOcXXp.jpg",
       "/9ojLDxIxOvxJowe8uoEWlec3E3q.jpg",
-      "/atah2ckaxvo5fbPYBJjRK60TBOi.jpg"
+      "/g7Y8pX0yndEpGAa0v4ZGpGuMrF0.jpg"
     ],
     "backdrop": "/u3ySnWqSjM3jedYgJZTR7RWRDDm.jpg",
     "cast": [
@@ -18395,7 +18810,7 @@
       {
         "actor": "Zahn McClarnon",
         "actorPhoto": "/54M2t1gziirkDdvj4SxAl6dXaVO.jpg",
-        "character": "William Lopez / William Lopez (archive footage)"
+        "character": "William Lopez (archive footage) / William Lopez"
       },
       {
         "actor": "Geraldine Keams",
@@ -18782,8 +19197,8 @@
     "imdbId": "tt6263850",
     "rtScore": 77,
     "metacritic": 56,
-    "tmdbRating": 7.6,
-    "tmdbVotes": 10034,
+    "tmdbRating": 7.579,
+    "tmdbVotes": 10050,
     "trailerKey": "Idh8n5XuYIA",
     "videos": [
       {
@@ -19073,7 +19488,7 @@
       },
       {
         "actor": "Channing Tatum",
-        "actorPhoto": "/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg",
+        "actorPhoto": "/uRpdedAXhbQdzNs3wHPImLpYV4g.jpg",
         "character": "Gambit"
       },
       {
@@ -19215,6 +19630,51 @@
         "actor": "Inez Reynolds",
         "actorPhoto": "/5LLlPfq78KnOGlMFGlcyDSKunRG.jpg",
         "character": "Kidpool (voice)"
+      },
+      {
+        "actor": "Daniel Medina Ramos",
+        "actorPhoto": "/3ZmlKGTlBF09ZxmoOH9lB1xdsf2.jpg",
+        "character": "Toad (uncredited)"
+      },
+      {
+        "actor": "Jade Lye",
+        "actorPhoto": "/4r1zrh8Wf32W74fltUn37Uz2FfV.jpg",
+        "character": "Lady Deathstrike (uncredited)"
+      },
+      {
+        "actor": "Eduardo Gago Muñoz",
+        "actorPhoto": "/r9DaaOfiACoUX7Ezs63K8DZrpHI.jpg",
+        "character": "Azazel (uncredited)"
+      },
+      {
+        "actor": "Chloe Kibble",
+        "actorPhoto": "/6jgp3IJenhe9R1cdV25gfzlSDpy.jpg",
+        "character": "Callisto (uncredited)"
+      },
+      {
+        "actor": "Curtis Rowland Small",
+        "actorPhoto": "/lgAOeihmiZ2CdKWpa35BxpBeSiK.jpg",
+        "character": "Bullseye (uncredited)"
+      },
+      {
+        "actor": "Ayesha Hussain",
+        "actorPhoto": "/7bChdeG2k7GoAf8nG12p05Ssrbe.jpg",
+        "character": "Psylocke (uncredited)"
+      },
+      {
+        "actor": "Jessica Walker",
+        "actorPhoto": "/5fZ41rVpPKI5VpBFt2dBRcOaHtL.jpg",
+        "character": "Arclight (uncredited)"
+      },
+      {
+        "actor": "Christiaan Bettridge",
+        "actorPhoto": "/zttpdKvIWeQfQnxM4JRAwoX5NoE.jpg",
+        "character": "Ladypool (uncredited)"
+      },
+      {
+        "actor": "Chris Hemsworth",
+        "actorPhoto": "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg",
+        "character": "Thor (archive footage) (uncredited)"
       }
     ],
     "authors": [
@@ -19318,8 +19778,8 @@
     "imdbId": "tt15571732",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.425,
-    "tmdbVotes": 1138,
+    "tmdbRating": 7.4,
+    "tmdbVotes": 1141,
     "trailerKey": "R9pXbNz6Vbw",
     "videos": [
       {
@@ -19714,7 +20174,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 8.017,
-    "tmdbVotes": 4801,
+    "tmdbVotes": 4804,
     "trailerKey": "x9D0uUKJ5KI",
     "videos": [
       {
@@ -19798,7 +20258,7 @@
       {
         "actor": "Sebastian Stan",
         "actorPhoto": "/v20RLWst39klatsqUgSrwHxhwee.jpg",
-        "character": "Bucky Barnes / Winter Soldier (voice) / Bucky Barnes (voice)"
+        "character": "Bucky Barnes (voice) / Bucky Barnes / Winter Soldier (voice)"
       },
       {
         "actor": "Devery Jacobs",
@@ -20017,7 +20477,7 @@
       },
       {
         "actor": "Hailee Steinfeld",
-        "actorPhoto": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg",
+        "actorPhoto": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg",
         "character": "Kate Bishop (voice)"
       },
       {
@@ -20142,8 +20602,8 @@
     "imdbId": "tt16027074",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.765,
-    "tmdbVotes": 321,
+    "tmdbRating": 7.769,
+    "tmdbVotes": 322,
     "trailerKey": "N3J2JRQg040",
     "videos": [
       {
@@ -20200,7 +20660,7 @@
       {
         "actor": "Kari Wahlgren",
         "actorPhoto": "/kc0BOnSdzCfq8w9qoNVEm5K12x1.jpg",
-        "character": "Kari Wahlgren / Mrs. Eberhardt (voice) / Roxanna Volkov (voice) / May Parker (voice)"
+        "character": "May Parker (voice) / Roxanna Volkov (voice) / Kari Wahlgren / Mrs. Eberhardt (voice)"
       },
       {
         "actor": "Eugene Byrd",
@@ -20215,7 +20675,7 @@
       {
         "actor": "Erica Luttrell",
         "actorPhoto": "/qRsIqCvNf2uUDoKYxNxtW0FxX8r.jpg",
-        "character": "Emma (voice) / Mrs. Lincoln (voice) / Emma / Mrs. Lincoln (voice) / Asha (voice)"
+        "character": "Asha (voice) / Emma / Mrs. Lincoln (voice) / Mrs. Lincoln (voice) / Emma (voice)"
       },
       {
         "actor": "Grace Song",
@@ -20230,7 +20690,7 @@
       {
         "actor": "Roger Craig Smith",
         "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
-        "character": "Dmitri Smerdyakov / Chameleon (voice) / James Sanders (voice) / Coach Grayfield (voice) / Dmitri Smerdyakov (voice) / Coach Grayfield / Dimitri Smerdyakov (voice)"
+        "character": "Coach Grayfield (voice) / James Sanders (voice) / Dmitri Smerdyakov (voice) / Dmitri Smerdyakov / Chameleon (voice) / Coach Grayfield / Dimitri Smerdyakov (voice)"
       },
       {
         "actor": "Zeno Robinson",
@@ -20245,7 +20705,7 @@
       {
         "actor": "Zehra Fazal",
         "actorPhoto": "/gEL0hqxcckQth8ogIEByxirXa7f.jpg",
-        "character": "Hot Rod / Susan O'Hara (voice) / Dr. Connors (voice) / Susan O'Hara (voice)"
+        "character": "Dr. Connors (voice) / Hot Rod / Susan O'Hara (voice) / Susan O'Hara (voice)"
       },
       {
         "actor": "Paul F. Tompkins",
@@ -20255,7 +20715,7 @@
       {
         "actor": "Phil LaMarr",
         "actorPhoto": "/xP2kNlsmXtzXq0geutflO4K9mSE.jpg",
-        "character": "Mr. Lincoln (voice) / Mr. Taylor / Mr. Lincoln (voice) / Mr. Taylor (voice)"
+        "character": "Mr. Taylor / Mr. Lincoln (voice) / Mr. Taylor (voice) / Mr. Lincoln (voice)"
       },
       {
         "actor": "Anjali Kunapaneni",
@@ -20265,7 +20725,7 @@
       {
         "actor": "Anairis Quinones",
         "actorPhoto": "/iVpt3snYDQ8BkBcn4eZKsesCHQr.jpg",
-        "character": "Carmilla Black / Ms. Anand (voice) / Maria Vasquez (voice) / Carmilla Black (voice)"
+        "character": "Carmilla Black (voice) / Maria Vasquez (voice) / Carmilla Black / Ms. Anand (voice)"
       },
       {
         "actor": "Hugh Dancy",
@@ -20280,7 +20740,7 @@
       {
         "actor": "Kellen Goff",
         "actorPhoto": "/3HWEo27RznochUzqPYsffYPzC8A.jpg",
-        "character": "Vincent Patillo (voice) / Symbiotic Alien (voice) / Vincent Patilio (voice)"
+        "character": "Symbiotic Alien (voice) / Vincent Patilio (voice) / Vincent Patillo (voice)"
       },
       {
         "actor": "Jonathan Medina",
@@ -20444,8 +20904,8 @@
     "imdbId": "tt16027074",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.765,
-    "tmdbVotes": 321,
+    "tmdbRating": 7.769,
+    "tmdbVotes": 322,
     "trailerKey": "N3J2JRQg040",
     "videos": [
       {
@@ -20538,8 +20998,8 @@
     "imdbId": "tt14513804",
     "rtScore": 46,
     "metacritic": 42,
-    "tmdbRating": 5.9,
-    "tmdbVotes": 3745,
+    "tmdbRating": 5.929,
+    "tmdbVotes": 3758,
     "trailerKey": "5PSzFLV-EyQ",
     "videos": [
       {
@@ -20733,7 +21193,7 @@
       },
       {
         "actor": "Shira Haas",
-        "actorPhoto": "/b8HllH5dudBz3y3zGWFHJdsbPJf.jpg",
+        "actorPhoto": "/dGOZBEYxZZwxDLbkQY76FvwBdWg.jpg",
         "character": "Ruth Bat-Seraph"
       },
       {
@@ -20753,7 +21213,7 @@
       },
       {
         "actor": "Liv Tyler",
-        "actorPhoto": "/rC6f9NoDN9l2tMgiEocIvnJi2tW.jpg",
+        "actorPhoto": "/hXFKqlOPVjtfBSPlmQwFnJvhvmU.jpg",
         "character": "Betty Ross"
       },
       {
@@ -20915,6 +21375,11 @@
         "actor": "Bill Stinchcomb",
         "actorPhoto": "/xewENuv4Ntsw8jLgXBCprPPibHD.jpg",
         "character": "Bartender"
+      },
+      {
+        "actor": "Sebastian Stan",
+        "actorPhoto": "/v20RLWst39klatsqUgSrwHxhwee.jpg",
+        "character": "Bucky Barnes (uncredited)"
       }
     ],
     "authors": [
@@ -21018,8 +21483,8 @@
     "imdbId": "tt18923754",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.138,
-    "tmdbVotes": 1211,
+    "tmdbRating": 8.137,
+    "tmdbVotes": 1213,
     "trailerKey": "7xALolZzhSM",
     "videos": [
       {
@@ -21283,7 +21748,7 @@
       {
         "actor": "Deborah Ann Woll",
         "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
-        "character": "Karen Page (archive footage) / Karen Page"
+        "character": "Karen Page / Karen Page (archive footage)"
       },
       {
         "actor": "Kamar de los Reyes",
@@ -21532,7 +21997,7 @@
       },
       {
         "actor": "Elizabeth A. Davis",
-        "actorPhoto": "/nTa4CWw89AdKOXkV35pbQyGBD5W.jpg",
+        "actorPhoto": null,
         "character": "Sofija Ozola"
       },
       {
@@ -21682,8 +22147,8 @@
     "imdbId": "tt20969586",
     "rtScore": 88,
     "metacritic": 68,
-    "tmdbRating": 7.281,
-    "tmdbVotes": 4500,
+    "tmdbRating": 7.279,
+    "tmdbVotes": 4525,
     "trailerKey": "7rs_HhSA7XY",
     "videos": [
       {
@@ -22344,8 +22809,8 @@
     "imdbId": "tt13623126",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 5.25,
-    "tmdbVotes": 543,
+    "tmdbRating": 5.239,
+    "tmdbVotes": 545,
     "trailerKey": "r6j-wSIqJJ0",
     "videos": [
       {
@@ -22532,7 +22997,7 @@
       {
         "actor": "Paul Calderon",
         "actorPhoto": "/xIORhcIDmFMlaS3ZS3em1QiTkt5.jpg",
-        "character": "Arthur Robbins / CEO of Artworks"
+        "character": "CEO of Artworks / Arthur Robbins"
       },
       {
         "actor": "Alyse Elna Lewis",
@@ -22837,8 +23302,8 @@
     "imdbId": "tt10676052",
     "rtScore": null,
     "metacritic": 65,
-    "tmdbRating": 6.9,
-    "tmdbVotes": 4340,
+    "tmdbRating": 6.917,
+    "tmdbVotes": 4362,
     "trailerKey": "LJa5wv93YGM",
     "videos": [
       {
@@ -23149,9 +23614,9 @@
       "/tOX8vpYmRQzCviNl5TxTn4CqsZX.jpg",
       "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
       "/abqOz6EL3yXyOOafCPZxjL1M5bQ.jpg",
-      "/cm8TNGBGG0aBfWj0LgrESHv8tir.jpg",
       "/g4iSlC7W3SrQRkNw2fRizMBrmsu.jpg",
-      "/2oTQvKnE9qulAuEZlfWMktVpGNK.jpg"
+      "/2oTQvKnE9qulAuEZlfWMktVpGNK.jpg",
+      "/zYQkHiXPL9jewUfttwoqnRwN9OQ.jpg"
     ],
     "backdrop": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
     "cast": [
@@ -23354,6 +23819,11 @@
         "actor": "Iverson Yabut",
         "actorPhoto": null,
         "character": "Sue Speech Crowd"
+      },
+      {
+        "actor": "Robert Downey Jr.",
+        "actorPhoto": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
+        "character": "Victor von Doom / Doctor Doom (uncredited)"
       }
     ],
     "authors": [
@@ -23422,8 +23892,8 @@
     "imdbId": "tt13968252",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.234,
-    "tmdbVotes": 220,
+    "tmdbRating": 6.233,
+    "tmdbVotes": 221,
     "trailerKey": "ODHh6oe4MlE",
     "videos": [
       {
@@ -23616,7 +24086,7 @@
       },
       {
         "actor": "Larry Herron",
-        "actorPhoto": "/mihVPLvkS7AQynQM81i4hPXiysJ.jpg",
+        "actorPhoto": "/t00pW9cQ50OEuivE8QDYmEXHI5A.jpg",
         "character": "Memnon / B'Kai (voice)"
       },
       {
@@ -23702,8 +24172,8 @@
     "imdbId": "tt16027014",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.285,
-    "tmdbVotes": 459,
+    "tmdbRating": 7.291,
+    "tmdbVotes": 461,
     "trailerKey": "8VEmp_Ycjws",
     "videos": [
       {
@@ -23756,7 +24226,7 @@
     "cast": [
       {
         "actor": "Iman Vellani",
-        "actorPhoto": "/ojt4pq4x9zINjgBfMEKGGtCoOaC.jpg",
+        "actorPhoto": "/jD2TNIyJQmdqijGTzhvdiYabYix.jpg",
         "character": "Kamala Khan (voice)"
       },
       {
@@ -23831,7 +24301,7 @@
       },
       {
         "actor": "Hailee Steinfeld",
-        "actorPhoto": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg",
+        "actorPhoto": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg",
         "character": "Kate Bishop (voice)"
       },
       {
@@ -24002,8 +24472,8 @@
     "imdbId": "tt21066182",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.085,
-    "tmdbVotes": 422,
+    "tmdbRating": 7.1,
+    "tmdbVotes": 423,
     "trailerKey": "wHuWmjXsReU",
     "videos": [
       {
@@ -24460,7 +24930,7 @@
       },
       {
         "actor": "Carlos Leal",
-        "actorPhoto": "/fTAQuYmGJygoUZgn1SWIA7Un7Gq.jpg",
+        "actorPhoto": "/dg4Ffvd8lyBBuwiwcNM71uEL97M.jpg",
         "character": "Manuel"
       },
       {
@@ -24570,7 +25040,7 @@
     ],
     "authorPhotos": [
       "/s4844Z9kRkNlw9yCth1tKkpzAhC.jpg",
-      "/wtA2EtkvCyxu4oWECzqAF7G8IZH.jpg"
+      "/s8uAUG9egZlRIU0PKNkTkIz9E6g.jpg"
     ],
     "authorRole": "creator",
     "genres": [
@@ -24659,8 +25129,8 @@
     "imdbId": "tt18923754",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.138,
-    "tmdbVotes": 1211,
+    "tmdbRating": 8.137,
+    "tmdbVotes": 1213,
     "trailerKey": "7xALolZzhSM",
     "videos": [
       {
@@ -24899,7 +25369,7 @@
       {
         "actor": "Tony Dalton",
         "actorPhoto": "/2iQXgOKkZobc93mMM4yDuYkuLA8.jpg",
-        "character": "Jack Duquesne (uncredited) / Jack Duquesne"
+        "character": "Jack Duquesne / Jack Duquesne (uncredited)"
       },
       {
         "actor": "Ruibo Qian",
@@ -24984,7 +25454,7 @@
       {
         "actor": "Ty Jones",
         "actorPhoto": null,
-        "character": "AG Steverud (voice) / State Attorney General Steverud"
+        "character": "State Attorney General Steverud / AG Steverud (voice)"
       },
       {
         "actor": "Bobby Hernandez",
@@ -25323,8 +25793,8 @@
     "imdbId": "tt18923754",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.138,
-    "tmdbVotes": 1211,
+    "tmdbRating": 8.137,
+    "tmdbVotes": 1213,
     "trailerKey": "7xALolZzhSM",
     "videos": [
       {
@@ -25513,7 +25983,7 @@
       {
         "actor": "Deborah Ann Woll",
         "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
-        "character": "Karen Page (archive footage) / Karen Page"
+        "character": "Karen Page / Karen Page (archive footage)"
       },
       {
         "actor": "Camila Rodriguez",
@@ -25588,7 +26058,7 @@
       {
         "actor": "Elden Henson",
         "actorPhoto": "/8U5g30U76UJe0erbJdWjGLVz7NF.jpg",
-        "character": "Foggy Nelson (archive footage) / Foggy Nelson"
+        "character": "Foggy Nelson / Foggy Nelson (archive footage)"
       },
       {
         "actor": "Katherine LaNasa",
@@ -25813,7 +26283,7 @@
       {
         "actor": "Ty Jones",
         "actorPhoto": null,
-        "character": "AG Steverud (voice) / State Attorney General Steverud"
+        "character": "State Attorney General Steverud / AG Steverud (voice)"
       },
       {
         "actor": "Bobby Hernandez",
@@ -25828,7 +26298,7 @@
       {
         "actor": "Toby Leonard Moore",
         "actorPhoto": "/7GiM5k3T7QfvOOuXvrjNqduhIK4.jpg",
-        "character": "Wyatt (archive footage) / Wesley"
+        "character": "Wesley / Wyatt (archive footage)"
       },
       {
         "actor": "Annabelle Ivlev",
@@ -25987,8 +26457,8 @@
     "imdbId": "tt36042156",
     "rtScore": 73,
     "metacritic": null,
-    "tmdbRating": 8.204,
-    "tmdbVotes": 2479,
+    "tmdbRating": 8.202,
+    "tmdbVotes": 2482,
     "trailerKey": "oSeqs_xeqv4",
     "videos": [
       {
@@ -26112,7 +26582,7 @@
       },
       {
         "actor": "Mila Jaymes",
-        "actorPhoto": "/xMLyz89tzQ28FQMigjzKJZDsFbF.jpg",
+        "actorPhoto": null,
         "character": "Charli"
       },
       {
@@ -26252,7 +26722,7 @@
   "avengers-doomsday": {
     "tmdbId": 1003596,
     "tmdbType": "movie",
-    "releaseDate": "2026-12-16",
+    "releaseDate": "2026-12-15",
     "runtimeMin": 152,
     "episodes": [],
     "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -26263,9 +26733,9 @@
     "providersGlobal": [],
     "imdbId": "tt21357150",
     "rtScore": null,
-    "metacritic": null,
-    "tmdbRating": 6.8,
-    "tmdbVotes": 246,
+    "metacritic": 38,
+    "tmdbRating": 6.657,
+    "tmdbVotes": 618,
     "trailerKey": "Wb8Tq_HD4E8",
     "videos": [
       {
@@ -26414,17 +26884,31 @@
         "type": "Teaser",
         "official": true,
         "publishedAt": "2026-12-11T17:51:28.000Z"
+      },
+      {
+        "key": "cP49gfyqa3k",
+        "name": "A can't miss movie event on the big screen.",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2026-12-16T22:45:02.000Z"
+      },
+      {
+        "key": "VGqKKe-68dE",
+        "name": "The countdown is over.",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2026-12-18T20:15:03.000Z"
       }
     ],
     "posters": [
-      "/5lqTP2YmjHA7O7TxDrkxo3eUKxo.jpg",
       "/zhYu1P6AloNRVYS6O89sEEpruy1.jpg",
-      "/sKtKn660vapCgngdjj1f3mPZbnQ.jpg",
+      "/5lqTP2YmjHA7O7TxDrkxo3eUKxo.jpg",
       "/5pOEr3ypuPhrXACdeesHj01VAM8.jpg",
+      "/sKtKn660vapCgngdjj1f3mPZbnQ.jpg",
       "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-      "/zr15CkY52cPSLBOtkLPW3hwOw1i.jpg",
-      "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg"
+      "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+      "/cWXtJhrlruF8CeYuaBGE8vdj3Q9.jpg"
     ],
     "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "cast": [
@@ -26480,7 +26964,7 @@
       },
       {
         "actor": "Channing Tatum",
-        "actorPhoto": "/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg",
+        "actorPhoto": "/uRpdedAXhbQdzNs3wHPImLpYV4g.jpg",
         "character": "Gambit"
       },
       {
@@ -26500,7 +26984,7 @@
       },
       {
         "actor": "James Marsden",
-        "actorPhoto": "/lf7OnfKZnMgNh9b98764tqSocGK.jpg",
+        "actorPhoto": "/gmM9kCBzMeSGmkVXJGAkm25i9pe.jpg",
         "character": "Scott Summers / Cyclops"
       },
       {
@@ -26565,7 +27049,7 @@
       },
       {
         "actor": "Hailee Steinfeld",
-        "actorPhoto": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg",
+        "actorPhoto": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg",
         "character": "Kate Bishop"
       },
       {
@@ -26590,7 +27074,7 @@
       },
       {
         "actor": "Patrick Stewart",
-        "actorPhoto": "/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg",
+        "actorPhoto": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg",
         "character": "Professor Charles Xavier"
       },
       {
@@ -26604,6 +27088,11 @@
         "character": "Gorr's Daughter"
       },
       {
+        "actor": "Sandra Hüller",
+        "actorPhoto": "/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg",
+        "character": "Valeria von Doom"
+      },
+      {
         "actor": "Pacino Khan",
         "actorPhoto": "/rdTKrJUCBDqr3sj1FGKxX7vMAF0.jpg",
         "character": "James Rogers"
@@ -26615,7 +27104,7 @@
       },
       {
         "actor": "Iman Vellani",
-        "actorPhoto": "/ojt4pq4x9zINjgBfMEKGGtCoOaC.jpg",
+        "actorPhoto": "/jD2TNIyJQmdqijGTzhvdiYabYix.jpg",
         "character": "Kamala Khan / Ms. Marvel"
       },
       {
@@ -26627,6 +27116,46 @@
         "actor": "Hugh Jackman",
         "actorPhoto": "/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg",
         "character": "Logan / Wolverine"
+      },
+      {
+        "actor": "Ryan Reynolds",
+        "actorPhoto": "/trzgptffGvAlAT6MEu01fz47cLW.jpg",
+        "character": "Wade Wilson / Deadpool"
+      },
+      {
+        "actor": "Elizabeth Olsen",
+        "actorPhoto": "/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg",
+        "character": "Wanda Maximoff / Scarlet Witch"
+      },
+      {
+        "actor": "Anthony Hopkins",
+        "actorPhoto": "/iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg",
+        "character": "Odin (voice)"
+      },
+      {
+        "actor": "Freddie Morrison",
+        "actorPhoto": null,
+        "character": "Franklin Richards"
+      },
+      {
+        "actor": "Teyonah Parris",
+        "actorPhoto": "/mArqi5mGbKvfrNsrEEkdy0gDvGu.jpg",
+        "character": "Monica Rambeau / Photon (uncredited)"
+      },
+      {
+        "actor": "Brie Larson",
+        "actorPhoto": "/xSGvMwNNJcEQvVcjiIUTyxyMfkZ.jpg",
+        "character": "Carol Danvers / Captain Marvel (uncredited)"
+      },
+      {
+        "actor": "Benedict Cumberbatch",
+        "actorPhoto": "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg",
+        "character": "Stephen Strange / Doctor Strange (uncredited)"
+      },
+      {
+        "actor": "Benedict Wong",
+        "actorPhoto": "/yYfLyrC2CE6vBWSJfkpuVKL2POM.jpg",
+        "character": "Wong (uncredited)"
       }
     ],
     "authors": [
@@ -26652,7 +27181,7 @@
     "episodes": [],
     "posterPath": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
     "posterTint": "#130804",
-    "overviewEn": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga.",
+    "overviewEn": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. TBA.",
     "overviewAr": "فيلم قادم ضمن \"المرحلة السادسة\" من عالم مارفل السينمائي (MCU)، ويُعد خاتمة ملحمة الأكوان المتعددة.  القصة لم تُعلن بعد.",
     "providers": {},
     "providersGlobal": [],
@@ -26666,7 +27195,7 @@
     "posters": [
       "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
       "/8chwENebfUEJzZ7sMUA0nOgiCKk.jpg",
-      "/3RKYbNZ3gtRr39uDhKvBoATlPXI.jpg"
+      "/7rxOB4YFVhTr3VNVwyyGZy9oLL8.jpg"
     ],
     "backdrop": "/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
     "cast": [
@@ -26756,69 +27285,14 @@
         "character": "Steve Rogers"
       },
       {
-        "actor": "Elizabeth Olsen",
-        "actorPhoto": "/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg",
-        "character": "Wanda Maximoff/ Scarlet Witch"
+        "actor": "Robert Downey Jr.",
+        "actorPhoto": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
+        "character": "Tony Stark"
       },
       {
-        "actor": "Tom Holland",
-        "actorPhoto": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg",
-        "character": "Peter Parker/ Spider-Man"
-      },
-      {
-        "actor": "Benedict Cumberbatch",
-        "actorPhoto": "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg",
-        "character": "Steven Strange/ Dr Strange"
-      },
-      {
-        "actor": "Brie Larson",
-        "actorPhoto": "/xSGvMwNNJcEQvVcjiIUTyxyMfkZ.jpg",
-        "character": "Carol Danvers/ Captain Marvel"
-      },
-      {
-        "actor": "Iman Vellani",
-        "actorPhoto": "/ojt4pq4x9zINjgBfMEKGGtCoOaC.jpg",
-        "character": "Ms Marvel"
-      },
-      {
-        "actor": "Hailee Steinfeld",
-        "actorPhoto": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg",
-        "character": "Kate Bishop"
-      },
-      {
-        "actor": "Kathryn Newton",
-        "actorPhoto": "/3mos4oK6bps0uhQzW1L7nj5O0Gd.jpg",
-        "character": "Cassie Lang"
-      },
-      {
-        "actor": "Paul Bettany",
-        "actorPhoto": "/awlH20l93cgHOIDPNP6FCnGuIJy.jpg",
-        "character": "Vision"
-      },
-      {
-        "actor": "Chris Pratt",
-        "actorPhoto": "/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg",
-        "character": "Peter Quill/ Star-Lord"
-      },
-      {
-        "actor": "Ruaridh Mollica",
-        "actorPhoto": "/aE3QECmFfZwEsvBCrXl7JT9LMnP.jpg",
-        "character": "Tommy Maximoff/ Speed"
-      },
-      {
-        "actor": "Joe Locke",
-        "actorPhoto": "/h9yUwpFMoJhfCVZXzVmoNDDUhti.jpg",
-        "character": "Billy Maximoff/ Wiccan"
-      },
-      {
-        "actor": "Tatiana Maslany",
-        "actorPhoto": "/mVdss3kBhKiWYWFFcrdOSAAfwC0.jpg",
-        "character": "She-Hulk"
-      },
-      {
-        "actor": "Harrison Ford",
-        "actorPhoto": "/pjBMJVPpcZK23Vt1nzr1zEBTWrP.jpg",
-        "character": "Thaddeus Ross / Red Hulk"
+        "actor": "Chris Evans",
+        "actorPhoto": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
+        "character": "Nomad"
       }
     ],
     "authors": [
@@ -26911,7 +27385,6 @@
     "videos": [],
     "posters": [
       "/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
-      "/poa8dEl1lNodcIaePmIeMUgzjWM.jpg",
       "/pLtwkpq9vkl193Ce4hoMdwtKtAa.jpg",
       "/yjzwpjcarHKPRzikKldryuo2luo.jpg",
       "/qlzlNVlASmULE11U7d2LkUS1FKm.jpg",
@@ -27097,8 +27570,8 @@
     "imdbId": "tt23112594",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.134,
-    "tmdbVotes": 658,
+    "tmdbRating": 8.119,
+    "tmdbVotes": 668,
     "trailerKey": "sXKnmgmbkoE",
     "videos": [
       {
@@ -27257,7 +27730,7 @@
       {
         "actor": "T'Nia Miller",
         "actorPhoto": "/rNsPJGkQz2yMbqcrWQCdGxq7t20.jpg",
-        "character": "Jocasta / The Butcherbird"
+        "character": "The Butcherbird / Jocasta"
       },
       {
         "actor": "Jonathan Sayer",
@@ -27282,12 +27755,12 @@
       {
         "actor": "Mary McDonnell",
         "actorPhoto": "/qqdaaFLEPXbB8thVJJkYJ4WoAuj.jpg",
-        "character": "Katerina Wells (archive footage) / Katerina Wells"
+        "character": "Katerina Wells / Katerina Wells (archive footage)"
       },
       {
         "actor": "Elizabeth Olsen",
         "actorPhoto": "/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg",
-        "character": "Wanda Maximoff / The Scarlet Witch (uncredited) / Wanda Maximoff / Scarlet Witch (archive footage) (uncredited)"
+        "character": "Wanda Maximoff / Scarlet Witch (archive footage) (uncredited) / Wanda Maximoff / The Scarlet Witch (uncredited)"
       },
       {
         "actor": "Nicola Alexis",
@@ -27302,17 +27775,17 @@
       {
         "actor": "Ame Marie Barnett",
         "actorPhoto": null,
-        "character": "Database Bot / Female Bot / Female Bot"
+        "character": "Female Bot / Database Bot / Female Bot"
       },
       {
         "actor": "Jamie Pouw",
         "actorPhoto": null,
-        "character": "Cybersecurity Bot / Male Bot / Male Bot"
+        "character": "Male Bot / Cybersecurity Bot / Male Bot"
       },
       {
         "actor": "Jett Klyne",
         "actorPhoto": "/6F7fGR6iQFzKNFfHCCYZbg82Alk.jpg",
-        "character": "Billy (archive footage) (uncredited) / Tommy (archive footage) (uncredited)"
+        "character": "Tommy (archive footage) (uncredited) / Billy (archive footage) (uncredited)"
       },
       {
         "actor": "Julian Hilliard",
@@ -27480,8 +27953,8 @@
     "imdbId": "tt22084616",
     "rtScore": 90,
     "metacritic": 66,
-    "tmdbRating": 8.417,
-    "tmdbVotes": 7638,
+    "tmdbRating": 8.41,
+    "tmdbVotes": 7697,
     "trailerKey": "P3uI5sLosKU",
     "videos": [
       {
@@ -28297,7 +28770,7 @@
       "Destin Daniel Cretton"
     ],
     "authorPhotos": [
-      "/wtA2EtkvCyxu4oWECzqAF7G8IZH.jpg"
+      "/s8uAUG9egZlRIU0PKNkTkIz9E6g.jpg"
     ],
     "authorRole": "director",
     "genres": [
@@ -28368,7 +28841,7 @@
     "rtScore": 90,
     "metacritic": 73,
     "tmdbRating": 7.365,
-    "tmdbVotes": 21973,
+    "tmdbVotes": 21986,
     "trailerKey": "t06RUxPbp_c",
     "videos": [
       {
@@ -28447,7 +28920,7 @@
       },
       {
         "actor": "Gerry Becker",
-        "actorPhoto": "/il1r1Iym5WFJyo8SQon60aqu4nC.jpg",
+        "actorPhoto": "/qU9Zh8AFTgAIx623j5bFb3Lba7L.jpg",
         "character": "Maximilian Fargas"
       },
       {
@@ -28557,7 +29030,7 @@
       },
       {
         "actor": "Sally Levi",
-        "actorPhoto": "/kkh90Vy1CDD2lxWzZgFgNOcDDUW.jpg",
+        "actorPhoto": null,
         "character": "Girl on Bus"
       },
       {
@@ -28684,8 +29157,8 @@
     "imdbId": "tt0316654",
     "rtScore": 93,
     "metacritic": 83,
-    "tmdbRating": 7.344,
-    "tmdbVotes": 17368,
+    "tmdbRating": 7.345,
+    "tmdbVotes": 17381,
     "trailerKey": "CA5vsCnLm34",
     "videos": [
       {
@@ -28827,7 +29300,7 @@
       },
       {
         "actor": "Joel McHale",
-        "actorPhoto": "/7iwIiaYhIPaiAyiaZOc2Gl1ZAY4.jpg",
+        "actorPhoto": "/jFtqHLCrmGSIJtwdxloO3KM98iC.jpg",
         "character": "Mr. Jacks"
       },
       {
@@ -28914,6 +29387,11 @@
         "actor": "Donnell Rawlings",
         "actorPhoto": "/aX3heIwidVKia6xjqib6pPsjzkY.jpg",
         "character": "Pizza \"Heist\" Witness"
+      },
+      {
+        "actor": "Dan Callahan",
+        "actorPhoto": "/anDbPDbFeftVrnlirB3VQVfwsYT.jpg",
+        "character": "'Jack'"
       }
     ],
     "authors": [
@@ -28990,8 +29468,8 @@
     "imdbId": "tt0413300",
     "rtScore": 62,
     "metacritic": 59,
-    "tmdbRating": 6.49,
-    "tmdbVotes": 16159,
+    "tmdbRating": 6.491,
+    "tmdbVotes": 16169,
     "trailerKey": "e5wUilOeOmg",
     "videos": [
       {
@@ -29319,7 +29797,7 @@
     "rtScore": 71,
     "metacritic": 66,
     "tmdbRating": 6.769,
-    "tmdbVotes": 19505,
+    "tmdbVotes": 19515,
     "trailerKey": "WLxul0Vzuhk",
     "videos": [
       {
@@ -29569,6 +30047,11 @@
         "actor": "Tia Texada",
         "actorPhoto": "/jmGqtKYkYnZCOHIW6lgrIwWy4lp.jpg",
         "character": "Sheila (Subway)"
+      },
+      {
+        "actor": "Michael Massee",
+        "actorPhoto": "/swlvVVcDhaJztxr3fgB04YGoX6I.jpg",
+        "character": "Man in the Shadows"
       }
     ],
     "authors": [
@@ -29646,7 +30129,7 @@
     "rtScore": 51,
     "metacritic": 53,
     "tmdbRating": 6.568,
-    "tmdbVotes": 15094,
+    "tmdbVotes": 15103,
     "trailerKey": "DlM2CWNTQ84",
     "videos": [
       {
@@ -29929,6 +30412,21 @@
         "actor": "Stan Lee",
         "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
         "character": "Graduation Guest"
+      },
+      {
+        "actor": "Chris Cooper",
+        "actorPhoto": "/sJKghcu9wRDIvKM0cI7kqNXYRfS.jpg",
+        "character": "Norman Osborn (uncredited)"
+      },
+      {
+        "actor": "Denis Leary",
+        "actorPhoto": "/ph4hP11V1GpiOegnSklflqdo62G.jpg",
+        "character": "Captain Stacy (uncredited)"
+      },
+      {
+        "actor": "Martin Sheen",
+        "actorPhoto": "/m2Y3Q0uyuW6htrn2W9UWCWMkpZu.jpg",
+        "character": "Uncle Ben (uncredited)"
       }
     ],
     "authors": [
@@ -30000,8 +30498,8 @@
     "imdbId": "tt4633694",
     "rtScore": 97,
     "metacritic": 87,
-    "tmdbRating": 8.404,
-    "tmdbVotes": 18455,
+    "tmdbRating": 8.4,
+    "tmdbVotes": 18469,
     "trailerKey": "tg52up16eq0",
     "videos": [
       {
@@ -30050,12 +30548,12 @@
     "posters": [
       "/jk0MWRYsBopeb10D2aAJewRYWyk.jpg",
       "/l6eM38XDOO0IqsntxkOGJUkiKdA.jpg",
+      "/oAfECUSpt84u9dR2747xzfpV3KX.jpg",
       "/k08eAedr7nUQTLf7btIaO3eXk1l.jpg",
       "/2CEJYEDI6xNdeN49YCbPNFCANlV.jpg",
       "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
       "/3cZn1k8x0bikrDKEy9ZKJ6Vdj30.jpg",
-      "/53Dg9uAvLjXMkAk4rFxHzdONwy6.jpg",
-      "/oAfECUSpt84u9dR2747xzfpV3KX.jpg"
+      "/53Dg9uAvLjXMkAk4rFxHzdONwy6.jpg"
     ],
     "backdrop": "/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
     "cast": [
@@ -30071,7 +30569,7 @@
       },
       {
         "actor": "Hailee Steinfeld",
-        "actorPhoto": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg",
+        "actorPhoto": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg",
         "character": "Gwen Stacy (voice)"
       },
       {
@@ -30238,11 +30736,6 @@
         "actor": "Post Malone",
         "actorPhoto": "/njd07ZCMVL81CZFPPU8vs7cVyq0.jpg",
         "character": "Brooklyn Bystander (voice)"
-      },
-      {
-        "actor": "Cliff Robertson",
-        "actorPhoto": "/8pH2RWCPtXKzT9P33MbzgnzPlF0.jpg",
-        "character": "Uncle Ben"
       }
     ],
     "authors": [
@@ -30292,8 +30785,8 @@
     "imdbId": "tt9362722",
     "rtScore": 95,
     "metacritic": 86,
-    "tmdbRating": 8.343,
-    "tmdbVotes": 9709,
+    "tmdbRating": 8.344,
+    "tmdbVotes": 9721,
     "trailerKey": "yFrxzaBLDQM",
     "videos": [
       {
@@ -30627,14 +31120,14 @@
       }
     ],
     "posters": [
-      "/igFOJA8TY1K7l8KwSq75yXK8N6L.jpg",
       "/uc5U4GCZu9Z2Zb3yqk5fZfLwawR.jpg",
+      "/igFOJA8TY1K7l8KwSq75yXK8N6L.jpg",
       "/gtngzBAmyHMCV2rMCqE2WHd0KDJ.jpg",
-      "/okQzkB2VtM1HZU8oqPL4boeSiGi.jpg",
       "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+      "/okQzkB2VtM1HZU8oqPL4boeSiGi.jpg",
       "/zknrogDlwcmaz3yHkA3yEhy005t.jpg",
-      "/jN1tz3Z10gUOdb11iPwQd6JBlms.jpg",
-      "/zNaOwmI4mJfaXbX9UwoHMQH0fdG.jpg"
+      "/2DAlwQVzW89uFBtLiW52M5mAGXR.jpg",
+      "/jN1tz3Z10gUOdb11iPwQd6JBlms.jpg"
     ],
     "backdrop": "/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
     "cast": [
@@ -30645,7 +31138,7 @@
       },
       {
         "actor": "Hailee Steinfeld",
-        "actorPhoto": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg",
+        "actorPhoto": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg",
         "character": "Gwen Stacy (voice)"
       },
       {
@@ -30837,16 +31330,36 @@
         "actor": "Peggy Lu",
         "actorPhoto": "/ng5eaDcOf9kSwIYGNmwF9wEfIHp.jpg",
         "character": "Mrs. Chen (uncredited)"
+      },
+      {
+        "actor": "Cliff Robertson",
+        "actorPhoto": "/8pH2RWCPtXKzT9P33MbzgnzPlF0.jpg",
+        "character": "Uncle Ben (archive footage) (uncredited)"
+      },
+      {
+        "actor": "Tobey Maguire",
+        "actorPhoto": "/s6PwSvq6gC7PGEjIku69tPbvR8M.jpg",
+        "character": "Peter Parker / Spider-Man (archive footage) (uncredited)"
+      },
+      {
+        "actor": "Denis Leary",
+        "actorPhoto": "/ph4hP11V1GpiOegnSklflqdo62G.jpg",
+        "character": "George Stacy (archive footage) (uncredited)"
+      },
+      {
+        "actor": "Andrew Garfield",
+        "actorPhoto": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg",
+        "character": "Peter Parker / Spider-Man (archive footage) (uncredited)"
       }
     ],
     "authors": [
-      "Justin K. Thompson",
       "Kemp Powers",
+      "Justin K. Thompson",
       "Joaquim Dos Santos"
     ],
     "authorPhotos": [
-      "/mRMi8Q2fmlfbDYkE7A63gzFtGsZ.jpg",
       "/oE4TcENMQw25t4UTAjrnl0m4JyH.jpg",
+      "/mRMi8Q2fmlfbDYkE7A63gzFtGsZ.jpg",
       "/w45GPb3cW6TqPw4FxB5Hc6zzAwx.jpg"
     ],
     "authorRole": "director",
@@ -30896,6 +31409,13 @@
         "type": "Trailer",
         "official": true,
         "publishedAt": "2026-12-07T08:01:15.000Z"
+      },
+      {
+        "key": "DQj_jLonmMo",
+        "name": "Thank You for helping the trailer break records with 550 M+ views",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2026-12-17T04:59:15.000Z"
       }
     ],
     "posters": [
@@ -30905,8 +31425,8 @@
       "/7j03O1XEdvYUxN2oWXOxjEJicwN.jpg",
       "/tAkHkJlNwDa5My9WMcIX93schqi.jpg",
       "/46bNLJbgzffVEY3BHDeuCQ1jW4z.jpg",
-      "/4wfZUzo1dK4cYTlIg7i17qAdwyP.jpg",
-      "/oGw4Ynq9pOuz27qMwhUQ5bsirbm.jpg"
+      "/oGw4Ynq9pOuz27qMwhUQ5bsirbm.jpg",
+      "/gVsZ1O1LWJH4fzKCDb1VeuluYcZ.jpg"
     ],
     "backdrop": "/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
     "cast": [
@@ -30932,7 +31452,7 @@
       },
       {
         "actor": "Hailee Steinfeld",
-        "actorPhoto": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg",
+        "actorPhoto": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg",
         "character": "Gwen Stacy (voice)"
       },
       {
@@ -31136,8 +31656,8 @@
     "imdbId": "tt30460310",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.247,
-    "tmdbVotes": 975,
+    "tmdbRating": 8.248,
+    "tmdbVotes": 977,
     "trailerKey": "e5QW457407U",
     "videos": [
       {
@@ -31285,7 +31805,7 @@
       {
         "actor": "David De La Barcena",
         "actorPhoto": "/38hto9379CamebuJVe20IfWORNX.jpg",
-        "character": "Diner Newsie #2 / Newsie #2"
+        "character": "Newsie #2 / Diner Newsie #2"
       },
       {
         "actor": "Amy Aquino",
@@ -31399,7 +31919,7 @@
       },
       {
         "actor": "Larry Herron",
-        "actorPhoto": "/mihVPLvkS7AQynQM81i4hPXiysJ.jpg",
+        "actorPhoto": "/t00pW9cQ50OEuivE8QDYmEXHI5A.jpg",
         "character": "Good Samaritan Busboy"
       },
       {
@@ -31655,7 +32175,7 @@
     "rtScore": 31,
     "metacritic": 35,
     "tmdbRating": 6.818,
-    "tmdbVotes": 17926,
+    "tmdbVotes": 17934,
     "trailerKey": "xLCn88bfW1o",
     "videos": [
       {
@@ -31910,6 +32430,21 @@
         "actor": "Stan Lee",
         "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
         "character": "Dapper Dog Walker"
+      },
+      {
+        "actor": "Ron Cephas Jones",
+        "actorPhoto": "/lT5Jl1jgZVPWZdEeFHGN1G0Yc9A.jpg",
+        "character": "Jack"
+      },
+      {
+        "actor": "Shameik Moore",
+        "actorPhoto": "/ovUKfVOwJ7CadEHaG3NDsfA5xRq.jpg",
+        "character": "Miles Morales / Spider-Man (voice) (uncredited)"
+      },
+      {
+        "actor": "Jake Johnson",
+        "actorPhoto": "/3UNfW2qZgRkW81neNVfQvaRC92K.jpg",
+        "character": "Peter Parker / Spider-Man (voice) (uncredited)"
       }
     ],
     "authors": [
@@ -31936,7 +32471,11 @@
     "overviewAr": "في الوقت الذي يجتهد فيه \"إيدي بروك\" و\"فينوم\" لخوض غمار علاقتهما الشائكة، يظهر تهديد جديد من القاتل المتسلسل \"كليتوس كاسادي\" وكائن فضائي جديد مُعايش.",
     "providers": {
       "AE": [
+        "Shahid VIP",
         "TOD"
+      ],
+      "SA": [
+        "Shahid VIP"
       ],
       "KW": [
         "TOD"
@@ -31948,6 +32487,7 @@
         "TOD"
       ],
       "EG": [
+        "Shahid VIP",
         "TOD"
       ],
       "GB": [
@@ -31966,6 +32506,7 @@
       "Disney+",
       "Netflix",
       "Prime Video",
+      "Shahid",
       "HBO Max",
       "StarzPlay",
       "Apple TV",
@@ -31974,8 +32515,8 @@
     "imdbId": "tt7097896",
     "rtScore": 58,
     "metacritic": 49,
-    "tmdbRating": 6.712,
-    "tmdbVotes": 11664,
+    "tmdbRating": 6.711,
+    "tmdbVotes": 11669,
     "trailerKey": "GVwq2HlKYpE",
     "videos": [
       {
@@ -32239,6 +32780,16 @@
         "actor": "Eric Sigmundsson",
         "actorPhoto": "/25d39zqpgnuCOi7FXnVZfgA2vk7.jpg",
         "character": "Startled Witness"
+      },
+      {
+        "actor": "J.K. Simmons",
+        "actorPhoto": "/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg",
+        "character": "J. Jonah Jameson (uncredited)"
+      },
+      {
+        "actor": "Tom Holland",
+        "actorPhoto": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg",
+        "character": "Peter Parker / Spider-Man (uncredited)"
       }
     ],
     "authors": [
@@ -32270,7 +32821,8 @@
         "Shahid VIP"
       ],
       "SA": [
-        "STARZPLAY"
+        "STARZPLAY",
+        "Shahid VIP"
       ],
       "EG": [
         "STARZPLAY",
@@ -32298,8 +32850,8 @@
     "imdbId": "tt16366836",
     "rtScore": 40,
     "metacritic": 41,
-    "tmdbRating": 6.656,
-    "tmdbVotes": 4750,
+    "tmdbRating": 6.655,
+    "tmdbVotes": 4755,
     "trailerKey": "FKBN1qAzW3s",
     "videos": [
       {
@@ -32631,8 +33183,8 @@
     "imdbId": "tt5108870",
     "rtScore": 15,
     "metacritic": 35,
-    "tmdbRating": 5.884,
-    "tmdbVotes": 5122,
+    "tmdbRating": 5.883,
+    "tmdbVotes": 5128,
     "trailerKey": "wG2TjtueeSU",
     "videos": [
       {
@@ -32894,12 +33446,10 @@
         "Netflix"
       ],
       "AE": [
-        "Netflix",
-        "Shahid VIP"
+        "Netflix"
       ],
       "SA": [
-        "Netflix",
-        "Shahid VIP"
+        "Netflix"
       ],
       "KW": [
         "Netflix"
@@ -32911,8 +33461,7 @@
         "Netflix"
       ],
       "EG": [
-        "Netflix",
-        "Shahid VIP"
+        "Netflix"
       ],
       "US": [
         "Disney Plus",
@@ -32925,7 +33474,6 @@
       "Disney+",
       "Netflix",
       "Prime Video",
-      "Shahid",
       "HBO Max",
       "TOD"
     ],
@@ -33054,7 +33602,7 @@
       },
       {
         "actor": "Sydney Sweeney",
-        "actorPhoto": "/OR7qGVoyVc5CdVn0N4pnA98Cxq.jpg",
+        "actorPhoto": "/qYiaSl0Eb7G3VaxOg8PxExCFwon.jpg",
         "character": "Julia Cornwall"
       },
       {
@@ -33228,10 +33776,12 @@
     "providers": {
       "AE": [
         "STARZPLAY",
+        "Shahid VIP",
         "TOD"
       ],
       "SA": [
-        "STARZPLAY"
+        "STARZPLAY",
+        "Shahid VIP"
       ],
       "KW": [
         "TOD"
@@ -33240,7 +33790,8 @@
         "TOD"
       ],
       "EG": [
-        "STARZPLAY"
+        "STARZPLAY",
+        "Shahid VIP"
       ],
       "GB": [
         "Netflix"
@@ -33254,6 +33805,7 @@
       "Disney+",
       "Netflix",
       "Prime Video",
+      "Shahid",
       "HBO Max",
       "StarzPlay",
       "TOD"
@@ -33261,8 +33813,8 @@
     "imdbId": "tt8790086",
     "rtScore": 15,
     "metacritic": 35,
-    "tmdbRating": 6.391,
-    "tmdbVotes": 2643,
+    "tmdbRating": 6.4,
+    "tmdbVotes": 2645,
     "trailerKey": "hR1-ihzff3I",
     "videos": [
       {
@@ -33649,8 +34201,8 @@
     "imdbId": "tt0120667",
     "rtScore": 28,
     "metacritic": 40,
-    "tmdbRating": 5.816,
-    "tmdbVotes": 10429,
+    "tmdbRating": 5.817,
+    "tmdbVotes": 10432,
     "trailerKey": "QIx2jkXYu34",
     "videos": [
       {
@@ -33916,8 +34468,8 @@
     "imdbId": "tt0486576",
     "rtScore": 37,
     "metacritic": 45,
-    "tmdbRating": 5.64,
-    "tmdbVotes": 8750,
+    "tmdbRating": 5.641,
+    "tmdbVotes": 8752,
     "trailerKey": "7whodtti908",
     "videos": [
       {
@@ -34192,8 +34744,8 @@
     "imdbId": "tt1502712",
     "rtScore": 9,
     "metacritic": 27,
-    "tmdbRating": 4.4,
-    "tmdbVotes": 6671,
+    "tmdbRating": 4.433,
+    "tmdbVotes": 6674,
     "trailerKey": "AAgnQdiZFsQ",
     "videos": [
       {
@@ -34232,7 +34784,7 @@
     "cast": [
       {
         "actor": "Miles Teller",
-        "actorPhoto": "/kDf3sW3USjEBDQ3Ua7lbwOfwty6.jpg",
+        "actorPhoto": "/aNXCuzvek1uLhI7TzCFNQ4E1MYJ.jpg",
         "character": "Reed Richards"
       },
       {
@@ -34560,8 +35112,8 @@
     "imdbId": "tt3322312",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.173,
-    "tmdbVotes": 5567,
+    "tmdbRating": 8.172,
+    "tmdbVotes": 5569,
     "trailerKey": "jAy6NJ_D5vU",
     "videos": [
       {
@@ -34819,7 +35371,7 @@
       {
         "actor": "Mike Carlsen",
         "actorPhoto": "/vNyerwtRb3PgGnBOb5G1VjXNf1E.jpg",
-        "character": "Police Officer #2 / Police Officer #3"
+        "character": "Police Officer #3 / Police Officer #2"
       },
       {
         "actor": "Lauren Lim Jackson",
@@ -34829,7 +35381,7 @@
       {
         "actor": "Logan Crawford",
         "actorPhoto": "/bJhvtiLihpOwMVZsslqSDSNG8Je.jpg",
-        "character": "Reporter #1 / Reporter #2"
+        "character": "Reporter #2 / Reporter #1"
       },
       {
         "actor": "Eboni Booth",
@@ -34908,7 +35460,7 @@
       },
       {
         "actor": "George R. Sheffey",
-        "actorPhoto": "/hT5fO04i3mEPB6rhcCoRXuCNlHn.jpg",
+        "actorPhoto": null,
         "character": "Prosecutor"
       },
       {
@@ -35256,8 +35808,8 @@
     "imdbId": "tt2357547",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.5,
-    "tmdbVotes": 2809,
+    "tmdbRating": 7.464,
+    "tmdbVotes": 2811,
     "trailerKey": "nWHUjuJ8zxE",
     "videos": [
       {
@@ -35930,8 +36482,8 @@
     "imdbId": "tt3322312",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.173,
-    "tmdbVotes": 5567,
+    "tmdbRating": 8.172,
+    "tmdbVotes": 5569,
     "trailerKey": "jAy6NJ_D5vU",
     "videos": [
       {
@@ -36626,8 +37178,8 @@
     "imdbId": "tt3322314",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.902,
-    "tmdbVotes": 2161,
+    "tmdbRating": 6.899,
+    "tmdbVotes": 2164,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -36775,7 +37327,7 @@
       {
         "actor": "Clifton Cutrary",
         "actorPhoto": null,
-        "character": "Teenage Carl / Teenage Carl Lucas"
+        "character": "Teenage Carl Lucas / Teenage Carl"
       },
       {
         "actor": "Clark Jackson",
@@ -36830,7 +37382,7 @@
       {
         "actor": "Lynn Marocola",
         "actorPhoto": null,
-        "character": "NYPD Police Officer (uncredited) / FDNY Paramedic (uncredited)"
+        "character": "FDNY Paramedic (uncredited) / NYPD Police Officer (uncredited)"
       },
       {
         "actor": "Jermel Howard",
@@ -36855,7 +37407,7 @@
       {
         "actor": "Elijah Boothe",
         "actorPhoto": "/zzoElvWBrbcfYME2GPxkiZy07U2.jpg",
-        "character": "Young Cottonmouth / Young Adult Cottonmouth"
+        "character": "Young Adult Cottonmouth / Young Cottonmouth"
       },
       {
         "actor": "Edwin Freeman",
@@ -36915,7 +37467,7 @@
       {
         "actor": "Tristan Laurence Perez",
         "actorPhoto": "/4DdX5gKi6c97II2kJPSK1ueacW6.jpg",
-        "character": "Male Reporter / Reporter 1"
+        "character": "Reporter 1 / Male Reporter"
       },
       {
         "actor": "Brad Fraizer",
@@ -37272,8 +37824,8 @@
     "imdbId": "tt3322310",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.495,
-    "tmdbVotes": 2818,
+    "tmdbRating": 6.492,
+    "tmdbVotes": 2820,
     "trailerKey": "f9OKL5no-S0",
     "videos": [
       {
@@ -38337,8 +38889,8 @@
     "imdbId": "tt5675620",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.155,
-    "tmdbVotes": 3490,
+    "tmdbRating": 8.156,
+    "tmdbVotes": 3491,
     "trailerKey": "sDp4AuNen0Y",
     "videos": [
       {
@@ -38851,8 +39403,8 @@
     "imdbId": "tt2357547",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.5,
-    "tmdbVotes": 2809,
+    "tmdbRating": 7.464,
+    "tmdbVotes": 2811,
     "trailerKey": "nWHUjuJ8zxE",
     "videos": [
       {
@@ -38948,7 +39500,7 @@
       },
       {
         "actor": "Kevin Chacon",
-        "actorPhoto": "/dutqfewqwxmCMFEAoQoj6Egz5vr.jpg",
+        "actorPhoto": "/2Fjp73IyOUNqL1ZtutrUbLWHeE0.jpg",
         "character": "Vido Arocho"
       },
       {
@@ -39525,8 +40077,8 @@
     "imdbId": "tt3322314",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.902,
-    "tmdbVotes": 2161,
+    "tmdbRating": 6.899,
+    "tmdbVotes": 2164,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -39599,7 +40151,7 @@
       {
         "actor": "Reg E. Cathey",
         "actorPhoto": "/cgyJJQUdbK4S7ihkL9hgIIwutk3.jpg",
-        "character": "James Lucas (voice) / James Lucas"
+        "character": "James Lucas / James Lucas (voice)"
       },
       {
         "actor": "Peter Jay Fernandez",
@@ -39659,7 +40211,7 @@
       {
         "actor": "Jamar Greene",
         "actorPhoto": "/r1dhuNDEP9Ic1mHGBfRelgk54oc.jpg",
-        "character": "Goon / Goon One"
+        "character": "Goon One / Goon"
       },
       {
         "actor": "Rosario Dawson",
@@ -40150,8 +40702,8 @@
     "imdbId": "tt3322310",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.495,
-    "tmdbVotes": 2818,
+    "tmdbRating": 6.492,
+    "tmdbVotes": 2820,
     "trailerKey": "f9OKL5no-S0",
     "videos": [
       {
@@ -40281,7 +40833,7 @@
       {
         "actor": "Andrew Cao",
         "actorPhoto": null,
-        "character": "Liu / Security Chief Liu"
+        "character": "Security Chief Liu / Liu"
       },
       {
         "actor": "Sky Lakota-Lynch",
@@ -40311,7 +40863,7 @@
       {
         "actor": "Stephen Lin",
         "actorPhoto": "/ra6LO6SfU5RI9oaZQCzX91M1iMH.jpg",
-        "character": "Golden Tiger Soldier / Hatchet Soldier"
+        "character": "Hatchet Soldier / Golden Tiger Soldier"
       },
       {
         "actor": "Marcus Ho",
@@ -40321,7 +40873,7 @@
       {
         "actor": "James Tam",
         "actorPhoto": "/sjppWDCJyzDK3GF6ukizPtoMWov.jpg",
-        "character": "Golden Tiger / Golden Tiger Soldier"
+        "character": "Golden Tiger Soldier / Golden Tiger"
       },
       {
         "actor": "Chil Kong",
@@ -40331,7 +40883,7 @@
       {
         "actor": "Jeremy Lanuti",
         "actorPhoto": null,
-        "character": "12 Year Old Danny / 13 Year Old Danny"
+        "character": "13 Year Old Danny / 12 Year Old Danny"
       },
       {
         "actor": "Shiv Pai",
@@ -40678,8 +41230,8 @@
     "imdbId": "tt3322312",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.173,
-    "tmdbVotes": 5567,
+    "tmdbRating": 8.172,
+    "tmdbVotes": 5569,
     "trailerKey": "jAy6NJ_D5vU",
     "videos": [
       {
@@ -40887,7 +41439,7 @@
       {
         "actor": "John Francis McNamara",
         "actorPhoto": null,
-        "character": "Uncle Timmy / Uncle Timmy Nelson"
+        "character": "Uncle Timmy Nelson / Uncle Timmy"
       },
       {
         "actor": "Deirdre O'Connell",
@@ -40922,7 +41474,7 @@
       {
         "actor": "Jarrett Worley",
         "actorPhoto": "/n5o572pwX903j9G4usKEf4ZHmQG.jpg",
-        "character": "Dry Cleaner / Kidnapper / Kidnapper"
+        "character": "Kidnapper / Dry Cleaner / Kidnapper"
       },
       {
         "actor": "Anne Carney",
@@ -40947,7 +41499,7 @@
       {
         "actor": "Lee Tergesen",
         "actorPhoto": "/qAldK2CeBVzeRZ9sqTd3zU9SiU1.jpg",
-        "character": "Paxton Page / Paxton Page (voice)"
+        "character": "Paxton Page (voice) / Paxton Page"
       },
       {
         "actor": "Kimberli Flores",
@@ -40967,12 +41519,12 @@
       {
         "actor": "Anthony Salvador Lewis",
         "actorPhoto": "/eX8g5VELDi9QetioYR3pQmS4Ovl.jpg",
-        "character": "Reporter #2 / Reporter #3"
+        "character": "Reporter #3 / Reporter #2"
       },
       {
         "actor": "Marlie Hall",
         "actorPhoto": "/oWfmoYcYNTi88KcsU2JAbE1o9pv.jpg",
-        "character": "News Reporter / Reporter #1"
+        "character": "Reporter #1 / News Reporter"
       },
       {
         "actor": "Annabella Sciorra",
@@ -41374,8 +41926,8 @@
     "imdbId": "tt5675620",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.155,
-    "tmdbVotes": 3490,
+    "tmdbRating": 8.156,
+    "tmdbVotes": 3491,
     "trailerKey": "sDp4AuNen0Y",
     "videos": [
       {
@@ -42028,8 +42580,8 @@
     "imdbId": "tt2357547",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.5,
-    "tmdbVotes": 2809,
+    "tmdbRating": 7.464,
+    "tmdbVotes": 2811,
     "trailerKey": "nWHUjuJ8zxE",
     "videos": [
       {
@@ -42151,7 +42703,7 @@
       {
         "actor": "Lynn Marocola",
         "actorPhoto": null,
-        "character": "FDNY Paramedic (uncredited) / NYPD Officer (uncredited)"
+        "character": "NYPD Officer (uncredited) / FDNY Paramedic (uncredited)"
       },
       {
         "actor": "John Benjamin Hickey",
@@ -42179,8 +42731,8 @@
         "character": "Gor"
       },
       {
-        "actor": "Michael Rosen",
-        "actorPhoto": "/7W8gkCP0CrczyZ4qbG4GzLK3jrn.jpg",
+        "actor": "Michael Hsu Rosen",
+        "actorPhoto": "/aY5wkfRgXYVdeG8E8qpKOBlfpau.jpg",
         "character": "Laurent Lyonne"
       },
       {
@@ -42235,7 +42787,7 @@
       },
       {
         "actor": "Kevin Chacon",
-        "actorPhoto": "/dutqfewqwxmCMFEAoQoj6Egz5vr.jpg",
+        "actorPhoto": "/2Fjp73IyOUNqL1ZtutrUbLWHeE0.jpg",
         "character": "Vido Arocho"
       },
       {
@@ -42616,7 +43168,7 @@
     "rtScore": 86,
     "metacritic": 65,
     "tmdbRating": 7.31,
-    "tmdbVotes": 14172,
+    "tmdbVotes": 14183,
     "trailerKey": "2BAYQD_j6Xc",
     "videos": [
       {
@@ -42908,6 +43460,16 @@
         "actor": "Juan Herrera",
         "actorPhoto": "/u4hjLfDwT5EQGDpFYA1Ja0iEPF7.jpg",
         "character": "Airport Worker"
+      },
+      {
+        "actor": "Hugh Jackman",
+        "actorPhoto": "/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg",
+        "character": "Logan / Wolverine (uncredited)"
+      },
+      {
+        "actor": "Josh Ramsay",
+        "actorPhoto": "/34ewFOKIbIbtL839725RTBZEmYb.jpg",
+        "character": "Banshee (voice) (uncredited)"
       }
     ],
     "authors": [
@@ -42948,7 +43510,7 @@
     "rtScore": 37,
     "metacritic": 40,
     "tmdbRating": 6.303,
-    "tmdbVotes": 11811,
+    "tmdbVotes": 11816,
     "trailerKey": "8TQ-gD4UCmI",
     "videos": [
       {
@@ -43177,6 +43739,11 @@
         "actor": "Tahyna Tozzi MacManus",
         "actorPhoto": "/m372xljHsDRe20eMCXTKACNfD65.jpg",
         "character": "Kayla's Sister / Emma"
+      },
+      {
+        "actor": "Patrick Stewart",
+        "actorPhoto": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg",
+        "character": "Charles Xavier / Professor X (uncredited)"
       }
     ],
     "authors": [
@@ -43217,7 +43784,7 @@
     "rtScore": 82,
     "metacritic": 64,
     "tmdbRating": 7.027,
-    "tmdbVotes": 12879,
+    "tmdbVotes": 12895,
     "trailerKey": "s4Wqw8tqgdM",
     "videos": [
       {
@@ -43247,7 +43814,7 @@
       },
       {
         "actor": "Patrick Stewart",
-        "actorPhoto": "/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg",
+        "actorPhoto": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg",
         "character": "Xavier"
       },
       {
@@ -43262,7 +43829,7 @@
       },
       {
         "actor": "James Marsden",
-        "actorPhoto": "/lf7OnfKZnMgNh9b98764tqSocGK.jpg",
+        "actorPhoto": "/gmM9kCBzMeSGmkVXJGAkm25i9pe.jpg",
         "character": "Cyclops"
       },
       {
@@ -43496,8 +44063,8 @@
     "imdbId": "tt0290334",
     "rtScore": 85,
     "metacritic": 68,
-    "tmdbRating": 7.05,
-    "tmdbVotes": 11491,
+    "tmdbRating": 7,
+    "tmdbVotes": 11498,
     "trailerKey": "yVzqz_zpP20",
     "videos": [
       {
@@ -43549,14 +44116,14 @@
     "backdrop": "/s8ftvFvafWWEhApISamHx32bx6h.jpg",
     "cast": [
       {
+        "actor": "Patrick Stewart",
+        "actorPhoto": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg",
+        "character": "Professor Charles Xavier"
+      },
+      {
         "actor": "Hugh Jackman",
         "actorPhoto": "/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg",
         "character": "Logan / Wolverine"
-      },
-      {
-        "actor": "Patrick Stewart",
-        "actorPhoto": "/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg",
-        "character": "Professor Charles Xavier"
       },
       {
         "actor": "Ian McKellen",
@@ -43564,14 +44131,9 @@
         "character": "Erik Lehnsherr / Magneto"
       },
       {
-        "actor": "James Marsden",
-        "actorPhoto": "/lf7OnfKZnMgNh9b98764tqSocGK.jpg",
-        "character": "Scott Summers / Cyclops"
-      },
-      {
-        "actor": "Brian Cox",
-        "actorPhoto": "/scSjbFCTRngXlkJRoKptM5kQGw7.jpg",
-        "character": "William Stryker"
+        "actor": "Halle Berry",
+        "actorPhoto": "/84HRDZodRCuBSpYGSc3ow8WucI4.jpg",
+        "character": "Ororo Munroe / Storm"
       },
       {
         "actor": "Famke Janssen",
@@ -43579,9 +44141,19 @@
         "character": "Jean Grey"
       },
       {
-        "actor": "Halle Berry",
-        "actorPhoto": "/84HRDZodRCuBSpYGSc3ow8WucI4.jpg",
-        "character": "Ororo Munroe / Storm"
+        "actor": "James Marsden",
+        "actorPhoto": "/gmM9kCBzMeSGmkVXJGAkm25i9pe.jpg",
+        "character": "Scott Summers / Cyclops"
+      },
+      {
+        "actor": "Rebecca Romijn",
+        "actorPhoto": "/doqFBHNbNhoLF9RX9SYPqwu1mvd.jpg",
+        "character": "Raven Darkholme / Mystique / Grace"
+      },
+      {
+        "actor": "Brian Cox",
+        "actorPhoto": "/scSjbFCTRngXlkJRoKptM5kQGw7.jpg",
+        "character": "William Stryker"
       },
       {
         "actor": "Alan Cumming",
@@ -43589,14 +44161,9 @@
         "character": "Kurt Wagner / Nightcrawler"
       },
       {
-        "actor": "Aaron Stanford",
-        "actorPhoto": "/xt2c0vdTb6UmSFq6fl09iCcIFve.jpg",
-        "character": "John Allerdyce / Pyro"
-      },
-      {
-        "actor": "Rebecca Romijn",
-        "actorPhoto": "/doqFBHNbNhoLF9RX9SYPqwu1mvd.jpg",
-        "character": "Raven Darkholme / Mystique"
+        "actor": "Bruce Davison",
+        "actorPhoto": "/41JtouCUhnnBwWmdsemPydtk3FB.jpg",
+        "character": "Senator Kelly"
       },
       {
         "actor": "Shawn Ashmore",
@@ -43604,9 +44171,9 @@
         "character": "Bobby Drake / Ice Man"
       },
       {
-        "actor": "Anna Paquin",
-        "actorPhoto": "/5FjBCsn3kujldP8LizoCrc3hsHp.jpg",
-        "character": "Rogue"
+        "actor": "Aaron Stanford",
+        "actorPhoto": "/xt2c0vdTb6UmSFq6fl09iCcIFve.jpg",
+        "character": "John Allerdyce / Pyro"
       },
       {
         "actor": "Kelly Hu",
@@ -43614,14 +44181,9 @@
         "character": "Yuriko Oyama / Deathstrike"
       },
       {
-        "actor": "Michael Reid MacKay",
-        "actorPhoto": "/saOH793fvLOPlvx8YVGdFT2orA4.jpg",
-        "character": "Jason 143"
-      },
-      {
-        "actor": "Bruce Davison",
-        "actorPhoto": "/41JtouCUhnnBwWmdsemPydtk3FB.jpg",
-        "character": "Senator Kelly"
+        "actor": "Anna Paquin",
+        "actorPhoto": "/5FjBCsn3kujldP8LizoCrc3hsHp.jpg",
+        "character": "Rogue"
       },
       {
         "actor": "Katie Stuart",
@@ -43629,39 +44191,14 @@
         "character": "Kitty Pryde"
       },
       {
-        "actor": "Ty Olsson",
-        "actorPhoto": "/9KnJ0453movkUNTYuucHXCFVbU0.jpg",
-        "character": "Mitchell Laurio"
-      },
-      {
-        "actor": "Daniel Cudmore",
-        "actorPhoto": "/zX4bU9mIUNQqNqppF3GbvSzkNCo.jpg",
-        "character": "Piotr Rasputin / Colossus"
+        "actor": "Kea Wong",
+        "actorPhoto": "/vwGel70uqNMngPBAL16xhOtxoEO.jpg",
+        "character": "Jubilation Lee / Jubilee"
       },
       {
         "actor": "Cotter Smith",
         "actorPhoto": "/dmz3uYC2XLMulmvQYzqGVaqLmRw.jpg",
         "character": "President McKenna"
-      },
-      {
-        "actor": "James Kirk",
-        "actorPhoto": "/wgkCnBOX3anKMQ3vkDMcB4qVE2y.jpg",
-        "character": "Ronny Drake"
-      },
-      {
-        "actor": "Jill Teed",
-        "actorPhoto": "/pRu4qqDcb8ze3RKgoKxPwzW9SRP.jpg",
-        "character": "Madeline Drake"
-      },
-      {
-        "actor": "Alf Humphreys",
-        "actorPhoto": "/uxY07qvGzaqVdtu4CpQjGs3W9KK.jpg",
-        "character": "William Drake"
-      },
-      {
-        "actor": "Kea Wong",
-        "actorPhoto": "/vwGel70uqNMngPBAL16xhOtxoEO.jpg",
-        "character": "Jubilation Lee / Jubilee"
       },
       {
         "actor": "Chiara Zanni",
@@ -43719,6 +44256,11 @@
         "character": "Theresa Rourke / Siryn"
       },
       {
+        "actor": "Ty Olsson",
+        "actorPhoto": "/9KnJ0453movkUNTYuucHXCFVbU0.jpg",
+        "character": "Mitchell Laurio"
+      },
+      {
         "actor": "Alfonso Quijada",
         "actorPhoto": "/d9jUAssHaBOtwHGOeuCrVN1lOPm.jpg",
         "character": "Federal Bldg. Cleaning Twin #1"
@@ -43731,7 +44273,7 @@
       {
         "actor": "Brad Loree",
         "actorPhoto": "/1uhz69qnLcMjzmfm49TFC0MV9E4.jpg",
-        "character": "Stryker at age 40"
+        "character": "Stryker at Age 40"
       },
       {
         "actor": "Sheri G. Feldman",
@@ -43744,9 +44286,34 @@
         "character": "Jones"
       },
       {
+        "actor": "Daniel Cudmore",
+        "actorPhoto": "/zX4bU9mIUNQqNqppF3GbvSzkNCo.jpg",
+        "character": "Piotr Rasputin / Colossus"
+      },
+      {
         "actor": "Peter Wingfield",
         "actorPhoto": "/3chefskfBTOmXyR9P4nwhocfVdn.jpg",
         "character": "Stryker Soldier Lyman"
+      },
+      {
+        "actor": "Charles Siegel",
+        "actorPhoto": "/vbzbbyoWjHriat50G3o1eG36kx0.jpg",
+        "character": "Dr. Shaw"
+      },
+      {
+        "actor": "Steve Bacic",
+        "actorPhoto": "/aGEGpzzXuggaLCU0wTaVHbBdYYu.jpg",
+        "character": "Dr. Hank McCoy"
+      },
+      {
+        "actor": "Michael Reid MacKay",
+        "actorPhoto": "/saOH793fvLOPlvx8YVGdFT2orA4.jpg",
+        "character": "Jason 143"
+      },
+      {
+        "actor": "James Kirk",
+        "actorPhoto": "/wgkCnBOX3anKMQ3vkDMcB4qVE2y.jpg",
+        "character": "Ronny Drake"
       }
     ],
     "authors": [
@@ -43786,8 +44353,8 @@
     "imdbId": "tt0376994",
     "rtScore": 56,
     "metacritic": 58,
-    "tmdbRating": 6.43,
-    "tmdbVotes": 10933,
+    "tmdbRating": 6.4,
+    "tmdbVotes": 10937,
     "trailerKey": "X8ozc_dQprk",
     "videos": [
       {
@@ -43827,7 +44394,7 @@
       },
       {
         "actor": "Patrick Stewart",
-        "actorPhoto": "/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg",
+        "actorPhoto": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg",
         "character": "Professor Charles Xavier"
       },
       {
@@ -44009,6 +44576,16 @@
         "actor": "Omahyra Mota",
         "actorPhoto": "/eZPWQ5nuqDMP0A9vziginbW5Re7.jpg",
         "character": "Arclight"
+      },
+      {
+        "actor": "Clayton Watmough",
+        "actorPhoto": "/dstEmSyxFp7F26oaSVLvyW8E8B0.jpg",
+        "character": "Glob Herman"
+      },
+      {
+        "actor": "Ken Leung",
+        "actorPhoto": "/hpatUP6u74gkpDRmn9voNY9V43O.jpg",
+        "character": "Kid Omega"
       }
     ],
     "authors": [
@@ -44052,7 +44629,7 @@
     "rtScore": 70,
     "metacritic": 61,
     "tmdbRating": 6.436,
-    "tmdbVotes": 10820,
+    "tmdbVotes": 10825,
     "trailerKey": "DwG56k6VGOE",
     "videos": [
       {
@@ -44281,6 +44858,16 @@
         "actor": "Masa Yamaguchi",
         "actorPhoto": "/4Xm2RC5CDYiqpPDEUcbJN61FCk5.jpg",
         "character": "Yakuza 4"
+      },
+      {
+        "actor": "Patrick Stewart",
+        "actorPhoto": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg",
+        "character": "Charles Xavier / Professor X (uncredited)"
+      },
+      {
+        "actor": "Ian McKellen",
+        "actorPhoto": "/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg",
+        "character": "Erik Lehnsherr / Magneto (uncredited)"
       }
     ],
     "authors": [
@@ -44320,8 +44907,8 @@
     "imdbId": "tt1877832",
     "rtScore": 90,
     "metacritic": 75,
-    "tmdbRating": 7.542,
-    "tmdbVotes": 17035,
+    "tmdbRating": 7.541,
+    "tmdbVotes": 17044,
     "trailerKey": "gsjtg7m1MMM",
     "videos": [
       {
@@ -44375,7 +44962,7 @@
       },
       {
         "actor": "Patrick Stewart",
-        "actorPhoto": "/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg",
+        "actorPhoto": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg",
         "character": "Professor X"
       },
       {
@@ -44557,6 +45144,16 @@
         "actor": "Chris Claremont",
         "actorPhoto": "/wp5aESx8Hqa0aq4sN2m3L34FH3N.jpg",
         "character": "Congressman Parker"
+      },
+      {
+        "actor": "Brendan Pedder",
+        "actorPhoto": null,
+        "character": "En Sabah Nur / Apocalypse (uncredited)"
+      },
+      {
+        "actor": "Kelsey Grammer",
+        "actorPhoto": "/qn38jJHEqRBsj50Gqo2uM38fgJx.jpg",
+        "character": "Hank McCoy / Beast (uncredited)"
       }
     ],
     "authors": [
@@ -44597,7 +45194,7 @@
     "rtScore": 47,
     "metacritic": 52,
     "tmdbRating": 6.532,
-    "tmdbVotes": 14407,
+    "tmdbVotes": 14413,
     "trailerKey": "Jer8XjMrUB4",
     "videos": [
       {
@@ -44849,9 +45446,19 @@
         "character": "Cairo Shoe Shop Vendor"
       },
       {
+        "actor": "Tómas Lemarquis",
+        "actorPhoto": "/1R9CGk1kSePpzfRjdJjGfK1Pz5x.jpg",
+        "character": "Caliban"
+      },
+      {
         "actor": "Stan Lee",
         "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
         "character": "Stan Lee"
+      },
+      {
+        "actor": "Hugh Jackman",
+        "actorPhoto": "/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg",
+        "character": "Logan / Weapon X / Wolverine (uncredited)"
       }
     ],
     "authors": [
@@ -44895,7 +45502,7 @@
     "rtScore": 22,
     "metacritic": 43,
     "tmdbRating": 5.956,
-    "tmdbVotes": 7507,
+    "tmdbVotes": 7510,
     "trailerKey": "azvR__GRQic",
     "videos": [
       {
@@ -45145,6 +45752,11 @@
         "actor": "Sean Dennis",
         "actorPhoto": null,
         "character": "Military Police"
+      },
+      {
+        "actor": "Kota Eberhardt",
+        "actorPhoto": "/mMmDcykL2ykvexbgTSxDU5ty4S8.jpg",
+        "character": "Selene Gallio"
       }
     ],
     "authors": [
@@ -45185,8 +45797,8 @@
     "imdbId": "tt1431045",
     "rtScore": 85,
     "metacritic": 65,
-    "tmdbRating": 7.6,
-    "tmdbVotes": 33833,
+    "tmdbRating": 7.625,
+    "tmdbVotes": 33850,
     "trailerKey": "9vN6DHB6bJc",
     "videos": [
       {
@@ -45507,7 +46119,7 @@
     "rtScore": 83,
     "metacritic": 66,
     "tmdbRating": 7.486,
-    "tmdbVotes": 20095,
+    "tmdbVotes": 20108,
     "trailerKey": "20bpjtCbCz0",
     "videos": [
       {
@@ -45778,6 +46390,41 @@
         "actor": "Paul Wernick",
         "actorPhoto": "/eEJBp1R3kmVKYq8IT0xUGUMUKim.jpg",
         "character": "News Cameraman"
+      },
+      {
+        "actor": "Nicholas Hoult",
+        "actorPhoto": "/pXm8GWTm9eIA8pUGOjvmYjlxamu.jpg",
+        "character": "Beast (uncredited)"
+      },
+      {
+        "actor": "James McAvoy",
+        "actorPhoto": "/u4REKbm3zhFI2J5tVyqRovGRYUJ.jpg",
+        "character": "Charles Xavier (uncredited)"
+      },
+      {
+        "actor": "Evan Peters",
+        "actorPhoto": "/m9okq20ca2Md38i2ekJeKs3vTwa.jpg",
+        "character": "Quicksilver (uncredited)"
+      },
+      {
+        "actor": "Tye Sheridan",
+        "actorPhoto": "/d5ZS2fjqC98cIGkhEGX0fRYhku4.jpg",
+        "character": "Cyclops (uncredited)"
+      },
+      {
+        "actor": "Alexandra Shipp",
+        "actorPhoto": "/98AfO5NSqWnlhIxjSg08gGYdxUG.jpg",
+        "character": "Storm (uncredited)"
+      },
+      {
+        "actor": "Kodi Smit-McPhee",
+        "actorPhoto": "/sesCWba9NwPDYDZzbVLs7OgLOti.jpg",
+        "character": "Nightcrawler (uncredited)"
+      },
+      {
+        "actor": "Hugh Jackman",
+        "actorPhoto": "/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg",
+        "character": "Logan / Wolverine (archive footage) (uncredited)"
       }
     ],
     "authors": [
@@ -45820,8 +46467,8 @@
     "imdbId": "tt4682266",
     "rtScore": 36,
     "metacritic": 43,
-    "tmdbRating": 6.034,
-    "tmdbVotes": 3919,
+    "tmdbRating": 6,
+    "tmdbVotes": 3920,
     "trailerKey": "W_vJhUAOFpI",
     "videos": [
       {
@@ -46040,8 +46687,8 @@
     "imdbId": "tt3315342",
     "rtScore": 93,
     "metacritic": 77,
-    "tmdbRating": 7.8,
-    "tmdbVotes": 21244,
+    "tmdbRating": 7.824,
+    "tmdbVotes": 21254,
     "trailerKey": "XaE_9pfybL4",
     "videos": [
       {
@@ -46097,7 +46744,7 @@
       },
       {
         "actor": "Patrick Stewart",
-        "actorPhoto": "/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg",
+        "actorPhoto": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg",
         "character": "Charles"
       },
       {
@@ -47276,8 +47923,8 @@
     "imdbId": "tt2364582",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.481,
-    "tmdbVotes": 3985,
+    "tmdbRating": 7.48,
+    "tmdbVotes": 3987,
     "trailerKey": "T3T-evQZiQo",
     "videos": [
       {
@@ -47380,7 +48027,7 @@
       {
         "actor": "Mallory Jansen",
         "actorPhoto": "/azShNsfOJnAf0MN3FaqBpxks7uP.jpg",
-        "character": "Aida / Agnes Kitworth / Aida / Madame Hydra / Aida"
+        "character": "Aida / Aida / Agnes Kitworth / Madame Hydra / Aida"
       },
       {
         "actor": "Jeff Ward",
@@ -47405,7 +48052,7 @@
       {
         "actor": "Kyle MacLachlan",
         "actorPhoto": "/7gNyx8fYAUdOp2jpCEH3dyFbeV.jpg",
-        "character": "Cal / Skye's Father / The Doctor"
+        "character": "The Doctor / Cal / Skye's Father"
       },
       {
         "actor": "Mark Dacascos",
@@ -47579,7 +48226,7 @@
       },
       {
         "actor": "Peter Mensah",
-        "actorPhoto": "/72L6LbeF5ZqRdLmhibNqysQNQRg.jpg",
+        "actorPhoto": "/2MIJcPMn5JgtMKYaXmvxanoKAmD.jpg",
         "character": "Qovas"
       },
       {
@@ -47610,7 +48257,7 @@
       {
         "actor": "Geri-Nikole Love",
         "actorPhoto": "/myblT2h4w3Wpri96S8ET1LrO23a.jpg",
-        "character": "Quinjet Pilot / Agent Diaz"
+        "character": "Agent Diaz / Quinjet Pilot"
       },
       {
         "actor": "Tobias Jelinek",
@@ -47690,7 +48337,7 @@
       {
         "actor": "Patton Oswalt",
         "actorPhoto": "/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg",
-        "character": "Billy Koenig / Billy Koenig / Sam Koenig"
+        "character": "Billy Koenig / Sam Koenig / Billy Koenig"
       },
       {
         "actor": "Daz Crawford",
@@ -47710,7 +48357,7 @@
       {
         "actor": "Lorenzo James Henrie",
         "actorPhoto": "/gVpGy64FmvdvpKG8tbwa89SGyBX.jpg",
-        "character": "Gabe Reyes / Gabriel Reyes"
+        "character": "Gabriel Reyes / Gabe Reyes"
       },
       {
         "actor": "Blaise Miller",
@@ -48153,7 +48800,7 @@
       {
         "actor": "Ralph Garman",
         "actorPhoto": "/AuDBsawi0M9m9Gd23swFI3mur1v.jpg",
-        "character": "Announcer / Radio Announcer"
+        "character": "Radio Announcer / Announcer"
       },
       {
         "actor": "Patrick Robert Smith",
@@ -48163,7 +48810,7 @@
       {
         "actor": "Greg Serano",
         "actorPhoto": "/bqKA6wmh7j4HVTm0FfsYCOBGTKo.jpg",
-        "character": "Agent Rick Ramirez / Rick Ramirez"
+        "character": "Rick Ramirez / Agent Rick Ramirez"
       },
       {
         "actor": "Randy Sklar",
@@ -48452,7 +49099,7 @@
       },
       {
         "actor": "Dimiter D. Marinov",
-        "actorPhoto": "/lZwHZ27xqsPsuswcxyx6uWSh5VP.jpg",
+        "actorPhoto": "/3djKYzu3AEFeEpEO3O4Vp0lyFVU.jpg",
         "character": "Fyodor"
       },
       {
@@ -49423,7 +50070,7 @@
       {
         "actor": "Clarissa Thibeaux",
         "actorPhoto": "/liKfLs72xW46BfsHZ5sEL1EzgwQ.jpg",
-        "character": "Xavin (voice) / Xavin"
+        "character": "Xavin / Xavin (voice)"
       },
       {
         "actor": "Jan Luis Castellanos",
@@ -49533,7 +50180,7 @@
       {
         "actor": "Myles Bullock",
         "actorPhoto": "/rrdQaXkqXJSFDlIjuWr1uRXQgN9.jpg",
-        "character": "Anthony \"Awol\" Wall / Anthony \"AWOL\" Wall"
+        "character": "Anthony \"AWOL\" Wall / Anthony \"Awol\" Wall"
       },
       {
         "actor": "Anjali Bhimani",
@@ -50061,7 +50708,7 @@
       {
         "actor": "Lane Miller",
         "actorPhoto": null,
-        "character": "Fuchs / Officer Fuchs"
+        "character": "Officer Fuchs / Fuchs"
       },
       {
         "actor": "Maceo Smedley",
@@ -50131,7 +50778,7 @@
       {
         "actor": "Lane Miller",
         "actorPhoto": null,
-        "character": "Office Fuchs / Officer Fuchs"
+        "character": "Officer Fuchs / Office Fuchs"
       },
       {
         "actor": "Mike Donovan",
@@ -50156,7 +50803,7 @@
       {
         "actor": "Aaron Mitchell",
         "actorPhoto": null,
-        "character": "Police Lieutenant (uncredited) / Basketball Referee (uncredited)"
+        "character": "Basketball Referee (uncredited) / Police Lieutenant (uncredited)"
       },
       {
         "actor": "Andrea Frankle",
@@ -50171,7 +50818,7 @@
       {
         "actor": "Jon Eyez",
         "actorPhoto": "/7leDymYmNbojybUZWFBhB6Y8zJF.jpg",
-        "character": "Brett Latour / Edwin Dunlap"
+        "character": "Edwin Dunlap / Brett Latour"
       },
       {
         "actor": "Jordan Salloum",
@@ -50711,7 +51358,6 @@
         "Disney Plus"
       ],
       "US": [
-        "Disney Plus",
         "Hulu"
       ]
     },
@@ -50722,8 +51368,8 @@
     "imdbId": "tt4396630",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.577,
-    "tmdbVotes": 1631,
+    "tmdbRating": 7.576,
+    "tmdbVotes": 1632,
     "trailerKey": "3pDdXYf3nfc",
     "videos": [
       {
@@ -50964,7 +51610,7 @@
       {
         "actor": "Kristopher Charles",
         "actorPhoto": "/pWk0tq7OGTx6sens6VgJooxUpxA.jpg",
-        "character": "SS Tech / SS Tech #1"
+        "character": "SS Tech #1 / SS Tech"
       },
       {
         "actor": "Gino Vento",
@@ -51009,7 +51655,7 @@
       {
         "actor": "Mark Rowe",
         "actorPhoto": "/4G3LvCPuTFzLuFdLvly1xSGjhEI.jpg",
-        "character": "David Hine / Facility Owner"
+        "character": "Facility Owner / David Hine"
       },
       {
         "actor": "Danube R. Hermosillo",
@@ -51069,12 +51715,12 @@
       {
         "actor": "Morgan Brown",
         "actorPhoto": "/RvbQT8nsA07wJuuhYz8ORgxMca.jpg",
-        "character": "Grizzled Purifier / Injured Purifier"
+        "character": "Injured Purifier / Grizzled Purifier"
       },
       {
         "actor": "Greg Weeks",
         "actorPhoto": "/jvsDdMCMEWTPsSi8wW1eELiL3ra.jpg",
-        "character": "Frank / Purifier #2"
+        "character": "Purifier #2 / Frank"
       },
       {
         "actor": "Jordan Cox",
@@ -51467,7 +52113,6 @@
         "Amazon Prime Video with Ads"
       ],
       "US": [
-        "Disney Plus",
         "Hulu"
       ]
     },
@@ -51575,7 +52220,7 @@
       {
         "actor": "Luke Roessler",
         "actorPhoto": "/adDpsZfRtPOPJNZMHmPQ3kj2SyZ.jpg",
-        "character": "David / David Haller (6-8 Years)"
+        "character": "David Haller (6-8 Years) / David"
       },
       {
         "actor": "Quinton Boisclair",
@@ -51620,7 +52265,7 @@
       {
         "actor": "Scarlett DeMeo",
         "actorPhoto": "/mkklBzfS3ZT9LkN9fnjvDTORQK4.jpg",
-        "character": "Cynthia / Manson Girl #1"
+        "character": "Manson Girl #1 / Cynthia"
       },
       {
         "actor": "Scott Lawrence",
@@ -51630,7 +52275,7 @@
       {
         "actor": "Kirby Morrow",
         "actorPhoto": "/nnxjEsC4LxwIfMZ3EXGgpcDfI8v.jpg",
-        "character": "Large Man Karl / Benny"
+        "character": "Benny / Large Man Karl"
       },
       {
         "actor": "David Selby",
@@ -52046,12 +52691,12 @@
       {
         "actor": "Daniel Cudmore",
         "actorPhoto": "/zX4bU9mIUNQqNqppF3GbvSzkNCo.jpg",
-        "character": "Keith Spivey / Basar / Keith Spivey"
+        "character": "Keith Spivey / Keith Spivey / Basar"
       },
       {
         "actor": "Trevor Roberts",
         "actorPhoto": "/vDMVg8qjuBJMKjtBYpFizHPm3MW.jpg",
-        "character": "Father Joshua Crow / Father Joshua Crow / Raum"
+        "character": "Father Joshua Crow / Raum / Father Joshua Crow"
       },
       {
         "actor": "Erica Tremblay",
@@ -52478,7 +53123,6 @@
         "Disney Plus"
       ],
       "US": [
-        "Disney Plus",
         "Hulu"
       ]
     },
@@ -52523,7 +53167,7 @@
         "character": "George Tarleton / M.O.D.O.K. (voice)"
       },
       {
-        "actor": "Melissa Fumero",
+        "actor": "Melissa Gallo",
         "actorPhoto": "/mKwnGOzHr0lSIs8BzPGoJhT3F7I.jpg",
         "character": "Melissa Tarleton (voice)"
       },
@@ -52580,7 +53224,7 @@
       {
         "actor": "Meredith Salenger",
         "actorPhoto": "/8lOt7vQQkrZWmjg0STb4D7umIta.jpg",
-        "character": "Brandi (voice) / Whitney Frost / Madame Masque / Club Supervisor (voice)"
+        "character": "Whitney Frost / Madame Masque / Club Supervisor (voice) / Brandi (voice)"
       },
       {
         "actor": "Lennon Parham",
@@ -53076,8 +53720,8 @@
     "imdbId": "tt0120611",
     "rtScore": 59,
     "metacritic": 47,
-    "tmdbRating": 6.862,
-    "tmdbVotes": 7177,
+    "tmdbRating": 6.863,
+    "tmdbVotes": 7183,
     "trailerKey": "O2Y3FFFIvRI",
     "videos": [
       {
@@ -53361,8 +54005,8 @@
     "imdbId": "tt0187738",
     "rtScore": 56,
     "metacritic": 52,
-    "tmdbRating": 6.576,
-    "tmdbVotes": 5568,
+    "tmdbRating": 6.577,
+    "tmdbVotes": 5572,
     "trailerKey": "fcCQ7xk8zzM",
     "videos": [
       {
@@ -53584,6 +54228,11 @@
         "actor": "Lennox Brown",
         "actorPhoto": "/pq9OoYnLvCjrxGkA59jJTpOscoK.jpg",
         "character": "Man in London Porno Shop"
+      },
+      {
+        "actor": "André Hyde-Braithwaite",
+        "actorPhoto": null,
+        "character": "Young Blade"
       }
     ],
     "authors": [
@@ -53641,7 +54290,6 @@
       "GB": [
         "Netflix",
         "Amazon Prime Video",
-        "Disney Plus",
         "HBO Max Amazon Channel",
         "Netflix Standard with Ads",
         "Amazon Prime Video with Ads",
@@ -53662,7 +54310,7 @@
     "rtScore": 43,
     "metacritic": 42,
     "tmdbRating": 5.303,
-    "tmdbVotes": 5730,
+    "tmdbVotes": 5734,
     "trailerKey": "t3Xc6FjRfoA",
     "videos": [
       {
@@ -53918,12 +54566,10 @@
     "providers": {
       "GB": [
         "Amazon Prime Video",
-        "Disney Plus",
         "Amazon Prime Video with Ads"
       ]
     },
     "providersGlobal": [
-      "Disney+",
       "Prime Video",
       "StarzPlay"
     ],
@@ -54167,6 +54813,11 @@
         "actor": "David St. Pierre",
         "actorPhoto": "/iCmWiEnGqMSBRmGmkHf8ZF6JMG0.jpg",
         "character": "Technician"
+      },
+      {
+        "actor": "Ang Lee",
+        "actorPhoto": "/jrmdsPZI5WT4rmOl20Gb1Y2femb.jpg",
+        "character": "Hulk (voice) (uncredited)"
       }
     ],
     "authors": [
@@ -54228,8 +54879,8 @@
     "imdbId": "tt0359013",
     "rtScore": 24,
     "metacritic": 38,
-    "tmdbRating": 5.861,
-    "tmdbVotes": 4590,
+    "tmdbRating": 5.862,
+    "tmdbVotes": 4592,
     "trailerKey": "qcHEDGs7eAY",
     "videos": [
       {
@@ -54489,8 +55140,8 @@
     "imdbId": "tt0330793",
     "rtScore": 30,
     "metacritic": 33,
-    "tmdbRating": 6.391,
-    "tmdbVotes": 3390,
+    "tmdbRating": 6.393,
+    "tmdbVotes": 3392,
     "trailerKey": "TqVSFchQEyM",
     "videos": [
       {
@@ -54747,7 +55398,6 @@
     "providers": {
       "GB": [
         "Amazon Prime Video",
-        "Disney Plus",
         "Amazon Prime Video with Ads"
       ],
       "US": [
@@ -54762,7 +55412,7 @@
     "rtScore": 11,
     "metacritic": 34,
     "tmdbRating": 5.038,
-    "tmdbVotes": 2818,
+    "tmdbVotes": 2820,
     "trailerKey": "etfIjKxKzqw",
     "videos": [
       {
@@ -54983,8 +55633,8 @@
     "imdbId": "tt0259324",
     "rtScore": 28,
     "metacritic": 35,
-    "tmdbRating": 5.627,
-    "tmdbVotes": 6826,
+    "tmdbRating": 5.628,
+    "tmdbVotes": 6831,
     "trailerKey": "nu6R7ypaz5g",
     "videos": [
       {
@@ -55124,7 +55774,7 @@
       },
       {
         "actor": "Ryan Johnson",
-        "actorPhoto": "/6cJ2XegJOiRpIY2A3hAAutLcMAA.jpg",
+        "actorPhoto": "/2hdopPMMdwGsDY0JeEMqAFsWorA.jpg",
         "character": "Waiter"
       },
       {
@@ -55210,8 +55860,8 @@
     "imdbId": "tt1071875",
     "rtScore": 18,
     "metacritic": 34,
-    "tmdbRating": 5.017,
-    "tmdbVotes": 4285,
+    "tmdbRating": 5.019,
+    "tmdbVotes": 4287,
     "trailerKey": "ibZPd9MX0zg",
     "videos": [
       {
@@ -57438,7 +58088,7 @@
     "imdbId": "tt0061301",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.875,
+    "tmdbRating": 7.9,
     "tmdbVotes": 253,
     "trailerKey": "Ef5KrsUQAIg",
     "videos": [
@@ -58021,7 +58671,7 @@
       {
         "actor": "Ted Cassidy",
         "actorPhoto": "/w3KffYtOTw4bf0a72FUFVkVa3au.jpg",
-        "character": "Narrator / Hulk (voice) / Narrator / Hulk (voice) (uncredited)"
+        "character": "Narrator / Hulk (voice) (uncredited) / Narrator / Hulk (voice)"
       },
       {
         "actor": "Carl Franklin",
@@ -59022,7 +59672,7 @@
     "imdbId": "tt0078938",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 3.7,
+    "tmdbRating": 3.739,
     "tmdbVotes": 69,
     "trailerKey": "ST9AXa_XQ-I",
     "videos": [
@@ -60023,7 +60673,7 @@
       {
         "actor": "John Stephenson",
         "actorPhoto": "/7Tl0KkH3Sw7RMmsvTIv3Alz9vrn.jpg",
-        "character": "Doctor Strange (voice) / (voice)"
+        "character": "(voice) / Doctor Strange (voice)"
       },
       {
         "actor": "Janet Waldo",
@@ -60033,7 +60683,7 @@
       {
         "actor": "William Woodson",
         "actorPhoto": "/sNKELHCKM8KzFuaFn30llbgvv7W.jpg",
-        "character": "Namor the Sub-Mariner (voice) / (voice)"
+        "character": "(voice) / Namor the Sub-Mariner (voice)"
       },
       {
         "actor": "Michael Ansara",
@@ -61481,7 +62131,7 @@
     "imdbId": "tt0283203",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.69,
+    "tmdbRating": 6.7,
     "tmdbVotes": 126,
     "trailerKey": null,
     "videos": [],
@@ -61839,7 +62489,7 @@
       },
       {
         "actor": "Anthony Tullo",
-        "actorPhoto": null,
+        "actorPhoto": "/8bTUQ209DBRWwfPO2PKhnWvFQvZ.jpg",
         "character": "Corporal Clark Randall"
       },
       {
@@ -62059,7 +62709,7 @@
     "imdbId": "tt0290983",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.243,
+    "tmdbRating": 7.2,
     "tmdbVotes": 400,
     "trailerKey": null,
     "videos": [],
@@ -62077,7 +62727,7 @@
     "cast": [
       {
         "actor": "Neil Patrick Harris",
-        "actorPhoto": "/r2twLWLwDpKJ7JyhWsD1YsL7rJV.jpg",
+        "actorPhoto": "/rpdnM30mpwVapsQhwV2dLNEmFEL.jpg",
         "character": "Peter Parker / Spider-Man (voice)"
       },
       {
@@ -62113,12 +62763,12 @@
       {
         "actor": "Rino Romano",
         "actorPhoto": "/rpyq7xdQ5zSCHYiwnlPvkx7gLrl.jpg",
-        "character": "Muang / Drip Den guy (voice) / Doug's friend (voice)"
+        "character": "Doug's friend (voice) / Muang / Drip Den guy (voice)"
       },
       {
         "actor": "Ethan Embry",
         "actorPhoto": "/feYnMlTejbHfkhD1akVVXKWG0u1.jpg",
-        "character": "Max Dillon (voice) / Max Dillon / Electro (voice)"
+        "character": "Max Dillon / Electro (voice) / Max Dillon (voice)"
       },
       {
         "actor": "Julie Nathanson",
@@ -62517,7 +63167,7 @@
       {
         "actor": "Paul Dobson",
         "actorPhoto": "/huQqiIHgnswYR9x5V1e46FTYfSI.jpg",
-        "character": "Harvey Elder/Mole Man (voice) / Victor Von Doom/Dr. Doom/Mole Man (voice) / Victor Von Doom/Dr. Doom (voice) / Mole Man (voice) / Mole Man/Captain Ultra (voice) / Paul Dobson  Victor Von Doom/Dr. Doom (voice)"
+        "character": "Victor Von Doom/Dr. Doom (voice) / Victor Von Doom/Dr. Doom/Mole Man (voice) / Mole Man (voice) / Harvey Elder/Mole Man (voice) / Mole Man/Captain Ultra (voice) / Paul Dobson  Victor Von Doom/Dr. Doom (voice)"
       },
       {
         "actor": "Sunita Prasad",
@@ -62527,7 +63177,7 @@
       {
         "actor": "Michael Dobson",
         "actorPhoto": "/AjzZvcIWkq6mUC5dIxgGsPCv8bk.jpg",
-        "character": "Mr. Bonner-Davis/Ronan the Accuser (voice) / Ronan the Accuser (voice)"
+        "character": "Ronan the Accuser (voice) / Mr. Bonner-Davis/Ronan the Accuser (voice)"
       },
       {
         "actor": "Laura Drummond",
@@ -65342,7 +65992,7 @@
       {
         "actor": "Dayo Abanikanda",
         "actorPhoto": "/wyorxXbKsFiekNNpgbo4Cpk1wl1.jpg",
-        "character": "Control Officer / Watchman"
+        "character": "Watchman / Control Officer"
       },
       {
         "actor": "Charmin Lee",
@@ -66212,17 +66862,17 @@
       {
         "actor": "James C. Mathis III",
         "actorPhoto": "/m2K3qkTJYtpSOWbEKRLBsAM8W9H.jpg",
-        "character": "T'Challa / Black Panther / Computer Voice (voice) / Black Panther / T'Challa (voice)"
+        "character": "Black Panther / T'Challa (voice) / T'Challa / Black Panther / Computer Voice (voice)"
       },
       {
         "actor": "Roger Craig Smith",
         "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
-        "character": "Steve Rogers / Captain America (voice) / Steve Rogers / Captain America / Elite #2 (voice) / Captain Rogers / Captain America (voice) / Commander Orka (voice)"
+        "character": "Steve Rogers / Captain America / Elite #2 (voice) / Steve Rogers / Captain America (voice) / Captain Rogers / Captain America (voice) / Commander Orka (voice)"
       },
       {
         "actor": "Trevor Devall",
         "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
-        "character": "Klaue / Guardsman #1 (voice) / Klaue (voice) / Klaue / Grizzly (voice)"
+        "character": "Klaue (voice) / Klaue / Guardsman #1 (voice) / Klaue / Grizzly (voice)"
       },
       {
         "actor": "Mela Lee",
@@ -66232,7 +66882,7 @@
       {
         "actor": "Keston John",
         "actorPhoto": "/zEqkvuCDDgiErHg3XNyoG5TulUg.jpg",
-        "character": "Killmonger (voice) / KIllmonger (voice) / N'Jaddaka (voice)"
+        "character": "KIllmonger (voice) / N'Jaddaka (voice) / Killmonger (voice)"
       },
       {
         "actor": "David Kaye",
@@ -66252,7 +66902,7 @@
       {
         "actor": "Matt Mercer",
         "actorPhoto": "/qhNnCjYsC7K1nDQe7GQ9Qamzost.jpg",
-        "character": "Tiger Shark (voice) / Tiger Shark / Elite #1 (voice) / Tiger Shark / Knight Bot # 3 (voice)"
+        "character": "Tiger Shark / Elite #1 (voice) / Tiger Shark / Knight Bot # 3 (voice) / Tiger Shark (voice)"
       },
       {
         "actor": "Ike Amadi",
@@ -66758,7 +67408,8 @@
       ],
       "GB": [
         "Disney Plus",
-        "Sky Go"
+        "Sky Go",
+        "BBC iPlayer"
       ],
       "US": [
         "Disney Plus",
@@ -66833,7 +67484,7 @@
       {
         "actor": "Justin Shenkarow",
         "actorPhoto": "/uxy54aFyWM1Bow5P9EAY4iCyMbu.jpg",
-        "character": "Rhino / Civillian #1 / Vendor #2 (voice) / Aleksei Sytsevich / Rhino (voice)"
+        "character": "Aleksei Sytsevich / Rhino (voice) / Rhino / Civillian #1 / Vendor #2 (voice)"
       },
       {
         "actor": "Dee Bradley Baker",
@@ -66843,7 +67494,7 @@
       {
         "actor": "Sandra Saad",
         "actorPhoto": "/gmqI2bodZLeeHTmoQTLI3ZO01g4.jpg",
-        "character": "Vendor #1 / Civilian #2 / Mother (voice) / Kamala Khan / Ms. Marvel (voice)"
+        "character": "Kamala Khan / Ms. Marvel (voice) / Vendor #1 / Civilian #2 / Mother (voice)"
       },
       {
         "actor": "Tru Valentino",
@@ -67092,12 +67743,12 @@
       {
         "actor": "Laurence Fishburne",
         "actorPhoto": "/2GbXERENPpl5MmlqOLlPVaVtifD.jpg",
-        "character": "Backstory Man (voice) / Foster (voice) / Beyonder (voice)"
+        "character": "Beyonder (voice) / Backstory Man (voice) / Foster (voice)"
       },
       {
         "actor": "Michael Cimino",
         "actorPhoto": "/hixktl0ssobutw3csX3yQaEbRbA.jpg",
-        "character": "Eduardo (voice) (uncredited) / Eduardo (voice)"
+        "character": "Eduardo (voice) / Eduardo (voice) (uncredited)"
       },
       {
         "actor": "Lillah Indya Moore",
@@ -67280,8 +67931,8 @@
     "imdbId": "tt0091225",
     "rtScore": 14,
     "metacritic": 28,
-    "tmdbRating": 5.441,
-    "tmdbVotes": 1211,
+    "tmdbRating": 5.439,
+    "tmdbVotes": 1212,
     "trailerKey": "yeU4UlDWfKI",
     "videos": [
       {
@@ -67542,11 +68193,7 @@
     "posterTint": "#405475",
     "overviewEn": "The avenging angel of Marvel Comics fame comes brilliantly to life in this searing action-adventure thriller! Dolph Lundgren stars as Frank Castle, a veteran cop who loses his entire family to a mafia car bomb. His ex-partner believes Castle survived the blast and became the Punisher, living in the sewers and exacting vigilante violence against mob bosses throughout the city. When the populace is caught in the midst of a gang war that he caused, Castle must again emerge from the shadows and save the innocent.",
     "overviewAr": "بعد مقتل زوجته وابنتيه على يد المافيا، يختفي الشرطي فرانك كاسل ويبدأ حربًا منفردة ضد الجريمة باسم «المعاقب». وعندما تختطف عصابة الياكوزا أبناء زعماء المافيا، يضطر فرانك إلى التحالف مؤقتًا مع الرجل المسؤول عن مقتل عائلته لإنقاذ الأطفال والقضاء على الياكوزا.",
-    "providers": {
-      "US": [
-        "Disney Plus"
-      ]
-    },
+    "providers": {},
     "providersGlobal": [
       "Disney+"
     ],
@@ -67776,6 +68423,11 @@
         "actor": "Brett Williams",
         "actorPhoto": null,
         "character": "Tim"
+      },
+      {
+        "actor": "Jade Gatt",
+        "actorPhoto": "/xLXWHxaEd3ATZCHnbCrZ9XR0OdX.jpg",
+        "character": "Young Tommy (uncredited)"
       }
     ],
     "authors": [
@@ -67806,7 +68458,7 @@
     "imdbId": "tt0103923",
     "rtScore": 17,
     "metacritic": null,
-    "tmdbRating": 4.5,
+    "tmdbRating": 4.54,
     "tmdbVotes": 476,
     "trailerKey": "cs8rFsmhNTc",
     "videos": [
@@ -67867,7 +68519,7 @@
       },
       {
         "actor": "Melinda Dillon",
-        "actorPhoto": "/biM3R6qURBprG9U8tIvpOk8WjOw.jpg",
+        "actorPhoto": "/xOBEsfiszsXefeE5n031pMNQCcI.jpg",
         "character": "Mrs. Rogers"
       },
       {
@@ -68407,8 +69059,8 @@
     "imdbId": "tt0290747",
     "rtScore": 14,
     "metacritic": null,
-    "tmdbRating": 4.3,
-    "tmdbVotes": 238,
+    "tmdbRating": 4.295,
+    "tmdbVotes": 239,
     "trailerKey": "RTUL1GWbrRw",
     "videos": [
       {
@@ -69757,8 +70409,8 @@
     "imdbId": "tt0103584",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.199,
-    "tmdbVotes": 1442,
+    "tmdbRating": 8.203,
+    "tmdbVotes": 1443,
     "trailerKey": "gh0KJImjkqc",
     "videos": [
       {
@@ -69859,7 +70511,7 @@
       {
         "actor": "Susan Roman",
         "actorPhoto": "/vyWyOdnKcoNf40ytZSy6qlIIr9p.jpg",
-        "character": "Callisto (voice) / Amelia Voght (voice) / Scarlet Witch (voice)"
+        "character": "Amelia Voght (voice) / Scarlet Witch (voice) / Callisto (voice)"
       },
       {
         "actor": "Stephen Ouimette",
@@ -69889,7 +70541,7 @@
       {
         "actor": "Stephen Ouimette",
         "actorPhoto": "/kk7rbjYnNNgLN1f853vRepd3GcA.jpg",
-        "character": "Angel (voice) / Cameron Hodge (voice) / Archangel (voice)"
+        "character": "Cameron Hodge (voice) / Archangel (voice) / Angel (voice)"
       },
       {
         "actor": "David Hemblen",
@@ -69909,7 +70561,7 @@
       {
         "actor": "David Fox",
         "actorPhoto": "/kgdBv3Pk68oolH0DA39rpmUai47.jpg",
-        "character": "Sentinels / Master Mold (voice) / Sentinels (voice)"
+        "character": "Sentinels (voice) / Sentinels / Master Mold (voice)"
       },
       {
         "actor": "Lawrence Bayne",
@@ -70675,7 +71327,7 @@
       {
         "actor": "Hank Azaria",
         "actorPhoto": "/yFDw4b0jucuFWNnGcBPfpYUtn16.jpg",
-        "character": "Eddie Brock / Venom (voice) / Eddie Brock (voice)"
+        "character": "Eddie Brock (voice) / Eddie Brock / Venom (voice)"
       },
       {
         "actor": "Liz Georges",
@@ -70740,17 +71392,12 @@
       {
         "actor": "Neil Ross",
         "actorPhoto": "/pNgkQKw5k6z9kscDnOAwstcmNnt.jpg",
-        "character": "Norman Osborn (voice) / Norman Osborn / Green Goblin (voice)"
-      },
-      {
-        "actor": "Joseph Campanella",
-        "actorPhoto": "/o6A0IZkjcDNDVBTFCVLsdySz3w3.jpg",
-        "character": "Dr. Curt Connors / Lizard (voice) / Dr. Curt Connors (voice)"
+        "character": "Norman Osborn / Green Goblin (voice) / Norman Osborn (voice)"
       },
       {
         "actor": "Gary Imhoff",
         "actorPhoto": "/hm3JDtO1CTbC5aHdV94QRmcMI4C.jpg",
-        "character": "Harry Osborn / Green Goblin (voice) / Harry Osborn (voice)"
+        "character": "Harry Osborn (voice) / Harry Osborn / Green Goblin (voice)"
       },
       {
         "actor": "Nick Jameson",
@@ -70759,13 +71406,13 @@
       },
       {
         "actor": "David Warner",
-        "actorPhoto": "/AlsZcAY2c4chfOxMW69gHQzH1B2.jpg",
+        "actorPhoto": "/sJ5NyKkTmFGyiTrpCnZ1v0DSnQG.jpg",
         "character": "Landon (voice)"
       },
       {
         "actor": "Joseph Campanella",
         "actorPhoto": "/o6A0IZkjcDNDVBTFCVLsdySz3w3.jpg",
-        "character": "Dr. Curt Connors (voice) / Lizard (voice)"
+        "character": "Lizard (voice) / Dr. Curt Connors (voice)"
       },
       {
         "actor": "Mira Furlan",
@@ -70805,7 +71452,7 @@
       {
         "actor": "Jim Cummings",
         "actorPhoto": "/c0sQPRCM5Ri3F4gVyxPr4AcPmIq.jpg",
-        "character": "Man-Spider (voice) / Shocker (voice)"
+        "character": "Shocker (voice) / Man-Spider (voice)"
       },
       {
         "actor": "Nicky Blair",
@@ -70900,7 +71547,7 @@
       {
         "actor": "Nick Jameson",
         "actorPhoto": "/rOvaOcNigOLPeZkAFipAwBEJQF6.jpg",
-        "character": "Morbius (voice) / Dr. Groitzig (voice)"
+        "character": "Dr. Groitzig (voice) / Morbius (voice)"
       },
       {
         "actor": "Maxwell Caulfield",
@@ -70920,7 +71567,7 @@
       {
         "actor": "Ken Chandler",
         "actorPhoto": null,
-        "character": "Security Guard (voice) / Sam (voice)"
+        "character": "Sam (voice) / Security Guard (voice)"
       },
       {
         "actor": "Mark Hamill",
@@ -71106,6 +71753,11 @@
         "actor": "Patrick Pinney",
         "actorPhoto": "/RHR9Tp3pZR1R58TCJzmcKtihGC.jpg",
         "character": "Ben Grimm / The Thing (voice)"
+      },
+      {
+        "actor": "Jonathan Harris",
+        "actorPhoto": "/6UFydJAV96p3h3LLpq8xP4S8sh1.jpg",
+        "character": "Miles Warren / The Professor (voice)"
       },
       {
         "actor": "Stan Lee",
@@ -71370,12 +72022,12 @@
       {
         "actor": "Vanessa Marshall",
         "actorPhoto": "/yZsWfaiOxaN5MZkWIKPbxz1KKS1.jpg",
-        "character": "Mary Jane Watson / Hermia (voice) / Mary Jane Watson / Rosie Thompson (voice) / Mary Jane Watson (voice)"
+        "character": "Mary Jane Watson (voice) / Mary Jane Watson / Rosie Thompson (voice) / Mary Jane Watson / Hermia (voice)"
       },
       {
         "actor": "Grey DeLisle",
         "actorPhoto": "/anib3yRL9GyUvTkYNHWxQPlXLUH.jpg",
-        "character": "Sally Avril / Bette Brant (voice) / Sally Avril / Betty Brant (voice) / Sally Avril / Coffee Clerk (voice) / Sally Avril / Computer Voice (voice) / Betty Brant (voice) / Sally Avril (voice)"
+        "character": "Betty Brant (voice) / Sally Avril / Betty Brant (voice) / Sally Avril (voice) / Sally Avril / Coffee Clerk (voice) / Sally Avril / Computer Voice (voice) / Sally Avril / Bette Brant (voice)"
       },
       {
         "actor": "Deborah Strang",
@@ -71385,12 +72037,12 @@
       {
         "actor": "Phil LaMarr",
         "actorPhoto": "/xP2kNlsmXtzXq0geutflO4K9mSE.jpg",
-        "character": "Rand Robertson / Fancy Dan (voice) / Rand Robertson / Robbie Robertson (voice) / Rand Robertson (voice)"
+        "character": "Rand Robertson (voice) / Rand Robertson / Robbie Robertson (voice) / Rand Robertson / Fancy Dan (voice)"
       },
       {
         "actor": "Ben Diskin",
         "actorPhoto": "/4RWjcrPgfTG1yp19kFKRZYimv2B.jpg",
-        "character": "Eddie Brock / Venom (voice) / Eddie Brock (voice)"
+        "character": "Eddie Brock (voice) / Eddie Brock / Venom (voice)"
       },
       {
         "actor": "James Arnold Taylor",
@@ -71400,12 +72052,12 @@
       {
         "actor": "Grey DeLisle",
         "actorPhoto": "/anib3yRL9GyUvTkYNHWxQPlXLUH.jpg",
-        "character": "Sally Avril (voice) / Sally Avril / Erin (voice) / Stephanie Briggs (voice) / Voice of OsCorp (voice) / Sally Avril / Voice of OsCorp (voice)"
+        "character": "Sally Avril (voice) / Stephanie Briggs (voice) / Sally Avril / Erin (voice) / Voice of OsCorp (voice) / Sally Avril / Voice of OsCorp (voice)"
       },
       {
         "actor": "Clancy Brown",
         "actorPhoto": "/1JeBRNG7VS7r64V9lOvej9bZXW5.jpg",
-        "character": "Rhino / George Stacy (voice) / George Stacy (voice)"
+        "character": "George Stacy (voice) / Rhino / George Stacy (voice)"
       },
       {
         "actor": "Joshua LeBar",
@@ -71415,7 +72067,7 @@
       {
         "actor": "James Arnold Taylor",
         "actorPhoto": "/A6J14W5kxsuEKXaRkiOXBIROO9t.jpg",
-        "character": "Harry Osborn / Frederick Foswell (voice) / Harry Osborn / Alan O'Neil (voice) / Patch / Homunculi (voice) / Harry Osborn / Patch / Frederick Foswell (voice) / Harry Osborn (voice)"
+        "character": "Harry Osborn (voice) / Harry Osborn / Frederick Foswell (voice) / Patch / Homunculi (voice) / Harry Osborn / Patch / Frederick Foswell (voice) / Harry Osborn / Alan O'Neil (voice)"
       },
       {
         "actor": "Daran Norris",
@@ -71430,17 +72082,17 @@
       {
         "actor": "Kevin Michael Richardson",
         "actorPhoto": "/xXt9Nh7RAT5bOen66TaXreNYmCl.jpg",
-        "character": "Tombstone / Principal Davis (voice) / Big Man / Tombstone / L. Thompson Lincoln (voice) / Big Man / Coach Smith / Thug (voice) / Coach Smith (voice) / Tombstone (voice)"
+        "character": "Tombstone (voice) / Big Man / Coach Smith / Thug (voice) / Coach Smith (voice) / Big Man / Tombstone / L. Thompson Lincoln (voice) / Tombstone / Principal Davis (voice)"
       },
       {
         "actor": "John DiMaggio",
         "actorPhoto": "/qcbQe71nSlULDsP1OxTqltEKFbl.jpg",
-        "character": "Hammerhead / Car Thief #2 (voice) / Flint Marko / Hammerhead (voice) / Flint Marko / Sandman / Hammerhead (voice) / Sandman / Hammerhead (voice) / Hammerhead (voice)"
+        "character": "Flint Marko / Hammerhead (voice) / Hammerhead (voice) / Flint Marko / Sandman / Hammerhead (voice) / Hammerhead / Car Thief #2 (voice) / Sandman / Hammerhead (voice)"
       },
       {
         "actor": "Clancy Brown",
         "actorPhoto": "/1JeBRNG7VS7r64V9lOvej9bZXW5.jpg",
-        "character": "George Stacy (voice) / Alex O'Hirn / Rhino / George Stacy (voice) / Alex O'Hirn / Ox (voice) / Alex O'Hirn (voice) / Rhino / George Stacy (voice)"
+        "character": "Alex O'Hirn (voice) / George Stacy (voice) / Alex O'Hirn / Ox (voice) / Alex O'Hirn / Rhino / George Stacy (voice) / Rhino / George Stacy (voice)"
       },
       {
         "actor": "Vanessa Marshall",
@@ -71450,7 +72102,7 @@
       {
         "actor": "Peter MacNicol",
         "actorPhoto": "/8gizugTP8hykdfBkOY0Qg0aqpiP.jpg",
-        "character": "Otto Octavius / Doctor Octopus (voice) / Otto Octavius (voice) / Doctor Octopus (voice)"
+        "character": "Otto Octavius (voice) / Otto Octavius / Doctor Octopus (voice) / Doctor Octopus (voice)"
       },
       {
         "actor": "Alanna Ubach",
@@ -71460,27 +72112,27 @@
       {
         "actor": "Peter MacNicol",
         "actorPhoto": "/8gizugTP8hykdfBkOY0Qg0aqpiP.jpg",
-        "character": "Master Planner / Otto Octavius (voice) / Master Planner (voice) / Master Planner / Doctor Octopus (voice) / Doctor Octopus (voice)"
+        "character": "Doctor Octopus (voice) / Master Planner (voice) / Master Planner / Otto Octavius (voice) / Master Planner / Doctor Octopus (voice)"
       },
       {
         "actor": "Phil LaMarr",
         "actorPhoto": "/xP2kNlsmXtzXq0geutflO4K9mSE.jpg",
-        "character": "Robbie Robertson (voice) / Rand Robertson (voice) / Fancy Dan / Ricochet / Rand Robertson (voice) / Fancy Dan / Homunculus #1 (voice)"
+        "character": "Rand Robertson (voice) / Robbie Robertson (voice) / Fancy Dan / Ricochet / Rand Robertson (voice) / Fancy Dan / Homunculus #1 (voice)"
       },
       {
         "actor": "Kevin Michael Richardson",
         "actorPhoto": "/xXt9Nh7RAT5bOen66TaXreNYmCl.jpg",
-        "character": "OsCorp Security Guard (voice) / Tombstone (voice) / Tombstone / Principal Davis (voice) / Principal Davis (voice)"
+        "character": "Principal Davis (voice) / Tombstone / Principal Davis (voice) / Tombstone (voice) / OsCorp Security Guard (voice)"
       },
       {
         "actor": "Dee Bradley Baker",
         "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
-        "character": "Curt Connors / Homunculi (voice) / Curt Connors (voice)"
+        "character": "Curt Connors (voice) / Curt Connors / Homunculi (voice)"
       },
       {
         "actor": "John DiMaggio",
         "actorPhoto": "/qcbQe71nSlULDsP1OxTqltEKFbl.jpg",
-        "character": "Hammerhead (voice) / Sandman (voice) / Sandman / Hammerhead (voice)"
+        "character": "Hammerhead (voice) / Sandman / Hammerhead (voice) / Sandman (voice)"
       },
       {
         "actor": "Daran Norris",
@@ -71495,17 +72147,17 @@
       {
         "actor": "Cree Summer",
         "actorPhoto": "/7DRq0zPUUWu55pUbnc2roVnzOJ9.jpg",
-        "character": "Glory Grant / Cobweb / Homunculus #2 (voice) / Glory Grant (voice)"
+        "character": "Glory Grant (voice) / Glory Grant / Cobweb / Homunculus #2 (voice)"
       },
       {
         "actor": "Ben Diskin",
         "actorPhoto": "/4RWjcrPgfTG1yp19kFKRZYimv2B.jpg",
-        "character": "Eddie Brock (voice) / Venom (voice)"
+        "character": "Venom (voice) / Eddie Brock (voice)"
       },
       {
         "actor": "Crispin Freeman",
         "actorPhoto": "/oqqNzJK7F9ZO6Kft4BwncT6K8hz.jpg",
-        "character": "Thug #1 (voice) / Max Dillon / Electro (voice) / Electro (voice)"
+        "character": "Max Dillon / Electro (voice) / Thug #1 (voice) / Electro (voice)"
       },
       {
         "actor": "Dorian Harewood",
@@ -71515,7 +72167,7 @@
       {
         "actor": "Crispin Freeman",
         "actorPhoto": "/oqqNzJK7F9ZO6Kft4BwncT6K8hz.jpg",
-        "character": "Electro / Clerk (voice) / Electro (voice)"
+        "character": "Electro (voice) / Electro / Clerk (voice)"
       },
       {
         "actor": "Cree Summer",
@@ -71530,7 +72182,7 @@
       {
         "actor": "Tricia Helfer",
         "actorPhoto": "/cXwa8yT2Qv7EmCI8yjs5ldvMHmw.jpg",
-        "character": "Felicia Hardy / Black Cat (voice) / Black Cat (voice)"
+        "character": "Black Cat (voice) / Felicia Hardy / Black Cat (voice)"
       },
       {
         "actor": "Robert Englund",
@@ -71540,12 +72192,12 @@
       {
         "actor": "Miguel Ferrer",
         "actorPhoto": "/n6VZ8OQmozHmnJQRwR55gBH8Tl0.jpg",
-        "character": "Silvio Manfredi / Silvermane (voice) / Silvermane (voice)"
+        "character": "Silvermane (voice) / Silvio Manfredi / Silvermane (voice)"
       },
       {
         "actor": "Eric Vesbit",
         "actorPhoto": null,
-        "character": "Kraven (voice) / Sergei Kravinoff / Kraven the Hunter (voice)"
+        "character": "Sergei Kravinoff / Kraven the Hunter (voice) / Kraven (voice)"
       },
       {
         "actor": "Ed Asner",
@@ -72335,8 +72987,8 @@
     "imdbId": "tt1722512",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.688,
-    "tmdbVotes": 1073,
+    "tmdbRating": 7.69,
+    "tmdbVotes": 1074,
     "trailerKey": "lr-OBTLvWak",
     "videos": [
       {
@@ -72442,7 +73094,7 @@
       {
         "actor": "Mark Hamill",
         "actorPhoto": "/zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg",
-        "character": "Nightmare / Ox (voice) / Arnim Zola (voice)"
+        "character": "Arnim Zola (voice) / Nightmare / Ox (voice)"
       },
       {
         "actor": "Milo Ventimiglia",
@@ -72452,7 +73104,7 @@
       {
         "actor": "Grant George",
         "actorPhoto": "/julROMpew9wvfV1z6Lzik1qngsn.jpg",
-        "character": "Ant-Man (voice) / Scott Lang / Ant-Man (voice)"
+        "character": "Scott Lang / Ant-Man (voice) / Ant-Man (voice)"
       },
       {
         "actor": "Diedrich Bader",
@@ -72462,7 +73114,7 @@
       {
         "actor": "Dee Bradley Baker",
         "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
-        "character": "Wendigo (voice) / Doc Conners / Venom (voice)"
+        "character": "Doc Conners / Venom (voice) / Wendigo (voice)"
       },
       {
         "actor": "Matt Lanter",
@@ -72477,7 +73129,7 @@
       {
         "actor": "Eric Bauza",
         "actorPhoto": "/lQl3CAkX5mY49bJUCGozO3wE6u1.jpg",
-        "character": "Amadeus Cho / Iron Spider (voice) / Amadeus Cho / Iron Spider / Triskelion Computer (voice)"
+        "character": "Amadeus Cho / Iron Spider / Triskelion Computer (voice) / Amadeus Cho / Iron Spider (voice)"
       },
       {
         "actor": "Robin Atkin Downes",
@@ -73129,7 +73781,7 @@
     "imdbId": "tt6135682",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.5,
+    "tmdbRating": 7.467,
     "tmdbVotes": 403,
     "trailerKey": "X814eTVbEyI",
     "videos": [
@@ -73227,7 +73879,7 @@
       {
         "actor": "Robbie Daymond",
         "actorPhoto": "/1Wu13TUN1FiTOx6K7nIDQo63SAX.jpg",
-        "character": "Bully #1 / Hot Dog Announcer / Ticket Taker (voice) / Peter Parker / Spider-Man (voice) / Cop #1 (voice)"
+        "character": "Peter Parker / Spider-Man (voice) / Bully #1 / Hot Dog Announcer / Ticket Taker (voice) / Cop #1 (voice)"
       },
       {
         "actor": "Robbie Daymond",
@@ -73242,12 +73894,12 @@
       {
         "actor": "Laura Bailey",
         "actorPhoto": "/xrq33v9N78hhmApcfkoYx0TAw1A.jpg",
-        "character": "Osborn Recruiter #2 (voice) / Gwen Stacy (voice)"
+        "character": "Gwen Stacy (voice) / Osborn Recruiter #2 (voice)"
       },
       {
         "actor": "Nadji Jeter",
         "actorPhoto": "/cG48MotQHIvqIe6Vz82TiXXWFDz.jpg",
-        "character": "Security Robot (voice) / Miles Morales (voice)"
+        "character": "Miles Morales (voice) / Security Robot (voice)"
       },
       {
         "actor": "Alastair Duncan",
@@ -73257,37 +73909,37 @@
       {
         "actor": "John DiMaggio",
         "actorPhoto": "/qcbQe71nSlULDsP1OxTqltEKFbl.jpg",
-        "character": "Policeman (voice) / Raymond Warren (voice) / Security Guard/Customer (voice)"
+        "character": "Raymond Warren (voice) / Security Guard/Customer (voice) / Policeman (voice)"
       },
       {
         "actor": "Josh Keaton",
         "actorPhoto": "/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg",
-        "character": "Prison Guard (voice) / Norman Osborn (voice) / Hologram (voice)"
+        "character": "Norman Osborn (voice) / Hologram (voice) / Prison Guard (voice)"
       },
       {
         "actor": "Nancy Linari",
         "actorPhoto": "/nDcIVinFEuLlM1JXHnLszP8F53F.jpg",
-        "character": "Woman Bystander (voice) / Aunt May (voice) / Landlady (voice) / Bomb Voice (voice)"
+        "character": "Aunt May (voice) / Landlady (voice) / Woman Bystander (voice) / Bomb Voice (voice)"
       },
       {
         "actor": "Max Mittelman",
         "actorPhoto": "/zQqiIgestpxssPrUXQXkY2Sq0y8.jpg",
-        "character": "Thug #2 / Little Kid (voice) / Male Clerk/Guy in Line (voice) / Harry Osborn (voice) / Police Officer #1/Osborn Technician #2/Police Officer #2 (voice)"
+        "character": "Harry Osborn (voice) / Police Officer #1/Osborn Technician #2/Police Officer #2 (voice) / Male Clerk/Guy in Line (voice) / Thug #2 / Little Kid (voice)"
       },
       {
         "actor": "Ben Diskin",
         "actorPhoto": "/4RWjcrPgfTG1yp19kFKRZYimv2B.jpg",
-        "character": "Osborn Recruiter #1 (voice) / Police Officer #2/Hoodlum #1/Police Officer #4 (voice) / Flash Thompson / Student #2 (voice) / Flash Thompson (voice)"
+        "character": "Flash Thompson / Police Officer #2/Hoodlum #1/Police Officer #4 (voice) / Student #2 (voice) / Osborn Recruiter #1 (voice) / Flash Thompson (voice)"
       },
       {
         "actor": "Melanie Minichino",
         "actorPhoto": "/avh6oLRCYxd8tjnbdSnd7Nqfcvk.jpg",
-        "character": "Helicopter Pilot (voice) / Anya Corazon (voice) / Student #1 (voice) / Chaperone (voice) / Female Clerk (voice)"
+        "character": "Anya Corazon (voice) / Student #1 (voice) / Helicopter Pilot (voice) / Female Clerk (voice) / Chaperone (voice)"
       },
       {
         "actor": "Fred Tatasciore",
         "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
-        "character": "Police Officer #1 (voice) / Max Modell (voice) / Trucker/Mr. Slott (voice) / Thug #1 / Father (voice) / Bystander (voice)"
+        "character": "Max Modell (voice) / Police Officer #1 (voice) / Trucker/Mr. Slott (voice) / Bystander (voice) / Thug #1 / Father (voice)"
       },
       {
         "actor": "Fred Tatasciore",
@@ -73295,19 +73947,14 @@
         "character": "Max Modell (voice)"
       },
       {
-        "actor": "Laura Bailey",
-        "actorPhoto": "/xrq33v9N78hhmApcfkoYx0TAw1A.jpg",
-        "character": "Tully (voice) / Gwen Stacy (voice)"
-      },
-      {
         "actor": "Scott Menville",
         "actorPhoto": "/iLoApH8LbyJSKFmdgWxNR314GGa.jpg",
-        "character": "Grady Scraps (voice) / Doc Ock / Otto Octavius (voice)"
+        "character": "Doc Ock / Otto Octavius (voice) / Grady Scraps (voice)"
       },
       {
         "actor": "Josh Keaton",
         "actorPhoto": "/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg",
-        "character": "Unidentified Voice / Police Officer (voice) / Norman Osborn (voice)"
+        "character": "Norman Osborn (voice) / Unidentified Voice / Police Officer (voice)"
       },
       {
         "actor": "Jason Spisak",
@@ -73322,7 +73969,7 @@
       {
         "actor": "Aaron Abrams",
         "actorPhoto": "/uCtc7ouysFZ5dMwcTXiKw1ezuL.jpg",
-        "character": "Tinkerer (voice) / Tinkerer / Old Man (voice) / Tinkerer / Police Officer (voice)"
+        "character": "Tinkerer / Old Man (voice) / Tinkerer (voice) / Tinkerer / Police Officer (voice)"
       },
       {
         "actor": "Matthew Mercer",
@@ -73540,7 +74187,7 @@
     "imdbId": "tt16026746",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.703,
+    "tmdbRating": 8.7,
     "tmdbVotes": 946,
     "trailerKey": "pv3Ss8o9gGQ",
     "videos": [
@@ -73607,17 +74254,17 @@
       {
         "actor": "Ray Chase",
         "actorPhoto": "/xeJKJnvIwItI90roo7mMUduBbbq.jpg",
-        "character": "Cyclops / Russian Judge (voice) / Cyclops (voice) / Cyclops / Weatherman (voice)"
+        "character": "Cyclops (voice) / Cyclops / Russian Judge (voice) / Cyclops / Weatherman (voice)"
       },
       {
         "actor": "Holly Chou",
         "actorPhoto": "/8sPU4zmJIwHk2qJ63wxOTnEcrS4.jpg",
-        "character": "Chinese Judge (voice) / Jubilee (voice) / Jubilee / Chinese OZT Member (voice)"
+        "character": "Jubilee (voice) / Chinese Judge (voice) / Jubilee / Chinese OZT Member (voice)"
       },
       {
         "actor": "Jennifer Hale",
         "actorPhoto": "/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg",
-        "character": "Jean Grey / Madelyne (voice) / Jean Grey / The Goblin Queen / Madelyne (voice) / Jean Grey / Computer (voice) / Jean Grey (voice) / Jean Grey / Female Prime (voice) / Jean Grey / World Leader #3 (voice) / Jean Grey / Female Firefighter (voice)"
+        "character": "Jean Grey / Madelyne (voice) / Jean Grey (voice) / Jean Grey / Computer (voice) / Jean Grey / Female Firefighter (voice) / Jean Grey / The Goblin Queen / Madelyne (voice) / Jean Grey / Female Prime (voice) / Jean Grey / World Leader #3 (voice)"
       },
       {
         "actor": "Cal Dodd",
@@ -73632,7 +74279,7 @@
       {
         "actor": "Matthew Waterson",
         "actorPhoto": "/eqL4KlMVQrL5yZrF1YDXKz5gHIj.jpg",
-        "character": "Magneto / Security Guard (voice) / Magneto (voice) / Magneto / Overeager Journalist (voice) / Magneto / World Leader #1 (voice)"
+        "character": "Magneto (voice) / Magneto / Security Guard (voice) / Magneto / Overeager Journalist (voice) / Magneto / World Leader #1 (voice)"
       },
       {
         "actor": "Gui Agustini",
@@ -73642,17 +74289,17 @@
       {
         "actor": "Alison Sealy-Smith",
         "actorPhoto": "/w4TSJBggA4c1YnXenKIOHYwuLla.jpg",
-        "character": "Storm / The Adversary (voice) / Storm (voice)"
+        "character": "Storm (voice) / Storm / The Adversary (voice)"
       },
       {
         "actor": "Ross Marquand",
         "actorPhoto": "/2CxkVPimin0c2v7fUK3MGjgEnLt.jpg",
-        "character": "Professor X / Apocalypse (voice) / Professor X / Latverian OZT Member (voice) / Professor X (voice) / Professor X / Demonic Xavier (voice)"
+        "character": "Professor X (voice) / Professor X / Demonic Xavier (voice) / Professor X / Latverian OZT Member (voice) / Professor X / Apocalypse (voice)"
       },
       {
         "actor": "JP Karliak",
         "actorPhoto": "/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg",
-        "character": "Morph / Reverend Stryker (voice) / Morph / Weasely Doctor (voice / Morph / Mullet (voice) / Morph (voice) / Morph / Hulk (voice) / Morph / Radio Jockey / World Leader #2 (voice) / Morph / Intercom (voice)"
+        "character": "Morph / Mullet (voice) / Morph / Weasely Doctor (voice / Morph (voice) / Morph / Intercom (voice) / Morph / Reverend Stryker (voice) / Morph / Hulk (voice) / Morph / Radio Jockey / World Leader #2 (voice)"
       },
       {
         "actor": "Catherine Disher",
@@ -73662,7 +74309,7 @@
       {
         "actor": "Chris Britton",
         "actorPhoto": "/aglAvk5ctIPWVWsGHX5T41Cna2V.jpg",
-        "character": "Mr. Sinister / American OZT Member (voice) / Mr. Sinister (voice) / Mr. Sinister / Herald (voice) / Mister Sinister (voice)"
+        "character": "Mr. Sinister (voice) / Mister Sinister (voice) / Mr. Sinister / Herald (voice) / Mr. Sinister / American OZT Member (voice)"
       },
       {
         "actor": "Gil Birmingham",
@@ -73672,7 +74319,7 @@
       {
         "actor": "Eric Bauza",
         "actorPhoto": "/lQl3CAkX5mY49bJUCGozO3wE6u1.jpg",
-        "character": "Sentinels (voice) / Mastermold / Sentinels / News Anchor (voice) / Demonic Sentinel (voice) / Mastermold / Prime Sentinels (voice) / Mastermold / Sentinels / Cameraman (voice)"
+        "character": "Mastermold / Sentinels / News Anchor (voice) / Demonic Sentinel (voice) / Sentinels (voice) / Mastermold / Sentinels / Cameraman (voice) / Mastermold / Prime Sentinels (voice)"
       },
       {
         "actor": "Chris Potter",
@@ -73682,32 +74329,32 @@
       {
         "actor": "Donna Jay Fulks",
         "actorPhoto": "/jesXurl3VQF32SccYx2afIAUVJo.jpg",
-        "character": "Trish Tilby / Tommy (voice) / Trish Tilby / Female FOH Goon (voice) / Trish Tilby (voice) / Trish Tilby / Bespectacled Teacher / Female Teacher (voice) / Trish Tilby / Amelia (voice)"
+        "character": "Trish Tilby / Female FOH Goon (voice) / Trish Tilby / Tommy (voice) / Trish Tilby (voice) / Trish Tilby / Amelia (voice) / Trish Tilby / Bespectacled Teacher / Female Teacher (voice)"
       },
       {
         "actor": "Adrian Hough",
         "actorPhoto": "/58REQAaSAbiAnCptqrhx6bDhTQc.jpg",
-        "character": "Nightcrawler / Strong Guy (voice) / Nightcrawler (voice)"
+        "character": "Nightcrawler (voice) / Nightcrawler / Strong Guy (voice)"
       },
       {
         "actor": "AJ LoCascio",
         "actorPhoto": "/pHycR75zn1mnGzDTEbxwXj1728P.jpg",
-        "character": "Gambit / FOH Guard / Male Rioter / Male Judge (voice) / Gambit (voice)"
+        "character": "Gambit (voice) / Gambit / FOH Guard / Male Rioter / Male Judge (voice)"
       },
       {
         "actor": "David Errigo Jr.",
         "actorPhoto": "/oTQuPPun1oDqd0PIRpl6QUZysuU.jpg",
-        "character": "Gladiator / Royal Messenger (voice) / Banshee / Leech (voice) / Leech / Radio (voice) / Mojo (voice)"
+        "character": "Leech / Radio (voice) / Mojo (voice) / Banshee / Leech (voice) / Gladiator / Royal Messenger (voice)"
       },
       {
         "actor": "Todd Haberkorn",
         "actorPhoto": "/tT8YzZMfNXXJhhS7KyYRdxgoZcN.jpg",
-        "character": "Sebastian Shaw (voice) / Henry Gyrich (voice) / Ronan (voice) / Henry Gyrich / Sweaty Soldier (voice)"
+        "character": "Henry Gyrich (voice) / Sebastian Shaw (voice) / Ronan (voice) / Henry Gyrich / Sweaty Soldier (voice)"
       },
       {
         "actor": "Jeff Bennett",
         "actorPhoto": "/6Fq3Q1e0Oz0j2J2fnFSl7fKCHd9.jpg",
-        "character": "Kree Commander (voice) / American Judge / Burly Goon (voice) / Ford (voice)"
+        "character": "Ford (voice) / American Judge / Burly Goon (voice) / Kree Commander (voice)"
       },
       {
         "actor": "Theo James",
@@ -73717,7 +74364,7 @@
       {
         "actor": "Isaac Robinson-Smith",
         "actorPhoto": "/ceNxqevAX7c9uAzl8IthjG3slqy.jpg",
-        "character": "Bishop / King T'Chaka (voice) / Bishop (voice)"
+        "character": "Bishop (voice) / Bishop / King T'Chaka (voice)"
       },
       {
         "actor": "Christine Uhebe",
@@ -73727,12 +74374,12 @@
       {
         "actor": "Courtenay Taylor",
         "actorPhoto": "/f58KNRoimAh5Irddrek2mtPEBam.jpg",
-        "character": "Darkchylde / Magik (voice) / Callisto / Boy / Judge (voice) / Callisto (voice)"
+        "character": "Callisto / Boy / Judge (voice) / Darkchylde / Magik (voice) / Callisto (voice)"
       },
       {
         "actor": "Gavin Hammon",
         "actorPhoto": "/9ZHGDWn5u4EZQhYU0RR628RTgOz.jpg",
-        "character": "Lord Araki / Bolivar Trask (voice) / Bolivar Trask (voice)"
+        "character": "Bolivar Trask (voice) / Lord Araki / Bolivar Trask (voice)"
       },
       {
         "actor": "Lawrence Bayne",
@@ -73757,7 +74404,7 @@
       {
         "actor": "Rachel Kimsey",
         "actorPhoto": "/epDyu5dJYkJDisKZpCERzW3EWmw.jpg",
-        "character": "News Anchor / News Pundits / Computer Cube (voice) / Computer Cube (voice)"
+        "character": "Computer Cube (voice) / News Anchor / News Pundits / Computer Cube (voice)"
       },
       {
         "actor": "Ron Rubin",
@@ -73859,7 +74506,7 @@
     "imdbId": "tt1325753",
     "rtScore": 100,
     "metacritic": null,
-    "tmdbRating": 6.633,
+    "tmdbRating": 6.6,
     "tmdbVotes": 251,
     "trailerKey": "MlnmZDvkZ8k",
     "videos": [
@@ -73933,12 +74580,12 @@
       }
     ],
     "authors": [
-      "Frank Paur",
-      "Sam Liu"
+      "Sam Liu",
+      "Frank Paur"
     ],
     "authorPhotos": [
-      "/rhmImTEXG4LZa5kKkWvgpmuo2bE.jpg",
-      "/3u01dPeS4Us9sUFzwS8DzjA3udr.jpg"
+      "/3u01dPeS4Us9sUFzwS8DzjA3udr.jpg",
+      "/rhmImTEXG4LZa5kKkWvgpmuo2bE.jpg"
     ],
     "authorRole": "director",
     "genres": [
@@ -74199,7 +74846,7 @@
     "imdbId": "tt1483025",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.126,
+    "tmdbRating": 7.1,
     "tmdbVotes": 581,
     "trailerKey": "l1Y88nfJhDM",
     "videos": [
@@ -74426,7 +75073,7 @@
     "imdbId": "tt1259998",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.059,
+    "tmdbRating": 7.1,
     "tmdbVotes": 323,
     "trailerKey": "swn4H4sqm1A",
     "videos": [
@@ -75380,7 +76027,7 @@
       {
         "actor": "Neil Ross",
         "actorPhoto": "/pNgkQKw5k6z9kscDnOAwstcmNnt.jpg",
-        "character": "Anchorman (voice) / Fin Fang Foom (voice)"
+        "character": "Fin Fang Foom (voice) / Anchorman (voice)"
       },
       {
         "actor": "John Reilly",
@@ -75415,7 +76062,7 @@
       {
         "actor": "Dimitra Arliss",
         "actorPhoto": "/rhGEghV0oYvZzYXyYISHFkIUurB.jpg",
-        "character": "Computer Voice (voice) / Armor Computer Voice (voice)"
+        "character": "Armor Computer Voice (voice) / Computer Voice (voice)"
       },
       {
         "actor": "David Warner",
@@ -75773,17 +76420,17 @@
       {
         "actor": "Joan Lee",
         "actorPhoto": "/ZIOy95J2tBe7ufNRmNQNrntvts.jpg",
-        "character": "Miss Forbes/Old Woman (voice) / Miss Forbes (voice)"
+        "character": "Miss Forbes (voice) / Miss Forbes/Old Woman (voice)"
       },
       {
         "actor": "Neil Ross",
         "actorPhoto": "/pNgkQKw5k6z9kscDnOAwstcmNnt.jpg",
-        "character": "Dr. Doom (voice) / General Krang(voice) / Dr. Doom/Narrator/First Businessman (voice) / Hauptmann (voice) / The Puppet Master (voice) / Dr. Doom/Sarkaan (voice)"
+        "character": "Dr. Doom/Narrator/First Businessman (voice) / General Krang(voice) / Hauptmann (voice) / Dr. Doom (voice) / Dr. Doom/Sarkaan (voice) / The Puppet Master (voice)"
       },
       {
         "actor": "Pauline Arthur Lomas",
         "actorPhoto": "/9sXj9QpxTPYImLRyWXSrbZX9rx4.jpg",
-        "character": "Alicia Masters/Char Lady (voice) / Alicia Masters (voice) / Alicia Masters/High Fashion Model/Computer Voice (voice)"
+        "character": "Alicia Masters (voice) / Alicia Masters/Char Lady (voice) / Alicia Masters/High Fashion Model/Computer Voice (voice)"
       },
       {
         "actor": "Stan Lee",
@@ -75833,17 +76480,17 @@
       {
         "actor": "Alan Oppenheimer",
         "actorPhoto": "/5UAa7wSnoh6JwiAKciCCKB9dnro.jpg",
-        "character": "Firelord/Hot Dog Vendor/The Watcher (voice) / Hot Dog Vendor/Sanitation Worker/The Watcher (voice)"
+        "character": "Hot Dog Vendor/Sanitation Worker/The Watcher (voice) / Firelord/Hot Dog Vendor/The Watcher (voice)"
       },
       {
         "actor": "Katherine Moffat",
         "actorPhoto": "/A5BPQyzE5CVeypPCsK6nmz8nJl9.jpg",
-        "character": "Commander Lyja/Five Year Old (voice) / Commander Lyja/Skrull Paratrooper #3 (voice) / High Fashion Model/Female Computer Voice (voice)"
+        "character": "Commander Lyja/Skrull Paratrooper #3 (voice) / High Fashion Model/Female Computer Voice (voice) / Commander Lyja/Five Year Old (voice)"
       },
       {
         "actor": "James Warwick",
         "actorPhoto": "/2Dnl52M7SN80CSSkLTbCv6QDV2J.jpg",
-        "character": "Sam Jaggers/Salesman/Swat Cop (voice) / Prince Namor/Professor (voice) / Xanthus (voice)"
+        "character": "Prince Namor/Professor (voice) / Xanthus (voice) / Sam Jaggers/Salesman/Swat Cop (voice)"
       },
       {
         "actor": "Mark Hamill",
@@ -75853,12 +76500,12 @@
       {
         "actor": "Ron Perlman",
         "actorPhoto": "/nfky6J9ueey1gMdWMNU9k9YdfGP.jpg",
-        "character": "Wizard/Hulk (voice) / Hulk/Dr. Bruce Banner (voice)"
+        "character": "Hulk/Dr. Bruce Banner (voice) / Wizard/Hulk (voice)"
       },
       {
         "actor": "Tony Jay",
         "actorPhoto": "/rlL918sjBA5m6qVEjYDCKmxU7QO.jpg",
-        "character": "Galactus (voice) / Galactus/Terrax (voice)"
+        "character": "Galactus/Terrax (voice) / Galactus (voice)"
       },
       {
         "actor": "Gary Owens",
@@ -75878,12 +76525,12 @@
       {
         "actor": "Jim Cummings",
         "actorPhoto": "/c0sQPRCM5Ri3F4gVyxPr4AcPmIq.jpg",
-        "character": "President Bill Clinton/Votan (voice) / Bull Donovan / Skink Lomas / Slash Curtis (voice)"
+        "character": "Bull Donovan / Skink Lomas / Slash Curtis (voice) / President Bill Clinton/Votan (voice)"
       },
       {
         "actor": "Robert Ridgely",
         "actorPhoto": "/9KXMqTrSeIxcW6hlCJZ6CTzNeMB.jpg",
-        "character": "Skrull Emperor/Guard #2/Guard at Nuclear Power Plant/Skrull Paratrooper #1 (voice) / Skrull Emperor/Bicycle Rider/Police Chopper Pilot (voice)"
+        "character": "Skrull Emperor/Bicycle Rider/Police Chopper Pilot (voice) / Skrull Emperor/Guard #2/Guard at Nuclear Power Plant/Skrull Paratrooper #1 (voice)"
       },
       {
         "actor": "John Rhys-Davies",
@@ -77789,7 +78436,7 @@
       {
         "actor": "Alex Désert",
         "actorPhoto": "/iz5fLxrOTKYUkpUmGXgVfCfIZxn.jpg",
-        "character": "Jack Fury / Damocles Officer (voice) / Nick Fury (voice) / Jack Fury (voice)"
+        "character": "Nick Fury (voice) / Jack Fury / Damocles Officer (voice) / Jack Fury (voice)"
       },
       {
         "actor": "Troy Baker",
@@ -77799,7 +78446,7 @@
       {
         "actor": "Phil LaMarr",
         "actorPhoto": "/xP2kNlsmXtzXq0geutflO4K9mSE.jpg",
-        "character": "SHIELD Doctor / Jarvis (voice) / J.A.R.V.I.S. (voice) / J.A.R.V.I.S. / Wonder Man (voice)"
+        "character": "J.A.R.V.I.S. (voice) / SHIELD Doctor / Jarvis (voice) / J.A.R.V.I.S. / Wonder Man (voice)"
       },
       {
         "actor": "Kari Wahlgren",
@@ -77809,7 +78456,7 @@
       {
         "actor": "Robin Atkin Downes",
         "actorPhoto": "/qb4xPIJGiKyiQ2MhSDQzFWxN0jS.jpg",
-        "character": "Baron Zemo / Abomination (voice) / Abomination / Baron Zemo (voice) / Abomination (voice) / Baron Zemo (voice)"
+        "character": "Baron Zemo (voice) / Abomination (voice) / Abomination / Baron Zemo (voice) / Baron Zemo / Abomination (voice)"
       },
       {
         "actor": "Peter Jessop",
@@ -77824,12 +78471,12 @@
       {
         "actor": "Cam Clarke",
         "actorPhoto": "/hScRMNVHAFge06mOfFEauKcthtO.jpg",
-        "character": "Doc Samson / Vector (voice) / Doc Samson / Hulkbuster Pilot (voice) / Doc Samson / Constrictor (voice) / Doc Samson (voice)"
+        "character": "Doc Samson / Hulkbuster Pilot (voice) / Doc Samson / Constrictor (voice) / Doc Samson / Vector (voice) / Doc Samson (voice)"
       },
       {
         "actor": "Jim Ward",
         "actorPhoto": "/7Um56ftGoxN6c5GxJSNckeARCDy.jpg",
-        "character": "Baron Strucker (voice) / Damocles / 1940's Announcer / Baron Von Strucker (voice) / Shield Agent / Baron Von Strucker (voice) / Baron Strucker / AIM Scientist / Hydra Soldier #1 (voice)"
+        "character": "Damocles / 1940's Announcer / Baron Von Strucker (voice) / Baron Strucker (voice) / Shield Agent / Baron Von Strucker (voice) / Baron Strucker / AIM Scientist / Hydra Soldier #1 (voice)"
       },
       {
         "actor": "Kari Wührer",
@@ -77849,17 +78496,17 @@
       {
         "actor": "Nolan North",
         "actorPhoto": "/gb499KZIoBTZnKCGKE4zwzlcfSe.jpg",
-        "character": "Jimmy Woo (voice) / Scientist Supreme / Jimmy Woo / Living Laser / Balder (voice) / Chemistro / Living Laser (voice)"
+        "character": "Scientist Supreme / Jimmy Woo / Living Laser / Balder (voice) / Jimmy Woo (voice) / Chemistro / Living Laser (voice)"
       },
       {
         "actor": "Vanessa Marshall",
         "actorPhoto": "/yZsWfaiOxaN5MZkWIKPbxz1KKS1.jpg",
-        "character": "Black Widow / AIM Computer (voice) / Black Widow (voice) / Black Widow / Madame Viper (voice)"
+        "character": "Black Widow (voice) / Black Widow / Madame Viper (voice) / Black Widow / AIM Computer (voice)"
       },
       {
         "actor": "Tom Kane",
         "actorPhoto": "/sq49aVP56G50Nr5kCL7Ove6Z9jE.jpg",
-        "character": "Ultron / Jasper Sitwell (voice) / Jasper Sitwell / Ultron (voice) / Ultron (voice)"
+        "character": "Jasper Sitwell / Ultron (voice) / Ultron (voice) / Ultron / Jasper Sitwell (voice)"
       },
       {
         "actor": "Wally Wingert",
@@ -77874,12 +78521,12 @@
       {
         "actor": "Phil LaMarr",
         "actorPhoto": "/xP2kNlsmXtzXq0geutflO4K9mSE.jpg",
-        "character": "J.A.R.V.I.S. / Child Kang (voice) / J.A.R.V.I.S. (voice)"
+        "character": "J.A.R.V.I.S. (voice) / J.A.R.V.I.S. / Child Kang (voice)"
       },
       {
         "actor": "Troy Baker",
         "actorPhoto": "/mppX8pDkwNvx3dJzclwcGkngEb3.jpg",
-        "character": "Michael Korvac / Groot (voice) / Clay Quartermain / Robbie Robertson / Constrictor (voice) / Constrictor / TV Host (voice)"
+        "character": "Clay Quartermain / Robbie Robertson / Constrictor (voice) / Constrictor / TV Host (voice) / Michael Korvac / Groot (voice)"
       },
       {
         "actor": "Mark Hamill",
@@ -77939,7 +78586,7 @@
       {
         "actor": "Steve Blum",
         "actorPhoto": "/qgI8Lvzjpo4d7eMEdnahtDkPmiv.jpg",
-        "character": "Wolverine (voice) / Beta Ray Bill (voice)"
+        "character": "Beta Ray Bill (voice) / Wolverine (voice)"
       },
       {
         "actor": "Lex Lang",
@@ -77964,17 +78611,17 @@
       {
         "actor": "Bumper Robinson",
         "actorPhoto": "/9KU72zZXIfsGAPgHmhlJmTYvor9.jpg",
-        "character": "War Machine (voice) / War Machine / AIM Drone (voice)"
+        "character": "War Machine / AIM Drone (voice) / War Machine (voice)"
       },
       {
         "actor": "Loren Lester",
         "actorPhoto": "/AmdxCKx7ehFXtOglUH02iewTHqI.jpg",
-        "character": "Iron Fist (voice) / Iron Fist / Newscaster (voice)"
+        "character": "Iron Fist / Newscaster (voice) / Iron Fist (voice)"
       },
       {
         "actor": "Roger Craig Smith",
         "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
-        "character": "Captain Marvel (voice) / Captain Marvel / SHIELD Agent (voice)"
+        "character": "Captain Marvel / SHIELD Agent (voice) / Captain Marvel (voice)"
       },
       {
         "actor": "Steve Blum",
@@ -78948,22 +79595,22 @@
       {
         "actor": "Travis Willingham",
         "actorPhoto": "/clvP30k6cUMf4hukRQqZD3k9z4S.jpg",
-        "character": "Bulldozer (voice) / Thor (voice)"
+        "character": "Thor (voice) / Bulldozer (voice)"
       },
       {
         "actor": "Troy Baker",
         "actorPhoto": "/mppX8pDkwNvx3dJzclwcGkngEb3.jpg",
-        "character": "Doombot (voice) / Hawkeye / Clint Barton (voice)"
+        "character": "Hawkeye / Clint Barton (voice) / Doombot (voice)"
       },
       {
         "actor": "Fred Tatasciore",
         "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
-        "character": "Volstagg (voice) / Hulk / Bruce Banner (voice) / Thunderball (voice)"
+        "character": "Hulk / Bruce Banner (voice) / Thunderball (voice) / Volstagg (voice)"
       },
       {
         "actor": "Roger Craig Smith",
         "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
-        "character": "Nanot Bots (voice) / Captain America / Steve Rogers (voice) / Computer Voice (voice)"
+        "character": "Captain America / Steve Rogers (voice) / Nanot Bots (voice) / Computer Voice (voice)"
       },
       {
         "actor": "Travis Willingham",
@@ -78983,17 +79630,17 @@
       {
         "actor": "Troy Baker",
         "actorPhoto": "/mppX8pDkwNvx3dJzclwcGkngEb3.jpg",
-        "character": "Newscaster (voice) / Hawkeye / Clint Barton (voice)"
+        "character": "Hawkeye / Clint Barton (voice) / Newscaster (voice)"
       },
       {
         "actor": "Laura Bailey",
         "actorPhoto": "/xrq33v9N78hhmApcfkoYx0TAw1A.jpg",
-        "character": "S.H.I.E.L.D. Agent (voice) / Black Widow / Natasha Romanoff (voice) / Woman / Kid (voice)"
+        "character": "Black Widow / Natasha Romanoff (voice) / Woman / Kid (voice) / S.H.I.E.L.D. Agent (voice)"
       },
       {
         "actor": "Fred Tatasciore",
         "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
-        "character": "Hydra Soldier (voice) / Hulk / Bruce Banner (voice)"
+        "character": "Hulk / Bruce Banner (voice) / Hydra Soldier (voice)"
       },
       {
         "actor": "Bumper Robinson",
@@ -79003,17 +79650,17 @@
       {
         "actor": "Troy Baker",
         "actorPhoto": "/mppX8pDkwNvx3dJzclwcGkngEb3.jpg",
-        "character": "Director / Gang Leader (voice) / Hawkeye / Clint Barton (voice) / MP Sergeant (voice)"
+        "character": "Hawkeye / Clint Barton (voice) / MP Sergeant (voice) / Director / Gang Leader (voice)"
       },
       {
         "actor": "Travis Willingham",
         "actorPhoto": "/clvP30k6cUMf4hukRQqZD3k9z4S.jpg",
-        "character": "Narrator (voice) / Thor (voice) / Construction Worker (voice) / Growing Man (voice)"
+        "character": "Thor (voice) / Construction Worker (voice) / Narrator (voice) / Growing Man (voice)"
       },
       {
         "actor": "Roger Craig Smith",
         "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
-        "character": "Goon #1 (voice) / Council Member #1 (voice) / Captain America / Steve Rogers (voice) / Steve Rogers '42 (voice) / Talk Show Host (voice)"
+        "character": "Captain America / Steve Rogers (voice) / Council Member #1 (voice) / Steve Rogers '42 (voice) / Goon #1 (voice) / Talk Show Host (voice)"
       },
       {
         "actor": "Mick Wingert",
@@ -79028,17 +79675,17 @@
       {
         "actor": "Troy Baker",
         "actorPhoto": "/mppX8pDkwNvx3dJzclwcGkngEb3.jpg",
-        "character": "Loki (voice) / Hawkeye / Clint Barton (voice) / Hydra Soldier #2 (voice)"
+        "character": "Hawkeye / Clint Barton (voice) / Loki (voice) / Hydra Soldier #2 (voice)"
       },
       {
         "actor": "Jennifer Hale",
         "actorPhoto": "/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg",
-        "character": "F.R.I.D.A.Y. / Screaming Mimi (voice) / F.R.I.D.A.Y. (voice) / Songbird / Council Member #2 (voice) / F.R.I.D.A.Y. / Mom (voice) / F.R.I.D.A.Y. / Girl # 1 (voice) / F.R.I.D.A.Y. / Songbird / Gabby Talbott (voice)"
+        "character": "F.R.I.D.A.Y. (voice) / Songbird / Council Member #2 (voice) / F.R.I.D.A.Y. / Mom (voice) / F.R.I.D.A.Y. / Screaming Mimi (voice) / F.R.I.D.A.Y. / Songbird / Gabby Talbott (voice) / F.R.I.D.A.Y. / Girl # 1 (voice)"
       },
       {
         "actor": "David Kaye",
         "actorPhoto": "/izxtFSio5twcVA1oJWPvobxpcZj.jpg",
-        "character": "Citizen V (voice) / Baron Zemo / Modern Zemo (voice) / Vision / Reporter (voice) / Baron Zemo (voice)"
+        "character": "Baron Zemo (voice) / Vision / Reporter (voice) / Baron Zemo / Modern Zemo (voice) / Citizen V (voice)"
       },
       {
         "actor": "David Kaye",
@@ -79058,7 +79705,7 @@
       {
         "actor": "Corey Burton",
         "actorPhoto": "/wcpFwdL7m01cZoBJiUSMQVakK2G.jpg",
-        "character": "Dracula (voice) / Mystery Man (voice) / Mystery Man / Agamotto (voice)"
+        "character": "Mystery Man (voice) / Mystery Man / Agamotto (voice) / Dracula (voice)"
       },
       {
         "actor": "James C. Mathis III",
@@ -79068,12 +79715,12 @@
       {
         "actor": "Julie Nathanson",
         "actorPhoto": "/sWAQkAZcs8GnsLg6nQdWf4uI9M9.jpg",
-        "character": "Crimson Widow / Yelena Belova (voice) / Crimson Widow (voice)"
+        "character": "Crimson Widow (voice) / Crimson Widow / Yelena Belova (voice)"
       },
       {
         "actor": "John DiMaggio",
         "actorPhoto": "/qcbQe71nSlULDsP1OxTqltEKFbl.jpg",
-        "character": "Galactus (voice) / Wrecker / Cop (voice)"
+        "character": "Wrecker / Cop (voice) / Galactus (voice)"
       },
       {
         "actor": "Frank Welker",
@@ -79093,12 +79740,12 @@
       {
         "actor": "James C. Mathis III",
         "actorPhoto": "/m2K3qkTJYtpSOWbEKRLBsAM8W9H.jpg",
-        "character": "Black Panther / Secret Service #1 (voice) / Black Panther / Flint (voice)"
+        "character": "Black Panther / Flint (voice) / Black Panther / Secret Service #1 (voice)"
       },
       {
         "actor": "Jesse Burch",
         "actorPhoto": "/6H8a2ulXIDnwfjHdSKz2cJYt8y3.jpg",
-        "character": "Atlas (voice) / Goliath (voice)"
+        "character": "Goliath (voice) / Atlas (voice)"
       },
       {
         "actor": "E. G. Daily",
@@ -79108,7 +79755,7 @@
       {
         "actor": "Rick D. Wasserman",
         "actorPhoto": "/gjjsSK4WMvDQhComOC02ht1Yo26.jpg",
-        "character": "Techno (voice) / Fixer (voice)"
+        "character": "Fixer (voice) / Techno (voice)"
       },
       {
         "actor": "Grey DeLisle",
@@ -79868,7 +80515,7 @@
       {
         "actor": "James Arnold Taylor",
         "actorPhoto": "/A6J14W5kxsuEKXaRkiOXBIROO9t.jpg",
-        "character": "Blastaar / The Leader (voice) / The Leader / TV Director (voice)"
+        "character": "The Leader / TV Director (voice) / Blastaar / The Leader (voice)"
       },
       {
         "actor": "James C. Mathis III",
@@ -80730,7 +81377,7 @@
     "imdbId": "tt16026746",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.703,
+    "tmdbRating": 8.7,
     "tmdbVotes": 946,
     "trailerKey": "pv3Ss8o9gGQ",
     "videos": [
@@ -80802,7 +81449,7 @@
       {
         "actor": "Jennifer Hale",
         "actorPhoto": "/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg",
-        "character": "News Broadcaster (voice) / Jean Grey (voice) / Jean Grey / Wolfsbane (voice)"
+        "character": "Jean Grey (voice) / Jean Grey / Wolfsbane (voice) / News Broadcaster (voice)"
       },
       {
         "actor": "Isaac Robinson-Smith",
@@ -80827,7 +81474,7 @@
       {
         "actor": "Rachel Kimsey",
         "actorPhoto": "/epDyu5dJYkJDisKZpCERzW3EWmw.jpg",
-        "character": "Danger (voice) / Computer Cube (voice) / Ship (voice) / Bella Donna (voice)"
+        "character": "Ship (voice) / Computer Cube (voice) / Danger (voice) / Bella Donna (voice)"
       },
       {
         "actor": "Catherine Disher",
@@ -80842,7 +81489,7 @@
       {
         "actor": "JP Karliak",
         "actorPhoto": "/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg",
-        "character": "Morph / Reverend Stryker (voice) / Morph (voice)"
+        "character": "Morph (voice) / Morph / Reverend Stryker (voice)"
       },
       {
         "actor": "Gil Birmingham",
@@ -80892,7 +81539,7 @@
       {
         "actor": "Christopher Barger",
         "actorPhoto": null,
-        "character": "Archangel / Wing (voice) / Archangel (voice)"
+        "character": "Archangel (voice) / Archangel / Wing (voice)"
       },
       {
         "actor": "Gui Agustini",
@@ -80932,7 +81579,7 @@
       {
         "actor": "AJ LoCascio",
         "actorPhoto": "/pHycR75zn1mnGzDTEbxwXj1728P.jpg",
-        "character": "(voice) / Gambit / Bobby LeBeau (voice)"
+        "character": "Gambit / Bobby LeBeau (voice) / (voice)"
       },
       {
         "actor": "Josh Keaton",
@@ -81063,7 +81710,7 @@
     "imdbId": "tt16026746",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.703,
+    "tmdbRating": 8.7,
     "tmdbVotes": 946,
     "trailerKey": "pv3Ss8o9gGQ",
     "videos": [
@@ -81125,12 +81772,12 @@
       {
         "actor": "Ray Chase",
         "actorPhoto": "/xeJKJnvIwItI90roo7mMUduBbbq.jpg",
-        "character": "Cyclops / Weatherman (voice) / Cyclops (voice) / Cyclops / Russian Judge (voice)"
+        "character": "Cyclops (voice) / Cyclops / Russian Judge (voice) / Cyclops / Weatherman (voice)"
       },
       {
         "actor": "Jennifer Hale",
         "actorPhoto": "/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg",
-        "character": "Jean Grey / Female Prime (voice) / News Broadcaster (voice) / Jean Grey / World Leader #3 (voice) / Jean Grey / The Goblin Queen / Madelyne (voice) / Jean Grey / Wolfsbane (voice) / Jean Grey / Female Firefighter (voice) / Jean Grey (voice) / Jean Grey / Madelyne (voice) / Jean Grey / Computer (voice)"
+        "character": "Jean Grey (voice) / Jean Grey / Madelyne (voice) / Jean Grey / Wolfsbane (voice) / Jean Grey / Computer (voice) / Jean Grey / Female Firefighter (voice) / Jean Grey / The Goblin Queen / Madelyne (voice) / Jean Grey / Female Prime (voice) / Jean Grey / World Leader #3 (voice) / News Broadcaster (voice)"
       },
       {
         "actor": "George Buza",
@@ -81140,7 +81787,7 @@
       {
         "actor": "Ross Marquand",
         "actorPhoto": "/2CxkVPimin0c2v7fUK3MGjgEnLt.jpg",
-        "character": "Professor X / Apocalypse (voice) / Professor X (voice) / Professor X / Latverian OZT Member (voice) / Apocalypse (voice) / Professor X / Demonic Xavier (voice)"
+        "character": "Professor X (voice) / Professor X / Apocalypse (voice) / Apocalypse (voice) / Professor X / Demonic Xavier (voice) / Professor X / Latverian OZT Member (voice)"
       },
       {
         "actor": "Cal Dodd",
@@ -81155,17 +81802,17 @@
       {
         "actor": "Holly Chou",
         "actorPhoto": "/8sPU4zmJIwHk2qJ63wxOTnEcrS4.jpg",
-        "character": "Chinese Judge (voice) / Jubilee / Chinese OZT Member (voice) / Jubilee (voice)"
+        "character": "Jubilee (voice) / Chinese Judge (voice) / Jubilee / Chinese OZT Member (voice)"
       },
       {
         "actor": "JP Karliak",
         "actorPhoto": "/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg",
-        "character": "Morph / Reverend Stryker (voice) / Morph / Intercom (voice) / Morph / Weasely Doctor (voice / Morph / Radio Jockey / World Leader #2 (voice) / Morph / Mullet (voice) / Morph (voice) / Morph / Hulk (voice)"
+        "character": "Morph (voice) / Morph / Reverend Stryker (voice) / Morph / Mullet (voice) / Morph / Weasely Doctor (voice / Morph / Intercom (voice) / Morph / Hulk (voice) / Morph / Radio Jockey / World Leader #2 (voice)"
       },
       {
         "actor": "Matthew Waterson",
         "actorPhoto": "/eqL4KlMVQrL5yZrF1YDXKz5gHIj.jpg",
-        "character": "Magneto (voice) / Magneto / Eson (voice) / Eson (voice) / Magneto / World Leader #1 (voice) / Magneto / Security Guard (voice) / Magneto / Overeager Journalist (voice)"
+        "character": "Magneto (voice) / Magneto / Eson (voice) / Magneto / Security Guard (voice) / Magneto / Overeager Journalist (voice) / Magneto / World Leader #1 (voice) / Eson (voice)"
       },
       {
         "actor": "Catherine Disher",
@@ -81175,7 +81822,7 @@
       {
         "actor": "Adrian Hough",
         "actorPhoto": "/58REQAaSAbiAnCptqrhx6bDhTQc.jpg",
-        "character": "Nightcrawler / Strong Guy (voice) / Strong Guy (voice) / Nightcrawler (voice)"
+        "character": "Nightcrawler (voice) / Nightcrawler / Strong Guy (voice) / Strong Guy (voice)"
       },
       {
         "actor": "Alison Sealy-Smith",
@@ -81205,47 +81852,47 @@
       {
         "actor": "Donna Jay Fulks",
         "actorPhoto": "/jesXurl3VQF32SccYx2afIAUVJo.jpg",
-        "character": "Trish Tilby / Tommy (voice) / Trish Tilby / Amelia (voice) / Trish Tilby / Bespectacled Teacher / Female Teacher (voice) / Trish Tilby / Female FOH Goon (voice) / Trish Tilby (voice)"
+        "character": "Trish Tilby (voice) / Trish Tilby / Female FOH Goon (voice) / Trish Tilby / Tommy (voice) / Trish Tilby / Amelia (voice) / Trish Tilby / Bespectacled Teacher / Female Teacher (voice)"
       },
       {
         "actor": "Rachel Kimsey",
         "actorPhoto": "/epDyu5dJYkJDisKZpCERzW3EWmw.jpg",
-        "character": "Computer Cube (voice) / Ship (voice) / Bella Donna (voice) / Danger (voice) / News Anchor / News Pundits / Computer Cube (voice)"
+        "character": "Ship (voice) / Computer Cube (voice) / News Anchor / News Pundits / Computer Cube (voice) / Danger (voice) / Bella Donna (voice)"
       },
       {
         "actor": "Chris Britton",
         "actorPhoto": "/aglAvk5ctIPWVWsGHX5T41Cna2V.jpg",
-        "character": "Mr. Sinister / Herald (voice) / Mr. Sinister / American OZT Member (voice) / Mister Sinister (voice) / Mr. Sinister (voice) / General Logos (voice)"
+        "character": "Mr. Sinister (voice) / Mister Sinister (voice) / Mr. Sinister / Herald (voice) / Mr. Sinister / American OZT Member (voice) / General Logos (voice)"
       },
       {
         "actor": "AJ LoCascio",
         "actorPhoto": "/pHycR75zn1mnGzDTEbxwXj1728P.jpg",
-        "character": "Gambit / FOH Guard / Male Rioter / Male Judge (voice) / (voice) / Gambit / Bobby LeBeau (voice) / Gambit (voice)"
+        "character": "Gambit (voice) / Gambit / FOH Guard / Male Rioter / Male Judge (voice) / Gambit / Bobby LeBeau (voice) / (voice)"
       },
       {
         "actor": "Eric Bauza",
         "actorPhoto": "/lQl3CAkX5mY49bJUCGozO3wE6u1.jpg",
-        "character": "Mastermold / Sentinels / Cameraman (voice) / Demonic Sentinel (voice) / Mastermold / Prime Sentinels (voice) / Sentinels (voice) / Mastermold / Sentinels / News Anchor (voice)"
+        "character": "Mastermold / Sentinels / News Anchor (voice) / Demonic Sentinel (voice) / Sentinels (voice) / Mastermold / Sentinels / Cameraman (voice) / Mastermold / Prime Sentinels (voice)"
       },
       {
         "actor": "Todd Haberkorn",
         "actorPhoto": "/tT8YzZMfNXXJhhS7KyYRdxgoZcN.jpg",
-        "character": "Ronan (voice) / Sebastian Shaw (voice) / Henry Gyrich / Sweaty Soldier (voice) / Henry Gyrich (voice) / Doctor Cornelius (voice)"
+        "character": "Henry Gyrich (voice) / Sebastian Shaw (voice) / Ronan (voice) / Henry Gyrich / Sweaty Soldier (voice) / Doctor Cornelius (voice)"
       },
       {
         "actor": "David Errigo Jr.",
         "actorPhoto": "/oTQuPPun1oDqd0PIRpl6QUZysuU.jpg",
-        "character": "Leech / Radio (voice) / Mojo (voice) / Gladiator / Royal Messenger (voice) / Banshee / Leech (voice)"
+        "character": "Leech / Radio (voice) / Mojo (voice) / Banshee / Leech (voice) / Gladiator / Royal Messenger (voice)"
       },
       {
         "actor": "Lawrence Bayne",
         "actorPhoto": "/mfb2WumVLTAHFE0FVvKWvEjgmV5.jpg",
-        "character": "War (voice) / Carl Denti (voice) / Carl Denti / FOH Soldier (voice)"
+        "character": "Carl Denti (voice) / Carl Denti / FOH Soldier (voice) / War (voice)"
       },
       {
         "actor": "Jeff Bennett",
         "actorPhoto": "/6Fq3Q1e0Oz0j2J2fnFSl7fKCHd9.jpg",
-        "character": "American Judge / Burly Goon (voice) / Kree Commander (voice) / Ford (voice)"
+        "character": "Ford (voice) / American Judge / Burly Goon (voice) / Kree Commander (voice)"
       },
       {
         "actor": "Theo James",
@@ -81255,7 +81902,7 @@
       {
         "actor": "Courtenay Taylor",
         "actorPhoto": "/f58KNRoimAh5Irddrek2mtPEBam.jpg",
-        "character": "Callisto / Boy / Judge (voice) / Darkchylde / Magik (voice) / Illyana Rasputin (voice) / Callisto (voice)"
+        "character": "Callisto / Boy / Judge (voice) / Darkchylde / Magik (voice) / Callisto (voice) / Illyana Rasputin (voice)"
       },
       {
         "actor": "Naoko Mori",
@@ -81330,7 +81977,7 @@
       {
         "actor": "John de Lancie",
         "actorPhoto": "/e9GsjWaW9fabT22ceLzesJhUgzd.jpg",
-        "character": "Rama-Tut / Kang (voice) / Rama-Tut (voice)"
+        "character": "Rama-Tut (voice) / Rama-Tut / Kang (voice)"
       },
       {
         "actor": "Kimberly Woods",
@@ -81496,8 +82143,8 @@
     "imdbId": "tt2245084",
     "rtScore": 90,
     "metacritic": 74,
-    "tmdbRating": 7.724,
-    "tmdbVotes": 17231,
+    "tmdbRating": 7.723,
+    "tmdbVotes": 17238,
     "trailerKey": "8IdMPpKMdcc",
     "videos": [
       {
