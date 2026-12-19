@@ -77,6 +77,16 @@ export function versionRank(v: NewVersion): number {
 }
 
 /**
+ * WHERE A FORM SORTS among the whole corpus: half a place above or below its
+ * anchor, so it lands between the anchor and that anchor's neighbour rather
+ * than tying with either. Only for sorting; the shown rank is versionRank.
+ */
+export function versionSortRank(v: NewVersion): number {
+  const p = v.placement;
+  return "above" in p ? powerRankOf(p.above) - 0.5 : powerRankOf(p.below) + 0.5;
+}
+
+/**
  * THE PAGE AS THAT FORM: the base record with the version's own art, name,
  * abilities, origin and species, and only the titles this form is on screen
  * in. Connections stay the base's: it is the same person.
@@ -113,6 +123,8 @@ export function asVersion(base: Character, v: NewVersion): Character {
 }
 
 export interface SwitcherItem {
+  /** Where it sorts in the Strongest order; see versionSortRank. */
+  sortRank: number;
   /** What a reader's pick is saved as: "" for the base, a new version's
       slug, or an existing version's own id. See lib/version-choice.ts. */
   key: string;
@@ -147,6 +159,7 @@ export function switcherFor(
       nameAr: base.nameAr,
       image: base.image,
       rank: powerRankOf(base.id),
+      sortRank: powerRankOf(base.id),
       current: id === baseId && !slug,
     },
   ];
@@ -159,6 +172,7 @@ export function switcherFor(
         nameAr: v.nameAr,
         image: v.image,
         rank: versionRank(v),
+        sortRank: versionSortRank(v),
         current: id === baseId && slug === v.slug,
       });
     } else {
@@ -171,6 +185,7 @@ export function switcherFor(
         nameAr: c.nameAr,
         image: c.image,
         rank: powerRankOf(c.id),
+        sortRank: powerRankOf(c.id),
         current: id === c.id,
       });
     }
@@ -184,6 +199,9 @@ export interface VersionFace {
   nameEn: string;
   image: string | null;
   href: string;
+  /** Its power rank as shown, and the place it takes in the Strongest sort. */
+  rank: number;
+  sortRank: number;
 }
 
 /**
@@ -201,7 +219,14 @@ export function versionFaces(locale: string): Record<string, Record<string, Vers
         .filter((i) => i.key !== "")
         .map((i) => [
           i.key,
-          { name: ar ? i.nameAr : i.nameEn, nameEn: i.nameEn, image: i.image, href: i.href },
+          {
+            name: ar ? i.nameAr : i.nameEn,
+            nameEn: i.nameEn,
+            image: i.image,
+            href: i.href,
+            rank: i.rank,
+            sortRank: i.sortRank,
+          },
         ]),
     );
   }

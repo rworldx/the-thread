@@ -196,7 +196,13 @@ export function CharacterBrowser({
     /* STRONGEST FIRST, and the rank is precomputed rather than compared here:
        it is a total order over the whole corpus, so a filtered view stays in
        the same relative order as the unfiltered one. */
-    if (sort === "power") return [...merged].sort((a, b) => a.power - b.power);
+    /* A character the reader has turned into one of its forms sorts as that
+       form: Immortal Hulk takes Immortal Hulk's place, not the Hulk's. */
+    if (sort === "power") {
+      const powerOf = (c: CharacterCard) =>
+        versions[c.id]?.[choices[c.id] ?? ""]?.sortRank ?? c.power;
+      return [...merged].sort((a, b) => powerOf(a) - powerOf(b));
+    }
     /**
      * ONE COMPARISON, NEGATED, rather than two sorts kept in step. And
      * `localeCompare` with the page's own locale, so Arabic sorts by Arabic
@@ -207,7 +213,7 @@ export function CharacterBrowser({
     return [...merged].sort(
       (a, b) => dir * a.name.localeCompare(b.name, locale),
     );
-  }, [index, chip, query, haystack, sort, locale]);
+  }, [index, chip, query, haystack, sort, locale, versions, choices]);
 
   return (
     <>
@@ -467,7 +473,7 @@ export function CharacterBrowser({
                  */}
                 {sort === "power" && (
                   <span className="tile-index tabular">
-                    {query.trim() === "" ? i + 1 : c.power}
+                    {query.trim() === "" ? i + 1 : (face?.rank ?? c.power)}
                   </span>
                 )}
                 {face ? (
