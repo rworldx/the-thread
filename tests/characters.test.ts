@@ -42,7 +42,7 @@ describe("C. the character corpus", () => {
        Fiers, Mrs. Chen, and Powers' Zora and Krispin Stockley.
        726: Sam Wilson as Captain America, and Joaquin Torres as the Falcon.
        727: Devil Dinosaur, half the title of his own show. */
-    expect(authored).toHaveLength(728);
+    expect(authored).toHaveLength(729);
   });
 
   /**

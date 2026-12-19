@@ -1296,6 +1296,9 @@ const TIERS: Tier[] = [
          the two beside her, less than the ones above. */
       "mrs-chen",
       "trevor-slattery",
+      /* Scott's cellmate and partner: a thief's eye for a building and a
+         van in the Pym heist. The same nerve as Trevor's, no power. */
+      "luis",
       /* Comic relief that drinks its way into a cosmic scene, the same
          nerve as Trevor's. His comics teleport is never shown on screen. */
       "pip-the-troll",

@@ -11717,6 +11717,45 @@ const others: CharacterDraft[] = [
       { id: "sylvie", kind: "variant", variantOrigin: "timeline-branch" },
     ],
   },
+  /**
+   * LUIS, Scott's cellmate and then his partner in X-Con Security. No powers
+   * and no suit; his weapon is the story told the long way round, which in
+   * the first film is how the heist plan gets told.
+   */
+  {
+    id: "luis",
+    nameEn: "Luis",
+    nameAr: "لويس",
+    aliases: ["Luis"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      {
+        en: "Tells every story the long way round",
+        ar: "يروي كل قصة من أطول طرقها",
+      },
+      { en: "An ex-thief who cases any building", ar: "لص سابق يتفحّص أي مبنى" },
+      {
+        en: "Co-founded X-Con Security with Scott",
+        ar: "شارك سكوت في تأسيس «إكس-كون» للأمن",
+      },
+      {
+        en: "Drove the van in the Pym heist",
+        ar: "قاد الشاحنة في سرقة مختبر بيم",
+      },
+      {
+        en: "Talked even through a truth serum",
+        ar: "ظلّ يتكلم حتى تحت مصل الحقيقة",
+      },
+    ],
+    origin: {
+      en: "Scott Lang's cellmate at San Quentin, who meets him at the gate with a job already lined up. He turns out to be the friend Scott keeps, from the heist on Pym Tech to the security firm they run together.",
+      ar: "رفيق سكوت لانغ في زنزانة سان كوينتن، يستقبله عند البوابة ومعه عمل جاهز. ويتضح أنه الصديق الذي يبقى إلى جانب سكوت، من سرقة «بيم تك» إلى شركة الأمن التي يديرانها معًا.",
+    },
+    related: [{ id: "ant-man", kind: "ally" }],
+  },
   {
     id: "cassie-lang",
     nameEn: "Cassie Lang",
