@@ -445,8 +445,10 @@ export const GROUPS: {
          or comics. A card names one of the two: the MCU label when the films
          have them on the team, so nobody from the comics alone (Starbrand,
          who caused this) can pass for one of the film's. The Guardians and the
-         New Avengers (on the Thunderbolts chip) stay with their own teams. Honorary members,
-         impostors, trainees and the Savage and War Avengers are not listed. */
+         New Avengers (on the Thunderbolts chip) stay with their own teams. Checked against the
+         Marvel Database's and Wikipedia's member lists. Every official
+         roster counts, the New, Secret, Savage and War Avengers included;
+         honorary members, impostors (Loki) and Academy trainees do not. */
       {
         id: "avengers",
         match: (c) => aff("Avengers")(c) || aff("Avengers (MCU)")(c),

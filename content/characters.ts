@@ -2281,7 +2281,7 @@ const spiderVerse: CharacterDraft[] = [
     nameAr: "فينوم",
     aliases: ["Venom", "Eddie Brock"],
     category: "antihero",
-    affiliation: ["Symbiotes"],
+    affiliation: ["Symbiotes", "Avengers"],
     universe: ["sony"],
     species: "Symbiote",
     symbioteClass: "lineage",
@@ -2716,7 +2716,7 @@ const defenders: CharacterDraft[] = [
     nameAr: "المعاقب",
     aliases: ["The Punisher", "Frank Castle", "Punisher", "Castle"],
     category: "antihero",
-    affiliation: ["Defenders", "Midnight Sons"],
+    affiliation: ["Defenders", "Midnight Sons", "Avengers"],
     universe: ["defenders", "legacy", "mcu"],
     species: "Human",
     powers: [
@@ -3008,7 +3008,7 @@ const fantasticFour: CharacterDraft[] = [
     alsoIn: ["the-fantastic-four-first-steps"],
     /* ANTIVILLAIN, not villain. A dictator who genuinely believes only he can protect Latveria, and is often right about the threat if never about himself. */
     category: "antivillain",
-    affiliation: ["Magic"],
+    affiliation: ["Magic", "Avengers"],
     universe: ["fox", "mcu"],
     species: "Human",
     /* He learned it, the same as Strange did — Doom studies sorcery as
@@ -3660,7 +3660,7 @@ const villains: CharacterDraft[] = [
     nameAr: "كانغ الفاتح",
     aliases: ["Kang", "Kang the Conqueror", "Nathaniel Richards"],
     category: "villain",
-    affiliation: [],
+    affiliation: ["Avengers"],
     universe: ["mcu"],
     species: "Human",
     powers: [
@@ -3982,7 +3982,7 @@ const legacyCharacters: CharacterDraft[] = [
     nameAr: "غوست رايدر",
     aliases: ["Ghost Rider", "Johnny Blaze"],
     category: "antihero",
-    affiliation: ["Midnight Sons"],
+    affiliation: ["Midnight Sons", "Avengers"],
     universe: ["legacy"],
     species: "Human host",
     powers: [
@@ -4208,7 +4208,7 @@ const supporting: CharacterDraft[] = [
     nameAr: "سيف",
     aliases: ["Sif", "Lady Sif"],
     category: "supporting",
-    affiliation: ["Asgard", "Gods"],
+    affiliation: ["Asgard", "Gods", "Avengers"],
     universe: ["mcu"],
     species: "Asgardian",
     powers: [
@@ -4435,7 +4435,7 @@ const supporting: CharacterDraft[] = [
     nameAr: "جاغرنوت",
     aliases: ["Juggernaut", "Cain Marko"],
     category: "villain",
-    affiliation: ["Brotherhood"],
+    affiliation: ["Brotherhood", "Avengers"],
     universe: ["fox"],
     /* NOT plain Human. Cyttorak's gem made him unstoppable. Whatever else he is, he has not been an ordinary man since he picked it up. */
     species: "Human mutate",
@@ -13722,7 +13722,7 @@ const laterHeroes: CharacterDraft[] = [
        alias put the shark in the series. */
     aliases: ["Jeff the Land Shark", "Baby Land Shark"],
     category: "hero",
-    affiliation: [],
+    affiliation: ["Avengers"],
     universe: ["mcu"],
     species: "Land shark",
     powers: [
@@ -13983,7 +13983,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "كلوك",
     aliases: ["Cloak", "Tyrone Johnson", "Ty"],
     category: "hero",
-    affiliation: ["New Warriors"],
+    affiliation: ["New Warriors", "Avengers"],
     universe: ["marvel-tv"],
     species: "Enhanced human",
     powers: [
@@ -14003,7 +14003,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "داغر",
     aliases: ["Dagger", "Tandy Bowen", "Tandy"],
     category: "hero",
-    affiliation: ["New Warriors"],
+    affiliation: ["New Warriors", "Avengers"],
     universe: ["marvel-tv"],
     species: "Enhanced human",
     powers: [
@@ -14295,7 +14295,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "دايمون هيلستروم",
     aliases: ["Daimon Helstrom", "Daimon"],
     category: "antihero",
-    affiliation: ["Magic"],
+    affiliation: ["Magic", "Avengers"],
     universe: ["marvel-tv"],
     species: "Human hybrid",
     magicSchools: ["infernal"],
@@ -14378,7 +14378,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "ماجيك",
     aliases: ["Magik", "Illyana Rasputin", "Illyana"],
     category: "antihero",
-    affiliation: ["New Mutants"],
+    affiliation: ["New Mutants", "Avengers"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -26486,7 +26486,7 @@ const cosmicTop: CharacterDraft[] = [
     nameAr: "كابتن يونيفرس",
     aliases: ["Captain Universe", "Uni-Power", "Enigma Force"],
     category: "hero",
-    affiliation: ["Cosmic entities"],
+    affiliation: ["Cosmic entities", "Avengers"],
     universe: ["mcu"],
     species: "Cosmic Being",
     powers: [

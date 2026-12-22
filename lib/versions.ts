@@ -113,15 +113,19 @@ const mcuTitles = new Set(
 /**
  * THE BASE'S TEAMS, with the Avengers label that fits the form. A comics form
  * (no titles) is a comics Avenger, whatever team the films gave its base. A
- * form on screen keeps the MCU label only if it is in an MCU title: the
- * Spider-Man of a 1994 cartoon is on neither roster.
+ * form on screen keeps the MCU label only if it is in an MCU title, and never
+ * the comics one: the Spider-Man of a 1994 cartoon is on neither roster, nor
+ * is Victor Timely of Loki.
  */
 function teamsOf(base: Character, v: NewVersion): string[] {
   const inMcu = v.titles.some((t) => mcuTitles.has(t));
   return base.affiliation.flatMap((a) => {
     if (a !== "Avengers" && a !== "Avengers (MCU)") return [a];
-    if (v.titles.length === 0) return ["Avengers"];
-    return inMcu ? [a] : [];
+    /* A villain's spell on the team (Kang, Doom, Ultron) was his own, not
+       that of every other form of him. */
+    if (v.titles.length === 0)
+      return base.category.endsWith("villain") ? [] : ["Avengers"];
+    return inMcu && a === "Avengers (MCU)" ? [a] : [];
   });
 }
 

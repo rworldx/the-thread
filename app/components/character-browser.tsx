@@ -59,11 +59,28 @@ export interface CharacterCard {
 
 /* The chips themselves live in lib/character-filters.ts. */
 
-
-/** Module-level, so the hook's mount effect runs once per mount. */
 /** The card last opened from the grid, for the way back. Per tab. */
 const RETURN_KEY = "chars:return";
 
+/**
+ * SEARCHABLE, BUT NOT AN ALIAS — and the difference matters here.
+ *
+ * "MJ" belongs to two people. It is Michelle Jones's actual alias in the
+ * MCU, where the credit reads "MJ", and it is what everybody has called
+ * Mary Jane Watson since 1966. A reader typing it means "show me both".
+ *
+ * But `aliases` is not a search field. It is the join key the appearance
+ * matcher runs on, so putting "MJ" on Mary Jane would credit her in every
+ * MCU film that credits Michelle — the Falcon bug the C18 guard exists to
+ * catch. So the term lives HERE, in the search only: it finds her, and
+ * it cannot put her in a film she is not in.
+ *
+ * Keep this map tiny. It is for names people use that the corpus cannot
+ * safely hold, not a keyword bag.
+ */
+const ALSO_FIND: Record<string, string> = { "mary-jane-watson": "mj" };
+
+/** Module-level, so the hook's mount effect runs once per mount. */
 const CHAR_DEFAULTS: { chip: string; q: string; sort: string } = {
   chip: "all",
   q: "",
@@ -110,23 +127,6 @@ export function CharacterBrowser({
    * use is not the word the data holds, not as a place to bolt on keywords.
    */
   const haystack = useMemo(() => {
-    /**
-     * SEARCHABLE, BUT NOT AN ALIAS — and the difference matters here.
-     *
-     * "MJ" belongs to two people. It is Michelle Jones's actual alias in the
-     * MCU, where the credit reads "MJ", and it is what everybody has called
-     * Mary Jane Watson since 1966. A reader typing it means "show me both".
-     *
-     * But `aliases` is not a search field. It is the join key the appearance
-     * matcher runs on, so putting "MJ" on Mary Jane would credit her in every
-     * MCU film that credits Michelle — the Falcon bug the C18 guard exists to
-     * catch. So the term lives HERE, in the haystack only: it finds her, and
-     * it cannot put her in a film she is not in.
-     *
-     * Keep this map tiny. It is for names people use that the corpus cannot
-     * safely hold, not a keyword bag.
-     */
-    const ALSO_FIND: Record<string, string> = { "mary-jane-watson": "mj" };
     const SYNONYMS: Record<string, string> = {
       "S.H.I.E.L.D.": "agent agents shield",
       "Masters of the Mystic Arts": "sorcerer wizard magic",
@@ -162,6 +162,22 @@ export function CharacterBrowser({
             squash(c.nameEn),
           ].join(" "),
         ),
+      ]),
+    );
+  }, [index]);
+
+  /** What each character is called, to lead a search with: the name on the
+      card, then the other names. */
+  const names = useMemo(() => {
+    const forms = (list: string[]) =>
+      list.flatMap((n) => [normalise(n), squash(n)]);
+    return new Map(
+      index.map((c) => [
+        c.id,
+        {
+          card: forms([c.name, c.nameEn]),
+          other: forms([...c.aliases, ALSO_FIND[c.id] ?? ""]),
+        },
       ]),
     );
   }, [index]);
@@ -212,7 +228,22 @@ export function CharacterBrowser({
       }),
     );
     const single = taken.size ? merged.filter((c) => !taken.has(c.id)) : merged;
-    if (sort === "fame") return single;
+    if (sort === "fame") {
+      if (q === "") return single;
+      /* A NAME BEFORE A CREDIT. "jeff" also matches everybody Jeff Goldblum
+         or Jeff Bridges plays, all of them better known than Jeff the Land
+         Shark, who came last of twelve. So the card's own name leads, then
+         aliases (Box is Madison Jeffries), then actors, teams and species,
+         each group still in fame order. Only in this sort: Strongest and A-Z
+         are orders the reader picked. */
+      const hit = (list: string[]) =>
+        list.some((n) => n.includes(q) || n.includes(squash(query)));
+      const place = (c: CharacterCard) => {
+        const n = names.get(c.id)!;
+        return hit(n.card) ? 0 : hit(n.other) ? 1 : 2;
+      };
+      return [...single].sort((a, b) => place(a) - place(b));
+    }
     /* STRONGEST FIRST, and the rank is precomputed rather than compared here:
        it is a total order over the whole corpus, so a filtered view stays in
        the same relative order as the unfiltered one. */
@@ -233,7 +264,7 @@ export function CharacterBrowser({
     return [...single].sort(
       (a, b) => dir * a.name.localeCompare(b.name, locale),
     );
-  }, [index, chip, query, haystack, sort, locale, versions, choices]);
+  }, [index, chip, query, haystack, names, sort, locale, versions, choices]);
 
   /**
    * BACK TO THE CARD YOU LEFT FROM, where it is NOW. Turning the Hulk into

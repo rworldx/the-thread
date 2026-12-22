@@ -104,7 +104,7 @@ describe("V. character versions", () => {
     const chip = (id: string) => CHIPS.find((x) => x.id === id)!.match;
     const has = (id: string, who: string) => chip(id)(characterOf(who)! as never);
     /* Comics Avengers never pass for the film team; the film team is in both. */
-    for (const who of ["starbrand", "wolverine", "storm"])
+    for (const who of ["starbrand", "wolverine", "storm", "captain-universe", "venom"])
       expect([has("avengers", who), has("avengers-mcu", who)], who).toEqual([true, false]);
     for (const who of ["iron-man", "okoye", "shuri"])
       expect([has("avengers", who), has("avengers-mcu", who)], who).toEqual([true, true]);
@@ -120,5 +120,8 @@ describe("V. character versions", () => {
     expect(teams("thor", "rune-king")).not.toContain("Avengers (MCU)");
     expect(teams("captain-america", "worthy")).toContain("Avengers (MCU)");
     expect(teams("spider-man", "six-arms").join()).not.toContain("Avengers");
+    /* Kang served; his other forms did not, on screen or off. */
+    for (const slug of ["victor-timely", "immortus"])
+      expect(teams("kang", slug).join(), slug).not.toContain("Avengers");
   });
 });
