@@ -68,6 +68,167 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  /* BLUE MARVEL: the base is the Ultimates-era Adam. His other Earths are
+     one-panel appearances, so they are left out. */
+  "blue-marvel": [
+    {
+      "slug": "1962",
+      "nameEn": "Blue Marvel (1962)",
+      "nameAr": "بلو مارفل (1962)",
+      "image": "/art/blue-marvel-1962.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Took a hydrogen bomb in his hands, unhurt",
+          "ar": "انفجرت قنبلة هيدروجينية بين يديه ولم يتأذَّ"
+        },
+        {
+          "en": "Lifted the aircraft carrier Enterprise",
+          "ar": "رفع حاملة الطائرات إنتربرايز"
+        },
+        {
+          "en": "Moved a meteor the size of Arkansas",
+          "ar": "أزاح نيزكًا بحجم ولاية أركنساس"
+        },
+        {
+          "en": "Beat an alien armada by himself",
+          "ar": "هزم أسطولًا فضائيًا وحده"
+        },
+        {
+          "en": "A full mask, because of what it hid",
+          "ar": "قناع كامل، بسبب ما كان يخفيه"
+        }
+      ],
+      "origin": {
+        "en": "America's greatest hero of the early sixties wore a mask that hid his whole face. When it broke in battle, the country saw that he was black. President Kennedy gave him the Medal of Freedom and asked him to stop. He agreed, and left the medal on the Moon.",
+        "ar": "كان أعظم أبطال أمريكا في مطلع الستينيات يرتدي قناعًا يخفي وجهه كله. وحين تحطّم في إحدى المعارك، رأت البلاد أنه أسود. منحه الرئيس كينيدي وسام الحرية وطلب منه أن يتوقف. وافق، وترك الوسام على القمر."
+      },
+      "titles": [],
+      "placement": {
+        "below": "quasar"
+      },
+      "affiliation": [],
+      "related": []
+    },
+    {
+      "slug": "mighty-avengers",
+      "nameEn": "Blue Marvel of the Mighty Avengers",
+      "nameAr": "بلو مارفل مع المنتقمين الأشدّاء",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/93/Adam_Brashear_%28Earth-616%29_from_Captain_America_and_the_Mighty_Avengers_Vol_1_2.jpg/revision/latest?cb=20141128172037",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Flew straight through Shuma-Gorath's head",
+          "ar": "اخترق رأس شوما غوراث طائرًا"
+        },
+        {
+          "en": "Rebuilt Spectrum's body particle by particle",
+          "ar": "أعاد بناء جسد سبكتروم جسيمًا بعد جسيم"
+        },
+        {
+          "en": "Fires antimatter from his hands and eyes",
+          "ar": "يطلق المادة المضادة من يديه وعينيه"
+        },
+        {
+          "en": "Runs a science base on the ocean floor",
+          "ar": "يدير قاعدة علمية في قاع المحيط"
+        },
+        {
+          "en": "Breathes and fights in open space",
+          "ar": "يتنفس ويقاتل في الفضاء المفتوح"
+        }
+      ],
+      "origin": {
+        "en": "After decades as a quiet physics professor, he put a costume back on, this time with his face showing. He joined Luke Cage's Mighty Avengers in 2013, saved Spectrum's life, and brought back the son he had lost to the Neutral Zone.",
+        "ar": "بعد عقود قضاها أستاذًا هادئًا للفيزياء، عاد إلى الزي، ووجهه مكشوف هذه المرة. انضم عام 2013 إلى فريق لوك كيج، المنتقمين الأشدّاء، وأنقذ حياة سبكتروم، وأعاد ابنه الذي فقده في المنطقة المحايدة."
+      },
+      "titles": [],
+      "placement": {
+        "above": "quasar"
+      },
+      "related": [
+        {
+          "id": "monica-rambeau",
+          "kind": "ally"
+        },
+        {
+          "id": "luke-cage",
+          "kind": "ally"
+        },
+        {
+          "id": "she-hulk",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
+  /* MARIA: the base is Earth-838's Captain Marvel. The pilot is the main
+     Earth's Maria, and Binary keeps her own page. */
+  "captain-marvel-maria": [
+    {
+      "slug": "pilot",
+      "nameEn": "Maria Rambeau",
+      "nameAr": "ماريا رامبو",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/27/Maria_Rambeau_Infobox.jpg/revision/latest?cb=20231025002315",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Air Force pilot, call sign Photon",
+          "ar": "طيّارة في سلاح الجو، نداؤها فوتون"
+        },
+        {
+          "en": "Outflew and shot down the Kree Minn-Erva",
+          "ar": "تفوّقت على مين-إيرفا الكري وأسقطتها"
+        },
+        {
+          "en": "Flew a jet into orbit to reach a hidden lab",
+          "ar": "قادت طائرة إلى المدار نحو مختبر مخفي"
+        },
+        {
+          "en": "Founded S.W.O.R.D. and ran it",
+          "ar": "أسّست منظمة سورد وأدارتها"
+        },
+        {
+          "en": "No powers at all",
+          "ar": "بلا أي قوى خارقة"
+        }
+      ],
+      "origin": {
+        "en": "Carol Danvers' best friend and Monica's mother. She spent six years believing Carol was dead, then flew beside her against the Kree. She went on to found S.W.O.R.D., and died of cancer while Monica was gone in the Blip.",
+        "ar": "أعز صديقات كارول دانفرز ووالدة مونيكا. ظنّت ست سنوات أن كارول ماتت، ثم حلّقت إلى جانبها ضد الكري. أسّست بعدها منظمة سورد، وماتت بالسرطان خلال السنوات الخمس التي اختفت فيها مونيكا."
+      },
+      "titles": [
+        "captain-marvel",
+        "secret-invasion-s1"
+      ],
+      "placement": {
+        "below": "maria-hill"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "captain-marvel",
+          "kind": "ally"
+        },
+        {
+          "id": "monica-rambeau",
+          "kind": "ally"
+        },
+        {
+          "id": "nick-fury",
+          "kind": "ally"
+        },
+        {
+          "id": "talos",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "binary",
+      "existing": "binary"
+    }
+  ],
   /* MONICA: the base is the films' Monica, who has no codename there. Pulsar
      is not a form of its own: a name she picked and hardly used. */
   "monica-rambeau": [

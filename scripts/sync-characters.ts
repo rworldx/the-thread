@@ -94,7 +94,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   /* A race has no page image, and C17b requires every character to have art.
      The Original Sin #8 textless cover is the Watcher council itself. */
   "captain-marvel-maria":
-    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/27/Maria_Rambeau_Infobox.jpg/revision/latest?cb=20231025002315",
+    "https://static.wikia.nocookie.net/marveldatabase/images/3/3f/Maria_Rambeau_%28Earth-838%29_from_Doctor_Strange_in_the_Multiverse_of_Madness_002.jpg/revision/latest?cb=20220527204211",
   "sharon-davis":
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d3/Sharon_Davis_Infobox.jpg/revision/latest?cb=20240913184259",
   /* THE SIX ADDED FOR VISIONQUEST AND MOON KNIGHT. EDITH's is a 1920x800

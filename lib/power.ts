@@ -751,6 +751,12 @@ const TIERS: Tier[] = [
          makes. */
       "mister-fantastic",
       "monica-rambeau",
+      /* MARIA, TWICE. Earth-838's Captain Marvel has Carol's powers and stood
+         300th, beside Iron Fist; Wanda beat her, so she stays under Carol and
+         Monica. Binary was 663rd because her species reads "Human", but the
+         name is a white hole's power; none of it is shown, so she is last. */
+      "captain-marvel-maria",
+      "binary",
       "sam-alexander",
       "he-who-remains",
       "loki",
