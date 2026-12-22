@@ -400,6 +400,10 @@ const TIERS: Tier[] = [
          an identical record is not. */
       "shalla-bal",
       "thanos",
+      /* Planet-level energy, a Builder fleet wrecked, and a Beyonder killed,
+         but that last one cost his life. A student who has barely learned
+         the power, and lost to Robbie Reyes: below Thanos, not above. */
+      "starbrand",
       "hela",
       /**
        * ADAM WARLOCK MOVED UP FOURTEEN, from 120th, where he sat below

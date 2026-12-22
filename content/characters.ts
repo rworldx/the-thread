@@ -13704,6 +13704,57 @@ const knowhere: CharacterDraft[] = [
  */
 const laterHeroes: CharacterDraft[] = [
   /**
+   * STARBRAND, and not on screen: comics only, like Northstar below. The
+   * brand passes from bearer to bearer, so the record is Kevin Connor, the
+   * Avengers' own, and the other bearers are his versions
+   * (content/character-versions.ts) rather than four cards of one name.
+   */
+  {
+    id: "starbrand",
+    nameEn: "Starbrand (Kevin Connor)",
+    nameAr: "ستاربراند (كيفن كونور)",
+    aliases: ["Starbrand", "Star Brand", "Kevin Connor"],
+    category: "hero",
+    affiliation: ["Avengers"],
+    universe: ["mcu"],
+    species: "Enhanced human",
+    powers: [
+      {
+        en: "Energy blasts that can destroy a planet",
+        ar: "دفعات طاقة قادرة على تدمير كوكب",
+      },
+      {
+        en: "Wrecked an entire Builder fleet",
+        ar: "حطّم أسطولًا كاملًا للبنّائين",
+      },
+      {
+        en: "His dying blast killed a Beyonder",
+        ar: "انفجار موته قتل واحدًا من البِيونْدر",
+      },
+      {
+        en: "Took a thrown Mjolnir without a scratch",
+        ar: "أصابه ميولنير ولم يُخدش",
+      },
+      {
+        en: "Rebuilds matter, and heals broken bodies",
+        ar: "يعيد تشكيل المادة ويشفي الأجساد",
+      },
+      {
+        en: "Flies through deep space without air",
+        ar: "يطير في الفضاء السحيق بلا هواء",
+      },
+    ],
+    origin: {
+      en: "A college student nobody noticed, until a broken cosmic machine handed him the power meant to defend a planet. The blast that gave it to him destroyed his whole college.",
+      ar: "طالب جامعي لم يكن أحد يلاحظه، حتى منحته آلة كونية معطوبة القوة المخصّصة لحماية كوكب بأكمله. والانفجار الذي منحه إياها دمّر كليته كلها.",
+    },
+    related: [
+      { id: "captain-universe", kind: "ally" },
+      { id: "sunspot", kind: "ally" },
+      { id: "the-beyonders", kind: "enemy" },
+    ],
+  },
+  /**
    * NOT ON SCREEN, and that is a real state rather than a gap. Northstar has
    * no credit in any of the 170 titles here, so his `appearances` is empty and
    * his page says so — which is a better answer than "no results" to a reader

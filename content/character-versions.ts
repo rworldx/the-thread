@@ -45,6 +45,12 @@ const NewVersion = z
     titles: z.array(z.string()).default([]),
     /** Where it sits in the power ranking: directly above or below someone. */
     placement: Placement,
+    /** For a mantle, whose versions are different people (Starbrand): this
+        bearer's own team and connections. Left out, they are the base's. */
+    affiliation: z.array(z.string().trim().min(1)).optional(),
+    related: z
+      .array(z.object({ id: z.string(), kind: z.enum(["ally", "enemy"]) }).strict())
+      .optional(),
   })
   .strict();
 
@@ -4803,6 +4809,163 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "tchalla",
       "existing": "star-lord-tchalla"
+    }
+  ],
+  "starbrand": [
+    {
+      "slug": "prehistoric",
+      "nameEn": "Prehistoric Starbrand",
+      "nameAr": "ستاربراند ما قبل التاريخ",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/17/Avengers_Vol_8_26_Textless.jpg/revision/latest?cb=20210825145712",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "A hulking form no other bearer has",
+          "ar": "هيئة عملاقة لا يملكها حامل آخر"
+        },
+        {
+          "en": "Helped bring down a rampaging Celestial",
+          "ar": "ساعد في إسقاط سماوي هائج"
+        },
+        {
+          "en": "Held his own against Doom Supreme",
+          "ar": "صمد في وجه دوم الأعلى"
+        },
+        {
+          "en": "Fought Thor and Captain Marvel at once",
+          "ar": "قاتل ثور وكابتن مارفل معًا"
+        },
+        {
+          "en": "Razed the Garden with his first blast",
+          "ar": "سوّى الجنة بالأرض بأول انفجار له"
+        },
+        {
+          "en": "An Avenger of 1,000,000 BC",
+          "ar": "من منتقمي مليون سنة قبل الميلاد"
+        }
+      ],
+      "origin": {
+        "en": "Vnn, an outcast of the Stone Age, lost the man he loved to the Deviants. In the pit where they fell he found the bones of a dinosaur that still carried the Starbrand.",
+        "ar": "رجل منبوذ من العصر الحجري، قتل المنحرفون الرجل الذي أحبه. وفي الحفرة التي سقطا فيها وجد عظام ديناصور ما زالت تحمل قوة الستاربراند."
+      },
+      "titles": [],
+      "placement": {
+        "above": "thanos"
+      },
+      "affiliation": [
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "odin",
+          "kind": "ally"
+        },
+        {
+          "id": "zgreb",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "brandy-selby",
+      "nameEn": "Starbrand (Brandy Selby)",
+      "nameAr": "ستاربراند (براندي سيلبي)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/26/Brandy_Selby_%28Earth-616%29_from_Avengers_Vol_8_55_001.jpg/revision/latest?cb=20220724154940",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Born with the Starbrand",
+          "ar": "وُلدت ومعها قوة الستاربراند"
+        },
+        {
+          "en": "Melted Doctor Spectrum's Power Prism",
+          "ar": "أذابت منشور القوة لدكتور سبكتروم"
+        },
+        {
+          "en": "Lends the brand to anyone she chooses",
+          "ar": "تعير قوتها لمن تختاره"
+        },
+        {
+          "en": "One blast drops several foes at once",
+          "ar": "دفعة واحدة منها تُسقط عدة خصوم"
+        },
+        {
+          "en": "Every use of her power ages her",
+          "ar": "كل استخدام لقوتها يزيدها عمرًا"
+        },
+        {
+          "en": "Gave her life to mend ruined Earths",
+          "ar": "ضحّت بحياتها لترميم عوالم مدمّرة"
+        }
+      ],
+      "origin": {
+        "en": "Her mother received the Starbrand while in labour and died giving birth, and the power passed to the baby. The Avengers took her in and named her Brandy.",
+        "ar": "نالت أمها قوة الستاربراند وهي في المخاض وماتت أثناء الولادة، فانتقلت القوة إلى المولودة. آواها المنتقمون وأطلقوا عليها اسم براندي."
+      },
+      "titles": [],
+      "placement": {
+        "below": "hela"
+      },
+      "affiliation": [
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "captain-america",
+          "kind": "ally"
+        },
+        {
+          "id": "captain-marvel",
+          "kind": "ally"
+        },
+        {
+          "id": "mephisto",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ken-connell",
+      "nameEn": "Star Brand (Ken Connell)",
+      "nameAr": "ستار براند (كين كونيل)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/84/Untold_Tales_of_the_New_Universe_Vol_1_1_Textless.jpg/revision/latest?cb=20260717162303",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The original Star Brand of 1986",
+          "ar": "ستار براند الأصلي منذ 1986"
+        },
+        {
+          "en": "Erased Pittsburgh by accident",
+          "ar": "محا بيتسبرغ من الخريطة بالخطأ"
+        },
+        {
+          "en": "Incredible strength, and flight into space",
+          "ar": "قوة هائلة، ويطير حتى الفضاء"
+        },
+        {
+          "en": "Shrugs off most attacks",
+          "ar": "لا تؤثر فيه معظم الهجمات"
+        },
+        {
+          "en": "Killed once, and the brand revived him",
+          "ar": "قُتل مرة فأعادته القوة إلى الحياة"
+        },
+        {
+          "en": "Stopped humanity destroying itself",
+          "ar": "منع البشرية من إفناء نفسها"
+        }
+      ],
+      "origin": {
+        "en": "A Pittsburgh car mechanic who was handed the Star Brand by an old man he met in the woods. He wanted to help people with it, and mostly could not work out how.",
+        "ar": "ميكانيكي سيارات من بيتسبرغ، سلّمه القوة رجل عجوز التقاه في الغابة. أراد أن يساعد بها الناس، لكنه في الغالب لم يعرف كيف."
+      },
+      "titles": [],
+      "placement": {
+        "below": "hulk"
+      },
+      "affiliation": [],
+      "related": []
     }
   ],
   "storm": [

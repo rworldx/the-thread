@@ -60,6 +60,9 @@ const WIKIS = [
  * host — those URLs expire.
  */
 const IMAGE_OVERRIDES: Record<string, string> = {
+  /* Starbrand: Kevin Connor alone over the Earth, textless. */
+  starbrand:
+    "https://static.wikia.nocookie.net/marveldatabase/images/3/3e/Avengers_Vol_5_34.2_Textless.jpg/revision/latest?cb=20141021185217",
   /* Luis, from the Marvel Database's Ant-Man still: Michael Peña in the cap. */
   luis: "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/Luis_%28Earth-199999%29_from_Ant-Man_%28film%29_0001.jpg/revision/latest?cb=20160916090515",
   /* POWERS (2015), from the TV-series pages of the Powers wiki, never the

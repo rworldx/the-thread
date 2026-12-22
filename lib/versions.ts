@@ -109,7 +109,8 @@ export function versionSortRank(v: NewVersion): number {
 /**
  * THE PAGE AS THAT FORM: the base record with the version's own art, name,
  * abilities, origin and species, and only the titles this form is on screen
- * in. Connections stay the base's: it is the same person.
+ * in. Team and connections stay the base's, as it is the same person, unless
+ * the version names its own: a mantle's other bearers are other people.
  */
 export function asVersion(base: Character, v: NewVersion): Character {
   /* The form's own titles, in release order. A title the base is not
@@ -131,6 +132,8 @@ export function asVersion(base: Character, v: NewVersion): Character {
     aliases: [],
     spoilerNames: [],
     species: v.species,
+    affiliation: v.affiliation ?? base.affiliation,
+    related: v.related ?? base.related,
     mutantClass: null,
     symbioteClass: null,
     powers: v.powers,

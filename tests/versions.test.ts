@@ -86,4 +86,16 @@ describe("V. character versions", () => {
     }
     expect(faces.hulk!["immortal-hulk"]!.href).toBe("/en/characters/hulk/immortal-hulk");
   });
+
+  it("V8 a mantle's other bearer brings their own team and connections", () => {
+    for (const list of Object.values(VERSIONS))
+      for (const v of list)
+        if (!("existing" in v))
+          for (const r of v.related ?? []) expect(characterOf(r.id), `${v.slug}: ${r.id}`).toBeTruthy();
+    /* Ken Connell was never an Avenger; Kevin Connor, the base, was. */
+    const base = characterOf("starbrand")!;
+    expect(base.affiliation).toContain("Avengers");
+    const ken = asVersion(base, versionOf("starbrand", "ken-connell")!);
+    expect([ken.affiliation, ken.related]).toEqual([[], []]);
+  });
 });
