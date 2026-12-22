@@ -5,6 +5,7 @@ import { COLLECTIONS } from "@/lib/collections";
 import { Universe } from "@/content/schema";
 import { CharacterCategory, RelationKind } from "@/content/character-schema";
 import { allCharacters } from "@/lib/characters";
+import { SHOWN_VERSIONS } from "@/lib/versions";
 import { titles, videosOf } from "@/content/build";
 import { sagaGroups } from "@/lib/saga";
 
@@ -71,12 +72,21 @@ function dynamicKeys(): string[] {
   for (const u of Universe.options) keys.push(`universe.name.${u}`);
   for (const s of sagaGroups(titles)) keys.push(`saga.${s.saga}`);
 
+  /** A version's page prints its own species and teams through the same keys. */
+  const versions = Object.values(SHOWN_VERSIONS)
+    .flat()
+    .flatMap((v) => ("existing" in v ? [] : [v]));
+
   const species = new Set(
-    allCharacters.map((c) => c.species).filter((s): s is string => s !== null),
+    [...allCharacters, ...versions]
+      .map((c) => c.species)
+      .filter((s): s is string => s !== null),
   );
   for (const s of species) keys.push(`characters.species_.${slug(s)}`);
 
-  const affiliations = new Set(allCharacters.flatMap((c) => c.affiliation));
+  const affiliations = new Set(
+    [...allCharacters, ...versions].flatMap((c) => c.affiliation ?? []),
+  );
   for (const a of affiliations) keys.push(`characters.affiliation_.${slug(a)}`);
 
   for (const c of CharacterCategory.options) keys.push(`characters.category_.${c}`);
