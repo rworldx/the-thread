@@ -68,6 +68,226 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  /* MONICA: the base is the films' Monica, who has no codename there. Pulsar
+     is not a form of its own: a name she picked and hardly used. */
+  "monica-rambeau": [
+    {
+      "slug": "captain-marvel",
+      "nameEn": "Captain Marvel (Monica Rambeau)",
+      "nameAr": "كابتن مارفل (مونيكا رامبو)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/36/Captain_Marvel_Vol_2_1_Textless.jpg/revision/latest?cb=20210413180700",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Turns into any energy: light, X-rays, lightning",
+          "ar": "تتحوّل إلى أي طاقة: ضوء وأشعة سينية وبرق"
+        },
+        {
+          "en": "Flies at light speed, even through space",
+          "ar": "تطير بسرعة الضوء، حتى عبر الفضاء"
+        },
+        {
+          "en": "Leads the Avengers",
+          "ar": "تقود المنتقمين"
+        },
+        {
+          "en": "Took down Blackout and Moonstone",
+          "ar": "هزمت بلاك آوت ومونستون"
+        },
+        {
+          "en": "Fools enemies with a hologram of herself",
+          "ar": "تخدع أعداءها بصورة مجسّمة لنفسها"
+        },
+        {
+          "en": "Darkforce can trap her",
+          "ar": "يمكن لقوة الظلام أن تحبسها"
+        }
+      ],
+      "origin": {
+        "en": "A New Orleans harbour patrol lieutenant who was passed over for captain. She smashed an energy weapon with her bare hands, took in what it released, and the press named her Captain Marvel in 1982. The Avengers trained her, and later chose her to lead them.",
+        "ar": "ملازم في دورية ميناء نيو أورلينز حُرمت من رتبة كابتن. حطّمت سلاح طاقة بيديها فامتصت ما انطلق منه، وأطلقت عليها الصحافة اسم كابتن مارفل عام 1982. درّبها المنتقمون، ثم اختاروها لقيادتهم."
+      },
+      "titles": [],
+      "placement": {
+        "above": "monica-rambeau"
+      },
+      "related": [
+        {
+          "id": "janet-van-dyne",
+          "kind": "ally"
+        },
+        {
+          "id": "starfox",
+          "kind": "ally"
+        },
+        {
+          "id": "thor",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "nextwave",
+      "nameEn": "Monica Rambeau of Nextwave",
+      "nameAr": "مونيكا رامبو من نكستويف",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/78/Monica_Rambeau_%28Earth-616%29_from_Nextwave_Vol_1_12_001.jpg/revision/latest?cb=20211022202057",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Becomes any energy, and has lost her patience",
+          "ar": "تتحوّل إلى أي طاقة، وقد نفد صبرها"
+        },
+        {
+          "en": "An ultraviolet burst that drops a whole squad",
+          "ar": "دفقة فوق بنفسجية تُسقط فرقة كاملة"
+        },
+        {
+          "en": "Leads a team of misfits against a corporation",
+          "ar": "تقود فريقًا من غريبي الأطوار ضد شركة"
+        },
+        {
+          "en": "Helped kill the giant dragon Fin Fang Foom",
+          "ar": "شاركت في قتل التنين العملاق فين فانغ فوم"
+        },
+        {
+          "en": "Brings up leading the Avengers, constantly",
+          "ar": "تذكّر الجميع دائمًا بأنها قادت المنتقمين"
+        }
+      ],
+      "origin": {
+        "en": "Hired to lead an anti-terror squad, she found that the terrorists were paying for it. She stole the team and went after the Beyond Corporation instead, in a long coat and with no codename at all.",
+        "ar": "استُؤجرت لقيادة فرقة لمكافحة الإرهاب، ثم اكتشفت أن الإرهابيين هم من يموّلونها. فأخذت الفريق وانقلبت على شركة بيوند، بمعطف طويل وبلا أي اسم مستعار."
+      },
+      "titles": [],
+      "placement": {
+        "below": "monica-rambeau"
+      },
+      "related": [
+        {
+          "id": "elsa-bloodstone",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "spectrum",
+      "nameEn": "Spectrum (Monica Rambeau)",
+      "nameAr": "سبكتروم (مونيكا رامبو)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/36/Monica_Rambeau_%28Earth-616%29_from_Mighty_Avengers_Vol_2_1_cover_001.jpg/revision/latest?cb=20200324082735",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Immortal: a being made of living light",
+          "ar": "خالدة: كائن من ضوء حيّ"
+        },
+        {
+          "en": "Drove Shuma-Gorath out of our world",
+          "ar": "طردت شوما غوراث من عالمنا"
+        },
+        {
+          "en": "Strong enough to destroy an entire Earth",
+          "ar": "قوية بما يكفي لتدمير أرض بأكملها"
+        },
+        {
+          "en": "Helped turn Galactus into a bringer of life",
+          "ar": "ساعدت في تحويل جالاكتوس إلى واهب للحياة"
+        },
+        {
+          "en": "Shrinks to a dust mote or towers over streets",
+          "ar": "تصغر حتى ذرة غبار، أو تعلو فوق الشوارع"
+        },
+        {
+          "en": "Splits into many copies made of light",
+          "ar": "تنقسم إلى نسخ كثيرة من الضوء"
+        }
+      ],
+      "origin": {
+        "en": "Proxima Midnight's spear infected her with anti-photons. Blue Marvel flooded her body with light to save her, and it left her far stronger, and no longer quite human. As Spectrum she served with the Mighty Avengers and the Ultimates, until she burned that power out against the goddess Nyx.",
+        "ar": "أصابها رمح بروكسيما ميدنايت بعدوى من الفوتونات المضادة. أنقذها بلو مارفل بغمر جسدها بالضوء، فخرجت أقوى بكثير، ولم تعد بشرية تمامًا. خدمت باسم سبكتروم مع المنتقمين الأشدّاء والألتيميتس، حتى استنفدت تلك القوة أمام الإلهة نيكس."
+      },
+      "titles": [],
+      "placement": {
+        "below": "blue-marvel"
+      },
+      "related": [
+        {
+          "id": "blue-marvel",
+          "kind": "ally"
+        },
+        {
+          "id": "luke-cage",
+          "kind": "ally"
+        },
+        {
+          "id": "blade",
+          "kind": "ally"
+        },
+        {
+          "id": "proxima-midnight",
+          "kind": "enemy"
+        },
+        {
+          "id": "shuma-gorath",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "photon",
+      "nameEn": "Photon (Monica Rambeau)",
+      "nameAr": "فوتون (مونيكا رامبو)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/35/Monica_Rambeau_Photon_Vol_1_1_Textless.jpg/revision/latest?cb=20220928214953",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Commands the whole electromagnetic spectrum",
+          "ar": "تتحكم بالطيف الكهرومغناطيسي كله"
+        },
+        {
+          "en": "Her emotions alone shook the universe",
+          "ar": "مشاعرها وحدها زعزعت استقرار الكون"
+        },
+        {
+          "en": "Flies through space at light speed",
+          "ar": "تطير في الفضاء بسرعة الضوء"
+        },
+        {
+          "en": "Phases through walls, or turns invisible",
+          "ar": "تعبر الجدران أو تختفي عن الأنظار"
+        },
+        {
+          "en": "Boosts allies' powers like a living battery",
+          "ar": "تضاعف قوى حلفائها كبطارية حيّة"
+        },
+        {
+          "en": "Heals the sick with her radiation",
+          "ar": "تعالج المرضى بإشعاعها"
+        }
+      ],
+      "origin": {
+        "en": "She first took the name in 1996, when Genis-Vell claimed Captain Marvel as his father's, and lost it when he took Photon too. She reclaimed it in 2022, in her own series, where reality was breaking and she turned out to be the cause.",
+        "ar": "حملت الاسم أول مرة عام 1996 حين طالب جينيس-فيل بلقب كابتن مارفل إرثًا من والده، ثم خسرته حين أخذ اسم فوتون أيضًا. واستعادته عام 2022 في سلسلتها الخاصة، حيث كان الواقع يتصدّع واتضح أنها هي السبب."
+      },
+      "titles": [],
+      "placement": {
+        "above": "captain-marvel"
+      },
+      "related": [
+        {
+          "id": "captain-marvel",
+          "kind": "ally"
+        },
+        {
+          "id": "blue-marvel",
+          "kind": "ally"
+        },
+        {
+          "id": "doctor-strange",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
   /* HOWARD: his comics forms carry no team. His Avengers label is the films'
      alone, and comics Howard never served. Venom the Duck is not here: a game
      creation made from Howard and Venom, not a form of him. */

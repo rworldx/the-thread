@@ -12055,7 +12055,7 @@ const others: CharacterDraft[] = [
     id: "monica-rambeau",
     nameEn: "Monica Rambeau",
     nameAr: "مونيكا رامبو",
-    aliases: ["Monica Rambeau", "Monica", "Photon"],
+    aliases: ["Monica Rambeau", "Monica", "Photon", "Spectrum"],
     category: "hero",
     affiliation: ["Avengers"],
     universe: ["mcu"],
