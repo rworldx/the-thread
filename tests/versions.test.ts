@@ -125,6 +125,17 @@ describe("V. character versions", () => {
       expect(teams("kang", slug).join(), slug).not.toContain("Avengers");
   });
 
+  it("V11 the Defenders are the heroes of the Netflix saga, not the comics team", () => {
+    const team = allCharacters.filter((c) => c.affiliation.includes("Defenders"));
+    expect(team.map((c) => c.id).sort()).toEqual([
+      "daredevil",
+      "iron-fist",
+      "jessica-jones",
+      "luke-cage",
+      "punisher",
+    ]);
+  });
+
   it("V10 a form is a hero or a villain in its own right", () => {
     const cat = (id: string, slug: string) =>
       asVersion(characterOf(id)!, versionOf(id, slug)!).category;

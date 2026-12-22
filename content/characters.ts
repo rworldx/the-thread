@@ -13723,7 +13723,7 @@ const laterHeroes: CharacterDraft[] = [
     nameAr: "موندراغون",
     aliases: ["Moondragon", "Heather Douglas"],
     category: "antihero",
-    affiliation: ["Avengers", "Defenders", "Guardians of the Galaxy"],
+    affiliation: ["Avengers", "Guardians of the Galaxy"],
     universe: ["mcu"],
     species: "Enhanced human",
     powers: [
