@@ -5090,7 +5090,7 @@ const supporting: CharacterDraft[] = [
     nameAr: "مودوك",
     aliases: ["MODOK", "M.O.D.O.K.", "George Tarleton"],
     category: "villain",
-    affiliation: [],
+    affiliation: ["Avengers"],
     universe: ["mcu", "animation"],
     species: "Human mutate",
     powers: [
@@ -19544,7 +19544,7 @@ const mutantsB: CharacterDraft[] = [
     nameAr: "بلوب",
     aliases: ["Blob", "Fred Dukes", "Frederick Dukes", "The Blob"],
     category: "villain",
-    affiliation: ["Brotherhood"],
+    affiliation: ["Brotherhood", "Avengers"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
