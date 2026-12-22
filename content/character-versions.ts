@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { Bilingual } from "./schema";
-import { Power } from "./character-schema";
+import { CharacterCategory, Power } from "./character-schema";
 
 /**
  * VERSIONS OF ONE PERSON.
@@ -38,6 +38,9 @@ const NewVersion = z
     /* A remote URL, or art the site hosts itself under /art/ when no host
        has a clean copy (Rune King Thor). */
     image: z.union([z.string().url(), z.string().regex(/^\/art\/[a-z0-9-]+\.jpg$/)]), // ascii-ok: a file name
+    /** Hero, villain and so on, when this form is not what the base is:
+        Hydra Supreme is no hero, Iron Lad no villain. Left out, the base's. */
+    category: CharacterCategory.optional(),
     species: z.string().trim().min(1),
     powers: z.array(Power).min(1).max(6),
     origin: Bilingual,
@@ -127,6 +130,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "supreme-power",
+      "category": "antihero",
       "nameEn": "Hyperion (Supreme Power)",
       "nameAr": "هايبريون (القوة العليا)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2b/Supreme_Power_Hyperion_Vol_1_1_Textless.jpg/revision/latest?cb=20070425071431",
@@ -168,6 +172,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "king-hyperion",
+      "category": "villain",
       "nameEn": "King Hyperion",
       "nameAr": "الملك هايبريون",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e1/Exiles_Vol_1_40_Textless.jpg/revision/latest?cb=20061202183010",
@@ -220,6 +225,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "squadron-sinister",
+      "category": "villain",
       "nameEn": "Hyperion of the Squadron Sinister",
       "nameAr": "هايبريون من السرب الشرير",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/70/Hyperion_%28Grandmaster%27s_Creation%29_%28Earth-616%29_from_Official_Handbook_of_the_Marvel_Universe_Vol_1_5_0001.jpg/revision/latest?cb=20260302110944",
@@ -1008,6 +1014,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "category": "villain",
       "nameEn": "Zombie Howard",
       "nameAr": "هوارد الزومبي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Howard_the_Duck_from_Marvel_Snap_015.jpg/revision/latest?cb=20261105233810",
@@ -1089,6 +1096,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "adam-warlock": [
     {
       "slug": "magus",
+      "category": "villain",
       "nameEn": "Magus",
       "nameAr": "الماغوس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/95/Magus_%28Earth-7528%29_from_Guardians_of_the_Galaxy_Vol_2_19_001.jpg/revision/latest?cb=20100402202059",
@@ -1384,6 +1392,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "captain-america": [
     {
       "slug": "hydra-supreme",
+      "category": "villain",
       "nameEn": "Hydra Supreme",
       "nameAr": "قائد هايدرا الأعلى",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0a/Secret_Empire_Vol_1_10_Textless.jpg/revision/latest?cb=20170523162152",
@@ -1602,6 +1611,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "colossus": [
     {
       "slug": "phoenix-five",
+      "category": "antivillain",
       "nameEn": "Phoenix Five Colossus",
       "nameAr": "كولوسس من خماسي الفينيكس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9c/Piotr_Rasputin_%28Earth-616%29_from_Avengers_vs._X-Men_Vol_1_6_0001.png/revision/latest?cb=20120706031536",
@@ -1678,6 +1688,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "cyclops": [
     {
       "slug": "phoenix-five",
+      "category": "antivillain",
       "nameEn": "Phoenix Five Cyclops",
       "nameAr": "سايكلوبس من خماسي الفينيكس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/70/Avengers_vs._X-Men_Vol_1_6_Textless.jpg/revision/latest?cb=20120607064204",
@@ -1719,6 +1730,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "dark-phoenix",
+      "category": "villain",
       "nameEn": "Dark Phoenix Cyclops",
       "nameAr": "سايكلوبس الفينيكس المظلم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/23/Scott_Summers_%28Earth-616%29_from_Avengers_vs._X-Men_Vol_1_11_0001.jpg/revision/latest?cb=20120912154419",
@@ -1799,6 +1811,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "shadowland",
+      "category": "villain",
       "nameEn": "Shadowland Daredevil",
       "nameAr": "ديرديفل أرض الظلال",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/16/Daredevil_Vol_2_511_Textless.jpg/revision/latest?cb=20250118232541",
@@ -1883,6 +1896,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "deadpool": [
     {
       "slug": "weapon-xi",
+      "category": "villain",
       "nameEn": "Weapon XI",
       "nameAr": "السلاح الحادي عشر",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e8/Wade_Wilson_%28Earth-41578%29_from_X-Men_Origins_Wolverine_%28film%29_0010.jpg/revision/latest?cb=20101124014143",
@@ -1964,6 +1978,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "kills-the-marvel-universe",
+      "category": "villain",
       "nameEn": "Deadpool Kills the Marvel Universe",
       "nameAr": "ديدبول يقتل عالم مارفل",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9a/Deadpool_Kills_the_Marvel_Universe_Vol_1_1_Textless.jpg/revision/latest?cb=20120517034104",
@@ -2089,6 +2104,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infamous-iron-man",
+      "category": "antihero",
       "nameEn": "Infamous Iron Man",
       "nameAr": "الرجل الحديدي سيّئ السمعة",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/43/Infamous_Iron_Man_Vol_1_1_Textless.jpg/revision/latest?cb=20160725162030",
@@ -2132,6 +2148,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "doctor-strange": [
     {
       "slug": "strange-supreme",
+      "category": "antivillain",
       "nameEn": "Strange Supreme",
       "nameAr": "سترينج الأعظم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a5/Stephen_Strange_%28Earth-91233%29_from_What_If...%3F_%28animated_series%29_Season_1_4_001.jpg/revision/latest?cb=20210930060930",
@@ -2172,6 +2189,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "sinister-strange",
+      "category": "villain",
       "nameEn": "Sinister Strange",
       "nameAr": "سترينج الشرير",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4c/Stephen_Strange_%28Earth-TRN954%29_from_Doctor_Strange_in_the_Multiverse_of_Madness_Promo_001.jpg/revision/latest?cb=20231209133003",
@@ -2338,6 +2356,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "emma-frost": [
     {
       "slug": "phoenix-five",
+      "category": "antivillain",
       "nameEn": "Phoenix Five Emma Frost",
       "nameAr": "إيما فروست من خماسي الفينيكس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/21/Emma_Frost_%28Earth-616%29_from_Avengers_vs._X-Men_Vol_1_6_001.jpg/revision/latest?cb=20200808090609",
@@ -2381,6 +2400,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "flash-thompson": [
     {
       "slug": "agent-venom",
+      "category": "hero",
       "nameEn": "Agent Venom",
       "nameAr": "الوكيل فينوم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4e/Venom_Vol_2_25_Textless.jpg/revision/latest?cb=20120613172329",
@@ -2510,6 +2530,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "galactus": [
     {
       "slug": "lifebringer",
+      "category": "hero",
       "nameEn": "Galactus the Lifebringer",
       "nameAr": "جالاكتوس واهب الحياة",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/22/Galactus_%28Earth-616%29_from_Ultimates_Vol_2_2_001.jpg/revision/latest?cb=20151210000025",
@@ -2553,6 +2574,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "gamora": [
     {
       "slug": "infinity",
+      "category": "antivillain",
       "nameEn": "Infinity Gamora",
       "nameAr": "جامورا وأحجار اللانهاية",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ae/Infinity_Wars_Vol_1_1_Textless.jpg/revision/latest?cb=20180522183603",
@@ -2979,6 +3001,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "hulk": [
     {
       "slug": "grey-hulk",
+      "category": "antihero",
       "nameEn": "Grey Hulk (Joe Fixit)",
       "nameAr": "هالك الرمادي (جو فيكسِت)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/10/Joe_Fixit_Vol_1_1_Textless.jpg/revision/latest?cb=20220720201113",
@@ -3059,6 +3082,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "world-breaker",
+      "category": "antihero",
       "nameEn": "World Breaker Hulk",
       "nameAr": "هالك محطّم العوالم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/de/World_War_Hulk_Vol_1_1_Textless.jpg/revision/latest?cb=20200223083642",
@@ -3100,6 +3124,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "immortal-hulk",
+      "category": "antihero",
       "nameEn": "Immortal Hulk",
       "nameAr": "هالك الخالد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/55/Immortal_Hulk_Vol_1_1_Crain_Variant_Textless.jpg/revision/latest?cb=20190827043023",
@@ -3141,6 +3166,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "host-of-the-one-below-all",
+      "category": "villain",
       "nameEn": "Hulk, Host of the One Below All",
       "nameAr": "هالك، وعاء الواحد تحت الجميع",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0b/Immortal_Hulk_Vol_1_24_Textless.jpg/revision/latest?cb=20190905161704",
@@ -3315,6 +3341,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "iron-man": [
     {
       "slug": "superior-iron-man",
+      "category": "villain",
       "nameEn": "Superior Iron Man",
       "nameAr": "الرجل الحديدي المتفوّق",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/32/Superior_Iron_Man_Vol_1_1_Textless.jpg/revision/latest?cb=20140819193234",
@@ -3479,6 +3506,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "dark-phoenix",
+      "category": "villain",
       "nameEn": "Dark Phoenix",
       "nameAr": "العنقاء المظلمة",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/X-Men_Vol_5_19_JTC_Exclusive_Dark_Phoenix_Negative_Space_Variant.jpg/revision/latest?cb=20210819234239",
@@ -3563,6 +3591,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "kang": [
     {
       "slug": "immortus",
+      "category": "antivillain",
       "nameEn": "Immortus",
       "nameAr": "إيمورتس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/13/Avengers_Forever_Vol_1_8_Textless.jpg/revision/latest?cb=20210715112450",
@@ -3647,6 +3676,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "iron-lad",
+      "category": "hero",
       "nameEn": "Iron Lad",
       "nameAr": "آيرون لاد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0d/Nathaniel_Richards_%28Iron_Lad%29_%28Earth-6311%29_from_Avengers_Academy_Marvel%27s_Voices_Infinity_Comic_Vol_1_26_001.jpg/revision/latest?cb=20241219030428",
@@ -3688,6 +3718,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "victor-timely",
+      "category": "supporting",
       "nameEn": "Victor Timely",
       "nameAr": "فيكتور تايملي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5d/Victor_Timely_%28Earth-TRN1071%29_from_Loki_%28TV_series%29_Season_2_4_002.png/revision/latest?cb=20231110184108",
@@ -3775,6 +3806,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "loki": [
     {
       "slug": "god-of-stories",
+      "category": "hero",
       "nameEn": "God of Stories Loki",
       "nameAr": "لوكي إله الحكايات",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/49/Loki_Laufeyson_%28Earth-1130%29_from_Loki_%28TV_series%29_poster_026.png/revision/latest?cb=20261213161653",
@@ -3818,6 +3850,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "king-loki",
+      "category": "villain",
       "nameEn": "King Loki",
       "nameAr": "الملك لوكي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e1/Loki_Laufeyson_%28Ikol%29_%28Earth-14412%29_from_Loki_Agent_of_Asgard_Vol_1_1_001.jpg/revision/latest?cb=20140605215105",
@@ -3861,6 +3894,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "magik": [
     {
       "slug": "darkchylde",
+      "category": "villain",
       "nameEn": "Darkchylde",
       "nameAr": "داركتشايلد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/00/X-Infernus_Vol_1_1_textless.jpg/revision/latest?cb=20081206050343",
@@ -3902,6 +3936,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "phoenix-five",
+      "category": "antivillain",
       "nameEn": "Phoenix Five Magik",
       "nameAr": "ماجيك من خماسي الفينيكس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/49/Illyana_Rasputina_%28Earth-616%29_from_Avengers_vs._X-Men_Vol_1_6_001.png/revision/latest?cb=20120710150710",
@@ -3945,6 +3980,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "magneto": [
     {
       "slug": "horseman-of-apocalypse",
+      "category": "villain",
       "nameEn": "Magneto, Horseman of Apocalypse",
       "nameAr": "ماغنيتو، فارس أبوكاليبس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/00/Erik_Lehnsherr_%28Earth-10005%29_from_X-Men_Apocalypse_001.jpg/revision/latest?cb=20160520031450",
@@ -3984,6 +4020,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate-magneto",
+      "category": "villain",
       "nameEn": "Ultimate Magneto",
       "nameAr": "ألتيميت ماغنيتو",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/35/Ultimate_Origins_Vol_1_3_Textless.jpg/revision/latest?cb=20260124151032",
@@ -4320,6 +4357,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "namor": [
     {
       "slug": "phoenix-five",
+      "category": "antivillain",
       "nameEn": "Phoenix Five Namor",
       "nameAr": "نامور من خماسي الفينيكس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/ba/Avengers_vs._X-Men_Vol_1_8_Textless.jpg/revision/latest?cb=20200811061027",
@@ -4406,6 +4444,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "pepper-potts": [
     {
       "slug": "rescue",
+      "category": "hero",
       "nameEn": "Rescue",
       "nameAr": "ريسكيو",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/79/2020_Rescue_Vol_1_1_Bartel_Variant_Textless.jpg/revision/latest?cb=20210906003757",
@@ -4576,6 +4615,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "polaris": [
     {
       "slug": "pestilence",
+      "category": "villain",
       "nameEn": "Polaris, Horseman of Pestilence",
       "nameAr": "بولاريس، فارسة الوباء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8d/Polaris_Horseman_of_Pestilence_from_Marvel_Snap_001.jpg/revision/latest?cb=20261108232658",
@@ -4832,6 +4872,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "quicksilver": [
     {
       "slug": "son-of-m",
+      "category": "antihero",
       "nameEn": "Quicksilver, Son of M",
       "nameAr": "كويك سيلفر، ابن إم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/70/Son_of_M_Vol_1_2_Textless.jpg/revision/latest?cb=20080102044837",
@@ -5163,6 +5204,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "darkhold",
+      "category": "villain",
       "nameEn": "Darkhold Scarlet Witch",
       "nameAr": "ساحرة الداركهولد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c8/Wanda_Maximoff_%28Earth-199999%29_from_Doctor_Strange_in_the_Multiverse_of_Madness_Promo_001.jpg/revision/latest?cb=20220504145159",
@@ -5205,6 +5247,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "sentry": [
     {
       "slug": "the-void",
+      "category": "villain",
       "nameEn": "The Void",
       "nameAr": "الفراغ",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ac/Void_%28Dark_Sentry%29_%28Earth-616%29_from_Sentry_Vol_5_3_cover_detail.jpg/revision/latest?cb=20260422102048",
@@ -5248,6 +5291,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "void-sentry",
+      "category": "villain",
       "nameEn": "Void Sentry",
       "nameAr": "الحارس الفراغ",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d7/Void_%28Dark_Sentry%29_%28Earth-616%29_from_Siege_Vol_1_3_002.jpg/revision/latest?cb=20210712174204",
@@ -6524,6 +6568,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "winter-soldier": [
     {
       "slug": "captain-america",
+      "category": "hero",
       "nameEn": "Captain America (Bucky Barnes)",
       "nameAr": "كابتن أمريكا (باكي بارنز)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2d/Captain_America_Vol_5_35_Textless.jpg/revision/latest?cb=20071120183522",
@@ -6565,6 +6610,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "white-wolf",
+      "category": "hero",
       "nameEn": "White Wolf",
       "nameAr": "الذئب الأبيض",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ef/Avengers_Infinity_War_poster_021_Textless.jpg/revision/latest?cb=20180418025842",
@@ -6699,6 +6745,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "horseman-death",
+      "category": "villain",
       "nameEn": "Wolverine, Horseman of Death",
       "nameAr": "وولفرين، فارس الموت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6b/James_Howlett_%28Earth-616%29_from_Wolverine_Vol_2_145_0001.jpg/revision/latest?cb=20200131003529",

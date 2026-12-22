@@ -124,4 +124,18 @@ describe("V. character versions", () => {
     for (const slug of ["victor-timely", "immortus"])
       expect(teams("kang", slug).join(), slug).not.toContain("Avengers");
   });
+
+  it("V10 a form is a hero or a villain in its own right", () => {
+    const cat = (id: string, slug: string) =>
+      asVersion(characterOf(id)!, versionOf(id, slug)!).category;
+    expect(cat("hyperion", "king-hyperion")).toBe("villain");
+    expect(cat("captain-america", "hydra-supreme")).toBe("villain");
+    expect(cat("kang", "iron-lad")).toBe("hero");
+    /* Not stated: the base's. */
+    expect(cat("hyperion", "mark-milton")).toBe("hero");
+    /* The card the grid filters says the same as the page. */
+    const faces = versionFaces("en");
+    expect(faces.hyperion!["king-hyperion"]!.category).toBe("villain");
+    expect(faces.hulk!.maestro!.category).toBe(characterOf("maestro")!.category);
+  });
 });

@@ -127,6 +127,9 @@ export function CharacterBrowser({
    * use is not the word the data holds, not as a place to bolt on keywords.
    */
   const haystack = useMemo(() => {
+    /* A card turned into one of its forms is that form's hero or villain. */
+    const categoryOf = (c: CharacterCard) =>
+      versions[c.id]?.[choices[c.id] ?? ""]?.category ?? c.category;
     const SYNONYMS: Record<string, string> = {
       "S.H.I.E.L.D.": "agent agents shield",
       "Masters of the Mystic Arts": "sorcerer wizard magic",
@@ -154,7 +157,7 @@ export function CharacterBrowser({
             ...c.affiliation,
             ...c.affiliation.map((a) => SYNONYMS[a] ?? ""),
             c.species ?? "",
-            c.category,
+            categoryOf(c),
             ...c.actors,
             ALSO_FIND[c.id] ?? "",
             /* Squashed too, so "spiderman" and "msmarvel" both land. */
@@ -164,7 +167,7 @@ export function CharacterBrowser({
         ),
       ]),
     );
-  }, [index]);
+  }, [index, versions, choices]);
 
   /** What each character is called, to lead a search with: the name on the
       card, then the other names. */
@@ -188,9 +191,15 @@ export function CharacterBrowser({
        what "all" means, rather than a non-null assertion. */
     const rule = CHIPS.find((x) => x.id === chip)?.match ?? (() => true);
     const q = normalise(query);
+    /* The same for the Heroes and Villains chips: Hydra Supreme's card is
+       under Villains, not Heroes. */
+    const asShown = (c: CharacterCard): CharacterCard => {
+      const face = versions[c.id]?.[choices[c.id] ?? ""];
+      return face ? { ...c, category: face.category } : c;
+    };
     const kept = index.filter(
       (c) =>
-        rule(c) &&
+        rule(asShown(c)) &&
         (q === "" ||
           (haystack.get(c.id) ?? "").includes(q) ||
           (haystack.get(c.id) ?? "").includes(squash(query))),

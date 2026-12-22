@@ -154,6 +154,7 @@ export function asVersion(base: Character, v: NewVersion): Character {
     nameAr: v.nameAr,
     aliases: [],
     spoilerNames: [],
+    category: v.category ?? base.category,
     species: v.species,
     affiliation: v.affiliation ?? teamsOf(base, v),
     related: v.related ?? base.related,
@@ -181,6 +182,8 @@ export interface SwitcherItem {
   /** Its place in the power ranking: the form's own slot for a version. */
   rank: number;
   current: boolean;
+  /** Hero, villain and so on, as this form. */
+  category: Character["category"];
   /** A form that is a character of its own: its key is that record's id. */
   record?: true;
 }
@@ -211,6 +214,7 @@ export function switcherFor(
       image: base.image,
       rank: powerRankOf(base.id),
       sortRank: powerRankOf(base.id),
+      category: base.category,
       current: id === baseId && !slug,
     },
   ];
@@ -224,6 +228,7 @@ export function switcherFor(
         image: v.image,
         rank: versionRank(v),
         sortRank: versionSortRank(v),
+        category: v.category ?? base.category,
         current: id === baseId && slug === v.slug,
       });
     } else {
@@ -237,6 +242,7 @@ export function switcherFor(
         image: c.image,
         rank: powerRankOf(c.id),
         sortRank: powerRankOf(c.id),
+        category: c.category,
         current: id === c.id,
         record: true,
       });
@@ -254,6 +260,8 @@ export interface VersionFace {
   /** Its power rank as shown, and the place it takes in the Strongest sort. */
   rank: number;
   sortRank: number;
+  /** Hero, villain and so on, as this form: the filters go by it. */
+  category: Character["category"];
   /** Set when the form is a character of its own (Maestro, Infinity Ultron):
       the id of that record, whose own card then stands down so the form is
       not listed twice. */
@@ -282,6 +290,7 @@ export function versionFaces(locale: string): Record<string, Record<string, Vers
             href: i.href,
             rank: i.rank,
             sortRank: i.sortRank,
+            category: i.category,
             ...(i.record ? { record: i.key } : {}),
           },
         ]),
