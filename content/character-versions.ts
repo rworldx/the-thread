@@ -68,6 +68,255 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  /* HYPERION: the base is Marcus Milton, the Avenger. Each of these is a
+     different man, so each states his own team. */
+  "hyperion": [
+    {
+      "slug": "mark-milton",
+      "nameEn": "Hyperion (Mark Milton)",
+      "nameAr": "هايبريون (مارك ميلتون)",
+      "image": "/art/hyperion-mark-milton.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Nearly a match for Thor and Gladiator",
+          "ar": "يكاد يضاهي ثور وغلاديتور"
+        },
+        {
+          "en": "Flies at 17,000 miles an hour",
+          "ar": "يطير بسرعة 27 ألف كيلومتر في الساعة"
+        },
+        {
+          "en": "Shrugs off blows from Thor's hammer",
+          "ar": "يتحمل ضربات مطرقة ثور"
+        },
+        {
+          "en": "Atomic vision, fed by cosmic radiation",
+          "ar": "رؤية ذرية يغذّيها الإشعاع الكوني"
+        },
+        {
+          "en": "Healed his own blindness with that energy",
+          "ar": "شفى نفسه من العمى بتلك الطاقة"
+        },
+        {
+          "en": "Leads the Squadron Supreme",
+          "ar": "يقود السرب الأعلى"
+        }
+      ],
+      "origin": {
+        "en": "The original, from Earth-712: an Eternal raised by an ordinary family, and leader of the Squadron Supreme. He tried to end war, crime and hunger by taking over the world, and stopped only when it cost the life of his best friend, Nighthawk.",
+        "ar": "الأصلي، من الأرض-712: أزليّ ربّته عائلة عادية، وقائد السرب الأعلى. حاول إنهاء الحروب والجريمة والجوع بالسيطرة على العالم، ولم يتوقف إلا حين كلّفه ذلك حياة أعز أصدقائه، نايتهوك."
+      },
+      "titles": [],
+      "placement": {
+        "below": "gladiator"
+      },
+      "affiliation": [
+        "Squadron Supreme"
+      ],
+      "related": [
+        {
+          "id": "quasar",
+          "kind": "ally"
+        },
+        {
+          "id": "thor",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "supreme-power",
+      "nameEn": "Hyperion (Supreme Power)",
+      "nameAr": "هايبريون (القوة العليا)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2b/Supreme_Power_Hyperion_Vol_1_1_Textless.jpg/revision/latest?cb=20070425071431",
+      "species": "Alien",
+      "powers": [
+        {
+          "en": "Survived a nuclear blast at ground zero",
+          "ar": "نجا من انفجار نووي في مركزه"
+        },
+        {
+          "en": "Took Thor's hammer from him mid-fight",
+          "ar": "انتزع مطرقة ثور منه في أثناء القتال"
+        },
+        {
+          "en": "Flash vision that turns matter to vapour",
+          "ar": "رؤية وامضة تحوّل المادة إلى بخار"
+        },
+        {
+          "en": "Broke through the Invisible Woman's shields",
+          "ar": "اخترق دروع المرأة الخفية"
+        },
+        {
+          "en": "Hears sounds from other countries",
+          "ar": "يسمع أصواتًا من بلدان أخرى"
+        }
+      ],
+      "origin": {
+        "en": "A baby from a crashed ship, taken by the American government and raised by actors in a sealed house to be its weapon. When he learned that his whole childhood was staged, he told his makers that mankind would now live by his rules.",
+        "ar": "رضيع من سفينة محطّمة، أخذته الحكومة الأمريكية وربّاه ممثلون في بيت مغلق ليكون سلاحها. وحين عرف أن طفولته كلها كانت تمثيلًا، أبلغ صانعيه أن البشر سيعيشون من الآن وفق قواعده."
+      },
+      "titles": [],
+      "placement": {
+        "below": "blue-marvel"
+      },
+      "affiliation": [
+        "Squadron Supreme"
+      ],
+      "related": []
+    },
+    {
+      "slug": "king-hyperion",
+      "nameEn": "King Hyperion",
+      "nameAr": "الملك هايبريون",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e1/Exiles_Vol_1_40_Textless.jpg/revision/latest?cb=20061202183010",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Killed every hero of his own Earth",
+          "ar": "قتل كل أبطال أرضه"
+        },
+        {
+          "en": "Survived the nuclear war meant to kill him",
+          "ar": "نجا من الحرب النووية التي أُشعلت لقتله"
+        },
+        {
+          "en": "Fought two other Hyperions at once",
+          "ar": "قاتل نسختين أخريين منه في وقت واحد"
+        },
+        {
+          "en": "Pushed Blue Marvel to his very limits",
+          "ar": "دفع بلو مارفل إلى أقصى حدوده"
+        },
+        {
+          "en": "Broke one of Juggernaut's legs",
+          "ar": "كسر إحدى ساقي جاغرنوت"
+        },
+        {
+          "en": "Heat vision that makes heads implode",
+          "ar": "رؤية حرارية تسحق الرؤوس"
+        }
+      ],
+      "origin": {
+        "en": "He set out to rule his Earth, and its people chose nuclear war over serving him. He was the only one left alive, king of a dead planet, until he was let loose on other realities to conquer them instead. Blue Marvel finally brought him down.",
+        "ar": "أراد أن يحكم أرضه، فاختار أهلها حربًا نووية على خدمته. بقي الناجي الوحيد، ملكًا على كوكب ميت، إلى أن أُطلق على عوالم أخرى فراح يغزوها. وفي النهاية أسقطه بلو مارفل."
+      },
+      "titles": [],
+      "placement": {
+        "above": "gladiator"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "blue-marvel",
+          "kind": "enemy"
+        },
+        {
+          "id": "juggernaut",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "squadron-sinister",
+      "nameEn": "Hyperion of the Squadron Sinister",
+      "nameAr": "هايبريون من السرب الشرير",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/70/Hyperion_%28Grandmaster%27s_Creation%29_%28Earth-616%29_from_Official_Handbook_of_the_Marvel_Universe_Vol_1_5_0001.jpg/revision/latest?cb=20260302110944",
+      "species": "Artificial being",
+      "powers": [
+        {
+          "en": "Nearly as strong as the Hyperion he copies",
+          "ar": "يكاد يعادل قوة هايبريون الذي نُسخ عنه"
+        },
+        {
+          "en": "Fought Thor and the Defenders",
+          "ar": "قاتل ثور والمدافعين"
+        },
+        {
+          "en": "Atomic vision and flight",
+          "ar": "رؤية ذرية وقدرة على الطيران"
+        },
+        {
+          "en": "Took the real Hyperion's place unnoticed",
+          "ar": "حلّ محل هايبريون الحقيقي دون أن يلاحظه أحد"
+        },
+        {
+          "en": "A body of matter from outside reality",
+          "ar": "جسد من مادة آتية من خارج الواقع"
+        }
+      ],
+      "origin": {
+        "en": "The Grandmaster liked the Squadron Supreme so much that he built his own evil set. This Hyperion was made with false memories of a lost homeworld that never existed. He died in a fist fight with the original.",
+        "ar": "أُعجب الغراند ماستر بالسرب الأعلى فصنع نسخته الشريرة منه. صُنع هذا الهايبريون بذكريات زائفة عن كوكب ضائع لم يوجد قط، ومات في عراك بالأيدي مع الأصلي."
+      },
+      "titles": [],
+      "placement": {
+        "below": "richard-rider"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "grandmaster",
+          "kind": "ally"
+        },
+        {
+          "id": "thor",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "squadron-supreme-of-america",
+      "nameEn": "Hyperion of the Squadron Supreme of America",
+      "nameAr": "هايبريون من السرب الأعلى الأمريكي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Mark_Milton_%28Mephisto%27s_Simulacrum%29_%28Earth-616%29_from_Avengers_Vol_8_18_002.jpg/revision/latest?cb=20200316040903",
+      "species": "Artificial being",
+      "powers": [
+        {
+          "en": "Flies at almost the speed of light",
+          "ar": "يطير بسرعة تقارب سرعة الضوء"
+        },
+        {
+          "en": "A body that is nearly indestructible",
+          "ar": "جسد يكاد لا يُدمَّر"
+        },
+        {
+          "en": "Beat Frost Giants and fought Namor",
+          "ar": "هزم عمالقة الصقيع وقاتل نيمور"
+        },
+        {
+          "en": "Freezing breath and optic blasts",
+          "ar": "نَفَس مجمّد وأشعة من عينيه"
+        },
+        {
+          "en": "Briefly carried a share of the Phoenix",
+          "ar": "حمل لفترة وجيزة نصيبًا من قوة العنقاء"
+        }
+      ],
+      "origin": {
+        "en": "Mephisto created him and Agent Coulson programmed him to be America's answer to the Avengers. By day he taught history at a high school. When he found out what he was, he broke free and became the hero of a ruined Earth.",
+        "ar": "صنعه مفيستو وبرمجه العميل كولسون ليكون ردّ أمريكا على المنتقمين. كان في النهار يدرّس التاريخ في مدرسة ثانوية. وحين اكتشف حقيقته تحرّر منهما، وصار بطلًا لأرض مدمَّرة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "quasar"
+      },
+      "affiliation": [
+        "Squadron Supreme"
+      ],
+      "related": [
+        {
+          "id": "mephisto",
+          "kind": "enemy"
+        },
+        {
+          "id": "namor",
+          "kind": "enemy"
+        }
+      ]
+    }
+  ],
   /* QUASAR: the base is Wendell in the modern suit. Phyla-Vell's turn as
      Quasar is on her own page, so it is not repeated here. */
   "quasar": [
