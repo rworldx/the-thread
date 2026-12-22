@@ -106,8 +106,11 @@ describe("V. character versions", () => {
     /* Comics Avengers never pass for the film team; the film team is in both. */
     for (const who of ["starbrand", "wolverine", "storm"])
       expect([has("avengers", who), has("avengers-mcu", who)], who).toEqual([true, false]);
-    for (const who of ["iron-man", "rocket", "yelena-belova"])
+    for (const who of ["iron-man", "okoye", "shuri"])
       expect([has("avengers", who), has("avengers-mcu", who)], who).toEqual([true, true]);
+    /* The Guardians and the New Avengers are their own teams. */
+    for (const who of ["rocket", "nebula", "yelena-belova", "john-walker", "ghost", "red-guardian"])
+      expect(has("avengers-mcu", who), who).toBe(false);
     /* One label per card, never both. */
     for (const c of allCharacters)
       expect(c.affiliation.filter((a) => a === "Avengers" || a === "Avengers (MCU)").length, c.id).toBeLessThan(2);

@@ -1036,7 +1036,7 @@ const avengers: CharacterDraft[] = [
     aliases: ["Shuri", "Black Panther"],
     creditWith: ["Shuri"],
     category: "hero",
-    affiliation: ["Wakandans"],
+    affiliation: ["Wakandans", "Avengers (MCU)"],
     universe: ["mcu"],
     /* NOT plain Human since Wakanda Forever: the herb she remade gives her
        the strength, speed and senses it gave her brother. */
@@ -1361,7 +1361,7 @@ const guardians: CharacterDraft[] = [
     nameAr: "روكيت",
     aliases: ["Rocket", "Rocket Raccoon"],
     category: "hero",
-    affiliation: ["Guardians of the Galaxy", "Avengers (MCU)"],
+    affiliation: ["Guardians of the Galaxy"],
     universe: ["mcu"],
     species: "Uplifted raccoon",
     powers: [
@@ -1467,7 +1467,7 @@ const guardians: CharacterDraft[] = [
        roster and in none of those credits. */
     alsoIn: ["the-super-hero-squad-show"],
     category: "antihero",
-    affiliation: ["Guardians of the Galaxy", "Avengers (MCU)"],
+    affiliation: ["Guardians of the Galaxy"],
     universe: ["mcu"],
     species: "Luphomoid",
     powers: [
@@ -8921,7 +8921,7 @@ const thunderbolts: CharacterDraft[] = [
     nameAr: "يلينا بيلوفا",
     aliases: ["Yelena Belova", "Yelena"],
     category: "hero",
-    affiliation: ["Thunderbolts", "Avengers (MCU)"],
+    affiliation: ["Thunderbolts"],
     universe: ["mcu"],
     species: "Enhanced human",
     powers: [
@@ -8966,7 +8966,7 @@ const thunderbolts: CharacterDraft[] = [
     nameAr: "الحارس الأحمر",
     aliases: ["Red Guardian", "Alexei Shostakov", "Alexei"],
     category: "antihero",
-    affiliation: ["Thunderbolts", "Avengers (MCU)"],
+    affiliation: ["Thunderbolts"],
     universe: ["mcu"],
     species: "Enhanced human",
     powers: [
@@ -9010,7 +9010,7 @@ const thunderbolts: CharacterDraft[] = [
     nameAr: "الشبح",
     aliases: ["Ghost", "Ava Starr"],
     category: "antihero",
-    affiliation: ["Thunderbolts", "Avengers (MCU)"],
+    affiliation: ["Thunderbolts"],
     universe: ["mcu"],
     /* NOT an ordinary human. A quantum accident left her phasing through matter and unable to reliably stop. */
     species: "Mutate",
@@ -9040,7 +9040,7 @@ const thunderbolts: CharacterDraft[] = [
     nameAr: "العميل الأمريكي",
     aliases: ["John Walker", "U.S. Agent", "US Agent"],
     category: "antivillain",
-    affiliation: ["Thunderbolts", "Avengers (MCU)"],
+    affiliation: ["Thunderbolts", "Avengers"],
     universe: ["mcu"],
     species: "Enhanced human",
     powers: [

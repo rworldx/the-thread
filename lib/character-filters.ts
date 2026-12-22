@@ -444,7 +444,8 @@ export const GROUPS: {
          "Avengers" is everyone who has served on any Avengers roster, films
          or comics. A card names one of the two: the MCU label when the films
          have them on the team, so nobody from the comics alone (Starbrand,
-         who caused this) can pass for one of the film's. Honorary members,
+         who caused this) can pass for one of the film's. The Guardians and the
+         New Avengers (the Thunderbolts chip) stay with their own teams. Honorary members,
          impostors, trainees and the Savage and War Avengers are not listed. */
       {
         id: "avengers",
