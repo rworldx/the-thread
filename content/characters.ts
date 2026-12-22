@@ -19411,6 +19411,9 @@ const heralds: CharacterDraft[] = [
     nameEn: "Gladiator",
     nameAr: "غلاديتور",
     aliases: ["Gladiator", "Kallark"],
+    /* Ragnarok's "Gladiator (uncredited)" is a nameless fighter in the
+       Grandmaster's arena, played by a stuntman, not Kallark. */
+    notIn: ["thor-ragnarok"],
     category: "antihero",
     affiliation: ["Shi'ar"],
     universe: ["mcu"],

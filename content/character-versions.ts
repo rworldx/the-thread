@@ -71,6 +71,252 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  /* Kallark himself is the base, as Praetor. Kid Gladiator is his son and
+     the 2099 king is another man, so neither is here. */
+  "gladiator": [
+    {
+      "slug": "majestor",
+      "nameEn": "Majestor Gladiator",
+      "nameAr": "الماجستور غلاديتور",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/81/Kallark_%28Earth-616%29_from_War_of_Kings_Who_Will_Rule%3F_Vol_1_1_001.jpg/revision/latest?cb=20150105160205",
+      "species": "Strontian",
+      "powers": [
+        {
+          "en": "Ruler of the whole Shi'ar Empire",
+          "ar": "حاكم إمبراطورية الشيعار كلها"
+        },
+        {
+          "en": "Knocked out Thanos",
+          "ar": "أفقد ثانوس وعيه"
+        },
+        {
+          "en": "Fought Colossus with the power of the Phoenix",
+          "ar": "قاتل كولوسوس وهو يحمل قوة العنقاء"
+        },
+        {
+          "en": "Strength with no limit but his own belief",
+          "ar": "قوة لا يحدّها إلا إيمانه بنفسه"
+        },
+        {
+          "en": "Heat vision, and faster-than-light flight",
+          "ar": "نظرة حارقة وطيران أسرع من الضوء"
+        }
+      ],
+      "origin": {
+        "en": "When the War of Kings left the Shi'ar with no ruler, the soldier who had obeyed every throne had to take it. He led the empire for years, and once chose to destroy Earth to save the universe. In the end he handed the crown to young Xandra, a true heir.",
+        "ar": "تركت حرب الملوك الشيعار بلا حاكم، فاضطر الجندي الذي أطاع كل من جلس على العرش إلى أن يجلس عليه بنفسه. قاد الإمبراطورية سنوات، وقرر يومًا تدمير الأرض لينقذ الكون. وفي النهاية سلّم التاج إلى الصغيرة زاندرا، وريثته الشرعية."
+      },
+      "titles": [],
+      "placement": {
+        "above": "gladiator"
+      },
+      "affiliation": [
+        "Shi'ar"
+      ],
+      "related": [
+        {
+          "id": "colossus",
+          "kind": "enemy"
+        },
+        {
+          "id": "thanos",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "x-men-animated",
+      "nameEn": "Gladiator (X-Men '97)",
+      "nameAr": "غلاديتور (إكس مِن '97)",
+      "image": "/art/gladiator-x-men-97.jpg",
+      "species": "Strontian",
+      "powers": [
+        {
+          "en": "Threw Juggernaut into the sea with one hand",
+          "ar": "رمى جاغرنوت في البحر بيد واحدة"
+        },
+        {
+          "en": "Unmoved by Juggernaut's blows",
+          "ar": "لم تهزّه ضربات جاغرنوت"
+        },
+        {
+          "en": "Heat vision",
+          "ar": "نظرة حارقة"
+        },
+        {
+          "en": "Breath like a gale",
+          "ar": "أنفاس كالعاصفة"
+        },
+        {
+          "en": "Flies through open space",
+          "ar": "يطير في الفضاء المفتوح"
+        }
+      ],
+      "origin": {
+        "en": "The Gladiator of the animated series. Emperor D'Ken sent him to Earth to bring back Lilandra and the M'Kraan Crystal. He tossed Juggernaut aside, then met Jean Grey as the Phoenix, who threw him off the planet. He returns in X-Men '97.",
+        "ar": "غلاديتور كما ظهر في مسلسل الرسوم المتحركة. أرسله الإمبراطور دكين إلى الأرض ليعيد ليلاندرا وبلورة مكران. أزاح جاغرنوت من طريقه، ثم واجه جين غراي وهي العنقاء، فقذفته خارج الكوكب. ويعود في إكس مِن '97."
+      },
+      "titles": [
+        "x-men-the-animated-series",
+        "x-men-97"
+      ],
+      "placement": {
+        "below": "blue-marvel"
+      },
+      "affiliation": [
+        "Shi'ar"
+      ],
+      "related": [
+        {
+          "id": "jean-grey",
+          "kind": "enemy"
+        },
+        {
+          "id": "juggernaut",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "old-man-quill",
+      "category": "villain",
+      "nameEn": "Gladiator of the Universal Church",
+      "nameAr": "غلاديتور، قائد الكنيسة الكونية",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c3/Kallark_%28Earth-21923%29_from_Old_Man_Quill_Vol_1_4_001.png/revision/latest?cb=20190417183154",
+      "species": "Strontian",
+      "powers": [
+        {
+          "en": "Beat Star-Lord in Hulkbuster armour",
+          "ar": "تفوّق على ستار لورد وهو في درع قاهر هالك"
+        },
+        {
+          "en": "Led the hunt that killed Fin Fang Foom",
+          "ar": "قاد المطاردة التي قُتل فيها فين فانغ فوم"
+        },
+        {
+          "en": "Superhuman strength, even in old age",
+          "ar": "قوة خارقة حتى في شيخوخته"
+        },
+        {
+          "en": "Near-invulnerable body",
+          "ar": "جسد شبه منيع"
+        },
+        {
+          "en": "Flight",
+          "ar": "الطيران"
+        }
+      ],
+      "origin": {
+        "en": "In the future of Old Man Quill, he and his Guard serve the Universal Church of Truth. He hunted an aged Star-Lord across a ruined Earth, was pulled into the timestream with him, and was wiped out there by the Ultimate Nullifier.",
+        "ar": "في مستقبل قصة «العجوز كويل» يخدم هو وحرسه كنيسة الحقيقة الكونية. طارد ستار لورد العجوز عبر أرض مدمّرة، ثم سُحب معه إلى مجرى الزمن، وهناك محاه ستار لورد بسلاح المُبطل الأقصى."
+      },
+      "titles": [],
+      "placement": {
+        "below": "gladiator"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "star-lord",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "brood",
+      "category": "villain",
+      "nameEn": "Brood Gladiator",
+      "nameAr": "غلاديتور البرود",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/ca/Kallark_%28Earth-21798%29_from_Heroes_Reborn_Vol_2_2_001.jpg/revision/latest?cb=20210516001149",
+      "species": "Strontian",
+      "powers": [
+        {
+          "en": "Claws, fangs and spines of the Brood",
+          "ar": "مخالب البرود وأنيابهم وأشواكهم"
+        },
+        {
+          "en": "Shares one mind with the whole hive",
+          "ar": "يشارك الخلية كلها عقلًا واحدًا"
+        },
+        {
+          "en": "Keeps his superhuman strength",
+          "ar": "احتفظ بقوته الخارقة"
+        },
+        {
+          "en": "Turned the Shi'ar throneworld into a hive",
+          "ar": "حوّل عاصمة الشيعار إلى خلية للبرود"
+        },
+        {
+          "en": "Flight",
+          "ar": "الطيران"
+        }
+      ],
+      "origin": {
+        "en": "In the Heroes Reborn world he trained a young Hyperion in the Imperial Guard. When Brood parasites overran the Guard, he told Hyperion to seal him in with them. They turned him into one of their own, and Hyperion had to banish his old teacher.",
+        "ar": "في عالم Heroes Reborn درّب هايبريون الشاب في الحرس الإمبراطوري. وحين اجتاحت طفيليات البرود الحرس، طلب من هايبريون أن يغلق عليه المكان معها. فحوّلته إلى واحد منها، واضطر هايبريون إلى نفي معلّمه القديم."
+      },
+      "titles": [],
+      "placement": {
+        "below": "quasar"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "hyperion",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "zombie",
+      "category": "villain",
+      "nameEn": "Zombie Gladiator",
+      "nameAr": "غلاديتور الزومبي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7a/Kallark_%28Earth-2149%29_from_Marvel_Zombies_2_Vol_1_1_001.png/revision/latest?cb=20191207143538",
+      "species": "Strontian",
+      "powers": [
+        {
+          "en": "Undead, with a hunger for living flesh",
+          "ar": "ميت حيّ يشتهي لحم الأحياء"
+        },
+        {
+          "en": "Keeps his strength after death",
+          "ar": "احتفظ بقوته بعد موته"
+        },
+        {
+          "en": "Crossed the universe with the Zombie Galacti",
+          "ar": "عبر الكون مع عصبة الزومبي آكلة العوالم"
+        },
+        {
+          "en": "Flight",
+          "ar": "الطيران"
+        }
+      ],
+      "origin": {
+        "en": "In the Marvel Zombies world the plague reached him forty years after it began. He joined the pack that had eaten most of the universe and came to Earth for its last survivors. Forge held him off long enough for Spider-Man and Luke Cage to blow his head apart.",
+        "ar": "في عالم زومبي مارفل وصله الوباء بعد أربعين عامًا من بدايته. انضم إلى العصبة التي التهمت معظم الكون، وجاء معها إلى الأرض طلبًا لآخر الناجين. شغله فورج حتى فجّر سبايدر مان ولوك كيج رأسه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "richard-rider"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "forge",
+          "kind": "enemy"
+        },
+        {
+          "id": "luke-cage",
+          "kind": "enemy"
+        },
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
+    }
+  ],
   /* HYPERION: the base is Marcus Milton, the Avenger. Each of these is a
      different man, so each states his own team. */
   "hyperion": [
