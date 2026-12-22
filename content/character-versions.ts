@@ -68,6 +68,221 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  /* QUASAR: the base is Wendell in the modern suit. Phyla-Vell's turn as
+     Quasar is on her own page, so it is not repeated here. */
+  "quasar": [
+    {
+      "slug": "marvel-man",
+      "nameEn": "Marvel Man (Wendell Vaughn)",
+      "nameAr": "مارفل مان (ويندل فون)",
+      "image": "/art/quasar-marvel-man.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The Quantum Bands, barely understood yet",
+          "ar": "أساور الكم، ولم يفهمها جيدًا بعد"
+        },
+        {
+          "en": "Beat back an A.I.M. raid on his first try",
+          "ar": "صدّ غارة لمنظمة إيم من المحاولة الأولى"
+        },
+        {
+          "en": "Fought the raging Hulk, twice",
+          "ar": "واجه هالك الهائج مرتين"
+        },
+        {
+          "en": "Flies, and shapes light into weapons",
+          "ar": "يطير ويشكّل الضوء أسلحة"
+        },
+        {
+          "en": "No killer instinct, and that kept him alive",
+          "ar": "بلا غريزة قتل، وهذا ما أبقاه حيًا"
+        }
+      ],
+      "origin": {
+        "en": "The guard who put on the Quantum Bands to keep A.I.M. from stealing them. S.H.I.E.L.D. made him one of its super-agents beside Captain America, first as Marvel Boy and then as Marvel Man, before he settled on Quasar.",
+        "ar": "الحارس الذي ارتدى أساور الكم كي لا تسرقها منظمة إيم. ضمّته شيلد إلى عملائها الخارقين إلى جانب كابتن أمريكا، باسم مارفل بوي أولًا ثم مارفل مان، قبل أن يستقر على اسم كوازار."
+      },
+      "titles": [],
+      "placement": {
+        "below": "sam-alexander"
+      },
+      "affiliation": [
+        "S.H.I.E.L.D."
+      ],
+      "related": [
+        {
+          "id": "captain-america",
+          "kind": "ally"
+        },
+        {
+          "id": "hulk",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "avatar-of-infinity",
+      "nameEn": "Quasar, Avatar of Infinity",
+      "nameAr": "كوازار، أفاتار اللانهاية",
+      "image": "/art/quasar-infinity.jpg",
+      "species": "Cosmic entity",
+      "powers": [
+        {
+          "en": "Infinity itself fights through him",
+          "ar": "اللانهاية نفسها تقاتل من خلاله"
+        },
+        {
+          "en": "Matched Oblivion's avatar blow for blow",
+          "ar": "عادل أفاتار العدم ضربة بضربة"
+        },
+        {
+          "en": "Stopped the whole universe from collapsing",
+          "ar": "أوقف انهيار الكون بأكمله"
+        },
+        {
+          "en": "Cosmic awareness, taken from Eon",
+          "ar": "وعي كوني انتقل إليه من إيون"
+        },
+        {
+          "en": "Pure energy, after his body was killed",
+          "ar": "طاقة خالصة، بعد أن قُتل جسده"
+        }
+      ],
+      "origin": {
+        "en": "Maelstrom cut off his arms, killed him and took the Quantum Bands. Wendell came back as pure energy, chosen by Infinity to stop Maelstrom from crushing the universe into a single point. He won, and was given his life back.",
+        "ar": "قطع مايلستروم ذراعيه وقتله واستولى على أساور الكم. فعاد ويندل طاقةً خالصة، واختارته اللانهاية ليمنع مايلستروم من سحق الكون في نقطة واحدة. انتصر، فأُعيدت إليه حياته."
+      },
+      "titles": [],
+      "placement": {
+        "above": "korvac"
+      },
+      "affiliation": [
+        "Protectors of the Universe",
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "infinity",
+          "kind": "ally"
+        },
+        {
+          "id": "eon",
+          "kind": "ally"
+        },
+        {
+          "id": "oblivion",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "quantum-energy",
+      "nameEn": "Quasar, Living Quantum Energy",
+      "nameAr": "كوازار، طاقة كمّية حيّة",
+      "image": "/art/quasar-quantum.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "No body left: a mind made of quantum energy",
+          "ar": "بلا جسد: عقل من طاقة كمّية"
+        },
+        {
+          "en": "Drove a Skrull task force off with Nova",
+          "ar": "صدّ قوة من السكرول برفقة نوفا"
+        },
+        {
+          "en": "Felt the bands' call from across existence",
+          "ar": "شعر بنداء الأساور من أقصى الوجود"
+        },
+        {
+          "en": "Sealed Annihilus' taint out of the bands",
+          "ar": "عزل فساد أنيهيلَس عن الأساور"
+        },
+        {
+          "en": "At first, had to recharge inside a flask",
+          "ar": "احتاج في البداية إلى الشحن داخل قارورة"
+        }
+      ],
+      "origin": {
+        "en": "Annihilus burned his body away and took the Quantum Bands, but his mind escaped as it happened. Scientists caught it as strange radiation, and he returned as living energy until crossing the Fault gave him a body again.",
+        "ar": "أحرق أنيهيلَس جسده وأخذ أساور الكم، لكن عقله أفلت في اللحظة نفسها. التقطه العلماء على هيئة إشعاع غريب، فعاد طاقةً حيّة، إلى أن منحه عبور الصدع جسدًا من جديد."
+      },
+      "titles": [],
+      "placement": {
+        "below": "richard-rider"
+      },
+      "affiliation": [
+        "Protectors of the Universe",
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "richard-rider",
+          "kind": "ally"
+        },
+        {
+          "id": "phyla-vell",
+          "kind": "ally"
+        },
+        {
+          "id": "annihilus",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "avril-kincaid",
+      "nameEn": "Quasar (Avril Kincaid)",
+      "nameAr": "كوازار (أفريل كينكيد)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/fe/Avril_Kincaid_%28Earth-616%29_from_Guardians_of_the_Galaxy_Vol_7_13_002.jpg/revision/latest?cb=20210829164744",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The Quantum Bands, handed on by Wendell",
+          "ar": "أساور الكم، سلّمها إليها ويندل"
+        },
+        {
+          "en": "One blast outdid five heroes, Thor included",
+          "ar": "دفقة منها فاقت خمسة أبطال، بينهم ثور"
+        },
+        {
+          "en": "Broke the shield that sealed off the Earth",
+          "ar": "حطّمت الدرع الذي عزل الأرض"
+        },
+        {
+          "en": "Sees events across the globe, and in space",
+          "ar": "ترى ما يحدث عبر العالم وفي الفضاء"
+        },
+        {
+          "en": "Trades places with Wendell by striking bands",
+          "ar": "تتبادل المكان مع ويندل بضرب الأساور"
+        }
+      ],
+      "origin": {
+        "en": "A S.H.I.E.L.D. agent at Pleasant Hill who went looking for a weapon during a prison break and was given the Quantum Bands by Wendell Vaughn himself. He trained her as the new Quasar, and she nearly died freeing the Earth from Hydra's shield.",
+        "ar": "عميلة في شيلد ببلدة بليزنت هيل، بحثت عن سلاح وسط تمرّد السجناء فسلّمها ويندل فون بنفسه أساور الكم. درّبها لتكون كوازار الجديدة، وكادت تموت وهي تحرّر الأرض من درع هايدرا."
+      },
+      "titles": [],
+      "placement": {
+        "above": "richard-rider"
+      },
+      "affiliation": [
+        "S.H.I.E.L.D.",
+        "Protectors of the Universe"
+      ],
+      "related": [
+        {
+          "id": "captain-marvel",
+          "kind": "ally"
+        },
+        {
+          "id": "richard-rider",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
   /* BLUE MARVEL: the base is the Ultimates-era Adam. His other Earths are
      one-panel appearances, so they are left out. */
   "blue-marvel": [
