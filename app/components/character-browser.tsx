@@ -134,6 +134,7 @@ export function CharacterBrowser({
       Asgard: "asgardian god",
       Gods: "god goddess",
       Hulks: "gamma",
+      Thunderbolts: "new avengers",
       /* Singular and "clan", because that is how people type it. */
       Ravagers: "ravager clan clans",
       Inhumans: "inhuman",
