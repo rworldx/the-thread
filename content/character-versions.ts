@@ -5497,7 +5497,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "marvel-zombies-s1"
       ],
       "placement": {
-        "below": "infinity-ultron"
+        "below": "korvac"
       },
       "affiliation": [],
       "related": [
@@ -7543,6 +7543,10 @@ const drafts: Record<string, VersionDraft[]> = {
           "ar": "أعادت تشكيل العالم كله حول أمنية واحدة"
         },
         {
+          "en": "Tore the walls between realities",
+          "ar": "مزّقت الجدران بين العوالم"
+        },
+        {
           "en": "Rewrote every memory on Earth to match",
           "ar": "أعادت كتابة كل ذاكرة على الأرض لتطابقها"
         },
@@ -7565,7 +7569,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "captain-universe"
+        "above": "korvac"
       }
     },
     {
@@ -7647,7 +7651,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "marvel-zombies-s1"
       ],
       "placement": {
-        "below": "infinity-ultron"
+        "below": "korvac"
       },
       "affiliation": [],
       "related": [
