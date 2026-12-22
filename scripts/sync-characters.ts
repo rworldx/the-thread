@@ -60,6 +60,9 @@ const WIKIS = [
  * host — those URLs expire.
  */
 const IMAGE_OVERRIDES: Record<string, string> = {
+  /* Gwenpool, large and alone in front: the textless Unbelievable #24. */
+  gwenpool:
+    "https://static.wikia.nocookie.net/marveldatabase/images/0/0b/Unbelievable_Gwenpool_Vol_1_24_Textless.jpg/revision/latest?cb=20171018090557",
   /* Starbrand: Kevin Connor alone over the Earth, textless. */
   starbrand:
     "https://static.wikia.nocookie.net/marveldatabase/images/3/3e/Avengers_Vol_5_34.2_Textless.jpg/revision/latest?cb=20141021185217",
@@ -1722,7 +1725,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   "supreme-intelligence":
     "https://static.wikia.nocookie.net/marveldatabase/images/2/26/Supreme_Intelligence_%28Earth-691%29_from_Guardians_3000_Vol_1_1_0001.png/revision/latest?cb=20141123081747",
   surtur:
-    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/e7/Surtur_Profile.png/revision/latest?cb=20180208221832",
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/90/Surtur_Infobox.png/revision/latest?cb=20180208221832",
   "syd-barrett":
     "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Sydney_Barrett_%28Earth-TRN1067%29_from_Legion_%28TV_series%29_Season_2_7.jpg/revision/latest?cb=20251215001400",
   sylvie:

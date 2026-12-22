@@ -3185,7 +3185,7 @@
     "matchedAs": "hand-picked"
   },
   "surtur": {
-    "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/e7/Surtur_Profile.png/revision/latest?cb=20180208221832",
+    "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/90/Surtur_Infobox.png/revision/latest?cb=20180208221832",
     "source": "chosen",
     "matchedAs": "hand-picked"
   },
@@ -3646,6 +3646,11 @@
   },
   "starbrand": {
     "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3e/Avengers_Vol_5_34.2_Textless.jpg/revision/latest?cb=20141021185217",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "gwenpool": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0b/Unbelievable_Gwenpool_Vol_1_24_Textless.jpg/revision/latest?cb=20171018090557",
     "source": "chosen",
     "matchedAs": "hand-picked"
   }

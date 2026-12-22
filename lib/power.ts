@@ -822,6 +822,10 @@ const TIERS: Tier[] = [
       /\b(cannot be killed|cannot be destroyed|unkillable|heals? from anything|comes back every time)\b/i.test(
         c.powers.map((x) => x.en).join(" "),
       ) ||
+      /* GWENPOOL BY NAME: no class, species or school says "leaves the page and
+         edits it", so she fell to the ordinary humans. The tier only: her
+         score places her, since the edits wear off and the body is human. */
+      c.id === "gwenpool" ||
       c.mutantClass === "alpha" ||
       /* An omega nobody named above: still the top of what a mutant reaches,
          still not a god. */

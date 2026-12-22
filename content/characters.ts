@@ -13704,6 +13704,59 @@ const knowhere: CharacterDraft[] = [
  */
 const laterHeroes: CharacterDraft[] = [
   /**
+   * GWENPOOL, comics only. Gwen Poole, a reader from a world where Marvel is
+   * fiction: not a Gwen Stacy and not a Deadpool, whatever the name says, so
+   * neither is linked as a variant. Human, though she rewrote the record to
+   * pass as a mutant.
+   */
+  {
+    id: "gwenpool",
+    nameEn: "Gwenpool",
+    nameAr: "غوينبول",
+    aliases: ["Gwenpool", "Gwen Poole"],
+    category: "antihero",
+    affiliation: ["West Coast Avengers"],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      {
+        en: "Steps out of the comic page and back in",
+        ar: "تخرج من صفحة القصة المصورة وتعود إليها",
+      },
+      {
+        en: "Time travel, by going back a page",
+        ar: "تسافر عبر الزمن بالعودة إلى صفحة سابقة",
+      },
+      {
+        en: "Throws a villain right out of the story",
+        ar: "ترمي الشرير خارج القصة كلها",
+      },
+      {
+        en: "Warped reality to pass as a born mutant",
+        ar: "غيّرت الواقع لتبدو متحوّلة منذ ولادتها",
+      },
+      {
+        en: "Knows every hero's secrets from reading them",
+        ar: "تعرف أسرار الأبطال لأنها قرأت قصصهم",
+      },
+      {
+        en: "Guns, swords, and Batroc's training",
+        ar: "أسلحة نارية وسيوف وتدريب من باتروك",
+      },
+    ],
+    origin: {
+      en: "A comics reader from a world where Marvel is only fiction, who woke up inside it. She bought a costume because extras without one die, and the tailor misread her name, Gwen Poole.",
+      ar: "قارئة قصص مصورة من عالم لا وجود فيه لمارفل إلا في الخيال، ثم وجدت نفسها داخله. طلبت زيًّا لأن الشخصيات الثانوية بلا زيّ تموت، فأخطأت الخيّاطة في قراءة اسمها: غوين بول.",
+    },
+    related: [
+      { id: "kate-bishop", kind: "team" },
+      { id: "quentin-quire", kind: "team" },
+      { id: "howard-the-duck", kind: "ally" },
+      { id: "ms-marvel", kind: "ally" },
+      { id: "modok", kind: "enemy" },
+    ],
+  },
+  /**
    * STARBRAND, and not on screen: comics only, like Northstar below. The
    * brand passes from bearer to bearer, so the record is Kevin Connor, the
    * Avengers' own, and the other bearers are his versions
