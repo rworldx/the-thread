@@ -1013,6 +1013,8 @@ const TIERS: Tier[] = [
         "Flora colossus",
         "Plant elemental",
         "Alligator",
+        /* Jeff, beside the other animal that bites. */
+        "Land shark",
         "Frog",
         "Sabretooth tiger",
         "Insectivorid",

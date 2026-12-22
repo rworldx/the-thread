@@ -13712,6 +13712,50 @@ const knowhere: CharacterDraft[] = [
  * does not match this record and would need one of his own.
  */
 const laterHeroes: CharacterDraft[] = [
+  /* JEFF, comics only. The Venom suit, the eye beams and the stones' powers
+     were all borrowed and given back, so none of them is a chip. */
+  {
+    id: "jeff-the-land-shark",
+    nameEn: "Jeff the Land Shark",
+    nameAr: "جيف القرش البري",
+    /* NOT "Jeff" alone: Helstrom credits a man by that name, and the bare
+       alias put the shark in the series. */
+    aliases: ["Jeff the Land Shark", "Baby Land Shark"],
+    category: "hero",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Land shark",
+    powers: [
+      { en: "A shark's bite, on four legs", ar: "عضّة قرش على أربع أرجل" },
+      {
+        en: "Breathes on land and underwater",
+        ar: "يتنفّس على اليابسة وتحت الماء",
+      },
+      {
+        en: "Stole Captain America's shield, unnoticed",
+        ar: "سرق درع كابتن أمريكا دون أن ينتبه أحد",
+      },
+      {
+        en: "Far smarter than he lets on",
+        ar: "أذكى بكثير مما يُظهر",
+      },
+      {
+        en: "Eats anything, once an Infinity Gauntlet",
+        ar: "يأكل كل شيء، حتى قفاز اللانهاية مرة",
+      },
+    ],
+    origin: {
+      en: "M.O.D.O.K. created a pack of land sharks, and they invaded Santa Monica. Gwenpool found a baby one afterwards and kept him. Heroes have passed him around ever since, and he eats their food.",
+      ar: "صنع مودوك قطيعًا من القروش البرية فاجتاح سانتا مونيكا، ثم عثرت غوينبول على صغير منها فتبنّته. ومنذ ذلك الحين يتنقّل بين الأبطال ويأكل طعامهم.",
+    },
+    related: [
+      { id: "gwenpool", kind: "ally" },
+      { id: "kate-bishop", kind: "ally" },
+      { id: "deadpool", kind: "ally" },
+      { id: "elsa-bloodstone", kind: "ally" },
+      { id: "modok", kind: "enemy" },
+    ],
+  },
   /**
    * GWENPOOL, comics only. Gwen Poole, a reader from a world where Marvel is
    * fiction: not a Gwen Stacy and not a Deadpool, whatever the name says, so
