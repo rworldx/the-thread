@@ -60,6 +60,9 @@ const WIKIS = [
  * host — those URLs expire.
  */
 const IMAGE_OVERRIDES: Record<string, string> = {
+  /* Moondragon alone, mid-leap: the Guardians of the Galaxy #14 cover (2021). */
+  moondragon:
+    "https://static.wikia.nocookie.net/marveldatabase/images/0/03/Heather_Douglas_%28Earth-616%29_from_Guardians_of_the_Galaxy_Vol_7_14_cover_001.jpg/revision/latest?cb=20210729022728",
   /* Jeff alone on the beach: the textless Jeff the Land Shark #4. */
   "jeff-the-land-shark":
     "https://static.wikia.nocookie.net/marveldatabase/images/4/42/Jeff_the_Land_Shark_Vol_1_4_Arita_Variant_Textless.jpg/revision/latest?cb=20260222162755",

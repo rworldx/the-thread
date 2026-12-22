@@ -42,7 +42,7 @@ describe("C. the character corpus", () => {
        Fiers, Mrs. Chen, and Powers' Zora and Krispin Stockley.
        726: Sam Wilson as Captain America, and Joaquin Torres as the Falcon.
        727: Devil Dinosaur, half the title of his own show. */
-    expect(authored).toHaveLength(732);
+    expect(authored).toHaveLength(733);
   });
 
   /**
@@ -202,8 +202,8 @@ describe("C. the character corpus", () => {
     // gained their real first title. 253: Nomad, whose only appearances are
     // surprises, so none count as on screen.
     // 254: Starbrand, comics only. 255: Gwenpool, the same.
-    // 256: Jeff the Land Shark, comics and games only.
-    expect(offScreen).toHaveLength(256);
+    // 256: Jeff the Land Shark, comics and games only. 257: Moondragon.
+    expect(offScreen).toHaveLength(257);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);

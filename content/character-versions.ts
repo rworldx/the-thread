@@ -68,6 +68,179 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  /* HOWARD: his comics forms carry no team. His Avengers label is the films'
+     alone, and comics Howard never served. Venom the Duck is not here: a game
+     creation made from Howard and Venom, not a form of him. */
+  "howard-the-duck": [
+    {
+      "slug": "film-1986",
+      "nameEn": "Howard the Duck (1986 film)",
+      "nameAr": "هوارد البطة (فيلم 1986)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/74/Howard_Duck_%28Earth-58470%29_from_Howard_the_Duck_%28film%29_002.jpg/revision/latest?cb=20201028034014",
+      "species": "Uplifted animal",
+      "powers": [
+        {
+          "en": "Quack-Fu, enough to beat a gang of thugs",
+          "ar": "كواك-فو يكفي لهزيمة عصابة من البلطجية"
+        },
+        {
+          "en": "Destroyed a Dark Overlord with a disintegrator",
+          "ar": "أباد أحد سادة الظلام بسلاح تفكيك"
+        },
+        {
+          "en": "Flew an ultralight aircraft to the rescue",
+          "ar": "قاد طائرة شراعية خفيفة لإنقاذ صديقته"
+        },
+        {
+          "en": "Manages a rock band, and plays guitar on stage",
+          "ar": "يدير فرقة روك ويعزف الغيتار على المسرح"
+        },
+        {
+          "en": "No powers at all, only nerve and a sharp tongue",
+          "ar": "بلا قوى خارقة، سوى الجرأة ولسان لاذع"
+        }
+      ],
+      "origin": {
+        "en": "A laser experiment pulled him off Duckworld and dropped him in Cleveland, where he met the singer Beverly Switzler. When the same laser brought a Dark Overlord to Earth, he destroyed the machine to stop more of them, and with it his only way home.",
+        "ar": "انتزعته تجربة ليزر من عالم البط وألقته في كليفلاند، حيث التقى المغنية بيفرلي سويتزلر. وحين جلب الليزر نفسه أحد سادة الظلام إلى الأرض، دمّر الآلة ليمنع قدوم غيره، ودمّر معها طريقه الوحيد إلى موطنه."
+      },
+      "titles": [
+        "howard-the-duck"
+      ],
+      "placement": {
+        "above": "howard-the-duck"
+      },
+      "affiliation": [],
+      "related": []
+    },
+    {
+      "slug": "iron-duck",
+      "nameEn": "Iron Duck",
+      "nameAr": "البطة الحديدية",
+      "image": "/art/iron-duck.jpg",
+      "species": "Uplifted animal",
+      "powers": [
+        {
+          "en": "Armour that makes him stronger and tougher",
+          "ar": "درع تزيده قوة وصلابة"
+        },
+        {
+          "en": "Flamethrowers in both arms",
+          "ar": "قاذف لهب في كل ذراع"
+        },
+        {
+          "en": "Springs in his boots clear a one-storey building",
+          "ar": "نوابض في حذائه تقفز به فوق مبنى من طابق"
+        },
+        {
+          "en": "Resisted Doctor Bong's paralysing bell",
+          "ar": "صمد أمام جرس الدكتور بونغ الذي يشلّ الجميع"
+        },
+        {
+          "en": "A searchlight on his chest",
+          "ar": "كشّاف ضوئي على صدره"
+        }
+      ],
+      "origin": {
+        "en": "To face Doctor Bong, Howard needed help, and got it from Claude Starkowski, a veteran convinced that he had built Iron Man's armour. The suit he made for Howard was scrap-yard work, and it held.",
+        "ar": "احتاج هوارد إلى عون في مواجهة الدكتور بونغ، فوجده لدى كلود ستاركوفسكي، وهو محارب قديم مقتنع بأنه صانع درع آيرون مان. صنع له درعًا من الخردة، وصمدت."
+      },
+      "titles": [],
+      "placement": {
+        "above": "kate-bishop"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "man-thing",
+          "kind": "ally"
+        },
+        {
+          "id": "she-hulk",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "zombie",
+      "nameEn": "Zombie Howard",
+      "nameAr": "هوارد الزومبي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Howard_the_Duck_from_Marvel_Snap_015.jpg/revision/latest?cb=20261105233810",
+      "species": "Uplifted animal",
+      "powers": [
+        {
+          "en": "Undead, with a hunger for brains",
+          "ar": "ميت حيّ يشتهي الأدمغة"
+        },
+        {
+          "en": "Bit the top off a man's head in one go",
+          "ar": "قضم أعلى رأس رجل بعضّة واحدة"
+        },
+        {
+          "en": "Cut in half, and still kept coming",
+          "ar": "شُطر نصفين وظلّ يهاجم"
+        },
+        {
+          "en": "Sneaks up on his prey unheard",
+          "ar": "يتسلل إلى فريسته دون أن تسمعه"
+        }
+      ],
+      "origin": {
+        "en": "In the Marvel Zombies world the plague reached Howard too. He ate that world's Ash Williams, went for Dazzler, and was cut in two for it. The Scarlet Witch froze what was left, and it shattered.",
+        "ar": "في عالم زومبي مارفل وصل الوباء إلى هوارد أيضًا. التهم آش ويليامز ذلك العالم، ثم هاجم دازلر فشُطر نصفين. وجمّدت سكارليت ويتش ما بقي منه فتحطّم."
+      },
+      "titles": [],
+      "placement": {
+        "above": "silver-sable"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "scarlet-witch",
+          "kind": "enemy"
+        },
+        {
+          "id": "dazzler",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "mouse",
+      "nameEn": "Howard the Mouse",
+      "nameAr": "هوارد الفأر",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/36/Howard_the_Duck_Vol_3_1_Textless.jpg/revision/latest?cb=20251112141639",
+      "species": "Uplifted animal",
+      "powers": [
+        {
+          "en": "A mouse's body, and the same foul temper",
+          "ar": "جسد فأر، والطبع الحاد نفسه"
+        },
+        {
+          "en": "His shape kept slipping from animal to animal",
+          "ar": "ظلّ شكله يتبدّل من حيوان إلى آخر"
+        },
+        {
+          "en": "Banished a false god with Freud's cigar",
+          "ar": "طرد إلهًا زائفًا بسيجار فرويد"
+        },
+        {
+          "en": "Went to Hell, and talked his way out",
+          "ar": "ذهب إلى الجحيم وخرج منه بالكلام"
+        }
+      ],
+      "origin": {
+        "en": "Doctor Bong's machine turned Howard into a mouse, in a 2002 series that was mocking Disney, who had once objected to how he looked. The change never held steady, and he ran through other bodies before settling back into the mouse.",
+        "ar": "حوّلته آلة الدكتور بونغ إلى فأر في سلسلة صدرت عام 2002 تسخر من ديزني التي اعترضت يومًا على شكله. لم يستقر التحوّل، فمرّ بأجساد أخرى قبل أن يعود إلى هيئة الفأر."
+      },
+      "titles": [],
+      "placement": {
+        "below": "howard-the-duck"
+      },
+      "affiliation": [],
+      "related": []
+    }
+  ],
   "adam-warlock": [
     {
       "slug": "magus",

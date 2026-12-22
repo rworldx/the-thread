@@ -10400,7 +10400,9 @@ const others: CharacterDraft[] = [
     id: "howard-the-duck",
     nameEn: "Howard the Duck",
     nameAr: "هوارد البطة",
-    aliases: ["Howard the Duck", "Howard"],
+    /* "Howard T. Duck" is how his own 1986 film credits him; without it the
+       film was missing from his page. */
+    aliases: ["Howard the Duck", "Howard", "Howard T. Duck"],
     category: "hero",
     affiliation: ["Avengers (MCU)"],
     universe: ["mcu", "legacy"],
@@ -13712,6 +13714,56 @@ const knowhere: CharacterDraft[] = [
  * does not match this record and would need one of his own.
  */
 const laterHeroes: CharacterDraft[] = [
+  /* MOONDRAGON, comics only. Her wife is the comics' Phyla-Vell, but that
+     record is the film's child, so the tie is told in the origin and not
+     linked. The Mind Gem was lent to her, so it is not a chip. */
+  {
+    id: "moondragon",
+    nameEn: "Moondragon",
+    nameAr: "موندراغون",
+    aliases: ["Moondragon", "Heather Douglas"],
+    category: "antihero",
+    affiliation: ["Avengers", "Defenders", "Guardians of the Galaxy"],
+    universe: ["mcu"],
+    species: "Enhanced human",
+    powers: [
+      {
+        en: "Telepathy that reaches across a solar system",
+        ar: "تخاطر يمتد عبر نظام شمسي بأكمله",
+      },
+      {
+        en: "Mind control: she held a whole planet's will",
+        ar: "سيطرة على العقول أخضعت بها كوكبًا كاملًا",
+      },
+      {
+        en: "Illusions that fool even Wolverine's senses",
+        ar: "أوهام تخدع حتى حواس وولفرين",
+      },
+      {
+        en: "Telekinesis: flight, blasts, force fields",
+        ar: "تحريك الأشياء بالعقل: طيران وضربات ودروع",
+      },
+      {
+        en: "Beat Captain America and Mantis hand to hand",
+        ar: "هزمت كابتن أمريكا ومانتيس في قتال بالأيدي",
+      },
+      {
+        en: "Once became a dragon, faster than light",
+        ar: "تحوّلت مرة إلى تنين أسرع من الضوء",
+      },
+    ],
+    origin: {
+      en: "Thanos killed her parents on a desert road, and monks on Titan raised her. She came back to Earth sure she was above everyone. She once seized a whole planet's minds to force peace on it, and killed her own father, Drax, when he objected. The Guardians, and her wife Phyla-Vell, came later.",
+      ar: "قتل ثانوس والديها على طريق صحراوي، فربّاها رهبان على تيتان. عادت إلى الأرض واثقة أنها فوق الجميع. سيطرت مرة على عقول كوكب كامل لتفرض عليه السلام، وقتلت والدها دراكس حين اعترض. ثم جاء حرّاس المجرة، وزوجتها فيلا-فيل.",
+    },
+    related: [
+      { id: "drax", kind: "family" },
+      { id: "thanos", kind: "enemy" },
+      { id: "adam-warlock", kind: "ally" },
+      { id: "quasar", kind: "ally" },
+      { id: "mantis", kind: "ally" },
+    ],
+  },
   /* JEFF, comics only. The Venom suit, the eye beams and the stones' powers
      were all borrowed and given back, so none of them is a chip. */
   {

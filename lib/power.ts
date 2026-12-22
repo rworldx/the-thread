@@ -826,6 +826,9 @@ const TIERS: Tier[] = [
          edits it", so she fell to the ordinary humans. The tier only: her
          score places her, since the edits wear off and the body is human. */
       c.id === "gwenpool" ||
+      /* MOONDRAGON BY NAME, for the same reason: a telepath in Emma Frost's
+         class with no mutant class to say so. */
+      c.id === "moondragon" ||
       c.mutantClass === "alpha" ||
       /* An omega nobody named above: still the top of what a mutant reaches,
          still not a god. */
