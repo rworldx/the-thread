@@ -186,12 +186,14 @@ export function CharacterBrowser({
      * The project pages already solved this: the performance REPLACES the
      * character it performs and the avatar is split, half art and half actor.
      *
-     * Only these two, deliberately. Everywhere else the two records stay
+     * Only these three, deliberately. Everywhere else the two records stay
      * separate, because a reader browsing all characters is looking for the
      * character and a reader browsing a Spider chip wants every Peter listed.
      */
     const merged =
-      chip === "avengers" || chip === "team-iron-man"
+      chip === "avengers" ||
+      chip === "avengers-mcu" ||
+      chip === "team-iron-man"
         ? (() => {
             const replaced = new Set(
               kept.flatMap((c) => (c.performerOf ? [c.performerOf] : [])),

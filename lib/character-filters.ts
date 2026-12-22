@@ -440,7 +440,17 @@ export const GROUPS: {
      * for. Inside a band the order is a judgement and not a measurement.
      */
     chips: [
-      { id: "avengers", match: aff("Avengers") },
+      /* TWO AVENGERS CHIPS. "Avengers (MCU)" is the screen team; plain
+         "Avengers" is everyone who has served on any Avengers roster, films
+         or comics. A card names one of the two: the MCU label when the films
+         have them on the team, so nobody from the comics alone (Starbrand,
+         who caused this) can pass for one of the film's. Honorary members,
+         impostors, trainees and the Savage and War Avengers are not listed. */
+      {
+        id: "avengers",
+        match: (c) => aff("Avengers")(c) || aff("Avengers (MCU)")(c),
+      },
+      { id: "avengers-mcu", match: aff("Avengers (MCU)") },
       { id: "x-men", match: aff("X-Men") },
       { id: "guardians", match: aff("Guardians of the Galaxy") },
       { id: "fantastic-four", match: aff("Fantastic Four") },

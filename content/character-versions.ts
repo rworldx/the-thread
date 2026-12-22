@@ -5289,6 +5289,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultron-phalanx",
+      "affiliation": [],
       "nameEn": "Ultron-Phalanx",
       "nameAr": "ألترون الفالانكس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/ba/Annihilation_Conquest_Vol_1_5_Textless.jpg/revision/latest?cb=20110105001906",
@@ -5326,6 +5327,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultron-pym",
+      "affiliation": [],
       "nameEn": "Ultron Pym",
       "nameAr": "ألترون بيم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ac/Uncanny_Avengers_Vol_3_10_Textless.jpg/revision/latest?cb=20160322164108",

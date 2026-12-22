@@ -840,7 +840,7 @@ export const CHIPS = [
   { id: "hero", match: (c: Character) => c.category === "hero" },
   { id: "villain", match: (c: Character) => c.category === "villain" },
   { id: "mutant", match: (c: Character) => c.mutantClass !== null },
-  { id: "avengers", match: (c: Character) => c.affiliation.includes("Avengers") },
+  { id: "avengers", match: (c: Character) => c.affiliation.includes("Avengers") || c.affiliation.includes("Avengers (MCU)") },
   { id: "x-men", match: (c: Character) => c.affiliation.includes("X-Men") },
   { id: "defenders", match: (c: Character) => c.affiliation.includes("Defenders") },
 ] as const;

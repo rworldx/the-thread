@@ -2,7 +2,8 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { VERSIONS } from "@/content/character-versions";
-import { characterOf } from "@/lib/characters";
+import { allCharacters, characterOf } from "@/lib/characters";
+import { CHIPS } from "@/lib/character-filters";
 import { titles } from "@/content/build";
 import {
   versionFaces,
@@ -97,5 +98,24 @@ describe("V. character versions", () => {
     expect(base.affiliation).toContain("Avengers");
     const ken = asVersion(base, versionOf("starbrand", "ken-connell")!);
     expect([ken.affiliation, ken.related]).toEqual([[], []]);
+  });
+
+  it("V9 the MCU Avengers and every Avenger are two lists, on versions too", () => {
+    const chip = (id: string) => CHIPS.find((x) => x.id === id)!.match;
+    const has = (id: string, who: string) => chip(id)(characterOf(who)! as never);
+    /* Comics Avengers never pass for the film team; the film team is in both. */
+    for (const who of ["starbrand", "wolverine", "storm"])
+      expect([has("avengers", who), has("avengers-mcu", who)], who).toEqual([true, false]);
+    for (const who of ["iron-man", "rocket", "yelena-belova"])
+      expect([has("avengers", who), has("avengers-mcu", who)], who).toEqual([true, true]);
+    /* One label per card, never both. */
+    for (const c of allCharacters)
+      expect(c.affiliation.filter((a) => a === "Avengers" || a === "Avengers (MCU)").length, c.id).toBeLessThan(2);
+    const teams = (id: string, slug: string) =>
+      asVersion(characterOf(id)!, versionOf(id, slug)!).affiliation;
+    expect(teams("thor", "rune-king")).toContain("Avengers");
+    expect(teams("thor", "rune-king")).not.toContain("Avengers (MCU)");
+    expect(teams("captain-america", "worthy")).toContain("Avengers (MCU)");
+    expect(teams("spider-man", "six-arms").join()).not.toContain("Avengers");
   });
 });

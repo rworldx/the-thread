@@ -106,6 +106,25 @@ export function versionSortRank(v: NewVersion): number {
   return "above" in p ? powerRankOf(p.above) - 0.5 : powerRankOf(p.below) + 0.5;
 }
 
+const mcuTitles = new Set(
+  allTitles.filter((t) => t.universe === "mcu").map((t) => t.id),
+);
+
+/**
+ * THE BASE'S TEAMS, with the Avengers label that fits the form. A comics form
+ * (no titles) is a comics Avenger, whatever team the films gave its base. A
+ * form on screen keeps the MCU label only if it is in an MCU title: the
+ * Spider-Man of a 1994 cartoon is on neither roster.
+ */
+function teamsOf(base: Character, v: NewVersion): string[] {
+  const inMcu = v.titles.some((t) => mcuTitles.has(t));
+  return base.affiliation.flatMap((a) => {
+    if (a !== "Avengers" && a !== "Avengers (MCU)") return [a];
+    if (v.titles.length === 0) return ["Avengers"];
+    return inMcu ? [a] : [];
+  });
+}
+
 /**
  * THE PAGE AS THAT FORM: the base record with the version's own art, name,
  * abilities, origin and species, and only the titles this form is on screen
@@ -132,7 +151,7 @@ export function asVersion(base: Character, v: NewVersion): Character {
     aliases: [],
     spoilerNames: [],
     species: v.species,
-    affiliation: v.affiliation ?? base.affiliation,
+    affiliation: v.affiliation ?? teamsOf(base, v),
     related: v.related ?? base.related,
     mutantClass: null,
     symbioteClass: null,
