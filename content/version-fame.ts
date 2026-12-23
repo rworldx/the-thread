@@ -417,10 +417,16 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "skaar",
     [
+      "super-skrull/giah",
+      "super-skrull/gravik",
       "skaar/son-of-sakaar",
       "skaar/agents-of-smash",
       "skaar/dark-avengers",
       "skaar/green-spring",
+      "super-skrull/annihilation",
+      "super-skrull/ultimate",
+      "super-skrull/earths-mightiest-heroes",
+      "super-skrull/illuminati-powers",
       "she-hulk/savage",
       "she-hulk/grey",
       "the-thing/angrir",

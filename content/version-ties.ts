@@ -376,4 +376,17 @@ export const VERSION_TIES: string[][] = [
     "vision/ultimate",
     "vision/westview-vision",
   ],
+  [
+    "super-skrull/giah",
+    "super-skrull/gravik",
+    "super-skrull/annihilation",
+  ],
+  [
+    "super-skrull/earths-mightiest-heroes",
+    "super-skrull/illuminati-powers",
+  ],
+  [
+    "mister-sinister/celestial",
+    "super-skrull/ultimate",
+  ],
 ];

@@ -180,6 +180,15 @@ export const VERSION_NAMES: Record<
   skaar: { person: [] },
   "spider-man": { person: ["Peter Parker", "Spider-Man"] },
   "star-lord": { person: ["Peter Quill"] },
+  "super-skrull": {
+    person: ["Kl'rt"],
+    only: {
+      giah: ["Super-Skrull"],
+      gravik: ["Super-Skrull"],
+      ultimate: [],
+      "illuminati-powers": [],
+    },
+  },
   starbrand: { person: [], also: { prehistoric: ["Vnn"] } },
   storm: { person: ["Ororo Munroe", "Storm"] },
   thanos: { person: [] },

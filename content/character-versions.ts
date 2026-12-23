@@ -13177,6 +13177,306 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
   ],
+  "super-skrull": [
+    {
+      "slug": "giah",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "hero",
+      "nameEn": "G'iah",
+      "nameAr": "غايا",
+      "image": "/art/super-skrull-giah.jpg",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "The Harvest: DNA of a whole battlefield's heroes",
+          "ar": "الحصاد: حمض نووي من أبطال معركة كاملة"
+        },
+        {
+          "en": "Captain Marvel's light, fired from her hands",
+          "ar": "نور كابتن مارفل تطلقه من يديها"
+        },
+        {
+          "en": "Extremis heals a bullet to the chest",
+          "ar": "إكستريميس يشفي رصاصة في الصدر"
+        },
+        {
+          "en": "Phases out of reach, as Ghost did",
+          "ar": "تعبر المادة كما كانت تفعل غوست"
+        },
+        {
+          "en": "Grows Drax's arm, or a Frost Beast's ice",
+          "ar": "تُنبت ذراع دراكس أو جليد وحش الصقيع"
+        },
+        {
+          "en": "Takes any face, and the memories behind it",
+          "ar": "تتخذ أي وجه، ومعه ذكرياته"
+        }
+      ],
+      "origin": {
+        "en": "Talos's daughter joined the Skrull rebels, then turned on them. Wearing Nick Fury's face she walked into Gravik's machine beside him, came out with the powers of the Avengers and their enemies, and beat him with them.",
+        "ar": "ابنة تالوس انضمت إلى متمردي السكرَل ثم انقلبت عليهم. دخلت آلة غرافِك إلى جانبه وهي بوجه نيك فيوري، فخرجت بقدرات المنتقمين وأعدائهم، وهزمته بها."
+      },
+      "titles": [
+        "secret-invasion-s1"
+      ],
+      "placement": {
+        "above": "skaar"
+      },
+      "related": [
+        {
+          "id": "talos",
+          "kind": "ally"
+        },
+        {
+          "id": "nick-fury",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "gravik",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "villain",
+      "nameEn": "Gravik",
+      "nameAr": "غرافِك",
+      "image": "/art/super-skrull-gravik.jpg",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "The Harvest, taken at the same moment as G'iah",
+          "ar": "الحصاد، ناله في اللحظة نفسها مع غايا"
+        },
+        {
+          "en": "Groot's reaching arms",
+          "ar": "ذراعا جروت الممتدتان"
+        },
+        {
+          "en": "Hulk and Cull Obsidian's strength",
+          "ar": "قوة هالك وكال أوبسيديان"
+        },
+        {
+          "en": "Extremis closes his wounds in seconds",
+          "ar": "إكستريميس يغلق جراحه في ثوانٍ"
+        },
+        {
+          "en": "Commands a million hidden Skrulls",
+          "ar": "يقود مليون سكرَلي متخفٍّ"
+        }
+      ],
+      "origin": {
+        "en": "Nick Fury promised the Skrulls a home and never found one. Gravik, who had spied and killed for him since he was a boy, decided to take Earth instead, and built a machine to give his people the Avengers' powers.",
+        "ar": "وعد نيك فيوري السكرَل بوطن ولم يجده. فقرر غرافِك، الذي تجسّس وقتل لأجله منذ صباه، أن يأخذ الأرض بدلًا منه، وبنى آلة تمنح شعبه قدرات المنتقمين."
+      },
+      "titles": [
+        "secret-invasion-s1"
+      ],
+      "placement": {
+        "above": "skaar"
+      },
+      "related": [
+        {
+          "id": "nick-fury",
+          "kind": "enemy"
+        },
+        {
+          "id": "talos",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "annihilation",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "antihero",
+      "nameEn": "Annihilation Super-Skrull",
+      "nameAr": "سوبر سكرَل الإبادة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7c/Annihilation_Super-Skrull_Vol_1_4_Textless.jpg/revision/latest?cb=20160706210144",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "The Fantastic Four's powers, used to kill",
+          "ar": "قدرات الأربعة الرائعين، لكن للقتل"
+        },
+        {
+          "en": "Raised an army out of a prison",
+          "ar": "جمع جيشًا من سجن"
+        },
+        {
+          "en": "Took in the blast that broke a world-eater",
+          "ar": "امتص انفجارًا حطّم آكلة العوالم"
+        },
+        {
+          "en": "Hypnotic eyes",
+          "ar": "عينان تنوّمان من ينظر إليهما"
+        },
+        {
+          "en": "Came back from what looked like death",
+          "ar": "عاد من موت بدا مؤكدًا"
+        }
+      ],
+      "origin": {
+        "en": "When Annihilus's fleet began eating the Skrull worlds, Kl'rt went into the Negative Zone alone to find a weapon. He destroyed the Harvester of Sorrow from inside, but only after watching it take the planet where his son lived.",
+        "ar": "حين بدأ أسطول أنيهيلَس يلتهم عوالم السكرَل، دخل كلِرت المنطقة السالبة وحده بحثًا عن سلاح. ودمّر حاصدة الأحزان من داخلها، لكن بعد أن رآها تبتلع الكوكب الذي يعيش عليه ابنه."
+      },
+      "titles": [],
+      "placement": {
+        "above": "skaar"
+      },
+      "related": [
+        {
+          "id": "annihilus",
+          "kind": "enemy"
+        },
+        {
+          "id": "richard-rider",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "villain",
+      "nameEn": "Ultimate Super-Skrull",
+      "nameAr": "سوبر سكرَل ألتيميت",
+      "image": "/art/super-skrull-ultimate.jpg",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "Copies every power within a thousand miles",
+          "ar": "ينسخ كل قدرة على بُعد ألف ميل"
+        },
+        {
+          "en": "Lifts more than a hundred tons",
+          "ar": "يرفع أكثر من مئة طن"
+        },
+        {
+          "en": "Stood in the Human Torch's nova blast",
+          "ar": "صمد أمام أقوى انفجار للشعلة البشرية"
+        },
+        {
+          "en": "Emperor of the Skrulls, a billion years old",
+          "ar": "إمبراطور السكرَل، وعمره مليار سنة"
+        },
+        {
+          "en": "Without the suit, Earth's air kills him",
+          "ar": "بلا بدلته يقتله هواء الأرض"
+        }
+      ],
+      "origin": {
+        "en": "The Skrull emperor gave humanity a pill that granted everyone powers, then switched it off and killed them. His armour borrowed any power near him, so Ben Grimm, the last man alive and with no powers, could beat him.",
+        "ar": "أعطى إمبراطور السكرَل البشر حبّة تمنح الجميع قدرات، ثم فعّل ما خبّأه فيها فقتلهم. كانت بدلته تستعير أي قدرة قريبة، فاستطاع بن غريم أن يهزمه، وهو آخر إنسان حيّ وبلا أي قدرة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "selene"
+      },
+      "related": [
+        {
+          "id": "the-thing",
+          "kind": "enemy"
+        },
+        {
+          "id": "mister-fantastic",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "earths-mightiest-heroes",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "villain",
+      "nameEn": "Super-Skrull (Earth's Mightiest Heroes)",
+      "nameAr": "السوبر سكرَل (أعظم أبطال الأرض)",
+      "image": "/art/super-skrull-emh.jpg",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "The Fantastic Four's powers, all at once",
+          "ar": "قدرات الأربعة الرائعين دفعة واحدة"
+        },
+        {
+          "en": "Burning fists the size of a man",
+          "ar": "قبضتان مشتعلتان بحجم رجل"
+        },
+        {
+          "en": "Nearly beat a shipload of captured heroes",
+          "ar": "كاد يهزم سفينة كاملة من الأبطال الأسرى"
+        },
+        {
+          "en": "Invisibility and force fields",
+          "ar": "الخفاء وحقول القوة"
+        }
+      ],
+      "origin": {
+        "en": "In the animated series he guards the Skrull ship where the real Captain America is held. He fought the escaping prisoners almost to a standstill, then joined the attack on Washington and ended up in Prison 42.",
+        "ar": "في المسلسل الكرتوني يحرس سفينة السكرَل التي يُحتجز فيها كابتن أمريكا الحقيقي. كاد يوقف الأسرى الهاربين جميعًا، ثم شارك في الهجوم على واشنطن وانتهى في السجن 42."
+      },
+      "titles": [
+        "avengers-earths-mightiest-heroes"
+      ],
+      "placement": {
+        "below": "super-skrull"
+      },
+      "related": [
+        {
+          "id": "captain-america",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "illuminati-powers",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "villain",
+      "nameEn": "Super-Skrull with the Illuminati's powers",
+      "nameAr": "سوبر سكرَل بقدرات المستنيرين",
+      "image": "/art/super-skrull-illuminati.jpg",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "Black Bolt, Strange, Reed and Iron Man in one",
+          "ar": "بلاك بولت وسترينج وريد وآيرون مان في واحد"
+        },
+        {
+          "en": "Black Bolt's destroying voice",
+          "ar": "صوت بلاك بولت المدمّر"
+        },
+        {
+          "en": "Doctor Strange's magic",
+          "ar": "سحر دكتور سترينج"
+        },
+        {
+          "en": "Mister Fantastic's stretch",
+          "ar": "تمدّد مستر فانتاستيك"
+        },
+        {
+          "en": "Repulsor armour like Iron Man's",
+          "ar": "درع بأشعة دافعة كدرع آيرون مان"
+        }
+      ],
+      "origin": {
+        "en": "One of the new Super-Skrulls who led the open attack on New York in Secret Invasion (2008), each mixing the powers of several heroes. This one had four of the Illuminati in him, and the goblin Menace cut off his head.",
+        "ar": "واحد من السوبر سكرَل الجدد الذين قادوا الهجوم العلني على نيويورك في «الغزو السري» (2008)، وكل منهم مزيج من قدرات عدة أبطال. حمل هذا قدرات أربعة من المستنيرين، ثم قطعت ميناس، من الغوبلن، رأسه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "super-skrull"
+      }
+    },
+  ],
   "spider-man": [
     {
       "slug": "spider-man-tom",
