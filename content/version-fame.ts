@@ -137,4 +137,6 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["kang", ["kang/he-who-remains"]],
   ["monica-rambeau", ["monica-rambeau/photon"]],
   ["gorr", ["gorr/god-butcher"]],
+  /* The series is where most people met him. */
+  ["cable", ["legion/dan-stevens"]],
 ];

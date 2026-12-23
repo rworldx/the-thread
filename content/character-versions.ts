@@ -10005,6 +10005,237 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
   ],
+  "legion": [
+    {
+      "slug": "dan-stevens",
+      "nameEn": "Legion (Dan Stevens)",
+      "nameAr": "ليجن (دان ستيفنز)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7b/David_Haller_%28Earth-17040%29.jpg/revision/latest?cb=20251222182051",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Bends reality, often without meaning to",
+          "ar": "يلوي الواقع، وكثيرًا دون قصد"
+        },
+        {
+          "en": "Telekinesis that tears a whole room apart",
+          "ar": "تحريك عن بُعد يمزّق غرفة بأكملها"
+        },
+        {
+          "en": "Teleports himself and others",
+          "ar": "ينقل نفسه وغيره آنيًا"
+        },
+        {
+          "en": "Reads minds, and erases memories",
+          "ar": "يقرأ العقول ويمحو الذكريات"
+        },
+        {
+          "en": "Catches bullets in his hand",
+          "ar": "يلتقط الرصاص بيده"
+        },
+        {
+          "en": "The Shadow King lived in his head for years",
+          "ar": "سكن ملك الظل رأسه سنوات طويلة"
+        }
+      ],
+      "origin": {
+        "en": "Told for years that the voices were an illness, David learns in a psychiatric hospital that some of them are his powers and one of them is the Shadow King. By the last season he goes back in time to rewrite his own childhood, which erases the man he became.",
+        "ar": "قيل له سنوات إن الأصوات مرض، ثم يكتشف ديفيد في مصحة نفسية أن بعضها قدراته وأن أحدها ملك الظل. وفي الموسم الأخير يعود بالزمن ليعيد كتابة طفولته، فيمحو بذلك الرجل الذي صار إليه."
+      },
+      "titles": [
+        "legion"
+      ],
+      "placement": {
+        "above": "shadow-king"
+      },
+      "related": [
+        {
+          "id": "shadow-king",
+          "kind": "enemy"
+        },
+        {
+          "id": "professor-x",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "god-mutant",
+      "nameEn": "Legion, the God-Mutant",
+      "nameAr": "ليجن، المتحوّل الإله",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5e/New_Mutants_Vol_3_21_Textless.jpg/revision/latest?cb=20111202164532",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Warps reality to his will",
+          "ar": "يعيد تشكيل الواقع كما يشاء"
+        },
+        {
+          "en": "Manipulates time",
+          "ar": "يتحكم بالزمن"
+        },
+        {
+          "en": "Removed the Elder Gods from reality",
+          "ar": "أزال الآلهة القديمة من الواقع"
+        },
+        {
+          "en": "His power made the Age of Apocalypse",
+          "ar": "من قوته وُلد عصر أبوكاليبس"
+        },
+        {
+          "en": "Personality 005: he calls himself the real one",
+          "ar": "الشخصية رقم 005: يقول إنه الحقيقي"
+        },
+        {
+          "en": "Locked away in David's mind until freed",
+          "ar": "حبيس عقل ديفيد إلى أن يُطلق سراحه"
+        }
+      ],
+      "origin": {
+        "en": "Of all the minds inside David, this is the one that says it is the real him. Magik named it the God-Mutant, and had it set free to keep a bargain: it wiped the Elder Gods of Limbo out of existence (New Mutants #21, 2011).",
+        "ar": "من بين كل العقول داخل ديفيد، هذا هو الذي يقول إنه الحقيقي. سمّته ماجيك المتحوّل الإله، ودبّرت إطلاق سراحه ليفي بما اتفقا عليه: محا آلهة ليمبو القديمة من الوجود (نيو ميوتانتس، العدد 21، 2011)."
+      },
+      "titles": [],
+      "placement": {
+        "above": "captain-universe"
+      },
+      "related": [
+        {
+          "id": "magik",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "force-warrior",
+      "nameEn": "Legion, Force Warrior (Age of X)",
+      "nameAr": "ليجن، محارب القوة (عصر إكس)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e9/David_Haller_%28Earth-11326%29_from_X-Men_Legacy_Vol_1_245_0001.jpg/revision/latest?cb=20110226202020",
+      "category": "hero",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Very powerful telekinesis, and only that",
+          "ar": "تحريك عن بُعد بالغ القوة، ولا شيء غيره"
+        },
+        {
+          "en": "Rebuilt Fortress X's force wall every day",
+          "ar": "يعيد بناء جدار القوة حول القلعة إكس كل يوم"
+        },
+        {
+          "en": "Held it with four others for years",
+          "ar": "صمد به مع أربعة آخرين سنوات"
+        },
+        {
+          "en": "One mind, with no other voices",
+          "ar": "عقل واحد بلا أصوات أخرى"
+        },
+        {
+          "en": "Took command of the Resistance from Magneto",
+          "ar": "انتزع قيادة المقاومة من ماغنيتو"
+        }
+      ],
+      "origin": {
+        "en": "In a world where mutants are down to one last fortress, David is a sane, respected hero who helps hold up its wall. The world is false: a part of his own broken mind built it to protect him, and he has to take that part back to end it (Age of X, 2011).",
+        "ar": "في عالم لم يبقَ فيه للمتحوّلين سوى قلعة أخيرة، ديفيد بطل سليم العقل يحترمه الجميع ويسهم في حمل جدارها. لكن العالم زائف: بناه جزء من عقله المحطّم ليحميه، ولا ينتهي إلا حين يستعيد ذلك الجزء («عصر إكس»، 2011)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "psylocke"
+      }
+    },
+    {
+      "slug": "evolution",
+      "nameEn": "Legion (X-Men: Evolution)",
+      "nameAr": "ليجن (إكس مِن: التطوّر)",
+      "image": "/art/legion-evolution.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "His body changes with whoever is in control",
+          "ar": "يتغيّر جسده مع من يتولى السيطرة"
+        },
+        {
+          "en": "Lucas: telepathy and telekinesis",
+          "ar": "لوكاس: تخاطر وتحريك عن بُعد"
+        },
+        {
+          "en": "Ian: a silent boy who makes fire",
+          "ar": "إيان: فتى صامت يصنع النار"
+        },
+        {
+          "en": "Illusions that put him in two places",
+          "ar": "أوهام تُظهره في مكانين معًا"
+        },
+        {
+          "en": "Tricked his own father, Professor X",
+          "ar": "خدع أباه بروفيسور إكس"
+        }
+      ],
+      "origin": {
+        "en": "Charles Xavier learns he has a son only when the boy is taken, and follows him to Scotland. The kidnapper, Lucas, is David too, and the rescue is a trap: he needs his father to lock the other personalities away for good.",
+        "ar": "لا يعلم تشارلز إكزافييه أن له ابنًا إلا حين يُختطف الفتى، فيتبعه إلى اسكتلندا. لكن الخاطف لوكاس هو ديفيد نفسه، والإنقاذ فخ: يريد من أبيه أن يحبس الشخصيات الأخرى إلى الأبد."
+      },
+      "titles": [
+        "x-men-evolution"
+      ],
+      "placement": {
+        "below": "nocturne"
+      }
+    },
+    {
+      "slug": "sentinel-one",
+      "nameEn": "Legion, Sentinel One (Ultimate Universe)",
+      "nameAr": "ليجن، سنتينل ون (عالم ألتيميت)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/73/David_Haller_%28Earth-6160%29_from_Ultimate_Wolverine_Vol_1_9_001.jpg/revision/latest?cb=20251211114238",
+      "category": "hero",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "A mind that lives on as computer code",
+          "ar": "عقل يحيا في هيئة شيفرة حاسوب"
+        },
+        {
+          "en": "Slips into any system and edits its data",
+          "ar": "يتسلل إلى الأنظمة ويعدّل بياناتها"
+        },
+        {
+          "en": "Wears the body of a Sentinel",
+          "ar": "جسده جسد سنتينل"
+        },
+        {
+          "en": "Flight, and energy beams from its hands",
+          "ar": "يطير ويطلق أشعة من يديه"
+        },
+        {
+          "en": "Deletes trauma from a mind like bad code",
+          "ar": "يمحو الصدمات من العقل كشيفرة معطوبة"
+        },
+        {
+          "en": "Repaired Wolverine's brainwashed mind",
+          "ar": "أصلح عقل وولفرين بعد غسل دماغه"
+        }
+      ],
+      "origin": {
+        "en": "A landslide killed the boy and his mother, but his power carried his mind into a computer. Beast found it in pieces and made it whole, and it joined the resistance: first as a voice called One, then in the body of a captured Sentinel (Ultimate Wolverine, 2025).",
+        "ar": "قتل انهيار أرضي الفتى وأمه، لكن قوته نقلت عقله إلى حاسوب. عثر عليه بيست أشلاءً فجمعها، فانضم إلى المقاومة: صوتًا يُدعى ون في البداية، ثم في جسد سنتينل استولوا عليه («ألتيميت وولفرين»، 2025)."
+      },
+      "titles": [],
+      "placement": {
+        "above": "sentinels"
+      },
+      "related": [
+        {
+          "id": "beast",
+          "kind": "ally"
+        },
+        {
+          "id": "wolverine",
+          "kind": "ally"
+        }
+      ]
+    },
+  ],
   "loki": [
     {
       "slug": "sylvie",
@@ -12226,6 +12457,88 @@ const drafts: Record<string, VersionDraft[]> = {
       "titles": [],
       "placement": {
         "above": "odin"
+      }
+    },
+    {
+      "slug": "fallen-one",
+      "nameEn": "Silver Surfer, the Fallen One",
+      "nameAr": "السيلفر سيرفر، الساقط",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c9/Norrin_Radd_%28Earth-TRN666%29_from_Thanos_Vol_2_15_001.jpg/revision/latest?cb=20180304042705",
+      "species": "Zenn-Lavian",
+      "powers": [
+        {
+          "en": "The Power Cosmic, fed with black matter",
+          "ar": "القوة الكونية، تغذّيها مادة سوداء"
+        },
+        {
+          "en": "Worthy of Mjolnir after thousands of years",
+          "ar": "استحق ميولنير بعد آلاف السنين"
+        },
+        {
+          "en": "Led the Annihilation Wave against Thanos",
+          "ar": "قاد موجة الإبادة ضد ثانوس"
+        },
+        {
+          "en": "Put down the Cosmic Ghost Rider",
+          "ar": "أسقط كوزميك غوست رايدر"
+        },
+        {
+          "en": "Teleported Galactus out of Thanos's reach",
+          "ar": "نقل جالاكتوس بعيدًا عن متناول ثانوس"
+        },
+        {
+          "en": "Killed by King Thanos in an ambush",
+          "ar": "قتله الملك ثانوس غدرًا"
+        }
+      ],
+      "origin": {
+        "en": "In a far future where Thanos has killed almost everything, Norrin spends thousands of years earning Mjolnir. He comes back black as the void with an army behind him, to finish the last king standing, and falls short (Thanos Wins, 2018).",
+        "ar": "في مستقبل بعيد قتل فيه ثانوس كل شيء تقريبًا، يمضي نورين آلاف السنين حتى يستحق ميولنير. ثم يعود أسود كالفراغ وخلفه جيش ليُنهي آخر الملوك، لكنه يسقط قبل أن يبلغ غايته («ثانوس ينتصر»، 2018)."
+      },
+      "titles": [],
+      "placement": {
+        "above": "odin"
+      }
+    },
+    {
+      "slug": "annihilation",
+      "nameEn": "Silver Surfer (Annihilation)",
+      "nameAr": "السيلفر سيرفر (الإبادة)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/02/Annihilation_Silver_Surfer_Vol_1_3_Textless.jpg/revision/latest?cb=20200906200733",
+      "species": "Zenn-Lavian",
+      "powers": [
+        {
+          "en": "The Power Cosmic, renewed by Galactus",
+          "ar": "القوة الكونية، وقد جدّدها له جالاكتوس"
+        },
+        {
+          "en": "Beat Ravenous with ease once empowered",
+          "ar": "هزم رافينوس بسهولة بعدما تجددت قوته"
+        },
+        {
+          "en": "Freed Galactus from Annihilus",
+          "ar": "حرّر جالاكتوس من أسر أنيهيلَس"
+        },
+        {
+          "en": "Burned away much of the Annihilation Wave",
+          "ar": "أباد مع جالاكتوس جزءًا كبيرًا من موجة الإبادة"
+        },
+        {
+          "en": "Destroyed Tenebrous and Aegis in the Crunch",
+          "ar": "قضى على تينيبروس وإيجيس"
+        },
+        {
+          "en": "Serves Galactus again, and pays for it",
+          "ar": "عاد إلى خدمة جالاكتوس، ودفع الثمن"
+        }
+      ],
+      "origin": {
+        "en": "With the Annihilation Wave hunting down the old heralds, Norrin goes back to the master he had escaped and asks for his full power again. Galactus gives it, and the freedom he had won is the price (Annihilation, 2006).",
+        "ar": "حين راحت موجة الإبادة تطارد الرسل القدامى، عاد نورين إلى السيد الذي تحرر منه وطلب قوته كاملة من جديد. منحه جالاكتوس ما أراد، وكان الثمن حريته («الإبادة»، 2006)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "odin"
       }
     },
   ],

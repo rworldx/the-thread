@@ -45,6 +45,7 @@ export const VERSION_TIES: string[][] = [
     "cyclops/phoenix-five",
     "echo/phoenix",
     "silver-surfer/black",
+    "silver-surfer/fallen-one",
     "hela/queen-in-black",
   ],
   [
@@ -313,5 +314,13 @@ export const VERSION_TIES: string[][] = [
   [
     "nick-fury/1602",
     "captain-america/old-man",
+  ],
+  [
+    "silver-surfer/annihilation",
+    "emma-frost/phoenix-five",
+  ],
+  [
+    "skaar/son-of-sakaar",
+    "legion/dan-stevens",
   ],
 ];
