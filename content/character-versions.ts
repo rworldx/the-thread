@@ -5328,7 +5328,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "she-hulk-attorney-at-law-s1"
       ],
       "placement": {
-        "below": "maestro"
+        "below": "thaddeus-ross"
       }
     },
     {
@@ -8790,7 +8790,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "marquis-of-death"
+        "above": "ego"
       }
     },
     {

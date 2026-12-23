@@ -469,6 +469,12 @@ const TIERS: Tier[] = [
        * burn the planet. He is not Cosmic Ghost Rider and does not need to be.
        */
       "ghost-rider",
+      /* MAESTRO JUST ABOVE HIM. `Enhanced human` alone lands in tier 7, which
+         is where Songbird is; he is the Hulk a century on, ten times stronger
+         than Professor Hulk on a lifetime of absorbed fallout, and he kept
+         Banner's intelligence. He won the straight fight in the story that
+         introduced him; Banner beat him with a time machine, not with force. */
+      "maestro",
       /**
        * THE HULK MOVED UP PAST THE OMEGAS, from 121st. The base-form rule is
        * why he is not higher still — Savage Hulk is what the corpus holds and
@@ -492,12 +498,6 @@ const TIERS: Tier[] = [
          standstill and put Thor down in his debut. He sat in tier 7 at 308,
          below a curse and a cloud of electricity that he beats. */
       "thaddeus-ross",
-      /* MAESTRO BESIDE THE OTHER TWO. `Enhanced human` alone lands in tier 7,
-         which is where Songbird is; he is the Hulk a century on, ten times
-         stronger than Professor Hulk on a lifetime of absorbed fallout, and
-         he kept Banner's intelligence. Below Banner rather than above only
-         because Banner beat him in the story that introduced him. */
-      "maestro",
       /**
        * THE SUPERMAN-SHAPED BAND MOVES ABOVE THE OMEGAS, which is the same
        * correction the Hulk already got and for the same stated reason. This
