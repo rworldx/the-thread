@@ -73,6 +73,873 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  "captain-america-sam-wilson": [
+    {
+      "slug": "falcon",
+      "existing": "falcon"
+    },
+    {
+      "slug": "captain-america",
+      "existing": "captain-america"
+    },
+  ],
+  "falcon": [
+    {
+      "slug": "captain-america-sam-wilson",
+      "existing": "captain-america-sam-wilson"
+    },
+    {
+      "slug": "comics",
+      "nameEn": "The Falcon of the comics",
+      "nameAr": "فالكون القصص المصوّرة",
+      "image": "/art/falcon-classic.jpg",
+      "category": "hero",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Talks to birds, and sees through their eyes",
+          "ar": "يخاطب الطيور ويرى بأعينها"
+        },
+        {
+          "en": "Calls a whole flock into a fight",
+          "ar": "يستدعي سربًا كاملًا إلى القتال"
+        },
+        {
+          "en": "A real falcon for a partner: Redwing",
+          "ar": "شريكه صقر حقيقي: ريدوينغ"
+        },
+        {
+          "en": "Wings built for him in Wakanda",
+          "ar": "أجنحة صُنعت له في واكاندا"
+        },
+        {
+          "en": "Trained by Captain America",
+          "ar": "درّبه كابتن أمريكا"
+        }
+      ],
+      "origin": {
+        "en": "From 1969, the first African-American superhero in mainstream comics. The Red Skull used the Cosmic Cube to link Sam's mind to a falcon, meaning to use him against Captain America. The link stayed, and Sam became Steve's partner instead.",
+        "ar": "ظهر عام 1969، وهو أول بطل خارق أمريكي أفريقي في القصص المصوّرة السائدة. استخدم الجمجمة الحمراء المكعب الكوني ليربط عقل سام بصقر، وأراد أن يوظّفه ضد كابتن أمريكا. بقي الرابط، وصار سام شريك ستيف."
+      },
+      "titles": [],
+      "placement": {
+        "above": "falcon"
+      },
+      "affiliation": [
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "captain-america",
+          "kind": "ally"
+        },
+        {
+          "id": "red-skull",
+          "kind": "enemy"
+        },
+        {
+          "id": "black-panther",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "falcon-joaquin-torres",
+      "existing": "falcon-joaquin-torres"
+    },
+    {
+      "slug": "ultimate",
+      "nameEn": "Ultimate Falcon",
+      "nameAr": "ألتيميت فالكون",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c3/Ultimate_Comics_Ultimates_Vol_1_7_Textless.jpg/revision/latest?cb=20111116175555",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Flies on folding metal wings",
+          "ar": "يطير بأجنحة معدنية قابلة للطي"
+        },
+        {
+          "en": "The wings cut like blades",
+          "ar": "أجنحته تقطع كالنصال"
+        },
+        {
+          "en": "A scientist as well as a soldier",
+          "ar": "عالِم وجندي معًا"
+        },
+        {
+          "en": "Beat Colossus by going for his eyes",
+          "ar": "غلب كولوسوس بضربه في عينيه"
+        }
+      ],
+      "origin": {
+        "en": "In the Ultimate world Sam is a scientist who works for Nick Fury. He went to Siberia with Fury's team to find what was sending a signal of despair, and it was a broken Vision. He was given the job of learning from it what was coming to eat the Earth.",
+        "ar": "في عالم ألتيميت سام عالِم يعمل مع نيك فيوري. ذهب إلى سيبيريا مع فريقه بحثًا عن مصدر إشارة تبث اليأس، فكان فيجن محطّمًا. وكُلّف سام بأن يعرف منه ما القادم لالتهام الأرض."
+      },
+      "titles": [],
+      "placement": {
+        "below": "falcon"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "nick-fury",
+          "kind": "ally"
+        },
+        {
+          "id": "vision",
+          "kind": "ally"
+        },
+        {
+          "id": "colossus",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "black-widow": [
+    {
+      "slug": "yelena-belova",
+      "existing": "yelena-belova"
+    },
+    {
+      "slug": "ultimate",
+      "nameEn": "Ultimate Black Widow",
+      "nameAr": "ألتيميت الأرملة السوداء",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f1/Ultimates_Vol_1_7_Textless.jpg/revision/latest?cb=20061218141358",
+      "category": "villain",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Body and mind pushed past human limits",
+          "ar": "جسد وعقل تجاوزا حدود البشر"
+        },
+        {
+          "en": "Black Iron Man armour, a gift from Tony",
+          "ar": "درع رجل حديدي سوداء، هدية من توني"
+        },
+        {
+          "en": "Supersonic flight and blasts in the armour",
+          "ar": "طيران فوق صوتي وقذائف بالدرع"
+        },
+        {
+          "en": "Fooled a whole team of heroes",
+          "ar": "خدعت فريقًا كاملًا من الأبطال"
+        }
+      ],
+      "origin": {
+        "en": "In the Ultimate world Natasha was the traitor. She was engaged to Tony Stark while she exposed the Hulk, framed Thor and Captain America, and opened America's door to invaders. Stark froze her with the nanites in his own gift, and Hawkeye finished it.",
+        "ar": "في عالم ألتيميت كانت ناتاشا هي الخائنة. خُطبت لتوني ستارك وهي تكشف هوية هالك وتلفّق التهم لثور وكابتن أمريكا وتفتح أبواب أمريكا للغزاة. جمّدها ستارك بالروبوتات النانوية في هديته نفسها، ثم أنهى هوك آي الأمر."
+      },
+      "titles": [],
+      "placement": {
+        "below": "ironheart"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "hawkeye",
+          "kind": "enemy"
+        },
+        {
+          "id": "thor",
+          "kind": "enemy"
+        },
+        {
+          "id": "captain-america",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "venom",
+      "nameEn": "Black Widow and Sliver",
+      "nameAr": "الأرملة السوداء وسليفر",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e4/Black_Widow_Venomous_Vol_1_1_Black_Widow_Virgin_Variant.jpg/revision/latest?cb=20240801175645",
+      "category": "antihero",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "A symbiote she trained like a recruit",
+          "ar": "سيمبيوت درّبته كأنه مجنّد"
+        },
+        {
+          "en": "Breaks into a swarm of black widow spiders",
+          "ar": "يتفكك إلى سرب من عناكب الأرملة السوداء"
+        },
+        {
+          "en": "Takes a victim's memories, and copies them",
+          "ar": "يأخذ ذكريات ضحيته ويقلّدها"
+        },
+        {
+          "en": "Symbiote strength, behind her own skill",
+          "ar": "قوة السيمبيوت فوق مهارتها"
+        },
+        {
+          "en": "Fire and sound tear it apart",
+          "ar": "النار والصوت يمزّقانه"
+        }
+      ],
+      "origin": {
+        "en": "Natasha found a newborn symbiote in a burned-out warehouse while looking into Alchemax. At first the two could not fight as one, so she trained it inside her own mind, the way the Red Room and then her friends had trained her. It named itself Sliver.",
+        "ar": "عثرت ناتاشا على سيمبيوت حديث الولادة في مستودع محترق وهي تحقق في أمر ألكيماكس. لم يستطيعا في البداية القتال كجسد واحد، فدرّبته داخل عقلها كما درّبتها الغرفة الحمراء ثم أصدقاؤها. وسمّى نفسه سليفر."
+      },
+      "titles": [],
+      "placement": {
+        "below": "riot"
+      },
+      "affiliation": [
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "venom",
+          "kind": "ally"
+        },
+        {
+          "id": "hawkeye",
+          "kind": "ally"
+        },
+        {
+          "id": "winter-soldier",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "worthy",
+      "nameEn": "Black Widow, Goddess of Thunder",
+      "nameAr": "الأرملة السوداء، إلهة الرعد",
+      "image": "/art/widow-thunder.jpg",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Worthy: Mjolnir lifted for her",
+          "ar": "جديرة: ارتفع ميولنير بين يديها"
+        },
+        {
+          "en": "Thor's lightning, all at once",
+          "ar": "برق ثور كله دفعة واحدة"
+        },
+        {
+          "en": "Turned it on the Midgard Serpent",
+          "ar": "وجّهته إلى أفعى ميدغارد"
+        },
+        {
+          "en": "Wiped out an army from Asgard",
+          "ar": "أبادت جيشًا قادمًا من أسغارد"
+        },
+        {
+          "en": "Still a sniper and a spy",
+          "ar": "ما زالت قنّاصة وجاسوسة"
+        }
+      ],
+      "origin": {
+        "en": "In a world that Asgard's monsters had overrun, she was one of Nick Fury's last Defenders. While her friends held off the Midgard Serpent, she went looking for Thor's lost hammer. She proved worthy of it, and used it to end the war.",
+        "ar": "في عالم اجتاحته وحوش أسغارد، كانت من آخر المدافعين مع نيك فيوري. وبينما شغل رفاقها أفعى ميدغارد، ذهبت تبحث عن مطرقة ثور الضائعة. فأثبتت أنها جديرة بها، وأنهت بها الحرب."
+      },
+      "titles": [],
+      "placement": {
+        "above": "jane-foster"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "nick-fury",
+          "kind": "ally"
+        },
+        {
+          "id": "shang-chi",
+          "kind": "ally"
+        },
+        {
+          "id": "falcon",
+          "kind": "ally"
+        },
+        {
+          "id": "ultron",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "space-stone",
+      "nameEn": "Black Widow with the Space Stone",
+      "nameAr": "الأرملة السوداء وحجر الفضاء",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/19/Infinity_Countdown_Black_Widow_Vol_1_1_Textless.jpg/revision/latest?cb=20180320200715",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Teleports to anywhere she can see",
+          "ar": "تنتقل آنيًا إلى أي مكان تراه"
+        },
+        {
+          "en": "A master spy that no door can stop",
+          "ar": "جاسوسة بارعة لا يوقفها باب"
+        },
+        {
+          "en": "Took down Jamie Braddock with it",
+          "ar": "أطاحت بجيمي برادوك بفضله"
+        },
+        {
+          "en": "Has not learned what else it can do",
+          "ar": "لم تتعلم بعد ما يقدر عليه غير ذلك"
+        }
+      ],
+      "origin": {
+        "en": "Back from the dead with nobody told, Natasha found that Wolverine had left her the Space Stone in Madripoor. She crossed the world in short jumps, and stopped in London to free some children Jamie Braddock had put under a spell.",
+        "ar": "عادت ناتاشا من الموت دون أن تخبر أحدًا، فوجدت أن وولفرين ترك لها حجر الفضاء في مادريبور. عبرت العالم بقفزات قصيرة، وتوقفت في لندن لتحرّر أطفالًا سحرهم جيمي برادوك."
+      },
+      "titles": [],
+      "placement": {
+        "below": "nightcrawler"
+      },
+      "affiliation": [
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "wolverine",
+          "kind": "ally"
+        },
+        {
+          "id": "jamie-braddock",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "claire-voyant",
+      "nameEn": "The First Black Widow (Claire Voyant)",
+      "nameAr": "الأرملة السوداء الأولى (كلير فويانت)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a3/Twelve_Vol_1_8_Textless.jpg/revision/latest?cb=20171012185500",
+      "category": "antihero",
+      "species": "Demon",
+      "powers": [
+        {
+          "en": "Kills with a touch, and marks the body",
+          "ar": "تقتل بلمسة وتترك علامتها على الجسد"
+        },
+        {
+          "en": "A demon's body: strong, and never tired",
+          "ar": "جسد شيطاني: قوي ولا يتعب"
+        },
+        {
+          "en": "Flies, and makes fire",
+          "ar": "تطير وتولّد النار"
+        },
+        {
+          "en": "Sees good and evil in a person",
+          "ar": "ترى الخير والشر في الإنسان"
+        },
+        {
+          "en": "Comes and goes from Hell",
+          "ar": "تدخل الجحيم وتخرج منه"
+        }
+      ],
+      "origin": {
+        "en": "Not Natasha, but the first to use the name, in 1940, and one of the first costumed women in comics. Claire was a medium who was murdered. The devil sent her back to earth to kill wicked people, so that he could have their souls sooner.",
+        "ar": "ليست ناتاشا، بل أول من حمل الاسم عام 1940، ومن أوائل البطلات المقنّعات في القصص المصوّرة. كانت كلير وسيطة روحية وقُتلت. فأعادها الشيطان إلى الأرض لتقتل الأشرار، كي ينال أرواحهم أسرع."
+      },
+      "titles": [],
+      "placement": {
+        "above": "blade"
+      },
+      "affiliation": [],
+      "related": []
+    },
+  ],
+  "janet-van-dyne": [
+    {
+      "slug": "wasp",
+      "existing": "wasp"
+    },
+    {
+      "slug": "ultimate",
+      "nameEn": "Ultimate Wasp",
+      "nameAr": "ألتيميت واسب",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/06/Janet_Van_Dyne_%28Earth-1610%29_from_Ultimate_Power_Vol_1_6_Textless_Cover.png/revision/latest?cb=20230902192225",
+      "category": "hero",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "A mutant: she was born able to shrink",
+          "ar": "متحوّلة: وُلدت قادرة على التقلص"
+        },
+        {
+          "en": "Grows her own wings",
+          "ar": "تنبت لها أجنحة"
+        },
+        {
+          "en": "Stung the Hulk from inside his head",
+          "ar": "لسعت هالك من داخل رأسه"
+        },
+        {
+          "en": "Grew into a giant once",
+          "ar": "كبرت مرة حتى صارت عملاقة"
+        },
+        {
+          "en": "Hid her powers behind her husband's fame",
+          "ar": "أخفت قدراتها خلف شهرة زوجها"
+        }
+      ],
+      "origin": {
+        "en": "In the Ultimate world Janet is a scientist and a mutant, and she kept the second part secret. She fought beside the Ultimates from the first day, and left Hank after he attacked her. The wave that drowned New York in Ultimatum killed her.",
+        "ar": "في عالم ألتيميت جانيت عالِمة ومتحوّلة، وأخفت الأمر الثاني. قاتلت مع الألتيميتس منذ اليوم الأول، وتركت هانك بعد أن اعتدى عليها. وقتلتها الموجة التي أغرقت نيويورك في ألتيميتم."
+      },
+      "titles": [],
+      "placement": {
+        "below": "janet-van-dyne"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "hulk",
+          "kind": "enemy"
+        },
+        {
+          "id": "captain-america",
+          "kind": "ally"
+        },
+        {
+          "id": "blob",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "zombie",
+      "nameEn": "Zombie Wasp",
+      "nameAr": "واسب الزومبي",
+      "image": "/art/janet-zombie.jpg",
+      "category": "antihero",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Lives as a head, on a robot body",
+          "ar": "تعيش رأسًا على جسد آلي"
+        },
+        {
+          "en": "Beat the zombie hunger with her will",
+          "ar": "غلبت جوع الزومبي بإرادتها"
+        },
+        {
+          "en": "Fights to protect the living",
+          "ar": "تقاتل لحماية الأحياء"
+        },
+        {
+          "en": "Feels no pain",
+          "ar": "لا تشعر بالألم"
+        },
+        {
+          "en": "The hunger can still come back",
+          "ar": "قد يعود إليها الجوع"
+        }
+      ],
+      "origin": {
+        "en": "Hank bit her head off when she found the Black Panther in his lab. T'Challa carried the head away with him, and in time Janet learned that the hunger fades if it is not fed. With a new body, she guarded the last people on Earth for forty years.",
+        "ar": "قضم هانك رأسها حين وجدت بلاك بانثر في مختبره. حمل تشالا الرأس معه، ومع الوقت اكتشفت جانيت أن الجوع يخفت إن لم يُطعَم. وبجسد جديد حرست آخر البشر على الأرض طوال أربعين عامًا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "wasp"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "black-panther",
+          "kind": "ally"
+        },
+        {
+          "id": "forge",
+          "kind": "ally"
+        },
+        {
+          "id": "hank-pym",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate-universe",
+      "nameEn": "Wasp of the Ultimate Universe",
+      "nameAr": "واسب الكون الألتيميت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bd/Ultimate_Endgame_Vol_1_1_Lozano_Variant_Textless.jpg/revision/latest?cb=20251230055937",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Shrinks, flies and stings",
+          "ar": "تتقلص وتطير وتلسع"
+        },
+        {
+          "en": "Grows as well, even inside an enemy",
+          "ar": "وتكبر أيضًا، ولو داخل خصمها"
+        },
+        {
+          "en": "A spy, trained in secret by the Vision",
+          "ar": "جاسوسة درّبها فيجن سرًّا"
+        },
+        {
+          "en": "Kept her secret from her own team",
+          "ar": "أخفت سرّها حتى عن فريقها"
+        }
+      ],
+      "origin": {
+        "en": "The Maker rewrote this world so that it would have no heroes. Janet and Hank Pym lived quietly, she a waitress and he a cleaner. Then the Vision told her who she should have been, and trained her in secret before Iron Lad came to recruit them both.",
+        "ar": "أعاد الصانع كتابة هذا العالم كي يخلو من الأبطال. عاشت جانيت مع هانك بيم حياة هادئة، هي نادلة وهو عامل نظافة. ثم أخبرها فيجن بمن كان ينبغي أن تكون، ودرّبها سرًّا قبل أن يأتي آيرون لاد لتجنيدهما معًا."
+      },
+      "titles": [],
+      "placement": {
+        "above": "janet-van-dyne"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "vision",
+          "kind": "ally"
+        },
+        {
+          "id": "the-maker",
+          "kind": "enemy"
+        },
+        {
+          "id": "hank-pym",
+          "kind": "ally"
+        }
+      ]
+    },
+  ],
+  "wasp": [
+    {
+      "slug": "janet-van-dyne",
+      "existing": "janet-van-dyne"
+    },
+    {
+      "slug": "nadia",
+      "nameEn": "Nadia, the Unstoppable Wasp",
+      "nameAr": "ناديا، واسب التي لا تُوقف",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4a/Unstoppable_Wasp_Vol_1_1_Torque_Variant_Textless.jpg/revision/latest?cb=20161019052601",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Pym particles in her own blood",
+          "ar": "جسيمات بيم في دمها"
+        },
+        {
+          "en": "Shrinks far enough to leave this universe",
+          "ar": "تتقلص حتى تغادر هذا الكون"
+        },
+        {
+          "en": "Throws her helmet, and makes it huge",
+          "ar": "ترمي خوذتها ثم تضخّمها"
+        },
+        {
+          "en": "Trained by the Red Room",
+          "ar": "درّبتها الغرفة الحمراء"
+        },
+        {
+          "en": "One of the smartest girls alive",
+          "ar": "من أذكى فتيات العالم"
+        }
+      ],
+      "origin": {
+        "en": "Hank Pym's daughter from his first marriage, raised in the Red Room in Moscow. She worked out Pym particles on her own, escaped with them, and reached his door just after he was gone. Janet took her in.",
+        "ar": "ابنة هانك بيم من زواجه الأول، نشأت في الغرفة الحمراء في موسكو. فهمت جسيمات بيم وحدها وهربت بها، ووصلت إلى باب أبيها بعد رحيله بوقت قصير. فاحتضنتها جانيت."
+      },
+      "titles": [],
+      "placement": {
+        "above": "wasp"
+      },
+      "affiliation": [
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "janet-van-dyne",
+          "kind": "ally"
+        },
+        {
+          "id": "ms-marvel",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "zombie",
+      "nameEn": "Zombie Wasp (What If...?)",
+      "nameAr": "واسب الزومبي (ماذا لو...؟)",
+      "image": "/art/wasp-zombies.jpg",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Grows tall enough to step over a horde",
+          "ar": "تكبر حتى تخطو فوق حشد كامل"
+        },
+        {
+          "en": "Kills from inside, by growing back",
+          "ar": "تقتل من الداخل حين تعود إلى حجمها"
+        },
+        {
+          "en": "Calls ants in swarms",
+          "ar": "تستدعي أسراب النمل"
+        },
+        {
+          "en": "Once turned, a zombie the size of a tower",
+          "ar": "بعد تحوّلها صارت زومبي بحجم برج"
+        }
+      ],
+      "origin": {
+        "en": "In What If...? Hope led the last survivors and saved Bruce Banner with a swarm of ants. A scratch infected her on the way to the cure. She used the time she had left to grow huge and carry her friends over the dead, and turned once they were safe.",
+        "ar": "في «ماذا لو...؟» قادت هوب آخر الناجين وأنقذت بروس بانر بسرب من النمل. ثم أصابها خدش بالعدوى في الطريق إلى العلاج. فاستغلت ما بقي لها من وقت لتكبر وتحمل أصدقاءها فوق الموتى، وتحوّلت بعد أن وصلوا سالمين."
+      },
+      "titles": [
+        "what-if-s1"
+      ],
+      "placement": {
+        "above": "yellowjacket"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "hulk",
+          "kind": "ally"
+        },
+        {
+          "id": "winter-soldier",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "red-queen",
+      "nameEn": "Red Queen (Hope Pym)",
+      "nameAr": "الملكة الحمراء (هوب بيم)",
+      "image": "/art/wasp-red-queen.jpg",
+      "category": "villain",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Wings grafted into her back",
+          "ar": "أجنحة مزروعة في ظهرها"
+        },
+        {
+          "en": "Bio-electric blasters",
+          "ar": "قاذفات كهرباء حيوية"
+        },
+        {
+          "en": "Clawed gloves",
+          "ar": "قفازات بمخالب"
+        },
+        {
+          "en": "Money enough to buy a team of villains",
+          "ar": "مال يكفي لشراء فريق من الأشرار"
+        },
+        {
+          "en": "Knows every code to Avengers Mansion",
+          "ar": "تعرف كل رموز قصر المنتقمين"
+        }
+      ],
+      "origin": {
+        "en": "The Hope of the first comics, from a future where Hank and Janet both died. She thought the new Avengers were an insult to them, and that Cassie Lang had stolen her place. She built the Revengers to destroy them, and her own twin brother stopped her.",
+        "ar": "هوب الأولى في القصص المصوّرة، من مستقبل مات فيه هانك وجانيت. رأت في المنتقمين الجدد إهانة لهما، وفي كاسي لانغ سارقة لمكانها. فأنشأت فريق المنتقِمين المضادّ لتدميرهم، وأوقفها أخوها التوأم."
+      },
+      "titles": [],
+      "placement": {
+        "below": "wasp"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "cassie-lang",
+          "kind": "enemy"
+        },
+        {
+          "id": "ant-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "hawkeye",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "ant-man": [
+    {
+      "slug": "hank-pym",
+      "existing": "hank-pym"
+    },
+    {
+      "slug": "head-in-a-jar",
+      "nameEn": "Scott Lang, Head in a Jar",
+      "nameAr": "سكوت لانغ، الرأس في الجرّة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/35/Scott_Lang_%28Earth-89521%29_from_What_If...%3F_%28animated_series%29_Season_1_5_001.jpg/revision/latest?cb=20210909161139",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "A living head in a glass jar",
+          "ar": "رأس حيّ في جرّة زجاجية"
+        },
+        {
+          "en": "Cured of the zombie plague by Vision",
+          "ar": "شفاه فيجن من وباء الزومبي"
+        },
+        {
+          "en": "Flies when the Cloak of Levitation carries him",
+          "ar": "يطير حين تحمله عباءة التحليق"
+        },
+        {
+          "en": "Faced a zombie Thanos in Wakanda",
+          "ar": "واجه ثانوس الزومبي في واكاندا"
+        },
+        {
+          "en": "Still tells jokes",
+          "ar": "ما زال يلقي النكات"
+        }
+      ],
+      "origin": {
+        "en": "In What If...? the zombie plague came out of the Quantum Realm and Scott was one of the first it reached. Vision found a cure and used it on him, but by then only his head was left. The Cloak of Levitation carried him to Wakanda with Spider-Man and T'Challa.",
+        "ar": "في «ماذا لو...؟» خرج وباء الزومبي من عالم الكم، وكان سكوت من أوائل من أصابهم. وجد فيجن العلاج وجرّبه عليه، لكن لم يكن قد بقي منه سوى رأسه. ثم حملته عباءة التحليق إلى واكاندا مع سبايدر مان وتشالا."
+      },
+      "titles": [
+        "what-if-s1"
+      ],
+      "placement": {
+        "below": "hank-pym"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "vision",
+          "kind": "ally"
+        },
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "black-panther",
+          "kind": "ally"
+        },
+        {
+          "id": "thanos",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "eric-ogrady",
+      "nameEn": "Eric O'Grady, the Irredeemable Ant-Man",
+      "nameAr": "إريك أوغريدي، أنت مان الذي لا أمل فيه",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/21/Irredeemable_Ant-Man_Vol_1_2_Textless.jpg/revision/latest?cb=20070727042113",
+      "category": "antihero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Shrinks to the size of an ant",
+          "ar": "يتقلص إلى حجم نملة"
+        },
+        {
+          "en": "Learned to grow with the same suit",
+          "ar": "تعلّم أن يكبر بالبذلة نفسها"
+        },
+        {
+          "en": "Robotic legs on the back of the suit",
+          "ar": "أرجل آلية في ظهر البذلة"
+        },
+        {
+          "en": "S.H.I.E.L.D. weapons and spying training",
+          "ar": "تدريب شيلد على السلاح والتجسس"
+        },
+        {
+          "en": "Lies, cheats and runs, until the end",
+          "ar": "يكذب ويغشّ ويهرب، حتى النهاية"
+        }
+      ],
+      "origin": {
+        "en": "A low-level S.H.I.E.L.D. agent who took a suit Hank Pym had built for the agency, and used it mostly for himself. Steve Rogers saw good in him and put him in the Secret Avengers. He died shielding a child, and a robot copy called Black Ant took his place.",
+        "ar": "عميل صغير في شيلد استولى على بذلة صنعها هانك بيم للوكالة، واستخدمها لمصلحته في الغالب. رأى فيه ستيف روجرز خيرًا فضمّه إلى المنتقمين السريين. مات وهو يحمي طفلًا، وحلّت محلّه نسخة آلية اسمها بلاك أنت."
+      },
+      "titles": [],
+      "placement": {
+        "below": "yellowjacket"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "captain-america",
+          "kind": "ally"
+        },
+        {
+          "id": "hank-pym",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "nameEn": "Ultimate Giant-Man (Scott Lang)",
+      "nameAr": "جاينت مان ألتيميت (سكوت لانغ)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/09/Scott_Lang_%28Earth-1610%29_from_Ultimate_Avengers_vs._New_Ultimates_Vol_1_3.jpg/revision/latest?cb=20110617193026",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Grows to the height of a building",
+          "ar": "يكبر حتى يبلغ ارتفاع مبنى"
+        },
+        {
+          "en": "Holds a car in one hand",
+          "ar": "يمسك سيارة بيد واحدة"
+        },
+        {
+          "en": "A suit that grows with him",
+          "ar": "بذلة تكبر معه"
+        },
+        {
+          "en": "Beat Hawkeye by trapping him in a car",
+          "ar": "غلب هوك آي بحبسه داخل سيارة"
+        },
+        {
+          "en": "Not known to shrink",
+          "ar": "لم يُعرف عنه أنه يتقلص"
+        }
+      ],
+      "origin": {
+        "en": "In the Ultimate world Scott is one of several Giant-Men in the S.H.I.E.L.D. Reserves, using Hank Pym's formula. He was moved up to the New Ultimates, fought the Avengers when the two teams were set against each other, and then helped both in North Korea.",
+        "ar": "في عالم ألتيميت سكوت واحد من عدة رجال عمالقة في احتياط شيلد يستخدمون تركيبة هانك بيم. رُقّي إلى الألتيميتس الجدد، وقاتل المنتقمين حين أُوقع بين الفريقين، ثم ساعدهما معًا في كوريا الشمالية."
+      },
+      "titles": [],
+      "placement": {
+        "below": "cassie-lang"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "hawkeye",
+          "kind": "enemy"
+        },
+        {
+          "id": "cassie-lang",
+          "kind": "ally"
+        }
+      ]
+    },
+  ],
   "mary-jane-watson": [
     {
       "slug": "kirsten-dunst",
@@ -1459,6 +2326,10 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "hawkeye": [
     {
+      "slug": "kate-bishop",
+      "existing": "kate-bishop"
+    },
+    {
       "slug": "ronin",
       "category": "antihero",
       "nameEn": "Ronin",
@@ -1545,6 +2416,110 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
+      "slug": "ultimate",
+      "nameEn": "Ultimate Hawkeye",
+      "nameAr": "ألتيميت هوك آي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/28/Ultimate_Hawkeye_Vol_1_1_Textless.jpg/revision/latest?cb=20110615021522",
+      "category": "antihero",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Eyes rebuilt to hit a target a mile away",
+          "ar": "عينان عُدّلتا لإصابة هدف على بعد ميل"
+        },
+        {
+          "en": "Fires six arrows faster than six bullets",
+          "ar": "يطلق ستة أسهم أسرع من ست رصاصات"
+        },
+        {
+          "en": "Turns anything at hand into a weapon",
+          "ar": "يحوّل أي شيء في يده إلى سلاح"
+        },
+        {
+          "en": "S.H.I.E.L.D.'s own assassin",
+          "ar": "قاتل شيلد المحترف"
+        },
+        {
+          "en": "Nothing left to lose",
+          "ar": "لم يبقَ له ما يخسره"
+        }
+      ],
+      "origin": {
+        "en": "In the Ultimate world Clint is one of S.H.I.E.L.D.'s super-soldiers, with engineered sight. He used to phone his family before each mission. The Black Widow sold the team out and his family was murdered, and he put an arrow in her for it.",
+        "ar": "في عالم ألتيميت كلينت أحد جنود شيلد الخارقين، وبصره معدّل. كان يتصل بعائلته قبل كل مهمة. ثم خانت الأرملة السوداء الفريق وقُتلت عائلته، فرماها بسهم انتقامًا لها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "bullseye"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "black-widow",
+          "kind": "enemy"
+        },
+        {
+          "id": "captain-america",
+          "kind": "ally"
+        },
+        {
+          "id": "nick-fury",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "what-if",
+      "nameEn": "Hawkeye, Last of the Avengers",
+      "nameAr": "هوك آي، آخر المنتقمين",
+      "image": "/art/hawkeye-what-if.jpg",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Still never misses",
+          "ar": "ما زال لا يخطئ هدفًا"
+        },
+        {
+          "en": "Put Zola's mind into a robot with an arrow",
+          "ar": "زرع عقل زولا في روبوت بسهم"
+        },
+        {
+          "en": "Survived the end of the world",
+          "ar": "نجا من نهاية العالم"
+        },
+        {
+          "en": "Held off a whole army so Natasha could go",
+          "ar": "أوقف جيشًا كاملًا كي تنجو ناتاشا"
+        }
+      ],
+      "origin": {
+        "en": "In What If...? Ultron won and burned the Earth. Clint and Natasha were the last two left, searching old files for something that could stop him. With his family gone he had no fight left for himself, and he gave his life so that she could escape.",
+        "ar": "في «ماذا لو...؟» انتصر ألترون وأحرق الأرض. كان كلينت وناتاشا آخر من بقي، يبحثان في الملفات القديمة عن شيء يوقفه. ولم يعد لديه بعد رحيل عائلته ما يقاتل من أجله، فضحّى بحياته كي تنجو هي."
+      },
+      "titles": [
+        "what-if-s1"
+      ],
+      "placement": {
+        "below": "hawkeye"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "black-widow",
+          "kind": "ally"
+        },
+        {
+          "id": "ultron",
+          "kind": "enemy"
+        },
+        {
+          "id": "arnim-zola",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
       "slug": "goliath",
       "nameEn": "Goliath",
       "nameAr": "غولاياث",
@@ -1576,6 +2551,104 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "cassie-lang"
       }
+    },
+    {
+      "slug": "charli-ramsey",
+      "nameEn": "Hawkeye (Charli Ramsey)",
+      "nameAr": "هوك آي (تشارلي رامزي)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/26/Ultimates_Vol_3_5_Ultimate_Special_Variant_Textless.jpg/revision/latest?cb=20241106210107",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "A quiver that prints its own arrows",
+          "ar": "جعبة تطبع أسهمها بنفسها"
+        },
+        {
+          "en": "A bow built for a world with no Hawkeye",
+          "ar": "قوس صُنع لعالم بلا هوك آي"
+        },
+        {
+          "en": "Shut down oil sites for five months",
+          "ar": "خمسة أشهر من تعطيل مواقع النفط"
+        },
+        {
+          "en": "Held out against Captain America",
+          "ar": "صمود في وجه كابتن أمريكا"
+        }
+      ],
+      "origin": {
+        "en": "In the new Ultimate Universe Clint Barton was offered the bow and threw it away. Charli Ramsey, an Oglala Lakota activist, found it in a dumpster with Tony Stark's message, and used it against Roxxon. Captain America came to take it back, and asked them to join the Ultimates instead.",
+        "ar": "في الكون الألتيميت الجديد عُرض القوس على كلينت بارتون فرماه. وعثر عليه في حاوية قمامة تشارلي رامزي، من شعب أوغلالا لاكوتا، ومعه رسالة توني ستارك، فصار سلاحًا ضد شركة روكسون. وجاء كابتن أمريكا لاستعادة القوس، فانتهى الأمر بدعوة إلى الألتيميتس."
+      },
+      "titles": [],
+      "placement": {
+        "below": "hawkeye"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "captain-america",
+          "kind": "ally"
+        },
+        {
+          "id": "the-maker",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "zombie",
+      "nameEn": "Zombie Hawkeye",
+      "nameAr": "هوك آي الزومبي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b5/Clinton_Barton_%28Earth-2149%29_from_Marvel_Zombies_2_Vol_1_2_0001.jpg/revision/latest?cb=20200101225509",
+      "category": "antihero",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Still a good shot after death",
+          "ar": "ما زال راميًا جيدًا بعد موته"
+        },
+        {
+          "en": "Lived forty years as a head under rubble",
+          "ar": "عاش أربعين عامًا رأسًا تحت الركام"
+        },
+        {
+          "en": "The hunger wore off, and so did his mind",
+          "ar": "زال عنه الجوع وزال معه عقله"
+        },
+        {
+          "en": "A borrowed robot body",
+          "ar": "جسد آلي مستعار"
+        }
+      ],
+      "origin": {
+        "en": "He turned with the first Avengers in Marvel Zombies. Magneto took his head off with Captain America's shield, and it lay in the ruins of New York for forty years. T'Challa's grandson dug it up, and he was given a body to help fight the others.",
+        "ar": "تحوّل مع أوائل المنتقمين في عالم زومبي مارفل. قطع ماغنيتو رأسه بدرع كابتن أمريكا، فبقي في أنقاض نيويورك أربعين عامًا. ثم أخرجه حفيد تشالا، وأُعطي جسدًا ليساعد في قتال البقية."
+      },
+      "titles": [],
+      "placement": {
+        "below": "kate-bishop"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "magneto",
+          "kind": "enemy"
+        },
+        {
+          "id": "black-panther",
+          "kind": "ally"
+        },
+        {
+          "id": "janet-van-dyne",
+          "kind": "ally"
+        },
+        {
+          "id": "hulk",
+          "kind": "enemy"
+        }
+      ]
     },
   ],
   "green-goblin": [
@@ -2350,10 +3423,120 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "hank-pym": [
     {
+      "slug": "ant-man",
+      "existing": "ant-man"
+    },
+    {
+      "slug": "giant-man",
+      "nameEn": "Giant-Man",
+      "nameAr": "جاينت مان",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/25/Avengers_Academy_Vol_1_7_Textless.jpg/revision/latest?cb=20191109193842",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Grows as tall as a building",
+          "ar": "يكبر حتى يبلغ ارتفاع مبنى"
+        },
+        {
+          "en": "Strength that grows with his size",
+          "ar": "قوة تزداد مع حجمه"
+        },
+        {
+          "en": "Discovered the Pym particles himself",
+          "ar": "هو من اكتشف جسيمات بيم"
+        },
+        {
+          "en": "Built Ultron, and regrets it",
+          "ar": "صنع ألترون وندم على ذلك"
+        },
+        {
+          "en": "Trained the students of Avengers Academy",
+          "ar": "درّب طلاب أكاديمية المنتقمين"
+        }
+      ],
+      "origin": {
+        "en": "The Hank Pym of the comics helped found the Avengers in 1963, first as Ant-Man. Beside Thor and Iron Man he felt too small, so within months he was growing instead of shrinking. He went back to the name later, after a fight with the Absorbing Man.",
+        "ar": "شارك هانك بيم في القصص المصوّرة في تأسيس المنتقمين عام 1963 باسم أنت مان أولًا. شعر بأنه أصغر مما ينبغي إلى جانب ثور والرجل الحديدي، فصار بعد أشهر يكبر بدل أن يتقلص. وعاد إلى الاسم لاحقًا بعد قتاله أبزوربنغ مان."
+      },
+      "titles": [],
+      "placement": {
+        "below": "ant-man"
+      },
+      "affiliation": [
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "janet-van-dyne",
+          "kind": "ally"
+        },
+        {
+          "id": "ultron",
+          "kind": "enemy"
+        },
+        {
+          "id": "absorbing-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "yellowjacket",
+      "nameEn": "Yellowjacket (Hank Pym)",
+      "nameAr": "يلوجاكيت (هانك بيم)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ac/Superior_Avengers_Vol_1_2_Timeless_Variant.jpg/revision/latest?cb=20250521154518",
+      "category": "antihero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Shrinks, and flies on built-in wings",
+          "ar": "يتقلص ويطير بأجنحة في بذلته"
+        },
+        {
+          "en": "Disruptor stings that knock a man down",
+          "ar": "لسعات كهربائية تطرح الرجل أرضًا"
+        },
+        {
+          "en": "Commands insects",
+          "ar": "يأمر الحشرات"
+        },
+        {
+          "en": "A genius in several sciences",
+          "ar": "عبقري في أكثر من علم"
+        },
+        {
+          "en": "Bold, and not quite himself",
+          "ar": "جريء، وليس على طبيعته تمامًا"
+        }
+      ],
+      "origin": {
+        "en": "Fumes in his lab split Hank's mind. A brash stranger called Yellowjacket walked into Avengers Mansion, said he had killed Hank Pym, and married the Wasp. She knew all along who he was. He kept the costume once he was well again.",
+        "ar": "تسببت أبخرة في مختبره في انقسام عقل هانك. فدخل غريب متبجّح يُدعى يلوجاكيت قصر المنتقمين، وقال إنه قتل هانك بيم، ثم تزوّج واسب. وكانت تعرف حقيقته طوال الوقت. واحتفظ بالزيّ بعد أن تعافى."
+      },
+      "titles": [],
+      "placement": {
+        "below": "yellowjacket"
+      },
+      "affiliation": [
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "janet-van-dyne",
+          "kind": "ally"
+        },
+        {
+          "id": "ultron",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
       "slug": "what-if-yellowjacket",
       "category": "villain",
       "nameEn": "Yellowjacket (What If...?)",
-      "nameAr": "يلوجاكت (ماذا لو...؟)",
+      "nameAr": "يلوجاكيت (ماذا لو...؟)",
       "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/e6/Yellowjacket_-_Avengers_Assassinated_Infobox.png/revision/latest?cb=20251216225607",
       "species": "Human",
       "powers": [
@@ -2408,6 +3591,167 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "hulk",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "zombie",
+      "nameEn": "Zombie Giant-Man",
+      "nameAr": "جاينت مان الزومبي",
+      "image": "/art/hank-zombie.jpg",
+      "category": "villain",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "The Power Cosmic, from eating Galactus",
+          "ar": "القوة الكونية بعد التهام جالاكتوس"
+        },
+        {
+          "en": "Grows to a giant, and still hungry",
+          "ar": "يكبر حتى يصير عملاقًا وما زال جائعًا"
+        },
+        {
+          "en": "A genius that the plague did not touch",
+          "ar": "عبقرية لم يمسّها الوباء"
+        },
+        {
+          "en": "Ate his way across whole planets",
+          "ar": "التهم كواكب بأكملها"
+        },
+        {
+          "en": "One bite spreads the plague",
+          "ar": "عضّة واحدة تنقل الوباء"
+        }
+      ],
+      "origin": {
+        "en": "In Marvel Zombies he hid the Black Panther in his lab and ate him a piece at a time, so that he could think clearly. When Janet found out, he bit her head off. He was one of the six who ate Galactus and took his power out into space.",
+        "ar": "في عالم زومبي مارفل أخفى بلاك بانثر في مختبره وأكله قطعة بعد قطعة كي يبقى ذهنه صافيًا. ولما اكتشفت جانيت الأمر قضم رأسها. وكان أحد الستة الذين التهموا جالاكتوس وخرجوا بقوته إلى الفضاء."
+      },
+      "titles": [],
+      "placement": {
+        "below": "firelord"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "black-panther",
+          "kind": "enemy"
+        },
+        {
+          "id": "janet-van-dyne",
+          "kind": "enemy"
+        },
+        {
+          "id": "galactus",
+          "kind": "enemy"
+        },
+        {
+          "id": "iron-man",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "nameEn": "Ultimate Hank Pym",
+      "nameAr": "ألتيميت هانك بيم",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c6/Henry_Pym_%28Earth-1610%29_from_Ultimates_Vol_1_3_001.jpg/revision/latest?cb=20260102230635",
+      "category": "antivillain",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Grows to about sixty feet",
+          "ar": "يكبر حتى نحو ثمانية عشر مترًا"
+        },
+        {
+          "en": "Commands ants in their thousands",
+          "ar": "يأمر آلاف النمل"
+        },
+        {
+          "en": "Built Ultron and Vision robots",
+          "ar": "صنع روبوتات ألترون وفيجن"
+        },
+        {
+          "en": "Tore an Ultron's head off",
+          "ar": "اقتلع رأس أحد روبوتات ألترون"
+        },
+        {
+          "en": "Jealous, violent, and hated for it",
+          "ar": "غيور وعنيف ومكروه لذلك"
+        }
+      ],
+      "origin": {
+        "en": "In the Ultimate world he put his wife in hospital, and Captain America beat him for it. Thrown off the team, he helped its enemies. When the Ultimatum wave killed Janet he avenged her, then carried a crowd of suicide bombers away and died with them.",
+        "ar": "في عالم ألتيميت أدخل زوجته المستشفى، فضربه كابتن أمريكا عقابًا له. ولمّا طُرد من الفريق ساعد أعداءه. وحين ماتت جانيت في كارثة ألتيميتم انتقم لها، ثم أبعد حشدًا من الانتحاريين ومات معهم."
+      },
+      "titles": [],
+      "placement": {
+        "below": "yellowjacket"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "captain-america",
+          "kind": "enemy"
+        },
+        {
+          "id": "blob",
+          "kind": "enemy"
+        },
+        {
+          "id": "ultron",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "wasp",
+      "nameEn": "The Wasp (Hank Pym)",
+      "nameAr": "واسب (هانك بيم)",
+      "image": "/art/hank-wasp.jpg",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Every size, from a germ to a giant",
+          "ar": "كل الأحجام، من جرثومة إلى عملاق"
+        },
+        {
+          "en": "Flies on wings, and stings",
+          "ar": "يطير بأجنحة ويلسع"
+        },
+        {
+          "en": "Told he was Earth's Scientist Supreme",
+          "ar": "قيل له إنه عالِم الأرض الأعلى"
+        },
+        {
+          "en": "Led his own team of Avengers",
+          "ar": "قاد فريقه الخاص من المنتقمين"
+        }
+      ],
+      "origin": {
+        "en": "Hank came home from the Skrulls to find Janet dead. He took the name Wasp in her memory and led the Mighty Avengers. Eternity told him he was the Scientist Supreme, science's answer to Doctor Strange. Loki later claimed that had been him in disguise.",
+        "ar": "عاد هانك من أسر السكرول ليجد جانيت قد ماتت. فحمل اسم واسب تخليدًا لذكراها وقاد المنتقمين الأقوياء. وأخبره إيتيرنيتي بأنه العالِم الأعلى، نظير دكتور سترينج في العلم. ثم زعم لوكي أنه هو من كان متنكرًا."
+      },
+      "titles": [],
+      "placement": {
+        "above": "ant-man"
+      },
+      "affiliation": [
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "janet-van-dyne",
+          "kind": "ally"
+        },
+        {
+          "id": "jocasta",
+          "kind": "ally"
+        },
+        {
+          "id": "loki",
           "kind": "enemy"
         }
       ]
@@ -5113,43 +6457,16 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "black-panther": [
     {
-      "slug": "star-lord",
-      "nameEn": "Star-Lord T'Challa",
-      "nameAr": "تشالا ستار لورد",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/78/T%27Challa_%28Earth-21818%29_from_What_If...%3F_%28animated_series%29_Season_1_2_001.png/revision/latest?cb=20210927065817",
-      "species": "Human",
-      "powers": [
-        {
-          "en": "No heart-shaped herb: all training",
-          "ar": "لا عشبة قلب هنا، كل شيء بالتدريب"
-        },
-        {
-          "en": "Ravager blasters, and a pilot's hands",
-          "ar": "مسدسات الرافجرز ويدا طيّار ماهر"
-        },
-        {
-          "en": "Talked Thanos out of his plan",
-          "ar": "أقنع ثانوس بالتخلي عن خطته"
-        },
-        {
-          "en": "Stole the Embers of Genesis",
-          "ar": "سرق جمرات التكوين"
-        },
-        {
-          "en": "A legend among the Ravagers",
-          "ar": "أسطورة بين الرافجرز"
-        }
-      ],
-      "origin": {
-        "en": "Yondu's Ravagers took the wrong boy: they carried the young T'Challa away from Wakanda instead of Peter Quill, and he grew up to be Star-Lord.",
-        "ar": "خطف رافجرز يوندو الطفل الخطأ: أخذوا تشالا الصغير من واكاندا بدل بيتر كويل، فكبر ليصبح ستار لورد."
-      },
-      "titles": [
-        "what-if-s1"
-      ],
-      "placement": {
-        "above": "rocket"
-      }
+      "slug": "shuri",
+      "existing": "shuri"
+    },
+    {
+      "slug": "star-lord-tchalla",
+      "existing": "star-lord-tchalla"
+    },
+    {
+      "slug": "killmonger",
+      "existing": "killmonger"
     },
     {
       "slug": "king-of-the-dead",
@@ -5192,8 +6509,274 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "black-panther"
       }
     },
+    {
+      "slug": "infinity-gauntlet",
+      "nameEn": "Black Panther with the Infinity Gauntlet",
+      "nameAr": "بلاك بانثر وقفاز اللانهاية",
+      "image": "/art/panther-infinity-gauntlet.jpg",
+      "category": "hero",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "All the Infinity Stones, on one hand",
+          "ar": "أحجار اللانهاية كلها في يد واحدة"
+        },
+        {
+          "en": "Knocked down a Doom who was God",
+          "ar": "أسقط دووم وهو إله"
+        },
+        {
+          "en": "King of the Dead: led an army of zombies",
+          "ar": "ملك الموتى: قاد جيشًا من الزومبي"
+        },
+        {
+          "en": "The gauntlet worked in Doom's city only",
+          "ar": "القفاز يعمل في مدينة دووم وحدها"
+        }
+      ],
+      "origin": {
+        "en": "At the end of Secret Wars, Doctor Strange had left a gauntlet behind for whoever would stand up to God Emperor Doom. T'Challa put it on and fought him one against one. He lost, but he had bought Reed Richards the time to win.",
+        "ar": "في ختام الحروب السرية كان دكتور سترينج قد ترك قفازًا لمن يقف في وجه دووم الإمبراطور الإله. ارتداه تشالا وقاتله رجلًا لرجل. خسر، لكنه كسب لريد ريتشاردز الوقت الذي احتاجه لينتصر."
+      },
+      "titles": [],
+      "placement": {
+        "below": "nemesis"
+      },
+      "affiliation": [
+        "Avengers",
+        "Wakandans"
+      ],
+      "related": [
+        {
+          "id": "doctor-doom",
+          "kind": "enemy"
+        },
+        {
+          "id": "namor",
+          "kind": "ally"
+        },
+        {
+          "id": "doctor-strange",
+          "kind": "ally"
+        },
+        {
+          "id": "mister-fantastic",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate-universe",
+      "nameEn": "Black Panther of the Ultimate Universe",
+      "nameAr": "بلاك بانثر الكون الألتيميت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c4/Ultimate_Black_Panther_Vol_1_15_Textless.jpg/revision/latest?cb=20250423173010",
+      "category": "hero",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Speaks to vibranium, and it obeys",
+          "ar": "يخاطب الفيبرانيوم فيطيعه"
+        },
+        {
+          "en": "A bulletproof suit with vibranium claws",
+          "ar": "بذلة مضادة للرصاص بمخالب فيبرانيوم"
+        },
+        {
+          "en": "Stores a blow and gives it back",
+          "ar": "يخزّن الضربة ثم يردّها"
+        },
+        {
+          "en": "Leads Wakanda through open war",
+          "ar": "يقود واكاندا في حرب مفتوحة"
+        }
+      ],
+      "origin": {
+        "en": "In the new Ultimate Universe, Khonshu and Ra rule the rest of Africa. A suicide bomber killed T'Challa's father, who died saving him, and Wakanda went to war. Storm and Killmonger fight at his side, and he learned to command vibranium itself.",
+        "ar": "في الكون الألتيميت الجديد يحكم خونشو والإله رع بقية أفريقيا. قتل انتحاري والد تشالا الذي مات وهو ينقذه، فدخلت واكاندا الحرب. يقاتل ستورم وكيلمونجر إلى جانبه، وتعلّم أن يأمر الفيبرانيوم نفسه."
+      },
+      "titles": [],
+      "placement": {
+        "above": "black-panther"
+      },
+      "affiliation": [
+        "Wakandans"
+      ],
+      "related": [
+        {
+          "id": "storm",
+          "kind": "ally"
+        },
+        {
+          "id": "killmonger",
+          "kind": "ally"
+        },
+        {
+          "id": "shuri",
+          "kind": "ally"
+        },
+        {
+          "id": "khonshu",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "nameEn": "Ultimate Black Panther",
+      "nameAr": "ألتيميت بلاك بانثر",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/53/T%27Challa_Udaku_%28Earth-1610%29_from_Ultimate_Captain_America_Annual_Vol_1_1_0005.jpg/revision/20220729214334",
+      "category": "hero",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Metal claws, given to him by Weapon X",
+          "ar": "مخالب معدنية زرعها فيه سلاح إكس"
+        },
+        {
+          "en": "A silent, highly trained hunter",
+          "ar": "صيّاد صامت عالي التدريب"
+        },
+        {
+          "en": "Cannot speak: his throat was torn out",
+          "ar": "لا يستطيع الكلام: مُزّق حلقه"
+        },
+        {
+          "en": "Captain America once wore his mask for him",
+          "ar": "ارتدى كابتن أمريكا قناعه نيابةً عنه"
+        }
+      ],
+      "origin": {
+        "en": "In the Ultimate world a panther mauled T'Challa in his trial for the throne. Weapon X saved him and turned him into a weapon, and Nick Fury would not let him go home. Captain America took his place in the Ultimates so that he could.",
+        "ar": "في عالم ألتيميت مزّق نمر تشالا في اختبار العرش. أنقذه مشروع سلاح إكس وحوّله إلى سلاح، ثم رفض نيك فيوري أن يعود إلى وطنه. فأخذ كابتن أمريكا مكانه في الألتيميتس كي يستطيع العودة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "black-panther"
+      },
+      "affiliation": [
+        "Wakandans"
+      ],
+      "related": [
+        {
+          "id": "captain-america",
+          "kind": "ally"
+        },
+        {
+          "id": "nick-fury",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "star-panther",
+      "nameEn": "Star Panther",
+      "nameAr": "ستار بانثر",
+      "image": "/art/panther-star.jpg",
+      "category": "hero",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Reborn after three days inside a sun",
+          "ar": "وُلد من جديد بعد ثلاثة أيام داخل شمس"
+        },
+        {
+          "en": "Cosmic power, thrown as energy",
+          "ar": "قوة كونية يطلقها طاقةً"
+        },
+        {
+          "en": "Flies through open space",
+          "ar": "يطير في الفضاء المفتوح"
+        },
+        {
+          "en": "One of the Avengers of the multiverse",
+          "ar": "أحد منتقمي الكون المتعدد"
+        }
+      ],
+      "origin": {
+        "en": "His parents sent him off in a vibranium rocket as Killmonger destroyed the Earth. He grew up on another planet, lost that one too, and was thrown into a sun. A cocoon of vibranium kept him alive, and he came out of it as something far greater.",
+        "ar": "أرسله والداه رضيعًا في صاروخ من الفيبرانيوم بينما كان كيلمونجر يدمّر الأرض. كبر على كوكب آخر ففقده أيضًا، ثم أُلقي به في شمس. أبقته شرنقة من الفيبرانيوم حيًّا، وخرج منها أعظم بكثير مما كان."
+      },
+      "titles": [],
+      "placement": {
+        "below": "firelord"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "killmonger",
+          "kind": "enemy"
+        },
+        {
+          "id": "ant-man",
+          "kind": "ally"
+        },
+        {
+          "id": "doctor-doom",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "zombie",
+      "nameEn": "Zombie Black Panther",
+      "nameAr": "بلاك بانثر الزومبي",
+      "image": "/art/panther-zombie.jpg",
+      "category": "antihero",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Lost an arm and a leg, and built a kingdom",
+          "ar": "فقد ذراعًا وساقًا وأسّس مملكة"
+        },
+        {
+          "en": "Robotic limbs made by Forge",
+          "ar": "أطراف آلية صنعها فورج"
+        },
+        {
+          "en": "Holds back the zombie hunger",
+          "ar": "يكبح جوع الزومبي"
+        },
+        {
+          "en": "Ruled the last people alive for forty years",
+          "ar": "حكم آخر الأحياء أربعين عامًا"
+        }
+      ],
+      "origin": {
+        "en": "Hank Pym kept him in a lab as food. T'Challa escaped with the Wasp's head under his arm and became king of New Wakanda, in the ruins of New York. As an old man he was stabbed by an assassin, and the Wasp bit him because nothing else would save him.",
+        "ar": "احتجزه هانك بيم في مختبر ليأكله. هرب تشالا ورأس واسب تحت ذراعه، وصار ملك واكاندا الجديدة في أنقاض نيويورك. وفي شيخوخته طعنه قاتل، فعضّته واسب لأن لا شيء سواها كان سينقذه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "killmonger"
+      },
+      "affiliation": [
+        "Wakandans"
+      ],
+      "related": [
+        {
+          "id": "hank-pym",
+          "kind": "enemy"
+        },
+        {
+          "id": "janet-van-dyne",
+          "kind": "ally"
+        },
+        {
+          "id": "forge",
+          "kind": "ally"
+        }
+      ]
+    },
   ],
   "captain-america": [
+    {
+      "slug": "captain-america-sam-wilson",
+      "existing": "captain-america-sam-wilson"
+    },
+    {
+      "slug": "captain-carter",
+      "existing": "captain-carter"
+    },
     {
       "slug": "worthy",
       "nameEn": "Captain America, Worthy of Mjolnir",
@@ -5280,8 +6863,69 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
+      "slug": "john-walker",
+      "existing": "john-walker"
+    },
+    {
       "slug": "nomad",
       "existing": "nomad"
+    },
+    {
+      "slug": "ultimate",
+      "nameEn": "Ultimate Captain America",
+      "nameAr": "ألتيميت كابتن أمريكا",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/dd/Ultimate_Captain_America_Vol_1_1_Textless.jpg/revision/latest?cb=20190806212158",
+      "category": "hero",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Lifts several tons",
+          "ar": "يرفع عدة أطنان"
+        },
+        {
+          "en": "Held up a five-ton tree as it fell",
+          "ar": "أوقف شجرة تزن خمسة أطنان وهي تسقط"
+        },
+        {
+          "en": "Jumps without a parachute",
+          "ar": "يقفز بلا مظلة"
+        },
+        {
+          "en": "Fights to kill if he has to",
+          "ar": "يقتل إن اضطر"
+        },
+        {
+          "en": "A soldier of the 1940s, manners and all",
+          "ar": "جندي من الأربعينيات بكل طباعه"
+        }
+      ],
+      "origin": {
+        "en": "A harder Captain America, and the model for the one on film. He woke after more than fifty years in the ice to find his fiancée married to Bucky. He led the Ultimates against the Hulk and the Chitauri, and later served as President.",
+        "ar": "كابتن أمريكا أشدّ قسوة، ومنه أُخذ الكثير لنسخة الأفلام. استيقظ بعد أكثر من خمسين عامًا في الجليد ليجد خطيبته زوجة لباكي. قاد الألتيميتس ضد هالك والتشيتاوري، ثم صار لاحقًا رئيسًا."
+      },
+      "titles": [],
+      "placement": {
+        "above": "captain-america"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "hulk",
+          "kind": "enemy"
+        },
+        {
+          "id": "thor",
+          "kind": "ally"
+        },
+        {
+          "id": "iron-man",
+          "kind": "ally"
+        },
+        {
+          "id": "red-skull",
+          "kind": "enemy"
+        }
+      ]
     },
     {
       "slug": "zombie",
@@ -5329,6 +6973,53 @@ const drafts: Record<string, VersionDraft[]> = {
         {
           "id": "spider-man",
           "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "old-man",
+      "nameEn": "Old Man Steve",
+      "nameAr": "ستيف العجوز",
+      "image": "/art/captain-america-old.jpg",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "One of the best tactical minds alive",
+          "ar": "من أفضل العقول العسكرية"
+        },
+        {
+          "en": "His serum is gone, and his strength with it",
+          "ar": "ذهب المصل وذهبت معه قوته"
+        },
+        {
+          "en": "Commands from the control room",
+          "ar": "يقود من غرفة العمليات"
+        },
+        {
+          "en": "Still will not step back from a bully",
+          "ar": "ما زال لا يتراجع أمام متنمّر"
+        }
+      ],
+      "origin": {
+        "en": "The Iron Nail drained the serum from Steve's blood, and his real age caught up with him in minutes. He handed the shield to Sam Wilson and led from behind a desk. Kobik, a Cosmic Cube in the shape of a little girl, later made him young again.",
+        "ar": "سحب آيرون نيل المصل من دم ستيف، فأدركه عمره الحقيقي في دقائق. سلّم الدرع إلى سام ويلسون وصار يقود من خلف مكتب. ثم أعادت إليه شبابه كوبيك، وهي مكعب كوني على هيئة طفلة صغيرة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "nick-fury"
+      },
+      "affiliation": [
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "captain-america-sam-wilson",
+          "kind": "ally"
+        },
+        {
+          "id": "falcon",
+          "kind": "ally"
         }
       ]
     },
