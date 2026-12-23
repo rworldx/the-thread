@@ -9355,6 +9355,468 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+    {
+      "slug": "destroyer",
+      "nameEn": "Thor in the Destroyer",
+      "nameAr": "ثور داخل المدمّر",
+      "image": "/art/thor-destroyer.jpg",
+      "category": "hero",
+      "species": "Asgardian",
+      "powers": [
+        {
+          "en": "The Destroyer's armour, run by Thor's will",
+          "ar": "درع المدمّر تقوده إرادة ثور"
+        },
+        {
+          "en": "Wields Mjolnir with the armour's own hands",
+          "ar": "يحمل ميولنير بيدي الدرع نفسه"
+        },
+        {
+          "en": "Metal that almost nothing can mark",
+          "ar": "معدن لا يكاد يخدشه شيء"
+        },
+        {
+          "en": "Blasted his way into Hel",
+          "ar": "اقتحم هيل بالقوة"
+        },
+        {
+          "en": "Forced Hela to give his body back",
+          "ar": "أجبر هيلا على أن تعيد إليه جسده"
+        }
+      ],
+      "origin": {
+        "en": "Hela had cursed Thor so that he could not die or heal, and killing the Midgard Serpent crushed his body to pulp. Loki sent the Destroyer to finish him. Thor's spirit took the armour over instead, marched it into Hel and frightened Hela into making him whole.",
+        "ar": "لعنت هيلا ثور فلا يموت ولا يشفى، ثم سحق قتلُ ثعبان ميدغارد جسده تمامًا. فأرسل لوكي المدمّر ليقضي عليه. لكن روح ثور استولت على الدرع، وسارت به إلى هيل، وأرعبت هيلا حتى أعادته سليمًا."
+      },
+      "titles": [],
+      "placement": {
+        "above": "thor"
+      },
+      "affiliation": [
+        "Avengers",
+        "Asgard",
+        "Gods"
+      ],
+      "related": [
+        {
+          "id": "hela",
+          "kind": "enemy"
+        },
+        {
+          "id": "loki",
+          "kind": "enemy"
+        },
+        {
+          "id": "the-destroyer",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "nameEn": "Ultimate Thor",
+      "nameAr": "ألتيميت ثور",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e5/Ultimate_Thor_Vol_1_1_Textless.jpg/revision/latest?cb=20100828133919",
+      "category": "hero",
+      "species": "Asgardian",
+      "powers": [
+        {
+          "en": "Lightning and storms at his command",
+          "ar": "البرق والعواصف طوع أمره"
+        },
+        {
+          "en": "Teleports whole armies with his hammer",
+          "ar": "ينقل جيوشًا كاملة بمطرقته"
+        },
+        {
+          "en": "Threw a solar-system-killing bomb out of reach",
+          "ar": "أبعد قنبلة تكفي لمحو المجموعة الشمسية"
+        },
+        {
+          "en": "Beat Loki with an army of Asgard behind him",
+          "ar": "هزم لوكي ومن خلفه جيش أسغارد"
+        },
+        {
+          "en": "Beat Hyperion down with lightning and hammer",
+          "ar": "طرح هايبريون أرضًا بالبرق والمطرقة"
+        },
+        {
+          "en": "Fury ranked him among the strongest alive",
+          "ar": "عدّه فيوري من أقوى الأحياء"
+        }
+      ],
+      "origin": {
+        "en": "He lived as a nurse named Thorlief Golmen until he remembered being a god. Nobody could tell if he was Thor or a sick man in a stolen super-suit. The Ultimates believed Loki and locked him up. During the invasion of America Odin gave him his power back, and he proved it.",
+        "ar": "عاش ممرضًا اسمه ثورليف غولمن حتى تذكّر أنه إله. لم يعرف أحد أهو ثور حقًا أم مريض يرتدي بدلة خارقة مسروقة. صدّق الألتيميتس لوكي وسجنوه. وأثناء غزو أمريكا أعاد إليه أودين قوته، فأثبت حقيقته."
+      },
+      "titles": [],
+      "placement": {
+        "below": "hulk"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods"
+      ],
+      "related": [
+        {
+          "id": "loki",
+          "kind": "enemy"
+        },
+        {
+          "id": "hulk",
+          "kind": "enemy"
+        },
+        {
+          "id": "iron-man",
+          "kind": "ally"
+        },
+        {
+          "id": "captain-america",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "war-thor",
+      "nameEn": "War Thor (Volstagg)",
+      "nameAr": "ثور الحرب (فولستاغ)",
+      "image": "/art/thor-war-thor.jpg",
+      "category": "antihero",
+      "species": "Asgardian",
+      "powers": [
+        {
+          "en": "The Mjolnir of the dead Ultimate Thor",
+          "ar": "ميولنير ألتيميت ثور الراحل"
+        },
+        {
+          "en": "Thor's strength on top of an Asgardian's",
+          "ar": "قوة ثور فوق قوة أسغاردي"
+        },
+        {
+          "en": "Rain enough to drown the realm of fire",
+          "ar": "مطر يكفي لإغراق عالم النار"
+        },
+        {
+          "en": "Fought Jane's Thor, then the Odinson",
+          "ar": "قاتل ثور جين، ثم ابن أودين"
+        },
+        {
+          "en": "A rage that turns on friends too",
+          "ar": "غضب لا يستثني حتى أصدقاءه"
+        }
+      ],
+      "origin": {
+        "en": "Volstagg was guarding refugees when fire demons burned the children he was trying to save. In his grief he answered the call of a hammer from a dead universe and tried to drown Muspelheim, innocents and all. Jane Foster talked him down. Mangog later broke the hammer.",
+        "ar": "كان فولستاغ يحرس اللاجئين حين أحرقت شياطين النار الأطفال الذين حاول إنقاذهم. وفي حزنه لبّى نداء مطرقة من كون ميت، وحاول إغراق موسبلهايم بمن فيها من أبرياء. فهدّأته جين فوستر بالكلام. ثم حطّم مانغوغ المطرقة لاحقًا."
+      },
+      "titles": [],
+      "placement": {
+        "above": "beta-ray-bill"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods"
+      ],
+      "related": [
+        {
+          "id": "jane-foster",
+          "kind": "ally"
+        },
+        {
+          "id": "mangog",
+          "kind": "enemy"
+        },
+        {
+          "id": "malekith",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "zombie",
+      "nameEn": "Zombie Thor",
+      "nameAr": "ثور الزومبي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9e/Thor_Odinson_%28Earth-2149%29_from_Marvel_Zombies_Vol_1_1_0001.jpg/revision/latest?cb=20191203052453",
+      "category": "villain",
+      "species": "Asgardian",
+      "powers": [
+        {
+          "en": "A god's strength, and a hunger for flesh",
+          "ar": "قوة إله وجوع إلى اللحم"
+        },
+        {
+          "en": "No longer worthy of Mjolnir",
+          "ar": "لم يعد جديرًا بميولنير"
+        },
+        {
+          "en": "A hammer made of a pipe and a concrete block",
+          "ar": "مطرقة من أنبوب وكتلة خرسانية"
+        },
+        {
+          "en": "Knocked the Silver Surfer off his board",
+          "ar": "أسقط السيلفر سيرفر عن لوحه"
+        },
+        {
+          "en": "Feels no pain, and does not stop",
+          "ar": "لا يشعر بالألم ولا يتوقف"
+        }
+      ],
+      "origin": {
+        "en": "Thor smashed the machine that would have let the zombies reach other worlds, and was bitten for it. Dead and unworthy, he built himself a hammer out of rubble. He used it to bring down the Silver Surfer, and was burned to a skeleton in the fight over who would eat him.",
+        "ar": "حطّم ثور الآلة التي كانت ستوصل الزومبي إلى عوالم أخرى، فعضّوه. ولمّا مات ولم يعد جديرًا بمطرقته، صنع لنفسه واحدة من الركام. أسقط بها السيلفر سيرفر، ثم احترق حتى صار هيكلًا عظميًا في الشجار على من يأكله."
+      },
+      "titles": [],
+      "placement": {
+        "below": "gladiator"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods"
+      ],
+      "related": [
+        {
+          "id": "silver-surfer",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ragnarok",
+      "nameEn": "Ragnarok",
+      "nameAr": "راغناروك",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bf/Ragnarok_%28Earth-616%29_from_Dark_Avengers_Vol_1_189_001.png/revision/latest?cb=20130524163118",
+      "category": "villain",
+      "species": "Artificial being",
+      "powers": [
+        {
+          "en": "A clone of Thor, part god and part machine",
+          "ar": "نسخة من ثور، نصفها إله ونصفها آلة"
+        },
+        {
+          "en": "Killed Goliath with one bolt",
+          "ar": "قتل غولاياث بصاعقة واحدة"
+        },
+        {
+          "en": "Took on the whole Initiative alone",
+          "ar": "واجه فريق المبادرة كله وحده"
+        },
+        {
+          "en": "Lifts a hundred tons",
+          "ar": "يرفع مئة طن"
+        },
+        {
+          "en": "Heals, and regrows his own brain",
+          "ar": "يشفى، وينمو له دماغه من جديد"
+        },
+        {
+          "en": "Later lifted a real Mjolnir",
+          "ar": "ثم رفع ميولنير حقيقيًا"
+        }
+      ],
+      "origin": {
+        "en": "Tony Stark kept one of Thor's hairs. When the heroes split in the Civil War he, Reed Richards and a Skrull posing as Hank Pym grew a Thor from it. On his first day out he killed Goliath. Hercules smashed him, and the real Thor did it again, but he keeps being rebuilt.",
+        "ar": "احتفظ توني ستارك بشعرة من ثور. وحين انقسم الأبطال في الحرب الأهلية، صنع منها هو وريد ريتشاردز وسكرول متنكّر في هيئة هانك بيم نسخةً من ثور. وفي أول مهمة قتل غولاياث. حطّمه هرقل، ثم حطّمه ثور الحقيقي، لكنه يُعاد بناؤه كل مرة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "juggernaut"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "thor",
+          "kind": "enemy"
+        },
+        {
+          "id": "hercules",
+          "kind": "enemy"
+        },
+        {
+          "id": "storm",
+          "kind": "enemy"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "party-prince",
+      "nameEn": "Party Thor",
+      "nameAr": "ثور أمير الحفلات",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/26/Thor_-_Party_Prince_Thor_Infobox.png/revision/latest?cb=20260820190609",
+      "category": "hero",
+      "species": "Asgardian",
+      "powers": [
+        {
+          "en": "Traded blows with Captain Marvel",
+          "ar": "تبادل اللكمات مع كابتن مارفل"
+        },
+        {
+          "en": "Pinned her down by resting Mjolnir on her",
+          "ar": "ثبّتها على الأرض بوضع ميولنير عليها"
+        },
+        {
+          "en": "Knocked Stonehenge over with a finger",
+          "ar": "أسقط ستونهنج بإصبع واحد"
+        },
+        {
+          "en": "Lightning, storms and flight",
+          "ar": "البرق والعواصف والطيران"
+        },
+        {
+          "en": "Held off Ultron's army over Las Vegas",
+          "ar": "تصدّى لجيش ألترون فوق لاس فيغاس"
+        }
+      ],
+      "origin": {
+        "en": "Odin gave Loki back to the Frost Giants, so Thor grew up an only child with nobody to outdo, and never grew up. He threw a party that nearly wrecked the Earth. Then the Watcher picked him to fight Ultron with the Guardians of the Multiverse.",
+        "ar": "أعاد أودين لوكي إلى العمالقة الجليديين، فكبر ثور وحيدًا بلا أخ ينافسه، ولم ينضج قط. أقام حفلة كادت تدمّر الأرض. ثم اختاره المراقب ليقاتل ألترون مع حرّاس الأكوان المتعددة."
+      },
+      "titles": [
+        "what-if-s1",
+        "what-if-s3"
+      ],
+      "placement": {
+        "above": "captain-marvel"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods",
+        "Guardians of the Multiverse"
+      ],
+      "related": [
+        {
+          "id": "captain-marvel",
+          "kind": "enemy"
+        },
+        {
+          "id": "jane-foster",
+          "kind": "ally"
+        },
+        {
+          "id": "ultron",
+          "kind": "enemy"
+        },
+        {
+          "id": "loki",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "thunderstrike",
+      "nameEn": "Thunderstrike (Eric Masterson)",
+      "nameAr": "ثندرسترايك (إريك ماسترسون)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7f/Thunderstrike_Vol_1_1_Textless.jpg/revision/latest?cb=20130720145039",
+      "category": "hero",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "An enchanted uru mace, a gift from Odin",
+          "ar": "هراوة مسحورة من الأورو، هدية من أودين"
+        },
+        {
+          "en": "Lifts about fifty tons",
+          "ar": "يرفع نحو خمسين طنًا"
+        },
+        {
+          "en": "Blasts of force and lightning",
+          "ar": "دفعات من الطاقة والبرق"
+        },
+        {
+          "en": "Flies, and survives open space",
+          "ar": "يطير ويصمد في الفضاء"
+        },
+        {
+          "en": "Opens portals across the universe",
+          "ar": "يفتح بوابات عبر الكون"
+        },
+        {
+          "en": "Was Thor for a while, Mjolnir and all",
+          "ar": "كان ثور نفسه لفترة، وحمل ميولنير"
+        }
+      ],
+      "origin": {
+        "en": "An architect and single father, dying after he tried to help Thor, was saved when Odin merged the two of them. When Thor was banished Eric took his place, hammer, beard and all. On Thor's return Odin gave Eric a mace of his own. He died freeing himself of the cursed Bloodaxe.",
+        "ar": "مهندس معماري وأب يربّي ابنه وحده، كاد يموت وهو يساعد ثور، فأنقذه أودين بأن دمجهما معًا. ولمّا نُفي ثور حلّ إريك محلّه بالمطرقة واللحية. وحين عاد ثور أعطاه أودين هراوة خاصة به. ومات وهو يحرّر نفسه من لعنة بلوداكس."
+      },
+      "titles": [],
+      "placement": {
+        "below": "gilgamesh"
+      },
+      "affiliation": [
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "thor",
+          "kind": "ally"
+        },
+        {
+          "id": "hercules",
+          "kind": "ally"
+        },
+        {
+          "id": "loki",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "thor-2099",
+      "nameEn": "Thor 2099 (Cecil McAdam)",
+      "nameAr": "ثور 2099 (سيسيل ماك آدم)",
+      "image": "/art/thor-2099.jpg",
+      "category": "villain",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Threw Spider-Man 2099 out of a flying city",
+          "ar": "ألقى سبايدر مان 2099 من مدينة طائرة"
+        },
+        {
+          "en": "Shrugs off that Spider-Man's punches",
+          "ar": "لا تؤثر فيه لكمات ذلك السبايدر مان"
+        },
+        {
+          "en": "Fought Doom 2099",
+          "ar": "قاتل دووم 2099"
+        },
+        {
+          "en": "A copy of Mjolnir, made by a company",
+          "ar": "نسخة من ميولنير صنعتها شركة"
+        },
+        {
+          "en": "Believes that he really is Thor",
+          "ar": "يؤمن بأنه ثور حقًا"
+        }
+      ],
+      "origin": {
+        "en": "In 2099 people still pray for Thor's return, and the company Alchemax decided to sell it to them. It changed a priest of the Church of Thor into a thunder god and set him in a floating Valhalla. When the scheme fell apart he went back to his church, and kept the hammer.",
+        "ar": "في عام 2099 ما زال الناس يصلّون لعودة ثور، فقررت شركة ألكيماكس أن تبيعهم إياها. حوّلت قسًّا من كنيسة ثور إلى إله رعد، وأسكنته فالهالا طائرة. ولمّا انهارت الخطة عاد إلى كنيسته ومعه المطرقة."
+      },
+      "titles": [],
+      "placement": {
+        "above": "spider-man-2099"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man-2099",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "jane-foster",
+      "existing": "jane-foster"
+    },
+    {
+      "slug": "throg",
+      "existing": "throg"
+    }
   ],
   "ultron": [
     {
