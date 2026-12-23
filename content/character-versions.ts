@@ -6228,7 +6228,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "en": "Bolts that vaporise Asgardians like Sif",
-          "ar": "صواعق سحرية تُبخّر آسغارديين مثل سيف"
+          "ar": "صواعق سحرية تُبخّر أسغارديين مثل سيف"
         },
         {
           "en": "Raised Earth's dead heroes against Thor",
@@ -6255,6 +6255,434 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "surtur"
       }
+    },
+    {
+      "slug": "ultimate",
+      "nameEn": "Ultimate Loki",
+      "nameAr": "ألتيميت لوكي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bd/Ultimate_Thor_Vol_1_2_Textless.jpg/revision/latest?cb=20260126131421",
+      "category": "villain",
+      "species": "Frost Giant",
+      "powers": [
+        {
+          "en": "Shuffles time and space as he likes",
+          "ar": "يعيد ترتيب الزمان والمكان كما يشاء"
+        },
+        {
+          "en": "Writes people and events into history",
+          "ar": "يكتب في التاريخ أشخاصًا وأحداثًا لم تكن"
+        },
+        {
+          "en": "Erases events as if they never happened",
+          "ar": "يمحو الأحداث كأنها لم تقع"
+        },
+        {
+          "en": "Shrugged off a direct assault from Thor",
+          "ar": "صمد أمام هجوم مباشر من ثور دون أذى"
+        },
+        {
+          "en": "Summons armies of Asgardian monsters",
+          "ar": "يستدعي جيوشًا من وحوش أسغارد"
+        },
+        {
+          "en": "Teleports across the planet at once",
+          "ar": "ينتقل عبر الكوكب في لحظة"
+        }
+      ],
+      "origin": {
+        "en": "He bent reality until everyone, the Ultimates included, believed Thor was only an escaped mental patient. Then he helped the Liberators invade America. He was close to killing Thor when Odin stepped in, took most of his powers and left him to the hammer.",
+        "ar": "لوى الواقع حتى صدّق الجميع، ومنهم الألتيميتس، أن ثور مجرد مريض نفسي هارب. ثم ساعد المحرِّرين على غزو أمريكا. وكاد يقتل ثور لولا أن تدخّل أودين، فسلبه معظم قواه وتركه للمطرقة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "jamie-braddock"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods",
+        "Magic",
+        "Loki variants"
+      ],
+      "related": [
+        {
+          "id": "thor",
+          "kind": "enemy"
+        },
+        {
+          "id": "odin",
+          "kind": "enemy"
+        },
+        {
+          "id": "captain-america",
+          "kind": "enemy"
+        },
+        {
+          "id": "scarlet-witch",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "sorcerer-supreme",
+      "nameEn": "Loki, Sorcerer Supreme",
+      "nameAr": "لوكي، الساحر الأعظم",
+      "image": "/art/loki-sorcerer-supreme.jpg",
+      "category": "antihero",
+      "species": "Frost Giant",
+      "powers": [
+        {
+          "en": "Drew all of Earth's magic into himself",
+          "ar": "جمع سحر الأرض كله في جسده"
+        },
+        {
+          "en": "Overpowered a Strange fed by Yggdrasil",
+          "ar": "غلب سترينج وهو يستمد قوته من إغدراسيل"
+        },
+        {
+          "en": "Pulled Strange and the Void apart",
+          "ar": "فصل سترينج عن الفراغ"
+        },
+        {
+          "en": "Holds the Sanctum and the Cloak",
+          "ar": "يملك المعتكف وعباءة التحليق"
+        },
+        {
+          "en": "A god's strength when the magic is gone",
+          "ar": "قوة إله حتى حين يغيب السحر"
+        }
+      ],
+      "origin": {
+        "en": "Loki tricked Doctor Strange into handing over his title, his house and his Cloak. It looked like a theft. He was after a spell that would restart Earth's broken magic, and he wanted Strange to learn to break the rules. When both were done, he gave the title back.",
+        "ar": "خدع لوكي دكتور سترينج حتى سلّمه اللقب والبيت والعباءة. بدا الأمر سرقة. لكنه كان يسعى إلى تعويذة تعيد إحياء سحر الأرض المحطّم، وأراد أن يتعلّم سترينج كسر القواعد. ولما تحقق الأمران أعاد إليه اللقب."
+      },
+      "titles": [],
+      "placement": {
+        "above": "doctor-strange"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods",
+        "Magic",
+        "Loki variants"
+      ],
+      "related": [
+        {
+          "id": "doctor-strange",
+          "kind": "enemy"
+        },
+        {
+          "id": "sentry",
+          "kind": "enemy"
+        },
+        {
+          "id": "wong",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "earth-x",
+      "nameEn": "Earth X Loki",
+      "nameAr": "لوكي إيرث إكس",
+      "image": "/art/loki-earth-x.jpg",
+      "category": "antihero",
+      "species": "Frost Giant",
+      "powers": [
+        {
+          "en": "Took Thor's shape, and Thor's powers",
+          "ar": "اتخذ هيئة ثور وقواه"
+        },
+        {
+          "en": "Made a Mjolnir of his own",
+          "ar": "صنع ميولنير خاصًا به"
+        },
+        {
+          "en": "Commands lightning, wind and storm",
+          "ar": "يتحكم في البرق والريح والعاصفة"
+        },
+        {
+          "en": "Led Asgard's dead against the Celestials",
+          "ar": "قاد موتى أسغارد ضد السماويين"
+        },
+        {
+          "en": "Becomes whatever he decides he is",
+          "ar": "يصير ما يقرّر أن يكونه"
+        }
+      ],
+      "origin": {
+        "en": "In this future Loki learns that the gods are aliens, shaped by what people believe about them. Nobody living would listen, so he killed himself to tell the dead, and led them against the Celestials. Free of the old story, he later became a Thor with his own Avengers.",
+        "ar": "في هذا المستقبل يكتشف لوكي أن الآلهة كائنات فضائية شكّلها إيمان الناس بها. لم يصدّقه أحد من الأحياء، فقتل نفسه ليخبر الموتى، وقادهم ضد السماويين. وبعد أن تحرّر من الحكاية القديمة صار ثورًا يقود منتقميه."
+      },
+      "titles": [],
+      "placement": {
+        "above": "khonshu"
+      },
+      "affiliation": [
+        "Gods",
+        "Loki variants"
+      ],
+      "related": [
+        {
+          "id": "thor",
+          "kind": "ally"
+        },
+        {
+          "id": "odin",
+          "kind": "enemy"
+        },
+        {
+          "id": "surtur",
+          "kind": "ally"
+        },
+        {
+          "id": "clea",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "worthy",
+      "nameEn": "Worthy Loki",
+      "nameAr": "لوكي حامل ميولنير",
+      "image": "/art/loki-worthy.jpg",
+      "category": "hero",
+      "species": "Frost Giant",
+      "powers": [
+        {
+          "en": "Lifted Mjolnir, and it answered him",
+          "ar": "رفع ميولنير فاستجاب له"
+        },
+        {
+          "en": "Thor's lightning, and Thor's strength",
+          "ar": "برق ثور وقوته"
+        },
+        {
+          "en": "Fought the Odinson on the Moon",
+          "ar": "قاتل ثور ابن أودين على القمر"
+        },
+        {
+          "en": "Still has all of his own sorcery",
+          "ar": "ما زال يملك سحره كله"
+        },
+        {
+          "en": "Heroic, while the spell lasted",
+          "ar": "بطل ما دامت التعويذة"
+        }
+      ],
+      "origin": {
+        "en": "A spell turned heroes into villains and villains into heroes. The good Loki it made followed his brother to the Moon, where Mjolnir was lying, and picked it up. When the spell was undone his guilt came back, and he was not worthy any more.",
+        "ar": "قلبت تعويذة الأبطال أشرارًا والأشرار أبطالًا. واستدرج لوكي الطيّب الذي صنعته أخاه إلى القمر حيث كان ميولنير ملقى، فرفعه. ولما زالت التعويذة عاد إليه شعوره بالذنب، ولم يعد جديرًا بالمطرقة."
+      },
+      "titles": [],
+      "placement": {
+        "above": "beta-ray-bill"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods",
+        "Magic",
+        "Loki variants"
+      ],
+      "related": [
+        {
+          "id": "thor",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "lady-loki",
+      "nameEn": "Lady Loki",
+      "nameAr": "ليدي لوكي",
+      "image": "/art/loki-lady.jpg",
+      "category": "villain",
+      "species": "Frost Giant",
+      "powers": [
+        {
+          "en": "Went back in time and killed Bor",
+          "ar": "عادت في الزمن وقتلت بور"
+        },
+        {
+          "en": "Fooled the Avengers as Scarlet Witch",
+          "ar": "خدعت المنتقمين في هيئة الساحرة القرمزية"
+        },
+        {
+          "en": "Sorcery at its full strength",
+          "ar": "سحر في أوج قوته"
+        },
+        {
+          "en": "Shapeshifts into anyone",
+          "ar": "تتحوّل إلى أي أحد"
+        },
+        {
+          "en": "Teleports, and casts illusions",
+          "ar": "تنتقل آنيًا وتصنع الأوهام"
+        }
+      ],
+      "origin": {
+        "en": "After Ragnarok Loki came back as a woman, in the body that was meant for Sif. She said she had changed. She got Balder onto the throne and Thor thrown out of Asgard, and sat with Norman Osborn's Cabal while she planned to use him.",
+        "ar": "بعد راغناروك عاد لوكي امرأةً، في الجسد الذي كان لسيف. زعمت أنها تغيّرت. ثم أوصلت بالدر إلى العرش وتسببت في نفي ثور من أسغارد، وجلست في عصبة نورمان أوزبورن السرية وهي تخطط لاستغلاله."
+      },
+      "titles": [],
+      "placement": {
+        "above": "loki"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods",
+        "Magic",
+        "Loki variants"
+      ],
+      "related": [
+        {
+          "id": "thor",
+          "kind": "enemy"
+        },
+        {
+          "id": "sif",
+          "kind": "enemy"
+        },
+        {
+          "id": "hawkeye",
+          "kind": "enemy"
+        },
+        {
+          "id": "wiccan",
+          "kind": "enemy"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "agent-of-asgard",
+      "nameEn": "Loki, Agent of Asgard",
+      "nameAr": "لوكي، عميل أسغارد",
+      "image": "/art/loki-agent-of-asgard.jpg",
+      "category": "antihero",
+      "species": "Frost Giant",
+      "powers": [
+        {
+          "en": "Illusions that fool even telepaths",
+          "ar": "أوهام تخدع حتى قارئي الأفكار"
+        },
+        {
+          "en": "Shapeshifts: a man, a woman or a fox",
+          "ar": "يتحوّل إلى رجل أو امرأة أو ثعلب"
+        },
+        {
+          "en": "Makes objects out of thin air",
+          "ar": "يصنع الأشياء من العدم"
+        },
+        {
+          "en": "Took a punch from the Hulk",
+          "ar": "تلقّى لكمة من هالك ونجا"
+        },
+        {
+          "en": "A spy, a thief and a liar by trade",
+          "ar": "جاسوس ولص، والكذب صنعته"
+        }
+      ],
+      "origin": {
+        "en": "Kid Loki grown up, with the old Loki's ghost in his head and a guilty secret about how he got there. He ran missions for the All-Mothers of Asgard, and for each one they erased a crime from his record. He quit when he learned that they were working with his evil future self.",
+        "ar": "لوكي الصغير وقد كبر، وفي رأسه شبح لوكي القديم وسر يخجل منه عن كيف صار هنا. نفّذ مهمات لأمهات أسغارد، ومقابل كل مهمة تُمحى جريمة من سجله. واستقال حين عرف أنهن يتعاونّ مع نسخته الشريرة من المستقبل."
+      },
+      "titles": [],
+      "placement": {
+        "below": "sylvie"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods",
+        "Magic",
+        "Loki variants"
+      ],
+      "related": [
+        {
+          "id": "thor",
+          "kind": "ally"
+        },
+        {
+          "id": "doctor-doom",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "frost-giant",
+      "nameEn": "Frost Giant Loki",
+      "nameAr": "لوكي العملاق الجليدي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9a/Loki_Laufeyson_%28Earth-72124%29_from_What_If...%3F_%28animated_series%29_Season_1_7_001.png/revision/latest?cb=20210924224429",
+      "category": "hero",
+      "species": "Frost Giant",
+      "powers": [
+        {
+          "en": "Frost Giant size and strength",
+          "ar": "حجم العمالقة الجليديين وقوتهم"
+        },
+        {
+          "en": "Skin that shrugs off heavy blows",
+          "ar": "جلد يتحمّل أعنف الضربات"
+        },
+        {
+          "en": "Lives for thousands of years",
+          "ar": "يعيش آلاف السنين"
+        },
+        {
+          "en": "Prince of Jotunheim",
+          "ar": "أمير يوتنهايم"
+        }
+      ],
+      "origin": {
+        "en": "In this world Odin gave the baby back to Laufey. Loki grew up a proud prince of Jotunheim, never jealous of anyone, and he and Thor became best friends. He turned up at Thor's party on Earth, and left when it was time to clean up.",
+        "ar": "في هذا العالم أعاد أودين الرضيع إلى لاوفي. فنشأ لوكي أميرًا فخورًا ليوتنهايم، لا يغار من أحد، وصار هو وثور أعز صديقين. حضر حفلة ثور على الأرض، ثم غادر حين حان وقت التنظيف."
+      },
+      "titles": [
+        "what-if-s1",
+        "what-if-s3"
+      ],
+      "placement": {
+        "below": "heimdall"
+      },
+      "affiliation": [
+        "Loki variants"
+      ],
+      "related": [
+        {
+          "id": "thor",
+          "kind": "ally"
+        },
+        {
+          "id": "howard-the-duck",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "sylvie",
+      "existing": "sylvie"
+    },
+    {
+      "slug": "classic-loki",
+      "existing": "classic-loki"
+    },
+    {
+      "slug": "president-loki",
+      "existing": "president-loki"
+    },
+    {
+      "slug": "kid-loki",
+      "existing": "kid-loki"
+    },
+    {
+      "slug": "boastful-loki",
+      "existing": "boastful-loki"
+    },
+    {
+      "slug": "alligator-loki",
+      "existing": "alligator-loki"
     }
   ],
   "magik": [
