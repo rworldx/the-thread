@@ -46,15 +46,19 @@ const SPAN_YEARS = (() => {
  */
 
 /**
- * RE-RENDERED HOURLY, because what this page says depends on today's date.
+ * RE-RENDERED DAILY, because what this page says depends on today's date.
  *
  * `isReleased` and `totalRuntime` compare release dates against "now", but a
  * statically generated page computes "now" once, at build time. So Avengers:
  * Doomsday would have kept its "upcoming" tag, and the runtime line kept
- * counting it as not out yet, until someone happened to redeploy. An hour of
+ * counting it as not out yet, until someone happened to redeploy. A day of
  * staleness on release day is fine; a frozen timeline is not.
+ *
+ * Daily, not hourly: release dates only move a page once a day, and hourly
+ * regeneration of every page made this project use about 93% of the team's
+ * Fast Origin Transfer and 95% of its ISR reads (Dec 2026, Hobby limits).
  */
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export function generateStaticParams() {
   return localeParams();
