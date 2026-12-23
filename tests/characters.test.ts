@@ -13,6 +13,7 @@ import {
   powerOrder,
   powerRankOf,
 } from "@/lib/power";
+import { FAME_ORDER } from "@/content/fame-order";
 import { POWER_ORDER } from "@/content/power-order";
 import artRaw from "@/content/character-art.generated.json";
 import { visibleLength } from "@/content/schema";
@@ -789,10 +790,12 @@ describe("C. the character corpus", () => {
     /* Every name above the tail must exist. A missing id means a rename
        silently dropped someone out of the top and into the tail — nothing
        throws, the page just quietly stops leading with Spider-Man. */
-    for (const c of shownCharacters.slice(0, 67))
-      expect(ids.has(c.id)).toBe(true);
+    for (const id of FAME_ORDER) expect(ids.has(id), id).toBe(true);
+    expect(new Set(FAME_ORDER).size).toBe(FAME_ORDER.length);
+    const n = FAME_ORDER.length;
+    expect(shownCharacters.slice(0, n).map((c) => c.id)).toEqual(FAME_ORDER);
     /* And the tail really is sorted by appearances, not left in corpus order. */
-    const tail = shownCharacters.slice(67, 95).map((c) => c.appearances.length);
+    const tail = shownCharacters.slice(n).map((c) => c.appearances.length);
     expect([...tail].sort((a, b) => b - a)).toEqual(tail);
   });
 

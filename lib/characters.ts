@@ -1,3 +1,4 @@
+import { FAME_ORDER } from "@/content/fame-order";
 import { characters as authored } from "@/content/characters";
 import { CharacterSource } from "@/content/character-schema";
 import type { Character, Relation } from "@/content/character-schema";
@@ -648,33 +649,11 @@ export function characterOf(id: string): Character | undefined {
  * Wolverine is top-five on search volume while barely appearing in the MCU
  * poll, so he sits sixth rather than thirtieth.
  *
- * BELOW THE LIST, appearance count takes over. Past the names everyone knows,
- * "how much have they been in" is a reasonable stand-in for "how likely are
- * you to have heard of them", and it needs no maintenance. Ties break
+ * THE LIST IS IN content/fame-order.ts, down to the names only a comics
+ * reader knows. Below it, appearance count takes over, and ties break
  * alphabetically so the order is stable across builds.
  */
-const FAME: string[] = [
-  /* Top of every source, in the order all of them agree on. */
-  "spider-man", "iron-man", "captain-america", "thor", "hulk", "wolverine",
-  /* Carries a film alone, and each is top-fifteen somewhere. */
-  "deadpool", "black-panther", "doctor-strange", "loki", "black-widow",
-  "thanos", "venom", "scarlet-witch", "groot", "star-lord", "hawkeye",
-  "winter-soldier", "nick-fury", "captain-marvel",
-  /* Household names from the comics as much as the films. */
-  "magneto", "professor-x", "doctor-doom", "green-goblin", "daredevil",
-  "punisher", "ant-man", "rocket", "gamora", "vision", "falcon", "war-machine",
-  /* The X-Men and Fantastic Four benches, and the street level. */
-  "jean-grey", "cyclops", "storm", "mystique", "kingpin", "she-hulk",
-  "silver-surfer", "ghost-rider", "mister-fantastic", "invisible-woman",
-  "human-torch", "the-thing", "wasp", "nebula", "beast", "nightcrawler",
-  "colossus", "rogue",
-  /* Known, but a step below — and still ahead of anything by film count. */
-  "miles-morales", "gwen-stacy", "ultron", "red-skull", "sentry",
-  "adam-warlock", "blade", "moon-knight", "shang-chi", "namor", "hela",
-  "killmonger", "vulture", "doctor-octopus", "sandman", "electro", "mysterio",
-];
-
-const FAME_RANK = new Map(FAME.map((id, i) => [id, i]));
+const FAME_RANK = new Map(FAME_ORDER.map((id, i) => [id, i]));
 
 export const shownCharacters: Character[] = [...allCharacters].sort((a, b) => {
   const ra = FAME_RANK.get(a.id) ?? Infinity;
