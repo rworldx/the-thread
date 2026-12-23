@@ -1337,7 +1337,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   "ana-helstrom":
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d2/Ana_Helstrom_profile.png/revision/latest?cb=20230331153926",
   angel:
-    "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/24-angel.jpg",
+    "/art/angel.jpg",
   annihilus:
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/29-annihilus.jpg",
   arishem:
