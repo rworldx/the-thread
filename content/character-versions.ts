@@ -1753,7 +1753,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "ultimate-spider-man"
       ],
       "placement": {
-        "below": "ironheart"
+        "below": "winter-soldier"
       },
       "affiliation": [
         "New Warriors"
@@ -2446,7 +2446,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "bullseye"
+        "below": "longshot"
       },
       "affiliation": [],
       "related": [
@@ -2682,7 +2682,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "winter-soldier"
+        "below": "karolina-dean"
       },
       "affiliation": [],
       "related": [
@@ -6901,7 +6901,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "captain-carter"
+        "below": "jessica-jones"
       },
       "affiliation": [],
       "related": [
@@ -6958,7 +6958,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "karolina-dean"
+        "below": "captain-carter"
       },
       "affiliation": [],
       "related": [
@@ -7102,7 +7102,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s2"
       ],
       "placement": {
-        "below": "ironheart"
+        "below": "winter-soldier"
       },
       "affiliation": [],
       "related": [

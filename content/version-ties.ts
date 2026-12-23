@@ -270,14 +270,6 @@ export const VERSION_TIES: string[][] = [
   [
     "green-goblin/ultimate",
     "harry-osborn/hobgoblin",
-    "captain-america/zombie",
-  ],
-  [
-    "gwen-stacy/captain-america",
-    "winter-soldier/captain-america",
-  ],
-  [
-    "groot/teen-groot",
     "green-goblin/iron-patriot",
     "punisher/war-machine",
   ],
@@ -287,6 +279,11 @@ export const VERSION_TIES: string[][] = [
     "pepper-potts/rescue",
   ],
   [
+    "gwen-stacy/captain-america",
+    "winter-soldier/captain-america",
+  ],
+  [
+    "groot/teen-groot",
     "captain-america/hydra-stomper",
     "harry-osborn/patrioteer",
   ],

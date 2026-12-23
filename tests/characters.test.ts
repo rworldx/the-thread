@@ -106,6 +106,11 @@ describe("C. the character corpus", () => {
       ["captain-america", "black-widow"],
       ["loki", "classic-loki"],
       ["iron-man", "war-machine"],
+      ["shang-chi", "the-mandarin"],
+      ["the-mandarin", "iron-fist"],
+      ["gamora", "captain-carter"],
+      ["war-machine", "captain-america"],
+      ["daredevil", "punisher"],
       ["emma-frost", "stepford-cuckoos"],
     ] as const)
       expect(powerRankOf(a), `${a} must outrank ${b}`).toBeLessThan(powerRankOf(b));
