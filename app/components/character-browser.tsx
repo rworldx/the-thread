@@ -4,6 +4,7 @@ import { onRadioKeys, tabStop } from "./radio-keys";
 import { useEffect, useMemo } from "react";
 import { useUrlState } from "@/lib/use-url-state";
 import Link from "next/link";
+import { RETURN_KEY } from "@/app/components/rank-link";
 import { useTranslations } from "next-intl";
 import { normalise, squash } from "@/lib/search";
 import { Avatar, SplitAvatar } from "@/app/components/avatar";
@@ -66,9 +67,6 @@ export interface CharacterCard {
 }
 
 /* The chips themselves live in lib/character-filters.ts. */
-
-/** The card last opened from the grid, for the way back. Per tab. */
-const RETURN_KEY = "chars:return";
 
 /**
  * SEARCHABLE, BUT NOT AN ALIAS — and the difference matters here.
@@ -395,7 +393,12 @@ export function CharacterBrowser({
     }
     if (!id) return;
     const timer = setTimeout(() => {
-      const li = document.querySelector<HTMLElement>(`[data-char="${CSS.escape(id!)}"]`);
+      /* A form in two menus has one card, under one of them: Cosmic Ghost
+         Rider's is looked for by his own name when the pair is not there. */
+      const own = CSS.escape(id!.slice(id!.lastIndexOf("/") + 1));
+      const li =
+        document.querySelector<HTMLElement>(`[data-char="${CSS.escape(id!)}"]`) ??
+        document.querySelector<HTMLElement>(`[data-char$="/${own}"]`);
       if (li) {
         li.scrollIntoView({ block: "center" });
         li.querySelector<HTMLElement>("a")?.focus({ preventScroll: true });

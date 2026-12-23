@@ -22,6 +22,8 @@ import { imageSources } from "@/image-loader";
 import type { RelationKind } from "@/content/character-schema";
 import { social } from "@/lib/page-meta";
 import { VersionPicker } from "@/app/components/version-picker";
+import { RankLink } from "@/app/components/rank-link";
+import { VERSION_ONLY } from "@/content/version-only";
 import {
   asVersion,
   baseIdOf,
@@ -351,7 +353,17 @@ export async function renderCharacter(
             <div className="char-power-rank">
               <dt>{t("characters.powerRank")}</dt>
               <dd>
-                <Link href={`/${locale}/characters?sort=power`}>
+                <RankLink
+                  locale={locale}
+                  form={Boolean(version) || VERSION_ONLY.has(id)}
+                  card={
+                    version
+                      ? `${id}/${version.slug}`
+                      : VERSION_ONLY.has(id)
+                        ? `${baseIdOf(id)}/${id}`
+                        : id
+                  }
+                >
                   {t("characters.powerRankValue", { n: rank, total: RANKED_COUNT })}
                   {/* A version's number is a slot beside someone, and two
                       forms can share it: the neighbour says which side. */}
@@ -366,7 +378,7 @@ export async function renderCharacter(
                       )}
                     </>
                   )}
-                </Link>
+                </RankLink>
               </dd>
             </div>
             {c.mutantClass && (
