@@ -801,7 +801,7 @@
     "all": "All",
     "poolDone": "Everything is ranked.",
     "noMatch": "Nothing here matches “{q}”.",
-    "hint": "Keyboard: Space picks a picture up, the arrows move it, Space puts it down.",
+    "hint": "Keyboard: Space picks a picture up, the arrows move it, Space puts it down, Delete removes it.",
     "reset": "Start over",
     "share": "Copy link",
     "save": "Save image",
@@ -830,7 +830,7 @@
       "gray": "Gray"
     },
     "picked": "{name} picked up. The arrows move it, Space puts it down, Escape puts it back.",
-    "selected": "{name} selected. Tap a row to place it.",
+    "selected": "{name} selected. Tap a row to place it, or Remove to delete it.",
     "placed": "{name} in {row}, {pos} of {total}.",
     "unranked": "{name} is back in not ranked yet.",
     "cancelled": "{name} put back.",
@@ -859,7 +859,7 @@
     "hideTray": "Hide pictures",
     "showTray": "Show pictures",
     "choose": "Choose myself",
-    "chooseHint": "Tap the pictures you want to rank, then choose Use these.",
+    "chooseHint": "Tick the pictures you want and untick the ones you don’t, then choose Use these.",
     "chosenCount": "{n} chosen",
     "useChosen": "Use these",
     "cancelChoose": "Cancel",
@@ -873,6 +873,13 @@
     "decadeLabel": "{d}s",
     "more": "More",
     "less": "Less",
-    "copiedShort": "Copied"
+    "copiedShort": "Copied",
+    "remove": "Remove",
+    "unrank": "Unrank",
+    "removed": "{name} removed. Show all brings it back.",
+    "unticked": "{n, plural, one {# unticked picture} other {# unticked pictures}} removed from your rows.",
+    "showVersions": "Show versions",
+    "poolChoosing": "Your pictures",
+    "removeNamed": "Remove {name}"
   }
 }

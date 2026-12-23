@@ -5,7 +5,8 @@ import { releaseOrder } from "@/lib/graph";
 import { isReleased } from "@/lib/saga";
 import { categoriesOf, CATEGORY_ORDER } from "@/lib/categories";
 import { shownCharacters } from "@/lib/characters";
-import { versionFaces } from "@/lib/versions";
+import { versionEntries, versionFaces } from "@/lib/versions";
+import { VERSION_ONLY } from "@/content/version-only";
 import {
   TierMaker,
   type TierItem,
@@ -56,6 +57,21 @@ export async function TierPage({
   const ar = locale === "ar";
   const faces = kind === "characters" ? versionFaces(locale) : {};
 
+  /* Every version as a tile of its own, and where its own fame puts it among
+     the characters, the same as on the characters page. */
+  const entries =
+    kind === "characters"
+      ? versionEntries(shownCharacters.map((c) => c.id))
+      : [];
+  const place = new Map(shownCharacters.map((c, i) => [c.id, i]));
+  for (const e of entries)
+    if (e.form) place.set(`${e.base}/${e.key}`, e.fame);
+    else if (VERSION_ONLY.has(e.key)) place.set(e.key, e.fame);
+  const baseOf = new Map(shownCharacters.map((c) => [c.id, c]));
+  const baseName = (id: string) =>
+    `${baseOf.get(id)!.nameAr} ${baseOf.get(id)!.nameEn}`;
+  const recordBase = new Map(entries.map((e) => [e.key, e.base]));
+
   const items: TierItem[] =
     kind === "projects"
       ? releaseOrder(titles)
@@ -81,7 +97,24 @@ export async function TierPage({
               note: x.releaseDate.slice(0, 4),
             };
           })
-      : shownCharacters
+      : [
+          ...entries.flatMap(({ base, key, form }): TierItem[] => {
+            const face = faces[base]?.[key];
+            if (!form || !face) return [];
+            return [
+              {
+                id: `${base}/${key}`,
+                name: face.name,
+                nameEn: face.nameEn,
+                src: face.image,
+                tags: chipsOf({ ...form, category: face.category }),
+                note: null,
+                version: "form",
+                of: baseName(base),
+              },
+            ];
+          }),
+          ...shownCharacters
           /* A performance record is a second Spider-Man in the pool: rank the
              character, not each actor's turn in the suit. */
           .filter((c) => !c.performerOf)
@@ -96,7 +129,16 @@ export async function TierPage({
             note: null,
             /* Its forms, so the tile can wear the one the reader picked. */
             versions: faces[c.id],
-          }));
+            ...(VERSION_ONLY.has(c.id)
+              ? {
+                  version: "record" as const,
+                  of: recordBase.has(c.id)
+                    ? baseName(recordBase.get(c.id)!)
+                    : undefined,
+                }
+              : {}),
+          })),
+        ].sort((a, b) => place.get(a.id)! - place.get(b.id)!);
 
   const present = new Set(items.flatMap((i) => i.tags));
   const keep = <T extends { id: string }>(chips: T[]) =>

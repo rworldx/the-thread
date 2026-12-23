@@ -20,7 +20,13 @@ import { storageGet, storageSet } from "@/lib/storage";
 import { SafeImage } from "./safe-image";
 import { singleRecords, useVersionChoices } from "@/lib/version-choice";
 import { onRadioKeys, tabStop } from "./radio-keys";
-import { CheckIcon, DownloadIcon, LinkIcon, ResetIcon } from "./icons";
+import {
+  CheckIcon,
+  DownloadIcon,
+  LinkIcon,
+  RemoveIcon,
+  ResetIcon,
+} from "./icons";
 
 /**
  * A TIER LIST: rows you name and colour, pictures you drop into them.
@@ -34,6 +40,11 @@ import { CheckIcon, DownloadIcon, LinkIcon, ResetIcon } from "./icons";
  *             one voice control can drive.
  *   KEYBOARD  Space picks a picture up, the arrows move it between and
  *             along the rows, Space puts it down and Escape puts it back.
+ *
+ * ANY PICTURE CAN BE REMOVED, from a row or from the tray: select it and the
+ * tray's head offers Remove, or press Delete on it. While the tray is narrowed
+ * to a pick, every picture in it carries its own cross as well. "Show all" brings removed
+ * pictures back, and so does ticking them in the picker.
  *
  * Dragging is never the only way (WCAG 2.5.7). Every move is announced in a
  * live region, because a picture changing rows is otherwise silent.
@@ -51,6 +62,14 @@ export type TierItem = {
   src: string | null;
   /** Every filter chip this item answers to. */
   tags: string[];
+  /**
+   * A version, kept out of the tray until "Show versions" is ticked. "form"
+   * is listed as "base/key"; a "record" has a page of its own, and a search
+   * finds it either way, as on the characters page.
+   */
+  version?: "form" | "record";
+  /** Whose version it is, so that searching the character finds it. */
+  of?: string;
   /** A year, for titles. Shown to screen readers, not on the tile. */
   note: string | null;
   /** A character's forms, by the key a pick is saved under. */
@@ -137,10 +156,17 @@ type Board = {
   rows: Row[];
   placed: Record<string, string[]>;
   pick?: string[] | null;
+  /** Pictures the reader removed: in no row and not in the tray. */
+  out?: string[];
 };
 
 /** The wire shape, for storage and the share link: short keys, no ids. */
-type Wire = { v: 1; r: { l: string; c: string; i: string[] }[]; p?: string[] };
+type Wire = {
+  v: 1;
+  r: { l: string; c: string; i: string[] }[];
+  p?: string[];
+  x?: string[];
+};
 
 let rowSeq = 0;
 const newRowId = () => `r${Date.now().toString(36)}${(rowSeq++).toString(36)}`;
@@ -184,6 +210,7 @@ function toWire(b: Board): Wire {
     r: b.rows.map((r) => ({ l: r.label, c: r.color, i: b.placed[r.id] ?? [] })),
   };
   if (b.pick) w.p = b.pick;
+  if (b.out?.length) w.x = b.out;
   return w;
 }
 
@@ -215,16 +242,27 @@ function fromWire(w: unknown, known: ReadonlySet<string>): Board | null {
         typeof x === "string" && known.has(x) && !seen.has(x) && !!seen.add(x),
     );
   }
+  const ids = (list: unknown) =>
+    Array.isArray(list)
+      ? [
+          ...new Set(
+            list.filter(
+              (x): x is string => typeof x === "string" && known.has(x),
+            ),
+          ),
+        ]
+      : [];
   const p = (w as Wire).p;
-  const pick = Array.isArray(p)
-    ? [
-        ...new Set(
-          p.filter((x): x is string => typeof x === "string" && known.has(x)),
-        ),
-      ]
-    : null;
+  const pick = ids(p);
   return rows.length
-    ? { rows, placed, pick: pick?.length ? pick : null }
+    ? {
+        rows,
+        placed,
+        /* A pick emptied by hand stays empty; one whose every id has gone
+           from the site is no pick at all. */
+        pick: pick.length || (Array.isArray(p) && !p.length) ? pick : null,
+        out: ids((w as Wire).x).filter((x) => !seen.has(x)),
+      }
     : null;
 }
 
@@ -251,6 +289,12 @@ function zoneOf(b: Board, id: string): string {
   return POOL;
 }
 
+/** Pictures coming back to a narrowed tray join the pick, or they would be in
+    no row and hidden from the tray as well. */
+function intoTray(b: Board, ids: string[]): Board {
+  return b.pick ? { ...b, pick: [...new Set([...b.pick, ...ids])] } : b;
+}
+
 /** `index` counts the destination list WITHOUT the item being moved. */
 function moveItem(b: Board, id: string, to: string, index: number): Board {
   const placed: Record<string, string[]> = {};
@@ -261,7 +305,7 @@ function moveItem(b: Board, id: string, to: string, index: number): Board {
     list.splice(Math.max(0, Math.min(index, list.length)), 0, id);
     placed[to] = list;
   }
-  return { ...b, placed };
+  return to === POOL ? intoTray({ ...b, placed }, [id]) : { ...b, placed };
 }
 
 /** S above S is SS; F below F is G. Anything else is just "New". */
@@ -326,6 +370,7 @@ type Handlers = {
     zone: string,
   ) => void;
   focus: (id: string, zone: string) => void;
+  remove: (id: string) => void;
 };
 
 export function TierMaker({
@@ -354,12 +399,32 @@ export function TierMaker({
    * tile where it was. Picking another form updates the board in place.
    */
   const saved = useVersionChoices();
+  /** Every version as a tile of its own, as on the characters page. */
+  const [showVersions, setShowVersions] = useState(false);
+  const hasVersions = baseItems.some((i) => i.version);
+  const [board, setBoard] = useState<Board>(() =>
+    defaultBoard(t("defaultRows")),
+  );
+  const placedSet = useMemo(
+    () => new Set(Object.values(board.placed).flat()),
+    [board.placed],
+  );
+  const pickSet = useMemo(
+    () => (board.pick ? new Set(board.pick) : null),
+    [board.pick],
+  );
   const items = useMemo(() => {
     const byId = new Map(baseItems.map((i) => [i.id, i]));
-    const choices = singleRecords(
-      saved,
-      (b, k) => byId.get(b)?.versions?.[k],
-    );
+    /* With the versions listed no tile wears a pick: each has its own. And a
+       version already on the board as itself is not worn by its base too. */
+    const onBoard = (id: string) => placedSet.has(id) || !!pickSet?.has(id);
+    const choices = showVersions
+      ? {}
+      : Object.fromEntries(
+          Object.entries(
+            singleRecords(saved, (b, k) => byId.get(b)?.versions?.[k]),
+          ).filter(([b, k]) => !onBoard(`${b}/${k}`) && !onBoard(k)),
+        );
     /* A form that is its own character (Infinity Ultron) is already on the
        board as the tile it was picked on, so its own tile stands down. */
     const taken = new Set(
@@ -374,14 +439,11 @@ export function TierMaker({
         const v = i.versions?.[choices[i.id] ?? ""];
         return v ? { ...i, name: v.name, nameEn: v.nameEn, src: v.image } : i;
       });
-  }, [baseItems, saved]);
+  }, [baseItems, saved, showVersions, placedSet, pickSet]);
 
   const itemMap = useMemo(() => new Map(items.map((i) => [i.id, i])), [items]);
-  const known = useMemo(() => new Set(items.map((i) => i.id)), [items]);
+  const known = useMemo(() => new Set(baseItems.map((i) => i.id)), [baseItems]);
 
-  const [board, setBoard] = useState<Board>(() =>
-    defaultBoard(t("defaultRows")),
-  );
   const [ready, setReady] = useState(false);
   const [held, setHeld] = useState<Held | null>(null);
   const [q, setQ] = useState("");
@@ -439,6 +501,8 @@ export function TierMaker({
     /** Where every OTHER picture in the two rows touched sat before. */
     others: Map<string, DOMRect>;
   } | null>(null);
+  /** The picture to focus once a removed one is gone. */
+  const focusNext = useRef<{ zone: string; id: string } | null>(null);
   const undoTimer = useRef(0);
   const sheetRef = useRef<HTMLDivElement>(null);
   /* THE ASK BEFORE A BIG LOSS. Undo still follows, but wiping a finished
@@ -478,6 +542,7 @@ export function TierMaker({
       setBoard(saved);
     }
     if (storageGet("tier:tray") === "closed") setTrayOpen(false);
+    if (storageGet("tier:versions") === "on") setShowVersions(true);
     setReady(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -551,6 +616,15 @@ export function TierMaker({
       window.removeEventListener("keydown", onKey);
     };
   }, [sheetUp]);
+
+  useLayoutEffect(() => {
+    const f = focusNext.current;
+    if (!f) return;
+    focusNext.current = null;
+    document
+      .querySelector<HTMLElement>(`[data-zone="${f.zone}"] ${itemSel(f.id)}`)
+      ?.focus();
+  }, [board]);
 
   /* SPATIAL CONTINUITY. A picture that changes rows slides from where it was
      to where it lands, so the eye follows it instead of hunting for it. */
@@ -648,6 +722,31 @@ export function TierMaker({
     boardRef.current = next;
     setBoard(next);
     if (!opts.silent) announce(placedMessage(next, id));
+  }
+
+  /** Out of its row, the tray and the pick. Undo or Show all brings it back. */
+  function removeItem(id: string) {
+    const b = boardRef.current;
+    const zone = zoneOf(b, id);
+    const shown = [
+      ...document.querySelectorAll<HTMLElement>(
+        `[data-zone="${zone}"] [data-item]`,
+      ),
+    ].map((x) => x.dataset.item!);
+    const i = shown.indexOf(id);
+    const next = shown[i + 1] ?? shown[i - 1];
+    if (next) focusNext.current = { zone, id: next };
+    const placed = Object.fromEntries(
+      Object.entries(b.placed).map(([z, l]) => [z, l.filter((x) => x !== id)]),
+    );
+    setBoard({
+      ...b,
+      placed,
+      pick: b.pick?.filter((x) => x !== id) ?? null,
+      out: [...(b.out ?? []), id],
+    });
+    setHeld(null);
+    offerUndo(b, t("removed", { name: itemMap.get(id)?.name ?? id }));
   }
 
   /* ───────────────────────── DRAG ───────────────────────── */
@@ -930,6 +1029,15 @@ export function TierMaker({
         return;
       }
 
+      if (
+        (e.key === "Delete" || e.key === "Backspace") &&
+        !choosingRef.current
+      ) {
+        e.preventDefault();
+        removeItem(id);
+        return;
+      }
+
       const order = [...b.rows.map((r) => r.id), POOL];
       const here = zoneOf(b, id);
       const forward = rtl() ? "ArrowLeft" : "ArrowRight";
@@ -953,11 +1061,6 @@ export function TierMaker({
           const i = list.indexOf(id) + (e.key === forward ? 1 : -1);
           if (i < 0 || i >= list.length) return;
           commit(id, here, i, { focus: true });
-          return;
-        }
-        if ((e.key === "Delete" || e.key === "Backspace") && here !== POOL) {
-          e.preventDefault();
-          commit(id, POOL, 0, { focus: true });
           return;
         }
         return;
@@ -1001,6 +1104,10 @@ export function TierMaker({
       }
     },
 
+    remove(id) {
+      removeItem(id);
+    },
+
     focus(id, zone) {
       setFocusIn((f) => (f[zone] === id ? f : { ...f, [zone]: id }));
     },
@@ -1008,7 +1115,8 @@ export function TierMaker({
 
   function zoneClick(e: ReactMouseEvent<HTMLElement>, zone: string) {
     const h = heldRef.current;
-    if (!h || (e.target as HTMLElement).closest("[data-item]")) return;
+    if (!h || (e.target as HTMLElement).closest("[data-item], .tier-cross"))
+      return;
     commit(
       h.id,
       zone,
@@ -1079,7 +1187,9 @@ export function TierMaker({
     const b = boardRef.current;
     const row = b.rows.find((r) => r.id === id);
     if (!row || !(b.placed[id] ?? []).length) return;
-    setBoard({ ...b, placed: { ...b.placed, [id]: [] } });
+    setBoard(
+      intoTray({ ...b, placed: { ...b.placed, [id]: [] } }, b.placed[id]!),
+    );
     offerUndo(b, t("rowEmptied", { label: row.label }));
   }
 
@@ -1123,7 +1233,12 @@ export function TierMaker({
     delete placed[id];
     sheetRef.current?.hidePopover();
     setEditing(null);
-    setBoard({ ...b, rows: b.rows.filter((r) => r.id !== id), placed });
+    setBoard(
+      intoTray(
+        { ...b, rows: b.rows.filter((r) => r.id !== id), placed },
+        b.placed[id] ?? [],
+      ),
+    );
     offerUndo(b, t("rowDeleted", { label: row.label }));
   }
 
@@ -1153,9 +1268,11 @@ export function TierMaker({
   function pickRandom() {
     const n = Math.max(1, Math.min(500, Math.floor(Number(howMany)) || 20));
     const b = boardRef.current;
-    const placedNow = new Set(Object.values(b.placed).flat());
+    const gone = new Set([...Object.values(b.placed).flat(), ...(b.out ?? [])]);
     const from = items
-      .filter((i) => !placedNow.has(i.id) && matches(i))
+      .filter(
+        (i) => !gone.has(i.id) && (showVersions || !i.version) && matches(i),
+      )
       .map((i) => i.id);
     for (let i = from.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -1259,7 +1376,11 @@ export function TierMaker({
   }
 
   function startChoosing() {
-    setChoosing(new Set(boardRef.current.pick ?? []));
+    /* Ranked pictures start ticked, so unticking one takes it off the board. */
+    const b = boardRef.current;
+    setChoosing(
+      new Set([...(b.pick ?? []), ...Object.values(b.placed).flat()]),
+    );
     setHeld(null);
     if (!trayOpen) toggleTray();
     openSheet();
@@ -1268,16 +1389,28 @@ export function TierMaker({
 
   function useChosen() {
     const chosen = choosingRef.current;
-    if (!chosen) return;
+    if (!chosen?.size) return;
     /* Catalogue order, not tap order: the tray reads the same either way. */
     const pick = items.filter((i) => chosen.has(i.id)).map((i) => i.id);
-    setBoard((b) => ({ ...b, pick: pick.length ? pick : null }));
+    const b = boardRef.current;
+    const placed = Object.fromEntries(
+      Object.entries(b.placed).map(([z, l]) => [
+        z,
+        l.filter((x) => chosen.has(x)),
+      ]),
+    );
+    const lost =
+      Object.values(b.placed).flat().length -
+      Object.values(placed).flat().length;
+    const out = (b.out ?? []).filter((x) => !chosen.has(x));
+    setBoard({ ...b, placed, pick, out });
     setChoosing(null);
-    if (pick.length) announce(t("chosenNow", { n: pick.length }));
+    if (lost) offerUndo(b, t("unticked", { n: lost }));
+    else announce(t("chosenNow", { n: pick.length }));
   }
 
   function showAll() {
-    setBoard((b) => ({ ...b, pick: null }));
+    setBoard((b) => ({ ...b, pick: null, out: [] }));
   }
 
   async function share() {
@@ -1317,29 +1450,35 @@ export function TierMaker({
 
   /* ───────────────────────── VIEW ───────────────────────── */
 
-  const placedSet = useMemo(
-    () => new Set(Object.values(board.placed).flat()),
-    [board.placed],
-  );
-  const pickSet = useMemo(
-    () => (board.pick ? new Set(board.pick) : null),
-    [board.pick],
-  );
-  /* What is still to rank: everything unplaced, or only the unplaced part of
-     the random pick. */
-  const left = items.filter(
-    (i) =>
-      !placedSet.has(i.id) &&
-      (choosing !== null || !pickSet || pickSet.has(i.id)),
-  );
+  const outSet = useMemo(() => new Set(board.out), [board.out]);
   const nq = normalise(q.trim());
-  const pool = left.filter(
+  /* What is still to rank: everything unplaced and not removed, or only that
+     part of the pick. The picker shows every picture there is. Versions wait
+     for their tick box, unless they are ranked or picked already. */
+  const inTray = (i: TierItem, searching: boolean) => {
+    const listed =
+      showVersions || !i.version || (searching && i.version === "record");
+    if (choosing)
+      return (
+        listed ||
+        choosing.has(i.id) ||
+        placedSet.has(i.id) ||
+        !!pickSet?.has(i.id)
+      );
+    if (placedSet.has(i.id) || outSet.has(i.id)) return false;
+    return pickSet ? pickSet.has(i.id) : listed;
+  };
+  const left = items.filter((i) => inTray(i, false));
+  const pool = items.filter(
     (i) =>
+      inTray(i, nq !== "") &&
       matches(i) &&
       (!nq ||
-        normalise(i.name).includes(nq) ||
-        normalise(i.nameEn).includes(nq)),
+        [i.name, i.nameEn, i.of ?? ""].some((n) => normalise(n).includes(nq))),
   );
+  const poolIds = pool.map((i) => i.id);
+
+  const selected = held && !choosing ? itemMap.get(held.id) : undefined;
 
   const editRow = board.rows.find((r) => r.id === editing) ?? null;
   const editIndex = editRow ? board.rows.indexOf(editRow) : -1;
@@ -1355,6 +1494,11 @@ export function TierMaker({
         zone={zone}
         tabbable={tabbable}
         held={held?.id === item.id ? held.mode : null}
+        removeLabel={
+          pickSet && !choosing && zone === POOL
+            ? t("removeNamed", { name: item.name })
+            : undefined
+        }
         chosen={choosing && zone === POOL ? choosing.has(item.id) : undefined}
         handlers={handlers}
       />
@@ -1478,14 +1622,18 @@ export function TierMaker({
           onPointerDown={onHandleDown}
         />
         <div className="tier-pool-head">
-          <h2 id="tier-pool-heading">{t("pool")}</h2>
-          <span className="tier-pool-count tabular">
-            {choosing
-              ? t("chosenCount", { n: choosing.size })
-              : board.pick
-                ? t("pickedLeft", { left: left.length, n: board.pick.length })
-                : t("poolCount", { n: left.length })}
-          </span>
+          <div className="tier-pool-title">
+            <h2 id="tier-pool-heading">
+              {t(choosing ? "poolChoosing" : "pool")}
+            </h2>
+            <span className="tier-pool-count">
+              {choosing
+                ? t("chosenCount", { n: choosing.size })
+                : board.pick
+                  ? t("pickedLeft", { left: left.length, n: board.pick.length })
+                  : t("poolCount", { n: left.length })}
+            </span>
+          </div>
           <div className="tier-pool-tools">
             {choosing && (
               <>
@@ -1518,13 +1666,14 @@ export function TierMaker({
                 <button
                   type="button"
                   className="cta tier-use"
+                  disabled={choosing.size === 0}
                   onClick={useChosen}
                 >
                   {t("useChosen")}
                 </button>
               </>
             )}
-            {!choosing && trayOpen && board.pick && (
+            {!choosing && trayOpen && (board.pick || outSet.size > 0) && (
               <button type="button" className="tier-action" onClick={showAll}>
                 {t("showAll")}
               </button>
@@ -1539,19 +1688,51 @@ export function TierMaker({
                 {expanded ? t("less") : t("more")}
               </button>
             )}
-            <button
-              type="button"
-              className="tier-action tier-tray-toggle"
-              aria-expanded={trayOpen}
-              aria-controls="tier-pool-body"
-              onClick={toggleTray}
-            >
-              <span className="tier-tray-toggle-text">
-                {trayOpen ? t("hideTray") : t("showTray")}
-              </span>
-            </button>
+            {!choosing && (
+              <button
+                type="button"
+                className="tier-action tier-tray-toggle"
+                aria-expanded={trayOpen}
+                aria-controls="tier-pool-body"
+                onClick={toggleTray}
+              >
+                <span className="tier-tray-toggle-text">
+                  {trayOpen ? t("hideTray") : t("showTray")}
+                </span>
+              </button>
+            )}
           </div>
         </div>
+        {/* WHAT TO DO WITH THE SELECTED PICTURE, laid over the head so that
+            selecting one never pushes the pictures down. */}
+        {selected && (
+          <div
+            className="tier-selected"
+            role="group"
+            aria-label={selected.name}
+          >
+            <bdi className="tier-selected-name">{selected.name}</bdi>
+            {placedSet.has(selected.id) && (
+              <button
+                type="button"
+                className="tier-action"
+                onClick={() => {
+                  commit(selected.id, POOL, 0);
+                  setHeld(null);
+                }}
+              >
+                {t("unrank")}
+              </button>
+            )}
+            <button
+              type="button"
+              className="tier-action tier-danger"
+              onClick={() => removeItem(selected.id)}
+            >
+              {t("remove")}
+            </button>
+          </div>
+        )}
         <div id="tier-pool-body" hidden={!trayOpen}>
           <div className="tier-pool-filters">
             <input
@@ -1586,6 +1767,23 @@ export function TierMaker({
               >
                 {t("clearFilters")}
               </button>
+            )}
+            {/* A pick already says which pictures are in the tray. */}
+            {hasVersions && (choosing || !board.pick) && (
+              <label className="char-forms">
+                <input
+                  type="checkbox"
+                  checked={showVersions}
+                  onChange={(e) => {
+                    setShowVersions(e.target.checked);
+                    storageSet(
+                      "tier:versions",
+                      e.target.checked ? "on" : "off",
+                    );
+                  }}
+                />
+                {t("showVersions")}
+              </label>
             )}
           </div>
           <div
@@ -1664,22 +1862,16 @@ export function TierMaker({
             aria-label={t("pool")}
             onClick={(e) => zoneClick(e, POOL)}
           >
-            {pool.map((item, i) =>
-              tile(
-                item,
-                POOL,
-                i,
-                pool.map((x) => x.id),
-              ),
+            {pool.map((item, i) => tile(item, POOL, i, poolIds))}
+            {/* In the box, not under it: the box stays a place to drop on. */}
+            {pool.length === 0 && (
+              <li className="tier-pool-empty">
+                {left.length === 0
+                  ? t("poolDone")
+                  : t("noMatch", { q: q.trim() })}
+              </li>
             )}
           </ul>
-          {pool.length === 0 && (
-            <p className="tier-pool-empty">
-              {left.length === 0
-                ? t("poolDone")
-                : t("noMatch", { q: q.trim() })}
-            </p>
-          )}
           {/* THE PICK TOOLS GO UNDER THE PICTURES: a reader opens the panel to
               find a picture, so search and the pictures come first and the
               ways to narrow the whole tray wait at the foot. */}
@@ -1908,6 +2100,7 @@ const TierTile = memo(function TierTile({
   tabbable,
   held,
   chosen,
+  removeLabel,
   handlers,
 }: {
   item: TierItem;
@@ -1916,6 +2109,8 @@ const TierTile = memo(function TierTile({
   held: "held" | "tap" | null;
   /** Undefined outside choosing; a tick state inside it. */
   chosen?: boolean;
+  /** Set when the picture carries a cross that removes it in one tap. */
+  removeLabel?: string;
   handlers: RefObject<Handlers>;
 }) {
   const label = item.note ? `${item.name} (${item.note})` : item.name;
@@ -1936,7 +2131,6 @@ const TierTile = memo(function TierTile({
         data-chosen={chosen ? "true" : undefined}
         aria-label={label}
         aria-pressed={chosen !== undefined ? chosen : held ? true : undefined}
-        title={item.name}
         tabIndex={tabbable ? 0 : -1}
         onPointerDown={(e) => handlers.current.pointerDown(e, item.id)}
         onClick={() => handlers.current.click(item.id, zone)}
@@ -1964,7 +2158,26 @@ const TierTile = memo(function TierTile({
         ) : (
           gap
         )}
+        {/* Shown on hover, focus and selection. The button's own label
+            already names it to a screen reader. */}
+        {item.src && (
+          <span className="tier-item-name" aria-hidden="true">
+            <bdi>{item.name}</bdi>
+          </span>
+        )}
       </button>
+      {/* Not a tab stop: Delete on the picture does the same. */}
+      {removeLabel && (
+        <button
+          type="button"
+          className="tier-cross"
+          tabIndex={-1}
+          aria-label={removeLabel}
+          onClick={() => handlers.current.remove(item.id)}
+        >
+          <RemoveIcon />
+        </button>
+      )}
     </li>
   );
 });

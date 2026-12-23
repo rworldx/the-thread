@@ -11109,6 +11109,37 @@ body > footer a {
   overflow: hidden;
 }
 
+/* THE NAME, over the foot of the picture on hover, focus and selection. */
+.tier-item {
+  position: relative;
+}
+.tier-item-name {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 0;
+  max-block-size: 100%;
+  overflow: hidden;
+  padding: 0.25rem 0.1875rem;
+  background: rgb(0 0 0 / 0.82);
+  color: #fff;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  overflow-wrap: anywhere;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-press) var(--ease-out);
+}
+.tier-item:is([data-held], [data-chosen], :focus-visible) .tier-item-name {
+  opacity: 1;
+}
+@media (hover: hover) and (pointer: fine) {
+  .tier-item:hover .tier-item-name {
+    opacity: 1;
+  }
+}
+
 /* The picture under the finger. Positioned by `transform` from script; the
    lift is the independent `scale`/`rotate` properties, so the two never
    overwrite each other. */
@@ -11213,6 +11244,7 @@ html[data-tier-dragging] * {
 .tier-pool-count {
   color: var(--color-ink-soft);
   font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
 }
 .tier-pool-tools {
   display: flex;
@@ -11229,14 +11261,47 @@ html[data-tier-dragging] * {
   gap: var(--space-1) var(--space-2);
   padding-block-start: var(--space-2);
 }
+/* The label, then one line of controls that fills the width; where three do
+   not fit, the last takes a line of its own, whole. */
 .tier-pick-label {
+  flex-basis: 100%;
   color: var(--color-ink-soft);
   font-size: var(--text-sm);
 }
 .tier-random {
   display: flex;
+  flex: 1 1 auto;
   align-items: center;
-  gap: var(--space-1);
+  gap: var(--space-2);
+}
+.tier-pick .tier-action {
+  flex: 1 1 auto;
+  justify-content: center;
+  padding-inline: var(--space-2);
+  white-space: nowrap;
+}
+/* THE SELECTED PICTURE'S ACTIONS, over the tray's head. */
+.tier-selected {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 3.25rem;
+  padding-inline: var(--space-3);
+  border-start-start-radius: inherit;
+  border-start-end-radius: inherit;
+  background: inherit;
+}
+.tier-selected-name {
+  flex: 1;
+  min-inline-size: 0;
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 /* The fold's chevron: points down to fold, up to unfold. */
 .tier-tray-toggle {
@@ -11292,6 +11357,18 @@ html[data-tier-dragging] * {
   min-inline-size: 8rem;
   min-block-size: 44px;
 }
+.tier-pool-filters .char-forms {
+  flex: none;
+  min-block-size: 2.75rem;
+}
+@media (max-width: 47.999rem) {
+  .tier-pool-filters {
+    flex-wrap: wrap;
+  }
+  .tier-pool-filters .tier-search {
+    flex: 1 1 11rem;
+  }
+}
 /* One line of chips that scrolls sideways, so the tray never grows. */
 .tier-filter-toggle[aria-expanded="true"] {
   background: var(--color-elevated);
@@ -11319,8 +11396,7 @@ html[data-tier-dragging] * {
 }
 @media (max-width: 47.999rem) {
   .tier-band-label {
-    inline-size: 4rem;
-    font-size: var(--text-xs);
+    inline-size: 3.5rem;
   }
 }
 .tier-groups {
@@ -11354,10 +11430,94 @@ html[data-tier-dragging] * {
   contain-intrinsic-size: auto var(--tile-w) auto calc(var(--tile-w) * 1.5);
 }
 .tier-pool-empty {
+  grid-column: 1 / -1;
+  flex: 1;
+  place-self: center;
   margin: 0;
-  padding-block: var(--space-2);
+  padding: var(--space-2);
+  text-align: center;
   color: var(--color-ink-soft);
   font-size: var(--text-sm);
+}
+
+/* THE TRAY IS A GRID that fills its width at any size: columns of at least one
+   tile, sharing what is left over instead of leaving a gap at the end. On a
+   phone's folded strip the flex line further down takes over. */
+.tier-pool-items .tier-cell {
+  display: block;
+  position: relative;
+  min-inline-size: 0;
+}
+.tier-pool-items .tier-item {
+  inline-size: 100%;
+}
+/* THE CROSS on a picked picture. 32px to hit, a smaller disc to see. */
+.tier-cross {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+  /* The disc sits in the corner however tall a finger's target is. */
+  display: grid;
+  grid-template: 1.5rem / 1.5rem;
+  place-content: start end;
+  place-items: center;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  padding: 0.25rem;
+  border: 0;
+  background: none;
+  color: #fff;
+  font-size: 0.75rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.tier-cross::before {
+  content: "";
+  grid-area: 1 / 1;
+  inline-size: 100%;
+  block-size: 100%;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 0.82);
+  transition: background-color var(--dur-press) var(--ease-out);
+}
+.tier-cross svg {
+  grid-area: 1 / 1;
+}
+.tier-cross:active::before {
+  background: var(--color-red-fill);
+}
+@media (hover: hover) and (pointer: fine) {
+  .tier-cross:hover::before {
+    background: var(--color-red-fill);
+  }
+}
+/* The title and its count sit side by side, or one over the other where the
+   buttons leave them no room, inside the buttons' own height. */
+.tier-pool-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: var(--space-3);
+  min-inline-size: 0;
+}
+/* CHOOSING has four buttons: two even rows, not a ragged pile of five. */
+.tier-maker[data-choosing] .tier-pool-tools {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  inline-size: 100%;
+}
+.tier-maker[data-choosing] .tier-pool-tools > * {
+  justify-content: center;
+  inline-size: 100%;
+  min-inline-size: 0;
+  padding-inline: var(--space-2);
+}
+
+/* Nothing ticked, nothing to use: it has to look that way too. */
+.tier-use:disabled {
+  opacity: 0.45;
+  box-shadow: none;
+  cursor: default;
 }
 
 /* ── the row editor ── */
@@ -11688,6 +11848,12 @@ html[data-tier-dragging] * {
     background: var(--color-ink-soft);
     opacity: 0.45;
   }
+  /* Under the handle, which stays in reach. */
+  .tier-selected {
+    inset-block-start: 1.25rem;
+    min-block-size: 44px;
+    padding-inline: var(--gutter);
+  }
   .tier-pool-spacer {
     display: block;
     margin-block-start: var(--space-4);
@@ -11715,6 +11881,10 @@ html[data-tier-dragging] * {
     box-shadow: 0 -16px 40px -8px rgb(0 0 0 / 0.4);
     animation: tier-sheet-up var(--dur-sheet) var(--ease-drawer);
   }
+  /* "Less" folds the open sheet; a second way to do it only crowded the head. */
+  .tier-pool[data-expanded] .tier-tray-toggle {
+    display: none;
+  }
   .tier-pool[data-expanded] .tier-pool-head {
     flex: none;
     padding-block-end: var(--space-2);
@@ -11728,6 +11898,8 @@ html[data-tier-dragging] * {
   /* One scroller, the sheet's body: the pictures do not scroll on their own
      inside it. */
   .tier-pool[data-expanded] .tier-pool-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(var(--tile-w), 1fr));
     max-block-size: none;
     overflow: visible;
   }
@@ -11771,7 +11943,15 @@ html[data-tier-dragging] * {
     padding-inline: 0;
   }
   .tier-pool:not([data-expanded]) .tier-pool-tools {
+    flex: none;
     flex-wrap: nowrap;
+  }
+  .tier-pool:not([data-expanded]) .tier-pool-head {
+    flex-wrap: nowrap;
+    line-height: 1.3;
+  }
+  .tier-pool:not([data-expanded]) .tier-pool-title {
+    flex: 1;
   }
   .tier-pool:not([data-expanded]) :is(.tier-pick, .tier-pool-filters, .tier-filter-panel) {
     display: none;
@@ -11783,8 +11963,9 @@ html[data-tier-dragging] * {
     max-block-size: none;
     scrollbar-width: thin;
   }
-  .tier-pool:not([data-expanded]) .tier-pool-items .tier-item {
+  .tier-pool:not([data-expanded]) .tier-pool-items .tier-cell {
     flex: none;
+    inline-size: var(--tile-w);
   }
 }
 @media (min-width: 64rem) {
@@ -11839,7 +12020,8 @@ html[data-tier-dragging] * {
       "hint";
   }
   .tier-maker > .tier-pool[data-closed] {
-    position: static;
+    position: relative;
+    inset: auto;
     margin-block-end: var(--space-3);
     padding-block: var(--space-2);
   }
@@ -11847,11 +12029,16 @@ html[data-tier-dragging] * {
     inline-size: auto;
     margin-inline-start: auto;
   }
+  /* As tall as a button, so the selected picture's bar covers this line and
+     not the search box under it. */
   .tier-pool-head {
     flex: none;
-  }
-  .tier-pool-head {
+    min-block-size: 2.75rem;
     padding-inline-end: 8rem;
+  }
+  /* No Hide button to leave room for while choosing. */
+  .tier-maker[data-choosing] .tier-pool-head {
+    padding-inline-end: 0;
   }
   .tier-pool-tools {
     margin-inline-start: 0;
@@ -11861,11 +12048,8 @@ html[data-tier-dragging] * {
   /* Hide sits in the panel's corner, out of the way of the pick controls. */
   .tier-maker > .tier-pool .tier-tray-toggle {
     position: absolute;
-    inset-block-start: var(--space-2);
-    inset-inline-end: var(--space-2);
-  }
-  .tier-pick-label {
-    flex-basis: 100%;
+    inset-block-start: var(--space-3);
+    inset-inline-end: var(--space-3);
   }
   /* The pick tools sit at the panel's foot, under the pictures. */
   .tier-pick {
@@ -11893,19 +12077,96 @@ html[data-tier-dragging] * {
     flex-wrap: wrap;
   }
   .tier-search {
-    flex: 1 1 100%;
+    flex: 1 1 11rem;
   }
   .tier-band {
     flex-direction: column;
     align-items: stretch;
+    gap: var(--space-1);
+  }
+  /* A label belongs to the chips under it, so it stands closer to them than
+     to the ones above. */
+  .tier-filter-panel {
+    row-gap: var(--space-3);
   }
   .tier-band-label {
     inline-size: auto;
   }
   .tier-pool-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(var(--tile-w), 1fr));
     flex: 1;
     max-block-size: none;
     min-block-size: 6rem;
+  }
+}
+
+/* A PHONE ON ITS SIDE, or a very short window. The strip under a title and a
+   lede left no table on screen: the lede goes, the pictures shrink, and the
+   strip's head moves beside them. */
+@media (max-height: 30rem) {
+  .tier-page .page-head,
+  .tier-page .page-head:lang(ar) {
+    padding-block-start: var(--space-2);
+  }
+  .tier-page .page-head h1 {
+    font-size: 1.5rem;
+  }
+  .tier-page .page-lede {
+    display: none;
+  }
+  .tier-toolbar {
+    margin-block: var(--space-2);
+  }
+}
+@media (max-height: 30rem) and (max-width: 63.999rem) {
+  .tier-pool:not([data-expanded]) {
+    --tile-w: 3rem;
+  }
+}
+@media (max-height: 30rem) and (min-width: 34rem) and (max-width: 63.999rem) {
+  .tier-pool:not([data-expanded]):not([data-closed]) {
+    display: grid;
+    grid-template-columns: 13rem minmax(0, 1fr);
+    column-gap: var(--space-3);
+    align-items: center;
+  }
+  .tier-pool:not([data-expanded]):not([data-closed]) .tier-sheet-handle {
+    grid-column: 1 / -1;
+  }
+  .tier-pool:not([data-expanded]):not([data-closed]) .tier-pool-head {
+    flex-wrap: wrap;
+  }
+  .tier-pool:not([data-expanded]):not([data-closed]) .tier-pool-title {
+    flex-basis: 100%;
+  }
+  .tier-pool:not([data-expanded]):not([data-closed]) .tier-pool-tools {
+    margin-inline-start: 0;
+  }
+  .tier-pool:not([data-expanded]):not([data-closed]) .tier-selected {
+    flex-wrap: wrap;
+    align-content: center;
+    inset-inline-end: auto;
+    inset-block-end: 0;
+    inline-size: calc(var(--gutter) + 13rem);
+    padding-inline-end: 0;
+    row-gap: 0;
+  }
+  .tier-pool:not([data-expanded]):not([data-closed]) .tier-selected-name {
+    flex-basis: 100%;
+  }
+}
+/* One line where one line fits: the table starts sooner. */
+@media (min-width: 64rem) {
+  .tier-page .page-lede {
+    max-inline-size: none;
+  }
+}
+/* A big monitor: pictures worth its size. */
+@media (min-width: 100rem) and (min-height: 50rem) {
+  .tier-page {
+    --row-tile-w: 4.75rem;
+    --tile-w: 5rem;
   }
 }
 
@@ -11967,7 +12228,8 @@ html[data-tier-dragging] * {
   }
   .tier-actions {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    /* As wide as its words, the rest shared out: "Save image" is one line. */
+    grid-template-columns: repeat(3, auto);
   }
   .tier-actions .tier-action {
     padding-inline: var(--space-2);
@@ -11984,7 +12246,7 @@ html[data-tier-dragging] * {
   }
 }
 /* The smallest phones: the words carry the actions, the icons step aside. */
-@media (max-width: 22.5rem) {
+@media (max-width: 23.5rem) {
   .tier-actions .tier-action svg {
     display: none;
   }

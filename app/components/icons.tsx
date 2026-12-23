@@ -3,6 +3,7 @@ import { ArrowCounterClockwise } from "@phosphor-icons/react/dist/ssr/ArrowCount
 import { Check } from "@phosphor-icons/react/dist/ssr/Check";
 import { DownloadSimple } from "@phosphor-icons/react/dist/ssr/DownloadSimple";
 import { LinkSimple } from "@phosphor-icons/react/dist/ssr/LinkSimple";
+import { X } from "@phosphor-icons/react/dist/ssr/X";
 
 /**
  * ICONS — one family, one weight, and no hand-drawn paths.
@@ -51,6 +52,9 @@ export function DownloadIcon() {
 }
 export function ResetIcon() {
   return <ArrowCounterClockwise size={SIZE} weight="bold" aria-hidden="true" />;
+}
+export function RemoveIcon() {
+  return <X size={SIZE} weight="bold" aria-hidden="true" />;
 }
 export function CheckIcon() {
   return <Check size={SIZE} weight="bold" aria-hidden="true" />;
