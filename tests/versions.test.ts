@@ -137,6 +137,9 @@ describe("V. character versions", () => {
     });
     expect(new Set(written).size).toBe(written.length);
     for (const k of written) expect(keys.has(k), k).toBe(true);
+    /* And the other way: no new form may be left without a place. */
+    const forms = list.filter((e) => e.form).map((e) => `${e.base}/${e.key}`);
+    expect(forms.filter((k) => !written.includes(k))).toEqual([]);
     for (const e of list) expect(Number.isFinite(e.fame), `${e.base}/${e.key}`).toBe(true);
   });
 

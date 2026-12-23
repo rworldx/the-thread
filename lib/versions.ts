@@ -390,23 +390,15 @@ export interface VersionEntry {
 
 /**
  * WHERE A VERSION FALLS IN MOST KNOWN, on its own fame and not beside its
- * character. A famous one has its place written in content/version-fame.ts.
- * The rest start after the household names, further down the less known their
- * character is and the lower they sit in the menu; having been on screen
- * counts for them.
+ * character: the place written for it in content/version-fame.ts. A record in
+ * two menus is asked for by "/id" alone, whichever base it is written under.
  */
-function versionFame(
-  order: Map<string, number>,
-  key: string,
-  place: number,
-  onScreen: boolean,
-): number {
+function versionFame(order: Map<string, number>, key: string): number {
   for (const [after, list] of VERSION_FAME) {
-    const i = list.indexOf(key);
+    const i = list.findIndex((k) => (key[0] === "/" ? k.endsWith(key) : k === key));
     if (i !== -1) return order.get(after)! + (i + 1) / (list.length + 1);
   }
-  const base = order.get(key.split("/")[0]!)!;
-  return 70 + base * 1.5 + place * 12 + (onScreen ? 0 : 25);
+  throw new Error(`"${key}" has no place in content/version-fame.ts`);
 }
 
 /**
@@ -424,17 +416,15 @@ export function versionEntries(baseOrder: string[]): VersionEntry[] {
   return baseOrder.flatMap((baseId) => {
     const base = characterOf(baseId);
     if (!base) return [];
-    return (SHOWN_VERSIONS[baseId] ?? []).flatMap((v, place): VersionEntry[] => {
+    return (SHOWN_VERSIONS[baseId] ?? []).flatMap((v): VersionEntry[] => {
       if (!isNew(v)) {
         if (seen.has(v.existing) || links(v.existing, baseId) || !characterOf(v.existing))
           return [];
         seen.add(v.existing);
-        const fame = versionFame(
-          order,
-          `${baseId}/${v.existing}`,
-          place,
-          characterOf(v.existing)!.appearances.length > 0,
-        );
+        /* A person with a card of their own keeps their own place. */
+        const fame = VERSION_ONLY.has(v.existing)
+          ? versionFame(order, `/${v.existing}`)
+          : order.get(v.existing)!;
         return [{ base: baseId, key: v.existing, fame }];
       }
       const c = asVersion(base, v);
@@ -442,7 +432,7 @@ export function versionEntries(baseOrder: string[]): VersionEntry[] {
         {
           base: baseId,
           key: v.slug,
-          fame: versionFame(order, `${baseId}/${v.slug}`, place, v.titles.length > 0),
+          fame: versionFame(order, `${baseId}/${v.slug}`),
           form: {
             affiliation: c.affiliation,
             species: c.species,
