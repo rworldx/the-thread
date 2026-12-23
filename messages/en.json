@@ -547,7 +547,7 @@
     "notOnScreen": "Not on screen yet — this one is from the comics, and nothing in the {n} titles here has cast them.",
     "role": "Role",
     "bothListed": "{n} characters and versions",
-    "showVersions": "Show versions too",
+    "showVersions": "Show versions",
     "emptyFilter": "Nothing here with this filter.",
     "sortLabel": "Order",
     "sort": {

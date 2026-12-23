@@ -3130,19 +3130,54 @@ a.wtw-provider:focus-visible {
   align-items: center;
   gap: var(--space-1) var(--space-4);
 }
+/* An aside to the count, so it wears the count's size and soft ink: a small
+   outlined box and a thin tick, no fill. The label is the tap target. */
 .char-forms {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
-  min-block-size: 2.75rem;
+  min-block-size: 1.5rem;
+  font-size: var(--step-data);
+  font-weight: 400;
+  color: var(--color-ink-soft);
   cursor: pointer;
 }
+@media (pointer: coarse) {
+  .char-forms {
+    min-block-size: 2.75rem;
+  }
+}
 .char-forms input {
-  inline-size: 1.125rem;
-  block-size: 1.125rem;
+  appearance: none;
+  display: grid;
+  place-content: center;
+  inline-size: 0.75rem;
+  block-size: 0.75rem;
   margin: 0;
-  accent-color: var(--color-red-fill);
+  border: 1px solid currentColor;
+  border-radius: 3px;
   cursor: pointer;
+}
+.char-forms input:checked::before {
+  content: "";
+  inline-size: 0.1875rem;
+  block-size: 0.4375rem;
+  margin-block-end: 0.125rem;
+  border: solid var(--color-ink);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.char-forms:hover,
+.char-forms:has(:checked) {
+  color: var(--color-ink);
+}
+@media (forced-colors: active) {
+  .char-forms input {
+    appearance: auto;
+  }
+  .char-forms input::before {
+    content: none;
+  }
 }
 .char-empty {
   padding-block: var(--space-6);
