@@ -5,6 +5,11 @@ import {
   type NewVersion,
 } from "@/content/character-versions";
 import { VERSION_FAME } from "@/content/version-fame";
+import {
+  VERSION_MUTANT_CLASS,
+  VERSION_NAMES,
+  VERSION_SYMBIOTE_CLASS,
+} from "@/content/version-names";
 import { VERSION_TIES } from "@/content/version-ties";
 import { VERSION_ONLY } from "@/content/version-only";
 import { allCharacters, characterOf } from "@/lib/characters";
@@ -167,6 +172,23 @@ function teamsOf(base: Character, v: NewVersion): string[] {
   });
 }
 
+/** What a version is also called: see content/version-names.ts. A name its
+    title already says is left out. */
+export function versionNames(baseId: string, v: NewVersion): string[] {
+  const n = VERSION_NAMES[baseId];
+  if (!n) return [];
+  const all = n.only?.[v.slug] ?? [...(n.also?.[v.slug] ?? []), ...n.person];
+  const title = v.nameEn.toLowerCase();
+  return [...new Set(all)].filter((x) => !title.includes(x.toLowerCase()));
+}
+
+/** Its mutant class: the character's, while this form is still a mutant. */
+function versionMutantClass(base: Character, v: NewVersion) {
+  const own = VERSION_MUTANT_CLASS[`${base.id}/${v.slug}`];
+  if (own !== undefined) return own;
+  return v.species === "Mutant" ? base.mutantClass : null;
+}
+
 /**
  * THE PAGE AS THAT FORM: the base record with the version's own art, name,
  * abilities, origin and species, and only the titles this form is on screen
@@ -190,14 +212,14 @@ export function asVersion(base: Character, v: NewVersion): Character {
     ...base,
     nameEn: v.nameEn,
     nameAr: v.nameAr,
-    aliases: [],
+    aliases: versionNames(base.id, v),
     spoilerNames: [],
     category: v.category ?? base.category,
     species: v.species,
     affiliation: v.affiliation ?? teamsOf(base, v),
     related: v.related ?? base.related,
-    mutantClass: null,
-    symbioteClass: null,
+    mutantClass: versionMutantClass(base, v),
+    symbioteClass: VERSION_SYMBIOTE_CLASS[`${base.id}/${v.slug}`] ?? null,
     powers: v.powers,
     origin: v.origin,
     image: v.image,
@@ -355,6 +377,9 @@ export interface VersionEntry {
   form?: {
     affiliation: string[];
     species: string | null;
+    aliases: string[];
+    mutantClass: Character["mutantClass"];
+    symbioteClass: Character["symbioteClass"];
     magicSchools: string[];
     universe: string[];
     actors: string[];
@@ -421,6 +446,9 @@ export function versionEntries(baseOrder: string[]): VersionEntry[] {
           form: {
             affiliation: c.affiliation,
             species: c.species,
+            aliases: c.aliases,
+            mutantClass: c.mutantClass,
+            symbioteClass: c.symbioteClass,
             magicSchools: c.magicSchools,
             universe: c.universe,
             actors: [...new Set(c.portrayals.map((p) => p.actor))],

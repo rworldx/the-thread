@@ -20,6 +20,11 @@ import {
   versionSortRank,
 } from "@/lib/versions";
 import { powerRankOf } from "@/lib/power";
+import {
+  VERSION_MUTANT_CLASS,
+  VERSION_NAMES,
+  VERSION_SYMBIOTE_CLASS,
+} from "@/content/version-names";
 import { singleRecords } from "@/lib/version-choice";
 import { VERSION_FAME } from "@/content/version-fame";
 import { VERSION_ONLY } from "@/content/version-only";
@@ -189,6 +194,35 @@ describe("V. character versions", () => {
       for (const [key, f] of Object.entries(list))
         if (f.record)
           expect(Boolean(f.person), `${base}/${key}`).toBe(!VERSION_ONLY.has(f.record));
+  });
+
+  it("V7c every version has its names, and the classes that are its own", () => {
+    const keys = new Set(versionParams().map((v) => `${v.id}/${v.version}`));
+    for (const [base, list] of Object.entries(VERSIONS))
+      for (const v of list) if (!("existing" in v)) keys.add(`${base}/${v.slug}`);
+    /* Every base with a form is listed, and nothing listed is a leftover. */
+    for (const k of keys) expect(VERSION_NAMES[k.split("/")[0]!], k).toBeDefined();
+    for (const [base, n] of Object.entries(VERSION_NAMES))
+      for (const slug of [...Object.keys(n.also ?? {}), ...Object.keys(n.only ?? {})])
+        expect(keys.has(`${base}/${slug}`), `${base}/${slug}`).toBe(true);
+    for (const k of [...Object.keys(VERSION_MUTANT_CLASS), ...Object.keys(VERSION_SYMBIOTE_CLASS)])
+      expect(keys.has(k), k).toBe(true);
+    /* Whoever wears a symbiote says where it came from, and nobody else. */
+    for (const [base, list] of Object.entries(VERSIONS))
+      for (const v of list)
+        if (!("existing" in v))
+          expect(Boolean(VERSION_SYMBIOTE_CLASS[`${base}/${v.slug}`]), `${base}/${v.slug}`).toBe(
+            v.species.startsWith("Symbiote"),
+          );
+    const as = (b: string, s: string) => asVersion(characterOf(b)!, versionOf(b, s)!);
+    expect(as("legion", "dan-stevens")).toMatchObject({
+      aliases: ["David Haller"],
+      mutantClass: "omega",
+    });
+    expect(as("jean-grey", "white-phoenix").mutantClass).toBeNull();
+    expect(as("storm", "mohawk").mutantClass).toBeNull();
+    expect(as("deadpool", "dogpool").aliases).toEqual(["Mary Puppins"]);
+    expect(as("spider-man", "symbiote").symbioteClass).toBe("lineage");
   });
 
   it("V8 a mantle's other bearer brings their own team and connections", () => {

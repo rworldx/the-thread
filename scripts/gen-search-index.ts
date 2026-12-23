@@ -10,7 +10,8 @@
  *   npm run gen:search
  */
 
-import { SHOWN_VERSIONS as VERSIONS } from "../lib/versions";
+import { SHOWN_VERSIONS as VERSIONS, versionNames } from "../lib/versions";
+import { VERSION_NAMES } from "../content/version-names";
 import { writeFile } from "node:fs/promises";
 import { titles, posterOf, isAbsolutePoster, ratingsOf } from "../content/build";
 import { pathTo } from "../lib/graph";
@@ -122,7 +123,15 @@ const versionRows: SearchItem[] = Object.entries(VERSIONS).flatMap(([baseId, lis
             universe: base.universe[0] ?? "mcu",
             kind: "character" as const,
             image: v.image,
-            aliases: [],
+            /* Only the names that are this form's own ("Mary Puppins",
+               "Colonel America"). "Peter Parker" on nine rows would bury
+               Peter Parker. */
+            aliases: versionNames(baseId, v).filter(
+              (n) =>
+                n !== base.nameEn &&
+                !base.aliases.includes(n) &&
+                !VERSION_NAMES[baseId]!.person.includes(n),
+            ),
             pathLength: v.titles.length,
             minutes: null,
           },
