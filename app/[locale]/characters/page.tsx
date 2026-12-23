@@ -3,7 +3,7 @@ import { localeParams } from "@/lib/locales";
 import { shownCharacters, characterOf } from "@/lib/characters";
 import { powerRankOf, powerTierOf } from "@/lib/power";
 import { CharacterBrowser } from "@/app/components/character-browser";
-import { versionFaces } from "@/lib/versions";
+import { versionEntries, versionFaces } from "@/lib/versions";
 import { social } from "@/lib/page-meta";
 
 /**
@@ -129,7 +129,12 @@ export default async function CharactersPage({
        * client frame, and a skeleton that flashes for one frame is worse than
        * no skeleton at all.
        */}
-        <CharacterBrowser index={index} locale={locale} versions={versionFaces(locale)} />
+        <CharacterBrowser
+          index={index}
+          locale={locale}
+          versions={versionFaces(locale)}
+          forms={versionEntries(index.map((c) => c.id))}
+        />
     </main>
   );
 }

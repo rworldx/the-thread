@@ -78,10 +78,6 @@ const drafts: Record<string, VersionDraft[]> = {
       "slug": "falcon",
       "existing": "falcon"
     },
-    {
-      "slug": "captain-america",
-      "existing": "captain-america"
-    },
   ],
   "falcon": [
     {

@@ -6,6 +6,7 @@ import { allCharacters, characterOf } from "@/lib/characters";
 import { CHIPS } from "@/lib/character-filters";
 import { titles } from "@/content/build";
 import {
+  versionEntries,
   versionFaces,
   SHOWN_VERSIONS,
   asVersion,
@@ -80,6 +81,22 @@ describe("V. character versions", () => {
     expect(at("doctor-doom", "god-emperor")).toBeLessThan(
       at("mister-fantastic", "beyonder-powered"),
     );
+  });
+
+  it("V3d the Versions list holds every new form once, and each linked record once", () => {
+    const list = versionEntries(allCharacters.map((c) => c.id));
+    const faces = versionFaces("en");
+    const fresh = list.filter((e) => e.form).map((e) => `${e.base}/${e.key}`);
+    expect(new Set(fresh)).toEqual(new Set(versionParams().map((v) => `${v.id}/${v.version}`)));
+    expect(new Set(fresh).size).toBe(fresh.length);
+    for (const e of list) expect(faces[e.base]?.[e.key], `${e.base}/${e.key}`).toBeDefined();
+    const records = list.filter((e) => !e.form).map((e) => e.key);
+    expect(new Set(records).size).toBe(records.length);
+    expect(records).toContain("maestro");
+    expect(records).toContain("captain-america-sam-wilson");
+    /* Peers sharing a name, not forms of each other. */
+    for (const id of ["ant-man", "hank-pym", "wasp", "janet-van-dyne", "falcon"])
+      expect(records).not.toContain(id);
   });
 
   it("V4 a version page is the base in another form, with only its own titles", () => {

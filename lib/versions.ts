@@ -316,5 +316,62 @@ export function versionFaces(locale: string): Record<string, Record<string, Vers
   return out;
 }
 
+/** What the versions list needs of a form beyond its face. A form that is a
+    character of its own carries only its key: the grid has that record. */
+export interface VersionEntry {
+  base: string;
+  key: string;
+  form?: {
+    affiliation: string[];
+    species: string | null;
+    magicSchools: string[];
+    universe: string[];
+    actors: string[];
+    spiderVerse: boolean;
+    appearances: number;
+  };
+}
+
+/**
+ * EVERY FORM ONCE, for the characters page's Versions list: by base in the
+ * order given, then in menu order, so both run most known first. A record
+ * linked from two menus (Gwenpool) is listed at the first. Two records that
+ * list each other (Ant-Man and Hank Pym, Falcon and Sam Wilson's Captain
+ * America) are peers sharing a name, not forms, so that link is left out.
+ */
+export function versionEntries(baseOrder: string[]): VersionEntry[] {
+  const seen = new Set<string>();
+  const links = (a: string, b: string) =>
+    (SHOWN_VERSIONS[a] ?? []).some((v) => !isNew(v) && v.existing === b);
+  return baseOrder.flatMap((baseId) => {
+    const base = characterOf(baseId);
+    if (!base) return [];
+    return (SHOWN_VERSIONS[baseId] ?? []).flatMap((v): VersionEntry[] => {
+      if (!isNew(v)) {
+        if (seen.has(v.existing) || links(v.existing, baseId) || !characterOf(v.existing))
+          return [];
+        seen.add(v.existing);
+        return [{ base: baseId, key: v.existing }];
+      }
+      const c = asVersion(base, v);
+      return [
+        {
+          base: baseId,
+          key: v.slug,
+          form: {
+            affiliation: c.affiliation,
+            species: c.species,
+            magicSchools: c.magicSchools,
+            universe: c.universe,
+            actors: [...new Set(c.portrayals.map((p) => p.actor))],
+            spiderVerse: c.universe.includes("sony"),
+            appearances: c.appearances.length,
+          },
+        },
+      ];
+    });
+  });
+}
+
 /** The number of characters a rank is out of. */
 export const RANKED_COUNT = allCharacters.length;

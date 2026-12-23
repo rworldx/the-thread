@@ -546,6 +546,13 @@
     },
     "notOnScreen": "Not on screen yet — this one is from the comics, and nothing in the {n} titles here has cast them.",
     "role": "Role",
+    "versionsListed": "{n, plural, one {# version} other {# versions}}",
+    "showLabel": "Show",
+    "show": {
+      "characters": "Characters",
+      "versions": "Versions"
+    },
+    "emptyFilter": "Nothing here with this filter.",
     "sortLabel": "Order",
     "sort": {
       "fame": "Most known",

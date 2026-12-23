@@ -3184,6 +3184,13 @@ a.wtw-provider:focus-visible {
 .char-tile-meta {
   flex: none;
 }
+/* Whose form it is, under its name in the Versions list. */
+.char-tile-of {
+  display: block;
+  font-size: var(--step-data);
+  font-weight: 400;
+  color: var(--color-ink-soft);
+}
 
 /* The portrait, and the gap designed as a gap. */
 .portrait {

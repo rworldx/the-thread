@@ -11,7 +11,7 @@ import type { MutantClass } from "@/content/character-schema";
 import { dismissOnEnter } from "./keyboard";
 import { GROUPS, CHIPS } from "@/lib/character-filters";
 import { singleRecords, useVersionChoices } from "@/lib/version-choice";
-import type { VersionFace } from "@/lib/versions";
+import type { VersionEntry, VersionFace } from "@/lib/versions";
 
 /**
  * The grid, its chips and its search, in one client leaf.
@@ -55,6 +55,9 @@ export interface CharacterCard {
   power: number;
   /** 0 is strongest. The tier is the claim; the rank only breaks ties. */
   powerTier: number;
+  /** Set only on a card in the Versions list: its page, and whose form it is. */
+  href?: string;
+  of?: { id: string; name: string };
 }
 
 /* The chips themselves live in lib/character-filters.ts. */
@@ -81,33 +84,85 @@ const RETURN_KEY = "chars:return";
 const ALSO_FIND: Record<string, string> = { "mary-jane-watson": "mj" };
 
 /** Module-level, so the hook's mount effect runs once per mount. */
-const CHAR_DEFAULTS: { chip: string; q: string; sort: string } = {
+const CHAR_DEFAULTS: { show: string; chip: string; q: string; sort: string } = {
+  show: "characters",
   chip: "all",
   q: "",
   sort: "fame",
 };
 
+/** In the Versions list no card wears a pick: each form is its own card. */
+const NO_PICKS: Record<string, string> = {};
+
 export function CharacterBrowser({
-  index,
+  index: characters,
   locale,
   versions,
+  forms,
 }: {
   index: CharacterCard[];
   locale: string;
   /** Each base's forms, so a card can wear the one the reader picked. */
   versions: Record<string, Record<string, VersionFace>>;
+  /** Every form once, for the Versions list. */
+  forms: VersionEntry[];
 }) {
   const t = useTranslations("characters");
   const saved = useVersionChoices();
-  const choices = useMemo(
+  const picks = useMemo(
     () => singleRecords(saved, (b, k) => Boolean(versions[b]?.[k]?.record)),
     [saved, versions],
   );
   /* In the URL, so back restores it. See `lib/use-url-state.ts`. */
-  const [{ chip, q: query, sort }, set] = useUrlState(CHAR_DEFAULTS);
+  const [{ show, chip, q: query, sort }, set] = useUrlState(CHAR_DEFAULTS);
+  const listForms = show === "versions";
+  const choices = listForms ? NO_PICKS : picks;
+  const setShow = (v: string) => set({ show: v });
   const setChip = (v: string) => set({ chip: v });
   const setQuery = (v: string) => set({ q: v });
   const setSort = (v: string) => set({ sort: v });
+
+  /**
+   * THE VERSIONS AS CARDS OF THEIR OWN, the same shape as a character's, so
+   * every chip, sort and search below works on them unchanged. A form also
+   * answers to its character's names: "Thor" finds all of Thor's.
+   */
+  const index = useMemo(() => {
+    if (!listForms) return characters;
+    const byId = new Map(characters.map((c) => [c.id, c]));
+    return forms.flatMap(({ base, key, form }): CharacterCard[] => {
+      const of = byId.get(base);
+      const face = versions[base]?.[key];
+      if (!of || !face) return [];
+      const shared = {
+        id: `${base}/${key}`,
+        href: face.href,
+        of: { id: base, name: of.name },
+      };
+      const aliases = [of.name, of.nameEn, ...of.aliases];
+      if (!form) {
+        const own = byId.get(key);
+        return own ? [{ ...own, ...shared, aliases: [...own.aliases, ...aliases] }] : [];
+      }
+      return [
+        {
+          ...form,
+          ...shared,
+          name: face.name,
+          nameEn: face.nameEn,
+          aliases,
+          image: face.image,
+          category: face.category,
+          mutantClass: null,
+          symbioteClass: null,
+          performerOf: null,
+          baseImage: null,
+          power: face.sortRank,
+          powerTier: of.powerTier,
+        },
+      ];
+    });
+  }, [listForms, characters, forms, versions]);
 
   /**
    * NAMES, AND ALSO WHAT SOMEBODY IS.
@@ -159,7 +214,7 @@ export function CharacterBrowser({
             c.species ?? "",
             categoryOf(c),
             ...c.actors,
-            ALSO_FIND[c.id] ?? "",
+            ALSO_FIND[c.of?.id ?? c.id] ?? "",
             /* Squashed too, so "spiderman" and "msmarvel" both land. */
             squash(c.name),
             squash(c.nameEn),
@@ -179,7 +234,7 @@ export function CharacterBrowser({
         c.id,
         {
           card: forms([c.name, c.nameEn]),
-          other: forms([...c.aliases, ALSO_FIND[c.id] ?? ""]),
+          other: forms([...c.aliases, ALSO_FIND[c.of?.id ?? c.id] ?? ""]),
         },
       ]),
     );
@@ -347,6 +402,29 @@ export function CharacterBrowser({
             spellCheck={false}
           />
         </label>
+
+        {/* What the list is OF. Its own choice, so it combines with every
+            chip, sort and search rather than replacing one. */}
+        <div
+          className="char-sort"
+          role="radiogroup"
+          aria-label={t("showLabel")}
+          onKeyDown={onRadioKeys}
+        >
+          {(["characters", "versions"] as const).map((mode) => (
+            <button
+              key={mode}
+              type="button"
+              role="radio"
+              aria-checked={listForms === (mode === "versions")}
+              tabIndex={listForms === (mode === "versions") ? 0 : -1}
+              className="chip"
+              onClick={() => setShow(mode)}
+            >
+              {t(`show.${mode}`)}
+            </button>
+          ))}
+        </div>
 
         {/* Two states, so a segmented control rather than a select: both
             options are visible and switching is one tap, not three. */}
@@ -545,12 +623,14 @@ export function CharacterBrowser({
         </div>
 
         <p className="char-count tabular" role="status" aria-live="polite">
-          {t("count", { n: shown.length })}
+          {t(listForms ? "versionsListed" : "count", { n: shown.length })}
         </p>
       </div>
 
       {shown.length === 0 ? (
-        <p className="char-empty">{t("empty", { query })}</p>
+        <p className="char-empty">
+          {query.trim() === "" ? t("emptyFilter") : t("empty", { query })}
+        </p>
       ) : (
         <ul className="char-grid" role="list">
           {shown.map((c, i) => {
@@ -562,7 +642,7 @@ export function CharacterBrowser({
             <li key={c.id} data-char={c.id}>
               <Link
                 className="char-tile"
-                href={face ? face.href : `/${locale}/characters/${c.id}`}
+                href={face?.href ?? c.href ?? `/${locale}/characters/${c.id}`}
                 onClick={() => {
                   try {
                     sessionStorage.setItem(RETURN_KEY, c.id);
@@ -603,10 +683,14 @@ export function CharacterBrowser({
                   <Avatar src={c.image} name={c.name} />
                 )}
                 <span className="char-tile-body">
-                  <span className="char-tile-name">{face ? face.name : c.name}</span>
-                  <span className="char-tile-meta tabular">
-                    {c.appearances}
+                  <span className="char-tile-name">
+                    {face ? face.name : c.name}
+                    {c.of && <span className="char-tile-of">{c.of.name}</span>}
                   </span>
+                  {/* A comics form is in no title here, and a bare 0 says nothing. */}
+                  {(!c.of || c.appearances > 0) && (
+                    <span className="char-tile-meta tabular">{c.appearances}</span>
+                  )}
                 </span>
               </Link>
             </li>
