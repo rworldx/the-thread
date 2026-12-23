@@ -336,7 +336,7 @@ export function versionFaces(locale: string): Record<string, Record<string, Vers
   return out;
 }
 
-/** What the versions list needs of a form beyond its face. A form that is a
+/** What the characters page needs of a form beyond its face. A form that is a
     character of its own carries only its key: the grid has that record. */
 export interface VersionEntry {
   base: string;
@@ -353,7 +353,7 @@ export interface VersionEntry {
 }
 
 /**
- * EVERY FORM ONCE, for the characters page's Versions list: by base in the
+ * EVERY FORM ONCE, for the characters page with versions shown: by base in the
  * order given, then in menu order, so both run most known first. A record
  * linked from two menus (Gwenpool) is listed at the first. Two records that
  * list each other (Ant-Man and Hank Pym, Falcon and Sam Wilson's Captain

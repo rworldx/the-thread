@@ -3123,6 +3123,27 @@ a.wtw-provider:focus-visible {
 .char-count {
   margin: 0;
 }
+/* The count, and the box that adds every version to it. */
+.char-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-4);
+}
+.char-forms {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 2.75rem;
+  cursor: pointer;
+}
+.char-forms input {
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+  margin: 0;
+  accent-color: var(--color-red-fill);
+  cursor: pointer;
+}
 .char-empty {
   padding-block: var(--space-6);
   color: var(--color-ink-soft);
@@ -3184,7 +3205,7 @@ a.wtw-provider:focus-visible {
 .char-tile-meta {
   flex: none;
 }
-/* Whose form it is, under its name in the Versions list. */
+/* Whose form it is, under its name when versions are shown. */
 .char-tile-of {
   display: block;
   font-size: var(--step-data);

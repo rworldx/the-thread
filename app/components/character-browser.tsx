@@ -60,7 +60,7 @@ export interface CharacterCard {
   versionOnly?: boolean;
   /** 0 is strongest. The tier is the claim; the rank only breaks ties. */
   powerTier: number;
-  /** Set only on a card in the Versions list: its page, and whose form it is. */
+  /** Set only on a version's card: its page, and whose form it is. */
   href?: string;
   of?: { id: string; name: string; record?: string };
 }
@@ -99,9 +99,6 @@ const CHAR_DEFAULTS: { show: string; chip: string; q: string; sort: string } = {
 /** With the versions listed no card wears a pick: each form is its own card. */
 const NO_PICKS: Record<string, string> = {};
 
-/** What the list is of: the characters, them and every form, or the forms. */
-const SHOWS = ["characters", "all", "versions"] as const;
-
 /** Chips that ask for versions by name, so the characters list keeps them. */
 const VERSION_CHIPS = new Set(["loki-variants", "guardians-multiverse"]);
 
@@ -115,7 +112,7 @@ export function CharacterBrowser({
   locale: string;
   /** Each base's forms, so a card can wear the one the reader picked. */
   versions: Record<string, Record<string, VersionFace>>;
-  /** Every form once, for the Versions list. */
+  /** Every form once, for when versions are shown. */
   forms: VersionEntry[];
 }) {
   const t = useTranslations("characters");
@@ -126,11 +123,11 @@ export function CharacterBrowser({
   );
   /* In the URL, so back restores it. See `lib/use-url-state.ts`. */
   const [{ show, chip, q: query, sort }, set] = useUrlState(CHAR_DEFAULTS);
-  const mode = SHOWS.find((m) => m === show) ?? "characters";
-  const listForms = mode !== "characters";
+  /* Any other value counts as on, so a link saved from the old Versions
+     list still opens with the versions in it. */
+  const listForms = show !== CHAR_DEFAULTS.show;
   const choices = listForms ? NO_PICKS : picks;
   const looking = query.trim() !== "" || VERSION_CHIPS.has(chip);
-  const setShow = (v: string) => set({ show: v });
   const setChip = (v: string) => set({ chip: v });
   const setQuery = (v: string) => set({ q: v });
   const setSort = (v: string) => set({ sort: v });
@@ -143,7 +140,7 @@ export function CharacterBrowser({
   const index = useMemo(() => {
     /* Browsing shows people once. A search, or a chip that is about versions,
        is somebody looking for a form, and still finds it here. */
-    if (mode === "characters")
+    if (!listForms)
       return looking ? characters : characters.filter((c) => !c.versionOnly);
     const byId = new Map(characters.map((c) => [c.id, c]));
     const cards = forms.flatMap(({ base, key, form }): CharacterCard[] => {
@@ -187,8 +184,7 @@ export function CharacterBrowser({
         },
       ];
     });
-    if (mode === "versions") return cards;
-    /* Both: each character, then their own forms. Kate Bishop is in Hawkeye's
+    /* Each character, then their own forms. Kate Bishop is in Hawkeye's
        menu but is a person here already, so she is not repeated. */
     const own = new Set(characters.filter((c) => !c.versionOnly).map((c) => c.id));
     const formsOf = new Map<string, CharacterCard[]>();
@@ -200,7 +196,7 @@ export function CharacterBrowser({
     return characters
       .filter((c) => !c.versionOnly)
       .flatMap((c) => [c, ...(formsOf.get(c.id) ?? [])]);
-  }, [mode, looking, characters, forms, versions]);
+  }, [listForms, looking, characters, forms, versions]);
 
   /**
    * NAMES, AND ALSO WHAT SOMEBODY IS.
@@ -441,29 +437,6 @@ export function CharacterBrowser({
           />
         </label>
 
-        {/* What the list is OF. Its own choice, so it combines with every
-            chip, sort and search rather than replacing one. */}
-        <div
-          className="char-sort"
-          role="radiogroup"
-          aria-label={t("showLabel")}
-          onKeyDown={onRadioKeys}
-        >
-          {SHOWS.map((m) => (
-            <button
-              key={m}
-              type="button"
-              role="radio"
-              aria-checked={mode === m}
-              tabIndex={mode === m ? 0 : -1}
-              className="chip"
-              onClick={() => setShow(m)}
-            >
-              {t(`show.${m}`)}
-            </button>
-          ))}
-        </div>
-
         {/* Two states, so a segmented control rather than a select: both
             options are visible and switching is one tap, not three. */}
         <div
@@ -660,9 +633,21 @@ export function CharacterBrowser({
           })}
         </div>
 
-        <p className="char-count tabular" role="status" aria-live="polite">
-          {t(mode === "all" ? "bothListed" : listForms ? "versionsListed" : "count", { n: shown.length })}
-        </p>
+        <div className="char-foot">
+          <p className="char-count tabular" role="status" aria-live="polite">
+            {t(listForms ? "bothListed" : "count", { n: shown.length })}
+          </p>
+          <label className="char-forms">
+            <input
+              type="checkbox"
+              checked={listForms}
+              onChange={(e) =>
+                set({ show: e.target.checked ? "all" : CHAR_DEFAULTS.show })
+              }
+            />
+            {t("showVersions")}
+          </label>
+        </div>
       </div>
 
       {shown.length === 0 ? (
