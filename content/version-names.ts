@@ -63,7 +63,21 @@ export const VERSION_NAMES: Record<
     person: ["Norman Osborn", "Green Goblin"],
     only: { "spider-norman": ["Norman Osborn", "Spider-Man"] },
   },
-  "doctor-octopus": { person: ["Otto Octavius", "Doctor Octopus"] },
+  "doctor-octopus": {
+    person: ["Otto Octavius", "Doctor Octopus"],
+    also: { "ultimate-universe": ["Superior Spider-Man"], "superior-octopus": ["Elliot Tolliver"] },
+    only: {
+      "olivia-octavius": ["Liv Octavius", "Doctor Octopus"],
+      "lady-octopus": ["Carolyn Trainer", "Doctor Octopus"],
+    },
+  },
+  prowler: {
+    person: ["Aaron Davis", "Prowler"],
+    only: {
+      "earth-42": ["Miles G. Morales", "Prowler"],
+      "hobie-brown": ["Hobart Brown", "Prowler"],
+    },
+  },
   "invisible-woman": { person: ["Sue Storm", "Susan Storm", "Invisible Woman"] },
   "human-torch": { person: ["Johnny Storm"] },
   "the-thing": { person: ["Ben Grimm", "The Thing"] },

@@ -242,10 +242,13 @@ export const VERSION_TIES: string[][] = [
     "spider-man/the-other",
     "spider-man/iron-spider",
     "spider-man/six-arms",
+    "prowler/iron-spider",
   ],
   [
     "spider-man/man-spider",
+    "doctor-octopus/superior-octopus",
     "doctor-octopus/superior-spider-man",
+    "doctor-octopus/ultimate-universe",
   ],
   [
     "green-goblin/spider-man",
@@ -396,5 +399,15 @@ export const VERSION_TIES: string[][] = [
   [
     "talos/party-thor",
     "war-machine/raava",
+  ],
+  [
+    "doctor-octopus/marvels-spider-man",
+    "doctor-octopus/spider-man-2",
+    "doctor-octopus/olivia-octavius",
+    "doctor-octopus/lady-octopus",
+  ],
+  [
+    "prowler/hobie-brown",
+    "prowler/mcu",
   ],
 ];

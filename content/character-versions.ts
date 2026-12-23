@@ -3305,6 +3305,321 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+    {
+      "slug": "spider-man-2",
+      "affiliation": [],
+      "nameEn": "Doctor Octopus (Spider-Man 2)",
+      "nameAr": "دكتور أوكتوبوس (سبايدر مان 2)",
+      "image": "/art/doctor-octopus-molina.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Four arms fused to his spine, each with a mind",
+          "ar": "أربع أذرع ملتحمة بعموده الفقري، تفكّر بنفسها"
+        },
+        {
+          "en": "Climbs buildings and tears open vaults",
+          "ar": "يتسلق المباني ويمزّق أبواب الخزائن"
+        },
+        {
+          "en": "Fights Spider-Man evenly on a moving train",
+          "ar": "يقاتل سبايدر مان ندًّا لند على قطار مسرع"
+        },
+        {
+          "en": "A genius of nuclear fusion",
+          "ar": "عبقري في الاندماج النووي"
+        },
+        {
+          "en": "Still a good man once the arms are quiet",
+          "ar": "يبقى رجلًا طيبًا حين تصمت الأذرع"
+        }
+      ],
+      "origin": {
+        "en": "Peter's hero, a warm and funny scientist until his fusion demonstration killed his wife and welded the arms to his back. With the chip that kept them in check burned out, they began to talk him into finishing the machine.",
+        "ar": "قدوة بيتر، عالم ودود ومرح إلى أن قتلت تجربة الاندماج زوجته ولحمت الأذرع بظهره. احترقت الشريحة التي كانت تكبحها، فأخذت الأذرع تقنعه بأن يكمل الآلة."
+      },
+      "titles": [
+        "spider-man-2",
+        "spider-man-no-way-home"
+      ],
+      "placement": {
+        "below": "doctor-octopus"
+      },
+      "related": [
+        {
+          "id": "spider-man-tobey",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "olivia-octavius",
+      "affiliation": [],
+      "nameEn": "Olivia Octavius",
+      "nameAr": "أوليفيا أوكتافيوس",
+      "image": "/art/doctor-octopus-olivia.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Four soft, inflatable arms",
+          "ar": "أربع أذرع لينة قابلة للنفخ"
+        },
+        {
+          "en": "Hides the whole rig under a lab coat",
+          "ar": "تخفي العتاد كله تحت معطف المختبر"
+        },
+        {
+          "en": "Runs Alchemax and its science",
+          "ar": "تدير ألكيماكس وعلومها"
+        },
+        {
+          "en": "Built a collider that opens other universes",
+          "ar": "بنت مصادمًا يفتح أكوانًا أخرى"
+        }
+      ],
+      "origin": {
+        "en": "Miles takes her for a cheerful scientist until the glasses go down and the arms come out. She runs the Kingpin's collider and has fought her world's Spider-Man for years. Her friends call her Liv; her enemies call her Doc Ock.",
+        "ar": "يظنها مايلز عالِمة مرحة إلى أن تُنزل نظارتها وتخرج الأذرع. تدير مصادم كينغ بن وقاتلت سبايدر مان عالمها سنوات. أصدقاؤها ينادونها ليف، وأعداؤها دوك أوك."
+      },
+      "titles": [
+        "spider-man-into-the-spider-verse"
+      ],
+      "placement": {
+        "below": "doctor-octopus"
+      },
+      "related": [
+        {
+          "id": "miles-morales",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "marvels-spider-man",
+      "affiliation": [
+        "Sinister Six"
+      ],
+      "nameEn": "Doctor Octopus (Marvel's Spider-Man game)",
+      "nameAr": "دكتور أوكتوبوس (لعبة سبايدر مان)",
+      "image": "/art/doctor-octopus-game.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Four arms steered straight from his mind",
+          "ar": "أربع أذرع يحرّكها عقله مباشرة"
+        },
+        {
+          "en": "Beat Spider-Man with the Sinister Six",
+          "ar": "هزم سبايدر مان مع الستة الأشرار"
+        },
+        {
+          "en": "Knows that Peter is Spider-Man",
+          "ar": "يعرف أن بيتر هو سبايدر مان"
+        },
+        {
+          "en": "A genius of neural prosthetics",
+          "ar": "عبقري في الأطراف الصناعية العصبية"
+        }
+      ],
+      "origin": {
+        "en": "Peter's boss and closest thing to a father in the game. A disease is taking his hands, so he builds arms wired to his brain, skips the safety work, and turns on the city to ruin Norman Osborn.",
+        "ar": "رئيس بيتر في العمل وأقرب الناس إلى أبٍ له في اللعبة. يسلبه المرض يديه، فيبني أذرعًا موصولة بدماغه ويتجاهل إجراءات السلامة، ثم ينقلب على المدينة ليدمّر نورمان أوزبورن."
+      },
+      "titles": [],
+      "placement": {
+        "below": "doctor-octopus"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "superior-octopus",
+      "affiliation": [
+        "HYDRA"
+      ],
+      "category": "antihero",
+      "nameEn": "The Superior Octopus",
+      "nameAr": "الأخطبوط المتفوّق",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/50/Superior_Octopus_Vol_1_1_Textless.jpg/revision/latest?cb=20181003050953",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "A young body cloned from Otto and Peter",
+          "ar": "جسد شاب مستنسخ من أوتو وبيتر"
+        },
+        {
+          "en": "New arms that emit sonic blasts",
+          "ar": "أذرع جديدة تطلق موجات صوتية"
+        },
+        {
+          "en": "Ink shooters that blind his enemies",
+          "ar": "قاذفات حبر تعمي خصومه"
+        },
+        {
+          "en": "Hydra's soldiers and money behind him",
+          "ar": "جنود هايدرا وأموالها من ورائه"
+        },
+        {
+          "en": "All of Otto's genius",
+          "ar": "عبقرية أوتو كاملة"
+        }
+      ],
+      "origin": {
+        "en": "Otto moves his mind into a clone made from his genes and Spider-Man's, then joins Hydra to bring down Parker Industries. After Hydra falls he takes his new body to San Francisco and tries being a hero again.",
+        "ar": "ينقل أوتو عقله إلى نسخة صُنعت من جيناته وجينات سبايدر مان، ثم ينضم إلى هايدرا ليسقط شركة باركر. وبعد سقوط هايدرا يمضي بجسده الجديد إلى سان فرانسيسكو ويجرّب البطولة ثانيةً."
+      },
+      "titles": [],
+      "placement": {
+        "below": "spider-man"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "nameEn": "Ultimate Doctor Octopus",
+      "nameAr": "دكتور أوكتوبوس ألتيميت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/80/Ultimate_Spider-Man_Vol_1_55_Textless.jpg/revision/latest?cb=20160516133520",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Controls metal with his mind",
+          "ar": "يتحكم في المعدن بعقله"
+        },
+        {
+          "en": "Moves his arms from miles away",
+          "ar": "يحرّك أذرعه من على بعد أميال"
+        },
+        {
+          "en": "The arms change shape on command",
+          "ar": "تغيّر الأذرع شكلها بأمره"
+        },
+        {
+          "en": "Cloned Spider-Man several times over",
+          "ar": "استنسخ سبايدر مان مرات عدة"
+        }
+      ],
+      "origin": {
+        "en": "Norman Osborn's lab assistant and a spy for his rival, caught in the explosion that made the Green Goblin. The arms were grafted onto his body, and in time it turned out that the metal itself was obeying him.",
+        "ar": "مساعد نورمان أوزبورن في المختبر وجاسوس لمنافسه، أصابه الانفجار نفسه الذي صنع الغوبلن الأخضر. التحمت الأذرع بجسده، ثم تبيّن مع الوقت أن المعدن نفسه يطيعه."
+      },
+      "titles": [],
+      "placement": {
+        "above": "doctor-octopus"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "lady-octopus",
+      "affiliation": [],
+      "nameEn": "Lady Octopus (Carolyn Trainer)",
+      "nameAr": "ليدي أوكتوبوس (كارولين ترينر)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/36/Carolyn_Trainer_%28Earth-616%29_from_Sinister_War_Vol_1_4_Handbook_Variant_cover_001.jpg/revision/latest?cb=20210903213419",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Four arms identical to Otto's",
+          "ar": "أربع أذرع مطابقة لأذرع أوتو"
+        },
+        {
+          "en": "A personal force field",
+          "ar": "حقل قوة شخصي"
+        },
+        {
+          "en": "Strikes out from inside the shield",
+          "ar": "تضرب من داخل الدرع"
+        },
+        {
+          "en": "Helped bring Otto back from the dead",
+          "ar": "ساعدت في إعادة أوتو من الموت"
+        }
+      ],
+      "origin": {
+        "en": "Otto's adoring student, who took the arms and the name Doctor Octopus when Kaine killed him. She helped to raise him from the dead, gave everything back, and later went into business with the all-female Syndicate.",
+        "ar": "تلميذة أوتو المعجبة به، أخذت الأذرع ولقب دكتور أوكتوبوس حين قتله كين. ساعدت في إحيائه وأعادت إليه كل شيء، ثم انضمت لاحقًا إلى «السنديكيت»، وهي عصابة كل أعضائها نساء."
+      },
+      "titles": [],
+      "placement": {
+        "below": "doctor-octopus"
+      },
+      "related": [
+        {
+          "id": "kaine",
+          "kind": "enemy"
+        },
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate-universe",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Otto Octavius (new Ultimate Universe)",
+      "nameAr": "أوتو أوكتافيوس (كون ألتيميت الجديد)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b3/Otto_Octavius_%28Earth-6160%29_from_Ultimate_Spider-Man_Vol_3_9_001.jpg/revision/latest?cb=20240925031017",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Gave himself spider powers in the lab",
+          "ar": "منح نفسه قدرات العنكبوت في المختبر"
+        },
+        {
+          "en": "Mechanical arms and web-shooters together",
+          "ar": "أذرع آلية وقاذفات شباك معًا"
+        },
+        {
+          "en": "Drops off buildings and lands unhurt",
+          "ar": "يقفز من المباني ويهبط سالمًا"
+        },
+        {
+          "en": "Turns Stark technology into armour",
+          "ar": "يحوّل تقنية ستارك إلى دروع"
+        }
+      ],
+      "origin": {
+        "en": "An Oscorp scientist who is on the right side for once. He opens Howard Stark's hidden files, builds Harry Osborn's armour from what he finds, and ends up swinging through New York as a second Spider-Man.",
+        "ar": "عالم في أوسكورب يقف هذه المرة في الصف الصحيح. يفتح ملفات هوارد ستارك المخفية ويبني منها درع هاري أوزبورن، ثم ينتهي به الأمر متأرجحًا في نيويورك سبايدر مان ثانيًا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "spider-man"
+      },
+      "related": [
+        {
+          "id": "harry-osborn",
+          "kind": "ally"
+        },
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        }
+      ]
+    },
   ],
   "invisible-woman": [
     {
@@ -12183,6 +12498,185 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "psylocke"
       }
+    },
+  ],
+  "prowler": [
+    {
+      "slug": "earth-42",
+      "affiliation": [],
+      "category": "antivillain",
+      "nameEn": "The Prowler of Earth-42 (Miles G. Morales)",
+      "nameAr": "متربّص الأرض-42 (مايلز ج. موراليس)",
+      "image": "/art/prowler-earth-42.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Clawed gauntlets that hit like a truck",
+          "ar": "قفازات بمخالب تضرب كالشاحنة"
+        },
+        {
+          "en": "A powerful armoured suit and mask",
+          "ar": "بذلة مدرّعة قوية وقناع"
+        },
+        {
+          "en": "Trained by his uncle Aaron",
+          "ar": "درّبه عمّه آرون"
+        },
+        {
+          "en": "Miles's face, with no spider powers",
+          "ar": "وجه مايلز، بلا قدرات العنكبوت"
+        }
+      ],
+      "origin": {
+        "en": "The spider meant for this Miles was pulled into another universe and bit someone else. His city never got a Spider-Man, his father died, and he put on the Prowler suit with his uncle Aaron at his side.",
+        "ar": "العنكبوت الذي كان مقدّرًا لمايلز هذا سُحب إلى كون آخر ولدغ غيره. لم يكن لمدينته سبايدر مان قط، ومات أبوه، فارتدى بذلة المتربّص وإلى جانبه عمّه آرون."
+      },
+      "titles": [
+        "spider-man-across-the-spider-verse",
+        "spider-man-beyond-the-spider-verse"
+      ],
+      "placement": {
+        "above": "prowler"
+      },
+      "related": [
+        {
+          "id": "miles-morales",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "hobie-brown",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Hobie Brown, the first Prowler",
+      "nameAr": "هوبي براون، المتربّص الأول",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a3/Prowler_Vol_2_1_Classic_Variant_Textless.jpg/revision/latest?cb=20180123200859",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Steel claws made for climbing walls",
+          "ar": "مخالب فولاذية صُنعت لتسلّق الجدران"
+        },
+        {
+          "en": "Wrist cartridges full of sleeping gas",
+          "ar": "خراطيش في المعصم مليئة بغاز منوّم"
+        },
+        {
+          "en": "A genius inventor with no degree",
+          "ar": "مخترع عبقري بلا شهادة"
+        },
+        {
+          "en": "An Olympic-level acrobat",
+          "ar": "لاعب أكروبات بمستوى أولمبي"
+        },
+        {
+          "en": "Good enough to pass for Spider-Man",
+          "ar": "بارع بما يكفي لينتحل دور سبايدر مان"
+        }
+      ],
+      "origin": {
+        "en": "A window washer who turned his own climbing gear into a burglar's costume, and gave up crime almost at once when Spider-Man let him go. He has been a friend ever since, and has worn Spider-Man's mask to protect Peter's secret.",
+        "ar": "منظّف نوافذ حوّل عدّة التسلق التي اخترعها إلى زيّ لص، ثم ترك الجريمة سريعًا بعدما أخلى سبايدر مان سبيله. صار صديقًا له منذ ذلك الحين، وارتدى قناع سبايدر مان ليحمي سرّ بيتر."
+      },
+      "titles": [
+        "spider-man-1994"
+      ],
+      "placement": {
+        "below": "prowler"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "iron-spider",
+      "affiliation": [
+        "Sinister Six"
+      ],
+      "category": "villain",
+      "nameEn": "Aaron Davis, the Iron Spider",
+      "nameAr": "آرون ديفيس، آيرون سبايدر",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/33/Spider-Man_Vol_2_235_Textless.jpg/revision/latest?cb=20170919191552",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "An Iron Spider armour built by Tony Stark",
+          "ar": "درع آيرون سبايدر من صنع توني ستارك"
+        },
+        {
+          "en": "Long mechanical spider legs",
+          "ar": "أرجل عنكبوت آلية طويلة"
+        },
+        {
+          "en": "Flies, and shrugs off heavy hits",
+          "ar": "يطير ويتحمّل الضربات الثقيلة"
+        },
+        {
+          "en": "Leads his own Sinister Six",
+          "ar": "يقود نسخته من الستة الأشرار"
+        },
+        {
+          "en": "Knocked Spider-Man out cold",
+          "ar": "أفقد سبايدر مان وعيه"
+        }
+      ],
+      "origin": {
+        "en": "Alive again after the multiverse was rebuilt, Miles's uncle bought a stolen Iron Spider suit on the black market and gathered a new Sinister Six to steal a S.H.I.E.L.D. Helicarrier. He later sold the armour back to Tony Stark.",
+        "ar": "عاد عمّ مايلز حيًّا بعد إعادة بناء الأكوان، فاشترى درع آيرون سبايدر من السوق السوداء وجمع ستة أشرار جددًا لسرقة حاملة طائرات شيلد. ثم باع الدرع لاحقًا لتوني ستارك."
+      },
+      "titles": [],
+      "placement": {
+        "below": "miles-morales"
+      },
+      "related": [
+        {
+          "id": "miles-morales",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "mcu",
+      "affiliation": [],
+      "category": "supporting",
+      "nameEn": "Aaron Davis (MCU)",
+      "nameAr": "آرون ديفيس (عالم مارفل السينمائي)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/02/Aaron_Davis_%28Earth-199999%29_from_Spider-Man_Homecoming_001.png/revision/latest?cb=20170706112435",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "No suit yet, and no powers",
+          "ar": "بلا بذلة بعد، وبلا قدرات"
+        },
+        {
+          "en": "Knows who sells what in the neighbourhood",
+          "ar": "يعرف من يبيع ماذا في الحي"
+        },
+        {
+          "en": "Calm with a superhero in his face",
+          "ar": "هادئ وبطل خارق في وجهه"
+        }
+      ],
+      "origin": {
+        "en": "The man in the car park who came to buy a gun, thought better of the alien ones, and told Spider-Man where to look. He has a nephew in the neighbourhood and does not want those weapons on his streets.",
+        "ar": "الرجل في موقف السيارات الذي جاء ليشتري سلاحًا، فلم تعجبه الأسلحة الفضائية، ودلّ سبايدر مان على وجهته. له ابن أخ في الحي ولا يريد تلك الأسلحة في شوارعه."
+      },
+      "titles": [
+        "spider-man-homecoming"
+      ],
+      "placement": {
+        "below": "prowler"
+      },
+      "related": [
+        {
+          "id": "spider-man-tom",
+          "kind": "ally"
+        }
+      ]
     },
   ],
   "punisher": [

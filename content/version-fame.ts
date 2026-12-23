@@ -92,7 +92,11 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "doctor-octopus",
     [
+      "doctor-octopus/spider-man-2",
       "doctor-octopus/superior-spider-man",
+      "doctor-octopus/olivia-octavius",
+      "doctor-octopus/marvels-spider-man",
+      "prowler/earth-42",
     ],
   ],
   [
@@ -508,6 +512,13 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "talos",
     [
+      "prowler/hobie-brown",
+      "doctor-octopus/superior-octopus",
+      "prowler/mcu",
+      "doctor-octopus/ultimate",
+      "doctor-octopus/lady-octopus",
+      "prowler/iron-spider",
+      "doctor-octopus/ultimate-universe",
       "spider-woman/veranke",
       "talos/untamed",
       "captain-america/skrull",
