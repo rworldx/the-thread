@@ -548,9 +548,11 @@
     "role": "الدور",
     "versionsListed": "{n, plural, zero {لا نسخ} one {نسخة واحدة} two {نسختان} few {# نسخ} many {# نسخة} other {# نسخة}}",
     "showLabel": "اعرض",
+    "bothListed": "{n} بين شخصية ونسخة",
     "show": {
       "characters": "الشخصيات",
-      "versions": "النسخ"
+      "all": "مع النسخ",
+      "versions": "النسخ فقط"
     },
     "emptyFilter": "لا شيء هنا بهذا التصنيف.",
     "sortLabel": "الترتيب",

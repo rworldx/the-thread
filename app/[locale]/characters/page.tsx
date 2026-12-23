@@ -3,7 +3,8 @@ import { localeParams } from "@/lib/locales";
 import { shownCharacters, characterOf } from "@/lib/characters";
 import { powerRankOf, powerTierOf } from "@/lib/power";
 import { CharacterBrowser } from "@/app/components/character-browser";
-import { versionEntries, versionFaces } from "@/lib/versions";
+import { RANKED_COUNT, rankOf, versionEntries, versionFaces } from "@/lib/versions";
+import { VERSION_ONLY } from "@/content/version-only";
 import { social } from "@/lib/page-meta";
 
 /**
@@ -45,7 +46,7 @@ async function baseMetadata({
   const t = await getTranslations({ locale, namespace: "characters" });
   return {
     title: t("metaTitle"),
-    description: t("metaDescription", { n: shownCharacters.length }),
+    description: t("metaDescription", { n: RANKED_COUNT }),
   };
 }
 
@@ -107,6 +108,8 @@ export default async function CharactersPage({
     /* See lib/power.ts. The RANK sorts and the TIER is what the ranking
        actually claims; both travel so the grid never has to recompute them. */
     power: powerRankOf(c.id),
+    rank: rankOf(c.id),
+    versionOnly: VERSION_ONLY.has(c.id),
     powerTier: powerTierOf(c.id),
   }));
 
@@ -114,7 +117,7 @@ export default async function CharactersPage({
     <main id="main" tabIndex={-1} className="characters-page">
       <header className="page-head">
         <h1>{t("heading")}</h1>
-        <p className="page-lede">{t("lede", { count: index.length.toLocaleString("en") })}</p>
+        <p className="page-lede">{t("lede", { count: RANKED_COUNT.toLocaleString("en") })}</p>
       </header>
       {/**
        * SUSPENSE, because the browser below reads `useSearchParams`.

@@ -5,6 +5,7 @@ import {
   type NewVersion,
 } from "@/content/character-versions";
 import { VERSION_TIES } from "@/content/version-ties";
+import { VERSION_ONLY } from "@/content/version-only";
 import { allCharacters, characterOf } from "@/lib/characters";
 import { titles as allTitles } from "@/content/build";
 
@@ -93,13 +94,32 @@ export function versionOf(baseId: string, slug: string): NewVersion | null {
  * move, so the number answers "where would this form sit", not "who drops".
  */
 export function versionRank(v: NewVersion): number {
-  const p = v.placement;
-  return "above" in p ? powerRankOf(p.above) : powerRankOf(p.below) + 1;
+  return placeOf(versionSortRank(v));
 }
 
-/** The gap a form falls in: the number of characters ranked above it. */
+/** The raw positions of the characters the ranking counts, strongest first. */
+const counted = allCharacters
+  .filter((c) => !VERSION_ONLY.has(c.id))
+  .map((c) => powerRankOf(c.id))
+  .sort((a, b) => a - b);
+
+/** A sort position as the number readers see: one more than the characters
+    above it, leaving out the records that are only somebody's version. */
+function placeOf(sortRank: number): number {
+  let n = 0;
+  while (n < counted.length && counted[n]! < sortRank) n++;
+  return n + 1;
+}
+
+/** A character's place in the ranking, as shown. */
+export function rankOf(id: string): number {
+  return placeOf(powerRankOf(id));
+}
+
+/** The gap a form falls in: the number of records ranked above it. */
 export function versionGap(v: NewVersion): number {
-  return versionRank(v) - 1;
+  const p = v.placement;
+  return "above" in p ? powerRankOf(p.above) - 1 : powerRankOf(p.below);
 }
 
 /** How far into its gap each form sits, 0 to 1. Forms that share a gap are
@@ -229,7 +249,7 @@ export function switcherFor(
       nameEn: base.nameEn,
       nameAr: base.nameAr,
       image: base.image,
-      rank: powerRankOf(base.id),
+      rank: rankOf(base.id),
       sortRank: powerRankOf(base.id),
       category: base.category,
       current: id === baseId && !slug,
@@ -257,7 +277,7 @@ export function switcherFor(
         nameEn: c.nameEn,
         nameAr: c.nameAr,
         image: c.image,
-        rank: powerRankOf(c.id),
+        rank: rankOf(c.id),
         sortRank: powerRankOf(c.id),
         category: c.category,
         current: id === c.id,
@@ -374,4 +394,4 @@ export function versionEntries(baseOrder: string[]): VersionEntry[] {
 }
 
 /** The number of characters a rank is out of. */
-export const RANKED_COUNT = allCharacters.length;
+export const RANKED_COUNT = counted.length;

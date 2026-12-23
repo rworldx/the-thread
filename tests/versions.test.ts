@@ -10,6 +10,8 @@ import {
   versionFaces,
   SHOWN_VERSIONS,
   asVersion,
+  RANKED_COUNT,
+  rankOf,
   switcherFor,
   versionOf,
   versionParams,
@@ -18,6 +20,7 @@ import {
   versionSortRank,
 } from "@/lib/versions";
 import { powerRankOf } from "@/lib/power";
+import { VERSION_ONLY } from "@/content/version-only";
 import { VERSION_TIES } from "@/content/version-ties";
 
 const titleIds = new Set(titles.map((t) => t.id));
@@ -97,6 +100,24 @@ describe("V. character versions", () => {
     /* Peers sharing a name, not forms of each other. */
     for (const id of ["ant-man", "hank-pym", "wasp", "janet-van-dyne", "falcon"])
       expect(records).not.toContain(id);
+  });
+
+  it("V3e a record that is only a version is in a menu, and the ranking skips it", () => {
+    const linked = new Set(
+      Object.values(SHOWN_VERSIONS).flatMap((l) =>
+        l.flatMap((v) => ("existing" in v ? [v.existing] : [])),
+      ),
+    );
+    for (const id of VERSION_ONLY) {
+      expect(characterOf(id), id).toBeDefined();
+      expect(linked.has(id), `${id} is in no menu`).toBe(true);
+    }
+    const ranks = allCharacters
+      .filter((c) => !VERSION_ONLY.has(c.id))
+      .map((c) => rankOf(c.id))
+      .sort((a, b) => a - b);
+    expect(ranks).toEqual(Array.from({ length: RANKED_COUNT }, (_, i) => i + 1));
+    expect(RANKED_COUNT).toBe(allCharacters.length - VERSION_ONLY.size);
   });
 
   it("V4 a version page is the base in another form, with only its own titles", () => {

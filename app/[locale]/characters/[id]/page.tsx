@@ -22,7 +22,6 @@ import { imageSources } from "@/image-loader";
 import type { RelationKind } from "@/content/character-schema";
 import { social } from "@/lib/page-meta";
 import { VersionPicker } from "@/app/components/version-picker";
-import { powerRankOf } from "@/lib/power";
 import {
   asVersion,
   baseIdOf,
@@ -31,6 +30,7 @@ import {
   versionOf,
   versionRank,
   RANKED_COUNT,
+  rankOf,
 } from "@/lib/versions";
 
 /**
@@ -117,7 +117,7 @@ export async function renderCharacter(
   const version = versionSlug ? versionOf(id, versionSlug) : null;
   if (versionSlug && !version) notFound();
   const c = version ? asVersion(base, version) : base;
-  const rank = version ? versionRank(version) : powerRankOf(c.id);
+  const rank = version ? versionRank(version) : rankOf(c.id);
   const switcher = switcherFor(locale, id, versionSlug, menuBase);
   const anchor = version
     ? characterOf(

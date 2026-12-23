@@ -51,13 +51,18 @@ export interface CharacterCard {
       actor, so the split takes its two halves from different places. */
   baseImage: string | null;
   appearances: number;
-  /** 1 is strongest, unique across the corpus. See lib/power.ts. */
+  /** 1 is strongest, unique across the corpus. Only for sorting. */
   power: number;
+  /** The place readers see, which counts characters and not versions. */
+  rank: number;
+  /** The same person as another character, in another form: a card only when
+      looked for. See content/version-only.ts. */
+  versionOnly?: boolean;
   /** 0 is strongest. The tier is the claim; the rank only breaks ties. */
   powerTier: number;
   /** Set only on a card in the Versions list: its page, and whose form it is. */
   href?: string;
-  of?: { id: string; name: string };
+  of?: { id: string; name: string; record?: string };
 }
 
 /* The chips themselves live in lib/character-filters.ts. */
@@ -91,8 +96,14 @@ const CHAR_DEFAULTS: { show: string; chip: string; q: string; sort: string } = {
   sort: "fame",
 };
 
-/** In the Versions list no card wears a pick: each form is its own card. */
+/** With the versions listed no card wears a pick: each form is its own card. */
 const NO_PICKS: Record<string, string> = {};
+
+/** What the list is of: the characters, them and every form, or the forms. */
+const SHOWS = ["characters", "all", "versions"] as const;
+
+/** Chips that ask for versions by name, so the characters list keeps them. */
+const VERSION_CHIPS = new Set(["loki-variants", "guardians-multiverse"]);
 
 export function CharacterBrowser({
   index: characters,
@@ -115,8 +126,10 @@ export function CharacterBrowser({
   );
   /* In the URL, so back restores it. See `lib/use-url-state.ts`. */
   const [{ show, chip, q: query, sort }, set] = useUrlState(CHAR_DEFAULTS);
-  const listForms = show === "versions";
+  const mode = SHOWS.find((m) => m === show) ?? "characters";
+  const listForms = mode !== "characters";
   const choices = listForms ? NO_PICKS : picks;
+  const looking = query.trim() !== "" || VERSION_CHIPS.has(chip);
   const setShow = (v: string) => set({ show: v });
   const setChip = (v: string) => set({ chip: v });
   const setQuery = (v: string) => set({ q: v });
@@ -128,9 +141,12 @@ export function CharacterBrowser({
    * answers to its character's names: "Thor" finds all of Thor's.
    */
   const index = useMemo(() => {
-    if (!listForms) return characters;
+    /* Browsing shows people once. A search, or a chip that is about versions,
+       is somebody looking for a form, and still finds it here. */
+    if (mode === "characters")
+      return looking ? characters : characters.filter((c) => !c.versionOnly);
     const byId = new Map(characters.map((c) => [c.id, c]));
-    return forms.flatMap(({ base, key, form }): CharacterCard[] => {
+    const cards = forms.flatMap(({ base, key, form }): CharacterCard[] => {
       const of = byId.get(base);
       const face = versions[base]?.[key];
       if (!of || !face) return [];
@@ -142,7 +158,15 @@ export function CharacterBrowser({
       const aliases = [of.name, of.nameEn, ...of.aliases];
       if (!form) {
         const own = byId.get(key);
-        return own ? [{ ...own, ...shared, aliases: [...own.aliases, ...aliases] }] : [];
+        if (!own) return [];
+        return [
+          {
+            ...own,
+            ...shared,
+            of: { ...shared.of, record: key },
+            aliases: [...own.aliases, ...aliases],
+          },
+        ];
       }
       return [
         {
@@ -158,11 +182,25 @@ export function CharacterBrowser({
           performerOf: null,
           baseImage: null,
           power: face.sortRank,
+          rank: face.rank,
           powerTier: of.powerTier,
         },
       ];
     });
-  }, [listForms, characters, forms, versions]);
+    if (mode === "versions") return cards;
+    /* Both: each character, then their own forms. Kate Bishop is in Hawkeye's
+       menu but is a person here already, so she is not repeated. */
+    const own = new Set(characters.filter((c) => !c.versionOnly).map((c) => c.id));
+    const formsOf = new Map<string, CharacterCard[]>();
+    for (const card of cards) {
+      const { id, record } = card.of!;
+      if (record && own.has(record)) continue;
+      formsOf.set(id, [...(formsOf.get(id) ?? []), card]);
+    }
+    return characters
+      .filter((c) => !c.versionOnly)
+      .flatMap((c) => [c, ...(formsOf.get(c.id) ?? [])]);
+  }, [mode, looking, characters, forms, versions]);
 
   /**
    * NAMES, AND ALSO WHAT SOMEBODY IS.
@@ -251,11 +289,11 @@ export function CharacterBrowser({
     const at = (c: CharacterCard) => chosen(c)?.sortRank ?? c.power;
     return new Map(
       index
-        .filter((c) => !taken.has(c.id))
+        .filter((c) => !taken.has(c.id) && (listForms || !c.versionOnly))
         .sort((a, b) => at(a) - at(b))
         .map((c, i) => [c.id, i + 1]),
     );
-  }, [index, versions, choices]);
+  }, [index, versions, choices, listForms]);
 
   const shown = useMemo(() => {
     /* `CHIPS` is built by flatMap, so its element type is no longer a tuple
@@ -411,17 +449,17 @@ export function CharacterBrowser({
           aria-label={t("showLabel")}
           onKeyDown={onRadioKeys}
         >
-          {(["characters", "versions"] as const).map((mode) => (
+          {SHOWS.map((m) => (
             <button
-              key={mode}
+              key={m}
               type="button"
               role="radio"
-              aria-checked={listForms === (mode === "versions")}
-              tabIndex={listForms === (mode === "versions") ? 0 : -1}
+              aria-checked={mode === m}
+              tabIndex={mode === m ? 0 : -1}
               className="chip"
-              onClick={() => setShow(mode)}
+              onClick={() => setShow(m)}
             >
-              {t(`show.${mode}`)}
+              {t(`show.${m}`)}
             </button>
           ))}
         </div>
@@ -623,7 +661,7 @@ export function CharacterBrowser({
         </div>
 
         <p className="char-count tabular" role="status" aria-live="polite">
-          {t(listForms ? "versionsListed" : "count", { n: shown.length })}
+          {t(mode === "all" ? "bothListed" : listForms ? "versionsListed" : "count", { n: shown.length })}
         </p>
       </div>
 
@@ -668,7 +706,7 @@ export function CharacterBrowser({
                  */}
                 {sort === "power" && (
                   <span className="tile-index tabular">
-                    {query.trim() === "" ? i + 1 : (places.get(c.id) ?? c.power)}
+                    {query.trim() === "" ? i + 1 : (places.get(c.id) ?? c.rank)}
                   </span>
                 )}
                 {face ? (

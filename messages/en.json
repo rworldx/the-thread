@@ -548,9 +548,11 @@
     "role": "Role",
     "versionsListed": "{n, plural, one {# version} other {# versions}}",
     "showLabel": "Show",
+    "bothListed": "{n} characters and versions",
     "show": {
       "characters": "Characters",
-      "versions": "Versions"
+      "all": "With versions",
+      "versions": "Versions only"
     },
     "emptyFilter": "Nothing here with this filter.",
     "sortLabel": "Order",

@@ -1,3 +1,4 @@
+import { RANKED_COUNT } from "@/lib/versions";
 import Link from "next/link";
 import { imageSources } from "@/image-loader";
 import { SafeImage } from "@/app/components/safe-image";
@@ -471,7 +472,7 @@ export default async function Home({
             invites. Western digits in both locales, matching the ratings. */}
         <p className="section-lede">
           {t("characters.lede", {
-            count: shownCharacters.length.toLocaleString("en"),
+            count: RANKED_COUNT.toLocaleString("en"),
           })}
         </p>
         <ul className="face-rail" role="list">
