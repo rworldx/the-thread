@@ -821,7 +821,7 @@ export const CHIPS = [
   { id: "mutant", match: (c: Character) => c.mutantClass !== null },
   { id: "avengers", match: (c: Character) => c.affiliation.includes("Avengers") || c.affiliation.includes("Avengers (MCU)") },
   { id: "x-men", match: (c: Character) => c.affiliation.includes("X-Men") },
-  { id: "defenders", match: (c: Character) => c.affiliation.includes("Defenders") },
+  { id: "defenders", match: (c: Character) => c.affiliation.includes("Defenders") || c.affiliation.includes("Defenders (Netflix)") },
 ] as const;
 
 export type ChipId = (typeof CHIPS)[number]["id"];

@@ -476,7 +476,19 @@ export const GROUPS: {
          rather than inside them: every one of the six is on both chips. */
       { id: "original-six", match: aff("Original Six") },
       { id: "spider-verse", match: (c) => c.spiderVerse },
-      { id: "defenders", match: aff("Defenders") },
+      /* THREE TEAMS HAVE A SCREEN LINEUP AND A COMICS ONE that share little
+         but the name. The team's own chip is everyone; the child is the one
+         a series or film showed. A card names one of the two, as with the
+         Avengers: the screen label when the screen has them on the team. */
+      {
+        id: "defenders",
+        match: (c) => aff("Defenders")(c) || aff("Defenders (Netflix)")(c),
+      },
+      {
+        id: "defenders-netflix",
+        parent: "defenders",
+        match: aff("Defenders (Netflix)"),
+      },
       { id: "sinister-six", match: aff("Sinister Six") },
       { id: "brotherhood", match: aff("Brotherhood") },
       { id: "thunderbolts", match: aff("Thunderbolts") },
@@ -489,13 +501,29 @@ export const GROUPS: {
          comics roster. The films used four. */
       { id: "black-order", match: aff("Black Order") },
       { id: "young-avengers", match: aff("Young Avengers") },
-      { id: "x-force", match: aff("X-Force") },
+      {
+        id: "x-force",
+        match: (c) => aff("X-Force")(c) || aff("X-Force (Deadpool 2)")(c),
+      },
+      {
+        id: "x-force-film",
+        parent: "x-force",
+        match: aff("X-Force (Deadpool 2)"),
+      },
       /* THE OTHER multiverse team, and the two belong beside each other: one
          was assembled to save every universe and the other decided which
          universes were allowed to know things. Captain Carter is on both, and
          she is the only name this page repeats across two teams from two
          different Earths. */
-      { id: "illuminati", match: aff("Illuminati") },
+      {
+        id: "illuminati",
+        match: (c) => aff("Illuminati")(c) || aff("Illuminati (Earth-838)")(c),
+      },
+      {
+        id: "illuminati-film",
+        parent: "illuminati",
+        match: aff("Illuminati (Earth-838)"),
+      },
       /* THE OTHER GUARDIANS, and the reason this chip is worth having is that
          six of its seven members are filed under records a reader would never
          think to open: Party Thor is on Thor's page, Strange Supreme is on

@@ -265,8 +265,8 @@ describe("V. character versions", () => {
       expect(teams("kang", slug).join(), slug).not.toContain("Avengers");
   });
 
-  it("V11 the Defenders are the heroes of the Netflix saga, not the comics team", () => {
-    const team = allCharacters.filter((c) => c.affiliation.includes("Defenders"));
+  it("V11 the Netflix Defenders are the five of the saga, and nobody from the comics", () => {
+    const team = allCharacters.filter((c) => c.affiliation.includes("Defenders (Netflix)"));
     expect(team.map((c) => c.id).sort()).toEqual([
       "daredevil",
       "iron-fist",
@@ -308,6 +308,13 @@ describe("V. character versions", () => {
     expect(on("original-six")).toEqual([
       "black-widow", "captain-america", "hawkeye", "hulk", "iron-man", "thor",
     ]);
+    expect(on("x-force-film")).toEqual([
+      "bedlam", "deadpool", "domino", "peter-wisdom", "shatterstar", "vanisher", "zeitgeist",
+    ]);
+    expect(on("illuminati-film")).toEqual([
+      "black-bolt", "captain-carter", "captain-marvel-maria", "mister-fantastic", "mordo", "professor-x",
+    ]);
+    expect(on("defenders")).toEqual(expect.arrayContaining(["daredevil", "hulk", "silver-surfer"]));
     /* The comics teams, not only the seven of Deadpool 2. */
     for (const id of ["cable", "wolverine", "psylocke", "warpath", "domino"])
       expect(on("x-force")).toContain(id);
@@ -324,7 +331,7 @@ describe("V. character versions", () => {
     expect(on("avengers").filter((k) => k.startsWith("thor/"))).toEqual([]);
     /* With every version listed, a version on a closed team is still only
        the one that was there. */
-    for (const label of ["Original Six", "Revengers", "Defenders", "Team Iron Man"])
+    for (const label of ["Original Six", "Revengers", "Defenders (Netflix)", "Team Iron Man"])
       expect(forms.filter((e) => e.form!.affiliation.includes(label)).map((e) => e.key), label).toEqual([]);
   });
 

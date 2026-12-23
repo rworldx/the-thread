@@ -6435,7 +6435,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "black-bolt": [
     {
       "slug": "earth-838",
-      "affiliation": ["Illuminati"],
+      "affiliation": ["Illuminati (Earth-838)"],
       "nameEn": "Black Bolt of the Illuminati (Earth-838)",
       "nameAr": "بلاك بولت من الإلوميناتي (الأرض-838)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2b/Blackagar_Boltagon_%28Earth-838%29_from_Doctor_Strange_in_the_Multiverse_of_Madness_002.jpg/revision/latest?cb=20220908223821",
@@ -7258,7 +7258,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "illuminati",
       "affiliation": [
-        "Illuminati",
+        "Illuminati (Earth-838)",
         "Super-soldiers"
       ],
       "nameEn": "Captain Carter of the Illuminati (Earth-838)",
@@ -10862,12 +10862,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "sylvie"
       },
-      "affiliation": [
-        "Asgard",
-        "Gods",
-        "Magic",
-        "Loki variants"
-      ],
+      "affiliation": ["Asgard", "Gods", "Magic", "Loki variants", "Defenders"],
       "related": [
         {
           "id": "thor",
@@ -11998,7 +11993,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "illuminati",
-      "affiliation": ["Illuminati"],
+      "affiliation": ["Illuminati (Earth-838)"],
       "nameEn": "Professor X (Illuminati)",
       "nameAr": "بروفيسور إكس (الإلوميناتي)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6b/Charles_Xavier_%28Earth-838%29_from_Doctor_Strange_in_the_Multiverse_of_Madness_003.png/revision/latest?cb=20220908222425",

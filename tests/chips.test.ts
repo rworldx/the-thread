@@ -24,6 +24,9 @@ const aff = (n: string) => (c: C) => c.affiliation.includes(n);
 const is = (...n: string[]) => (c: C) => c.species !== null && n.includes(c.species);
 
 const PARENTS: Record<string, (c: C) => boolean> = {
+  defenders: (c) => aff("Defenders")(c) || aff("Defenders (Netflix)")(c),
+  "x-force": (c) => aff("X-Force")(c) || aff("X-Force (Deadpool 2)")(c),
+  illuminati: (c) => aff("Illuminati")(c) || aff("Illuminati (Earth-838)")(c),
   enhanced: (c) =>
     is("Enhanced human", "Human mutate", "Mutate")(c) || aff("Super-soldiers")(c),
   mutant: (c) => is("Mutant", "Mutant hybrid")(c) || Boolean(c.mutantClass),
@@ -43,6 +46,9 @@ const PARENTS: Record<string, (c: C) => boolean> = {
 };
 
 const CHILDREN: { id: string; parent: string; match: (c: C) => boolean }[] = [
+  { id: "defenders-netflix", parent: "defenders", match: aff("Defenders (Netflix)") },
+  { id: "x-force-film", parent: "x-force", match: aff("X-Force (Deadpool 2)") },
+  { id: "illuminati-film", parent: "illuminati", match: aff("Illuminati (Earth-838)") },
   { id: "super-soldier", parent: "enhanced", match: aff("Super-soldiers") },
   ...(["omega", "alpha", "beta", "gamma", "delta", "epsilon"] as MutantClass[]).map((k) => ({
     id: `mutant-${k}`,

@@ -626,10 +626,14 @@ export function CharacterBrowser({
                           role="radio"
                           /* Only the real choice is checked: two checked
                              radios in one group is invalid. A parent whose
-                             child is chosen keeps the chosen LOOK through
+                             own band is open keeps the chosen LOOK through
                              data-open, which the CSS styles the same way. */
-                          aria-checked={chip === c.id}
-                          data-open={openParent === c.id && chip !== c.id ? "true" : undefined}
+                          aria-checked={chip === c.id && kids.length === 0}
+                          data-open={
+                            openParent === c.id && (chip !== c.id || kids.length > 0)
+                              ? "true"
+                              : undefined
+                          }
                           tabIndex={tabStop(
                             chip === c.id || openParent === c.id,
                             i === 0,
@@ -658,7 +662,20 @@ export function CharacterBrowser({
                       aria-label={t(`chipGroup.${openParent}`)}
                       data-radio-scope
                     >
-                      {kids.map((c, i) => (
+                      {/* ALL FIRST, as on the tier list: the parent's own answer,
+                          said inside its band, so "everyone" and each part of
+                          it are the same kind of choice. */}
+                      <button
+                        type="button"
+                        role="radio"
+                        aria-checked={chip === openParent}
+                        tabIndex={tabStop(chip === openParent, true, true)}
+                        className="chip chip-child"
+                        onClick={() => setChip(openParent)}
+                      >
+                        {t("chip.all")}
+                      </button>
+                      {kids.map((c) => (
                         <button
                           key={c.id}
                           type="button"
@@ -666,8 +683,8 @@ export function CharacterBrowser({
                           aria-checked={chip === c.id}
                           tabIndex={tabStop(
                             chip === c.id,
-                            i === 0,
-                            kids.some((x) => x.id === chip),
+                            false,
+                            true,
                           )}
                           className="chip chip-child"
                           /* A level nobody carries is shown but not pressable:
