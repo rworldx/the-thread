@@ -4,6 +4,7 @@ import {
   type AnyVersion,
   type NewVersion,
 } from "@/content/character-versions";
+import { VERSION_TIES } from "@/content/version-ties";
 import { allCharacters, characterOf } from "@/lib/characters";
 import { titles as allTitles } from "@/content/build";
 
@@ -96,14 +97,30 @@ export function versionRank(v: NewVersion): number {
   return "above" in p ? powerRankOf(p.above) : powerRankOf(p.below) + 1;
 }
 
+/** The gap a form falls in: the number of characters ranked above it. */
+export function versionGap(v: NewVersion): number {
+  return versionRank(v) - 1;
+}
+
+/** How far into its gap each form sits, 0 to 1. Forms that share a gap are
+    spread in the order content/version-ties.ts gives them. */
+const withinGap = new Map<AnyVersion, number>(
+  VERSION_TIES.flatMap((tie) =>
+    tie.flatMap((key, i) => {
+      const [base, slug] = key.split("/");
+      const v = VERSIONS[base!]?.find((x) => x.slug === slug);
+      return v ? [[v, (i + 1) / (tie.length + 1)] as const] : [];
+    }),
+  ),
+);
+
 /**
- * WHERE A FORM SORTS among the whole corpus: half a place above or below its
- * anchor, so it lands between the anchor and that anchor's neighbour rather
- * than tying with either. Only for sorting; the shown rank is versionRank.
+ * WHERE A FORM SORTS among the whole corpus: between the two characters its
+ * gap lies between, and never level with either of them or with another form.
+ * Only for sorting; the shown rank is versionRank.
  */
 export function versionSortRank(v: NewVersion): number {
-  const p = v.placement;
-  return "above" in p ? powerRankOf(p.above) - 0.5 : powerRankOf(p.below) + 0.5;
+  return versionGap(v) + (withinGap.get(v) ?? 0.5);
 }
 
 const mcuTitles = new Set(

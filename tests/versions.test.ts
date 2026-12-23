@@ -12,9 +12,12 @@ import {
   switcherFor,
   versionOf,
   versionParams,
+  versionGap,
   versionRank,
+  versionSortRank,
 } from "@/lib/versions";
 import { powerRankOf } from "@/lib/power";
+import { VERSION_TIES } from "@/content/version-ties";
 
 const titleIds = new Set(titles.map((t) => t.id));
 
@@ -51,6 +54,32 @@ describe("V. character versions", () => {
   it("V3 God Emperor Doom sits directly below the One Below All", () => {
     const doom = versionOf("doctor-doom", "god-emperor")!;
     expect(versionRank(doom)).toBe(powerRankOf("the-one-below-all") + 1);
+  });
+
+  it("V3b forms that share a slot have a written order, and no two sort level", () => {
+    const gaps = new Map<number, string[]>();
+    const sorts = new Map<number, string>();
+    for (const [base, list] of Object.entries(SHOWN_VERSIONS))
+      for (const v of list) {
+        if ("existing" in v) continue;
+        const key = `${base}/${v.slug}`;
+        gaps.set(versionGap(v), [...(gaps.get(versionGap(v)) ?? []), key]);
+        const at = versionSortRank(v);
+        expect(sorts.get(at), `${key} level with`).toBeUndefined();
+        expect(Number.isInteger(at), `${key} level with a character`).toBe(false);
+        sorts.set(at, key);
+      }
+    const shared = [...gaps.values()].filter((g) => g.length > 1);
+    const flat = (list: string[][]) => list.map((g) => [...g].sort().join(" ")).sort();
+    expect(flat(VERSION_TIES)).toEqual(flat(shared));
+  });
+
+  it("V3c Heart of the Universe Thanos, then God Emperor Doom, then Beyonder Reed", () => {
+    const at = (b: string, s: string) => versionSortRank(versionOf(b, s)!);
+    expect(at("thanos", "heart-of-the-universe")).toBeLessThan(at("doctor-doom", "god-emperor"));
+    expect(at("doctor-doom", "god-emperor")).toBeLessThan(
+      at("mister-fantastic", "beyonder-powered"),
+    );
   });
 
   it("V4 a version page is the base in another form, with only its own titles", () => {
