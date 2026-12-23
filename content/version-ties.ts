@@ -89,6 +89,10 @@ export const VERSION_TIES: string[][] = [
     "storm/goddess-of-thunder",
   ],
   [
+    "spider-man/cosmic",
+    "miles-morales/captain-universe",
+  ],
+  [
     "thor/ultimate",
     "juggernaut/kuurth",
     "starbrand/ken-connell",
@@ -138,8 +142,8 @@ export const VERSION_TIES: string[][] = [
     "black-panther/star-panther",
   ],
   [
-    "miles-morales/captain-universe",
-    "apocalypse/age-of-apocalypse",
+    "captain-marvel/binary-form",
+    "kitty-pryde/black-vortex",
   ],
   [
     "drax/infinity-watch",
@@ -166,7 +170,6 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "captain-marvel/warbird",
-    "kitty-pryde/black-vortex",
     "phyla-vell/martyr",
   ],
   [
@@ -217,10 +220,10 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "green-goblin/spider-goblin",
-    "wolverine/age-of-apocalypse",
     "wolverine/horseman-death",
   ],
   [
+    "wolverine/age-of-apocalypse",
     "wolverine/old-man-logan",
     "wolverine/weapon-x",
     "deadpool/weapon-xi",
@@ -234,9 +237,9 @@ export const VERSION_TIES: string[][] = [
     "miles-morales/vampire",
     "spider-man/the-other",
     "spider-man/iron-spider",
+    "spider-man/six-arms",
   ],
   [
-    "spider-man/six-arms",
     "spider-man/man-spider",
     "doctor-octopus/superior-spider-man",
   ],
@@ -260,6 +263,12 @@ export const VERSION_TIES: string[][] = [
     "hank-pym/giant-man",
   ],
   [
+    "hank-pym/ultimate",
+    "wasp/zombie",
+    "ant-man/ultimate",
+    "wasp/nadia",
+  ],
+  [
     "black-widow/venom",
     "gwen-stacy/carnage",
   ],
@@ -279,13 +288,19 @@ export const VERSION_TIES: string[][] = [
     "pepper-potts/rescue",
   ],
   [
+    "captain-america/hydra-stomper",
+    "black-widow/ultimate",
+    "harry-osborn/patrioteer",
+    "harry-osborn/ultimate-universe",
+  ],
+  [
     "gwen-stacy/captain-america",
     "winter-soldier/captain-america",
   ],
   [
-    "groot/teen-groot",
-    "captain-america/hydra-stomper",
-    "harry-osborn/patrioteer",
+    "mary-jane-watson/jackpot",
+    "mary-jane-watson/iron-spider",
+    "winter-soldier/white-wolf",
   ],
   [
     "harry-osborn/green-goblin",
@@ -295,33 +310,17 @@ export const VERSION_TIES: string[][] = [
   [
     "harry-osborn/earth-65",
     "harry-osborn/dane-dehaan",
-    "harry-osborn/ultimate-universe",
+    "mary-jane-watson/ultimate",
   ],
   [
     "janet-van-dyne/ultimate",
     "hank-pym/what-if-yellowjacket",
-    "hank-pym/ultimate",
     "hank-pym/yellowjacket",
-  ],
-  [
-    "wasp/red-queen",
-    "ant-man/ultimate",
   ],
   [
     "ant-man/eric-ogrady",
     "janet-van-dyne/zombie",
     "nightcrawler/age-of-apocalypse",
-  ],
-  [
-    "mary-jane-watson/spider-woman",
-    "mary-jane-watson/ultimate",
-    "mary-jane-watson/jackpot",
-    "mary-jane-watson/iron-spider",
-    "gwen-stacy/wolverine",
-  ],
-  [
-    "black-widow/ultimate",
-    "black-widow/space-stone",
   ],
   [
     "hawkeye/ultimate",
