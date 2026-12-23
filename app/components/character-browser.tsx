@@ -223,7 +223,7 @@ export function CharacterBrowser({
     return [
       ...own,
       ...extra.filter((c) => !c.of?.record || !people.has(c.of.record)),
-      /* A search finds the versions with a page of their own too. */
+      /* For a search that nobody else answers; see `shown`. */
       ...(looking && !listForms
         ? characters.filter(
             (c) => c.versionOnly && !extra.some((x) => x.of?.record === c.id),
@@ -343,13 +343,21 @@ export function CharacterBrowser({
           })
         : c;
     };
-    const kept = index.filter(
+    const found = index.filter(
       (c) =>
         rule(asShown(c)) &&
         (q === "" ||
           (haystack.get(c.id) ?? "").includes(q) ||
           (haystack.get(c.id) ?? "").includes(squash(query))),
     );
+    /* WITH VERSIONS OFF A SEARCH KEEPS THEM OFF: "ghost" is Ghost Rider and
+       Ghost, not Cosmic Ghost Rider too. Unless the versions are all there is
+       to find: "maestro" still finds Maestro, not an empty page. */
+    const isVersion = (c: CharacterCard) =>
+      !listForms && Boolean(c.versionOnly) && !c.of;
+    const kept = found.some((c) => !isVersion(c))
+      ? found.filter((c) => !isVersion(c))
+      : found;
     /**
      * THE TWO TEAMS THAT HOLD BOTH A SPIDER-MAN AND A PERFORMANCE OF HIM.
      *
@@ -419,7 +427,7 @@ export function CharacterBrowser({
     return [...single].sort(
       (a, b) => dir * a.name.localeCompare(b.name, locale),
     );
-  }, [index, chip, query, haystack, names, sort, locale, versions, choices, cards]);
+  }, [index, chip, query, haystack, names, sort, locale, versions, choices, cards, listForms]);
 
   /**
    * BACK TO THE CARD YOU LEFT FROM, where it is NOW. Turning the Hulk into

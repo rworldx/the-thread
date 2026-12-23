@@ -66,7 +66,7 @@ export type TierItem = {
   /**
    * A version, kept out of the tray until "Show versions" is ticked. "form"
    * is listed as "base/key"; a "record" has a page of its own, and a search
-   * finds it either way, as on the characters page.
+   * that no character answers finds it, as on the characters page.
    */
   version?: "form" | "record";
   /** Whose version it is: the character's id, and the name to search by. */
@@ -1503,13 +1503,17 @@ export function TierMaker({
     return pickSet ? pickSet.has(i.id) : listed;
   };
   const left = items.filter((i) => inTray(i, false));
-  const pool = items.filter(
+  const found = items.filter(
     (i) =>
       inTray(i, true) &&
       matches(i) &&
       (!nq ||
         [i.name, i.nameEn, i.of ?? ""].some((n) => normalise(n).includes(nq))),
   );
+  /* With versions off a search keeps them off, unless nobody else answers
+     it: "ghost" is not Cosmic Ghost Rider, "maestro" is Maestro. */
+  const asked = (i: TierItem) => inTray(i, false) || standsIn(i);
+  const pool = found.some(asked) ? found.filter(asked) : found;
   const poolIds = pool.map((i) => i.id);
 
   const selected = held && !choosing ? itemMap.get(held.id) : undefined;
