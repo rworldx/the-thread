@@ -44,9 +44,6 @@ export const VERSION_TIES: string[][] = [
     "red-skull/red-onslaught",
     "cyclops/phoenix-five",
     "echo/phoenix",
-    "thor/destroyer",
-  ],
-  [
     "silver-surfer/black",
     "hela/queen-in-black",
   ],
@@ -66,6 +63,7 @@ export const VERSION_TIES: string[][] = [
   [
     "hulk/world-breaker",
     "magik/phoenix-five",
+    "thor/destroyer",
   ],
   [
     "adam-warlock/magus",

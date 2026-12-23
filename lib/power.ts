@@ -337,31 +337,13 @@ const TIERS: Tier[] = [
        silent Celestial is still two thousand feet of living armour, and that
        is a physical claim, not a cosmic one. */
     ranked: [
-      /**
-       * THOR ABOVE ODIN, which this file has already argued for once without
-       * noticing it applied here. Two days ago I put Doctor Strange over the
-       * Ancient One and gave the reason as "Thor is ranked above ODIN in the
-       * peak list" -- being taught or fathered by someone is not a ceiling.
-       * The peak list said it. The base ranking still had Odin ten places up.
-       *
-       * The sources say it in both continuities. In Ragnarok ODIN HIMSELF
-       * tells Thor he is the stronger of the two. In the comics Thor is
-       * "physically stronger and more robust than Odin in every way", and
-       * that is a claim about base form, not about Rune King Thor, who is a
-       * peak and is ranked as one.
-       *
-       * What this costs is that Thor passes Thanos and the Silver Surfer on
-       * the way, and both are defensible: he took the full Gauntlet's owner
-       * to within one swing, and he and the Surfer have fought to a draw.
-       */
-      "thor",
       "odin",
       /**
        * THE SURFER UP TO THIRD, from eighth, where he was below FIVE characters
        * he outscores. Mangog claims 59 and sat two places above him; Sentry
        * 126, Surtur 177, the Watcher 220, Zeus 296 -- and Norrin claims 306.
-       * Only Thor and Odin were ahead of him on their own records, and they
-       * still are.
+       * Only Thor and Odin were ahead of him on their own records. Odin
+       * still is.
        *
        * The dossier calls him "the most famous and most powerful herald" and
        * says he wields the Power Cosmic "with more precision than anyone but
@@ -392,6 +374,18 @@ const TIERS: Tier[] = [
        */
       "the-watcher",
       "sentry",
+      /**
+       * THOR BELOW SENTRY, at the owner's call. He headed this tier, over
+       * Odin, on a line from Ragnarok; that is where he ends up, not base
+       * Thor. In the comics Odin is still the stronger, Zeus is Odin's near
+       * equal, and Surtur ends Asgard. Sentry is close: Thor's one win over
+       * him came because Bob asked for it. Rune King Thor is a version and is
+       * ranked as one; the peak list still has Thor over Odin.
+       *
+       * What this costs is that the Silver Surfer sits above him, and Thor
+       * has the better of their fights.
+       */
+      "thor",
       /* Shalla-Bal directly behind him, because the two records carry
          IDENTICAL data — same species, same two affiliations — and came out 81
          places apart: Norrin was pinned here by being named, and she floated
