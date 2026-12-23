@@ -8733,6 +8733,34 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+    {
+      "slug": "spider-man-tobey",
+      "existing": "spider-man-tobey"
+    },
+    {
+      "slug": "spider-man-andrew",
+      "existing": "spider-man-andrew"
+    },
+    {
+      "slug": "spider-man-tom",
+      "existing": "spider-man-tom"
+    },
+    {
+      "slug": "spider-man-noir",
+      "existing": "spider-man-noir"
+    },
+    {
+      "slug": "ben-reilly",
+      "existing": "ben-reilly"
+    },
+    {
+      "slug": "old-man-spider",
+      "existing": "old-man-spider"
+    },
+    {
+      "slug": "spider-ham",
+      "existing": "spider-ham"
+    }
   ],
   "squirrel-girl": [],
   "star-lord": [
