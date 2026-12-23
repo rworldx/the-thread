@@ -1148,7 +1148,7 @@ const avengers: CharacterDraft[] = [
     nameAr: "مِس مارفل",
     aliases: ["Kamala Khan", "Ms. Marvel"],
     category: "hero",
-    affiliation: ["Young Avengers", "Inhumans", "Avengers"],
+    affiliation: ["Young Avengers", "Inhumans", "Avengers", "X-Force"],
     universe: ["mcu"],
     /* MUTANT, NOT INHUMAN, and she was neither — this record said "Human".
        The 2014 comics gave her an Inhuman origin and both canons have since
@@ -1550,7 +1550,7 @@ const xmen: CharacterDraft[] = [
        roster and in none of those credits. */
     alsoIn: ["the-super-hero-squad-show"],
     category: "antihero",
-    affiliation: ["X-Men", "Midnight Sons", "Weapon X", "Avengers"],
+    affiliation: ["X-Men", "Midnight Sons", "Weapon X", "Avengers", "X-Force"],
     universe: ["fox", "mcu"],
     species: "Mutant",
     mutantClass: "beta",
@@ -1711,7 +1711,7 @@ const xmen: CharacterDraft[] = [
        every real appearance. */
     aliases: ["Jean Grey", "Phoenix"],
     category: "hero",
-    affiliation: ["X-Men", "X-Factor"],
+    affiliation: ["X-Men", "X-Factor", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     mutantClass: "omega",
@@ -1758,7 +1758,7 @@ const xmen: CharacterDraft[] = [
        the marriage was annulled during Avengers vs. X-Men. Six years of
        publication spent ruling the country is a stronger tie to it than
        several people already on this chip have. */
-    affiliation: ["X-Men", "Wakandans", "Avengers", "Morlocks"],
+    affiliation: ["X-Men", "Wakandans", "Avengers", "Morlocks", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     mutantClass: "omega",
@@ -1794,7 +1794,7 @@ const xmen: CharacterDraft[] = [
     nameAr: "سايكلوبس",
     aliases: ["Cyclops", "Scott Summers"],
     category: "hero",
-    affiliation: ["X-Men", "X-Factor"],
+    affiliation: ["X-Men", "X-Factor", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     mutantClass: "alpha",
@@ -1881,7 +1881,7 @@ const xmen: CharacterDraft[] = [
     nameAr: "بيست",
     aliases: ["Beast", "Hank McCoy", "Henry McCoy"],
     category: "hero",
-    affiliation: ["X-Men", "Avengers", "Illuminati", "X-Factor"],
+    affiliation: ["X-Men", "Avengers", "Illuminati", "X-Factor", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     mutantClass: "beta",
@@ -2087,7 +2087,7 @@ const xmen: CharacterDraft[] = [
     nameAr: "كولوسوس",
     aliases: ["Colossus", "Piotr Rasputin"],
     category: "hero",
-    affiliation: ["X-Men"],
+    affiliation: ["X-Men", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     mutantClass: "beta",
@@ -4967,7 +4967,7 @@ const supporting: CharacterDraft[] = [
     nameAr: "كايبل",
     aliases: ["Cable", "Nathan Summers"],
     category: "antihero",
-    affiliation: ["X-Men", "Avengers"],
+    affiliation: ["X-Men", "Avengers", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     mutantClass: "alpha",
@@ -5055,7 +5055,7 @@ const supporting: CharacterDraft[] = [
     nameAr: "إكس 23",
     aliases: ["X-23", "Laura", "Laura Kinney"],
     category: "antihero",
-    affiliation: ["X-Men", "Weapon X", "Avengers"],
+    affiliation: ["X-Men", "Weapon X", "Avengers", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     mutantClass: "beta",
@@ -9311,7 +9311,7 @@ const moreMutants: CharacterDraft[] = [
       "Warren Worthington",
     ],
     category: "hero",
-    affiliation: ["X-Men", "X-Factor"],
+    affiliation: ["X-Men", "X-Factor", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     mutantClass: "beta",
@@ -9364,7 +9364,7 @@ const moreMutants: CharacterDraft[] = [
      */
     aliases: ["Hope Summers"],
     category: "hero",
-    affiliation: ["X-Men"],
+    affiliation: ["X-Men", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     /* ON THE HOUSE OF X #1 LIST, and I set this to null earlier on the
@@ -14429,7 +14429,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "ميراج",
     aliases: ["Mirage", "Dani Moonstar", "Danielle Moonstar"],
     category: "hero",
-    affiliation: ["New Mutants"],
+    affiliation: ["New Mutants", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -14514,7 +14514,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "كانونبول",
     aliases: ["Cannonball", "Sam Guthrie", "Samuel Guthrie"],
     category: "hero",
-    affiliation: ["New Mutants", "Avengers"],
+    affiliation: ["New Mutants", "Avengers", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -14555,7 +14555,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "وولفسباين",
     aliases: ["Wolfsbane", "Rahne Sinclair", "Rahne"],
     category: "hero",
-    affiliation: ["New Mutants", "X-Factor"],
+    affiliation: ["New Mutants", "X-Factor", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -14596,7 +14596,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "صنسبوت",
     aliases: ["Sunspot", "Roberto da Costa", "Bobby da Costa"],
     category: "hero",
-    affiliation: ["New Mutants", "Avengers"],
+    affiliation: ["New Mutants", "Avengers", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -16906,6 +16906,8 @@ const spiderRogues: CharacterDraft[] = [
  * War side. X-Men, X-Factor, New Mutants, Generation X, Morlocks and the
  * Hellfire Club are named where they are real, and left empty where they are
  * not.
+ * X-Force left that rule later: its comics teams were asked for, so whoever
+ * served on one carries it.
  */
 const namedMutants: CharacterDraft[] = [
   {
@@ -16914,7 +16916,7 @@ const namedMutants: CharacterDraft[] = [
     nameAr: "سايلوك",
     aliases: ["Psylocke", "Betsy Braddock", "Elizabeth Braddock"],
     category: "hero",
-    affiliation: ["X-Men"],
+    affiliation: ["X-Men", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     mutantClass: "alpha",
@@ -17000,7 +17002,7 @@ const namedMutants: CharacterDraft[] = [
     nameAr: "مارو",
     aliases: ["Marrow"],
     category: "antihero",
-    affiliation: ["Morlocks"],
+    affiliation: ["Morlocks", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -17041,7 +17043,7 @@ const namedMutants: CharacterDraft[] = [
     nameAr: "فورج",
     aliases: ["Forge"],
     category: "hero",
-    affiliation: ["X-Men"],
+    affiliation: ["X-Men", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     /**
@@ -17090,7 +17092,7 @@ const namedMutants: CharacterDraft[] = [
     nameAr: "سيج",
     aliases: ["Sage", "Tessa"],
     category: "hero",
-    affiliation: ["X-Men", "Hellfire Club"],
+    affiliation: ["X-Men", "Hellfire Club", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -17219,7 +17221,7 @@ const namedMutants: CharacterDraft[] = [
     nameAr: "سايرن",
     aliases: ["Siryn", "Theresa Cassidy"],
     category: "hero",
-    affiliation: ["X-Factor"],
+    affiliation: ["X-Factor", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -17439,7 +17441,7 @@ const inheritors: CharacterDraft[] = [
     nameAr: "أوميغا ريد",
     aliases: ["Omega Red", "Arkady Rossovich"],
     category: "villain",
-    affiliation: ["Brotherhood", "Weapon X"],
+    affiliation: ["Brotherhood", "Weapon X", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -19680,7 +19682,7 @@ const mutantsB: CharacterDraft[] = [
     nameAr: "بوم بوم",
     aliases: ["Boom-Boom", "Tabitha Smith", "Meltdown", "Boomer"],
     category: "antihero",
-    affiliation: ["New Mutants"],
+    affiliation: ["New Mutants", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -19721,7 +19723,7 @@ const mutantsB: CharacterDraft[] = [
     nameAr: "كاليبان",
     aliases: ["Caliban"],
     category: "antihero",
-    affiliation: ["Morlocks"],
+    affiliation: ["Morlocks", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -20015,7 +20017,7 @@ const mutantsB: CharacterDraft[] = [
     nameAr: "رايتشل سمرز",
     aliases: ["Rachel Summers", "Rachel Grey"],
     category: "hero",
-    affiliation: ["X-Men"],
+    affiliation: ["X-Men", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     /* THE TERM WAS COINED FOR HER. "Class Omega" enters Marvel in Uncanny
@@ -20100,7 +20102,7 @@ const mutantsB: CharacterDraft[] = [
        brother the other's credits. They are two people. */
     aliases: ["Warpath", "James Proudstar"],
     category: "hero",
-    affiliation: ["X-Men", "Hellions"],
+    affiliation: ["X-Men", "Hellions", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -20151,7 +20153,7 @@ const mutantsC: CharacterDraft[] = [
     nameAr: "سايفر",
     aliases: ["Cypher", "Doug Ramsey", "Douglas Ramsey"],
     category: "hero",
-    affiliation: ["New Mutants"],
+    affiliation: ["New Mutants", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -20235,7 +20237,7 @@ const mutantsC: CharacterDraft[] = [
     nameAr: "فانتوميكس",
     aliases: ["Fantomex", "Charlie Cluster-7"],
     category: "antihero",
-    affiliation: ["Weapon X"],
+    affiliation: ["Weapon X", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -20446,7 +20448,7 @@ const mutantsC: CharacterDraft[] = [
     nameAr: "ريكتور",
     aliases: ["Rictor", "Julio Richter"],
     category: "hero",
-    affiliation: ["X-Factor"],
+    affiliation: ["X-Factor", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -20781,7 +20783,7 @@ const mutantsD: CharacterDraft[] = [
     nameAr: "إليكسير",
     aliases: ["Elixir", "Josh Foley", "Joshua Foley"],
     category: "hero",
-    affiliation: ["New Mutants"],
+    affiliation: ["New Mutants", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     mutantClass: "omega",
@@ -20908,7 +20910,7 @@ const mutantsD: CharacterDraft[] = [
     nameAr: "كوينتن كواير",
     aliases: ["Quentin Quire", "Kid Omega", "Quintavius Quire"],
     category: "antihero",
-    affiliation: ["X-Men", "Avengers"],
+    affiliation: ["X-Men", "Avengers", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     mutantClass: "omega",
@@ -20991,7 +20993,7 @@ const mutantsD: CharacterDraft[] = [
     nameAr: "سيرج",
     aliases: ["Surge", "Noriko Ashida"],
     category: "hero",
-    affiliation: ["New Mutants"],
+    affiliation: ["New Mutants", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -21392,7 +21394,7 @@ const mutantsE: CharacterDraft[] = [
     nameAr: "فيرال",
     aliases: ["Feral", "Maria Callasantos"],
     category: "villain",
-    affiliation: ["Morlocks"],
+    affiliation: ["Morlocks", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -21689,7 +21691,7 @@ const hiddenByAudit: CharacterDraft[] = [
     nameAr: "بيشوب",
     aliases: ["Bishop", "Lucas Bishop"],
     category: "hero",
-    affiliation: ["X-Men"],
+    affiliation: ["X-Men", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -23555,7 +23557,7 @@ const mutantsF: CharacterDraft[] = [
     nameAr: "الأناركي",
     aliases: ["Anarchist", "Tike Alicar"],
     category: "antihero",
-    affiliation: ["X-Statix"],
+    affiliation: ["X-Statix", "X-Force"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -23637,7 +23639,7 @@ const mutantsF: CharacterDraft[] = [
     nameAr: "هيبزيبا",
     aliases: ["Hepzibah"],
     category: "hero",
-    affiliation: ["Starjammers"],
+    affiliation: ["Starjammers", "X-Force"],
     universe: ["fox"],
     species: "Mephitisoid",
     powers: [

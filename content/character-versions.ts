@@ -3962,11 +3962,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "beast"
       },
-      "affiliation": [
-        "X-Men",
-        "X-Factor",
-        "X-Force"
-      ],
+      "affiliation": ["X-Men", "X-Factor", "X-Force"],
       "related": [
         {
           "id": "apocalypse",
@@ -4639,7 +4635,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "psylocke": [
     {
       "slug": "captain-britain",
-      "affiliation": [],
+      "affiliation": ["X-Force"],
       "nameEn": "Captain Britain",
       "nameAr": "كابتن بريطانيا",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3d/Elizabeth_Braddock_%28Earth-616%29_from_Excalibur_Vol_4_4_001.jpg/revision/latest?cb=20191222223949",

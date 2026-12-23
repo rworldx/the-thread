@@ -308,6 +308,9 @@ describe("V. character versions", () => {
     expect(on("original-six")).toEqual([
       "black-widow", "captain-america", "hawkeye", "hulk", "iron-man", "thor",
     ]);
+    /* The comics teams, not only the seven of Deadpool 2. */
+    for (const id of ["cable", "wolverine", "psylocke", "warpath", "domino"])
+      expect(on("x-force")).toContain(id);
     /* The serum, not everyone who was ever changed. */
     expect(on("super-soldier")).toContain("captain-america");
     expect(on("super-soldier")).not.toContain("scarlet-witch");
