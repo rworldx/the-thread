@@ -113,6 +113,10 @@ export const VERSION_NAMES: Record<
     person: ["Steve Rogers", "Captain America"],
     only: { zombie: ["Steve Rogers", "Colonel America"], "hydra-stomper": ["Steve Rogers"] },
   },
+  "captain-carter": {
+    person: ["Peggy Carter", "Captain Carter"],
+    only: { "captain-america": ["Peggy Carter", "Margaret Carter"] },
+  },
   "captain-marvel": { person: ["Carol Danvers", "Ms. Marvel", "Captain Marvel"] },
   colossus: { person: ["Piotr Rasputin", "Peter Rasputin"] },
   cyclops: { person: ["Scott Summers"] },

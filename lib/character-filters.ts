@@ -94,7 +94,7 @@ export const GROUPS: {
      * test the team band now uses: how many people have heard of it, judged
      * by what has been on a screen.
      *
-     * Mutants, humans and super-soldiers lead because those are the three
+     * Mutants, humans and the enhanced lead because those are the three
      * questions a reader actually arrives with. SYMBIOTES COME FOURTH, ahead
      * of every non-human people, because Venom has carried three films of his
      * own and nobody needs the word explained. Then Asgardians and gods, then
@@ -182,7 +182,20 @@ export const GROUPS: {
           !aff("Symbiotes")(c) &&
           !aff("Gods")(c),
       },
-      { id: "super-soldier", match: is("Enhanced human") },
+      /* EVERYONE WHO WAS GIVEN THEIR POWERS: the spider bites, the cosmic rays,
+         the experiments. This was one chip called Super-soldiers, on species
+         "Enhanced human", which put Scarlet Witch and Kilgrave among the
+         super-soldiers and left Spider-Man and the Fantastic Four with no kind
+         at all. The serum is now its own level underneath. */
+      {
+        id: "enhanced",
+        match: (c) =>
+          is("Enhanced human", "Human mutate", "Mutate")(c) ||
+          aff("Super-soldiers")(c),
+      },
+      /* THE SERUM, or a copy of it: Erskine's, the Soviets', the Flag
+         Smashers', and the experiments that were trying to repeat it. */
+      { id: "super-soldier", parent: "enhanced", match: aff("Super-soldiers") },
       /* NO ClanDestine CHIP. It matched exactly one character — Wallop — which
          spotted on the page, and a filter that returns one person is a label
          wearing a filter's clothes. The affiliation stays on his card, where
@@ -230,7 +243,7 @@ export const GROUPS: {
            neither has an Asgardian body. Belonging is the question here. */
         match: (c) => is("Asgardian", "Frost Giant")(c) || aff("Asgard")(c),
       },
-      { id: "god", match: (c) => aff("Gods")(c) || is("Olympian")(c) },
+      { id: "god", match: (c) => aff("Gods")(c) || is("God", "Olympian")(c) },
       {
         id: "magician",
         /* "Magic" is an affiliation because magic is a ROLE here, not a

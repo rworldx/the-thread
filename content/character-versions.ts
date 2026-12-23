@@ -2281,7 +2281,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "captain-america"
       },
-      "affiliation": [],
+      "affiliation": ["Super-soldiers"],
       "related": []
     },
     {
@@ -6908,7 +6908,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "worthy",
-      "affiliation": ["Avengers (MCU)"],
+      "affiliation": ["Avengers (MCU)", "Super-soldiers"],
       "nameEn": "Captain America, Worthy of Mjolnir",
       "nameAr": "كابتن أمريكا حامل ميولنير",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7b/Steven_Rogers_%28Earth-616%29_from_Fear_Itself_Vol_1_7_001.jpg/revision/latest?cb=20181004202337",
@@ -6952,7 +6952,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "hydra-supreme",
-      "affiliation": ["HYDRA"],
+      "affiliation": ["HYDRA", "Super-soldiers"],
       "category": "villain",
       "nameEn": "Hydra Supreme",
       "nameAr": "قائد هايدرا الأعلى",
@@ -7038,7 +7038,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "jessica-jones"
       },
-      "affiliation": [],
+      "affiliation": ["Super-soldiers"],
       "related": [
         {
           "id": "hulk",
@@ -7095,7 +7095,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "captain-carter"
       },
-      "affiliation": [],
+      "affiliation": ["Super-soldiers"],
       "related": [
         {
           "id": "red-skull",
@@ -7186,9 +7186,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "spider-man-andrew"
       },
-      "affiliation": [
-        "Avengers"
-      ],
+      "affiliation": ["Avengers", "Super-soldiers"],
       "related": [
         {
           "id": "wolverine",
@@ -7259,6 +7257,177 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+  ],
+  "captain-carter": [
+    {
+      "slug": "illuminati",
+      "affiliation": [
+        "Illuminati",
+        "Super-soldiers"
+      ],
+      "nameEn": "Captain Carter of the Illuminati (Earth-838)",
+      "nameAr": "كابتن كارتر من المستنيرين (الأرض 838)",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/7d/Captain_Carter_-_Earth-838_Infobox.jpg/revision/latest?cb=20231117012458",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The super-soldier serum",
+          "ar": "مصل الجندي الخارق"
+        },
+        {
+          "en": "A Union Jack shield, thrown and caught",
+          "ar": "درع بعلم بريطانيا، ترميه ويعود إليها"
+        },
+        {
+          "en": "A jet pack that puts her in the air",
+          "ar": "حقيبة نفاثة ترفعها في الهواء"
+        },
+        {
+          "en": "Helped the Illuminati defeat their Thanos",
+          "ar": "ساعدت المستنيرين على هزيمة ثانوس عالمهم"
+        },
+        {
+          "en": "Says she can do this all day, and means it",
+          "ar": "تقول إنها تستطيع فعل هذا طوال اليوم، وتعنيها"
+        }
+      ],
+      "origin": {
+        "en": "On Earth-838 it was Peggy who became the First Avenger. She sits on the Illuminati, the council that judges Doctor Strange when he falls into her world, and she stands in the way when the Scarlet Witch comes for him.",
+        "ar": "على الأرض 838 كانت بيغي هي المنتقم الأول. تجلس في مجلس المستنيرين الذي يحاكم دكتور سترينج حين يسقط في عالمها، وتقف في وجه سكارليت ويتش حين تأتي في طلبه."
+      },
+      "titles": [
+        "doctor-strange-in-the-multiverse-of-madness"
+      ],
+      "placement": {
+        "below": "captain-carter"
+      }
+    },
+    {
+      "slug": "infinity",
+      "affiliation": [
+        "Super-soldiers"
+      ],
+      "nameEn": "Captain Carter, Infinity Armor",
+      "nameAr": "كابتن كارتر بدرع اللانهاية",
+      "image": "/art/captain-carter-infinity.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "All six Infinity Stones, set in her armour",
+          "ar": "أحجار اللانهاية الستة كلها في درعها"
+        },
+        {
+          "en": "Beams of the Power Stone from her hand",
+          "ar": "أشعة حجر القوة من يدها"
+        },
+        {
+          "en": "Opens portals with the Space Stone",
+          "ar": "تفتح البوابات بحجر الفضاء"
+        },
+        {
+          "en": "Bends what is real with the Reality Stone",
+          "ar": "تغيّر الواقع بحجر الواقع"
+        },
+        {
+          "en": "Stood up to Doctor Strange Supreme",
+          "ar": "وقفت في وجه دكتور سترينج الأعلى"
+        },
+        {
+          "en": "The super-soldier serum underneath",
+          "ar": "وتحت ذلك كله مصل الجندي الخارق"
+        }
+      ],
+      "origin": {
+        "en": "Doctor Strange Supreme was feeding whole worlds' heroes and villains to a machine to bring his own dead universe back. In his Sanctum Peggy found an armour made to carry the six Infinity Stones, put it on, and fought him for them.",
+        "ar": "كان دكتور سترينج الأعلى يُطعم آلةً أبطالَ العوالم وأشرارَها ليعيد كونه الميت. وفي معقله وجدت بيغي درعًا صُنع ليحمل أحجار اللانهاية الستة، فارتدته وقاتلته من أجلهم."
+      },
+      "titles": [
+        "what-if-s2"
+      ],
+      "placement": {
+        "below": "korvac"
+      }
+    },
+    {
+      "slug": "captain-america",
+      "affiliation": [
+        "Super-soldiers"
+      ],
+      "nameEn": "Captain America (Peggy Carter)",
+      "nameAr": "كابتن أمريكا (بيغي كارتر)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/1e/Margaret_Carter_%28Earth-86315%29_from_Exiles_Vol_3_3_Variant_Cover.jpg/revision/latest?cb=20190725082426",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The super-soldier serum",
+          "ar": "مصل الجندي الخارق"
+        },
+        {
+          "en": "Captain America's own shield",
+          "ar": "درع كابتن أمريكا نفسه"
+        },
+        {
+          "en": "A field agent before she was a soldier",
+          "ar": "عميلة ميدانية قبل أن تصير جندية"
+        },
+        {
+          "en": "Trained in close combat and shield fighting",
+          "ar": "متمرسة في القتال القريب والقتال بالدرع"
+        },
+        {
+          "en": "Fights across realities with the Exiles",
+          "ar": "تقاتل عبر العوالم مع فريق المنفيين"
+        }
+      ],
+      "origin": {
+        "en": "A Nazi spy killed Steve Rogers and Doctor Erskine before the experiment, so Howard Stark talked Peggy into taking Steve's place. She began in a 2016 mobile game, and players liked her enough that the comics put her on the Exiles.",
+        "ar": "قتل جاسوس نازي ستيف روجرز والدكتور إرسكين قبل التجربة، فأقنع هوارد ستارك بيغي بأن تأخذ مكان ستيف. بدأت في لعبة هاتف عام 2016، وأحبها اللاعبون حتى ضمّتها القصص المصورة إلى فريق المنفيين."
+      },
+      "titles": [],
+      "placement": {
+        "below": "captain-carter"
+      }
+    },
+    {
+      "slug": "strike",
+      "affiliation": [
+        "Super-soldiers"
+      ],
+      "nameEn": "Captain Carter, Woman Out of Time",
+      "nameAr": "كابتن كارتر، امرأة من زمن آخر",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/53/Captain_Carter_Vol_1_1_Textless.jpg/revision/latest?cb=20220317112146",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The super-soldier serum",
+          "ar": "مصل الجندي الخارق"
+        },
+        {
+          "en": "Superhuman strength and speed",
+          "ar": "قوة وسرعة خارقتان"
+        },
+        {
+          "en": "Survived decades frozen in Arctic ice",
+          "ar": "نجت من عقود متجمدة في جليد القطب"
+        },
+        {
+          "en": "Led the Carter Commandos against Hydra",
+          "ar": "قادت مغاوير كارتر ضد هايدرا"
+        },
+        {
+          "en": "A shield with the Union Jack on it",
+          "ar": "درع يحمل علم بريطانيا"
+        }
+      ],
+      "origin": {
+        "en": "In her own 2022 comic Peggy crashes a plane into the Arctic in the war and is found alive in today's Britain. She goes home to London, joins S.T.R.I.K.E. beside Lizzie Braddock, and has to decide whether the government using her face deserves it.",
+        "ar": "في قصتها المصورة عام 2022 تهوي بيغي بطائرة في القطب الشمالي أثناء الحرب، ثم يُعثر عليها حية في بريطانيا اليوم. تعود إلى لندن وتنضم إلى وكالة سترايك مع ليزي برادوك، وعليها أن تقرر هل تستحق الحكومة التي تستغل صورتها ذلك."
+      },
+      "titles": [],
+      "placement": {
+        "below": "captain-carter"
+      }
+    }
   ],
   "captain-marvel": [
     {
@@ -12094,7 +12263,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "stonekeeper",
-      "affiliation": [],
+      "affiliation": ["Super-soldiers"],
       "nameEn": "Red Skull, Keeper of the Soul Stone",
       "nameAr": "الجمجمة الحمراء، حارس حجر الروح",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/22/Johann_Schmidt_%28Earth-199999%29_from_Avengers_Infinity_War_001.png/revision/latest?cb=20220205171943",
@@ -12455,7 +12624,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "sentry": [
     {
       "slug": "the-void",
-      "affiliation": [],
+      "affiliation": ["Super-soldiers"],
       "category": "villain",
       "nameEn": "The Void",
       "nameAr": "الفراغ",
@@ -12500,7 +12669,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "void-sentry",
-      "affiliation": [],
+      "affiliation": ["Super-soldiers"],
       "category": "villain",
       "nameEn": "Void Sentry",
       "nameAr": "الحارس الفراغ",
@@ -14530,7 +14699,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "winter-soldier": [
     {
       "slug": "white-wolf",
-      "affiliation": ["Avengers (MCU)"],
+      "affiliation": ["Avengers (MCU)", "Super-soldiers"],
       "category": "hero",
       "nameEn": "White Wolf",
       "nameAr": "الذئب الأبيض",
@@ -14578,7 +14747,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "captain-america",
-      "affiliation": ["Avengers"],
+      "affiliation": ["Avengers", "Super-soldiers"],
       "category": "hero",
       "nameEn": "Captain America (Bucky Barnes)",
       "nameAr": "كابتن أمريكا (باكي بارنز)",

@@ -243,6 +243,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "doctor-doom/sorcerer-supreme",
       "daredevil/shadowland",
       "punisher/war-machine",
+      "captain-carter/infinity",
       "captain-america/hydra-stomper",
       "black-widow/venom",
     ],
@@ -276,6 +277,8 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "captain-carter",
     [
+      "captain-carter/captain-america",
+      "captain-carter/strike",
       "gwen-stacy/original",
       "magik/darkchylde",
       "punisher/franken-castle",

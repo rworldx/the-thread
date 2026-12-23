@@ -308,6 +308,11 @@ describe("V. character versions", () => {
     expect(on("original-six")).toEqual([
       "black-widow", "captain-america", "hawkeye", "hulk", "iron-man", "thor",
     ]);
+    /* The serum, not everyone who was ever changed. */
+    expect(on("super-soldier")).toContain("captain-america");
+    expect(on("super-soldier")).not.toContain("scarlet-witch");
+    expect(on("enhanced")).toContain("spider-man");
+    expect(on("enhanced")).toContain("scarlet-witch");
     expect(on("young-avengers")).toContain("kang/iron-lad");
     expect(on("young-avengers")).not.toContain("kang");
     expect(on("avengers")).toContain("doctor-octopus/superior-spider-man");

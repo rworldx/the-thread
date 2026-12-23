@@ -30,6 +30,7 @@ export const VERSION_TIES: string[][] = [
     "black-panther/infinity-gauntlet",
     "scarlet-witch/red-queen",
     "thanos/infinity-war",
+    "captain-carter/infinity",
     "hulk/infinity-hulk",
     "iron-man/iron-god",
   ],
@@ -353,5 +354,10 @@ export const VERSION_TIES: string[][] = [
     "captain-marvel-maria/pilot",
     "howard-the-duck/zombie",
     "howard-the-duck/film-1986",
+  ],
+  [
+    "captain-carter/captain-america",
+    "captain-carter/strike",
+    "captain-america/zombie",
   ],
 ];
