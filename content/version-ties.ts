@@ -211,6 +211,7 @@ export const VERSION_TIES: string[][] = [
     "punisher/fist-of-the-beast",
   ],
   [
+    "the-spot/spider-verse",
     "groot/grown-groot",
     "drax/annihilation",
   ],
@@ -221,6 +222,7 @@ export const VERSION_TIES: string[][] = [
     "mary-jane-watson/carnage",
     "deadpool/back-in-black",
     "flash-thompson/agent-venom",
+    "scorpion/venom",
   ],
   [
     "green-goblin/spider-goblin",
@@ -261,6 +263,7 @@ export const VERSION_TIES: string[][] = [
     "captain-america/cap-wolf",
   ],
   [
+    "mister-negative/marvels-spider-man",
     "blade/blade-knight",
     "black-widow/claire-voyant",
   ],
@@ -409,5 +412,35 @@ export const VERSION_TIES: string[][] = [
   [
     "prowler/hobie-brown",
     "prowler/mcu",
+  ],
+  [
+    "electro/amazing-spider-man-2",
+    "rhino/amazing-spider-man-2",
+  ],
+  [
+    "mysterio/old-man-logan",
+    "beetle/janice-lincoln",
+  ],
+  [
+    "kingpin/spider-verse",
+    "kingpin/mayor-fisk",
+  ],
+  [
+    "kingpin/ultimate",
+    "kingpin/daredevil-series",
+    "kingpin/daredevil-2003",
+  ],
+  [
+    "kraven/marvels-spider-man-2",
+    "lizard/the-amazing-spider-man",
+    "lizard/earth-65",
+  ],
+  [
+    "gwen-stacy/green-goblin",
+    "hobgoblin/ned-leeds",
+  ],
+  [
+    "gwen-stacy/mysterio",
+    "mysterio/far-from-home",
   ],
 ];

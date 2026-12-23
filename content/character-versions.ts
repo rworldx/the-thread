@@ -3533,7 +3533,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "lady-octopus",
-      "affiliation": [],
+      "affiliation": [
+        "Sinister Syndicate"
+      ],
       "nameEn": "Lady Octopus (Carolyn Trainer)",
       "nameAr": "ليدي أوكتوبوس (كارولين ترينر)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/36/Carolyn_Trainer_%28Earth-616%29_from_Sinister_War_Vol_1_4_Handbook_Variant_cover_001.jpg/revision/latest?cb=20210903213419",
@@ -14357,7 +14359,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "en": "Cured with Curt Connors's help",
-          "ar": "شُفي بمساعدة كيرت كونرز"
+          "ar": "شُفي بمساعدة كيرت كونورز"
         }
       ],
       "origin": {
@@ -14507,6 +14509,1101 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "ikaris"
       }
+    },
+  ],
+  "beetle": [
+    {
+      "slug": "janice-lincoln",
+      "affiliation": [
+        "Sinister Syndicate",
+        "Sinister Six"
+      ],
+      "category": "villain",
+      "nameEn": "The Beetle (Janice Lincoln)",
+      "nameAr": "بيتل (جانيس لينكولن)",
+      "image": "/art/beetle-janice-lincoln.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Winged armour that flies",
+          "ar": "درع مجنّح يطير"
+        },
+        {
+          "en": "Energy blasts from the gauntlets",
+          "ar": "قذائف طاقة من القفازين"
+        },
+        {
+          "en": "A trained lawyer, and a better planner",
+          "ar": "محامية متمرسة، وأبرع في التخطيط"
+        },
+        {
+          "en": "Founded her own all-female crew",
+          "ar": "أسست عصابتها الخاصة من النساء"
+        }
+      ],
+      "origin": {
+        "en": "Tombstone's daughter, who could have stayed in law and preferred the family business. She fought Captain America, robbed people with Boomerang's sorry Sinister Six, and now leads the Syndicate.",
+        "ar": "ابنة شاهد القبر، كان بوسعها أن تبقى في المحاماة ففضّلت مهنة العائلة. قاتلت كابتن أمريكا، وسرقت مع فريق بوميرانغ البائس من الستة الأشرار، وهي الآن تقود السنديكيت."
+      },
+      "titles": [],
+      "placement": {
+        "below": "beetle"
+      },
+      "related": [
+        {
+          "id": "boomerang",
+          "kind": "ally"
+        },
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "black-cat": [
+    {
+      "slug": "animated-1994",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Black Cat (1994 animated series)",
+      "nameAr": "القطة السوداء (مسلسل 1994)",
+      "image": "/art/black-cat-1994.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "A super-soldier serum better than Cap's",
+          "ar": "مصل جندي خارق يفوق مصل كابتن أمريكا"
+        },
+        {
+          "en": "Changes in and out of the form at will",
+          "ar": "تدخل الهيئة وتخرج منها متى شاءت"
+        },
+        {
+          "en": "Taller, stronger, and white-haired",
+          "ar": "أطول وأقوى وبشعر أبيض"
+        },
+        {
+          "en": "Fights vampires with Morbius and Blade",
+          "ar": "تقاتل مصاصي الدماء مع موربيوس وبليد"
+        }
+      ],
+      "origin": {
+        "en": "In the cartoon Felicia is a shy heiress whose father memorised Captain America's serum. The Kingpin has it tested on her, and the Black Cat turns on him and becomes Spider-Man's partner, and more, for a while.",
+        "ar": "في المسلسل الكرتوني فيليشيا وريثة خجولة حفظ أبوها تركيبة مصل كابتن أمريكا. يجرّبها كينغ بن عليها، فتنقلب القطة السوداء عليه وتصير شريكة سبايدر مان، وأكثر من ذلك لفترة."
+      },
+      "titles": [
+        "spider-man-1994"
+      ],
+      "placement": {
+        "above": "black-cat"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "morbius",
+          "kind": "ally"
+        },
+        {
+          "id": "kingpin",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "electro": [
+    {
+      "slug": "amazing-spider-man-2",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Electro (The Amazing Spider-Man 2)",
+      "nameAr": "إلكترو (سبايدر مان المذهل 2)",
+      "image": "/art/electro-asm2.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "A body made of living electricity",
+          "ar": "جسد من كهرباء حيّة"
+        },
+        {
+          "en": "Drains a whole city's power grid",
+          "ar": "يستنزف شبكة كهرباء مدينة كاملة"
+        },
+        {
+          "en": "Vanishes into the wires and out again",
+          "ar": "يختفي داخل الأسلاك ويخرج منها"
+        },
+        {
+          "en": "Flies and throws lightning",
+          "ar": "يطير ويقذف الصواعق"
+        },
+        {
+          "en": "Stronger still on an arc reactor",
+          "ar": "يزداد قوة بمفاعل القوس"
+        }
+      ],
+      "origin": {
+        "en": "Max Dillon designed the grid that lights New York, and nobody at Oscorp knew his name. A fall into a tank of electric eels changed that, and Spider-Man, his only hero, forgetting him in Times Square did the rest.",
+        "ar": "صمّم ماكس ديلون الشبكة التي تضيء نيويورك، ولم يعرف أحد في أوسكورب اسمه. غيّر ذلك سقوطه في حوض أنقليس كهربائي، ثم أكمل الباقي سبايدر مان، بطله الوحيد، حين نسيه في تايمز سكوير."
+      },
+      "titles": [
+        "the-amazing-spider-man-2",
+        "spider-man-no-way-home"
+      ],
+      "placement": {
+        "above": "electro"
+      },
+      "related": [
+        {
+          "id": "spider-man-andrew",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "francine-frye",
+      "affiliation": [
+        "Sinister Syndicate"
+      ],
+      "category": "villain",
+      "nameEn": "Electro (Francine Frye)",
+      "nameAr": "إلكترو (فرانسين فراي)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/76/Francine_Frye_%28Earth-616%29_from_Sinister_War_Vol_1_1_Handbook_Variant_cover.jpg/revision/latest?cb=20250205082849",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "All of Max Dillon's power, taken from him",
+          "ar": "قدرات ماكس ديلون كلها، أخذتها منه"
+        },
+        {
+          "en": "Lightning from her fingertips",
+          "ar": "صواعق من أطراف أصابعها"
+        },
+        {
+          "en": "Killed the first Electro with a kiss",
+          "ar": "قتلت إلكترو الأول بقبلة"
+        },
+        {
+          "en": "Fights beside the Beetle's crew",
+          "ar": "تقاتل إلى جانب عصابة بيتل"
+        }
+      ],
+      "origin": {
+        "en": "A villain fan whom Electro killed by accident, brought back as a clone by the Jackal. When the machine meant to give Max his powers back chose her instead, she took the rest with a kiss and kept the name.",
+        "ar": "معجبة بالأشرار قتلها إلكترو خطأً، ثم أعادها الجاكال نسخةً مستنسخة. اختارتها الآلة التي كان يُفترض أن تعيد إلى ماكس قدراته، فأخذت ما بقي منها بقبلة واحتفظت بالاسم."
+      },
+      "titles": [],
+      "placement": {
+        "below": "electro"
+      },
+      "related": [
+        {
+          "id": "beetle",
+          "kind": "ally"
+        }
+      ]
+    },
+  ],
+  "hobgoblin": [
+    {
+      "slug": "ned-leeds",
+      "affiliation": [],
+      "category": "antivillain",
+      "nameEn": "Hobgoblin (Ned Leeds)",
+      "nameAr": "الهوبغوبلن (نيد ليدز)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/13/Edward_Leeds_%28Earth-616%29_from_Amazing_Spider-Man_Vol_5_68_001.jpg/revision/latest?cb=20210712011844",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Goblin glider and pumpkin bombs",
+          "ar": "زلّاجة الغوبلن وقنابل اليقطين"
+        },
+        {
+          "en": "Brainwashed to believe he was the real one",
+          "ar": "غُسل دماغه حتى ظنّ أنه الأصلي"
+        },
+        {
+          "en": "Without the goblin strength of the original",
+          "ar": "بلا قوة الغوبلن التي للأصلي"
+        },
+        {
+          "en": "A reporter who knows how to dig",
+          "ar": "صحفي يجيد التنقيب"
+        }
+      ],
+      "origin": {
+        "en": "For years Marvel's answer to who the Hobgoblin was. In truth Roderick Kingsley had brainwashed the Daily Bugle reporter into wearing the mask for him, and let him be killed for it when the heat came.",
+        "ar": "ظلّ سنوات جواب مارفل عن هوية الهوبغوبلن. والحقيقة أن رودريك كينغسلي غسل دماغ صحفي الديلي بيوغل ليرتدي القناع بدلًا منه، ثم تركه يُقتل بسببه حين اشتد الخناق."
+      },
+      "titles": [],
+      "placement": {
+        "below": "hobgoblin"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "kingpin": [
+    {
+      "slug": "daredevil-series",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Kingpin (Daredevil series)",
+      "nameAr": "كينغ بن (مسلسل ديرديفل)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/78/Wilson_Fisk_%28Earth-199999%29_from_Marvel%27s_Daredevil_Season_1_4_001.jpg/revision/latest?cb=20150411014557",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Beats men to death with his hands",
+          "ar": "يضرب الرجال حتى الموت بيديه"
+        },
+        {
+          "en": "Owns police, judges and newspapers",
+          "ar": "يملك الشرطة والقضاة والصحف"
+        },
+        {
+          "en": "Takes an arrow and keeps coming",
+          "ar": "يصيبه سهم فيواصل التقدّم"
+        },
+        {
+          "en": "Runs New York, even from a cell",
+          "ar": "يدير نيويورك، ولو من زنزانة"
+        }
+      ],
+      "origin": {
+        "en": "Shy, cultured and terrifying. He killed his father with a hammer as a boy, built an empire in secret, and loves Vanessa with everything he has. Daredevil has put him away more than once, and each time he comes back bigger.",
+        "ar": "خجول ومثقف ومخيف. قتل أباه بمطرقة وهو صبي، وبنى إمبراطورية في الخفاء، ويحب فانيسا بكل ما فيه. زجّ به ديرديفل في السجن أكثر من مرة، وفي كل مرة يعود أكبر."
+      },
+      "titles": [
+        "daredevil-s1",
+        "daredevil-s2",
+        "daredevil-s3",
+        "echo-s1",
+        "daredevil-born-again-s1",
+        "daredevil-born-again-s2"
+      ],
+      "placement": {
+        "below": "kingpin"
+      },
+      "related": [
+        {
+          "id": "daredevil",
+          "kind": "enemy"
+        },
+        {
+          "id": "echo",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "spider-verse",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Kingpin (Into the Spider-Verse)",
+      "nameAr": "كينغ بن (عبر عالم العنكبوت)",
+      "image": "/art/kingpin-spider-verse.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Killed Spider-Man with two fists",
+          "ar": "قتل سبايدر مان بقبضتيه"
+        },
+        {
+          "en": "As wide as a doorway, and fast with it",
+          "ar": "بعرض باب، وسريع رغم ذلك"
+        },
+        {
+          "en": "Paid for a machine that opens universes",
+          "ar": "موّل آلة تفتح الأكوان"
+        },
+        {
+          "en": "The Prowler and Doc Ock work for him",
+          "ar": "يعمل عنده المتربّص ودوك أوك"
+        }
+      ],
+      "origin": {
+        "en": "His wife and son saw him beating Spider-Man, ran from him, and died in a car crash. He is ready to tear the city open to pull another Vanessa and Richard out of another universe, and he will not hear that it cannot work.",
+        "ar": "رأته زوجته وابنه يضرب سبايدر مان فهربا منه وماتا في حادث سيارة. وهو مستعد لأن يمزّق المدينة ليجلب فانيسا وريتشارد آخرين من كون آخر، ولا يريد أن يسمع أن ذلك مستحيل."
+      },
+      "titles": [
+        "spider-man-into-the-spider-verse"
+      ],
+      "placement": {
+        "above": "kingpin"
+      },
+      "related": [
+        {
+          "id": "miles-morales",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "mayor-fisk",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Mayor Fisk (Devil's Reign)",
+      "nameAr": "العمدة فيسك (عهد الشيطان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/38/Devil%27s_Reign_Vol_1_1_Lee_Variant_Textless.jpg/revision/latest?cb=20250624034116",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Mayor of New York, and the law itself",
+          "ar": "عمدة نيويورك، والقانون بنفسه"
+        },
+        {
+          "en": "A cane that controls minds",
+          "ar": "عصا تتحكم في العقول"
+        },
+        {
+          "en": "Sends Thunderbolt squads after heroes",
+          "ar": "يرسل فرق الثندربولتس خلف الأبطال"
+        },
+        {
+          "en": "The strength of several big men",
+          "ar": "قوة عدة رجال ضخام"
+        }
+      ],
+      "origin": {
+        "en": "Fisk feeds the city while Hydra has it cut off, rigs the election that follows, and becomes mayor. When he learns that Daredevil has wiped a secret from his memory, he outlaws every masked hero in New York.",
+        "ar": "يطعم فيسك المدينة حين تعزلها هايدرا، ثم يزوّر الانتخابات التالية ويصير عمدة. وحين يكتشف أن ديرديفل محا سرًّا من ذاكرته، يحظر كل الأبطال المقنّعين في نيويورك."
+      },
+      "titles": [],
+      "placement": {
+        "above": "kingpin"
+      },
+      "related": [
+        {
+          "id": "daredevil",
+          "kind": "enemy"
+        },
+        {
+          "id": "luke-cage",
+          "kind": "enemy"
+        },
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "daredevil-2003",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Kingpin (2003 film)",
+      "nameAr": "كينغ بن (فيلم 2003)",
+      "image": "/art/kingpin-2003.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Tosses Daredevil around a room",
+          "ar": "يقذف ديرديفل في أرجاء الغرفة"
+        },
+        {
+          "en": "Hires Bullseye to do his killing",
+          "ar": "يستأجر بولزآي ليقتل عنه"
+        },
+        {
+          "en": "A crime boss most think is a myth",
+          "ar": "زعيم جريمة يظنه الناس أسطورة"
+        }
+      ],
+      "origin": {
+        "en": "He began as another boss's enforcer, and the boxer he killed back then was Matt Murdock's father. Years later he has Elektra's family murdered as well, and Daredevil comes to his office to settle both.",
+        "ar": "بدأ رجلَ ضربٍ عند زعيم آخر، وكان الملاكم الذي قتله آنذاك والد مات مردوك. وبعد سنوات يأمر بقتل عائلة إلكترا أيضًا، فيأتي ديرديفل إلى مكتبه ليصفّي الحسابين."
+      },
+      "titles": [
+        "daredevil-2003"
+      ],
+      "placement": {
+        "below": "kingpin"
+      },
+      "related": [
+        {
+          "id": "bullseye",
+          "kind": "ally"
+        },
+        {
+          "id": "daredevil",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Ultimate Kingpin",
+      "nameAr": "كينغ بن ألتيميت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e8/Wilson_Fisk_%28Earth-1610%29_and_Peter_Parker_%28Earth-1610%29_from_Ultimate_Spider-Man_Vol_1_10_001.jpg/revision/latest?cb=20091009191249",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Enormous size and strength",
+          "ar": "ضخامة وقوة هائلتان"
+        },
+        {
+          "en": "Electro and Elektra on his payroll",
+          "ar": "إلكترو وإلكترا على كشف رواتبه"
+        },
+        {
+          "en": "Every witness and judge has a price",
+          "ar": "لكل شاهد وقاضٍ عنده ثمن"
+        },
+        {
+          "en": "Even owns the rights to Spider-Man's face",
+          "ar": "يملك حتى حقوق صورة سبايدر مان"
+        }
+      ],
+      "origin": {
+        "en": "The first enemy a young Spider-Man could not simply beat, because the law works for him. He robs, bribes and kills to rule New York, and the only person he cares about is Vanessa, who lies in a coma.",
+        "ar": "أول عدو لم يستطع سبايدر مان الصغير أن يهزمه ببساطة، لأن القانون يعمل لحسابه. يسرق ويرشو ويقتل ليحكم نيويورك، ولا يهمه أحد سوى فانيسا الراقدة في غيبوبة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "kingpin"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "kraven": [
+    {
+      "slug": "kraven-the-hunter-film",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Kraven the Hunter (2024 film)",
+      "nameAr": "كرايفن الصياد (فيلم 2024)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e7/Kraven_the_Hunter_%28film%29_poster_texless_001.png/revision/latest?cb=20241215135321",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "The strength and speed of big cats",
+          "ar": "قوة السنّوريات الكبيرة وسرعتها"
+        },
+        {
+          "en": "Senses sharp enough to track by scent",
+          "ar": "حواس حادة تتعقّب بالرائحة"
+        },
+        {
+          "en": "Hunts barehanded and barefoot",
+          "ar": "يصطاد حافيًا بيديه العاريتين"
+        },
+        {
+          "en": "Animals treat him as one of their own",
+          "ar": "تعامله الحيوانات كواحد منها"
+        }
+      ],
+      "origin": {
+        "en": "The son of a Russian crime lord, mauled by a lion and saved by Calypso's potion. He crosses the poachers and gangsters of the world off a list one by one, until his own father is the name that is left.",
+        "ar": "ابن زعيم جريمة روسي هاجمه أسد وأنقذته جرعة كاليبسو. يشطب صيادي الحيوانات ورجال العصابات من قائمته واحدًا واحدًا، إلى أن يبقى فيها اسم أبيه."
+      },
+      "titles": [
+        "kraven-the-hunter"
+      ],
+      "placement": {
+        "below": "kraven"
+      },
+      "related": [
+        {
+          "id": "calypso",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "marvels-spider-man-2",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Kraven (Marvel's Spider-Man 2 game)",
+      "nameAr": "كرايفن (لعبة سبايدر مان 2)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/14/Sergei_Kravinoff_%28Earth-1048%29_from_Marvel%27s_Spider-Man_2_001.png/revision/latest?cb=20231021234806",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Overpowers Spider-Man hand to hand",
+          "ar": "يغلب سبايدر مان بيديه"
+        },
+        {
+          "en": "Holds his own against the black suit",
+          "ar": "يصمد أمام البذلة السوداء"
+        },
+        {
+          "en": "Commands an army of hunters",
+          "ar": "يقود جيشًا من الصيادين"
+        },
+        {
+          "en": "Immune to the Scorpion's poison",
+          "ar": "منيع ضد سمّ سكوربيون"
+        }
+      ],
+      "origin": {
+        "en": "Dying of cancer, Kraven brings his hunters to New York to find someone who can kill him properly. He goes through the Scorpion, the Vulture, Electro and the Shocker first, and finds what he came for in Venom.",
+        "ar": "يحتضر كرايفن بالسرطان، فيأتي بصياديه إلى نيويورك بحثًا عمّن يستحق أن يقتله. يقضي أولًا على سكوربيون وفَلتشر وإلكترو وشوكر، ثم يجد في فينوم ما جاء من أجله."
+      },
+      "titles": [],
+      "placement": {
+        "above": "kraven"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "miles-morales",
+          "kind": "enemy"
+        },
+        {
+          "id": "venom",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "lizard": [
+    {
+      "slug": "the-amazing-spider-man",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "The Lizard (The Amazing Spider-Man)",
+      "nameAr": "السحلية (سبايدر مان المذهل)",
+      "image": "/art/lizard-asm.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Tosses cars off a bridge",
+          "ar": "يقذف السيارات من فوق جسر"
+        },
+        {
+          "en": "Regrows a lost limb in seconds",
+          "ar": "يستعيد طرفًا مقطوعًا في ثوانٍ"
+        },
+        {
+          "en": "Keeps the scientist's mind and voice",
+          "ar": "يحتفظ بعقل العالم وصوته"
+        },
+        {
+          "en": "Climbs walls, with claws and a tail",
+          "ar": "يتسلق الجدران، وله مخالب وذيل"
+        }
+      ],
+      "origin": {
+        "en": "Curt Connors wants his arm back, and the formula Peter gives him works far too well. As the Lizard he decides that everyone would be better off without human weakness, and sets out to turn the whole city into lizards.",
+        "ar": "يريد كيرت كونورز أن يستعيد ذراعه، فتنجح المعادلة التي أعطاه إياها بيتر أكثر مما ينبغي. يقتنع وهو السحلية بأن الناس أفضل بلا ضعف بشري، فيسعى إلى تحويل المدينة كلها إلى سحالٍ."
+      },
+      "titles": [
+        "the-amazing-spider-man",
+        "spider-man-no-way-home"
+      ],
+      "placement": {
+        "below": "lizard"
+      },
+      "related": [
+        {
+          "id": "spider-man-andrew",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "earth-65",
+      "affiliation": [],
+      "category": "antivillain",
+      "nameEn": "The Lizard of Earth-65 (Peter Parker)",
+      "nameAr": "سحلية الأرض-65 (بيتر باركر)",
+      "image": "/art/lizard-earth-65.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Superhuman strength and speed",
+          "ar": "قوة وسرعة خارقتان"
+        },
+        {
+          "en": "Tough scales, claws and a tail",
+          "ar": "حراشف صلبة ومخالب وذيل"
+        },
+        {
+          "en": "Peter Parker's mind, drowned in anger",
+          "ar": "عقل بيتر باركر، غارقًا في الغضب"
+        }
+      ],
+      "origin": {
+        "en": "In Gwen's world Peter was never bitten. Bullied at school and longing to be special like Spider-Woman, he drank Connors's formula and attacked the prom. She stopped him, and he died in his best friend's arms.",
+        "ar": "في عالم غوين لم يُلدغ بيتر قط. كان يتعرض للتنمر ويتمنى أن يكون مميزًا مثل المرأة العنكبوت، فشرب معادلة كونورز وهاجم حفل المدرسة. أوقفته هي، فمات بين ذراعي أعز صديقاته."
+      },
+      "titles": [],
+      "placement": {
+        "below": "lizard"
+      },
+      "related": [
+        {
+          "id": "gwen-stacy",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "mister-negative": [
+    {
+      "slug": "marvels-spider-man",
+      "affiliation": [
+        "Sinister Six"
+      ],
+      "category": "antivillain",
+      "nameEn": "Mister Negative (Marvel's Spider-Man game)",
+      "nameAr": "مستر نيغاتيف (لعبة سبايدر مان)",
+      "image": "/art/mister-negative-game.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Blasts and blades of negative energy",
+          "ar": "قذائف ونصال من الطاقة السالبة"
+        },
+        {
+          "en": "Corrupts people and fills them with power",
+          "ar": "يفسد الناس ويملؤهم بالقوة"
+        },
+        {
+          "en": "Summons a giant demon of energy",
+          "ar": "يستدعي شيطانًا عملاقًا من الطاقة"
+        },
+        {
+          "en": "Reached into Peter and made Anti-Venom",
+          "ar": "دخل عقل بيتر فصنع أنتي-فينوم"
+        }
+      ],
+      "origin": {
+        "en": "New York's kindest man runs its shelters by day. An Oscorp test on him as a child killed his parents, and by night his Inner Demons are taking the company apart to make Norman Osborn pay.",
+        "ar": "ألطف رجل في نيويورك يدير ملاجئها نهارًا. تجربة أجرتها أوسكورب عليه في طفولته قتلت والديه، وفي الليل تفكّك عصابته، الشياطين الداخلية، الشركة قطعة قطعة ليدفع نورمان أوزبورن الثمن."
+      },
+      "titles": [],
+      "placement": {
+        "below": "mister-negative"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "miles-morales",
+          "kind": "enemy"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "morbius": [
+    {
+      "slug": "morbius-film",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Morbius (2022 film)",
+      "nameAr": "موربيوس (فيلم 2022)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/cf/Morbius_%28film%29_poster_001_Textless.jpg/revision/latest?cb=20211218223707",
+      "species": "Vampire",
+      "powers": [
+        {
+          "en": "Rides the wind currents like a bat",
+          "ar": "يركب تيارات الهواء كالخفاش"
+        },
+        {
+          "en": "Echolocation that maps a whole city",
+          "ar": "يحدّد المواقع بالصدى في مدينة كاملة"
+        },
+        {
+          "en": "Vampire strength, speed and claws",
+          "ar": "قوة مصاص دماء وسرعته ومخالبه"
+        },
+        {
+          "en": "Calls bats by the thousand",
+          "ar": "ينادي الخفافيش بالآلاف"
+        },
+        {
+          "en": "Artificial blood keeps him sane, for a while",
+          "ar": "دم صناعي يبقيه عاقلًا، إلى حين"
+        }
+      ],
+      "origin": {
+        "en": "A doctor dying of a blood disease splices himself with vampire bats and wakes up strong, fast and starving. He tries to live on the artificial blood he invented, while his oldest friend takes the same cure and enjoys it.",
+        "ar": "طبيب يحتضر بمرض في الدم يدمج جيناته بجينات خفافيش مصاصة للدماء، فيستيقظ قويًّا وسريعًا وجائعًا. يحاول العيش على الدم الصناعي الذي اخترعه، بينما يأخذ أقدم أصدقائه العلاج نفسه ويستمتع به."
+      },
+      "titles": [
+        "morbius"
+      ],
+      "placement": {
+        "below": "morbius"
+      }
+    },
+  ],
+  "mysterio": [
+    {
+      "slug": "far-from-home",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Mysterio (Far From Home)",
+      "nameAr": "ميستيريو (بعيدًا عن الوطن)",
+      "image": "/art/mysterio-far-from-home.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Illusions the size of a city",
+          "ar": "أوهام بحجم مدينة"
+        },
+        {
+          "en": "Hundreds of armed drones inside them",
+          "ar": "مئات الطائرات المسيّرة المسلّحة داخلها"
+        },
+        {
+          "en": "Controls Stark's EDITH satellites",
+          "ar": "يتحكم في أقمار إيديث التابعة لستارك"
+        },
+        {
+          "en": "Lies well enough to fool Nick Fury",
+          "ar": "يكذب ببراعة تخدع نيك فيوري"
+        }
+      ],
+      "origin": {
+        "en": "A hero from another Earth, or so he says. Quentin Beck built Tony Stark's holograms and was fired for being unstable, and now he stages monsters so that he can be seen beating them. His last trick outlives him.",
+        "ar": "بطل من أرض أخرى، أو هكذا يقول. صنع كوينتن بيك صور توني ستارك المجسّمة ثم طُرد لعدم اتزانه، وهو الآن يختلق وحوشًا كي يراه الناس يهزمها. وخدعته الأخيرة تعيش بعده."
+      },
+      "titles": [
+        "spider-man-far-from-home"
+      ],
+      "placement": {
+        "below": "mysterio"
+      },
+      "related": [
+        {
+          "id": "spider-man-tom",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "old-man-logan",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Mysterio (Old Man Logan)",
+      "nameAr": "ميستيريو (لوغان العجوز)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/10/Quentin_Beck_%28Earth-807128%29_from_Wolverine_Vol_3_70_001.jpg/revision/latest?cb=20200601030438",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "An illusion that fooled Wolverine's senses",
+          "ar": "وهم خدع حواس وولفرين نفسها"
+        },
+        {
+          "en": "Destroyed the X-Men without a punch",
+          "ar": "قضى على الإكس-من بلا لكمة واحدة"
+        },
+        {
+          "en": "Broke Wolverine for fifty years",
+          "ar": "حطّم وولفرين خمسين عامًا"
+        }
+      ],
+      "origin": {
+        "en": "On the night the villains won, he made Wolverine see forty supervillains storming the mansion. Logan killed every one of them, and then the picture faded and his own X-Men lay on the floor.",
+        "ar": "ليلةَ انتصر الأشرار، جعل وولفرين يرى أربعين شريرًا يقتحمون القصر. قتلهم لوغان جميعًا، ثم تلاشت الصورة فإذا برفاقه الإكس-من على الأرض."
+      },
+      "titles": [],
+      "placement": {
+        "above": "mysterio"
+      },
+      "related": [
+        {
+          "id": "wolverine",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "rhino": [
+    {
+      "slug": "amazing-spider-man-2",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Rhino (The Amazing Spider-Man 2)",
+      "nameAr": "الكركدن (سبايدر مان المذهل 2)",
+      "image": "/art/rhino-asm2.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "A walking tank shaped like a rhino",
+          "ar": "دبابة ماشية على شكل كركدن"
+        },
+        {
+          "en": "Machine guns and rockets on both arms",
+          "ar": "رشاشات وصواريخ على الذراعين"
+        },
+        {
+          "en": "Charges on all fours",
+          "ar": "ينقضّ على أربع"
+        }
+      ],
+      "origin": {
+        "en": "A Russian gangster whom Spider-Man left hanging with his trousers down. Oscorp breaks him out of prison and hands him a war machine, and he takes it straight down the middle of the street.",
+        "ar": "رجل عصابات روسي تركه سبايدر مان معلّقًا وقد سقط سرواله. تُخرجه أوسكورب من السجن وتعطيه آلة حرب، فينزل بها إلى وسط الشارع مباشرة."
+      },
+      "titles": [
+        "the-amazing-spider-man-2"
+      ],
+      "placement": {
+        "below": "rhino"
+      },
+      "related": [
+        {
+          "id": "spider-man-andrew",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "sandman": [
+    {
+      "slug": "spider-man-3",
+      "affiliation": [],
+      "category": "antivillain",
+      "nameEn": "Sandman (Spider-Man 3)",
+      "nameAr": "ساندمان (سبايدر مان 3)",
+      "image": "/art/sandman-spider-man-3.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Turns wholly or partly into sand",
+          "ar": "يتحول كله أو بعضه إلى رمل"
+        },
+        {
+          "en": "Grows into a giant of sand",
+          "ar": "يكبر حتى يصير عملاقًا من رمل"
+        },
+        {
+          "en": "Fists that become hammers",
+          "ar": "قبضتان تصيران مطرقتين"
+        },
+        {
+          "en": "Blows away as a cloud of dust",
+          "ar": "يمضي سحابةً من غبار"
+        }
+      ],
+      "origin": {
+        "en": "Flint Marko steals for his sick daughter, and one of those robberies killed Ben Parker by accident. A particle accelerator turns him to sand while he is running from the police. He asks Peter for forgiveness, and gets it.",
+        "ar": "يسرق فلينت ماركو من أجل ابنته المريضة، وفي إحدى تلك السرقات قُتل بن باركر خطأً. يحوّله مسرّع جسيمات إلى رمل وهو هارب من الشرطة. يطلب الصفح من بيتر فيناله."
+      },
+      "titles": [
+        "spider-man-3",
+        "spider-man-no-way-home"
+      ],
+      "placement": {
+        "below": "sandman"
+      },
+      "related": [
+        {
+          "id": "spider-man-tobey",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "scorpion": [
+    {
+      "slug": "venom",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Venom (Mac Gargan)",
+      "nameAr": "فينوم (ماك غارغان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/84/MacDonald_Gargan_%28Earth-616%29_and_Venom_%28Symbiote%29_%28Earth-616%29_from_Civil_War_Choosing_Sides_Vol_1_1_001.jpg/revision/latest?cb=20260322002126",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "The Venom symbiote's full strength",
+          "ar": "قوة سيمبيوت فينوم كاملة"
+        },
+        {
+          "en": "Invisible to Spider-Man's spider-sense",
+          "ar": "لا تشعر به الحاسة العنكبوتية"
+        },
+        {
+          "en": "A jaw that opens wide enough to eat people",
+          "ar": "فكّ يتسع حتى يأكل الناس"
+        },
+        {
+          "en": "Passed as Spider-Man on Osborn's team",
+          "ar": "انتحل سبايدر مان في فريق أوزبورن"
+        }
+      ],
+      "origin": {
+        "en": "The symbiote left Eddie Brock and chose the Scorpion, who hates Spider-Man just as much. Osborn used him in the Thunderbolts, then dressed him up as Spider-Man for his Dark Avengers, where he had to be stopped from eating people.",
+        "ar": "ترك السيمبيوت إيدي بروك واختار سكوربيون، الذي يكره سبايدر مان بالقدر نفسه. استعمله أوزبورن في الثندربولتس، ثم ألبسه زي سبايدر مان في فريق المنتقمين المظلمين، حيث كان لا بد من منعه من أكل الناس."
+      },
+      "titles": [],
+      "placement": {
+        "below": "venom"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "shocker": [
+    {
+      "slug": "homecoming",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Shocker (Homecoming)",
+      "nameAr": "شوكر (العودة للوطن)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a6/Herman_Schultz_%28Earth-199999%29_from_Spider-Man_Homecoming_002.jpg/revision/latest?cb=20190120090624",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "One gauntlet that hits like a car crash",
+          "ar": "قفاز واحد يضرب كاصطدام سيارة"
+        },
+        {
+          "en": "Throws a school bus with a punch",
+          "ar": "يقذف حافلة مدرسية بلكمة"
+        },
+        {
+          "en": "Alien parts inside an Avengers weapon",
+          "ar": "قطع فضائية داخل سلاح من المنتقمين"
+        }
+      ],
+      "origin": {
+        "en": "One of the Vulture's salvage crew. He gets the gauntlet, and the name, when the man who had them before him is turned to dust in the workshop by a mistake.",
+        "ar": "واحد من طاقم فَلتشر لجمع الخردة. يأخذ القفاز والاسم بعدما يتحول صاحبهما السابق إلى رماد في الورشة بسبب خطأ."
+      },
+      "titles": [
+        "spider-man-homecoming"
+      ],
+      "placement": {
+        "below": "shocker"
+      },
+      "related": [
+        {
+          "id": "vulture",
+          "kind": "ally"
+        },
+        {
+          "id": "spider-man-tom",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "the-spot": [
+    {
+      "slug": "spider-verse",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "The Spot (Across the Spider-Verse)",
+      "nameAr": "ذا سبوت (عبر عوالم العنكبوت)",
+      "image": "/art/the-spot-spider-verse.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Opens holes into any universe",
+          "ar": "يفتح ثقوبًا إلى أي كون"
+        },
+        {
+          "en": "Full of the collider's dark energy",
+          "ar": "ممتلئ بطاقة المصادم المظلمة"
+        },
+        {
+          "en": "Punches from anywhere, hits everywhere",
+          "ar": "يلكم من أي مكان ويصيب في كل مكان"
+        },
+        {
+          "en": "A living hole that swallows what it touches",
+          "ar": "ثقب حيّ يبتلع ما يلمسه"
+        }
+      ],
+      "origin": {
+        "en": "An Alchemax scientist whose face and job were taken by the explosion Miles set off. Miles laughs at him as he fumbles an ATM robbery, so he goes looking for more power, universe by universe, until nobody is laughing.",
+        "ar": "عالم في ألكيماكس سلبه الانفجار الذي أحدثه مايلز وجهه وعمله. يضحك منه مايلز وهو يتعثر في سرقة صراف آلي، فيمضي يبحث عن قوة أكبر من كون إلى كون، حتى لا يبقى من يضحك."
+      },
+      "titles": [
+        "spider-man-across-the-spider-verse",
+        "spider-man-beyond-the-spider-verse"
+      ],
+      "placement": {
+        "above": "the-spot"
+      },
+      "related": [
+        {
+          "id": "miles-morales",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "vulture": [
+    {
+      "slug": "homecoming",
+      "affiliation": [],
+      "category": "antivillain",
+      "nameEn": "Vulture (Homecoming)",
+      "nameAr": "فَلتشر (العودة للوطن)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5a/Adrian_Toomes_%28Earth-199999%29_from_Spider-Man_Homecoming_001.jpg/revision/latest?cb=20170927214338",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Turbine wings built from Chitauri scrap",
+          "ar": "جناحان توربينيان من خردة التشيتاوري"
+        },
+        {
+          "en": "Metal talons that grip and tear",
+          "ar": "مخالب معدنية تقبض وتمزّق"
+        },
+        {
+          "en": "Sells alien guns under the Avengers' noses",
+          "ar": "يبيع أسلحة فضائية أمام أنوف المنتقمين"
+        },
+        {
+          "en": "Works out who Spider-Man is by himself",
+          "ar": "يكتشف وحده من هو سبايدر مان"
+        }
+      ],
+      "origin": {
+        "en": "A salvage man who lost his contract to Tony Stark's people and kept the alien scrap. Eight years of quiet robberies paid for a good house and a good school, until his daughter brought her homecoming date to the door.",
+        "ar": "رجل خردة أخذ منه رجال توني ستارك عقده فاحتفظ بالحطام الفضائي. ثماني سنوات من السرقات الهادئة اشترت بيتًا جيدًا ومدرسة جيدة، إلى أن وقف رفيق ابنته إلى الحفل عند الباب."
+      },
+      "titles": [
+        "spider-man-homecoming",
+        "morbius"
+      ],
+      "placement": {
+        "below": "vulture"
+      },
+      "related": [
+        {
+          "id": "spider-man-tom",
+          "kind": "enemy"
+        },
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        }
+      ]
     },
   ],
   "starbrand": [
