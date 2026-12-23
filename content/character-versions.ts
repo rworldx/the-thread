@@ -4507,7 +4507,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "silver-surfer"
+        "below": "rachel-summers"
       },
       "affiliation": [],
       "related": [
@@ -4948,7 +4948,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "rachel-summers"
+        "below": "annihilus"
       },
       "affiliation": [
         "Avengers"
@@ -6536,7 +6536,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "nemesis"
+        "below": "korvac"
       },
       "affiliation": [
         "Avengers",
@@ -8771,7 +8771,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "rachel-summers"
+        "below": "nate-grey"
       }
     },
   ],
@@ -9352,7 +9352,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "eon"
+        "below": "sire-hate"
       }
     },
   ],
@@ -11813,7 +11813,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "rachel-summers"
+        "below": "annihilus"
       }
     },
     {
@@ -13440,7 +13440,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "jamie-braddock"
+        "below": "nate-grey"
       }
     },
     {

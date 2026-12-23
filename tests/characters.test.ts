@@ -12,8 +12,6 @@ import { titles } from "@/content/build";
 import {
   powerOrder,
   powerRankOf,
-  powerTierOf,
-  POWER_TIERS,
 } from "@/lib/power";
 import { POWER_ORDER } from "@/content/power-order";
 import artRaw from "@/content/character-art.generated.json";
@@ -82,30 +80,21 @@ describe("C. the character corpus", () => {
     expect([...tiers].sort((a, b) => a - b)).toEqual(tiers);
   });
 
-  it("C28b the hand-ranked heads keep the order they were researched in", () => {
-    /* Down to where content/power-order.ts takes over. */
-    const stated = new Set(POWER_ORDER);
-    for (const t of POWER_TIERS) {
-      for (const [i, id] of (t.ranked ?? []).filter((x) => !stated.has(x)).entries()) {
-        expect(powerTierOf(id), `${id} left tier ${t.n}`).toBe(t.n);
-        if (i === 0) continue;
-        const prev = t.ranked!.filter((x) => !stated.has(x))[i - 1]!;
-        expect(powerRankOf(prev), `${prev} must outrank ${id}`).toBeLessThan(
-          powerRankOf(id),
-        );
-      }
-    }
-  });
-
   /**
    * C28c THE STATED ORDER IS THE ORDER. Real ids, each once, coming out in the
    * order written, with the anchors a reader checks first.
    */
-  it("C28c the stated order below the top hundred holds", () => {
+  it("C28c the stated order holds", () => {
     expect(new Set(POWER_ORDER).size).toBe(POWER_ORDER.length);
     const ranks = POWER_ORDER.map((id) => powerRankOf(id));
     expect([...ranks].sort((a, b) => a - b)).toEqual(ranks);
     for (const [a, b] of [
+      ["molecule-man", "eternity"],
+      ["abraxas", "galactus"],
+      ["galactus", "arishem"],
+      ["the-vishanti", "agamotto"],
+      ["odin", "thor"],
+      ["silver-surfer", "cosmic-ghost-rider"],
       ["sentry", "thor"],
       ["thor", "thanos"],
       ["hulk", "skaar"],

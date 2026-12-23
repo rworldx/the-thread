@@ -1,11 +1,14 @@
 /**
- * THE STRONGEST ORDER BELOW THE TOP HUNDRED, judged character by character.
+ * THE STRONGEST ORDER, judged character by character.
  *
  * lib/power.ts places everyone by tier and, inside a tier, by scoring the
- * words of their record. That holds at the top, where the heads are written
- * by hand. Below it the score was ranking prose: Colossus came out 498th, the
+ * words of their record. The score was ranking prose: Colossus came out 498th, the
  * Thing 448th and Hydro-Man 553rd, because their records use plain words, and
  * a tier wall kept the Thing under every sorcerer who had ever lit a candle.
+ *
+ * The top hundred had the same fault more quietly. The records contradicted
+ * their own places: Abraxas, who murders Galactuses, sat fifteen below him, and
+ * Cosmic Ghost Rider thirty above the Surfer who put him down.
  *
  * So the order is stated, strongest first. The question is the one a reader
  * asks: as this record describes them, who wins more of the fights? A borrowed
@@ -16,6 +19,116 @@
  * them after. Add them here when that is wrong.
  */
 export const POWER_ORDER: string[] = [
+  /* Outside creation. The Tribunal is second to nothing inside it. */
+  "the-one-above-all",
+  "the-one-below-all",
+  "the-living-tribunal",
+  /* Have killed, rewritten or outlasted a whole multiverse. */
+  "the-beyonders",
+  "logos",
+  "the-beyonder",
+  "molecule-man",
+  "first-firmament",
+  "protege",
+  "nemesis",
+  /* The universe, personified, and what can end it. */
+  "eternity",
+  "infinity",
+  "oblivion",
+  "death",
+  "entropy",
+  "master-order",
+  "lord-chaos",
+  "the-in-betweener",
+  "queen-of-nevers",
+  "phoenix",
+  "mistress-love",
+  "sire-hate",
+  "powers-that-be",
+  "natural-order",
+  "abraxas",
+  "the-fulcrum",
+  /* Galactus and his equals, the Celestials, the Elder Gods, the great demons. */
+  "knull",
+  "chaos-king",
+  "galactus",
+  "tiamut",
+  "the-watchers",
+  "the-aspirants",
+  "arishem",
+  "exitar",
+  "the-progenitor",
+  "scathan",
+  "franklin-richards",
+  "griever",
+  "continuum",
+  "the-preordained",
+  "chthon",
+  "set",
+  "many-angled-ones",
+  "shuma-gorath",
+  "cyttorak",
+  "zom",
+  "dormammu",
+  /* One step short of them: Cosmic Cubes, all six Stones, the lesser abstracts. */
+  "infinity-ultron",
+  "korvac",
+  "the-stranger",
+  "aegis-cosmic",
+  "tenebrous",
+  "alioth",
+  "eson",
+  "kosmos",
+  "shaper-of-worlds",
+  "kubik",
+  "cosmic-cube",
+  "kronos",
+  "eon",
+  "epoch",
+  "the-demiurge",
+  "hargen",
+  "tefral",
+  "ego",
+  "oneg",
+  "ashema",
+  "gamiel",
+  /* Rulers of a realm, the Vishanti, the working Celestials. */
+  "mephisto",
+  "the-vishanti",
+  "agamotto",
+  "oshtur",
+  "hoggoth",
+  "zgreb",
+  "great-web",
+  "jemiah",
+  "nezarr",
+  "devron",
+  "gammenon",
+  "godhead",
+  "ziran",
+  "umar",
+  "nightmare",
+  "master-weaver",
+  "marquis-of-death",
+  /* Mortals who rewrite reality. */
+  "captain-universe",
+  "onslaught",
+  "legion",
+  "scarlet-witch",
+  "jean-grey",
+  "mad-jim-jaspers",
+  "nate-grey",
+  "proteus",
+  "matthew-malloy",
+  "jamie-braddock",
+  /* Sky-fathers, and whoever holds a fight against one. */
+  "the-runner",
+  "annihilus",
+  "odin",
+  "silver-surfer",
+  "cosmic-ghost-rider",
+  "rachel-summers",
+  "surtur",
   /* Skyfathers, the strongest gods, and whoever fights them level. */
   "zeus",
   "the-watcher",

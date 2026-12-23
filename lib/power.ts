@@ -169,9 +169,8 @@ const TIERS: Tier[] = [
        * waiting, and Reece holds a multiverse together. Being born inside the
        * universe is a fact about their origin, not a ceiling on what they do.
        *
-       * Their own order is left as the documents state it — unresolved, Reece
-       * on the higher ceiling and Franklin on the wider range — so they move
-       * together and stay adjacent.
+       * This puts them in the tier. Their places are in content/power-order.ts,
+       * where Reece, who took the whole Beyonder race's power, stands higher.
        */
       "molecule-man",
       "franklin-richards",
@@ -1969,8 +1968,8 @@ export const powerOrder: { c: Character; tier: number; ranked: boolean }[] =
     if (missed.length)
       throw new Error(`unplaced: ${missed.map((c) => c.id).join(", ")}`);
 
-    /* Below the top hundred the order is stated, in content/power-order.ts.
-       Whoever is not in it keeps their place after the character the rules
+    /* The order is stated, in content/power-order.ts. The tiers above give
+       it their sizes, and place anyone added since. Whoever is not in it keeps their place after the character the rules
        above put them after. The tier belongs to the place, not the person, so
        rank and tier never disagree. */
     const stated = new Set(POWER_ORDER);

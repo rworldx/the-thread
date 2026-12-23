@@ -16,7 +16,6 @@ export const VERSION_TIES: string[][] = [
     "thanos/infinity-gauntlet",
     "adam-warlock/infinity-gauntlet",
     "nebula/infinity-gauntlet",
-    "black-panther/infinity-gauntlet",
   ],
   [
     "hercules/chaos-war",
@@ -28,14 +27,15 @@ export const VERSION_TIES: string[][] = [
     "doctor-strange/strange-supreme",
   ],
   [
+    "black-panther/infinity-gauntlet",
     "scarlet-witch/red-queen",
     "thanos/infinity-war",
     "hulk/infinity-hulk",
     "iron-man/iron-god",
   ],
   [
+    "thor/king-thor",
     "gorr/necroverse",
-    "loki/ultimate",
   ],
   [
     "doctor-doom/sorcerer-supreme",
