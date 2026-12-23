@@ -315,6 +315,9 @@ describe("V. character versions", () => {
       "black-bolt", "captain-carter", "captain-marvel-maria", "mister-fantastic", "mordo", "professor-x",
     ]);
     expect(on("defenders")).toEqual(expect.arrayContaining(["daredevil", "hulk", "silver-surfer"]));
+    /* Neither Frank Castle ever served, however often he is drawn with them. */
+    expect(on("midnight-sons")).not.toContain("punisher");
+    expect(on("midnight-sons")).not.toContain("cosmic-ghost-rider");
     /* The comics teams, not only the seven of Deadpool 2. */
     for (const id of ["cable", "wolverine", "psylocke", "warpath", "domino"])
       expect(on("x-force")).toContain(id);

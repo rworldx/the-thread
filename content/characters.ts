@@ -22850,7 +22850,7 @@ const powerList: CharacterDraft[] = [
     nameAr: "كوزميك غوست رايدر",
     aliases: ["Cosmic Ghost Rider"],
     category: "antihero",
-    affiliation: ["Cosmic entities", "Midnight Sons"],
+    affiliation: ["Cosmic entities"],
     universe: ["mcu"],
     /* NOT plain Human. Frank Castle carrying the Power Cosmic and the Spirit of Vengeance at once. */
     species: "Enhanced human",

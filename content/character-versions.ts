@@ -3573,9 +3573,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "janet-van-dyne"
       },
-      "affiliation": [
-        "Avengers"
-      ],
+      "affiliation": ["Avengers", "Defenders"],
       "related": [
         {
           "id": "janet-van-dyne",
@@ -6594,7 +6592,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "king-of-the-dead",
-      "affiliation": ["Avengers", "Wakandans"],
+      "affiliation": ["Avengers", "Wakandans", "Illuminati"],
       "nameEn": "T'Challa, King of the Dead",
       "nameAr": "تشالا، ملك الموتى",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bf/T%27Challa_%28Earth-616%29_from_Fantastic_Four_Vol_3_608_0001.jpg/revision/latest?cb=20130926032022",
@@ -9521,7 +9519,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "immortal-hulk",
-      "affiliation": ["Hulks"],
+      "affiliation": ["Hulks", "Defenders"],
       "category": "antihero",
       "nameEn": "Immortal Hulk",
       "nameAr": "هالك الخالد",
@@ -9798,7 +9796,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "iron-fist": [
     {
       "slug": "immortal-iron-fist",
-      "affiliation": ["Avengers"],
+      "affiliation": ["Avengers", "Defenders", "Midnight Sons"],
       "nameEn": "The Immortal Iron Fist",
       "nameAr": "آيرون فيست الخالد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3e/Immortal_Iron_Fist_Vol_1_1_Textless.jpg/revision/latest?cb=20070206134031",
@@ -9927,7 +9925,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "extremis",
-      "affiliation": ["Avengers"],
+      "affiliation": ["Avengers", "Illuminati"],
       "nameEn": "Extremis Iron Man",
       "nameAr": "الرجل الحديدي بإكستريميس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bf/Iron_Man_Extremis_TPB_Vol_1_1_Granov_Variant_Textless.jpg/revision/latest?cb=20170618182846",
@@ -12343,7 +12341,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "richard-rider": [
     {
       "slug": "human-rocket",
-      "affiliation": ["Nova Corps"],
+      "affiliation": ["Nova Corps", "New Warriors", "Defenders"],
       "nameEn": "Nova, the Human Rocket",
       "nameAr": "نوفا الصاروخ البشري",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/67/Nova_Vol_1_1_Textless.jpg/revision/latest?cb=20190724191730",
@@ -13619,7 +13617,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mohawk",
-      "affiliation": ["X-Men"],
+      "affiliation": ["X-Men", "Morlocks", "X-Force"],
       "nameEn": "Mohawk Storm (powerless)",
       "nameAr": "ستورم بقصّة الموهوك (بلا قوى)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/67/Uncanny_X-Men_Vol_1_201.jpg/revision/latest?cb=20180406023050",
