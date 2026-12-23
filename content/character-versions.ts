@@ -1124,6 +1124,10 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
+      "slug": "gwenpool",
+      "existing": "gwenpool"
+    },
+    {
       "slug": "carnage",
       "nameEn": "Carnage Gwen (Ultimate)",
       "nameAr": "غوين كارنيج (ألتيميت)",
@@ -1576,6 +1580,58 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "green-goblin": [
     {
+      "slug": "iron-patriot",
+      "nameEn": "Iron Patriot",
+      "nameAr": "آيرون باتريوت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/94/Norman_Osborn_%28Iron_Patriot%29_%28Earth-78149%29_from_Marvel_Strike_Force_003.jpg/revision/latest?cb=20260531235256",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Armour built from Iron Man technology",
+          "ar": "درع مبني على تقنية الرجل الحديدي"
+        },
+        {
+          "en": "Flight, and repulsor beams",
+          "ar": "الطيران وأشعة الدفع"
+        },
+        {
+          "en": "A power blast from the star on his chest",
+          "ar": "دفقة طاقة من النجمة على صدره"
+        },
+        {
+          "en": "Goblin-serum strength under the metal",
+          "ar": "قوة مصل الغوبلن تحت المعدن"
+        },
+        {
+          "en": "Commanded H.A.M.M.E.R. and the Dark Avengers",
+          "ar": "قاد هامر والمنتقمين المظلمين"
+        }
+      ],
+      "origin": {
+        "en": "Norman fired the shot that ended the Skrull invasion, on live television, and was handed S.H.I.E.L.D. as a prize. He painted stolen armour in Captain America's colours and led villains dressed as Avengers. Attacking Asgard broke him: under the helmet he had painted a goblin's face.",
+        "ar": "أطلق نورمان الرصاصة التي أنهت غزو السكرول أمام الكاميرات، فكوفئ بقيادة شيلد. طلى درعًا مسروقًا بألوان كابتن أمريكا، وقاد أشرارًا في ثياب المنتقمين. ثم انهار حين هاجم أسغارد: تحت الخوذة كان قد رسم وجه الغوبلن على وجهه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "iron-man"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "captain-america",
+          "kind": "enemy"
+        },
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
       "slug": "red-goblin",
       "nameEn": "Red Goblin",
       "nameAr": "الريد غوبلن",
@@ -1638,53 +1694,60 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
-      "slug": "iron-patriot",
-      "nameEn": "Iron Patriot",
-      "nameAr": "آيرون باتريوت",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/94/Norman_Osborn_%28Iron_Patriot%29_%28Earth-78149%29_from_Marvel_Strike_Force_003.jpg/revision/latest?cb=20260531235256",
+      "slug": "ultimate",
+      "nameEn": "Ultimate Green Goblin",
+      "nameAr": "ألتيميت الغرين غوبلن",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/14/Ultimate_Spider-Man_Vol_1_113_Textless.jpg/revision/latest?cb=20260711154629",
+      "category": "villain",
       "species": "Human mutate",
       "powers": [
         {
-          "en": "Armour built from Iron Man technology",
-          "ar": "درع مبني على تقنية الرجل الحديدي"
+          "en": "Turns into a horned giant that breathes rage",
+          "ar": "يتحول إلى عملاق ذي قرون يغلي غضبًا"
         },
         {
-          "en": "Flight, and repulsor beams",
-          "ar": "الطيران وأشعة الدفع"
+          "en": "Fire he can throw from his hands",
+          "ar": "نار يقذفها من يديه"
         },
         {
-          "en": "A power blast from the star on his chest",
-          "ar": "دفقة طاقة من النجمة على صدره"
+          "en": "Tears helicopters out of the sky",
+          "ar": "يمزّق المروحيات في السماء"
         },
         {
-          "en": "Goblin-serum strength under the metal",
-          "ar": "قوة مصل الغوبلن تحت المعدن"
+          "en": "Soaked up the Human Torch's flames",
+          "ar": "امتص نيران الشعلة البشرية"
         },
         {
-          "en": "Commanded H.A.M.M.E.R. and the Dark Avengers",
-          "ar": "قاد هامر والمنتقمين المظلمين"
+          "en": "The fight that killed Peter Parker",
+          "ar": "المعركة التي قتلت بيتر باركر"
         }
       ],
       "origin": {
-        "en": "Norman fired the shot that ended the Skrull invasion, on live television, and was handed S.H.I.E.L.D. as a prize. He painted stolen armour in Captain America's colours and led villains dressed as Avengers. Attacking Asgard broke him: under the helmet he had painted a goblin's face.",
-        "ar": "أطلق نورمان الرصاصة التي أنهت غزو السكرول أمام الكاميرات، فكوفئ بقيادة شيلد. طلى درعًا مسروقًا بألوان كابتن أمريكا، وقاد أشرارًا في ثياب المنتقمين. ثم انهار حين هاجم أسغارد: تحت الخوذة كان قد رسم وجه الغوبلن على وجهه."
+        "en": "In the Ultimate comics there is no mask and no glider. Norman injects himself with Oz, the drug that made Spider-Man, and becomes a monster. He thinks of Peter as the son he deserved. Their last fight, in front of Peter's own house, costs Peter his life.",
+        "ar": "في قصص ألتيميت لا قناع ولا زلاجة. يحقن نورمان نفسه بعقار أوز الذي صنع سبايدر مان فيصير وحشًا، ويرى في بيتر الابن الذي يستحقه. ومعركتهما الأخيرة أمام بيت بيتر تكلّف بيتر حياته."
       },
       "titles": [],
       "placement": {
-        "below": "iron-man"
+        "above": "moon-knight"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Sinister Six"
+      ],
       "related": [
         {
-          "id": "iron-man",
-          "kind": "enemy"
-        },
-        {
-          "id": "captain-america",
-          "kind": "enemy"
-        },
-        {
           "id": "spider-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "miles-morales",
+          "kind": "enemy"
+        },
+        {
+          "id": "nick-fury",
+          "kind": "enemy"
+        },
+        {
+          "id": "human-torch",
           "kind": "enemy"
         }
       ]
@@ -1730,6 +1793,326 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "jack-o-lantern",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "goblin-king",
+      "nameEn": "Goblin King",
+      "nameAr": "ملك الغوبلن",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/10/Superior_Spider-Man_Vol_1_28_Textless.jpg/revision/latest?cb=20131115012847",
+      "category": "villain",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "An army of goblins under New York",
+          "ar": "جيش من الغوبلن تحت نيويورك"
+        },
+        {
+          "en": "Took over half the city's organised crime",
+          "ar": "استولى على نصف الجريمة المنظمة في المدينة"
+        },
+        {
+          "en": "The goblin formula, still in his blood",
+          "ar": "تركيبة الغوبلن ما زالت في دمه"
+        },
+        {
+          "en": "Worked out that Spider-Man was Octavius",
+          "ar": "اكتشف أن سبايدر مان هو أوكتافيوس"
+        },
+        {
+          "en": "An antidote took his powers, and his madness",
+          "ar": "ترياق سلبه قدراته وجنونه معًا"
+        }
+      ],
+      "origin": {
+        "en": "While Doctor Octopus was living in Spider-Man's body, he ignored a warning about goblins in the sewers. Norman was down there building a kingdom. He struck at everyone Octavius loved, until Octavius gave the body back, because only Peter could win.",
+        "ar": "حين كان دكتور أوكتوبوس يعيش في جسد سبايدر مان تجاهل تحذيرًا من غوبلن في المجاري. كان نورمان هناك يبني مملكة. ضرب كل من يحبهم أوكتافيوس، حتى أعاد أوكتافيوس الجسد إلى بيتر، لأن بيتر وحده يقدر على الفوز."
+      },
+      "titles": [],
+      "placement": {
+        "above": "green-goblin"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "doctor-octopus",
+          "kind": "enemy"
+        },
+        {
+          "id": "menace",
+          "kind": "ally"
+        },
+        {
+          "id": "hobgoblin",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "noir",
+      "nameEn": "The Goblin (Noir)",
+      "nameAr": "الغوبلن (نوار)",
+      "image": "/art/norman-noir.jpg",
+      "category": "villain",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "The crime boss of 1930s New York",
+          "ar": "زعيم الجريمة في نيويورك الثلاثينيات"
+        },
+        {
+          "en": "Vulture, Kraven and the Chameleon work for him",
+          "ar": "يعمل لديه فَلتشر وكرايفن وكاميليون"
+        },
+        {
+          "en": "Politicians hire him for their dirty work",
+          "ar": "يستأجره الساسة لأعمالهم القذرة"
+        },
+        {
+          "en": "Green scales, and no powers with them",
+          "ar": "حراشف خضراء بلا أي قدرات"
+        }
+      ],
+      "origin": {
+        "en": "In the world of Spider-Man Noir he was born with scaly green skin and shown off in a circus. He hid his face behind a mask, hired the other performers as his gang, and took over the city. His order killed Uncle Ben. Peter unmasked him and let him live.",
+        "ar": "في عالم «سبايدر مان نوار» وُلد بجلد أخضر حرشفي وعُرض في سيرك. أخفى وجهه خلف قناع، وجعل من بقية المؤدين عصابته، واستولى على المدينة. بأمره قُتل العم بن. كشف بيتر وجهه وأبقى على حياته."
+      },
+      "titles": [],
+      "placement": {
+        "below": "kingpin"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man-noir",
+          "kind": "enemy"
+        },
+        {
+          "id": "vulture",
+          "kind": "ally"
+        },
+        {
+          "id": "kraven",
+          "kind": "ally"
+        },
+        {
+          "id": "black-cat",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "spider-man",
+      "nameEn": "Spider-Man (Norman Osborn)",
+      "nameAr": "سبايدر مان (نورمان أوزبورن)",
+      "image": "/art/norman-spider-man.jpg",
+      "category": "antihero",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "A Spider-Man suit he made for himself",
+          "ar": "بذلة سبايدر مان صنعها لنفسه"
+        },
+        {
+          "en": "Hits harder than Peter ever would",
+          "ar": "يضرب بعنف لا يعرفه بيتر"
+        },
+        {
+          "en": "Held his own against a group of Spiders",
+          "ar": "صمد أمام مجموعة من العناكب"
+        },
+        {
+          "en": "Gave up at the sight of Gwen Stacy's face",
+          "ar": "استسلم حين رأى وجه غوين ستايسي"
+        }
+      ],
+      "origin": {
+        "en": "Peter had vanished after a terrible defeat, and Norman realised that the man living his life was an impostor. So he put on the mask himself, to keep the name alive. The Spiders came to stop him, and one of them was Gwen. He broke down and surrendered.",
+        "ar": "اختفى بيتر بعد هزيمة قاسية، وأدرك نورمان أن من يعيش حياته منتحل. فارتدى القناع بنفسه كي يبقى الاسم حيًّا. جاءت العناكب لتوقفه، وكانت غوين إحداهم، فانهار واستسلم."
+      },
+      "titles": [],
+      "placement": {
+        "below": "green-goblin"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "ben-reilly",
+          "kind": "enemy"
+        },
+        {
+          "id": "gwen-stacy",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "spider-goblin",
+      "nameEn": "Spider-Goblin (animated)",
+      "nameAr": "سبايدر غوبلن (الرسوم المتحركة)",
+      "image": "/art/norman-spider-goblin.jpg",
+      "category": "villain",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Blood from six Spider-Men of other worlds",
+          "ar": "دماء ستة من سبايدر مان من عوالم أخرى"
+        },
+        {
+          "en": "Four spider limbs growing out of his back",
+          "ar": "أربعة أطراف عنكبوتية تنبت من ظهره"
+        },
+        {
+          "en": "Venom blasts and camouflage, as Miles has",
+          "ar": "صعقات وتخفٍّ مثل مايلز"
+        },
+        {
+          "en": "Spits acid and spins his own webs",
+          "ar": "يبصق الحمض وينسج شباكه بنفسه"
+        },
+        {
+          "en": "Faster than Spider-Man himself",
+          "ar": "أسرع من سبايدر مان نفسه"
+        }
+      ],
+      "origin": {
+        "en": "In the Ultimate Spider-Man cartoon the Goblin travels from world to world, taking blood from every Spider-Man he meets. With all of it inside him he becomes something closer to a spider than a man. Peter calls the others together to bring him down.",
+        "ar": "في مسلسل «ألتيميت سبايدر مان» الكرتوني يتنقل الغوبلن من عالم إلى عالم ويأخذ دمًا من كل سبايدر مان يلقاه. ولمّا يجتمع فيه كله يصير أقرب إلى عنكبوت منه إلى إنسان. فيجمع بيتر الآخرين ليسقطوه."
+      },
+      "titles": [
+        "ultimate-spider-man"
+      ],
+      "placement": {
+        "below": "riot"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "miles-morales",
+          "kind": "enemy"
+        },
+        {
+          "id": "spider-man-noir",
+          "kind": "enemy"
+        },
+        {
+          "id": "spider-ham",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "super-adaptoid",
+      "nameEn": "Super-Adaptoid Norman",
+      "nameAr": "نورمان السوبر أدابتويد",
+      "image": "/art/norman-super-adaptoid.jpg",
+      "category": "villain",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Copies the powers of anyone he touches",
+          "ar": "ينسخ قدرات كل من يلمسه"
+        },
+        {
+          "en": "Fought several Avengers at the same time",
+          "ar": "قاتل عددًا من المنتقمين في وقت واحد"
+        },
+        {
+          "en": "Turned their own powers against them",
+          "ar": "قلب قدراتهم عليهم"
+        },
+        {
+          "en": "Too many powers at once overload him",
+          "ar": "كثرة القدرات دفعة واحدة تُسقطه"
+        }
+      ],
+      "origin": {
+        "en": "After his first fall from power, Norman broke out of prison and asked the public to choose him over the Avengers. He seemed to be an ordinary man in a suit. A.I.M. had secretly given him the Super-Adaptoid's gift, and the Avengers only won by letting him take too much.",
+        "ar": "بعد سقوطه الأول من السلطة فرّ نورمان من السجن وطلب من الناس أن يختاروه بدلًا من المنتقمين. بدا رجلًا عاديًا ببدلة رسمية. لكن منظمة إيه آي إم منحته سرًّا قدرة السوبر أدابتويد، ولم يفز المنتقمون إلا حين تركوه يأخذ أكثر مما يحتمل."
+      },
+      "titles": [],
+      "placement": {
+        "below": "invisible-woman"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "captain-america",
+          "kind": "enemy"
+        },
+        {
+          "id": "luke-cage",
+          "kind": "enemy"
+        },
+        {
+          "id": "gorgon",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "spider-norman",
+      "nameEn": "Spider-Norman",
+      "nameAr": "سبايدر نورمان",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6d/Edge_of_Spider-Geddon_Vol_1_4_Hamner_Variant_Textless.jpg/revision/latest?cb=20180922210549",
+      "category": "villain",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "The spider's powers, in Norman's hands",
+          "ar": "قدرات العنكبوت في يد نورمان"
+        },
+        {
+          "en": "More than two arms",
+          "ar": "أكثر من ذراعين"
+        },
+        {
+          "en": "Climbs walls and swings on webs",
+          "ar": "يتسلق الجدران ويتأرجح بالشباك"
+        },
+        {
+          "en": "Travels between worlds on a stolen web",
+          "ar": "يتنقل بين العوالم بخيط مسروق"
+        },
+        {
+          "en": "Blew up his own tower to stop two invaders",
+          "ar": "فجّر برجه ليوقف غازيين"
+        }
+      ],
+      "origin": {
+        "en": "In his world the spider's powers went to Norman, and Peter only worked for him. He killed Peter to protect a secret, and it was Harry who put on a mask to stop him. The Spiders later recruited him against the Inheritors, and regretted it.",
+        "ar": "في عالمه ذهبت قدرات العنكبوت إلى نورمان، ولم يكن بيتر إلا موظفًا لديه. قتل بيتر ليحمي سرًّا، وكان هاري من ارتدى القناع ليوقفه. جنّدته العناكب لاحقًا ضد الورثة، ثم ندمت على ذلك."
+      },
+      "titles": [],
+      "placement": {
+        "below": "spider-man"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "harry-osborn",
+          "kind": "enemy"
+        },
+        {
+          "id": "spider-punk",
+          "kind": "ally"
+        },
+        {
+          "id": "doctor-octopus",
           "kind": "enemy"
         }
       ]
@@ -5470,6 +5853,57 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "deadpool": [
     {
+      "slug": "lady-deadpool",
+      "existing": "lady-deadpool"
+    },
+    {
+      "slug": "gwenpool",
+      "existing": "gwenpool"
+    },
+    {
+      "slug": "dogpool",
+      "nameEn": "Dogpool",
+      "nameAr": "دوغبول",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8b/Mary_Puppins_%28Earth-TRN872%29_from_Deadpool_%26_Wolverine_004.png/revision/latest?cb=20250326145331",
+      "category": "supporting",
+      "species": "Mutate",
+      "powers": [
+        {
+          "en": "A dog in a Deadpool suit",
+          "ar": "كلبة ببذلة ديدبول"
+        },
+        {
+          "en": "The comics' Dogpool heals from any wound",
+          "ar": "دوغبول القصص المصوّرة يشفى من أي جرح"
+        },
+        {
+          "en": "Runs straight at danger, tongue out",
+          "ar": "تركض نحو الخطر ولسانها يتدلى"
+        },
+        {
+          "en": "Won Deadpool over at first sight",
+          "ar": "أسرت قلب ديدبول من أول نظرة"
+        }
+      ],
+      "origin": {
+        "en": "In Deadpool & Wolverine she is Mary Puppins, a very ugly dog who lives in the Void with Nicepool, and Deadpool wants her the moment he sees her. The Dogpool of the comics is another dog: a make-up test animal left with a healing factor, who became a circus act.",
+        "ar": "في فيلم «ديدبول وولفرين» هي ماري بابنز، كلبة شديدة القبح تعيش في الفراغ مع نايسبول، ويريدها ديدبول لحظة يراها. أما دوغبول القصص المصوّرة فكلب آخر: حيوان تجارب لمستحضرات التجميل اكتسب قدرة الشفاء، ثم صار نجم سيرك."
+      },
+      "titles": [
+        "deadpool-and-wolverine"
+      ],
+      "placement": {
+        "below": "bullseye"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "wolverine",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
       "slug": "kills-the-marvel-universe",
       "category": "villain",
       "nameEn": "Deadpool Kills the Marvel Universe",
@@ -5495,7 +5929,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "en": "Killed Uatu, Thanos, the Surfer, Galactus",
-          "ar": "قتل أواتو وثانوس والراكب الفضي وغالاكتوس"
+          "ar": "قتل أواتو وثانوس والراكب الفضي وجالاكتوس"
         },
         {
           "en": "Uses stolen Pym and Richards tech",
@@ -5512,41 +5946,53 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
-      "slug": "back-in-black",
-      "nameEn": "Deadpool: Back in Black",
-      "nameAr": "ديدبول بالأسود",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c8/Deadpool_Back_in_Black_Vol_1_1_Textless.jpg/revision/latest?cb=20160725205555",
-      "species": "Symbiote host",
+      "slug": "headpool",
+      "nameEn": "Headpool",
+      "nameAr": "هيدبول",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4e/Deadpool_Merc_with_a_Mouth_Vol_1_2_Textless.jpg/revision/latest?cb=20090709132634",
+      "category": "antihero",
+      "species": "Mutate",
       "powers": [
         {
-          "en": "Wade's healing, with a symbiote on top",
-          "ar": "شفاء وايد، ومعه سيمبيوت"
+          "en": "A zombie head that will not die",
+          "ar": "رأس زومبي لا يموت"
         },
         {
-          "en": "Symbiote strength, past his own",
-          "ar": "قوة السيمبيوت، فوق قوته هو"
+          "en": "One bite passes on the zombie plague",
+          "ar": "عضّة واحدة تنقل وباء الزومبي"
         },
         {
-          "en": "Shapeshifts into any disguise",
-          "ar": "يتنكّر بأي هيئة يشاء"
+          "en": "Infected a whole tribe under the sea",
+          "ar": "أصاب قبيلة كاملة تحت البحر"
         },
         {
-          "en": "Tendrils and webbing from the suit",
-          "ar": "مجسّات وشِباك تخرج من البدلة"
+          "en": "Talks, plots and never stops",
+          "ar": "يتكلم ويخطط ولا يسكت"
         },
         {
-          "en": "Fire and sound tear it away",
-          "ar": "النار والصوت ينتزعانه منه"
+          "en": "Helpless until somebody carries him",
+          "ar": "عاجز ما لم يحمله أحد"
         }
       ],
       "origin": {
-        "en": "After Spider-Man threw the alien suit off, it found Wade before it ever found Eddie Brock, and the two had a short, messy run together.",
-        "ar": "بعد أن نزع سبايدر مان البدلة الفضائية عنه، وجدت وايد قبل أن تجد إيدي بروك، فخاض الاثنان معًا مغامرة قصيرة وفوضوية."
+        "en": "He is the Deadpool of the Marvel Zombies world. He crossed into the main one, was cut to pieces by a boat's propeller, and only the head was left. Deadpool found it worshipped as a god in the Savage Land, and took it along. It later joined the Deadpool Corps.",
+        "ar": "هو ديدبول عالم «مارفل زومبيز». عبر إلى العالم الأساسي فقطّعته مروحة قارب ولم يبقَ منه سوى الرأس. وجده ديدبول يُعبد إلهًا في الأرض المتوحشة فأخذه معه، ثم انضم الرأس لاحقًا إلى فيلق ديدبول."
       },
-      "titles": [],
+      "titles": [
+        "deadpool-and-wolverine"
+      ],
       "placement": {
-        "above": "deadpool"
-      }
+        "below": "punisher"
+      },
+      "affiliation": [
+        "Deadpool Corps"
+      ],
+      "related": [
+        {
+          "id": "man-thing",
+          "kind": "ally"
+        }
+      ]
     },
     {
       "slug": "weapon-xi",
@@ -5592,6 +6038,327 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "the-astronomer"
       }
+    },
+    {
+      "slug": "nicepool",
+      "nameEn": "Nicepool",
+      "nameAr": "نايسبول",
+      "image": "/art/deadpool-nicepool.jpg",
+      "category": "supporting",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "No healing factor at all",
+          "ar": "بلا أي قدرة على الشفاء"
+        },
+        {
+          "en": "Two swords, and perfect hair",
+          "ar": "سيفان وشعر مثالي"
+        },
+        {
+          "en": "Knows that he is in a film",
+          "ar": "يعرف أنه في فيلم"
+        },
+        {
+          "en": "Used as a human shield, and died of it",
+          "ar": "استُخدم درعًا بشريًا فمات"
+        }
+      ],
+      "origin": {
+        "en": "This Deadpool of Deadpool & Wolverine was never experimented on, so his face is perfect and so are his manners. He lives in the Void with Dogpool and lends the heroes his car. Deadpool hides behind him in the last fight, sure that he will heal. He does not.",
+        "ar": "لم تُجرَ أي تجارب على ديدبول هذا في فيلم «ديدبول وولفرين»، فوجهه مثالي وأخلاقه كذلك. يعيش في الفراغ مع دوغبول ويعير البطلين سيارته. يحتمي به ديدبول في المعركة الأخيرة واثقًا من أنه سيشفى، لكنه لا يشفى."
+      },
+      "titles": [
+        "deadpool-and-wolverine"
+      ],
+      "placement": {
+        "below": "peter-wisdom"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "wolverine",
+          "kind": "ally"
+        },
+        {
+          "id": "cassandra-nova",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "venompool",
+      "nameEn": "Venompool",
+      "nameAr": "فينومبول",
+      "image": "/art/deadpool-venompool.jpg",
+      "category": "antihero",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "Deadpool's healing, with a symbiote on top",
+          "ar": "شفاء ديدبول ومعه سيمبيوت"
+        },
+        {
+          "en": "Erased Galactus and the Beyonder with one gun",
+          "ar": "محا جالاكتوس والبيوندر بسلاح واحد"
+        },
+        {
+          "en": "Killed every hero and villain on his Earth",
+          "ar": "قتل كل بطل وشرير في أرضه"
+        },
+        {
+          "en": "Fangs, claws and a very long tongue",
+          "ar": "أنياب ومخالب ولسان طويل جدًا"
+        },
+        {
+          "en": "His symbiote once settled in his hair",
+          "ar": "استقر السيمبيوت يومًا في شعره"
+        }
+      ],
+      "origin": {
+        "en": "What if Spider-Man's black suit had left him for Deadpool? Galactus had hired this one to kill the Beyonder, and he went partying with him instead. He became the hero he wanted to be, then killed everyone else who was admired so that he would be the only one.",
+        "ar": "ماذا لو تركت البذلة السوداء سبايدر مان واختارت ديدبول؟ كان جالاكتوس قد استأجره لقتل البيوندر، فذهب يحتفل معه بدلًا من ذلك. صار البطل الذي أراد أن يكونه، ثم قتل كل من يُعجب به الناس كي يبقى الوحيد."
+      },
+      "titles": [],
+      "placement": {
+        "below": "invisible-woman"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "galactus",
+          "kind": "enemy"
+        },
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "zenpool",
+      "nameEn": "Zenpool",
+      "nameAr": "زينبول",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/19/Deadpool_Vol_4_37_Textless.jpg/revision/latest?cb=20140818225922",
+      "category": "hero",
+      "species": "Mutate",
+      "powers": [
+        {
+          "en": "Heals from anything, as ever",
+          "ar": "يشفى من أي شيء كعادته"
+        },
+        {
+          "en": "Will not kill anybody any more",
+          "ar": "لم يعد يقتل أحدًا"
+        },
+        {
+          "en": "Talked Apocalypse out of killing",
+          "ar": "أقنع أبوكاليبس بالعدول عن القتل"
+        },
+        {
+          "en": "Calm, for the first time in his life",
+          "ar": "هادئ لأول مرة في حياته"
+        }
+      ],
+      "origin": {
+        "en": "During AXIS a spell turned heroes cruel and villains kind. It gave Deadpool peace. He swapped the red suit for white wrappings and preached kindness to people who were trying to kill him. When the spell was reversed he went back to normal, but kept a conscience.",
+        "ar": "في قصة «أكسيس» قلبت تعويذة الأبطال قساة والأشرار طيبين، أما ديدبول فمنحته السلام. استبدل بالبذلة الحمراء لفائف بيضاء، وراح يدعو إلى اللطف من يحاولون قتله. ولمّا زالت التعويذة عاد كما كان، لكن بقي له ضمير."
+      },
+      "titles": [],
+      "placement": {
+        "below": "lady-deadpool"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "apocalypse",
+          "kind": "ally"
+        },
+        {
+          "id": "red-skull",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "kidpool",
+      "nameEn": "Kidpool",
+      "nameAr": "كيدبول",
+      "image": "/art/deadpool-kidpool.jpg",
+      "category": "antihero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "A trained swordsman, and still at school",
+          "ar": "مبارز بارع وما زال في المدرسة"
+        },
+        {
+          "en": "Two laser swords he stole",
+          "ar": "سيفان ليزريان سرقهما"
+        },
+        {
+          "en": "Fought a whole school of mutants at the prom",
+          "ar": "قاتل مدرسة متحوّلين كاملة في الحفل"
+        },
+        {
+          "en": "Recruited to help save the multiverse",
+          "ar": "جُنّد للمساعدة في إنقاذ الأكوان"
+        }
+      ],
+      "origin": {
+        "en": "In his world Professor X runs an orphanage for boys, and Wade is the pupil nobody can stand. He ruins the school dance, picks a fight with young Wolverine and walks out. The grown-up Deadpool is waiting outside with an offer. He also turns up in Deadpool & Wolverine.",
+        "ar": "في عالمه يدير بروفيسور إكس دارًا للأيتام، ووايد هو التلميذ الذي لا يطيقه أحد. يفسد حفل المدرسة ويتشاجر مع وولفرين الصغير ويرحل. فيجد ديدبول البالغ ينتظره في الخارج ومعه عرض. ويظهر أيضًا في فيلم «ديدبول وولفرين»."
+      },
+      "titles": [
+        "deadpool-and-wolverine"
+      ],
+      "placement": {
+        "below": "kate-bishop"
+      },
+      "affiliation": [
+        "Deadpool Corps"
+      ],
+      "related": [
+        {
+          "id": "wolverine",
+          "kind": "enemy"
+        },
+        {
+          "id": "cyclops",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "king-deadpool",
+      "nameEn": "King Deadpool",
+      "nameAr": "الملك ديدبول",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/19/Deadpool_Vol_7_1_Finch_Variant_Textless.jpg/revision/latest?cb=20210305175824",
+      "category": "antihero",
+      "species": "Mutate",
+      "powers": [
+        {
+          "en": "King of every monster on Staten Island",
+          "ar": "ملك كل وحوش ستاتن آيلاند"
+        },
+        {
+          "en": "Won the crown by killing the last king",
+          "ar": "نال التاج بقتل الملك السابق"
+        },
+        {
+          "en": "Fought a Bone Beast queen with a Bloodstone",
+          "ar": "قاتل ملكة وحوش العظام بحجر دم"
+        },
+        {
+          "en": "Heals even from being blown to pieces",
+          "ar": "يشفى حتى لو تفجّر إلى أشلاء"
+        },
+        {
+          "en": "Defied Captain America for his monsters",
+          "ar": "تحدّى كابتن أمريكا من أجل وحوشه"
+        }
+      ],
+      "origin": {
+        "en": "Deadpool was hired to kill the king of the monsters, who had taken over Staten Island. Under monster law, whoever kills the king becomes the king. He took the job badly at first and then seriously, with the monster hunter Elsa Bloodstone at his side.",
+        "ar": "استُؤجر ديدبول لقتل ملك الوحوش الذي استولى على ستاتن آيلاند. وقانون الوحوش يقول إن من يقتل الملك يصير ملكًا. استهان بالمنصب أولًا ثم أخذه بجدية، وإلى جانبه صائدة الوحوش إلسا بلَدستون."
+      },
+      "titles": [],
+      "placement": {
+        "above": "deadpool"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "elsa-bloodstone",
+          "kind": "ally"
+        },
+        {
+          "id": "kraven",
+          "kind": "enemy"
+        },
+        {
+          "id": "captain-america",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "back-in-black",
+      "nameEn": "Deadpool: Back in Black",
+      "nameAr": "ديدبول بالأسود",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c8/Deadpool_Back_in_Black_Vol_1_1_Textless.jpg/revision/latest?cb=20160725205555",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "Wade's healing, with a symbiote on top",
+          "ar": "شفاء وايد، ومعه سيمبيوت"
+        },
+        {
+          "en": "Symbiote strength, past his own",
+          "ar": "قوة السيمبيوت، فوق قوته هو"
+        },
+        {
+          "en": "Shapeshifts into any disguise",
+          "ar": "يتنكّر بأي هيئة يشاء"
+        },
+        {
+          "en": "Tendrils and webbing from the suit",
+          "ar": "مجسّات وشِباك تخرج من البدلة"
+        },
+        {
+          "en": "Fire and sound tear it away",
+          "ar": "النار والصوت ينتزعانه منه"
+        }
+      ],
+      "origin": {
+        "en": "After Spider-Man threw the alien suit off, it found Wade before it ever found Eddie Brock, and the two had a short, messy run together.",
+        "ar": "بعد أن نزع سبايدر مان البدلة الفضائية عنه، وجدت وايد قبل أن تجد إيدي بروك، فخاض الاثنان معًا مغامرة قصيرة وفوضوية."
+      },
+      "titles": [],
+      "placement": {
+        "above": "deadpool"
+      }
+    },
+    {
+      "slug": "evil-deadpool",
+      "nameEn": "Evil Deadpool",
+      "nameAr": "ديدبول الشرير",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ef/Deadpool_Vol_3_45_Textless.jpg/revision/latest?cb=20110811221922",
+      "category": "villain",
+      "species": "Mutate",
+      "powers": [
+        {
+          "en": "The same healing factor as Deadpool",
+          "ar": "قدرة الشفاء نفسها التي لدى ديدبول"
+        },
+        {
+          "en": "Matched him in fight after fight",
+          "ar": "عادله قتالًا بعد قتال"
+        },
+        {
+          "en": "Will do what Deadpool never would",
+          "ar": "يفعل ما لا يفعله ديدبول أبدًا"
+        },
+        {
+          "en": "A serum that stops healing brings him down",
+          "ar": "يسقطه مصل يوقف الشفاء"
+        }
+      ],
+      "origin": {
+        "en": "A psychiatrist obsessed with Deadpool kept his lost body parts in her freezer. He threw them in the bin, they thawed, and they healed together into one man with mismatched limbs. The new man had Wade's memories and skills, and wanted to ruin his name.",
+        "ar": "احتفظت طبيبة نفسية مهووسة بديدبول بأطرافه المقطوعة في مجمّدها. رماها في القمامة فذابت والتحمت في رجل واحد بأطراف غير متطابقة. وكانت لهذا الرجل ذكريات وايد ومهاراته، وأراد أن يلوّث اسمه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "deadpool"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "captain-america",
+          "kind": "enemy"
+        }
+      ]
     },
   ],
   "doctor-doom": [
@@ -9805,7 +10572,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "en": "Threatened to make Galactus hungrier with it",
-          "ar": "هدّد بأن يزيد بها جوع غالاكتوس"
+          "ar": "هدّد بأن يزيد بها جوع جالاكتوس"
         }
       ],
       "origin": {
