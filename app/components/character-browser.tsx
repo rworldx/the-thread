@@ -184,18 +184,17 @@ export function CharacterBrowser({
         },
       ];
     });
-    /* Each character, then their own forms. Kate Bishop is in Hawkeye's
-       menu but is a person here already, so she is not repeated. */
-    const own = new Set(characters.filter((c) => !c.versionOnly).map((c) => c.id));
-    const formsOf = new Map<string, CharacterCard[]>();
-    for (const card of cards) {
-      const { id, record } = card.of!;
-      if (record && own.has(record)) continue;
-      formsOf.set(id, [...(formsOf.get(id) ?? []), card]);
-    }
-    return characters
-      .filter((c) => !c.versionOnly)
-      .flatMap((c) => [c, ...(formsOf.get(c.id) ?? [])]);
+    /* Every card on its own: a version stands where its own fame puts it, not
+       beside its character. Kate Bishop is in Hawkeye's menu but is a person
+       here already, so she is not repeated. */
+    const own = characters.filter((c) => !c.versionOnly);
+    const people = new Set(own.map((c) => c.id));
+    const fame = new Map(characters.map((c, i) => [c.id, i]));
+    for (const { base, key, fame: at } of forms) fame.set(`${base}/${key}`, at);
+    return [
+      ...own,
+      ...cards.filter((c) => !c.of?.record || !people.has(c.of.record)),
+    ].sort((a, b) => fame.get(a.id)! - fame.get(b.id)!);
   }, [listForms, looking, characters, forms, versions]);
 
   /**

@@ -20,6 +20,7 @@ import {
   versionSortRank,
 } from "@/lib/versions";
 import { powerRankOf } from "@/lib/power";
+import { VERSION_FAME } from "@/content/version-fame";
 import { VERSION_ONLY } from "@/content/version-only";
 import { VERSION_TIES } from "@/content/version-ties";
 
@@ -118,6 +119,19 @@ describe("V. character versions", () => {
       .sort((a, b) => a - b);
     expect(ranks).toEqual(Array.from({ length: RANKED_COUNT }, (_, i) => i + 1));
     expect(RANKED_COUNT).toBe(allCharacters.length - VERSION_ONLY.size);
+  });
+
+  it("V3f Most known places each version by its own fame", () => {
+    const ids = allCharacters.map((c) => c.id);
+    const list = versionEntries(ids);
+    const keys = new Set(list.map((e) => `${e.base}/${e.key}`));
+    const written = VERSION_FAME.flatMap(([after, versions]) => {
+      expect(characterOf(after), after).toBeDefined();
+      return versions;
+    });
+    expect(new Set(written).size).toBe(written.length);
+    for (const k of written) expect(keys.has(k), k).toBe(true);
+    for (const e of list) expect(Number.isFinite(e.fame), `${e.base}/${e.key}`).toBe(true);
   });
 
   it("V4 a version page is the base in another form, with only its own titles", () => {

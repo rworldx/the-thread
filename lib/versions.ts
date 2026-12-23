@@ -4,6 +4,7 @@ import {
   type AnyVersion,
   type NewVersion,
 } from "@/content/character-versions";
+import { VERSION_FAME } from "@/content/version-fame";
 import { VERSION_TIES } from "@/content/version-ties";
 import { VERSION_ONLY } from "@/content/version-only";
 import { allCharacters, characterOf } from "@/lib/characters";
@@ -341,6 +342,9 @@ export function versionFaces(locale: string): Record<string, Record<string, Vers
 export interface VersionEntry {
   base: string;
   key: string;
+  /** Its place in the Most known order, on the characters' own scale: 6.5 is
+      between the 7th and the 8th best known. */
+  fame: number;
   form?: {
     affiliation: string[];
     species: string | null;
@@ -353,8 +357,29 @@ export interface VersionEntry {
 }
 
 /**
+ * WHERE A VERSION FALLS IN MOST KNOWN, on its own fame and not beside its
+ * character. A famous one has its place written in content/version-fame.ts.
+ * The rest start after the household names, further down the less known their
+ * character is and the lower they sit in the menu; having been on screen
+ * counts for them.
+ */
+function versionFame(
+  order: Map<string, number>,
+  key: string,
+  place: number,
+  onScreen: boolean,
+): number {
+  for (const [after, list] of VERSION_FAME) {
+    const i = list.indexOf(key);
+    if (i !== -1) return order.get(after)! + (i + 1) / (list.length + 1);
+  }
+  const base = order.get(key.split("/")[0]!)!;
+  return 70 + base * 1.5 + place * 12 + (onScreen ? 0 : 25);
+}
+
+/**
  * EVERY FORM ONCE, for the characters page with versions shown: by base in the
- * order given, then in menu order, so both run most known first. A record
+ * order given, then in menu order. A record
  * linked from two menus (Gwenpool) is listed at the first. Two records that
  * list each other (Ant-Man and Hank Pym, Falcon and Sam Wilson's Captain
  * America) are peers sharing a name, not forms, so that link is left out.
@@ -363,21 +388,29 @@ export function versionEntries(baseOrder: string[]): VersionEntry[] {
   const seen = new Set<string>();
   const links = (a: string, b: string) =>
     (SHOWN_VERSIONS[a] ?? []).some((v) => !isNew(v) && v.existing === b);
+  const order = new Map(baseOrder.map((id, i) => [id, i]));
   return baseOrder.flatMap((baseId) => {
     const base = characterOf(baseId);
     if (!base) return [];
-    return (SHOWN_VERSIONS[baseId] ?? []).flatMap((v): VersionEntry[] => {
+    return (SHOWN_VERSIONS[baseId] ?? []).flatMap((v, place): VersionEntry[] => {
       if (!isNew(v)) {
         if (seen.has(v.existing) || links(v.existing, baseId) || !characterOf(v.existing))
           return [];
         seen.add(v.existing);
-        return [{ base: baseId, key: v.existing }];
+        const fame = versionFame(
+          order,
+          `${baseId}/${v.existing}`,
+          place,
+          characterOf(v.existing)!.appearances.length > 0,
+        );
+        return [{ base: baseId, key: v.existing, fame }];
       }
       const c = asVersion(base, v);
       return [
         {
           base: baseId,
           key: v.slug,
+          fame: versionFame(order, `${baseId}/${v.slug}`, place, v.titles.length > 0),
           form: {
             affiliation: c.affiliation,
             species: c.species,
