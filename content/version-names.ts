@@ -67,7 +67,11 @@ export const VERSION_NAMES: Record<
   "invisible-woman": { person: ["Sue Storm", "Susan Storm", "Invisible Woman"] },
   "human-torch": { person: ["Johnny Storm"] },
   "the-thing": { person: ["Ben Grimm", "The Thing"] },
-  "hank-pym": { person: ["Hank Pym", "Ant-Man"], also: { ultimate: ["Giant-Man"] } },
+  "hank-pym": {
+    person: ["Hank Pym", "Ant-Man"],
+    also: { ultimate: ["Giant-Man"] },
+    only: { skrull: ["Criti Noll", "Yellowjacket"] },
+  },
   beast: { person: ["Hank McCoy", "Henry McCoy"] },
   nightcrawler: { person: [], only: { "age-of-apocalypse": ["Kurt Darkhölme"] } },
   angel: { person: ["Warren Worthington III", "Angel"] },
@@ -104,14 +108,14 @@ export const VERSION_NAMES: Record<
   "howard-the-duck": { person: ["Howard the Duck", "Howard T. Duck"] },
   "adam-warlock": { person: ["Adam Warlock", "Him"] },
   "beta-ray-bill": { person: [] },
-  "black-bolt": { person: ["Blackagar Boltagon"] },
+  "black-bolt": { person: ["Blackagar Boltagon"], only: { skrull: ["Black Bolt"] } },
   "black-panther": {
     person: ["T'Challa", "Black Panther"],
     only: { "killmonger-what-if": ["Erik Killmonger", "N'Jadaka", "Erik Stevens"] },
   },
   "captain-america": {
     person: ["Steve Rogers", "Captain America"],
-    only: { zombie: ["Steve Rogers", "Colonel America"], "hydra-stomper": ["Steve Rogers"] },
+    only: { zombie: ["Steve Rogers", "Colonel America"], "hydra-stomper": ["Steve Rogers"], skrull: ["Pitt'o Nili"] },
   },
   "captain-carter": {
     person: ["Peggy Carter", "Captain Carter"],
@@ -180,6 +184,10 @@ export const VERSION_NAMES: Record<
   skaar: { person: [] },
   "spider-man": { person: ["Peter Parker", "Spider-Man"] },
   "star-lord": { person: ["Peter Quill"] },
+  talos: { person: [], only: { untamed: ["Talos the Tamed"], "abundant-glove": ["Jonathan Richards"] } },
+  "spider-woman": { person: [], only: { veranke: ["Spider-Woman", "Jessica Drew"] } },
+  elektra: { person: [], only: { skrull: ["Elektra"] } },
+  "war-machine": { person: [], only: { raava: ["James Rhodes", "Colonel Rhodes"] } },
   "super-skrull": {
     person: ["Kl'rt"],
     only: {

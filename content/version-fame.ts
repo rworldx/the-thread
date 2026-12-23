@@ -508,6 +508,15 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "talos",
     [
+      "spider-woman/veranke",
+      "talos/untamed",
+      "captain-america/skrull",
+      "hank-pym/skrull",
+      "elektra/skrull",
+      "war-machine/raava",
+      "black-bolt/skrull",
+      "talos/party-thor",
+      "talos/abundant-glove",
       "groot/giant-groot",
       "black-panther/star-panther",
       "black-widow/worthy",

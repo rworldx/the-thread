@@ -187,6 +187,8 @@ export const VERSION_TIES: string[][] = [
   [
     "gwen-stacy/thorgwen",
     "thor/thunderstrike",
+    "talos/abundant-glove",
+    "talos/untamed",
   ],
   [
     "franklin-richards/psi-lord",
@@ -297,6 +299,7 @@ export const VERSION_TIES: string[][] = [
     "harry-osborn/ultimate-universe",
   ],
   [
+    "captain-america/skrull",
     "gwen-stacy/captain-america",
     "winter-soldier/captain-america",
   ],
@@ -384,9 +387,14 @@ export const VERSION_TIES: string[][] = [
   [
     "super-skrull/earths-mightiest-heroes",
     "super-skrull/illuminati-powers",
+    "black-bolt/skrull",
   ],
   [
     "mister-sinister/celestial",
     "super-skrull/ultimate",
+  ],
+  [
+    "talos/party-thor",
+    "war-machine/raava",
   ],
 ];

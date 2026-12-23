@@ -3809,6 +3809,57 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+    {
+      "slug": "skrull",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "villain",
+      "nameEn": "Skrull Hank Pym (Criti Noll)",
+      "nameAr": "هانك بيم السكرَل (كريتي نول)",
+      "image": "/art/hank-pym-skrull.jpg",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "The Hulk's strength on top of Pym's powers",
+          "ar": "قوة هالك فوق قدرات بيم"
+        },
+        {
+          "en": "Shrinks, grows, and fires stingers",
+          "ar": "يصغر ويكبر ويطلق اللسعات"
+        },
+        {
+          "en": "Quicksilver's speed",
+          "ar": "سرعة كويك سيلفر"
+        },
+        {
+          "en": "The Vision's control over his own density",
+          "ar": "تحكّم فيجن في كثافة جسمه"
+        },
+        {
+          "en": "Pym's mind, copied down to the guilt",
+          "ar": "عقل بيم، منسوخًا حتى الشعور بالذنب"
+        }
+      ],
+      "origin": {
+        "en": "Criti Noll won Pym over as an admiring student, knocked him out with the Hulk's strength and took his life over. The impostor helped build the Thor clone of the Civil War, and turned the Wasp into a weapon for the invasion.",
+        "ar": "كسب كريتي نول ثقة بيم في هيئة طالبة معجبة، ثم أفقده الوعي بقوة هالك وأخذ حياته. ساعد هذا المنتحل في صنع نسخة ثور في الحرب الأهلية، وحوّل واسب إلى سلاح للغزو."
+      },
+      "titles": [],
+      "placement": {
+        "below": "she-hulk"
+      },
+      "related": [
+        {
+          "id": "janet-van-dyne",
+          "kind": "enemy"
+        },
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        }
+      ]
+    },
   ],
   "beast": [
     {
@@ -6517,6 +6568,61 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "triton"
       }
     },
+    {
+      "slug": "skrull",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "villain",
+      "nameEn": "Skrull Black Bolt",
+      "nameAr": "بلاك بولت السكرَل",
+      "image": "/art/black-bolt-skrull.jpg",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "The powers of several Illuminati members at once",
+          "ar": "قدرات عدد من المستنيرين معًا"
+        },
+        {
+          "en": "Fought the whole Illuminati by himself",
+          "ar": "قاتل المستنيرين كلهم وحده"
+        },
+        {
+          "en": "Knocked the Hulk back, for a moment",
+          "ar": "دفع هالك إلى الوراء، للحظة"
+        },
+        {
+          "en": "Skrull shapeshifting, down to a voice",
+          "ar": "تغيير الهيئة على طريقة السكرَل، حتى الصوت"
+        },
+        {
+          "en": "Black Bolt's copied memories",
+          "ar": "ذكريات بلاك بولت المنسوخة"
+        }
+      ],
+      "origin": {
+        "en": "A Super-Skrull who replaced the king of the Inhumans and sat with the Illuminati as their friend. He gave himself away at the table and attacked them all, until Namor ran him through with a slab of rock.",
+        "ar": "سوبر سكرَل أخذ مكان ملك اللابشر وجلس بين المستنيرين صديقًا لهم. كشف نفسه على الطاولة وهاجمهم جميعًا، حتى طعنه نيمور بكتلة من الصخر."
+      },
+      "titles": [],
+      "placement": {
+        "below": "super-skrull"
+      },
+      "related": [
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "namor",
+          "kind": "enemy"
+        },
+        {
+          "id": "hulk",
+          "kind": "enemy"
+        }
+      ]
+    },
   ],
   "black-panther": [
     {
@@ -7247,6 +7353,55 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "red-skull",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "skrull",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "villain",
+      "nameEn": "Skrull Captain America (Earth's Mightiest Heroes)",
+      "nameAr": "كابتن أمريكا السكرَل (أعظم أبطال الأرض)",
+      "image": "/art/captain-america-skrull.jpg",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "Captain America's strength and skill, copied",
+          "ar": "قوة كابتن أمريكا ومهارته، منسوختان"
+        },
+        {
+          "en": "An energy shield in place of the real one",
+          "ar": "درع من الطاقة بدل الدرع الحقيقي"
+        },
+        {
+          "en": "Skrull shapeshifting, down to a voice",
+          "ar": "تغيير الهيئة على طريقة السكرَل، حتى الصوت"
+        },
+        {
+          "en": "Cap's own memories, taken in a ritual",
+          "ar": "ذكريات كاب نفسها، أُخذت بطقس خاص"
+        },
+        {
+          "en": "Lived with the Avengers without being caught",
+          "ar": "عاش بين المنتقمين ولم يُكشف"
+        }
+      ],
+      "origin": {
+        "en": "In the animated series this Skrull knocks Steve Rogers out in his own room and lives with the Avengers in his place. The team trusts him for much of the second season while the real Cap sits in a Skrull cell.",
+        "ar": "في المسلسل الكرتوني، يُفقد هذا السكرَل ستيف روجرز وعيه في غرفته ويعيش بين المنتقمين مكانه. يثق به الفريق معظم الموسم الثاني، بينما كاب الحقيقي في زنزانة عند السكرَل."
+      },
+      "titles": [
+        "avengers-earths-mightiest-heroes"
+      ],
+      "placement": {
+        "below": "captain-america"
+      },
+      "related": [
+        {
+          "id": "iron-man",
           "kind": "enemy"
         }
       ]
@@ -14142,6 +14297,142 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
   ],
+  "talos": [
+    {
+      "slug": "untamed",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "villain",
+      "nameEn": "Talos the Untamed",
+      "nameAr": "تالوس الجامح",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/73/Talos_%28Earth-616%29_from_Incredible_Hulk_Vol_1_419_001.jpg/revision/latest?cb=20190307090939",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "Lifts between 25 and 75 tons",
+          "ar": "يرفع بين 25 و75 طنًّا"
+        },
+        {
+          "en": "Traded blows with the Hulk and lived",
+          "ar": "تبادل اللكمات مع هالك ونجا"
+        },
+        {
+          "en": "Born unable to shapeshift",
+          "ar": "وُلد عاجزًا عن تغيير هيئته"
+        },
+        {
+          "en": "A cybernetic left eye",
+          "ar": "عين يسرى آلية"
+        },
+        {
+          "en": "A veteran of the Kree-Skrull War",
+          "ar": "محارب قديم في حرب الكري والسكرَل"
+        }
+      ],
+      "origin": {
+        "en": "The Talos of the comics cannot change shape at all, and made up for it by becoming the most feared warrior in the empire. Captured by the Kree, he refused to kill himself as honour demanded, so he picked a fight with the Hulk hoping to die in it.",
+        "ar": "تالوس القصص المصورة لا يستطيع تغيير هيئته أصلًا، فعوّض ذلك بأن صار أكثر محاربي الإمبراطورية رهبة. أسره الكري فرفض أن يقتل نفسه كما يقتضي الشرف، ثم افتعل قتالًا مع هالك راجيًا أن يموت فيه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "colossus"
+      },
+      "related": [
+        {
+          "id": "hulk",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "party-thor",
+      "affiliation": [
+        "Skrull"
+      ],
+      "nameEn": "Talos (Party Thor's Earth)",
+      "nameAr": "تالوس (أرض ثور أمير الحفلات)",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c8/Talos_-_Party_Prince_Thor_Infobox.png/revision/latest?cb=20241020203526",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "Skrull shapeshifting, down to a voice",
+          "ar": "تغيير الهيئة على طريقة السكرَل، حتى الصوت"
+        },
+        {
+          "en": "Mimics anyone he has seen",
+          "ar": "يحاكي أي أحد رآه"
+        },
+        {
+          "en": "Brings a whole crew of Skrulls to a party",
+          "ar": "يصطحب طاقمًا من السكرَل إلى الحفلة"
+        },
+        {
+          "en": "Afraid of exactly one person: Thor's mother",
+          "ar": "لا يخاف إلا شخصًا واحدًا: والدة ثور"
+        }
+      ],
+      "origin": {
+        "en": "On the Earth where Thor grew up without Loki, Talos hears about the party on planet C-53 and comes with his crew. He is on his way out when word arrives that Frigga is coming, so he stays to help clean up.",
+        "ar": "على الأرض التي كبر فيها ثور بلا لوكي، يسمع تالوس بالحفلة المقامة على كوكب سي-53 فيأتي مع طاقمه. وبينما يهمّ بالمغادرة يصل خبر قدوم فريغا، فيبقى ليساعد في التنظيف."
+      },
+      "titles": [
+        "what-if-s1"
+      ],
+      "placement": {
+        "below": "talos"
+      },
+      "related": [
+        {
+          "id": "thor",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "abundant-glove",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "villain",
+      "nameEn": "Talos (Abundant Glove)",
+      "nameAr": "تالوس (قفاز الوفرة)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5c/Talos_%28Earth-616%29_from_Howard_the_Duck_Vol_5_4_001.jpg/revision/latest?cb=20160907004949",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "Wears the Abundant Glove and its gems",
+          "ar": "يرتدي قفاز الوفرة وأحجاره"
+        },
+        {
+          "en": "Unleashes the giant Abundant Warriors",
+          "ar": "يطلق محاربي الوفرة العمالقة"
+        },
+        {
+          "en": "Lifts between 25 and 75 tons",
+          "ar": "يرفع بين 25 و75 طنًّا"
+        },
+        {
+          "en": "Passes for human with make-up and a false beard",
+          "ar": "يتنكّر بشرًا بالمساحيق ولحية مستعارة"
+        }
+      ],
+      "origin": {
+        "en": "Hoping to win back his honour, Talos hires Howard the Duck to find a necklace that hides one of the Abundant Gems, a bargain version of the Infinity Stones. He completes the glove, and then a trick lets Howard pull it off his hand.",
+        "ar": "طمعًا في استعادة شرفه، يستأجر تالوس هوارد البطة ليجد قلادة تخفي أحد أحجار الوفرة، وهي نسخة رخيصة من أحجار اللانهاية. يكتمل القفاز في يده، ثم تتيح خدعة لهوارد أن ينزعه منها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "colossus"
+      },
+      "related": [
+        {
+          "id": "howard-the-duck",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
   "thanos": [
     {
       "slug": "infinity-gauntlet",
@@ -14897,6 +15188,159 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "malekith",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "spider-woman": [
+    {
+      "slug": "veranke",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "villain",
+      "nameEn": "Veranke, the Skrull Queen",
+      "nameAr": "فيرانكي ملكة السكرَل",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5a/Veranke_%28Earth-616%29_from_Spider-Woman_Vol_7_18_001.jpg/revision/latest?cb=20220304183836",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "Spider-Woman's powers and memories, copied",
+          "ar": "قدرات المرأة العنكبوت وذكرياتها، منسوخة"
+        },
+        {
+          "en": "Venom blasts from her hands",
+          "ar": "لسعات سامّة من يديها"
+        },
+        {
+          "en": "Skrull shapeshifting, down to a voice",
+          "ar": "تغيير الهيئة على طريقة السكرَل، حتى الصوت"
+        },
+        {
+          "en": "Commands the Skrull armada and its sleepers",
+          "ar": "تقود أسطول السكرَل وعملاءه النائمين"
+        },
+        {
+          "en": "Fooled the Avengers from the inside",
+          "ar": "خدعت المنتقمين من الداخل"
+        }
+      ],
+      "origin": {
+        "en": "The exiled princess who became empress after Galactus ate the Skrull throneworld, sure that prophecy had promised her Earth. She took Jessica Drew's place among the heroes herself and ran the Secret Invasion from there.",
+        "ar": "الأميرة المنفية التي صارت إمبراطورة بعدما التهم جالاكتوس كوكب عرش السكرَل، موقنةً بأن النبوءة وعدتها بالأرض. أخذت بنفسها مكان جيسيكا درو بين الأبطال، ومن هناك أدارت الغزو السري."
+      },
+      "titles": [],
+      "placement": {
+        "above": "spider-woman"
+      },
+      "related": [
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "super-skrull",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "elektra": [
+    {
+      "slug": "skrull",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "villain",
+      "nameEn": "Skrull Elektra (Pagon)",
+      "nameAr": "إلكترا السكرَل (باغون)",
+      "image": "/art/elektra-skrull.jpg",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "Elektra's martial arts and blades",
+          "ar": "فنون إلكترا القتالية ونصالها"
+        },
+        {
+          "en": "Arms that turn to Colossus's steel",
+          "ar": "ذراعان تتحولان إلى فولاذ كولوسوس"
+        },
+        {
+          "en": "Legs that turn to the Thing's rock",
+          "ar": "ساقان تتحولان إلى صخر الشيء"
+        },
+        {
+          "en": "The Invisible Woman's invisibility",
+          "ar": "خفاء المرأة الخفية"
+        },
+        {
+          "en": "A disguise even Wolverine could not smell",
+          "ar": "تنكّر لم تكشفه حتى حاسة شمّ وولفرين"
+        }
+      ],
+      "origin": {
+        "en": "Veranke's lover took Elektra's place, seized the Hand and let the Avengers kill him, just as she had planned. When Echo's sword went in, the dead body turned green, and the heroes learned that anyone might be a Skrull.",
+        "ar": "أخذ حبيب فيرانكي مكان إلكترا واستولى على منظمة اليد، ثم ترك المنتقمين يقتلونه كما خططت هي. وحين نفذ سيف إيكو تحوّلت الجثة إلى خضراء، فعرف الأبطال أن أي أحد قد يكون من السكرَل."
+      },
+      "titles": [],
+      "placement": {
+        "above": "luke-cage"
+      },
+      "related": [
+        {
+          "id": "echo",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
+  "war-machine": [
+    {
+      "slug": "raava",
+      "affiliation": [
+        "Skrull"
+      ],
+      "category": "villain",
+      "nameEn": "Skrull Rhodey (Raava)",
+      "nameAr": "رودي السكرَل (رافا)",
+      "image": "/art/war-machine-raava.jpg",
+      "species": "Skrull",
+      "powers": [
+        {
+          "en": "Skrull shapeshifting, down to a voice",
+          "ar": "تغيير الهيئة على طريقة السكرَل، حتى الصوت"
+        },
+        {
+          "en": "Rhodey's rank, access and seat by the president",
+          "ar": "رتبة رودي وصلاحياته ومقعده قرب الرئيس"
+        },
+        {
+          "en": "Immune to radiation, like her people",
+          "ar": "محصّنة ضد الإشعاع كبقية شعبها"
+        },
+        {
+          "en": "Never once wears the War Machine armour",
+          "ar": "لا ترتدي درع وور ماشين ولو مرة"
+        }
+      ],
+      "origin": {
+        "en": "One of Gravik's Skrulls, living as Colonel Rhodes at the president's side. From there she turns Washington against Nick Fury and pushes it toward war, while the real Rhodey lies captive in New Skrullos.",
+        "ar": "إحدى سكرَل غرافِك، تعيش في هيئة العقيد رودز إلى جانب الرئيس. ومن هناك تقلب واشنطن على نيك فيوري وتدفعها نحو الحرب، بينما رودي الحقيقي أسير في نيو سكرَلوس."
+      },
+      "titles": [
+        "secret-invasion-s1"
+      ],
+      "placement": {
+        "below": "talos"
+      },
+      "related": [
+        {
+          "id": "nick-fury",
+          "kind": "enemy"
+        },
+        {
+          "id": "talos",
           "kind": "enemy"
         }
       ]
