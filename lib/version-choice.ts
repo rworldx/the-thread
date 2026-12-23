@@ -51,18 +51,25 @@ export function chooseVersion(baseId: string, key: string, record = false): void
 }
 
 /**
- * The picks with any record claimed twice kept on its first base only: a
- * guard for picks saved before chooseVersion enforced it.
+ * THE PICKS A CARD MAY WEAR. A form that is a different person is dropped:
+ * Jane Foster is in Thor's menu, but both have a card, and turning his into
+ * hers would leave one of them missing. Picks saved before that rule are
+ * still in readers' browsers, so it is enforced here too. A record claimed
+ * twice is kept on its first base only.
  */
 export function singleRecords(
   choices: Record<string, string>,
-  isRecord: (baseId: string, key: string) => boolean,
+  faceOf: (
+    baseId: string,
+    key: string,
+  ) => { record?: string; person?: true } | undefined,
 ): Record<string, string> {
   const seen = new Set<string>();
   let out: Record<string, string> | null = null;
   for (const [b, k] of Object.entries(choices)) {
-    if (!isRecord(b, k)) continue;
-    if (!seen.has(k)) {
+    const face = faceOf(b, k);
+    if (!face?.record) continue;
+    if (!face.person && !seen.has(k)) {
       seen.add(k);
       continue;
     }

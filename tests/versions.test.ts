@@ -20,6 +20,7 @@ import {
   versionSortRank,
 } from "@/lib/versions";
 import { powerRankOf } from "@/lib/power";
+import { singleRecords } from "@/lib/version-choice";
 import { VERSION_FAME } from "@/content/version-fame";
 import { VERSION_ONLY } from "@/content/version-only";
 import { VERSION_TIES } from "@/content/version-ties";
@@ -167,6 +168,27 @@ describe("V. character versions", () => {
       for (const i of items.slice(1)) expect(faces[base]![i.key]!.href).toBe(i.href);
     }
     expect(faces.hulk!["immortal-hulk"]!.href).toBe("/en/characters/hulk/immortal-hulk");
+  });
+
+  it("V7b picking a different person never takes the base's card away", () => {
+    const faces = versionFaces("en");
+    const worn = (saved: Record<string, string>) =>
+      singleRecords(saved, (b, k) => faces[b]?.[k]);
+    expect(worn({ thor: "jane-foster", thanos: "heart-of-the-universe" })).toEqual({
+      thanos: "heart-of-the-universe",
+    });
+    expect(worn({ hulk: "maestro", thor: "king-thor" })).toEqual({
+      hulk: "maestro",
+      thor: "king-thor",
+    });
+    /* One record on two bases stays on the first. */
+    expect(worn({ punisher: "cosmic-ghost-rider", "ghost-rider": "cosmic-ghost-rider" })).toEqual({
+      punisher: "cosmic-ghost-rider",
+    });
+    for (const [base, list] of Object.entries(faces))
+      for (const [key, f] of Object.entries(list))
+        if (f.record)
+          expect(Boolean(f.person), `${base}/${key}`).toBe(!VERSION_ONLY.has(f.record));
   });
 
   it("V8 a mantle's other bearer brings their own team and connections", () => {

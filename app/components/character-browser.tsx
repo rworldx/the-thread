@@ -118,7 +118,7 @@ export function CharacterBrowser({
   const t = useTranslations("characters");
   const saved = useVersionChoices();
   const picks = useMemo(
-    () => singleRecords(saved, (b, k) => Boolean(versions[b]?.[k]?.record)),
+    () => singleRecords(saved, (b, k) => versions[b]?.[k]),
     [saved, versions],
   );
   /* In the URL, so back restores it. See `lib/use-url-state.ts`. */

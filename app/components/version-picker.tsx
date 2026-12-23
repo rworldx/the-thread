@@ -46,6 +46,8 @@ export function VersionPicker({
     rank: number;
     current: boolean;
     record?: boolean;
+    /** A different person: a visit to their page, not a pick. */
+    person?: boolean;
   }[];
   lang: string;
 }) {
@@ -96,7 +98,9 @@ export function VersionPicker({
               href={i.href}
               className="version-menu-item"
               aria-current={i.current ? "page" : undefined}
-              onClick={() => chooseVersion(baseId, i.key, i.record)}
+              onClick={() => {
+                if (!i.person) chooseVersion(baseId, i.key, i.record);
+              }}
               /* REPLACE, not push: switching form is changing this page,
                  not going somewhere. Pushed, "All characters" (a history
                  back) walked through every form picked before reaching the

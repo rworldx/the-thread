@@ -224,6 +224,9 @@ export interface SwitcherItem {
   category: Character["category"];
   /** A form that is a character of its own: its key is that record's id. */
   record?: true;
+  /** That record is a different person with a card of their own (Jane Foster
+      in Thor's menu), so picking them never replaces the base's card. */
+  person?: true;
 }
 
 /**
@@ -283,6 +286,7 @@ export function switcherFor(
         category: c.category,
         current: id === c.id,
         record: true,
+        ...(VERSION_ONLY.has(c.id) ? {} : { person: true as const }),
       });
     }
   }
@@ -304,6 +308,8 @@ export interface VersionFace {
       the id of that record, whose own card then stands down so the form is
       not listed twice. */
   record?: string;
+  /** See SwitcherItem.person. */
+  person?: true;
 }
 
 /**
@@ -330,6 +336,7 @@ export function versionFaces(locale: string): Record<string, Record<string, Vers
             sortRank: i.sortRank,
             category: i.category,
             ...(i.record ? { record: i.key } : {}),
+            ...(i.person ? { person: true as const } : {}),
           },
         ]),
     );

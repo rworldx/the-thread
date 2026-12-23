@@ -286,6 +286,7 @@ export async function renderCharacter(
                   rank: s.rank,
                   current: s.current,
                   record: s.record,
+                  person: s.person,
                 }))}
               />
             )}

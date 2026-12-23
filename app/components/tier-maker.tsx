@@ -356,8 +356,9 @@ export function TierMaker({
   const saved = useVersionChoices();
   const items = useMemo(() => {
     const byId = new Map(baseItems.map((i) => [i.id, i]));
-    const choices = singleRecords(saved, (b, k) =>
-      Boolean(byId.get(b)?.versions?.[k]?.record),
+    const choices = singleRecords(
+      saved,
+      (b, k) => byId.get(b)?.versions?.[k],
     );
     /* A form that is its own character (Infinity Ultron) is already on the
        board as the tile it was picked on, so its own tile stands down. */
