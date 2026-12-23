@@ -12,6 +12,8 @@ import { CharacterCategory, Power } from "./character-schema";
  * art, the name, the abilities, the origin line and the power rank.
  *
  * The base record is always the default version and is not listed here.
+ * MOST POPULAR FIRST: the switcher shows each list in the order written here,
+ * so a new form goes where its fame puts it, linked records included.
  *
  * Two kinds of entry:
  * - A NEW form, written out below. It has its own page at
@@ -71,6 +73,1386 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  "mary-jane-watson": [
+    {
+      "slug": "kirsten-dunst",
+      "nameEn": "Mary Jane (Kirsten Dunst)",
+      "nameAr": "ماري جين (كيرستن دانست)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/de/Mary_Jane_Watson_%28Earth-96283%29_from_Spider-Man_%282002_film%29_0001.jpg/revision/latest?cb=20080522041449",
+      "category": "supporting",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "No powers whatsoever",
+          "ar": "بلا قدرات خارقة على الإطلاق"
+        },
+        {
+          "en": "An actress and singer who made it to Broadway",
+          "ar": "ممثلة ومغنية وصلت إلى برودواي"
+        },
+        {
+          "en": "Held hostage by a villain in all three films",
+          "ar": "يحتجزها شرير في الأفلام الثلاثة كلها"
+        },
+        {
+          "en": "Left her own wedding for Peter",
+          "ar": "تركت حفل زفافها من أجل بيتر"
+        }
+      ],
+      "origin": {
+        "en": "The Mary Jane of the Sam Raimi films, and the girl next door in the plainest sense: she grew up beside the Parkers, in a much unhappier house. She falls for Spider-Man in an upside-down kiss in the rain, then works out who he is.",
+        "ar": "ماري جين أفلام سام ريمي، وهي فتاة الجيران بالمعنى الحرفي: نشأت بجوار آل باركر في بيت أشد تعاسة بكثير. تقع في حب سبايدر مان بقبلة مقلوبة تحت المطر، ثم تكتشف من يكون."
+      },
+      "titles": [
+        "spider-man",
+        "spider-man-2",
+        "spider-man-3"
+      ],
+      "placement": {
+        "below": "michelle-jones"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man-tobey",
+          "kind": "ally"
+        },
+        {
+          "id": "harry-osborn",
+          "kind": "ally"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "enemy"
+        },
+        {
+          "id": "doctor-octopus",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "venom",
+      "nameEn": "Venom (Mary Jane)",
+      "nameAr": "فينوم (ماري جين)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f7/All-New_Venom_Vol_1_1_Platt_Virgin_Variant.jpg/revision/latest?cb=20241202041026",
+      "category": "antihero",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "The Venom symbiote, in black and gold",
+          "ar": "سيمبيوت فينوم بالأسود والذهبي"
+        },
+        {
+          "en": "Superhuman strength and healing",
+          "ar": "قوة خارقة وقدرة على الشفاء"
+        },
+        {
+          "en": "Invisible to Spider-Man's spider-sense",
+          "ar": "لا ترصدها حاسة سبايدر مان العنكبوتية"
+        },
+        {
+          "en": "Tendrils, webbing and disguises",
+          "ar": "مجسّات وشباك وتنكّر"
+        },
+        {
+          "en": "Broke captured symbiotes out of a prison",
+          "ar": "حرّرت سيمبيوتات أسيرة من سجنها"
+        }
+      ],
+      "origin": {
+        "en": "Her Jackpot bracelet was pulling her body apart, and the Venom symbiote was dying in a sewer. Each saved the other by joining. She kept it secret from everyone, Dylan Brock included, while the city tried to guess who the new gold-marked Venom was.",
+        "ar": "كان سوار جاكبوت يمزّق جسدها، وكان سيمبيوت فينوم يحتضر في المجاري، فأنقذ كل منهما الآخر بالالتحام. أخفت الأمر عن الجميع، حتى عن ديلان بروك، بينما كانت المدينة تحاول تخمين هوية فينوم الجديد ذي العلامات الذهبية."
+      },
+      "titles": [],
+      "placement": {
+        "below": "venom"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "dylan-brock",
+          "kind": "ally"
+        },
+        {
+          "id": "flash-thompson",
+          "kind": "ally"
+        },
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "modok",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "jackpot",
+      "nameEn": "Jackpot",
+      "nameAr": "جاكبوت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9b/Jackpot_and_Black_Cat_Vol_1_1_Jackpot_Virgin_Variant.jpg/revision/latest?cb=20240328071732",
+      "category": "hero",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "A bracelet that deals random powers",
+          "ar": "سوار يمنحها قدرات عشوائية"
+        },
+        {
+          "en": "Strength, energy blasts, even warped reality",
+          "ar": "قوة وطاقة، بل وحتى تحريف الواقع"
+        },
+        {
+          "en": "Three skulls on it nearly tore her apart",
+          "ar": "ثلاث جماجم فيه كادت تمزّقها"
+        },
+        {
+          "en": "A nearly indestructible suit, from Black Cat",
+          "ar": "بذلة شبه منيعة من القطة السوداء"
+        },
+        {
+          "en": "Helped destroy the Arachniote symbiote",
+          "ar": "ساعدت على تدمير سيمبيوت الأراكنيوت"
+        }
+      ],
+      "origin": {
+        "en": "Mary Jane came back from another world with a bracelet that works like a slot machine: pull it, and take the power it gives you. She used it to protect people as Jackpot, a name taken from the first thing she ever said to Peter Parker.",
+        "ar": "عادت ماري جين من عالم آخر بسوار يعمل مثل آلة الحظ: تسحبه وتأخذ القدرة التي يمنحها. استخدمته لحماية الناس باسم «جاكبوت»، المأخوذ من أول ما قالته لبيتر باركر."
+      },
+      "titles": [],
+      "placement": {
+        "above": "dazzler"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "black-cat",
+          "kind": "ally"
+        },
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "spinneret",
+      "nameEn": "Spinneret",
+      "nameAr": "سبينيريت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d5/Amazing_Spider-Man_Renew_Your_Vows_Vol_2_2_Textless.jpg/revision/latest?cb=20160921031522",
+      "category": "hero",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "A suit that copies her husband's powers",
+          "ar": "بذلة تنسخ قدرات زوجها"
+        },
+        {
+          "en": "Spider-strength, speed and wall-crawling",
+          "ar": "قوة العنكبوت وسرعته وتسلّق الجدران"
+        },
+        {
+          "en": "Web-shooters that Peter built",
+          "ar": "قاذفات شباك صنعها بيتر"
+        },
+        {
+          "en": "Tamed a Venom symbiote with her will",
+          "ar": "روّضت سيمبيوت فينوم بإرادتها"
+        },
+        {
+          "en": "The more she uses, the weaker he gets",
+          "ar": "كلما استخدمت قدراته ضعف هو"
+        }
+      ],
+      "origin": {
+        "en": "In a world where she and Peter stayed married, their daughter Annie inherited his powers and wanted to use them. Somebody had to keep an eye on her. Peter rebuilt a villain's suit so that Mary Jane could join in, and the Parkers became a family of heroes.",
+        "ar": "في عالم بقيت فيه زوجة لبيتر، ورثت ابنتهما آني قدراته وأرادت استخدامها، وكان لا بد من أن يراقبها أحد. فأعاد بيتر صنع بذلة أحد الأشرار كي تنضم إليهما ماري جين، وصار آل باركر عائلة أبطال."
+      },
+      "titles": [],
+      "placement": {
+        "below": "spider-man"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "venom",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "carnage",
+      "nameEn": "Carnage (Mary Jane of Earth-65)",
+      "nameAr": "كارنيج (ماري جين الأرض-65)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ec/King_in_Black_Gwenom_vs_Carnage_Vol_1_1_KRS_Comics_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20210225234351",
+      "category": "antivillain",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "A symbiote of Gwen's, mixed with Knull's",
+          "ar": "سيمبيوت غوين ممزوجًا بظلام نال"
+        },
+        {
+          "en": "Claws, fangs and tendrils",
+          "ar": "مخالب وأنياب ومجسّات"
+        },
+        {
+          "en": "A battle-axe grown out of her guitar",
+          "ar": "فأس قتال نبتت من غيتارها"
+        },
+        {
+          "en": "Overpowered Spider-Gwen in their rematch",
+          "ar": "تغلّبت على سبايدر غوين في لقائهما الثاني"
+        },
+        {
+          "en": "Sound breaks its hold on her",
+          "ar": "الصوت يفكّ قبضته عنها"
+        }
+      ],
+      "origin": {
+        "en": "She sings in the band that Spider-Gwen plays drums for, and she was tired of being let down by her. When Knull invaded, his darkness took the resentment and gave it a body. Gwen beat her in a battle of the bands, and the symbiote never fully left.",
+        "ar": "هي مغنية الفرقة التي تعزف سبايدر غوين على طبولها، وقد ملّت خذلانها لها. ولمّا غزا نال الأرض أخذ ظلامه ذلك الاستياء ومنحه جسدًا. هزمتها غوين في منازلة موسيقية، لكن السيمبيوت لم يفارقها تمامًا."
+      },
+      "titles": [],
+      "placement": {
+        "above": "toxin"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "gwen-stacy",
+          "kind": "enemy"
+        },
+        {
+          "id": "knull",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "iron-spider",
+      "nameEn": "Iron Spider (Mary Jane)",
+      "nameAr": "آيرون سبايدر (ماري جين)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/be/Amazing_Spider-Man_Vol_4_15_Textless.jpg/revision/latest?cb=20160330173439",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Peter's old Stark-built armour",
+          "ar": "درع بيتر القديمة من صنع ستارك"
+        },
+        {
+          "en": "Three mechanical spider-arms",
+          "ar": "ثلاث أذرع عنكبوتية آلية"
+        },
+        {
+          "en": "The armour's strength, not her own",
+          "ar": "القوة قوة الدرع لا قوتها"
+        },
+        {
+          "en": "Fought Regent beside Spider-Man and Iron Man",
+          "ar": "قاتلت ريجنت مع سبايدر مان وآيرون مان"
+        }
+      ],
+      "origin": {
+        "en": "Regent was locking up heroes and stealing their powers, and few were left to stop him. Mary Jane, who was working for Tony Stark, put on the armour he had once made for Peter. She kept Regent busy long enough for his prisoners to be freed.",
+        "ar": "كان ريجنت يسجن الأبطال ويسرق قدراتهم، ولم يبقَ من يوقفه إلا القليل. فارتدت ماري جين، وكانت تعمل لدى توني ستارك، الدرع التي صنعها لبيتر يومًا، وشغلت ريجنت حتى تحرّر سجناؤه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "spider-man-tobey"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "iron-man",
+          "kind": "ally"
+        },
+        {
+          "id": "miles-morales",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "scream",
+      "nameEn": "Scream (Marvel's Spider-Man 2)",
+      "nameAr": "سكريم (مارفل سبايدر مان 2)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/fc/Mary_Jane_Watson_%28Earth-1048%29_and_Scream_%28Symbiote%29_%28Earth-1048%29_from_Marvel%27s_Spider-Man_2_004.jpg/revision/latest?cb=20231224182911",
+      "category": "antivillain",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "Hair that lashes, grabs and cuts",
+          "ar": "شعر يجلد ويمسك ويقطع"
+        },
+        {
+          "en": "Superhuman strength and healing",
+          "ar": "قوة خارقة وقدرة على الشفاء"
+        },
+        {
+          "en": "Grows claws, and grows in size",
+          "ar": "تنمو مخالبها ويكبر حجمها"
+        },
+        {
+          "en": "Fire does not hurt her",
+          "ar": "النار لا تؤذيها"
+        }
+      ],
+      "origin": {
+        "en": "In the video game she is a reporter who fights beside Peter with no powers at all. Venom forces a symbiote on her, and it says out loud everything she had been holding back about their life together. Peter has to fight her to free her.",
+        "ar": "في لعبة الفيديو هي صحفية تقاتل إلى جانب بيتر بلا أي قدرات. يفرض عليها فينوم سيمبيوتًا يقول بصوت عالٍ كل ما كانت تكتمه عن حياتهما معًا، فيضطر بيتر إلى قتالها كي يحرّرها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "scream"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "miles-morales",
+          "kind": "ally"
+        },
+        {
+          "id": "venom",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "spider-woman",
+      "nameEn": "Spider-Woman (animated)",
+      "nameAr": "المرأة العنكبوت (الرسوم المتحركة)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/84/Mary_Jane_Watson_%28Earth-12041%29_and_Carnage_%28Symbiote%29_%28Earth-12041%29_from_Ultimate_Spider-Man_%28animated_series%29_Season_4_22_002.jpg/revision/latest?cb=20231028145108",
+      "category": "hero",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "Symbiote powers that never left her",
+          "ar": "قدرات سيمبيوت لم تفارقها قط"
+        },
+        {
+          "en": "Superhuman strength and agility",
+          "ar": "قوة ورشاقة خارقتان"
+        },
+        {
+          "en": "Swings on her own webs",
+          "ar": "تتأرجح بشباكها"
+        },
+        {
+          "en": "Was once the Carnage Queen",
+          "ar": "كانت يومًا ملكة كارنيج"
+        },
+        {
+          "en": "Turned a whole school into a hive",
+          "ar": "حوّلت مدرسة كاملة إلى خلية"
+        }
+      ],
+      "origin": {
+        "en": "In the Ultimate Spider-Man cartoon she is Peter's oldest friend. The Carnage symbiote made her its queen, until she forced it off herself. She kept its powers a secret, then put on a mask and introduced herself to him as the Ultimate Spider-Woman.",
+        "ar": "في مسلسل «ألتيميت سبايدر مان» الكرتوني هي أقدم أصدقاء بيتر. جعلها سيمبيوت كارنيج ملكته حتى انتزعته عن نفسها. أخفت أنها احتفظت بقدراته، ثم ارتدت قناعًا وقدّمت نفسها إليه باسم «ألتيميت المرأة العنكبوت»."
+      },
+      "titles": [
+        "ultimate-spider-man"
+      ],
+      "placement": {
+        "below": "ben-reilly"
+      },
+      "affiliation": [
+        "New Warriors"
+      ],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "carnage",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "nameEn": "Ultimate Mary Jane",
+      "nameAr": "ألتيميت ماري جين",
+      "image": "/art/mary-jane-ultimate.jpg",
+      "category": "supporting",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "The first person Peter ever told",
+          "ar": "أول شخص أخبره بيتر بسرّه"
+        },
+        {
+          "en": "Turned into a horned goblin by the Oz drug",
+          "ar": "حوّلها عقار أوز إلى غوبلن ذات قرون"
+        },
+        {
+          "en": "Goblin strength, set off by anger",
+          "ar": "قوة غوبلن يوقظها الغضب"
+        },
+        {
+          "en": "Cured, but perhaps not completely",
+          "ar": "شُفيت، وربما لم تُشفَ تمامًا"
+        }
+      ],
+      "origin": {
+        "en": "In the Ultimate comics Peter tells her his secret almost at once. A broken clone of him later kidnaps her and injects her with Oz, the drug behind the Goblins, so that she will never be helpless again. The Fantastic Four cure her, though her nails still turn to claws.",
+        "ar": "في قصص ألتيميت يخبرها بيتر بسرّه منذ البداية تقريبًا. ثم تخطفها نسخة مشوّهة منه وتحقنها بعقار أوز الذي صنع الغوبلن، كي لا تبقى عاجزة أبدًا. يعالجها الأربعة الخارقون، لكن أظافرها ما زالت تتحول إلى مخالب."
+      },
+      "titles": [],
+      "placement": {
+        "below": "lizard"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "mister-fantastic",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
+  "harry-osborn": [
+    {
+      "slug": "green-goblin",
+      "nameEn": "Green Goblin (Harry Osborn)",
+      "nameAr": "الغرين غوبلن (هاري أوزبورن)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/48/Amazing_Spider-Man_Vol_5_76_Marvel_Masterpieces_Variant_Textless.jpg/revision/latest?cb=20220405011735",
+      "category": "antivillain",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "A stronger formula than his father's",
+          "ar": "تركيبة أقوى من تركيبة أبيه"
+        },
+        {
+          "en": "Lifts ten tons, as Spider-Man does",
+          "ar": "يرفع عشرة أطنان مثل سبايدر مان"
+        },
+        {
+          "en": "Goblin glider and pumpkin bombs",
+          "ar": "زلاجة الغوبلن وقنابل اليقطين"
+        },
+        {
+          "en": "Plots that went on hurting people after he died",
+          "ar": "مؤامرات ظلّت تؤذي الناس بعد موته"
+        },
+        {
+          "en": "The formula poisoned him in the end",
+          "ar": "سمّمته التركيبة في النهاية"
+        }
+      ],
+      "origin": {
+        "en": "The Harry of the comics found out that his best friend was the man he blamed for his father's death, and put on the mask. He went back and forth between friend and enemy for years. In the end he saved Peter's life, and died of the formula in front of him.",
+        "ar": "اكتشف هاري القصص المصوّرة أن أعز أصدقائه هو الرجل الذي يحمّله موت أبيه، فارتدى القناع. ظل سنوات يتأرجح بين الصداقة والعداوة. وفي النهاية أنقذ حياة بيتر، ومات أمامه بسبب التركيبة."
+      },
+      "titles": [],
+      "placement": {
+        "above": "green-goblin"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "enemy"
+        },
+        {
+          "id": "mary-jane-watson",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "venom",
+      "nameEn": "Venom (Marvel's Spider-Man 2)",
+      "nameAr": "فينوم (مارفل سبايدر مان 2)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5b/Harold_Osborn_%28Earth-1048%29_and_Venom_%28Symbiote%29_%28Earth-1048%29_from_Marvel%27s_Spider-Man_2_%28video_game%29_006.jpg/revision/latest?cb=20231030103426",
+      "category": "villain",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "A towering body made of symbiote",
+          "ar": "جسد هائل من السيمبيوت"
+        },
+        {
+          "en": "Bit off Kraven's head",
+          "ar": "قضم رأس كرايفن"
+        },
+        {
+          "en": "Grows wings, and flies",
+          "ar": "تنبت له أجنحة فيطير"
+        },
+        {
+          "en": "Makes new symbiotes and spreads them",
+          "ar": "يصنع سيمبيوتات جديدة وينشرها"
+        },
+        {
+          "en": "Beat Peter, then fought both Spider-Men",
+          "ar": "هزم بيتر ثم قاتل السبايدر مانين معًا"
+        }
+      ],
+      "origin": {
+        "en": "In the video game Harry is dying of the illness that killed his mother, and the symbiote is his cure. For a while he is a hero at Peter's side. When it returns to him after leaving, it takes over completely, and sets out to heal the world by covering it.",
+        "ar": "في لعبة الفيديو يحتضر هاري بالمرض الذي قتل أمه، والسيمبيوت هو علاجه. يصير لفترة بطلًا إلى جانب بيتر. ولمّا يعود إليه السيمبيوت بعد فراق يستولي عليه تمامًا، ويمضي ليشفي العالم بأن يغطّيه كله."
+      },
+      "titles": [],
+      "placement": {
+        "above": "venom"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "miles-morales",
+          "kind": "enemy"
+        },
+        {
+          "id": "kraven",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "dane-dehaan",
+      "nameEn": "Green Goblin (Dane DeHaan)",
+      "nameAr": "الغرين غوبلن (دين ديهان)",
+      "image": "/art/harry-green-goblin-film.jpg",
+      "category": "villain",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Spider venom that mutated him",
+          "ar": "سمّ عناكب غيّر جسده"
+        },
+        {
+          "en": "An Oscorp exo-suit keeps him alive",
+          "ar": "بذلة من أوسكورب تبقيه حيًّا"
+        },
+        {
+          "en": "Strong enough to trade blows with Spider-Man",
+          "ar": "قوة تكفي لمبارزة سبايدر مان"
+        },
+        {
+          "en": "A glider, and bombs to go with it",
+          "ar": "زلاجة طائرة ومعها قنابل"
+        },
+        {
+          "en": "Gwen Stacy died in his fight with Peter",
+          "ar": "ماتت غوين ستايسي في قتاله مع بيتر"
+        }
+      ],
+      "origin": {
+        "en": "The Harry of The Amazing Spider-Man 2 inherits Oscorp and his father's fatal disease in the same week. He begs Spider-Man for his blood and is refused. So he injects himself with spider venom, climbs into a suit of armour, and goes looking for revenge.",
+        "ar": "يرث هاري فيلم «سبايدر مان المذهل 2» شركة أوسكورب ومرض أبيه القاتل في أسبوع واحد. يتوسل إلى سبايدر مان أن يعطيه دمه فيرفض. فيحقن نفسه بسم العناكب، ويرتدي درعًا، ويمضي باحثًا عن الانتقام."
+      },
+      "titles": [
+        "the-amazing-spider-man-2"
+      ],
+      "placement": {
+        "below": "spider-man-andrew"
+      },
+      "affiliation": [
+        "Oscorp"
+      ],
+      "related": [
+        {
+          "id": "spider-man-andrew",
+          "kind": "enemy"
+        },
+        {
+          "id": "gwen-stacy",
+          "kind": "enemy"
+        },
+        {
+          "id": "electro",
+          "kind": "ally"
+        },
+        {
+          "id": "gustav-fiers",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate-universe",
+      "nameEn": "Green Goblin (Ultimate Universe)",
+      "nameAr": "الغرين غوبلن (عالم ألتيميت)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/61/Amazing_Spider-Man_Spider-Versity_Vol_1_1_Ultimate_Farewell_Variant_Textless.jpg/revision/latest?cb=20260321225603",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Armour based on Iron Man's",
+          "ar": "درع مبنية على تقنية آيرون مان"
+        },
+        {
+          "en": "Matches Spider-Man's strength while he wears it",
+          "ar": "يضاهي قوة سبايدر مان وهو يرتديها"
+        },
+        {
+          "en": "Energy beams from the wrists and chest",
+          "ar": "أشعة من المعصمين والصدر"
+        },
+        {
+          "en": "Goblin glider and pumpkin bombs",
+          "ar": "زلاجة الغوبلن وقنابل اليقطين"
+        },
+        {
+          "en": "No powers without the suit",
+          "ar": "بلا قدرات من دون البذلة"
+        }
+      ],
+      "origin": {
+        "en": "In the newer Ultimate comics he is a hero, and Spider-Man's first ally. After his father is killed he uses the Osborn fortune to fight the Kingpin, who runs New York for the world's secret rulers. His wife is that world's Gwen Stacy.",
+        "ar": "في قصص ألتيميت الأحدث هو بطل، وأول حليف لسبايدر مان. بعد مقتل أبيه يسخّر ثروة آل أوزبورن لمحاربة كينغ بن الذي يحكم نيويورك باسم حكام العالم السريين. وزوجته هي غوين ستايسي ذلك العالم."
+      },
+      "titles": [],
+      "placement": {
+        "above": "hobgoblin"
+      },
+      "affiliation": [
+        "Oscorp"
+      ],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "kingpin",
+          "kind": "enemy"
+        },
+        {
+          "id": "kraven",
+          "kind": "enemy"
+        },
+        {
+          "id": "the-maker",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "hobgoblin",
+      "nameEn": "Ultimate Hobgoblin",
+      "nameAr": "ألتيميت هوبغوبلن",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2d/Ultimate_Spider-Man_Vol_1_77_Textless.jpg/revision/latest?cb=20060215033550",
+      "category": "antivillain",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Turns into a huge goblin, wreathed in fire",
+          "ar": "يتحول إلى غوبلن هائل تكسوه النيران"
+        },
+        {
+          "en": "Bends metal and shrugs off blows",
+          "ar": "يلوي المعدن ولا يبالي بالضربات"
+        },
+        {
+          "en": "Outruns cars",
+          "ar": "أسرع من السيارات"
+        },
+        {
+          "en": "A second voice in his head gives the orders",
+          "ar": "صوت آخر في رأسه يصدر الأوامر"
+        },
+        {
+          "en": "Beaten by his own father",
+          "ar": "هزمه أبوه بنفسه"
+        }
+      ],
+      "origin": {
+        "en": "The Harry of the Ultimate comics was hypnotised by his father for years, and dosed with the same drug. It made him a burning monster who begged Spider-Man to kill him. He changed one last time to stop his father, who beat him to death without noticing.",
+        "ar": "خضع هاري قصص ألتيميت سنوات لتنويم أبيه، وحُقن بالعقار نفسه، فصار وحشًا مشتعلًا يتوسل إلى سبايدر مان أن يقتله. ثم تحوّل مرة أخيرة ليوقف أباه، فظل أبوه يضربه حتى الموت دون أن ينتبه."
+      },
+      "titles": [],
+      "placement": {
+        "above": "beetle"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "enemy"
+        },
+        {
+          "id": "nick-fury",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "american-son",
+      "nameEn": "American Son",
+      "nameAr": "الابن الأمريكي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b7/Amazing_Spider-Man_Vol_2_599_Textless.jpg/revision/latest?cb=20091022171930",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Armour taken from Stark's own stock",
+          "ar": "درع من مخزون ستارك نفسه"
+        },
+        {
+          "en": "Beat his father in the Iron Patriot suit",
+          "ar": "هزم أباه وهو في بذلة آيرون باتريوت"
+        },
+        {
+          "en": "Saved Spider-Man from the Dark Avengers' boss",
+          "ar": "أنقذ سبايدر مان من زعيم المنتقمين المظلمين"
+        },
+        {
+          "en": "Only an Osborn can wear it",
+          "ar": "لا يرتديها إلا فرد من آل أوزبورن"
+        }
+      ],
+      "origin": {
+        "en": "Norman Osborn ran his own Avengers and wanted his son in them, dressed in Captain America's colours. Harry learned that he was meant to die a hero for the cameras. He put on the armour anyway, and used it to beat his father. Later stories say this Harry was a clone.",
+        "ar": "كان نورمان أوزبورن يقود منتقمين من صنعه، وأراد ابنه بينهم بألوان كابتن أمريكا. اكتشف هاري أن المطلوب أن يموت بطلًا أمام الكاميرات، فارتدى الدرع رغم ذلك وهزم بها أباه. وتقول قصص لاحقة إن هاري هذا كان مستنسخًا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "iron-man"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "green-goblin",
+          "kind": "enemy"
+        },
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "patrioteer",
+      "nameEn": "Patrioteer (animated)",
+      "nameAr": "باتريوتير (الرسوم المتحركة)",
+      "image": "/art/harry-patrioteer.jpg",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Armour from the Iron Patriot project",
+          "ar": "درع من مشروع آيرون باتريوت"
+        },
+        {
+          "en": "Has been both Venom and Anti-Venom",
+          "ar": "كان فينوم وكان أنتي-فينوم أيضًا"
+        },
+        {
+          "en": "As Venom, it took a whole team to stop him",
+          "ar": "حين كان فينوم احتاج إيقافه إلى فريق كامل"
+        },
+        {
+          "en": "Joined the heroes to stop being rescued",
+          "ar": "انضم إلى الأبطال كي لا ينقذه أحد"
+        }
+      ],
+      "origin": {
+        "en": "In the Ultimate Spider-Man cartoon Harry keeps a scrap of the first symbiote, and becomes Venom without meaning to. He is cured, and loses his father to the Goblin. He finds a spare suit of armour, and decides that this time he will be the one doing the saving.",
+        "ar": "في مسلسل «ألتيميت سبايدر مان» الكرتوني يحتفظ هاري بقطعة من أول سيمبيوت، فيصير فينوم دون قصد. ثم يُشفى ويفقد أباه حين يصير الغوبلن. يجد درعًا احتياطية، ويقرر أن يكون هو المنقذ هذه المرة."
+      },
+      "titles": [
+        "ultimate-spider-man"
+      ],
+      "placement": {
+        "below": "war-machine"
+      },
+      "affiliation": [
+        "New Warriors"
+      ],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "earth-65",
+      "nameEn": "Green Goblin (Earth-65)",
+      "nameAr": "الغرين غوبلن (الأرض-65)",
+      "image": "/art/harry-lizard-goblin.jpg",
+      "category": "antivillain",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Stolen S.H.I.E.L.D. glider and bombs",
+          "ar": "زلاجة وقنابل مسروقة من شيلد"
+        },
+        {
+          "en": "Trained as a soldier",
+          "ar": "تدرّب جنديًّا"
+        },
+        {
+          "en": "A serum that turns him into the Lizard",
+          "ar": "مصل يحوّله إلى السحلية"
+        },
+        {
+          "en": "Robot Hobgoblins that fight beside him",
+          "ar": "روبوتات هوبغوبلن تقاتل معه"
+        }
+      ],
+      "origin": {
+        "en": "In Spider-Gwen's world the boy who became the Lizard and died was Peter Parker. Harry saw it, blamed Spider-Woman, and trained for two years to kill her. He took the same serum to win, and only then learned that she was his friend Gwen.",
+        "ar": "في عالم سبايدر غوين كان بيتر باركر هو الفتى الذي صار السحلية ومات. رأى هاري ذلك، وحمّل المرأة العنكبوت الذنب، وتدرّب عامين ليقتلها. تناول المصل نفسه كي ينتصر، ولم يعرف إلا بعدها أنها صديقته غوين."
+      },
+      "titles": [],
+      "placement": {
+        "below": "lizard"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "gwen-stacy",
+          "kind": "enemy"
+        }
+      ]
+    }
+  ],
+  "gwen-stacy": [
+    {
+      "slug": "gwenom",
+      "nameEn": "Gwenom",
+      "nameAr": "غوينوم",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/87/Spider-Gwen_Vol_2_29_Textless.jpg/revision/latest?cb=20171121231523",
+      "category": "antihero",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "All of her spider-powers, back and stronger",
+          "ar": "قدراتها العنكبوتية كلها، عادت أقوى"
+        },
+        {
+          "en": "A symbiote grown from the Lizard serum",
+          "ar": "سيمبيوت نشأ من مصل السحلية"
+        },
+        {
+          "en": "Heals, and spins its own webbing",
+          "ar": "تشفى وتنسج شباكها من جسدها"
+        },
+        {
+          "en": "Beat her world's Captain America",
+          "ar": "هزمت كابتن أمريكا في عالمها"
+        },
+        {
+          "en": "Feeds on anger, and gives it back tenfold",
+          "ar": "يتغذى على الغضب ويردّه عشرة أضعاف"
+        },
+        {
+          "en": "Sound tears it apart",
+          "ar": "الصوت يمزّقه"
+        }
+      ],
+      "origin": {
+        "en": "Gwen had lost her powers and her father was in a coma, beaten by the Rhino on Matt Murdock's orders. She bonded with a symbiote drawn out of Harry Osborn and went after both of them. She came close to killing Murdock, let him live, and made peace with what she wore.",
+        "ar": "فقدت غوين قدراتها، ودخل أبوها في غيبوبة بعد أن ضربه الكركدن بتدبير من مات مردوك. فالتحمت بسيمبيوت استُخرج من هاري أوزبورن وطاردت الاثنين. وكادت تقتل مردوك، ثم تركته حيًّا وتصالحت مع ما ترتديه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "venom"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "rhino",
+          "kind": "enemy"
+        },
+        {
+          "id": "kingpin",
+          "kind": "enemy"
+        },
+        {
+          "id": "carnage",
+          "kind": "enemy"
+        },
+        {
+          "id": "george-stacy",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "original",
+      "nameEn": "Gwen Stacy (the original)",
+      "nameAr": "غوين ستايسي (الأصلية)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e7/Symbiote_Spider-Man_Vol_1_1_Artgerm_Virgin_Variant.jpg/revision/latest?cb=20190125221031",
+      "category": "supporting",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "No powers whatsoever",
+          "ar": "بلا قدرات خارقة على الإطلاق"
+        },
+        {
+          "en": "A gifted science student",
+          "ar": "طالبة علوم موهوبة"
+        },
+        {
+          "en": "Threw a lamp at the Green Goblin",
+          "ar": "رمت الغرين غوبلن بمصباح"
+        },
+        {
+          "en": "Her death changed comics for good",
+          "ar": "غيّر موتها القصص المصوّرة إلى الأبد"
+        }
+      ],
+      "origin": {
+        "en": "The Gwen of the main comics, from 1965. A police captain's daughter and Peter Parker's great love at university. The Green Goblin threw her off a bridge. Spider-Man's web caught her, and the sudden stop broke her neck. Every other Gwen begins with the question of what if she had lived.",
+        "ar": "غوين القصص الرئيسية منذ عام 1965، ابنة نقيب شرطة وحب بيتر باركر الكبير في الجامعة. ألقاها الغرين غوبلن من فوق جسر، فأمسكتها شبكة سبايدر مان، لكن التوقف المفاجئ كسر عنقها. وكل غوين أخرى تبدأ من سؤال واحد: ماذا لو عاشت؟"
+      },
+      "titles": [],
+      "placement": {
+        "below": "mary-jane-watson"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "mary-jane-watson",
+          "kind": "ally"
+        },
+        {
+          "id": "george-stacy",
+          "kind": "ally"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "enemy"
+        },
+        {
+          "id": "jackal",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "emma-stone",
+      "nameEn": "Gwen Stacy (Emma Stone)",
+      "nameAr": "غوين ستايسي (إيما ستون)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d5/Gwendolyne_Stacy_%28Earth-120703%29_from_The_Amazing_Spider-Man_%282012_film%29_003.jpg/revision/latest?cb=20120525002037",
+      "category": "supporting",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "No powers whatsoever",
+          "ar": "بلا قدرات خارقة على الإطلاق"
+        },
+        {
+          "en": "Oscorp's head intern, and top of her class",
+          "ar": "كبيرة متدربي أوسكورب والأولى على صفها"
+        },
+        {
+          "en": "Made the cure for the Lizard",
+          "ar": "حضّرت علاج السحلية"
+        },
+        {
+          "en": "Switched the power back on against Electro",
+          "ar": "أعادت الكهرباء في المواجهة مع إلكترو"
+        }
+      ],
+      "origin": {
+        "en": "The Gwen of the two Andrew Garfield films. She learns early who Peter is, and refuses to be kept out of danger for her own good. She helps him stop the Lizard and then Electro. She dies in the clock tower, in the fight with Harry Osborn's Goblin.",
+        "ar": "غوين فيلمي أندرو غارفيلد. تعرف مبكرًا من يكون بيتر، وترفض أن يُبعدها عن الخطر بحجة حمايتها. تساعده على إيقاف السحلية ثم إلكترو، وتموت في برج الساعة أثناء القتال مع غوبلن هاري أوزبورن."
+      },
+      "titles": [
+        "the-amazing-spider-man",
+        "the-amazing-spider-man-2"
+      ],
+      "placement": {
+        "above": "michelle-jones"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "spider-man-andrew",
+          "kind": "ally"
+        },
+        {
+          "id": "george-stacy",
+          "kind": "ally"
+        },
+        {
+          "id": "lizard",
+          "kind": "enemy"
+        },
+        {
+          "id": "electro",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "carnage",
+      "nameEn": "Carnage Gwen (Ultimate)",
+      "nameAr": "غوين كارنيج (ألتيميت)",
+      "image": "/art/gwen-carnage.jpg",
+      "category": "antihero",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "The body of Carnage under her own face",
+          "ar": "جسد كارنيج تحت وجهها"
+        },
+        {
+          "en": "Superhuman strength",
+          "ar": "قوة خارقة"
+        },
+        {
+          "en": "Grows back what it loses",
+          "ar": "تنمو أعضاؤها من جديد"
+        },
+        {
+          "en": "Fought Venom on even terms, for a while",
+          "ar": "قاتلت فينوم ندًّا لند لبعض الوقت"
+        },
+        {
+          "en": "Remembers a whole life, and her own death",
+          "ar": "تتذكر حياة كاملة، وتتذكر موتها"
+        }
+      ],
+      "origin": {
+        "en": "Carnage killed the Gwen of the Ultimate comics outside Peter's house. Later it took her shape, with all of her memories, and believed that it was her. Venom tore the symbiote out and swallowed it. What was left was a normal girl, who went home to Peter and Aunt May.",
+        "ar": "قتل كارنيج غوين عالم ألتيميت أمام بيت بيتر. ثم اتخذ هيئتها بكل ذكرياتها، وصدّق أنه هي. انتزع فينوم السيمبيوت منها وابتلعه، فلم يبقَ سوى فتاة عادية عادت إلى بيت بيتر والعمة ماي."
+      },
+      "titles": [],
+      "placement": {
+        "above": "riot"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "venom",
+          "kind": "enemy"
+        },
+        {
+          "id": "carnage",
+          "kind": "enemy"
+        },
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "aunt-may",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "thorgwen",
+      "nameEn": "Thorgwen",
+      "nameAr": "ثورغوين",
+      "image": "/art/gwen-thorgwen.jpg",
+      "category": "hero",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Lifted Mjolnir, and was worthy",
+          "ar": "رفعت ميولنير وكانت جديرة به"
+        },
+        {
+          "en": "Lightning at her call",
+          "ar": "البرق طوع أمرها"
+        },
+        {
+          "en": "Rules the weather over her village",
+          "ar": "تتحكم في طقس قريتها"
+        },
+        {
+          "en": "Adopted by Odin himself",
+          "ar": "تبنّاها أودين بنفسه"
+        },
+        {
+          "en": "Expects to be worshipped for all of it",
+          "ar": "وتنتظر أن يعبدها الناس على ذلك كله"
+        }
+      ],
+      "origin": {
+        "en": "Time broke Gwen into several heroes, and this one is her love of attention. A farm girl in Norway around the year 800, she found a hammer and picked it up. Odin adopted her, Loki hated her for it, and her neighbours paid for good weather in praise.",
+        "ar": "شطر الزمن غوين إلى عدة أبطال، وهذه حبُّها للأضواء. كانت فتاة مزرعة في النرويج نحو عام 800، فوجدت مطرقة ورفعتها. تبنّاها أودين فكرهها لوكي، وصار أهل قريتها يدفعون ثمن الطقس الجميل مديحًا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "jane-foster"
+      },
+      "affiliation": [
+        "Asgard"
+      ],
+      "related": [
+        {
+          "id": "loki",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "green-goblin",
+      "nameEn": "Green Goblin Gwen",
+      "nameAr": "غوين الغرين غوبلن",
+      "image": "/art/gwen-green-goblin.jpg",
+      "category": "antihero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Goblin armour of her own design",
+          "ar": "درع غوبلن من تصميمها"
+        },
+        {
+          "en": "A glider and pumpkin bombs",
+          "ar": "زلاجة طائرة وقنابل اليقطين"
+        },
+        {
+          "en": "An inventor who opened a door between worlds",
+          "ar": "مخترعة فتحت بابًا بين العوالم"
+        },
+        {
+          "en": "Fought beside a Spider-Man, as a hero",
+          "ar": "قاتلت بطلةً إلى جانب سبايدر مان"
+        },
+        {
+          "en": "Trapped for years in the Goblin's mind",
+          "ar": "ظلّت سنوات حبيسة عقل الغوبلن"
+        }
+      ],
+      "origin": {
+        "en": "In her world Harry Osborn was Spider-Man, and she built herself a Goblin suit to fight at his side. Sandman's attack on a police station killed Harry and her father on the same day. The shock locked her into the Goblin persona until Mary Jane and Spider-Gwen talked her out.",
+        "ar": "في عالمها كان هاري أوزبورن هو سبايدر مان، فصنعت لنفسها بذلة غوبلن لتقاتل إلى جانبه. ثم قتل هجوم ساندمان على مركز للشرطة هاري وأباها في يوم واحد. حبستها الصدمة في شخصية الغوبلن، حتى أعادتها ماري جين وسبايدر غوين إلى رشدها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "hobgoblin"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "sandman",
+          "kind": "enemy"
+        },
+        {
+          "id": "mary-jane-watson",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "nightbird",
+      "nameEn": "Nightbird",
+      "nameAr": "نايتبيرد",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c3/Heroes_Reborn_Night-Gwen_Vol_1_1_Black_Flag_Comics_and_KRS_Comics_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20210609195319",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Martial arts, taught by Nighthawk",
+          "ar": "فنون قتالية علّمها إياها نايتهوك"
+        },
+        {
+          "en": "A detective who works the case herself",
+          "ar": "محققة تتولى القضية بنفسها"
+        },
+        {
+          "en": "A grappling line and a motorcycle",
+          "ar": "حبل تسلّق ودراجة نارية"
+        },
+        {
+          "en": "A psychiatrist at Ravencroft",
+          "ar": "طبيبة نفسية في رايفنكروفت"
+        },
+        {
+          "en": "Broken by Goblin gas, then healed",
+          "ar": "أفقدها غاز الغوبلن عقلها ثم شُفيت"
+        }
+      ],
+      "origin": {
+        "en": "In a world without Avengers, her father's death sent her to train under Nighthawk. By day she treated the inmates of Ravencroft Asylum, and by night she caught new ones. The Goblin drove her mad with his gas. Another Gwen's symbiote cleared her mind.",
+        "ar": "في عالم بلا منتقمين، دفعها موت أبيها إلى التدرّب على يد نايتهوك. كانت تعالج نزلاء مصحّة رايفنكروفت نهارًا، وتقبض على نزلاء جدد ليلًا. أفقدها الغوبلن عقلها بغازه، ثم أعاد إليها سيمبيوتُ غوين أخرى صفاء ذهنها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "kate-bishop"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "green-goblin",
+          "kind": "enemy"
+        },
+        {
+          "id": "jackal",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "captain-america",
+      "nameEn": "Captain America Gwen",
+      "nameAr": "غوين كابتن أمريكا",
+      "image": "/art/gwen-captain-america.jpg",
+      "category": "hero",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Remade the Super-Soldier Serum herself",
+          "ar": "أعادت صنع مصل الجندي الخارق بنفسها"
+        },
+        {
+          "en": "Superhuman strength",
+          "ar": "قوة خارقة"
+        },
+        {
+          "en": "Fights with the shield",
+          "ar": "تقاتل بالدرع"
+        },
+        {
+          "en": "Seven years of work to earn it",
+          "ar": "سبع سنوات من العمل لتستحقه"
+        }
+      ],
+      "origin": {
+        "en": "Another piece of the broken Gwen: her wish to do good. She grew up in an orphanage reading Captain America comics, and spent seven years recreating the serum so that she could become one. In 1951 the other Gwens found her signing autographs at a fair.",
+        "ar": "قطعة أخرى من غوين المشطورة: رغبتها في فعل الخير. نشأت في دار أيتام تقرأ قصص كابتن أمريكا، وأمضت سبع سنوات تعيد صنع المصل حتى تصبح مثله. وفي عام 1951 وجدتها بقية الغوينات توقّع للمعجبين في مهرجان."
+      },
+      "titles": [],
+      "placement": {
+        "below": "captain-america"
+      },
+      "affiliation": [],
+      "related": []
+    },
+    {
+      "slug": "wolverine",
+      "nameEn": "Wolverine Gwen",
+      "nameAr": "غوين وولفرين",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Spider-Gwen_Gwenverse_Vol_1_1_616_Comics_Comics_Elite_and_Comic_Kingdom_Creative_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20220211202605",
+      "category": "antihero",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Heals from her wounds",
+          "ar": "تلتئم جراحها"
+        },
+        {
+          "en": "Claws",
+          "ar": "مخالب"
+        },
+        {
+          "en": "A temper that starts the fight",
+          "ar": "طبع ناري يبدأ الشجار"
+        },
+        {
+          "en": "Took on three other Gwens at once",
+          "ar": "واجهت ثلاث غوينات أخريات دفعة واحدة"
+        }
+      ],
+      "origin": {
+        "en": "This piece of Gwen is her anger, with nothing holding it back. Fans call her Gwenverine. She posed for a pin-up magazine mostly to annoy Captain America Gwen, picked a fight with all the others, and then stayed to help them save their world.",
+        "ar": "هذه القطعة من غوين هي غضبها بلا أي كابح، ويلقّبها المعجبون بـ«غوينفرين». ظهرت على غلاف مجلة لتغيظ غوين كابتن أمريكا قبل أي شيء، وافتعلت شجارًا مع البقية، ثم بقيت لتساعدهن على إنقاذ عالمهن."
+      },
+      "titles": [],
+      "placement": {
+        "below": "x-23"
+      },
+      "affiliation": [],
+      "related": []
+    },
+    {
+      "slug": "mysterio",
+      "nameEn": "Mysterio (Ultimate Universe)",
+      "nameAr": "ميستيريو (عالم ألتيميت)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/58/Ultimate_Spider-Man_Vol_3_16_Ultimate_Special_Variant_Textless.jpg/revision/latest?cb=20250504155743",
+      "category": "antihero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "One of several people called Mysterio",
+          "ar": "واحدة من عدة أشخاص يحملون اسم ميستيريو"
+        },
+        {
+          "en": "Illusions made with real magic",
+          "ar": "أوهام يصنعها سحر حقيقي"
+        },
+        {
+          "en": "Killed Kraven the Hunter",
+          "ar": "قتلت كرايفن الصياد"
+        },
+        {
+          "en": "Runs Oscorp in the open",
+          "ar": "تدير أوسكورب في العلن"
+        },
+        {
+          "en": "Sat among the Sinister Six as a spy",
+          "ar": "جلست بين الستة الأشرار جاسوسة"
+        }
+      ],
+      "origin": {
+        "en": "In the newer Ultimate comics she is married to Harry Osborn, that world's Green Goblin, and runs his family's company. In secret she wears the Mysterio suit, like her father before her. The group works to expose the Maker, who stole that world's history.",
+        "ar": "في قصص ألتيميت الأحدث هي زوجة هاري أوزبورن، غرين غوبلن ذلك العالم، وتدير شركة عائلته. وفي السر ترتدي بذلة ميستيريو كما فعل أبوها من قبلها. تعمل الجماعة على فضح «الصانع» الذي سرق تاريخ ذلك العالم."
+      },
+      "titles": [],
+      "placement": {
+        "above": "mysterio"
+      },
+      "affiliation": [
+        "Oscorp"
+      ],
+      "related": [
+        {
+          "id": "kraven",
+          "kind": "enemy"
+        },
+        {
+          "id": "kingpin",
+          "kind": "enemy"
+        },
+        {
+          "id": "the-maker",
+          "kind": "enemy"
+        }
+      ]
+    },
+  ],
   "hawkeye": [
     {
       "slug": "ronin",
@@ -190,7 +1572,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "cassie-lang"
       }
-    }
+    },
   ],
   "green-goblin": [
     {
@@ -351,7 +1733,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   "doctor-octopus": [
     {
@@ -412,7 +1794,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   "invisible-woman": [
     {
@@ -465,7 +1847,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   "human-torch": [
     {
@@ -526,7 +1908,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
-    }
+    },
   ],
   "the-thing": [
     {
@@ -581,7 +1963,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   "hank-pym": [
     {
@@ -646,7 +2028,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   "beast": [
     {
@@ -701,7 +2083,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   "nightcrawler": [
     {
@@ -755,7 +2137,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
-    }
+    },
   ],
   "angel": [
     {
@@ -821,7 +2203,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
-    }
+    },
   ],
   "gambit": [
     {
@@ -912,7 +2294,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "affiliation": [],
       "related": []
-    }
+    },
   ],
   "nebula": [
     {
@@ -1029,7 +2411,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
-    }
+    },
   ],
   "blade": [
     {
@@ -1118,7 +2500,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "khonshu"
+        "above": "doctor-strange"
       },
       "affiliation": [],
       "related": [
@@ -1139,7 +2521,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   "nick-fury": [
     {
@@ -1242,7 +2624,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   "juggernaut": [
     {
@@ -1304,7 +2686,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   "apocalypse": [
     {
@@ -1365,7 +2747,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
-    }
+    },
   ],
   "cable": [
     {
@@ -1402,7 +2784,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "iceman"
+        "below": "silver-surfer"
       },
       "affiliation": [],
       "related": [
@@ -1415,7 +2797,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   "carnage": [
     {
@@ -1468,7 +2850,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   "psylocke": [
     {
@@ -1525,7 +2907,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
-    }
+    },
   ],
   "kitty-pryde": [
     {
@@ -1630,7 +3012,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
-    }
+    },
   ],
   "jane-foster": [
     {
@@ -1691,7 +3073,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   "hercules": [
     {
@@ -1748,7 +3130,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
-    }
+    },
   ],
   "sabretooth": [
     {
@@ -1805,7 +3187,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
-    }
+    },
   ],
   "echo": [
     {
@@ -1862,7 +3244,7 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   /* Kallark himself is the base, as Praetor. Kid Gladiator is his son and
      the 2099 king is another man, so neither is here. */
@@ -1971,6 +3353,55 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
+      "slug": "zombie",
+      "category": "villain",
+      "nameEn": "Zombie Gladiator",
+      "nameAr": "غلاديتور الزومبي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7a/Kallark_%28Earth-2149%29_from_Marvel_Zombies_2_Vol_1_1_001.png/revision/latest?cb=20191207143538",
+      "species": "Strontian",
+      "powers": [
+        {
+          "en": "Undead, with a hunger for living flesh",
+          "ar": "ميت حيّ يشتهي لحم الأحياء"
+        },
+        {
+          "en": "Keeps his strength after death",
+          "ar": "احتفظ بقوته بعد موته"
+        },
+        {
+          "en": "Crossed the universe with the Zombie Galacti",
+          "ar": "عبر الكون مع عصبة الزومبي آكلة العوالم"
+        },
+        {
+          "en": "Flight",
+          "ar": "الطيران"
+        }
+      ],
+      "origin": {
+        "en": "In the Marvel Zombies world the plague reached him forty years after it began. He joined the pack that had eaten most of the universe and came to Earth for its last survivors. Forge held him off long enough for Spider-Man and Luke Cage to blow his head apart.",
+        "ar": "في عالم زومبي مارفل وصله الوباء بعد أربعين عامًا من بدايته. انضم إلى العصبة التي التهمت معظم الكون، وجاء معها إلى الأرض طلبًا لآخر الناجين. شغله فورج حتى فجّر سبايدر مان ولوك كيج رأسه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "richard-rider"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "forge",
+          "kind": "enemy"
+        },
+        {
+          "id": "luke-cage",
+          "kind": "enemy"
+        },
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
       "slug": "old-man-quill",
       "category": "villain",
       "nameEn": "Gladiator of the Universal Church",
@@ -2060,59 +3491,63 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
-    {
-      "slug": "zombie",
-      "category": "villain",
-      "nameEn": "Zombie Gladiator",
-      "nameAr": "غلاديتور الزومبي",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7a/Kallark_%28Earth-2149%29_from_Marvel_Zombies_2_Vol_1_1_001.png/revision/latest?cb=20191207143538",
-      "species": "Strontian",
-      "powers": [
-        {
-          "en": "Undead, with a hunger for living flesh",
-          "ar": "ميت حيّ يشتهي لحم الأحياء"
-        },
-        {
-          "en": "Keeps his strength after death",
-          "ar": "احتفظ بقوته بعد موته"
-        },
-        {
-          "en": "Crossed the universe with the Zombie Galacti",
-          "ar": "عبر الكون مع عصبة الزومبي آكلة العوالم"
-        },
-        {
-          "en": "Flight",
-          "ar": "الطيران"
-        }
-      ],
-      "origin": {
-        "en": "In the Marvel Zombies world the plague reached him forty years after it began. He joined the pack that had eaten most of the universe and came to Earth for its last survivors. Forge held him off long enough for Spider-Man and Luke Cage to blow his head apart.",
-        "ar": "في عالم زومبي مارفل وصله الوباء بعد أربعين عامًا من بدايته. انضم إلى العصبة التي التهمت معظم الكون، وجاء معها إلى الأرض طلبًا لآخر الناجين. شغله فورج حتى فجّر سبايدر مان ولوك كيج رأسه."
-      },
-      "titles": [],
-      "placement": {
-        "below": "richard-rider"
-      },
-      "affiliation": [],
-      "related": [
-        {
-          "id": "forge",
-          "kind": "enemy"
-        },
-        {
-          "id": "luke-cage",
-          "kind": "enemy"
-        },
-        {
-          "id": "spider-man",
-          "kind": "enemy"
-        }
-      ]
-    }
   ],
   /* HYPERION: the base is Marcus Milton, the Avenger. Each of these is a
      different man, so each states his own team. */
   "hyperion": [
+    {
+      "slug": "king-hyperion",
+      "category": "villain",
+      "nameEn": "King Hyperion",
+      "nameAr": "الملك هايبريون",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e1/Exiles_Vol_1_40_Textless.jpg/revision/latest?cb=20061202183010",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Killed every hero of his own Earth",
+          "ar": "قتل كل أبطال أرضه"
+        },
+        {
+          "en": "Survived the nuclear war meant to kill him",
+          "ar": "نجا من الحرب النووية التي أُشعلت لقتله"
+        },
+        {
+          "en": "Fought two other Hyperions at once",
+          "ar": "قاتل نسختين أخريين منه في وقت واحد"
+        },
+        {
+          "en": "Pushed Blue Marvel to his very limits",
+          "ar": "دفع بلو مارفل إلى أقصى حدوده"
+        },
+        {
+          "en": "Broke one of Juggernaut's legs",
+          "ar": "كسر إحدى ساقي جاغرنوت"
+        },
+        {
+          "en": "Heat vision that makes heads implode",
+          "ar": "رؤية حرارية تسحق الرؤوس"
+        }
+      ],
+      "origin": {
+        "en": "He set out to rule his Earth, and its people chose nuclear war over serving him. He was the only one left alive, king of a dead planet, until he was let loose on other realities to conquer them instead. Blue Marvel finally brought him down.",
+        "ar": "أراد أن يحكم أرضه، فاختار أهلها حربًا نووية على خدمته. بقي الناجي الوحيد، ملكًا على كوكب ميت، إلى أن أُطلق على عوالم أخرى فراح يغزوها. وفي النهاية أسقطه بلو مارفل."
+      },
+      "titles": [],
+      "placement": {
+        "above": "gladiator"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "blue-marvel",
+          "kind": "enemy"
+        },
+        {
+          "id": "juggernaut",
+          "kind": "enemy"
+        }
+      ]
+    },
     {
       "slug": "mark-milton",
       "nameEn": "Hyperion (Mark Milton)",
@@ -2208,59 +3643,6 @@ const drafts: Record<string, VersionDraft[]> = {
         "Squadron Supreme"
       ],
       "related": []
-    },
-    {
-      "slug": "king-hyperion",
-      "category": "villain",
-      "nameEn": "King Hyperion",
-      "nameAr": "الملك هايبريون",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e1/Exiles_Vol_1_40_Textless.jpg/revision/latest?cb=20061202183010",
-      "species": "Eternal",
-      "powers": [
-        {
-          "en": "Killed every hero of his own Earth",
-          "ar": "قتل كل أبطال أرضه"
-        },
-        {
-          "en": "Survived the nuclear war meant to kill him",
-          "ar": "نجا من الحرب النووية التي أُشعلت لقتله"
-        },
-        {
-          "en": "Fought two other Hyperions at once",
-          "ar": "قاتل نسختين أخريين منه في وقت واحد"
-        },
-        {
-          "en": "Pushed Blue Marvel to his very limits",
-          "ar": "دفع بلو مارفل إلى أقصى حدوده"
-        },
-        {
-          "en": "Broke one of Juggernaut's legs",
-          "ar": "كسر إحدى ساقي جاغرنوت"
-        },
-        {
-          "en": "Heat vision that makes heads implode",
-          "ar": "رؤية حرارية تسحق الرؤوس"
-        }
-      ],
-      "origin": {
-        "en": "He set out to rule his Earth, and its people chose nuclear war over serving him. He was the only one left alive, king of a dead planet, until he was let loose on other realities to conquer them instead. Blue Marvel finally brought him down.",
-        "ar": "أراد أن يحكم أرضه، فاختار أهلها حربًا نووية على خدمته. بقي الناجي الوحيد، ملكًا على كوكب ميت، إلى أن أُطلق على عوالم أخرى فراح يغزوها. وفي النهاية أسقطه بلو مارفل."
-      },
-      "titles": [],
-      "placement": {
-        "above": "gladiator"
-      },
-      "affiliation": [],
-      "related": [
-        {
-          "id": "blue-marvel",
-          "kind": "enemy"
-        },
-        {
-          "id": "juggernaut",
-          "kind": "enemy"
-        }
-      ]
     },
     {
       "slug": "squadron-sinister",
@@ -2360,58 +3742,59 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
-    }
+    },
   ],
   /* QUASAR: the base is Wendell in the modern suit. Phyla-Vell's turn as
      Quasar is on her own page, so it is not repeated here. */
   "quasar": [
     {
-      "slug": "marvel-man",
-      "nameEn": "Marvel Man (Wendell Vaughn)",
-      "nameAr": "مارفل مان (ويندل فون)",
-      "image": "/art/quasar-marvel-man.jpg",
+      "slug": "avril-kincaid",
+      "nameEn": "Quasar (Avril Kincaid)",
+      "nameAr": "كوازار (أفريل كينكيد)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/fe/Avril_Kincaid_%28Earth-616%29_from_Guardians_of_the_Galaxy_Vol_7_13_002.jpg/revision/latest?cb=20210829164744",
       "species": "Enhanced human",
       "powers": [
         {
-          "en": "The Quantum Bands, barely understood yet",
-          "ar": "أساور الكم، ولم يفهمها جيدًا بعد"
+          "en": "The Quantum Bands, handed on by Wendell",
+          "ar": "أساور الكم، سلّمها إليها ويندل"
         },
         {
-          "en": "Beat back an A.I.M. raid on his first try",
-          "ar": "صدّ غارة لمنظمة إيم من المحاولة الأولى"
+          "en": "One blast outdid five heroes, Thor included",
+          "ar": "دفقة منها فاقت خمسة أبطال، بينهم ثور"
         },
         {
-          "en": "Fought the raging Hulk, twice",
-          "ar": "واجه هالك الهائج مرتين"
+          "en": "Broke the shield that sealed off the Earth",
+          "ar": "حطّمت الدرع الذي عزل الأرض"
         },
         {
-          "en": "Flies, and shapes light into weapons",
-          "ar": "يطير ويشكّل الضوء أسلحة"
+          "en": "Sees events across the globe, and in space",
+          "ar": "ترى ما يحدث عبر العالم وفي الفضاء"
         },
         {
-          "en": "No killer instinct, and that kept him alive",
-          "ar": "بلا غريزة قتل، وهذا ما أبقاه حيًا"
+          "en": "Trades places with Wendell by striking bands",
+          "ar": "تتبادل المكان مع ويندل بضرب الأساور"
         }
       ],
       "origin": {
-        "en": "The guard who put on the Quantum Bands to keep A.I.M. from stealing them. S.H.I.E.L.D. made him one of its super-agents beside Captain America, first as Marvel Boy and then as Marvel Man, before he settled on Quasar.",
-        "ar": "الحارس الذي ارتدى أساور الكم كي لا تسرقها منظمة إيم. ضمّته شيلد إلى عملائها الخارقين إلى جانب كابتن أمريكا، باسم مارفل بوي أولًا ثم مارفل مان، قبل أن يستقر على اسم كوازار."
+        "en": "A S.H.I.E.L.D. agent at Pleasant Hill who went looking for a weapon during a prison break and was given the Quantum Bands by Wendell Vaughn himself. He trained her as the new Quasar, and she nearly died freeing the Earth from Hydra's shield.",
+        "ar": "عميلة في شيلد ببلدة بليزنت هيل، بحثت عن سلاح وسط تمرّد السجناء فسلّمها ويندل فون بنفسه أساور الكم. درّبها لتكون كوازار الجديدة، وكادت تموت وهي تحرّر الأرض من درع هايدرا."
       },
       "titles": [],
       "placement": {
-        "below": "sam-alexander"
+        "above": "richard-rider"
       },
       "affiliation": [
-        "S.H.I.E.L.D."
+        "S.H.I.E.L.D.",
+        "Protectors of the Universe"
       ],
       "related": [
         {
-          "id": "captain-america",
+          "id": "captain-marvel",
           "kind": "ally"
         },
         {
-          "id": "hulk",
-          "kind": "enemy"
+          "id": "richard-rider",
+          "kind": "ally"
         }
       ]
     },
@@ -2471,6 +3854,56 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
+      "slug": "marvel-man",
+      "nameEn": "Marvel Man (Wendell Vaughn)",
+      "nameAr": "مارفل مان (ويندل فون)",
+      "image": "/art/quasar-marvel-man.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The Quantum Bands, barely understood yet",
+          "ar": "أساور الكم، ولم يفهمها جيدًا بعد"
+        },
+        {
+          "en": "Beat back an A.I.M. raid on his first try",
+          "ar": "صدّ غارة لمنظمة إيم من المحاولة الأولى"
+        },
+        {
+          "en": "Fought the raging Hulk, twice",
+          "ar": "واجه هالك الهائج مرتين"
+        },
+        {
+          "en": "Flies, and shapes light into weapons",
+          "ar": "يطير ويشكّل الضوء أسلحة"
+        },
+        {
+          "en": "No killer instinct, and that kept him alive",
+          "ar": "بلا غريزة قتل، وهذا ما أبقاه حيًا"
+        }
+      ],
+      "origin": {
+        "en": "The guard who put on the Quantum Bands to keep A.I.M. from stealing them. S.H.I.E.L.D. made him one of its super-agents beside Captain America, first as Marvel Boy and then as Marvel Man, before he settled on Quasar.",
+        "ar": "الحارس الذي ارتدى أساور الكم كي لا تسرقها منظمة إيم. ضمّته شيلد إلى عملائها الخارقين إلى جانب كابتن أمريكا، باسم مارفل بوي أولًا ثم مارفل مان، قبل أن يستقر على اسم كوازار."
+      },
+      "titles": [],
+      "placement": {
+        "below": "sam-alexander"
+      },
+      "affiliation": [
+        "S.H.I.E.L.D."
+      ],
+      "related": [
+        {
+          "id": "captain-america",
+          "kind": "ally"
+        },
+        {
+          "id": "hulk",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
       "slug": "quantum-energy",
       "nameEn": "Quasar, Living Quantum Energy",
       "nameAr": "كوازار، طاقة كمّية حيّة",
@@ -2525,100 +3958,10 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
-    {
-      "slug": "avril-kincaid",
-      "nameEn": "Quasar (Avril Kincaid)",
-      "nameAr": "كوازار (أفريل كينكيد)",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/fe/Avril_Kincaid_%28Earth-616%29_from_Guardians_of_the_Galaxy_Vol_7_13_002.jpg/revision/latest?cb=20210829164744",
-      "species": "Enhanced human",
-      "powers": [
-        {
-          "en": "The Quantum Bands, handed on by Wendell",
-          "ar": "أساور الكم، سلّمها إليها ويندل"
-        },
-        {
-          "en": "One blast outdid five heroes, Thor included",
-          "ar": "دفقة منها فاقت خمسة أبطال، بينهم ثور"
-        },
-        {
-          "en": "Broke the shield that sealed off the Earth",
-          "ar": "حطّمت الدرع الذي عزل الأرض"
-        },
-        {
-          "en": "Sees events across the globe, and in space",
-          "ar": "ترى ما يحدث عبر العالم وفي الفضاء"
-        },
-        {
-          "en": "Trades places with Wendell by striking bands",
-          "ar": "تتبادل المكان مع ويندل بضرب الأساور"
-        }
-      ],
-      "origin": {
-        "en": "A S.H.I.E.L.D. agent at Pleasant Hill who went looking for a weapon during a prison break and was given the Quantum Bands by Wendell Vaughn himself. He trained her as the new Quasar, and she nearly died freeing the Earth from Hydra's shield.",
-        "ar": "عميلة في شيلد ببلدة بليزنت هيل، بحثت عن سلاح وسط تمرّد السجناء فسلّمها ويندل فون بنفسه أساور الكم. درّبها لتكون كوازار الجديدة، وكادت تموت وهي تحرّر الأرض من درع هايدرا."
-      },
-      "titles": [],
-      "placement": {
-        "above": "richard-rider"
-      },
-      "affiliation": [
-        "S.H.I.E.L.D.",
-        "Protectors of the Universe"
-      ],
-      "related": [
-        {
-          "id": "captain-marvel",
-          "kind": "ally"
-        },
-        {
-          "id": "richard-rider",
-          "kind": "ally"
-        }
-      ]
-    }
   ],
   /* BLUE MARVEL: the base is the Ultimates-era Adam. His other Earths are
      one-panel appearances, so they are left out. */
   "blue-marvel": [
-    {
-      "slug": "1962",
-      "nameEn": "Blue Marvel (1962)",
-      "nameAr": "بلو مارفل (1962)",
-      "image": "/art/blue-marvel-1962.jpg",
-      "species": "Enhanced human",
-      "powers": [
-        {
-          "en": "Took a hydrogen bomb in his hands, unhurt",
-          "ar": "انفجرت قنبلة هيدروجينية بين يديه ولم يتأذَّ"
-        },
-        {
-          "en": "Lifted the aircraft carrier Enterprise",
-          "ar": "رفع حاملة الطائرات إنتربرايز"
-        },
-        {
-          "en": "Moved a meteor the size of Arkansas",
-          "ar": "أزاح نيزكًا بحجم ولاية أركنساس"
-        },
-        {
-          "en": "Beat an alien armada by himself",
-          "ar": "هزم أسطولًا فضائيًا وحده"
-        },
-        {
-          "en": "A full mask, because of what it hid",
-          "ar": "قناع كامل، بسبب ما كان يخفيه"
-        }
-      ],
-      "origin": {
-        "en": "America's greatest hero of the early sixties wore a mask that hid his whole face. When it broke in battle, the country saw that he was black. President Kennedy gave him the Medal of Freedom and asked him to stop. He agreed, and left the medal on the Moon.",
-        "ar": "كان أعظم أبطال أمريكا في مطلع الستينيات يرتدي قناعًا يخفي وجهه كله. وحين تحطّم في إحدى المعارك، رأت البلاد أنه أسود. منحه الرئيس كينيدي وسام الحرية وطلب منه أن يتوقف. وافق، وترك الوسام على القمر."
-      },
-      "titles": [],
-      "placement": {
-        "below": "quasar"
-      },
-      "affiliation": [],
-      "related": []
-    },
     {
       "slug": "mighty-avengers",
       "nameEn": "Blue Marvel of the Mighty Avengers",
@@ -2669,11 +4012,54 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
-    }
+    },
+    {
+      "slug": "1962",
+      "nameEn": "Blue Marvel (1962)",
+      "nameAr": "بلو مارفل (1962)",
+      "image": "/art/blue-marvel-1962.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Took a hydrogen bomb in his hands, unhurt",
+          "ar": "انفجرت قنبلة هيدروجينية بين يديه ولم يتأذَّ"
+        },
+        {
+          "en": "Lifted the aircraft carrier Enterprise",
+          "ar": "رفع حاملة الطائرات إنتربرايز"
+        },
+        {
+          "en": "Moved a meteor the size of Arkansas",
+          "ar": "أزاح نيزكًا بحجم ولاية أركنساس"
+        },
+        {
+          "en": "Beat an alien armada by himself",
+          "ar": "هزم أسطولًا فضائيًا وحده"
+        },
+        {
+          "en": "A full mask, because of what it hid",
+          "ar": "قناع كامل، بسبب ما كان يخفيه"
+        }
+      ],
+      "origin": {
+        "en": "America's greatest hero of the early sixties wore a mask that hid his whole face. When it broke in battle, the country saw that he was black. President Kennedy gave him the Medal of Freedom and asked him to stop. He agreed, and left the medal on the Moon.",
+        "ar": "كان أعظم أبطال أمريكا في مطلع الستينيات يرتدي قناعًا يخفي وجهه كله. وحين تحطّم في إحدى المعارك، رأت البلاد أنه أسود. منحه الرئيس كينيدي وسام الحرية وطلب منه أن يتوقف. وافق، وترك الوسام على القمر."
+      },
+      "titles": [],
+      "placement": {
+        "below": "quasar"
+      },
+      "affiliation": [],
+      "related": []
+    },
   ],
   /* MARIA: the base is Earth-838's Captain Marvel. The pilot is the main
      Earth's Maria, and Binary keeps her own page. */
   "captain-marvel-maria": [
+    {
+      "slug": "binary",
+      "existing": "binary"
+    },
     {
       "slug": "pilot",
       "nameEn": "Maria Rambeau",
@@ -2733,14 +4119,128 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
-    {
-      "slug": "binary",
-      "existing": "binary"
-    }
   ],
   /* MONICA: the base is the films' Monica, who has no codename there. Pulsar
      is not a form of its own: a name she picked and hardly used. */
   "monica-rambeau": [
+    {
+      "slug": "photon",
+      "nameEn": "Photon (Monica Rambeau)",
+      "nameAr": "فوتون (مونيكا رامبو)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/35/Monica_Rambeau_Photon_Vol_1_1_Textless.jpg/revision/latest?cb=20220928214953",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Commands the whole electromagnetic spectrum",
+          "ar": "تتحكم بالطيف الكهرومغناطيسي كله"
+        },
+        {
+          "en": "Her emotions alone shook the universe",
+          "ar": "مشاعرها وحدها زعزعت استقرار الكون"
+        },
+        {
+          "en": "Flies through space at light speed",
+          "ar": "تطير في الفضاء بسرعة الضوء"
+        },
+        {
+          "en": "Phases through walls, or turns invisible",
+          "ar": "تعبر الجدران أو تختفي عن الأنظار"
+        },
+        {
+          "en": "Boosts allies' powers like a living battery",
+          "ar": "تضاعف قوى حلفائها كبطارية حيّة"
+        },
+        {
+          "en": "Heals the sick with her radiation",
+          "ar": "تعالج المرضى بإشعاعها"
+        }
+      ],
+      "origin": {
+        "en": "She first took the name in 1996, when Genis-Vell claimed Captain Marvel as his father's, and lost it when he took Photon too. She reclaimed it in 2022, in her own series, where reality was breaking and she turned out to be the cause.",
+        "ar": "حملت الاسم أول مرة عام 1996 حين طالب جينيس-فيل بلقب كابتن مارفل إرثًا من والده، ثم خسرته حين أخذ اسم فوتون أيضًا. واستعادته عام 2022 في سلسلتها الخاصة، حيث كان الواقع يتصدّع واتضح أنها هي السبب."
+      },
+      "titles": [],
+      "placement": {
+        "above": "captain-marvel"
+      },
+      "related": [
+        {
+          "id": "captain-marvel",
+          "kind": "ally"
+        },
+        {
+          "id": "blue-marvel",
+          "kind": "ally"
+        },
+        {
+          "id": "doctor-strange",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "spectrum",
+      "nameEn": "Spectrum (Monica Rambeau)",
+      "nameAr": "سبكتروم (مونيكا رامبو)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/36/Monica_Rambeau_%28Earth-616%29_from_Mighty_Avengers_Vol_2_1_cover_001.jpg/revision/latest?cb=20200324082735",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Immortal: a being made of living light",
+          "ar": "خالدة: كائن من ضوء حيّ"
+        },
+        {
+          "en": "Drove Shuma-Gorath out of our world",
+          "ar": "طردت شوما غوراث من عالمنا"
+        },
+        {
+          "en": "Strong enough to destroy an entire Earth",
+          "ar": "قوية بما يكفي لتدمير أرض بأكملها"
+        },
+        {
+          "en": "Helped turn Galactus into a bringer of life",
+          "ar": "ساعدت في تحويل جالاكتوس إلى واهب للحياة"
+        },
+        {
+          "en": "Shrinks to a dust mote or towers over streets",
+          "ar": "تصغر حتى ذرة غبار، أو تعلو فوق الشوارع"
+        },
+        {
+          "en": "Splits into many copies made of light",
+          "ar": "تنقسم إلى نسخ كثيرة من الضوء"
+        }
+      ],
+      "origin": {
+        "en": "Proxima Midnight's spear infected her with anti-photons. Blue Marvel flooded her body with light to save her, and it left her far stronger, and no longer quite human. As Spectrum she served with the Mighty Avengers and the Ultimates, until she burned that power out against the goddess Nyx.",
+        "ar": "أصابها رمح بروكسيما ميدنايت بعدوى من الفوتونات المضادة. أنقذها بلو مارفل بغمر جسدها بالضوء، فخرجت أقوى بكثير، ولم تعد بشرية تمامًا. خدمت باسم سبكتروم مع المنتقمين الأشدّاء والألتيميتس، حتى استنفدت تلك القوة أمام الإلهة نيكس."
+      },
+      "titles": [],
+      "placement": {
+        "below": "blue-marvel"
+      },
+      "related": [
+        {
+          "id": "blue-marvel",
+          "kind": "ally"
+        },
+        {
+          "id": "luke-cage",
+          "kind": "ally"
+        },
+        {
+          "id": "blade",
+          "kind": "ally"
+        },
+        {
+          "id": "proxima-midnight",
+          "kind": "enemy"
+        },
+        {
+          "id": "shuma-gorath",
+          "kind": "enemy"
+        }
+      ]
+    },
     {
       "slug": "captain-marvel",
       "nameEn": "Captain Marvel (Monica Rambeau)",
@@ -2839,124 +4339,6 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
-    {
-      "slug": "spectrum",
-      "nameEn": "Spectrum (Monica Rambeau)",
-      "nameAr": "سبكتروم (مونيكا رامبو)",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/36/Monica_Rambeau_%28Earth-616%29_from_Mighty_Avengers_Vol_2_1_cover_001.jpg/revision/latest?cb=20200324082735",
-      "species": "Enhanced human",
-      "powers": [
-        {
-          "en": "Immortal: a being made of living light",
-          "ar": "خالدة: كائن من ضوء حيّ"
-        },
-        {
-          "en": "Drove Shuma-Gorath out of our world",
-          "ar": "طردت شوما غوراث من عالمنا"
-        },
-        {
-          "en": "Strong enough to destroy an entire Earth",
-          "ar": "قوية بما يكفي لتدمير أرض بأكملها"
-        },
-        {
-          "en": "Helped turn Galactus into a bringer of life",
-          "ar": "ساعدت في تحويل جالاكتوس إلى واهب للحياة"
-        },
-        {
-          "en": "Shrinks to a dust mote or towers over streets",
-          "ar": "تصغر حتى ذرة غبار، أو تعلو فوق الشوارع"
-        },
-        {
-          "en": "Splits into many copies made of light",
-          "ar": "تنقسم إلى نسخ كثيرة من الضوء"
-        }
-      ],
-      "origin": {
-        "en": "Proxima Midnight's spear infected her with anti-photons. Blue Marvel flooded her body with light to save her, and it left her far stronger, and no longer quite human. As Spectrum she served with the Mighty Avengers and the Ultimates, until she burned that power out against the goddess Nyx.",
-        "ar": "أصابها رمح بروكسيما ميدنايت بعدوى من الفوتونات المضادة. أنقذها بلو مارفل بغمر جسدها بالضوء، فخرجت أقوى بكثير، ولم تعد بشرية تمامًا. خدمت باسم سبكتروم مع المنتقمين الأشدّاء والألتيميتس، حتى استنفدت تلك القوة أمام الإلهة نيكس."
-      },
-      "titles": [],
-      "placement": {
-        "below": "blue-marvel"
-      },
-      "related": [
-        {
-          "id": "blue-marvel",
-          "kind": "ally"
-        },
-        {
-          "id": "luke-cage",
-          "kind": "ally"
-        },
-        {
-          "id": "blade",
-          "kind": "ally"
-        },
-        {
-          "id": "proxima-midnight",
-          "kind": "enemy"
-        },
-        {
-          "id": "shuma-gorath",
-          "kind": "enemy"
-        }
-      ]
-    },
-    {
-      "slug": "photon",
-      "nameEn": "Photon (Monica Rambeau)",
-      "nameAr": "فوتون (مونيكا رامبو)",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/35/Monica_Rambeau_Photon_Vol_1_1_Textless.jpg/revision/latest?cb=20220928214953",
-      "species": "Enhanced human",
-      "powers": [
-        {
-          "en": "Commands the whole electromagnetic spectrum",
-          "ar": "تتحكم بالطيف الكهرومغناطيسي كله"
-        },
-        {
-          "en": "Her emotions alone shook the universe",
-          "ar": "مشاعرها وحدها زعزعت استقرار الكون"
-        },
-        {
-          "en": "Flies through space at light speed",
-          "ar": "تطير في الفضاء بسرعة الضوء"
-        },
-        {
-          "en": "Phases through walls, or turns invisible",
-          "ar": "تعبر الجدران أو تختفي عن الأنظار"
-        },
-        {
-          "en": "Boosts allies' powers like a living battery",
-          "ar": "تضاعف قوى حلفائها كبطارية حيّة"
-        },
-        {
-          "en": "Heals the sick with her radiation",
-          "ar": "تعالج المرضى بإشعاعها"
-        }
-      ],
-      "origin": {
-        "en": "She first took the name in 1996, when Genis-Vell claimed Captain Marvel as his father's, and lost it when he took Photon too. She reclaimed it in 2022, in her own series, where reality was breaking and she turned out to be the cause.",
-        "ar": "حملت الاسم أول مرة عام 1996 حين طالب جينيس-فيل بلقب كابتن مارفل إرثًا من والده، ثم خسرته حين أخذ اسم فوتون أيضًا. واستعادته عام 2022 في سلسلتها الخاصة، حيث كان الواقع يتصدّع واتضح أنها هي السبب."
-      },
-      "titles": [],
-      "placement": {
-        "above": "captain-marvel"
-      },
-      "related": [
-        {
-          "id": "captain-marvel",
-          "kind": "ally"
-        },
-        {
-          "id": "blue-marvel",
-          "kind": "ally"
-        },
-        {
-          "id": "doctor-strange",
-          "kind": "ally"
-        }
-      ]
-    }
   ],
   /* HOWARD: his comics forms carry no team. His Avengers label is the films'
      alone, and comics Howard never served. Venom the Duck is not here: a game
@@ -3002,6 +4384,51 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "affiliation": [],
       "related": []
+    },
+    {
+      "slug": "zombie",
+      "category": "villain",
+      "nameEn": "Zombie Howard",
+      "nameAr": "هوارد الزومبي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Howard_the_Duck_from_Marvel_Snap_015.jpg/revision/latest?cb=20261105233810",
+      "species": "Uplifted animal",
+      "powers": [
+        {
+          "en": "Undead, with a hunger for brains",
+          "ar": "ميت حيّ يشتهي الأدمغة"
+        },
+        {
+          "en": "Bit the top off a man's head in one go",
+          "ar": "قضم أعلى رأس رجل بعضّة واحدة"
+        },
+        {
+          "en": "Cut in half, and still kept coming",
+          "ar": "شُطر نصفين وظلّ يهاجم"
+        },
+        {
+          "en": "Sneaks up on his prey unheard",
+          "ar": "يتسلل إلى فريسته دون أن تسمعه"
+        }
+      ],
+      "origin": {
+        "en": "In the Marvel Zombies world the plague reached Howard too. He ate that world's Ash Williams, went for Dazzler, and was cut in two for it. The Scarlet Witch froze what was left, and it shattered.",
+        "ar": "في عالم زومبي مارفل وصل الوباء إلى هوارد أيضًا. التهم آش ويليامز ذلك العالم، ثم هاجم دازلر فشُطر نصفين. وجمّدت سكارليت ويتش ما بقي منه فتحطّم."
+      },
+      "titles": [],
+      "placement": {
+        "above": "silver-sable"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "scarlet-witch",
+          "kind": "enemy"
+        },
+        {
+          "id": "dazzler",
+          "kind": "enemy"
+        }
+      ]
     },
     {
       "slug": "iron-duck",
@@ -3052,51 +4479,6 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
-      "slug": "zombie",
-      "category": "villain",
-      "nameEn": "Zombie Howard",
-      "nameAr": "هوارد الزومبي",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Howard_the_Duck_from_Marvel_Snap_015.jpg/revision/latest?cb=20261105233810",
-      "species": "Uplifted animal",
-      "powers": [
-        {
-          "en": "Undead, with a hunger for brains",
-          "ar": "ميت حيّ يشتهي الأدمغة"
-        },
-        {
-          "en": "Bit the top off a man's head in one go",
-          "ar": "قضم أعلى رأس رجل بعضّة واحدة"
-        },
-        {
-          "en": "Cut in half, and still kept coming",
-          "ar": "شُطر نصفين وظلّ يهاجم"
-        },
-        {
-          "en": "Sneaks up on his prey unheard",
-          "ar": "يتسلل إلى فريسته دون أن تسمعه"
-        }
-      ],
-      "origin": {
-        "en": "In the Marvel Zombies world the plague reached Howard too. He ate that world's Ash Williams, went for Dazzler, and was cut in two for it. The Scarlet Witch froze what was left, and it shattered.",
-        "ar": "في عالم زومبي مارفل وصل الوباء إلى هوارد أيضًا. التهم آش ويليامز ذلك العالم، ثم هاجم دازلر فشُطر نصفين. وجمّدت سكارليت ويتش ما بقي منه فتحطّم."
-      },
-      "titles": [],
-      "placement": {
-        "above": "silver-sable"
-      },
-      "affiliation": [],
-      "related": [
-        {
-          "id": "scarlet-witch",
-          "kind": "enemy"
-        },
-        {
-          "id": "dazzler",
-          "kind": "enemy"
-        }
-      ]
-    },
-    {
       "slug": "mouse",
       "nameEn": "Howard the Mouse",
       "nameAr": "هوارد الفأر",
@@ -3130,7 +4512,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "affiliation": [],
       "related": []
-    }
+    },
   ],
   "adam-warlock": [
     {
@@ -3215,7 +4597,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "nemesis"
       }
-    }
+    },
   ],
   "beta-ray-bill": [
     {
@@ -3256,9 +4638,9 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "beta-ray-bill"
+        "below": "hela"
       }
-    }
+    },
   ],
   "black-bolt": [
     {
@@ -3344,9 +4726,48 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "nomad"
       }
-    }
+    },
   ],
   "black-panther": [
+    {
+      "slug": "star-lord",
+      "nameEn": "Star-Lord T'Challa",
+      "nameAr": "تشالا ستار لورد",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/78/T%27Challa_%28Earth-21818%29_from_What_If...%3F_%28animated_series%29_Season_1_2_001.png/revision/latest?cb=20210927065817",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "No heart-shaped herb: all training",
+          "ar": "لا عشبة قلب هنا، كل شيء بالتدريب"
+        },
+        {
+          "en": "Ravager blasters, and a pilot's hands",
+          "ar": "مسدسات الرافجرز ويدا طيّار ماهر"
+        },
+        {
+          "en": "Talked Thanos out of his plan",
+          "ar": "أقنع ثانوس بالتخلي عن خطته"
+        },
+        {
+          "en": "Stole the Embers of Genesis",
+          "ar": "سرق جمرات التكوين"
+        },
+        {
+          "en": "A legend among the Ravagers",
+          "ar": "أسطورة بين الرافجرز"
+        }
+      ],
+      "origin": {
+        "en": "Yondu's Ravagers took the wrong boy: they carried the young T'Challa away from Wakanda instead of Peter Quill, and he grew up to be Star-Lord.",
+        "ar": "خطف رافجرز يوندو الطفل الخطأ: أخذوا تشالا الصغير من واكاندا بدل بيتر كويل، فكبر ليصبح ستار لورد."
+      },
+      "titles": [
+        "what-if-s1"
+      ],
+      "placement": {
+        "above": "rocket"
+      }
+    },
     {
       "slug": "king-of-the-dead",
       "nameEn": "T'Challa, King of the Dead",
@@ -3388,89 +4809,8 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "black-panther"
       }
     },
-    {
-      "slug": "star-lord",
-      "nameEn": "Star-Lord T'Challa",
-      "nameAr": "تشالا ستار لورد",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/78/T%27Challa_%28Earth-21818%29_from_What_If...%3F_%28animated_series%29_Season_1_2_001.png/revision/latest?cb=20210927065817",
-      "species": "Human",
-      "powers": [
-        {
-          "en": "No heart-shaped herb: all training",
-          "ar": "لا عشبة قلب هنا، كل شيء بالتدريب"
-        },
-        {
-          "en": "Ravager blasters, and a pilot's hands",
-          "ar": "مسدسات الرافجرز ويدا طيّار ماهر"
-        },
-        {
-          "en": "Talked Thanos out of his plan",
-          "ar": "أقنع ثانوس بالتخلي عن خطته"
-        },
-        {
-          "en": "Stole the Embers of Genesis",
-          "ar": "سرق جمرات التكوين"
-        },
-        {
-          "en": "A legend among the Ravagers",
-          "ar": "أسطورة بين الرافجرز"
-        }
-      ],
-      "origin": {
-        "en": "Yondu's Ravagers took the wrong boy: they carried the young T'Challa away from Wakanda instead of Peter Quill, and he grew up to be Star-Lord.",
-        "ar": "خطف رافجرز يوندو الطفل الخطأ: أخذوا تشالا الصغير من واكاندا بدل بيتر كويل، فكبر ليصبح ستار لورد."
-      },
-      "titles": [
-        "what-if-s1"
-      ],
-      "placement": {
-        "above": "rocket"
-      }
-    }
   ],
   "captain-america": [
-    {
-      "slug": "hydra-supreme",
-      "category": "villain",
-      "nameEn": "Hydra Supreme",
-      "nameAr": "قائد هايدرا الأعلى",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0a/Secret_Empire_Vol_1_10_Textless.jpg/revision/latest?cb=20170523162152",
-      "species": "Enhanced human",
-      "powers": [
-        {
-          "en": "The super-soldier serum, and the shield",
-          "ar": "مصل الجندي الخارق، والدرع"
-        },
-        {
-          "en": "Armour built from Cosmic Cube shards",
-          "ar": "درع صُنع من شظايا المكعب الكوني"
-        },
-        {
-          "en": "Felled a whole army of heroes with the Cube",
-          "ar": "أسقط جيشًا كاملًا من الأبطال بقوة المكعب"
-        },
-        {
-          "en": "Began remaking the world in Hydra's image",
-          "ar": "بدأ يعيد صنع العالم على صورة هايدرا"
-        },
-        {
-          "en": "Lifted Mjolnir once the Cube bent its spell",
-          "ar": "رفع ميولنير بعدما حرّف المكعب سحرها"
-        },
-        {
-          "en": "Sealed Earth behind a planetary shield",
-          "ar": "عزل الأرض خلف درع كوكبي"
-        }
-      ],
-      "origin": {
-        "en": "Kobik, a Cosmic Cube in a child's form, rewrote Steve's past so he had always served Hydra. He waited, then took the country.",
-        "ar": "كوبيك، مكعب كوني في هيئة طفلة، أعادت كتابة ماضي ستيف فصار في نظره خادمًا لهايدرا منذ البداية. انتظر، ثم استولى على البلاد."
-      },
-      "titles": [],
-      "placement": {
-        "below": "gamora"
-      }
-    },
     {
       "slug": "worthy",
       "nameEn": "Captain America, Worthy of Mjolnir",
@@ -3515,8 +4855,99 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
+      "slug": "hydra-supreme",
+      "category": "villain",
+      "nameEn": "Hydra Supreme",
+      "nameAr": "قائد هايدرا الأعلى",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0a/Secret_Empire_Vol_1_10_Textless.jpg/revision/latest?cb=20170523162152",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The super-soldier serum, and the shield",
+          "ar": "مصل الجندي الخارق، والدرع"
+        },
+        {
+          "en": "Armour powered by Cosmic Cube shards",
+          "ar": "درع تستمد قوتها من شظايا المكعب الكوني"
+        },
+        {
+          "en": "Felled a whole army of heroes with the Cube",
+          "ar": "أسقط جيشًا كاملًا من الأبطال بقوة المكعب"
+        },
+        {
+          "en": "Began remaking the world in Hydra's image",
+          "ar": "بدأ يعيد صنع العالم على صورة هايدرا"
+        },
+        {
+          "en": "Lifted Mjolnir once the Cube bent its spell",
+          "ar": "رفع ميولنير بعدما حرّف المكعب سحرها"
+        },
+        {
+          "en": "Sealed Earth behind a planetary shield",
+          "ar": "عزل الأرض خلف درع كوكبي"
+        }
+      ],
+      "origin": {
+        "en": "Kobik, a Cosmic Cube in a child's form, rewrote Steve's past so he had always served Hydra. He waited, then took the country.",
+        "ar": "كوبيك، مكعب كوني في هيئة طفلة، أعادت كتابة ماضي ستيف فصار في نظره خادمًا لهايدرا منذ البداية. انتظر، ثم استولى على البلاد."
+      },
+      "titles": [],
+      "placement": {
+        "below": "zeus"
+      }
+    },
+    {
       "slug": "nomad",
       "existing": "nomad"
+    },
+    {
+      "slug": "zombie",
+      "category": "villain",
+      "nameEn": "Zombie Captain America",
+      "nameAr": "كابتن أمريكا الزومبي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7b/Steven_Rogers_%28Earth-2149%29_from_Marvel_Zombies_Dead_Days_Vol_1_1_001.png/revision/latest?cb=20191207101330",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Super-soldier strength after death",
+          "ar": "قوة الجندي الخارق بعد الموت"
+        },
+        {
+          "en": "Feels no pain",
+          "ar": "لا يشعر بالألم"
+        },
+        {
+          "en": "Still a master of the shield",
+          "ar": "ما زال سيّد الدرع"
+        },
+        {
+          "en": "One bite spreads the plague",
+          "ar": "عضّة واحدة تنقل الوباء"
+        },
+        {
+          "en": "Hungry for living flesh",
+          "ar": "يشتهي لحم الأحياء"
+        }
+      ],
+      "origin": {
+        "en": "In Marvel Zombies he was called Colonel America, and he was one of the first Avengers to turn. The Red Skull, a zombie too, tore the top of his head open with his fingers. What was left of his brain was later put into another body.",
+        "ar": "في عالم زومبي مارفل كان لقبه كولونيل أمريكا، وكان من أوائل المنتقمين الذين تحوّلوا. فتح الجمجمة الحمراء، وهو زومبي أيضًا، أعلى رأسه بأصابعه. ثم نُقل ما بقي من دماغه إلى جسد آخر."
+      },
+      "titles": [],
+      "placement": {
+        "below": "captain-america"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "red-skull",
+          "kind": "enemy"
+        },
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
     },
     {
       "slug": "cap-wolf",
@@ -3623,55 +5054,6 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
-    {
-      "slug": "zombie",
-      "category": "villain",
-      "nameEn": "Zombie Captain America",
-      "nameAr": "كابتن أمريكا الزومبي",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7b/Steven_Rogers_%28Earth-2149%29_from_Marvel_Zombies_Dead_Days_Vol_1_1_001.png/revision/latest?cb=20191207101330",
-      "species": "Enhanced human",
-      "powers": [
-        {
-          "en": "Super-soldier strength after death",
-          "ar": "قوة الجندي الخارق بعد الموت"
-        },
-        {
-          "en": "Feels no pain",
-          "ar": "لا يشعر بالألم"
-        },
-        {
-          "en": "Still a master of the shield",
-          "ar": "ما زال سيّد الدرع"
-        },
-        {
-          "en": "One bite spreads the plague",
-          "ar": "عضّة واحدة تنقل الوباء"
-        },
-        {
-          "en": "Hungry for living flesh",
-          "ar": "يشتهي لحم الأحياء"
-        }
-      ],
-      "origin": {
-        "en": "In Marvel Zombies he was called Colonel America, and he was one of the first Avengers to turn. The Red Skull, a zombie too, tore the top of his head open with his fingers. What was left of his brain was later put into another body.",
-        "ar": "في عالم زومبي مارفل كان لقبه كولونيل أمريكا، وكان من أوائل المنتقمين الذين تحوّلوا. فتح الجمجمة الحمراء، وهو زومبي أيضًا، أعلى رأسه بأصابعه. ثم نُقل ما بقي من دماغه إلى جسد آخر."
-      },
-      "titles": [],
-      "placement": {
-        "below": "captain-america"
-      },
-      "affiliation": [],
-      "related": [
-        {
-          "id": "red-skull",
-          "kind": "enemy"
-        },
-        {
-          "id": "spider-man",
-          "kind": "enemy"
-        }
-      ]
-    },
   ],
   "captain-marvel": [
     {
@@ -3713,47 +5095,6 @@ const drafts: Record<string, VersionDraft[]> = {
       "titles": [],
       "placement": {
         "below": "rogue"
-      }
-    },
-    {
-      "slug": "warbird",
-      "nameEn": "Warbird",
-      "nameAr": "واربيرد",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/25/Carol_Danvers_%28Earth-616%29_from_Avengers_Vol_3_70_001.jpg/revision/latest?cb=20210410092745",
-      "species": "Human-Kree hybrid",
-      "powers": [
-        {
-          "en": "Cut off from Binary's white-hole power",
-          "ar": "انقطعت عن قوة الثقب الأبيض التي كانت لباينري"
-        },
-        {
-          "en": "Still absorbs energy and fires it back",
-          "ar": "ما زالت تمتص الطاقة وتعيد إطلاقها"
-        },
-        {
-          "en": "Photon blasts, channelled through her fists",
-          "ar": "انفجارات فوتونية تطلقها من قبضتيها"
-        },
-        {
-          "en": "Strength, flight and durability past human",
-          "ar": "قوة وطيران وصلابة تفوق البشر"
-        },
-        {
-          "en": "Forced a Deviant army to surrender",
-          "ar": "أجبرت جيشًا من الديفيانتس على الاستسلام"
-        },
-        {
-          "en": "Too weak at first to reach orbit alone",
-          "ar": "عجزت في البداية عن بلوغ المدار وحدها"
-        }
-      ],
-      "origin": {
-        "en": "Beast found that Binary could no longer reach the limitless energies she once channelled, so Carol renamed herself after an Air Force jet and hid the loss from the Avengers (Avengers #4, 1998).",
-        "ar": "اكتشف بيست أن باينري لم تعد قادرة على بلوغ الطاقات اللامحدودة التي كانت تستمدّها، فاتخذت كارول اسمًا مستعارًا من طائرة مقاتلة في سلاح الجو وأخفت ضعفها عن الأفنجرز (Avengers، العدد 4، 1998)."
-      },
-      "titles": [],
-      "placement": {
-        "above": "wonder-man"
       }
     },
     {
@@ -3799,7 +5140,48 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "air-walker"
       }
-    }
+    },
+    {
+      "slug": "warbird",
+      "nameEn": "Warbird",
+      "nameAr": "واربيرد",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/25/Carol_Danvers_%28Earth-616%29_from_Avengers_Vol_3_70_001.jpg/revision/latest?cb=20210410092745",
+      "species": "Human-Kree hybrid",
+      "powers": [
+        {
+          "en": "Cut off from Binary's white-hole power",
+          "ar": "انقطعت عن قوة الثقب الأبيض التي كانت لباينري"
+        },
+        {
+          "en": "Still absorbs energy and fires it back",
+          "ar": "ما زالت تمتص الطاقة وتعيد إطلاقها"
+        },
+        {
+          "en": "Photon blasts, channelled through her fists",
+          "ar": "انفجارات فوتونية تطلقها من قبضتيها"
+        },
+        {
+          "en": "Strength, flight and durability past human",
+          "ar": "قوة وطيران وصلابة تفوق البشر"
+        },
+        {
+          "en": "Forced a Deviant army to surrender",
+          "ar": "أجبرت جيشًا من الديفيانتس على الاستسلام"
+        },
+        {
+          "en": "Too weak at first to reach orbit alone",
+          "ar": "عجزت في البداية عن بلوغ المدار وحدها"
+        }
+      ],
+      "origin": {
+        "en": "Beast found that Binary could no longer reach the limitless energies she once channelled, so Carol renamed herself after an Air Force jet and hid the loss from the Avengers (Avengers #4, 1998).",
+        "ar": "اكتشف بيست أن باينري لم تعد قادرة على بلوغ الطاقات اللامحدودة التي كانت تستمدّها، فاتخذت كارول اسمًا مستعارًا من طائرة مقاتلة في سلاح الجو وأخفت ضعفها عن الأفنجرز (Avengers، العدد 4، 1998)."
+      },
+      "titles": [],
+      "placement": {
+        "above": "wonder-man"
+      }
+    },
   ],
   "colossus": [
     {
@@ -3876,7 +5258,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "juggernaut"
       }
-    }
+    },
   ],
   "cyclops": [
     {
@@ -3962,46 +5344,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "captain-universe"
       }
-    }
+    },
   ],
   "daredevil": [
-    {
-      "slug": "hand-of-god",
-      "nameEn": "Daredevil, Hand of God",
-      "nameAr": "ديرديفل، يد الله",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d8/Matthew_Murdock_%28Earth-616%29_from_Daredevil_Vol_7_12_001.jpg/revision/latest?cb=20230707041933",
-      "species": "Mutate",
-      "powers": [
-        {
-          "en": "Slew the Beast of the Hand in Hell",
-          "ar": "قتل وحش جماعة اليد في الجحيم"
-        },
-        {
-          "en": "Weapons of holy light that kill great demons",
-          "ar": "أسلحة من نور إلهي تقتل كبار الشياطين"
-        },
-        {
-          "en": "Radar grown to sense everything around him",
-          "ar": "رادار اتّسع حتى صار يحسّ بكل ما حوله"
-        },
-        {
-          "en": "Fought through Hell's demons to the Beast",
-          "ar": "شقّ طريقه بين شياطين الجحيم حتى الوحش"
-        },
-        {
-          "en": "Freed the stolen souls of Stick and Foggy",
-          "ar": "حرّر روحَي ستيك وفوغي المسروقتين"
-        }
-      ],
-      "origin": {
-        "en": "To end the Hand for good, Matt took his own life in a Japanese cave and went down into Hell as a soul. His faith lit him with holy power there, and he named himself the Hand of God.",
-        "ar": "لكي ينهي جماعة اليد إلى الأبد، أنهى مات حياته في كهف ياباني ونزل إلى الجحيم روحًا. هناك أشعل إيمانه فيه قوة مقدّسة، فسمّى نفسه يد الله."
-      },
-      "titles": [],
-      "placement": {
-        "below": "quake"
-      }
-    },
     {
       "slug": "shadowland",
       "category": "villain",
@@ -4084,9 +5429,125 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "valkyrie"
       }
-    }
+    },
+    {
+      "slug": "hand-of-god",
+      "nameEn": "Daredevil, Hand of God",
+      "nameAr": "ديرديفل، يد الله",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d8/Matthew_Murdock_%28Earth-616%29_from_Daredevil_Vol_7_12_001.jpg/revision/latest?cb=20230707041933",
+      "species": "Mutate",
+      "powers": [
+        {
+          "en": "Slew the Beast of the Hand in Hell",
+          "ar": "قتل وحش جماعة اليد في الجحيم"
+        },
+        {
+          "en": "Weapons of holy light that kill great demons",
+          "ar": "أسلحة من نور إلهي تقتل كبار الشياطين"
+        },
+        {
+          "en": "Radar grown to sense everything around him",
+          "ar": "رادار اتّسع حتى صار يحسّ بكل ما حوله"
+        },
+        {
+          "en": "Fought through Hell's demons to the Beast",
+          "ar": "شقّ طريقه بين شياطين الجحيم حتى الوحش"
+        },
+        {
+          "en": "Freed the stolen souls of Stick and Foggy",
+          "ar": "حرّر روحَي ستيك وفوغي المسروقتين"
+        }
+      ],
+      "origin": {
+        "en": "To end the Hand for good, Matt took his own life in a Japanese cave and went down into Hell as a soul. His faith lit him with holy power there, and he named himself the Hand of God.",
+        "ar": "لكي ينهي جماعة اليد إلى الأبد، أنهى مات حياته في كهف ياباني ونزل إلى الجحيم روحًا. هناك أشعل إيمانه فيه قوة مقدّسة، فسمّى نفسه يد الله."
+      },
+      "titles": [],
+      "placement": {
+        "below": "quake"
+      }
+    },
   ],
   "deadpool": [
+    {
+      "slug": "kills-the-marvel-universe",
+      "category": "villain",
+      "nameEn": "Deadpool Kills the Marvel Universe",
+      "nameAr": "ديدبول يقتل عالم مارفل",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9a/Deadpool_Kills_the_Marvel_Universe_Vol_1_1_Textless.jpg/revision/latest?cb=20120517034104",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Wade's healing factor, blades and guns",
+          "ar": "عامل شفاء وايد، وسيوفه ومسدساته"
+        },
+        {
+          "en": "Killed every hero and villain on his Earth",
+          "ar": "قتل كل أبطال أرضه وأشرارها"
+        },
+        {
+          "en": "Crushed Thor under his own hammer",
+          "ar": "سحق ثور بمطرقته نفسها"
+        },
+        {
+          "en": "Killed the Hulk asleep, as Banner",
+          "ar": "قتل الهالك نائمًا وهو بانر"
+        },
+        {
+          "en": "Killed Uatu, Thanos, the Surfer, Galactus",
+          "ar": "قتل أواتو وثانوس والراكب الفضي وغالاكتوس"
+        },
+        {
+          "en": "Uses stolen Pym and Richards tech",
+          "ar": "يستعمل تقنيات مسروقة من بيم وريتشاردز"
+        }
+      ],
+      "origin": {
+        "en": "A doctor meant to cure Wade's voices left him with one: it told him the world was a story, and that he should kill everyone in it.",
+        "ar": "طبيب أراد أن يشفيه من أصواته فأبقى له صوتًا واحدًا، أخبره أن العالم مجرد حكاية، وأن عليه قتل كل من فيها."
+      },
+      "titles": [],
+      "placement": {
+        "above": "invisible-woman"
+      }
+    },
+    {
+      "slug": "back-in-black",
+      "nameEn": "Deadpool: Back in Black",
+      "nameAr": "ديدبول بالأسود",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c8/Deadpool_Back_in_Black_Vol_1_1_Textless.jpg/revision/latest?cb=20160725205555",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "Wade's healing, with a symbiote on top",
+          "ar": "شفاء وايد، ومعه سيمبيوت"
+        },
+        {
+          "en": "Symbiote strength, past his own",
+          "ar": "قوة السيمبيوت، فوق قوته هو"
+        },
+        {
+          "en": "Shapeshifts into any disguise",
+          "ar": "يتنكّر بأي هيئة يشاء"
+        },
+        {
+          "en": "Tendrils and webbing from the suit",
+          "ar": "مجسّات وشِباك تخرج من البدلة"
+        },
+        {
+          "en": "Fire and sound tear it away",
+          "ar": "النار والصوت ينتزعانه منه"
+        }
+      ],
+      "origin": {
+        "en": "After Spider-Man threw the alien suit off, it found Wade before it ever found Eddie Brock, and the two had a short, messy run together.",
+        "ar": "بعد أن نزع سبايدر مان البدلة الفضائية عنه، وجدت وايد قبل أن تجد إيدي بروك، فخاض الاثنان معًا مغامرة قصيرة وفوضوية."
+      },
+      "titles": [],
+      "placement": {
+        "above": "deadpool"
+      }
+    },
     {
       "slug": "weapon-xi",
       "category": "villain",
@@ -4132,85 +5593,6 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "the-astronomer"
       }
     },
-    {
-      "slug": "back-in-black",
-      "nameEn": "Deadpool: Back in Black",
-      "nameAr": "ديدبول بالأسود",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c8/Deadpool_Back_in_Black_Vol_1_1_Textless.jpg/revision/latest?cb=20160725205555",
-      "species": "Symbiote host",
-      "powers": [
-        {
-          "en": "Wade's healing, with a symbiote on top",
-          "ar": "شفاء وايد، ومعه سيمبيوت"
-        },
-        {
-          "en": "Symbiote strength, past his own",
-          "ar": "قوة السيمبيوت، فوق قوته هو"
-        },
-        {
-          "en": "Shapeshifts into any disguise",
-          "ar": "يتنكّر بأي هيئة يشاء"
-        },
-        {
-          "en": "Tendrils and webbing from the suit",
-          "ar": "مجسّات وشِباك تخرج من البدلة"
-        },
-        {
-          "en": "Fire and sound tear it away",
-          "ar": "النار والصوت ينتزعانه منه"
-        }
-      ],
-      "origin": {
-        "en": "After Spider-Man threw the alien suit off, it found Wade before it ever found Eddie Brock, and the two had a short, messy run together.",
-        "ar": "بعد أن نزع سبايدر مان البدلة الفضائية عنه، وجدت وايد قبل أن تجد إيدي بروك، فخاض الاثنان معًا مغامرة قصيرة وفوضوية."
-      },
-      "titles": [],
-      "placement": {
-        "above": "deadpool"
-      }
-    },
-    {
-      "slug": "kills-the-marvel-universe",
-      "category": "villain",
-      "nameEn": "Deadpool Kills the Marvel Universe",
-      "nameAr": "ديدبول يقتل عالم مارفل",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9a/Deadpool_Kills_the_Marvel_Universe_Vol_1_1_Textless.jpg/revision/latest?cb=20120517034104",
-      "species": "Mutant",
-      "powers": [
-        {
-          "en": "Wade's healing factor, blades and guns",
-          "ar": "عامل شفاء وايد، وسيوفه ومسدساته"
-        },
-        {
-          "en": "Killed every hero and villain on his Earth",
-          "ar": "قتل كل أبطال أرضه وأشرارها"
-        },
-        {
-          "en": "Crushed Thor under his own hammer",
-          "ar": "سحق ثور بمطرقته نفسها"
-        },
-        {
-          "en": "Killed the Hulk asleep, as Banner",
-          "ar": "قتل الهالك نائمًا وهو بانر"
-        },
-        {
-          "en": "Killed Uatu, Thanos, the Surfer, Galactus",
-          "ar": "قتل أواتو وثانوس والراكب الفضي وغالاكتوس"
-        },
-        {
-          "en": "Uses stolen Pym and Richards tech",
-          "ar": "يستعمل تقنيات مسروقة من بيم وريتشاردز"
-        }
-      ],
-      "origin": {
-        "en": "A doctor meant to cure Wade's voices left him with one: it told him the world was a story, and that he should kill everyone in it.",
-        "ar": "طبيب أراد أن يشفيه من أصواته فأبقى له صوتًا واحدًا، أخبره أن العالم مجرد حكاية، وأن عليه قتل كل من فيها."
-      },
-      "titles": [],
-      "placement": {
-        "above": "invisible-woman"
-      }
-    }
   ],
   "doctor-doom": [
     {
@@ -4255,47 +5637,6 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
-      "slug": "sorcerer-supreme",
-      "nameEn": "Doom, Sorcerer Supreme",
-      "nameAr": "دووم، الساحر الأعظم",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3f/Victor_von_Doom_%28Earth-616%29_from_Blood_Hunt_Vol_1_5_003.jpg/revision/latest?cb=20260220202354",
-      "species": "Human",
-      "powers": [
-        {
-          "en": "Lifted a Darkforce night off the whole world",
-          "ar": "رفع ليل القوة المظلمة عن العالم كله"
-        },
-        {
-          "en": "Beat the Avengers, FF and X-Men together",
-          "ar": "هزم المنتقمين والأربعة الرائعين وإكس مِن معًا"
-        },
-        {
-          "en": "Chaos magic that switched off the X-gene",
-          "ar": "سحر فوضى عطّل جين إكس لدى المتحولين"
-        },
-        {
-          "en": "Fixed all of reality in place, as he chose",
-          "ar": "ثبّت الواقع كله على الصورة التي اختارها"
-        },
-        {
-          "en": "Took Reed's magic and added it to his own",
-          "ar": "انتزع سحر ريد وأضافه إلى سحره"
-        },
-        {
-          "en": "Fought Dormammu; Eternity tried to kill him",
-          "ar": "واجه دورمامو، وحاولت الأبدية قتله"
-        }
-      ],
-      "origin": {
-        "en": "Strange lent Doom the mantle to stop a vampire night that covered the world. Doom saved it, then refused to give the title back, and made himself Emperor of Earth.",
-        "ar": "أعار سترينج دووم لقب الساحر الأعظم ليوقف ليلًا من مصاصي الدماء غطّى العالم. فأنقذ دووم العالم، ثم رفض ردّ اللقب، ونصّب نفسه إمبراطورًا على الأرض."
-      },
-      "titles": [],
-      "placement": {
-        "above": "thor"
-      }
-    },
-    {
       "slug": "infamous-iron-man",
       "category": "antihero",
       "nameEn": "Infamous Iron Man",
@@ -4336,7 +5677,48 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "mister-fantastic"
       }
-    }
+    },
+    {
+      "slug": "sorcerer-supreme",
+      "nameEn": "Doom, Sorcerer Supreme",
+      "nameAr": "دووم، الساحر الأعظم",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3f/Victor_von_Doom_%28Earth-616%29_from_Blood_Hunt_Vol_1_5_003.jpg/revision/latest?cb=20260220202354",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Lifted a Darkforce night off the whole world",
+          "ar": "رفع ليل القوة المظلمة عن العالم كله"
+        },
+        {
+          "en": "Beat the Avengers, FF and X-Men together",
+          "ar": "هزم المنتقمين والأربعة الرائعين وإكس مِن معًا"
+        },
+        {
+          "en": "Chaos magic that switched off the X-gene",
+          "ar": "سحر فوضى عطّل جين إكس لدى المتحولين"
+        },
+        {
+          "en": "Fixed all of reality in place, as he chose",
+          "ar": "ثبّت الواقع كله على الصورة التي اختارها"
+        },
+        {
+          "en": "Took Reed's magic and added it to his own",
+          "ar": "انتزع سحر ريد وأضافه إلى سحره"
+        },
+        {
+          "en": "Fought Dormammu; Eternity tried to kill him",
+          "ar": "واجه دورمامو، وحاولت الأبدية قتله"
+        }
+      ],
+      "origin": {
+        "en": "Strange lent Doom the mantle to stop a vampire night that covered the world. Doom saved it, then refused to give the title back, and made himself Emperor of Earth.",
+        "ar": "أعار سترينج دووم لقب الساحر الأعظم ليوقف ليلًا من مصاصي الدماء غطّى العالم. فأنقذ دووم العالم، ثم رفض ردّ اللقب، ونصّب نفسه إمبراطورًا على الأرض."
+      },
+      "titles": [],
+      "placement": {
+        "above": "thor"
+      }
+    },
   ],
   "doctor-strange": [
     {
@@ -4419,7 +5801,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "doctor-strange"
       }
-    }
+    },
   ],
   "drax": [
     {
@@ -4464,47 +5846,6 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
-      "slug": "infinity-watch",
-      "nameEn": "Drax, Keeper of the Power Gem",
-      "nameAr": "دراكس حارس حجر القوة",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0d/Drax_Vol_1_2_Marvel_%2792_Variant_Textless.jpg/revision/latest?cb=20150917021745",
-      "species": "Artificial being",
-      "powers": [
-        {
-          "en": "The Power Gem: strength with almost no limit",
-          "ar": "حجر القوة: قوة جسدية تكاد لا تُحدّ"
-        },
-        {
-          "en": "Still lifts over 100 tons without the Gem",
-          "ar": "يرفع أكثر من مئة طن حتى من دون الحجر"
-        },
-        {
-          "en": "Flies close to light speed; runs at 65 mph",
-          "ar": "يطير قرب سرعة الضوء ويعدو مئة كيلومتر بالساعة"
-        },
-        {
-          "en": "His biggest body: 7'4\" and 1,050 pounds",
-          "ar": "أضخم أجساده: قرابة مترين وربع ونصف طن"
-        },
-        {
-          "en": "Fought the Hulk; Thor beat him for the Gem",
-          "ar": "نازل هالك، وهزمه ثور وانتزع منه الحجر"
-        },
-        {
-          "en": "A child's mind, broken by his own daughter",
-          "ar": "عقل طفل، بعدما حطّمته ابنته نفسها"
-        }
-      ],
-      "origin": {
-        "en": "Kronos raised Drax again to face a resurrected Thanos, with far more raw power but a mind his daughter had broken. Adam Warlock then made him keeper of the Power Gem in the Infinity Watch.",
-        "ar": "أعاد كرونوس دراكس إلى الحياة ليواجه ثانوس العائد، بقوة جسدية أعظم بكثير وعقل حطّمته ابنته، ثم جعله آدم وارلوك حارسًا لحجر القوة ضمن حرّاس اللانهاية."
-      },
-      "titles": [],
-      "placement": {
-        "above": "she-hulk"
-      }
-    },
-    {
       "slug": "annihilation",
       "nameEn": "Annihilation Drax",
       "nameAr": "دراكس حرب الإبادة",
@@ -4544,7 +5885,48 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "gamora"
       }
-    }
+    },
+    {
+      "slug": "infinity-watch",
+      "nameEn": "Drax, Keeper of the Power Gem",
+      "nameAr": "دراكس حارس حجر القوة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0d/Drax_Vol_1_2_Marvel_%2792_Variant_Textless.jpg/revision/latest?cb=20150917021745",
+      "species": "Artificial being",
+      "powers": [
+        {
+          "en": "The Power Gem: strength with almost no limit",
+          "ar": "حجر القوة: قوة جسدية تكاد لا تُحدّ"
+        },
+        {
+          "en": "Still lifts over 100 tons without the Gem",
+          "ar": "يرفع أكثر من مئة طن حتى من دون الحجر"
+        },
+        {
+          "en": "Flies close to light speed; runs at 65 mph",
+          "ar": "يطير قرب سرعة الضوء ويعدو مئة كيلومتر بالساعة"
+        },
+        {
+          "en": "His biggest body: 7'4\" and 1,050 pounds",
+          "ar": "أضخم أجساده: قرابة مترين وربع ونصف طن"
+        },
+        {
+          "en": "Fought the Hulk; Thor beat him for the Gem",
+          "ar": "نازل هالك، وهزمه ثور وانتزع منه الحجر"
+        },
+        {
+          "en": "A child's mind, broken by his own daughter",
+          "ar": "عقل طفل، بعدما حطّمته ابنته نفسها"
+        }
+      ],
+      "origin": {
+        "en": "Kronos raised Drax again to face a resurrected Thanos, with far more raw power but a mind his daughter had broken. Adam Warlock then made him keeper of the Power Gem in the Infinity Watch.",
+        "ar": "أعاد كرونوس دراكس إلى الحياة ليواجه ثانوس العائد، بقوة جسدية أعظم بكثير وعقل حطّمته ابنته، ثم جعله آدم وارلوك حارسًا لحجر القوة ضمن حرّاس اللانهاية."
+      },
+      "titles": [],
+      "placement": {
+        "above": "juggernaut"
+      }
+    },
   ],
   "emma-frost": [
     {
@@ -4588,7 +5970,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "odin"
       }
-    }
+    },
   ],
   "flash-thompson": [
     {
@@ -4634,9 +6016,50 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "toxin"
       }
-    }
+    },
   ],
   "franklin-richards": [
+    {
+      "slug": "adult",
+      "nameEn": "Adult Franklin Richards",
+      "nameAr": "فرانكلين ريتشاردز البالغ",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/20/Franklin_Richards_%28Earth-10774%29_from_Fantastic_Four_Vol_3_574_001.jpg/revision/latest?cb=20231114222423",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "The Celestials rated him Beyond Omega",
+          "ar": "صنّفه السماويون فوق مستوى أوميغا"
+        },
+        {
+          "en": "Killed a Mad Celestial on his own",
+          "ar": "قتل سماويًا مجنونًا بمفرده"
+        },
+        {
+          "en": "Teleported Mad Celestials into a gas giant",
+          "ar": "نقل السماويين المجانين إلى عملاق غازي"
+        },
+        {
+          "en": "Took the Celestials' assault and stood",
+          "ar": "تلقّى هجوم السماويين وبقي واقفًا"
+        },
+        {
+          "en": "Revived Galactus and made him his herald",
+          "ar": "أعاد جالاكتوس إلى الحياة واتخذه بشيرًا له"
+        },
+        {
+          "en": "Gave his child self back his lost powers",
+          "ar": "أعاد إلى نفسه الطفل قواه المفقودة"
+        }
+      ],
+      "origin": {
+        "en": "In Jonathan Hickman's Fantastic Four, a grown Franklin came back from a future the Mad Celestials had destroyed, with his sister Valeria, to save it. A Universal Shaper, he then joined the Future Foundation.",
+        "ar": "في سلسلة «الأربعة الرائعون» التي كتبها جوناثان هيكمان، عاد فرانكلين البالغ مع أخته فاليريا من مستقبل دمّره السماويون المجانين كي ينقذه. وبعدها انضم، وهو مُشكِّل أكوان، إلى مؤسسة المستقبل."
+      },
+      "titles": [],
+      "placement": {
+        "above": "chaos-king"
+      }
+    },
     {
       "slug": "psi-lord",
       "nameEn": "Psi-Lord",
@@ -4678,47 +6101,6 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "psylocke"
       }
     },
-    {
-      "slug": "adult",
-      "nameEn": "Adult Franklin Richards",
-      "nameAr": "فرانكلين ريتشاردز البالغ",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/20/Franklin_Richards_%28Earth-10774%29_from_Fantastic_Four_Vol_3_574_001.jpg/revision/latest?cb=20231114222423",
-      "species": "Mutant",
-      "powers": [
-        {
-          "en": "The Celestials rated him Beyond Omega",
-          "ar": "صنّفه السماويون فوق مستوى أوميغا"
-        },
-        {
-          "en": "Killed a Mad Celestial on his own",
-          "ar": "قتل سماويًا مجنونًا بمفرده"
-        },
-        {
-          "en": "Teleported Mad Celestials into a gas giant",
-          "ar": "نقل السماويين المجانين إلى عملاق غازي"
-        },
-        {
-          "en": "Took the Celestials' assault and stood",
-          "ar": "تلقّى هجوم السماويين وبقي واقفًا"
-        },
-        {
-          "en": "Revived Galactus and made him his herald",
-          "ar": "أعاد جالاكتوس إلى الحياة واتخذه بشيرًا له"
-        },
-        {
-          "en": "Gave his child self back his lost powers",
-          "ar": "أعاد إلى نفسه الطفل قواه المفقودة"
-        }
-      ],
-      "origin": {
-        "en": "In Jonathan Hickman's Fantastic Four, a grown Franklin came back from a future the Mad Celestials had destroyed, with his sister Valeria, to save it. A Universal Shaper, he then joined the Future Foundation.",
-        "ar": "في سلسلة «الأربعة الرائعون» التي كتبها جوناثان هيكمان، عاد فرانكلين البالغ مع أخته فاليريا من مستقبل دمّره السماويون المجانين كي ينقذه. وبعدها انضم، وهو مُشكِّل أكوان، إلى مؤسسة المستقبل."
-      },
-      "titles": [],
-      "placement": {
-        "above": "chaos-king"
-      }
-    }
   ],
   "galactus": [
     {
@@ -4738,8 +6120,8 @@ const drafts: Record<string, VersionDraft[]> = {
           "ar": "يعيد خلق كواكب كاملة بكل ما عليها من حياة"
         },
         {
-          "en": "Order and Chaos could not unmake him",
-          "ar": "عجز النظام والفوضى عن نقض وجوده"
+          "en": "Stood on the same level as Order and Chaos",
+          "ar": "وقف في مستوى النظام والفوضى نفسه"
         },
         {
           "en": "Helped defeat Logos and free Eternity",
@@ -4750,8 +6132,8 @@ const drafts: Record<string, VersionDraft[]> = {
           "ar": "جعل الألتيميتس بشائر للحياة"
         },
         {
-          "en": "The Power Cosmic, never starved again",
-          "ar": "القوة الكونية، دون أن يجوع بعد اليوم"
+          "en": "The Power Cosmic, and hunger that came back once",
+          "ar": "القوة الكونية، وجوع عاد إليه مرة واحدة"
         }
       ],
       "origin": {
@@ -4762,7 +6144,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "knull"
       }
-    }
+    },
   ],
   "gamora": [
     {
@@ -4806,9 +6188,13 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "phoenix"
       }
-    }
+    },
   ],
   "ghost-rider": [
+    {
+      "slug": "cosmic-ghost-rider",
+      "existing": "cosmic-ghost-rider"
+    },
     {
       "slug": "king-of-hell",
       "nameEn": "Johnny Blaze, King of Hell",
@@ -4850,10 +6236,6 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "hela"
       }
     },
-    {
-      "slug": "cosmic-ghost-rider",
-      "existing": "cosmic-ghost-rider"
-    }
   ],
   "gorr": [
     {
@@ -4937,7 +6319,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "rachel-summers"
       }
-    }
+    },
   ],
   "groot": [
     {
@@ -5105,7 +6487,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "groot"
       }
-    }
+    },
   ],
   "hela": [
     {
@@ -5251,87 +6633,6 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "hulk": [
     {
-      "slug": "grey-hulk",
-      "category": "antihero",
-      "nameEn": "Grey Hulk (Joe Fixit)",
-      "nameAr": "هالك الرمادي (جو فيكسِت)",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/10/Joe_Fixit_Vol_1_1_Textless.jpg/revision/latest?cb=20220720201113",
-      "species": "Gamma mutate",
-      "powers": [
-        {
-          "en": "Strength well short of the green Hulk's",
-          "ar": "قوة أدنى بكثير من قوة هالك الأخضر"
-        },
-        {
-          "en": "Bullets and shells bounce off his hide",
-          "ar": "ترتدّ الرصاصات والقذائف عن جلده"
-        },
-        {
-          "en": "Cunning, and plans before he smashes",
-          "ar": "ماكر، يخطّط قبل أن يحطّم"
-        },
-        {
-          "en": "Changes at nightfall, back by dawn",
-          "ar": "يتحوّل مع الليل ويعود مع الفجر"
-        },
-        {
-          "en": "Las Vegas muscle under the name Joe Fixit",
-          "ar": "مُنفّذ في لاس فيغاس باسم جو فيكسِت"
-        }
-      ],
-      "origin": {
-        "en": "The first Hulk was grey, before a fluke turned him green. Years later the grey one came back smaller, smarter and greedier, and in Las Vegas he went to work as an enforcer called Joe Fixit.",
-        "ar": "كان هالك الأول رماديًا قبل أن يحوّله خلل عابر إلى الأخضر. وبعد سنوات عاد الرمادي أصغر حجمًا وأذكى وأطمع، وفي لاس فيغاس عمل مُنفّذًا يُعرف باسم جو فيكسِت."
-      },
-      "titles": [
-        "the-incredible-hulk-1996"
-      ],
-      "placement": {
-        "below": "she-hulk"
-      }
-    },
-    {
-      "slug": "professor-hulk",
-      "nameEn": "Professor Hulk",
-      "nameAr": "البروفيسور هالك",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Bruce_Banner_%28Earth-199999%29_from_Avengers_Endgame_promotional_art_001.jpg/revision/latest?cb=20190504203933",
-      "species": "Gamma mutate",
-      "powers": [
-        {
-          "en": "Banner's whole mind at the Hulk's size",
-          "ar": "عقل بانر كاملًا في حجم هالك"
-        },
-        {
-          "en": "Steady strength, no longer fed by anger",
-          "ar": "قوة ثابتة لم تعد تتغذّى على الغضب"
-        },
-        {
-          "en": "Snapped back half of all life with a gauntlet",
-          "ar": "أعاد نصف الأحياء بطقطقة قفاز"
-        },
-        {
-          "en": "Wore all six Stones; they burned his arm",
-          "ar": "ارتدى الأحجار الستة فأحرقت ذراعه"
-        },
-        {
-          "en": "Trained Jennifer Walters to be She-Hulk",
-          "ar": "درّب جينيفر والترز لتصبح شي هالك"
-        }
-      ],
-      "origin": {
-        "en": "In the comics Doc Samson merged Banner's warring selves into one; in the films Banner spent eighteen months in a lab making the same peace. Either way the brain and the body finally share one driver.",
-        "ar": "في القصص المصوّرة دمج دوك سامسون شخصيات بانر المتصارعة في شخصية واحدة، وفي الأفلام قضى بانر ثمانية عشر شهرًا في المختبر ليبلغ الصلح نفسه. وفي الحالتين صار للعقل والجسد قائد واحد أخيرًا."
-      },
-      "titles": [
-        "avengers-endgame",
-        "shang-chi-and-the-legend-of-the-ten-rings",
-        "she-hulk-attorney-at-law-s1"
-      ],
-      "placement": {
-        "below": "thaddeus-ross"
-      }
-    },
-    {
       "slug": "world-breaker",
       "category": "antihero",
       "nameEn": "World Breaker Hulk",
@@ -5416,50 +6717,89 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
-      "slug": "host-of-the-one-below-all",
-      "category": "villain",
-      "nameEn": "Hulk, Host of the One Below All",
-      "nameAr": "هالك، وعاء الواحد تحت الجميع",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0b/Immortal_Hulk_Vol_1_24_Textless.jpg/revision/latest?cb=20190905161704",
-      "species": "Cosmic Being",
+      "slug": "professor-hulk",
+      "nameEn": "Professor Hulk",
+      "nameAr": "البروفيسور هالك",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Bruce_Banner_%28Earth-199999%29_from_Avengers_Endgame_promotional_art_001.jpg/revision/latest?cb=20190504203933",
+      "species": "Gamma mutate",
       "powers": [
         {
-          "en": "Killed Galactus and Franklin Richards",
-          "ar": "قتل جالاكتوس وفرانكلين ريتشاردز"
+          "en": "Banner's whole mind at the Hulk's size",
+          "ar": "عقل بانر كاملًا في حجم هالك"
         },
         {
-          "en": "Devoured the Sentience of the Universe",
-          "ar": "التهم وعي الكون"
+          "en": "Steady strength, no longer fed by anger",
+          "ar": "قوة ثابتة لم تعد تتغذّى على الغضب"
         },
         {
-          "en": "Outlived the end of the Eighth Cosmos",
-          "ar": "عاش بعد نهاية الكون الثامن"
+          "en": "Snapped back half of all life with a gauntlet",
+          "ar": "أعاد نصف الأحياء بطقطقة قفاز"
         },
         {
-          "en": "Emptied a whole cosmos over ten billion years",
-          "ar": "أفرغ كونًا كاملًا خلال عشرة مليارات سنة"
+          "en": "Wore all six Stones; they burned his arm",
+          "ar": "ارتدى الأحجار الستة فأحرقت ذراعه"
         },
         {
-          "en": "Galactus-scale power, and no need to feed",
-          "ar": "قوة بحجم جالاكتوس، دون حاجة إلى التغذّي"
-        },
-        {
-          "en": "The One Below All speaks through him",
-          "ar": "الواحد تحت الجميع يتكلّم بلسانه"
+          "en": "Trained Jennifer Walters to be She-Hulk",
+          "ar": "درّب جينيفر والترز لتصبح شي هالك"
         }
       ],
       "origin": {
-        "en": "In a future Immortal Hulk showed, the One Below All burned out Banner's soul and wore the Hulk. It outlasted this universe, devoured the being that would have become the next Galactus, and spent the next cosmos breaking it.",
-        "ar": "في مستقبل كشفته سلسلة «هالك الخالد»، أحرق الواحد تحت الجميع روح بانر وارتدى جسد هالك. فعاش أطول من هذا الكون، والتهم الكائن الذي كان سيصبح جالاكتوس التالي، وأمضى الكون الذي تلاه في تحطيمه."
+        "en": "In the comics Doc Samson merged Banner's warring selves into one; in the films Banner spent eighteen months in a lab making the same peace. Either way the brain and the body finally share one driver.",
+        "ar": "في القصص المصوّرة دمج دوك سامسون شخصيات بانر المتصارعة في شخصية واحدة، وفي الأفلام قضى بانر ثمانية عشر شهرًا في المختبر ليبلغ الصلح نفسه. وفي الحالتين صار للعقل والجسد قائد واحد أخيرًا."
       },
-      "titles": [],
+      "titles": [
+        "avengers-endgame",
+        "shang-chi-and-the-legend-of-the-ten-rings",
+        "she-hulk-attorney-at-law-s1"
+      ],
       "placement": {
-        "above": "eon"
+        "below": "thaddeus-ross"
       }
     },
     {
       "slug": "maestro",
       "existing": "maestro"
+    },
+    {
+      "slug": "grey-hulk",
+      "category": "antihero",
+      "nameEn": "Grey Hulk (Joe Fixit)",
+      "nameAr": "هالك الرمادي (جو فيكسِت)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/10/Joe_Fixit_Vol_1_1_Textless.jpg/revision/latest?cb=20220720201113",
+      "species": "Gamma mutate",
+      "powers": [
+        {
+          "en": "Strength well short of the green Hulk's",
+          "ar": "قوة أدنى بكثير من قوة هالك الأخضر"
+        },
+        {
+          "en": "Bullets and shells bounce off his hide",
+          "ar": "ترتدّ الرصاصات والقذائف عن جلده"
+        },
+        {
+          "en": "Cunning, and plans before he smashes",
+          "ar": "ماكر، يخطّط قبل أن يحطّم"
+        },
+        {
+          "en": "Changes at nightfall, back by dawn",
+          "ar": "يتحوّل مع الليل ويعود مع الفجر"
+        },
+        {
+          "en": "Las Vegas muscle under the name Joe Fixit",
+          "ar": "مُنفّذ في لاس فيغاس باسم جو فيكسِت"
+        }
+      ],
+      "origin": {
+        "en": "The first Hulk was grey, before a fluke turned him green. Years later the grey one came back smaller, smarter and greedier, and in Las Vegas he went to work as an enforcer called Joe Fixit.",
+        "ar": "كان هالك الأول رماديًا قبل أن يحوّله خلل عابر إلى الأخضر. وبعد سنوات عاد الرمادي أصغر حجمًا وأذكى وأطمع، وفي لاس فيغاس عمل مُنفّذًا يُعرف باسم جو فيكسِت."
+      },
+      "titles": [
+        "the-incredible-hulk-1996"
+      ],
+      "placement": {
+        "below": "she-hulk"
+      }
     },
     {
       "slug": "infinity-hulk",
@@ -5519,6 +6859,48 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+    {
+      "slug": "host-of-the-one-below-all",
+      "category": "villain",
+      "nameEn": "Hulk, Host of the One Below All",
+      "nameAr": "هالك، وعاء الواحد تحت الجميع",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0b/Immortal_Hulk_Vol_1_24_Textless.jpg/revision/latest?cb=20190905161704",
+      "species": "Cosmic Being",
+      "powers": [
+        {
+          "en": "Killed Galactus and Franklin Richards",
+          "ar": "قتل جالاكتوس وفرانكلين ريتشاردز"
+        },
+        {
+          "en": "Devoured the Sentience of the Universe",
+          "ar": "التهم وعي الكون"
+        },
+        {
+          "en": "Outlived the end of the Eighth Cosmos",
+          "ar": "عاش بعد نهاية الكون الثامن"
+        },
+        {
+          "en": "Emptied a whole cosmos over ten billion years",
+          "ar": "أفرغ كونًا كاملًا خلال عشرة مليارات سنة"
+        },
+        {
+          "en": "Galactus-scale power, and no need to feed",
+          "ar": "قوة بحجم جالاكتوس، دون حاجة إلى التغذّي"
+        },
+        {
+          "en": "The One Below All speaks through him",
+          "ar": "الواحد تحت الجميع يتكلّم بلسانه"
+        }
+      ],
+      "origin": {
+        "en": "In a future Immortal Hulk showed, the One Below All burned out Banner's soul and wore the Hulk. It outlasted this universe, devoured the being that would have become the next Galactus, and spent the next cosmos breaking it.",
+        "ar": "في مستقبل كشفته سلسلة «هالك الخالد»، أحرق الواحد تحت الجميع روح بانر وارتدى جسد هالك. فعاش أطول من هذا الكون، والتهم الكائن الذي كان سيصبح جالاكتوس التالي، وأمضى الكون الذي تلاه في تحطيمه."
+      },
+      "titles": [],
+      "placement": {
+        "above": "eon"
+      }
+    },
   ],
   "iceman": [
     {
@@ -5561,7 +6943,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "storm"
       }
-    }
+    },
   ],
   "iron-fist": [
     {
@@ -5645,7 +7027,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "iron-fist"
       }
-    }
+    },
   ],
   "iron-man": [
     {
@@ -5828,6 +7210,48 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "jean-grey": [
     {
+      "slug": "dark-phoenix",
+      "category": "villain",
+      "nameEn": "Dark Phoenix",
+      "nameAr": "العنقاء المظلمة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/X-Men_Vol_5_19_JTC_Exclusive_Dark_Phoenix_Negative_Space_Variant.jpg/revision/latest?cb=20210819234239",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Ate a star, killing five billion D'Bari",
+          "ar": "التهمت نجمًا فأبادت خمسة مليارات من الدي-باري"
+        },
+        {
+          "en": "Destroyed a Shi'ar warship in moments",
+          "ar": "دمّرت سفينة حربية للشيعار في لحظات"
+        },
+        {
+          "en": "Overpowered the X-Men all at once",
+          "ar": "تغلّبت على فريق إكس مِن كاملًا دفعة واحدة"
+        },
+        {
+          "en": "Melted the inhibitor built to hold her",
+          "ar": "أذابت الكابح الذي صُنع ليقيّدها"
+        },
+        {
+          "en": "Broke Mastermind with a glimpse of godhood",
+          "ar": "حطّمت عقل ماستر مايند بلمحة من الألوهية"
+        }
+      ],
+      "origin": {
+        "en": "Mastermind's mind games cracked the Phoenix's restraint, and what came out wanted more than Earth could give. It flew to the D'Bari system and ate the star, and the Shi'ar ruled that the Phoenix had to die.",
+        "ar": "حطّمت ألاعيب ماستر مايند الذهنية ضبطَ العنقاء لنفسها، فخرج منها ما أراد أكثر مما تعطيه الأرض. فطارت إلى نظام الدي-باري والتهمت شمسه، وقضى الشيعار بأن العنقاء يجب أن تموت."
+      },
+      "titles": [
+        "x-men-the-last-stand",
+        "x-men-dark-phoenix",
+        "x-men-the-animated-series"
+      ],
+      "placement": {
+        "above": "galactus"
+      }
+    },
+    {
       "slug": "phoenix",
       "nameEn": "Phoenix",
       "nameAr": "العنقاء",
@@ -5871,48 +7295,6 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
-      "slug": "dark-phoenix",
-      "category": "villain",
-      "nameEn": "Dark Phoenix",
-      "nameAr": "العنقاء المظلمة",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/X-Men_Vol_5_19_JTC_Exclusive_Dark_Phoenix_Negative_Space_Variant.jpg/revision/latest?cb=20210819234239",
-      "species": "Mutant",
-      "powers": [
-        {
-          "en": "Ate a star, killing five billion D'Bari",
-          "ar": "التهمت نجمًا فأبادت خمسة مليارات من الدي-باري"
-        },
-        {
-          "en": "Destroyed a Shi'ar warship in moments",
-          "ar": "دمّرت سفينة حربية للشيعار في لحظات"
-        },
-        {
-          "en": "Overpowered the X-Men all at once",
-          "ar": "تغلّبت على فريق إكس مِن كاملًا دفعة واحدة"
-        },
-        {
-          "en": "Melted the inhibitor built to hold her",
-          "ar": "أذابت الكابح الذي صُنع ليقيّدها"
-        },
-        {
-          "en": "Broke Mastermind with a glimpse of godhood",
-          "ar": "حطّمت عقل ماستر مايند بلمحة من الألوهية"
-        }
-      ],
-      "origin": {
-        "en": "Mastermind's mind games cracked the Phoenix's restraint, and what came out wanted more than Earth could give. It flew to the D'Bari system and ate the star, and the Shi'ar ruled that the Phoenix had to die.",
-        "ar": "حطّمت ألاعيب ماستر مايند الذهنية ضبطَ العنقاء لنفسها، فخرج منها ما أراد أكثر مما تعطيه الأرض. فطارت إلى نظام الدي-باري والتهمت شمسه، وقضى الشيعار بأن العنقاء يجب أن تموت."
-      },
-      "titles": [
-        "x-men-the-last-stand",
-        "x-men-dark-phoenix",
-        "x-men-the-animated-series"
-      ],
-      "placement": {
-        "above": "galactus"
-      }
-    },
-    {
       "slug": "white-phoenix",
       "nameEn": "White Phoenix of the Crown",
       "nameAr": "العنقاء البيضاء صاحبة التاج",
@@ -5952,9 +7334,54 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "phoenix"
       }
-    }
+    },
   ],
   "kang": [
+    {
+      "slug": "he-who-remains",
+      "existing": "he-who-remains"
+    },
+    {
+      "slug": "victor-timely",
+      "category": "supporting",
+      "nameEn": "Victor Timely",
+      "nameAr": "فيكتور تايملي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5d/Victor_Timely_%28Earth-TRN1071%29_from_Loki_%28TV_series%29_Season_2_4_002.png/revision/latest?cb=20231110184108",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "No powers. A nineteenth-century inventor",
+          "ar": "بلا قدرات: مخترع من القرن التاسع عشر"
+        },
+        {
+          "en": "Read the TVA Handbook as a boy, in 1868",
+          "ar": "قرأ دليل هيئة الزمن صبيًّا عام 1868"
+        },
+        {
+          "en": "Grasps time far beyond his era's science",
+          "ar": "يفهم الزمن أبعد بكثير من علم عصره"
+        },
+        {
+          "en": "Showed a Temporal Loom model at the 1893 Fair",
+          "ar": "عرض نموذجًا لنول الزمن في معرض 1893"
+        },
+        {
+          "en": "A temporal aura the TVA needed to survive",
+          "ar": "هالة زمنية احتاجتها الهيئة لتنجو"
+        }
+      ],
+      "origin": {
+        "en": "A variant of Kang from the 1800s. On Miss Minutes' orders, Ravonna Renslayer slipped him the TVA's handbook as a boy, and he grew into a nervous inventor with no idea what his other selves became.",
+        "ar": "نسخة من كانغ من القرن التاسع عشر. بأمر من الآنسة دقائق، دسّت رافونا رينسلاير دليل هيئة الزمن في يده وهو صبي، فكبر مخترعًا قلقًا لا يدري ما صارت إليه نسخه الأخرى."
+      },
+      "titles": [
+        "loki-s2",
+        "ant-man-and-the-wasp-quantumania"
+      ],
+      "placement": {
+        "below": "howard-stark"
+      }
+    },
     {
       "slug": "immortus",
       "category": "antivillain",
@@ -6000,47 +7427,6 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
-      "slug": "rama-tut",
-      "nameEn": "Rama-Tut",
-      "nameAr": "راما توت",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5b/Nathaniel_Richards_%28Rama-Tut%29_%28Earth-6311%29_from_Avengers_Vol_7_4_001.jpg/revision/latest?cb=20170202083006",
-      "species": "Human",
-      "powers": [
-        {
-          "en": "Pharaoh of Egypt, nearly 3000 BC",
-          "ar": "فرعون مصر قرابة 3000 قبل الميلاد"
-        },
-        {
-          "en": "An Ultra-Diode Ray that saps the will",
-          "ar": "شعاع ألترا-دايود يسلب الإرادة"
-        },
-        {
-          "en": "Took Egypt with robots from his time ship",
-          "ar": "استولى على مصر بروبوتات من سفينته الزمنية"
-        },
-        {
-          "en": "A time ship shaped like the Sphinx",
-          "ar": "سفينة زمن على هيئة أبي الهول"
-        },
-        {
-          "en": "Captured all four of the Fantastic Four",
-          "ar": "أسر أفراد الفنتاستك فور الأربعة"
-        },
-        {
-          "en": "Stopped his own ageing with future science",
-          "ar": "أوقف شيخوخته بعلوم المستقبل"
-        }
-      ],
-      "origin": {
-        "en": "Bored with his peaceful 30th century, Nathaniel fled back to ancient Egypt in a Sphinx-shaped time ship and made himself pharaoh, until the Fantastic Four overthrew him.",
-        "ar": "ضاق نثانيال بقرنه الثلاثين الهادئ، ففرّ إلى مصر القديمة في سفينة زمن على هيئة أبي الهول ونصّب نفسه فرعونًا، إلى أن أطاح به الفنتاستك فور."
-      },
-      "titles": [],
-      "placement": {
-        "below": "modok"
-      }
-    },
-    {
       "slug": "iron-lad",
       "category": "hero",
       "nameEn": "Iron Lad",
@@ -6083,44 +7469,44 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
-      "slug": "victor-timely",
-      "category": "supporting",
-      "nameEn": "Victor Timely",
-      "nameAr": "فيكتور تايملي",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5d/Victor_Timely_%28Earth-TRN1071%29_from_Loki_%28TV_series%29_Season_2_4_002.png/revision/latest?cb=20231110184108",
+      "slug": "rama-tut",
+      "nameEn": "Rama-Tut",
+      "nameAr": "راما توت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5b/Nathaniel_Richards_%28Rama-Tut%29_%28Earth-6311%29_from_Avengers_Vol_7_4_001.jpg/revision/latest?cb=20170202083006",
       "species": "Human",
       "powers": [
         {
-          "en": "No powers. A nineteenth-century inventor",
-          "ar": "بلا قدرات: مخترع من القرن التاسع عشر"
+          "en": "Pharaoh of Egypt, nearly 3000 BC",
+          "ar": "فرعون مصر قرابة 3000 قبل الميلاد"
         },
         {
-          "en": "Read the TVA Handbook as a boy, in 1868",
-          "ar": "قرأ دليل هيئة الزمن صبيًّا عام 1868"
+          "en": "An Ultra-Diode Ray that saps the will",
+          "ar": "شعاع ألترا-دايود يسلب الإرادة"
         },
         {
-          "en": "Grasps time far beyond his era's science",
-          "ar": "يفهم الزمن أبعد بكثير من علم عصره"
+          "en": "Took Egypt with robots from his time ship",
+          "ar": "استولى على مصر بروبوتات من سفينته الزمنية"
         },
         {
-          "en": "Showed a Temporal Loom model at the 1893 Fair",
-          "ar": "عرض نموذجًا لنول الزمن في معرض 1893"
+          "en": "A time ship shaped like the Sphinx",
+          "ar": "سفينة زمن على هيئة أبي الهول"
         },
         {
-          "en": "A temporal aura the TVA needed to survive",
-          "ar": "هالة زمنية احتاجتها الهيئة لتنجو"
+          "en": "Captured all four of the Fantastic Four",
+          "ar": "أسر أفراد الفنتاستك فور الأربعة"
+        },
+        {
+          "en": "Stopped his own ageing with future science",
+          "ar": "أوقف شيخوخته بعلوم المستقبل"
         }
       ],
       "origin": {
-        "en": "A variant of Kang from the 1800s. On Miss Minutes' orders, Ravonna Renslayer slipped him the TVA's handbook as a boy, and he grew into a nervous inventor with no idea what his other selves became.",
-        "ar": "نسخة من كانغ من القرن التاسع عشر. بأمر من الآنسة دقائق، دسّت رافونا رينسلاير دليل هيئة الزمن في يده وهو صبي، فكبر مخترعًا قلقًا لا يدري ما صارت إليه نسخه الأخرى."
+        "en": "Bored with his peaceful 30th century, Nathaniel fled back to ancient Egypt in a Sphinx-shaped time ship and made himself pharaoh, until the Fantastic Four overthrew him.",
+        "ar": "ضاق نثانيال بقرنه الثلاثين الهادئ، ففرّ إلى مصر القديمة في سفينة زمن على هيئة أبي الهول ونصّب نفسه فرعونًا، إلى أن أطاح به الفنتاستك فور."
       },
-      "titles": [
-        "loki-s2",
-        "ant-man-and-the-wasp-quantumania"
-      ],
+      "titles": [],
       "placement": {
-        "below": "howard-stark"
+        "below": "modok"
       }
     },
     {
@@ -6164,331 +7550,15 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "modok"
       }
     },
-    {
-      "slug": "he-who-remains",
-      "existing": "he-who-remains"
-    }
   ],
   "loki": [
     {
-      "slug": "god-of-stories",
-      "category": "hero",
-      "nameEn": "God of Stories Loki",
-      "nameAr": "لوكي إله الحكايات",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/49/Loki_Laufeyson_%28Earth-1130%29_from_Loki_%28TV_series%29_poster_026.png/revision/latest?cb=20261213161653",
-      "species": "God",
-      "powers": [
-        {
-          "en": "Holds every timeline together by magic",
-          "ar": "يمسك كل الخطوط الزمنية بسحره"
-        },
-        {
-          "en": "Wove the branches into Yggdrasil",
-          "ar": "حاك الفروع في شجرة إغدراسيل"
-        },
-        {
-          "en": "Time-slips at will, and retries any moment",
-          "ar": "ينزلق عبر الزمن متى شاء ويعيد أي لحظة"
-        },
-        {
-          "en": "Pauses time: froze Sylvie mid-moment",
-          "ar": "يوقف الزمن، وقد جمّد سيلفي في لحظتها"
-        },
-        {
-          "en": "Spent centuries time-slipping to learn",
-          "ar": "قضى قرونًا ينزلق عبر الزمن ليتعلّم"
-        },
-        {
-          "en": "Took He Who Remains' place as time's keeper",
-          "ar": "حلّ محلّ الباقي حارسًا للزمن"
-        }
-      ],
-      "origin": {
-        "en": "When the Loom at the end of time could not hold the branching timelines, Loki took the threads himself and became the one who keeps them alive.",
-        "ar": "حين عجز النول في نهاية الزمن عن احتمال الخطوط المتفرعة، أمسك لوكي بالخيوط بنفسه، وصار هو من يُبقيها حيّة."
-      },
-      "titles": [
-        "loki-s2"
-      ],
-      "placement": {
-        "above": "great-web"
-      }
+      "slug": "sylvie",
+      "existing": "sylvie"
     },
     {
-      "slug": "king-loki",
-      "category": "villain",
-      "nameEn": "King Loki",
-      "nameAr": "الملك لوكي",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e1/Loki_Laufeyson_%28Ikol%29_%28Earth-14412%29_from_Loki_Agent_of_Asgard_Vol_1_1_001.jpg/revision/latest?cb=20140605215105",
-      "species": "God",
-      "powers": [
-        {
-          "en": "Wiped out all of humankind on his own",
-          "ar": "أباد البشر جميعًا وحده"
-        },
-        {
-          "en": "Bolts that vaporise Asgardians like Sif",
-          "ar": "صواعق سحرية تُبخّر أسغارديين مثل سيف"
-        },
-        {
-          "en": "Raised Earth's dead heroes against Thor",
-          "ar": "أقام أبطال الأرض الموتى ضد ثور"
-        },
-        {
-          "en": "Travels in time; corrupted the young Thor",
-          "ar": "يسافر عبر الزمن، وأفسد ثور الشاب"
-        },
-        {
-          "en": "Took the Necrosword and killed Ego with it",
-          "ar": "استولى على سيف الموت وقتل به إيغو"
-        },
-        {
-          "en": "Shapeshifts: a magpie, a worm, anyone",
-          "ar": "يتحوّل إلى عقعق أو دودة أو أي أحد"
-        }
-      ],
-      "origin": {
-        "en": "The Loki of a future where he gave up on changing, he travelled back in time to steer his younger self toward becoming him.",
-        "ar": "لوكي من مستقبل يئس فيه من التغيّر، عاد عبر الزمن ليدفع نسخته الأصغر نحو أن تصير هو."
-      },
-      "titles": [],
-      "placement": {
-        "above": "surtur"
-      }
-    },
-    {
-      "slug": "ultimate",
-      "nameEn": "Ultimate Loki",
-      "nameAr": "ألتيميت لوكي",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bd/Ultimate_Thor_Vol_1_2_Textless.jpg/revision/latest?cb=20260126131421",
-      "category": "villain",
-      "species": "Frost Giant",
-      "powers": [
-        {
-          "en": "Shuffles time and space as he likes",
-          "ar": "يعيد ترتيب الزمان والمكان كما يشاء"
-        },
-        {
-          "en": "Writes people and events into history",
-          "ar": "يكتب في التاريخ أشخاصًا وأحداثًا لم تكن"
-        },
-        {
-          "en": "Erases events as if they never happened",
-          "ar": "يمحو الأحداث كأنها لم تقع"
-        },
-        {
-          "en": "Shrugged off a direct assault from Thor",
-          "ar": "صمد أمام هجوم مباشر من ثور دون أذى"
-        },
-        {
-          "en": "Summons armies of Asgardian monsters",
-          "ar": "يستدعي جيوشًا من وحوش أسغارد"
-        },
-        {
-          "en": "Teleports across the planet at once",
-          "ar": "ينتقل عبر الكوكب في لحظة"
-        }
-      ],
-      "origin": {
-        "en": "He bent reality until everyone, the Ultimates included, believed Thor was only an escaped mental patient. Then he helped the Liberators invade America. He was close to killing Thor when Odin stepped in, took most of his powers and left him to the hammer.",
-        "ar": "لوى الواقع حتى صدّق الجميع، ومنهم الألتيميتس، أن ثور مجرد مريض نفسي هارب. ثم ساعد المحرِّرين على غزو أمريكا. وكاد يقتل ثور لولا أن تدخّل أودين، فسلبه معظم قواه وتركه للمطرقة."
-      },
-      "titles": [],
-      "placement": {
-        "below": "jamie-braddock"
-      },
-      "affiliation": [
-        "Asgard",
-        "Gods",
-        "Magic",
-        "Loki variants"
-      ],
-      "related": [
-        {
-          "id": "thor",
-          "kind": "enemy"
-        },
-        {
-          "id": "odin",
-          "kind": "enemy"
-        },
-        {
-          "id": "captain-america",
-          "kind": "enemy"
-        },
-        {
-          "id": "scarlet-witch",
-          "kind": "enemy"
-        }
-      ]
-    },
-    {
-      "slug": "sorcerer-supreme",
-      "nameEn": "Loki, Sorcerer Supreme",
-      "nameAr": "لوكي، الساحر الأعظم",
-      "image": "/art/loki-sorcerer-supreme.jpg",
-      "category": "antihero",
-      "species": "Frost Giant",
-      "powers": [
-        {
-          "en": "Drew all of Earth's magic into himself",
-          "ar": "جمع سحر الأرض كله في جسده"
-        },
-        {
-          "en": "Overpowered a Strange fed by Yggdrasil",
-          "ar": "غلب سترينج وهو يستمد قوته من إغدراسيل"
-        },
-        {
-          "en": "Pulled Strange and the Void apart",
-          "ar": "فصل سترينج عن الفراغ"
-        },
-        {
-          "en": "Holds the Sanctum and the Cloak",
-          "ar": "يملك المعتكف وعباءة التحليق"
-        },
-        {
-          "en": "A god's strength when the magic is gone",
-          "ar": "قوة إله حتى حين يغيب السحر"
-        }
-      ],
-      "origin": {
-        "en": "Loki tricked Doctor Strange into handing over his title, his house and his Cloak. It looked like a theft. He was after a spell that would restart Earth's broken magic, and he wanted Strange to learn to break the rules. When both were done, he gave the title back.",
-        "ar": "خدع لوكي دكتور سترينج حتى سلّمه اللقب والبيت والعباءة. بدا الأمر سرقة. لكنه كان يسعى إلى تعويذة تعيد إحياء سحر الأرض المحطّم، وأراد أن يتعلّم سترينج كسر القواعد. ولما تحقق الأمران أعاد إليه اللقب."
-      },
-      "titles": [],
-      "placement": {
-        "above": "doctor-strange"
-      },
-      "affiliation": [
-        "Asgard",
-        "Gods",
-        "Magic",
-        "Loki variants"
-      ],
-      "related": [
-        {
-          "id": "doctor-strange",
-          "kind": "enemy"
-        },
-        {
-          "id": "sentry",
-          "kind": "enemy"
-        },
-        {
-          "id": "wong",
-          "kind": "enemy"
-        }
-      ]
-    },
-    {
-      "slug": "earth-x",
-      "nameEn": "Earth X Loki",
-      "nameAr": "لوكي إيرث إكس",
-      "image": "/art/loki-earth-x.jpg",
-      "category": "antihero",
-      "species": "Frost Giant",
-      "powers": [
-        {
-          "en": "Took Thor's shape, and Thor's powers",
-          "ar": "اتخذ هيئة ثور وقواه"
-        },
-        {
-          "en": "Made a Mjolnir of his own",
-          "ar": "صنع ميولنير خاصًا به"
-        },
-        {
-          "en": "Commands lightning, wind and storm",
-          "ar": "يتحكم في البرق والريح والعاصفة"
-        },
-        {
-          "en": "Led Asgard's dead against the Celestials",
-          "ar": "قاد موتى أسغارد ضد السماويين"
-        },
-        {
-          "en": "Becomes whatever he decides he is",
-          "ar": "يصير ما يقرّر أن يكونه"
-        }
-      ],
-      "origin": {
-        "en": "In this future Loki learns that the gods are aliens, shaped by what people believe about them. Nobody living would listen, so he killed himself to tell the dead, and led them against the Celestials. Free of the old story, he later became a Thor with his own Avengers.",
-        "ar": "في هذا المستقبل يكتشف لوكي أن الآلهة كائنات فضائية شكّلها إيمان الناس بها. لم يصدّقه أحد من الأحياء، فقتل نفسه ليخبر الموتى، وقادهم ضد السماويين. وبعد أن تحرّر من الحكاية القديمة صار ثورًا يقود منتقميه."
-      },
-      "titles": [],
-      "placement": {
-        "above": "khonshu"
-      },
-      "affiliation": [
-        "Gods",
-        "Loki variants"
-      ],
-      "related": [
-        {
-          "id": "thor",
-          "kind": "ally"
-        },
-        {
-          "id": "odin",
-          "kind": "enemy"
-        },
-        {
-          "id": "surtur",
-          "kind": "ally"
-        },
-        {
-          "id": "clea",
-          "kind": "ally"
-        }
-      ]
-    },
-    {
-      "slug": "worthy",
-      "nameEn": "Worthy Loki",
-      "nameAr": "لوكي حامل ميولنير",
-      "image": "/art/loki-worthy.jpg",
-      "category": "hero",
-      "species": "Frost Giant",
-      "powers": [
-        {
-          "en": "Lifted Mjolnir, and it answered him",
-          "ar": "رفع ميولنير فاستجاب له"
-        },
-        {
-          "en": "Thor's lightning, and Thor's strength",
-          "ar": "برق ثور وقوته"
-        },
-        {
-          "en": "Fought the Odinson on the Moon",
-          "ar": "قاتل ثور ابن أودين على القمر"
-        },
-        {
-          "en": "Still has all of his own sorcery",
-          "ar": "ما زال يملك سحره كله"
-        },
-        {
-          "en": "Heroic, while the spell lasted",
-          "ar": "بطل ما دامت التعويذة"
-        }
-      ],
-      "origin": {
-        "en": "A spell turned heroes into villains and villains into heroes. The good Loki it made followed his brother to the Moon, where Mjolnir was lying, and picked it up. When the spell was undone his guilt came back, and he was not worthy any more.",
-        "ar": "قلبت تعويذة الأبطال أشرارًا والأشرار أبطالًا. واستدرج لوكي الطيّب الذي صنعته أخاه إلى القمر حيث كان ميولنير ملقى، فرفعه. ولما زالت التعويذة عاد إليه شعوره بالذنب، ولم يعد جديرًا بالمطرقة."
-      },
-      "titles": [],
-      "placement": {
-        "above": "beta-ray-bill"
-      },
-      "affiliation": [
-        "Asgard",
-        "Gods",
-        "Magic",
-        "Loki variants"
-      ],
-      "related": [
-        {
-          "id": "thor",
-          "kind": "enemy"
-        }
-      ]
+      "slug": "alligator-loki",
+      "existing": "alligator-loki"
     },
     {
       "slug": "lady-loki",
@@ -6555,6 +7625,104 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
+    },
+    {
+      "slug": "kid-loki",
+      "existing": "kid-loki"
+    },
+    {
+      "slug": "god-of-stories",
+      "category": "hero",
+      "nameEn": "God of Stories Loki",
+      "nameAr": "لوكي إله الحكايات",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/49/Loki_Laufeyson_%28Earth-1130%29_from_Loki_%28TV_series%29_poster_026.png/revision/latest?cb=20261213161653",
+      "species": "God",
+      "powers": [
+        {
+          "en": "Holds every timeline together by magic",
+          "ar": "يمسك كل الخطوط الزمنية بسحره"
+        },
+        {
+          "en": "Wove the branches into Yggdrasil",
+          "ar": "حاك الفروع في شجرة إغدراسيل"
+        },
+        {
+          "en": "Time-slips at will, and retries any moment",
+          "ar": "ينزلق عبر الزمن متى شاء ويعيد أي لحظة"
+        },
+        {
+          "en": "Pauses time: froze Sylvie mid-moment",
+          "ar": "يوقف الزمن، وقد جمّد سيلفي في لحظتها"
+        },
+        {
+          "en": "Spent centuries time-slipping to learn",
+          "ar": "قضى قرونًا ينزلق عبر الزمن ليتعلّم"
+        },
+        {
+          "en": "Took He Who Remains' place as time's keeper",
+          "ar": "حلّ محلّ الباقي حارسًا للزمن"
+        }
+      ],
+      "origin": {
+        "en": "When the Loom at the end of time could not hold the branching timelines, Loki took the threads himself and became the one who keeps them alive.",
+        "ar": "حين عجز النول في نهاية الزمن عن احتمال الخطوط المتفرعة، أمسك لوكي بالخيوط بنفسه، وصار هو من يُبقيها حيّة."
+      },
+      "titles": [
+        "loki-s2"
+      ],
+      "placement": {
+        "above": "great-web"
+      }
+    },
+    {
+      "slug": "president-loki",
+      "existing": "president-loki"
+    },
+    {
+      "slug": "classic-loki",
+      "existing": "classic-loki"
+    },
+    {
+      "slug": "king-loki",
+      "category": "villain",
+      "nameEn": "King Loki",
+      "nameAr": "الملك لوكي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e1/Loki_Laufeyson_%28Ikol%29_%28Earth-14412%29_from_Loki_Agent_of_Asgard_Vol_1_1_001.jpg/revision/latest?cb=20140605215105",
+      "species": "God",
+      "powers": [
+        {
+          "en": "Wiped out all of humankind on his own",
+          "ar": "أباد البشر جميعًا وحده"
+        },
+        {
+          "en": "Bolts that vaporise Asgardians like Sif",
+          "ar": "صواعق سحرية تُبخّر أسغارديين مثل سيف"
+        },
+        {
+          "en": "Raised Earth's dead heroes against Thor",
+          "ar": "أقام أبطال الأرض الموتى ضد ثور"
+        },
+        {
+          "en": "Travels in time; corrupted the young Thor",
+          "ar": "يسافر عبر الزمن، وأفسد ثور الشاب"
+        },
+        {
+          "en": "Took the Necrosword and killed Ego with it",
+          "ar": "استولى على سيف الموت وقتل به إيغو"
+        },
+        {
+          "en": "Shapeshifts: a magpie, a worm, anyone",
+          "ar": "يتحوّل إلى عقعق أو دودة أو أي أحد"
+        }
+      ],
+      "origin": {
+        "en": "The Loki of a future where he gave up on changing, he travelled back in time to steer his younger self toward becoming him.",
+        "ar": "لوكي من مستقبل يئس فيه من التغيّر، عاد عبر الزمن ليدفع نسخته الأصغر نحو أن تصير هو."
+      },
+      "titles": [],
+      "placement": {
+        "above": "surtur"
+      }
     },
     {
       "slug": "agent-of-asgard",
@@ -6661,29 +7829,243 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
-      "slug": "sylvie",
-      "existing": "sylvie"
-    },
-    {
-      "slug": "classic-loki",
-      "existing": "classic-loki"
-    },
-    {
-      "slug": "president-loki",
-      "existing": "president-loki"
-    },
-    {
-      "slug": "kid-loki",
-      "existing": "kid-loki"
+      "slug": "sorcerer-supreme",
+      "nameEn": "Loki, Sorcerer Supreme",
+      "nameAr": "لوكي، الساحر الأعظم",
+      "image": "/art/loki-sorcerer-supreme.jpg",
+      "category": "antihero",
+      "species": "Frost Giant",
+      "powers": [
+        {
+          "en": "Drew all of Earth's magic into himself",
+          "ar": "جمع سحر الأرض كله في جسده"
+        },
+        {
+          "en": "Overpowered a Strange fed by Yggdrasil",
+          "ar": "غلب سترينج وهو يستمد قوته من إغدراسيل"
+        },
+        {
+          "en": "Pulled Strange and the Void apart",
+          "ar": "فصل سترينج عن الفراغ"
+        },
+        {
+          "en": "Holds the Sanctum and the Cloak",
+          "ar": "يملك المعتكف وعباءة التحليق"
+        },
+        {
+          "en": "A god's strength when the magic is gone",
+          "ar": "قوة إله حتى حين يغيب السحر"
+        }
+      ],
+      "origin": {
+        "en": "Loki tricked Doctor Strange into handing over his title, his house and his Cloak. It looked like a theft. He was after a spell that would restart Earth's broken magic, and he wanted Strange to learn to break the rules. When both were done, he gave the title back.",
+        "ar": "خدع لوكي دكتور سترينج حتى سلّمه اللقب والبيت والعباءة. بدا الأمر سرقة. لكنه كان يسعى إلى تعويذة تعيد إحياء سحر الأرض المحطّم، وأراد أن يتعلّم سترينج كسر القواعد. ولما تحقق الأمران أعاد إليه اللقب."
+      },
+      "titles": [],
+      "placement": {
+        "above": "doctor-strange"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods",
+        "Magic",
+        "Loki variants"
+      ],
+      "related": [
+        {
+          "id": "doctor-strange",
+          "kind": "enemy"
+        },
+        {
+          "id": "sentry",
+          "kind": "enemy"
+        },
+        {
+          "id": "wong",
+          "kind": "enemy"
+        }
+      ]
     },
     {
       "slug": "boastful-loki",
       "existing": "boastful-loki"
     },
     {
-      "slug": "alligator-loki",
-      "existing": "alligator-loki"
-    }
+      "slug": "worthy",
+      "nameEn": "Worthy Loki",
+      "nameAr": "لوكي حامل ميولنير",
+      "image": "/art/loki-worthy.jpg",
+      "category": "hero",
+      "species": "Frost Giant",
+      "powers": [
+        {
+          "en": "Lifted Mjolnir, and it answered him",
+          "ar": "رفع ميولنير فاستجاب له"
+        },
+        {
+          "en": "Thor's lightning, and Thor's strength",
+          "ar": "برق ثور وقوته"
+        },
+        {
+          "en": "Fought the Odinson on the Moon",
+          "ar": "قاتل ثور ابن أودين على القمر"
+        },
+        {
+          "en": "Still has all of his own sorcery",
+          "ar": "ما زال يملك سحره كله"
+        },
+        {
+          "en": "Heroic, while the spell lasted",
+          "ar": "بطل ما دامت التعويذة"
+        }
+      ],
+      "origin": {
+        "en": "A spell turned heroes into villains and villains into heroes. The good Loki it made followed his brother to the Moon, where Mjolnir was lying, and picked it up. When the spell was undone his guilt came back, and he was not worthy any more.",
+        "ar": "قلبت تعويذة الأبطال أشرارًا والأشرار أبطالًا. واستدرج لوكي الطيّب الذي صنعته أخاه إلى القمر حيث كان ميولنير ملقى، فرفعه. ولما زالت التعويذة عاد إليه شعوره بالذنب، ولم يعد جديرًا بالمطرقة."
+      },
+      "titles": [],
+      "placement": {
+        "above": "beta-ray-bill"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods",
+        "Magic",
+        "Loki variants"
+      ],
+      "related": [
+        {
+          "id": "thor",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "nameEn": "Ultimate Loki",
+      "nameAr": "ألتيميت لوكي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bd/Ultimate_Thor_Vol_1_2_Textless.jpg/revision/latest?cb=20260126131421",
+      "category": "villain",
+      "species": "Frost Giant",
+      "powers": [
+        {
+          "en": "Shuffles time and space as he likes",
+          "ar": "يعيد ترتيب الزمان والمكان كما يشاء"
+        },
+        {
+          "en": "Writes people and events into history",
+          "ar": "يكتب في التاريخ أشخاصًا وأحداثًا لم تكن"
+        },
+        {
+          "en": "Erases events as if they never happened",
+          "ar": "يمحو الأحداث كأنها لم تقع"
+        },
+        {
+          "en": "Shrugged off a direct assault from Thor",
+          "ar": "صمد أمام هجوم مباشر من ثور دون أذى"
+        },
+        {
+          "en": "Summons armies of Asgardian monsters",
+          "ar": "يستدعي جيوشًا من وحوش أسغارد"
+        },
+        {
+          "en": "Teleports across the planet at once",
+          "ar": "ينتقل عبر الكوكب في لحظة"
+        }
+      ],
+      "origin": {
+        "en": "He bent reality until everyone, the Ultimates included, believed Thor was only an escaped mental patient. Then he helped the Liberators invade America. He was close to killing Thor when Odin stepped in, took most of his powers and left him to the hammer.",
+        "ar": "لوى الواقع حتى صدّق الجميع، ومنهم الألتيميتس، أن ثور مجرد مريض نفسي هارب. ثم ساعد المحرِّرين على غزو أمريكا. وكاد يقتل ثور لولا أن تدخّل أودين، فسلبه معظم قواه وتركه للمطرقة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "jamie-braddock"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods",
+        "Magic",
+        "Loki variants"
+      ],
+      "related": [
+        {
+          "id": "thor",
+          "kind": "enemy"
+        },
+        {
+          "id": "odin",
+          "kind": "enemy"
+        },
+        {
+          "id": "captain-america",
+          "kind": "enemy"
+        },
+        {
+          "id": "scarlet-witch",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "earth-x",
+      "nameEn": "Earth X Loki",
+      "nameAr": "لوكي إيرث إكس",
+      "image": "/art/loki-earth-x.jpg",
+      "category": "antihero",
+      "species": "Frost Giant",
+      "powers": [
+        {
+          "en": "Took Thor's shape, and Thor's powers",
+          "ar": "اتخذ هيئة ثور وقواه"
+        },
+        {
+          "en": "Made a Mjolnir of his own",
+          "ar": "صنع ميولنير خاصًا به"
+        },
+        {
+          "en": "Commands lightning, wind and storm",
+          "ar": "يتحكم في البرق والريح والعاصفة"
+        },
+        {
+          "en": "Led Asgard's dead against the Celestials",
+          "ar": "قاد موتى أسغارد ضد السماويين"
+        },
+        {
+          "en": "Becomes whatever he decides he is",
+          "ar": "يصير ما يقرّر أن يكونه"
+        }
+      ],
+      "origin": {
+        "en": "In this future Loki learns that the gods are aliens, shaped by what people believe about them. Nobody living would listen, so he killed himself to tell the dead, and led them against the Celestials. Free of the old story, he later became a Thor with his own Avengers.",
+        "ar": "في هذا المستقبل يكتشف لوكي أن الآلهة كائنات فضائية شكّلها إيمان الناس بها. لم يصدّقه أحد من الأحياء، فقتل نفسه ليخبر الموتى، وقادهم ضد السماويين. وبعد أن تحرّر من الحكاية القديمة صار ثورًا يقود منتقميه."
+      },
+      "titles": [],
+      "placement": {
+        "above": "khonshu"
+      },
+      "affiliation": [
+        "Gods",
+        "Loki variants"
+      ],
+      "related": [
+        {
+          "id": "thor",
+          "kind": "ally"
+        },
+        {
+          "id": "odin",
+          "kind": "enemy"
+        },
+        {
+          "id": "surtur",
+          "kind": "ally"
+        },
+        {
+          "id": "clea",
+          "kind": "ally"
+        }
+      ]
+    },
   ],
   "magik": [
     {
@@ -6769,49 +8151,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "sentry"
       }
-    }
+    },
   ],
   "magneto": [
-    {
-      "slug": "horseman-of-apocalypse",
-      "category": "villain",
-      "nameEn": "Magneto, Horseman of Apocalypse",
-      "nameAr": "ماغنيتو، فارس أبوكاليبس",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/00/Erik_Lehnsherr_%28Earth-10005%29_from_X-Men_Apocalypse_001.jpg/revision/latest?cb=20160520031450",
-      "species": "Mutant",
-      "powers": [
-        {
-          "en": "Apocalypse amplified his power",
-          "ar": "ضاعف أبوكاليبس قوته"
-        },
-        {
-          "en": "Reached the Earth's magnetic poles",
-          "ar": "بلغت قوته أقطاب الأرض المغناطيسية"
-        },
-        {
-          "en": "Tore cities apart around the world",
-          "ar": "مزّق مدنًا في أنحاء العالم"
-        },
-        {
-          "en": "Metal from the whole planet, at once",
-          "ar": "معادن الكوكب كله تحت أمره دفعة واحدة"
-        },
-        {
-          "en": "Turned on Apocalypse in the end",
-          "ar": "انقلب على أبوكاليبس في النهاية"
-        }
-      ],
-      "origin": {
-        "en": "After his wife and daughter were killed, Erik let Apocalypse take him as a Horseman, and Apocalypse opened his mind to the metal of the entire Earth.",
-        "ar": "بعد مقتل زوجته وابنته، ترك إريك أبوكاليبس يتخذه فارسًا من فرسانه، ففتح أبوكاليبس عقله على معادن الأرض كلها."
-      },
-      "titles": [
-        "x-men-apocalypse"
-      ],
-      "placement": {
-        "below": "magneto"
-      }
-    },
     {
       "slug": "ultimate-magneto",
       "category": "villain",
@@ -6849,7 +8191,47 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "magneto"
       }
-    }
+    },
+    {
+      "slug": "horseman-of-apocalypse",
+      "category": "villain",
+      "nameEn": "Magneto, Horseman of Apocalypse",
+      "nameAr": "ماغنيتو، فارس أبوكاليبس",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/00/Erik_Lehnsherr_%28Earth-10005%29_from_X-Men_Apocalypse_001.jpg/revision/latest?cb=20160520031450",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Apocalypse amplified his power",
+          "ar": "ضاعف أبوكاليبس قوته"
+        },
+        {
+          "en": "Reached the Earth's magnetic poles",
+          "ar": "بلغت قوته أقطاب الأرض المغناطيسية"
+        },
+        {
+          "en": "Tore cities apart around the world",
+          "ar": "مزّق مدنًا في أنحاء العالم"
+        },
+        {
+          "en": "Metal from the whole planet, at once",
+          "ar": "معادن الكوكب كله تحت أمره دفعة واحدة"
+        },
+        {
+          "en": "Turned on Apocalypse in the end",
+          "ar": "انقلب على أبوكاليبس في النهاية"
+        }
+      ],
+      "origin": {
+        "en": "After his wife and daughter were killed, Erik let Apocalypse take him as a Horseman, and Apocalypse opened his mind to the metal of the entire Earth.",
+        "ar": "بعد مقتل زوجته وابنته، ترك إريك أبوكاليبس يتخذه فارسًا من فرسانه، ففتح أبوكاليبس عقله على معادن الأرض كلها."
+      },
+      "titles": [
+        "x-men-apocalypse"
+      ],
+      "placement": {
+        "above": "magneto"
+      }
+    },
   ],
   "miles-morales": [
     {
@@ -6890,7 +8272,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "quake"
+        "below": "the-maker"
       }
     },
     {
@@ -6933,9 +8315,13 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "miles-morales"
       }
-    }
+    },
   ],
   "mister-fantastic": [
+    {
+      "slug": "the-maker",
+      "existing": "the-maker"
+    },
     {
       "slug": "beyonder-powered",
       "nameEn": "Beyonder-Powered Reed",
@@ -6977,10 +8363,6 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "the-one-below-all"
       }
     },
-    {
-      "slug": "the-maker",
-      "existing": "the-maker"
-    }
   ],
   "mister-sinister": [
     {
@@ -7064,7 +8446,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "mister-sinister"
       }
-    }
+    },
   ],
   "moon-knight": [
     {
@@ -7146,7 +8528,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "thor"
       }
-    }
+    },
   ],
   "namor": [
     {
@@ -7190,7 +8572,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "surtur"
       }
-    }
+    },
   ],
   "odin": [
     {
@@ -7233,7 +8615,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "nightmare"
       }
-    }
+    },
   ],
   "pepper-potts": [
     {
@@ -7279,50 +8661,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "war-machine"
       }
-    }
+    },
   ],
   "phyla-vell": [
-    {
-      "slug": "captain-marvel",
-      "nameEn": "Captain Marvel (Phyla-Vell)",
-      "nameAr": "كابتن مارفل (فيلا-فيل)",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/56/Phyla-Vell_%28Earth-616%29_from_Captain_Marvel_Vol_5_21_001.jpg/revision/latest?cb=20220905094045",
-      "species": "Kree",
-      "powers": [
-        {
-          "en": "Lifted about 5 tons at first, and kept rising",
-          "ar": "رفعت نحو خمسة أطنان أولًا، وظلّت قوتها تزداد"
-        },
-        {
-          "en": "Nega-Bands: absorbs energy and turns it back",
-          "ar": "أساور النيغا: تمتص الطاقة وتردّها"
-        },
-        {
-          "en": "Cosmic awareness, a share of her father's",
-          "ar": "وعي كوني، نصيب من وعي أبيها"
-        },
-        {
-          "en": "Flies, and runs at superhuman speed",
-          "ar": "تطير وتنطلق بسرعة تفوق البشر"
-        },
-        {
-          "en": "Rated a Continental threat by the Nova Corps",
-          "ar": "صنّفها فيلق نوفا خطرًا بحجم قارّة"
-        },
-        {
-          "en": "Sword and fists, trained by her mother Elysius",
-          "ar": "سيف وقتال يدوي، درّبتها أمها إليسيوس"
-        }
-      ],
-      "origin": {
-        "en": "Engineered on Titan from Mar-Vell's genes and aged straight into adulthood, she was given the name Captain Marvel by her mother and sent to stop her brother Genis when his cosmic awareness drove him mad.",
-        "ar": "صُنعت على تيتان من جينات مار-فيل وكبرت فورًا إلى سن الرشد، فمنحتها أمها لقب كابتن مارفل وأرسلتها لإيقاف أخيها جينيس حين أفقده وعيه الكوني عقله."
-      },
-      "titles": [],
-      "placement": {
-        "below": "she-hulk"
-      }
-    },
     {
       "slug": "quasar",
       "nameEn": "Quasar (Phyla-Vell)",
@@ -7365,6 +8706,47 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
+      "slug": "captain-marvel",
+      "nameEn": "Captain Marvel (Phyla-Vell)",
+      "nameAr": "كابتن مارفل (فيلا-فيل)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/56/Phyla-Vell_%28Earth-616%29_from_Captain_Marvel_Vol_5_21_001.jpg/revision/latest?cb=20220905094045",
+      "species": "Kree",
+      "powers": [
+        {
+          "en": "Lifted about 5 tons at first, and kept rising",
+          "ar": "رفعت نحو خمسة أطنان أولًا، وظلّت قوتها تزداد"
+        },
+        {
+          "en": "Nega-Bands: absorbs energy and turns it back",
+          "ar": "أساور النيغا: تمتص الطاقة وتردّها"
+        },
+        {
+          "en": "Cosmic awareness, a share of her father's",
+          "ar": "وعي كوني، نصيب من وعي أبيها"
+        },
+        {
+          "en": "Flies, and runs at superhuman speed",
+          "ar": "تطير وتنطلق بسرعة تفوق البشر"
+        },
+        {
+          "en": "Rated a Continental threat by the Nova Corps",
+          "ar": "صنّفها فيلق نوفا خطرًا بحجم قارّة"
+        },
+        {
+          "en": "Sword and fists, trained by her mother Elysius",
+          "ar": "سيف وقتال يدوي، درّبتها أمها إليسيوس"
+        }
+      ],
+      "origin": {
+        "en": "Engineered on Titan from Mar-Vell's genes and aged straight into adulthood, she was given the name Captain Marvel by her mother and sent to stop her brother Genis when his cosmic awareness drove him mad.",
+        "ar": "صُنعت على تيتان من جينات مار-فيل وكبرت فورًا إلى سن الرشد، فمنحتها أمها لقب كابتن مارفل وأرسلتها لإيقاف أخيها جينيس حين أفقده وعيه الكوني عقله."
+      },
+      "titles": [],
+      "placement": {
+        "below": "she-hulk"
+      }
+    },
+    {
       "slug": "martyr",
       "nameEn": "Martyr (Phyla-Vell)",
       "nameAr": "الشهيدة (فيلا-فيل)",
@@ -7404,7 +8786,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "sam-alexander"
       }
-    }
+    },
   ],
   "polaris": [
     {
@@ -7448,12 +8830,51 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "polaris"
       }
-    }
+    },
   ],
   "professor-x": [
     {
       "slug": "onslaught",
       "existing": "onslaught"
+    },
+    {
+      "slug": "logan",
+      "nameEn": "Charles Xavier (Logan)",
+      "nameAr": "تشارلز إكزافييه (لوغان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3b/Charles_Xavier_%28Earth-17315%29_from_Logan_%28film%29_002.jpg/revision/latest?cb=20200815160711",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Seizures freeze everyone around him",
+          "ar": "نوباته تشلّ كل من حوله"
+        },
+        {
+          "en": "Froze a whole hotel, police and all",
+          "ar": "جمّد فندقًا كاملًا بمن فيه من شرطة"
+        },
+        {
+          "en": "Only Logan's healing pushed through it",
+          "ar": "وحده شفاء لوغان استطاع أن يخترقها"
+        },
+        {
+          "en": "Drugs barely hold the seizures down",
+          "ar": "الأدوية بالكاد تكبح نوباته"
+        },
+        {
+          "en": "A brain disease eating at that mind",
+          "ar": "مرض دماغي ينهش ذلك العقل"
+        }
+      ],
+      "origin": {
+        "en": "In 2029 the world's strongest mind is failing to a degenerative brain disease, and Logan hides him in an abandoned plant at the Mexican border, where his seizures can hurt no one.",
+        "ar": "في عام 2029 يتهاوى أقوى عقل في العالم أمام مرض دماغي تنكّسي، ويخبّئه لوغان في مصنع مهجور عند الحدود المكسيكية حيث لا تؤذي نوباته أحدًا."
+      },
+      "titles": [
+        "logan"
+      ],
+      "placement": {
+        "above": "emma-frost"
+      }
     },
     {
       "slug": "illuminati",
@@ -7494,91 +8915,11 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "psylocke"
       }
     },
-    {
-      "slug": "logan",
-      "nameEn": "Charles Xavier (Logan)",
-      "nameAr": "تشارلز إكزافييه (لوغان)",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3b/Charles_Xavier_%28Earth-17315%29_from_Logan_%28film%29_002.jpg/revision/latest?cb=20200815160711",
-      "species": "Mutant",
-      "powers": [
-        {
-          "en": "Seizures freeze everyone around him",
-          "ar": "نوباته تشلّ كل من حوله"
-        },
-        {
-          "en": "Froze a whole hotel, police and all",
-          "ar": "جمّد فندقًا كاملًا بمن فيه من شرطة"
-        },
-        {
-          "en": "Only Logan's healing pushed through it",
-          "ar": "وحده شفاء لوغان استطاع أن يخترقها"
-        },
-        {
-          "en": "Drugs barely hold the seizures down",
-          "ar": "الأدوية بالكاد تكبح نوباته"
-        },
-        {
-          "en": "A brain disease eating at that mind",
-          "ar": "مرض دماغي ينهش ذلك العقل"
-        }
-      ],
-      "origin": {
-        "en": "In 2029 the world's strongest mind is failing to a degenerative brain disease, and Logan hides him in an abandoned plant at the Mexican border, where his seizures can hurt no one.",
-        "ar": "في عام 2029 يتهاوى أقوى عقل في العالم أمام مرض دماغي تنكّسي، ويخبّئه لوغان في مصنع مهجور عند الحدود المكسيكية حيث لا تؤذي نوباته أحدًا."
-      },
-      "titles": [
-        "logan"
-      ],
-      "placement": {
-        "above": "emma-frost"
-      }
-    }
   ],
   "punisher": [
     {
       "slug": "cosmic-ghost-rider",
       "existing": "cosmic-ghost-rider"
-    },
-    {
-      "slug": "fist-of-the-beast",
-      "nameEn": "Punisher, Fist of the Beast",
-      "nameAr": "المعاقب، قبضة الوحش",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/00/Punisher_Vol_13_1_Eastside_Comics_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20220224234102",
-      "species": "Enhanced human",
-      "powers": [
-        {
-          "en": "Matched Ares in strength, hurt him with blows",
-          "ar": "جارى آريس قوةً وآلمه بلكماته"
-        },
-        {
-          "en": "Took a Banner Cannon blast and kept going",
-          "ar": "تلقّى قذيفة مدفع بانر وواصل القتال"
-        },
-        {
-          "en": "Hellfire blasts; its dagger killed Deathstrike",
-          "ar": "نار الجحيم، وبخنجر مشحون بها قتل ديثسترايك"
-        },
-        {
-          "en": "Heals fatal wounds; flies and walks on water",
-          "ar": "يشفى من جراح قاتلة، ويطير ويمشي على الماء"
-        },
-        {
-          "en": "Eyes of the Beast: sees evil done and to come",
-          "ar": "عينا الوحش: يرى الشر الذي وقع والآتي"
-        },
-        {
-          "en": "Killed Ares with bullets from an enchanted blade",
-          "ar": "قتل آريس برصاص صُنع من خنجر مسحور"
-        }
-      ],
-      "origin": {
-        "en": "The Hand made Frank its leader, the Fist of the Beast, after he cut through their test, and brought his wife Maria back from the dead to keep him. The Beast's gifts came with the title.",
-        "ar": "نصّبت جماعة اليد فرانك قائدًا لها، قبضة الوحش، بعدما شقّ طريقه في اختبارها، وأعادت زوجته ماريا من الموت لتُبقيه. ومع اللقب جاءت هبات الوحش."
-      },
-      "titles": [],
-      "placement": {
-        "below": "valkyrie"
-      }
     },
     {
       "slug": "war-machine",
@@ -7661,7 +9002,48 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "elsa-bloodstone"
       }
-    }
+    },
+    {
+      "slug": "fist-of-the-beast",
+      "nameEn": "Punisher, Fist of the Beast",
+      "nameAr": "المعاقب، قبضة الوحش",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/00/Punisher_Vol_13_1_Eastside_Comics_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20220224234102",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Matched Ares in strength, hurt him with blows",
+          "ar": "جارى آريس قوةً وآلمه بلكماته"
+        },
+        {
+          "en": "Took a Banner Cannon blast and kept going",
+          "ar": "تلقّى قذيفة مدفع بانر وواصل القتال"
+        },
+        {
+          "en": "Hellfire blasts; its dagger killed Deathstrike",
+          "ar": "نار الجحيم، وبخنجر مشحون بها قتل ديثسترايك"
+        },
+        {
+          "en": "Heals fatal wounds; flies and walks on water",
+          "ar": "يشفى من جراح قاتلة، ويطير ويمشي على الماء"
+        },
+        {
+          "en": "Eyes of the Beast: sees evil done and to come",
+          "ar": "عينا الوحش: يرى الشر الذي وقع والآتي"
+        },
+        {
+          "en": "Killed Ares with bullets from an enchanted blade",
+          "ar": "قتل آريس برصاص صُنع من خنجر مسحور"
+        }
+      ],
+      "origin": {
+        "en": "The Hand made Frank its leader, the Fist of the Beast, after he cut through their test, and brought his wife Maria back from the dead to keep him. The Beast's gifts came with the title.",
+        "ar": "نصّبت جماعة اليد فرانك قائدًا لها، قبضة الوحش، بعدما شقّ طريقه في اختبارها، وأعادت زوجته ماريا من الموت لتُبقيه. ومع اللقب جاءت هبات الوحش."
+      },
+      "titles": [],
+      "placement": {
+        "below": "valkyrie"
+      }
+    },
   ],
   "quicksilver": [
     {
@@ -7705,7 +9087,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "quicksilver"
       }
-    }
+    },
   ],
   "red-skull": [
     {
@@ -7746,48 +9128,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "cassandra-nova"
-      }
-    },
-    {
-      "slug": "cosmic-cube",
-      "nameEn": "Red Skull with the Cosmic Cube",
-      "nameAr": "الجمجمة الحمراء والمكعب الكوني",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d5/Bring_on_the_Bad_Guys_Red_Skull_Vol_1_1_Iconic_Variant.jpg/revision/latest?cb=20250816164016",
-      "species": "Human",
-      "powers": [
-        {
-          "en": "The Cosmic Cube bends reality to his wish",
-          "ar": "المكعب الكوني يطوّع الواقع لرغبته"
-        },
-        {
-          "en": "Conquered Earth in 1943, killed its heroes",
-          "ar": "غزا الأرض عام 1943 وقتل أبطالها"
-        },
-        {
-          "en": "Swapped bodies with Captain America",
-          "ar": "تبادل الأجساد مع كابتن أمريكا"
-        },
-        {
-          "en": "Made a living warrior out of an island's soil",
-          "ar": "صنع محاربًا حيًا من تراب جزيرة"
-        },
-        {
-          "en": "Teleports anyone, even to an alien world",
-          "ar": "ينقل أي أحد في لحظة، حتى إلى عالم غريب"
-        },
-        {
-          "en": "Loses it each time Cap knocks it loose",
-          "ar": "يفقده كلما أسقطه كابتن أمريكا من يده"
-        }
-      ],
-      "origin": {
-        "en": "A.I.M. built the first Cosmic Cube, and the Red Skull stole it from them in his first fight with Captain America after the war. He has chased one, or built his own, ever since.",
-        "ar": "صنعت منظمة «آيم» أول مكعب كوني، فسرقه الجمجمة الحمراء منها في أول مواجهة له مع كابتن أمريكا بعد الحرب. ومنذ ذلك الحين وهو يطارد مكعبًا، أو يصنع واحدًا لنفسه."
-      },
-      "titles": [],
-      "placement": {
-        "below": "captain-marvel"
+        "below": "rachel-summers"
       }
     },
     {
@@ -7831,9 +9172,50 @@ const drafts: Record<string, VersionDraft[]> = {
         "avengers-endgame"
       ],
       "placement": {
-        "below": "red-skull"
+        "below": "madame-web"
       }
-    }
+    },
+    {
+      "slug": "cosmic-cube",
+      "nameEn": "Red Skull with the Cosmic Cube",
+      "nameAr": "الجمجمة الحمراء والمكعب الكوني",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d5/Bring_on_the_Bad_Guys_Red_Skull_Vol_1_1_Iconic_Variant.jpg/revision/latest?cb=20250816164016",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "The Cosmic Cube bends reality to his wish",
+          "ar": "المكعب الكوني يطوّع الواقع لرغبته"
+        },
+        {
+          "en": "Conquered Earth in 1943, killed its heroes",
+          "ar": "غزا الأرض عام 1943 وقتل أبطالها"
+        },
+        {
+          "en": "Swapped bodies with Captain America",
+          "ar": "تبادل الأجساد مع كابتن أمريكا"
+        },
+        {
+          "en": "Made a living warrior out of an island's soil",
+          "ar": "صنع محاربًا حيًا من تراب جزيرة"
+        },
+        {
+          "en": "Teleports anyone, even to an alien world",
+          "ar": "ينقل أي أحد في لحظة، حتى إلى عالم غريب"
+        },
+        {
+          "en": "Loses it each time Cap knocks it loose",
+          "ar": "يفقده كلما أسقطه كابتن أمريكا من يده"
+        }
+      ],
+      "origin": {
+        "en": "A.I.M. built the first Cosmic Cube, and the Red Skull stole it from them in his first fight with Captain America after the war. He has chased one, or built his own, ever since.",
+        "ar": "صنعت منظمة «آيم» أول مكعب كوني، فسرقه الجمجمة الحمراء منها في أول مواجهة له مع كابتن أمريكا بعد الحرب. ومنذ ذلك الحين وهو يطارد مكعبًا، أو يصنع واحدًا لنفسه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "surtur"
+      }
+    },
   ],
   "richard-rider": [
     {
@@ -7876,9 +9258,46 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "miles-morales"
       }
-    }
+    },
   ],
   "rogue": [
+    {
+      "slug": "one-woman-army",
+      "nameEn": "Rogue, One-Woman Army",
+      "nameAr": "روغ، جيش في امرأة واحدة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d1/X-Treme_X-Men_Vol_1_14_Textless.jpg/revision/latest?cb=20081116053945",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Calls up any power she ever absorbed",
+          "ar": "تستدعي أي قدرة امتصتها في حياتها"
+        },
+        {
+          "en": "Uses many of them at the same time",
+          "ar": "تستخدم عددًا منها في الوقت نفسه"
+        },
+        {
+          "en": "Ms. Marvel's flight and 50-100 tons stay on",
+          "ar": "طيران مِس مارفل وقوة 50 إلى 100 طن دائمان"
+        },
+        {
+          "en": "Claws, steel skin, optic blasts on call",
+          "ar": "مخالب وجلد فولاذي وأشعة بصرية عند الطلب"
+        },
+        {
+          "en": "Fought Vargas with Psylocke's powers",
+          "ar": "واجهت فارغاس بقدرات سايلوك"
+        }
+      ],
+      "origin": {
+        "en": "Rogue's old absorbed powers began coming back on their own; during an invasion from another dimension, Sage jump-started her mutation so she could control all of them at once.",
+        "ar": "بدأت القدرات التي امتصتها روغ قديمًا تعود إليها من تلقاء نفسها، وخلال غزو من بُعد آخر سرّعت سيج طفرتها فصارت تتحكم بها كلها معًا."
+      },
+      "titles": [],
+      "placement": {
+        "above": "super-skrull"
+      }
+    },
     {
       "slug": "wonder-man-powers",
       "nameEn": "Rogue, with Wonder Man's Powers",
@@ -7920,43 +9339,6 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "sunspot"
       }
     },
-    {
-      "slug": "one-woman-army",
-      "nameEn": "Rogue, One-Woman Army",
-      "nameAr": "روغ، جيش في امرأة واحدة",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d1/X-Treme_X-Men_Vol_1_14_Textless.jpg/revision/latest?cb=20081116053945",
-      "species": "Mutant",
-      "powers": [
-        {
-          "en": "Calls up any power she ever absorbed",
-          "ar": "تستدعي أي قدرة امتصتها في حياتها"
-        },
-        {
-          "en": "Uses many of them at the same time",
-          "ar": "تستخدم عددًا منها في الوقت نفسه"
-        },
-        {
-          "en": "Ms. Marvel's flight and 50-100 tons stay on",
-          "ar": "طيران مِس مارفل وقوة 50 إلى 100 طن دائمان"
-        },
-        {
-          "en": "Claws, steel skin, optic blasts on call",
-          "ar": "مخالب وجلد فولاذي وأشعة بصرية عند الطلب"
-        },
-        {
-          "en": "Fought Vargas with Psylocke's powers",
-          "ar": "واجهت فارغاس بقدرات سايلوك"
-        }
-      ],
-      "origin": {
-        "en": "Rogue's old absorbed powers began coming back on their own; during an invasion from another dimension, Sage jump-started her mutation so she could control all of them at once.",
-        "ar": "بدأت القدرات التي امتصتها روغ قديمًا تعود إليها من تلقاء نفسها، وخلال غزو من بُعد آخر سرّعت سيج طفرتها فصارت تتحكم بها كلها معًا."
-      },
-      "titles": [],
-      "placement": {
-        "above": "super-skrull"
-      }
-    }
   ],
   "scarlet-witch": [
     {
@@ -8188,7 +9570,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "sentry"
       }
-    }
+    },
   ],
   "shang-chi": [
     {
@@ -8219,8 +9601,8 @@ const drafts: Record<string, VersionDraft[]> = {
           "ar": "استمدّ مزيدًا من قوة العنقاء أثناء القتال"
         },
         {
-          "en": "Landed the final blow on a Phoenix Cap",
-          "ar": "سدّد الضربة الأخيرة لكابتن أمريكا العنقاء"
+          "en": "Had a Phoenix Cap beaten, and would not kill",
+          "ar": "غلب كابتن أمريكا بقوة العنقاء ورفض قتله"
         }
       ],
       "origin": {
@@ -8272,9 +9654,46 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "miles-morales"
       }
-    }
+    },
   ],
   "she-hulk": [
+    {
+      "slug": "savage",
+      "nameEn": "Savage She-Hulk",
+      "nameAr": "شي هالك المتوحشة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/be/Jennifer_Walters_%28Earth-616%29_from_Avengers_Vol_8_4_cover_001.jpg/revision/latest?cb=20180920040815",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Extra gamma from a Celestial, Eson",
+          "ar": "جرعة غاما إضافية من السلستيال إيسون"
+        },
+        {
+          "en": "Grows bigger and wilder with every change",
+          "ar": "تكبر وتتوحّش مع كل تحوّل"
+        },
+        {
+          "en": "Fought the Dark Celestials with the Avengers",
+          "ar": "قاتلت السلستيالز المظلمين مع المنتقمين"
+        },
+        {
+          "en": "Loses her mind when she lets it loose",
+          "ar": "تفقد عقلها حين تُطلق العنان لها"
+        },
+        {
+          "en": "Near-invulnerable, and heals in minutes",
+          "ar": "شبه منيعة، وتلتئم جراحها في دقائق"
+        }
+      ],
+      "origin": {
+        "en": "When the Dark Celestials came, the dying Celestial Eson gave Jen an extra dose of gamma. From then on every change made her larger and angrier, with less of herself left inside.",
+        "ar": "حين جاء السلستيالز المظلمون، منح السلستيال المحتضر إيسون جين جرعة إضافية من غاما. ومنذ ذلك الحين صار كل تحوّل يجعلها أضخم وأشدّ غضبًا، ويبقى من نفسها داخلها أقل."
+      },
+      "titles": [],
+      "placement": {
+        "above": "juggernaut"
+      }
+    },
     {
       "slug": "grey",
       "nameEn": "Grey She-Hulk",
@@ -8312,43 +9731,6 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "she-hulk"
       }
     },
-    {
-      "slug": "savage",
-      "nameEn": "Savage She-Hulk",
-      "nameAr": "شي هالك المتوحشة",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/be/Jennifer_Walters_%28Earth-616%29_from_Avengers_Vol_8_4_cover_001.jpg/revision/latest?cb=20180920040815",
-      "species": "Enhanced human",
-      "powers": [
-        {
-          "en": "Extra gamma from a Celestial, Eson",
-          "ar": "جرعة غاما إضافية من السلستيال إيسون"
-        },
-        {
-          "en": "Grows bigger and wilder with every change",
-          "ar": "تكبر وتتوحّش مع كل تحوّل"
-        },
-        {
-          "en": "Fought the Dark Celestials with the Avengers",
-          "ar": "قاتلت السلستيالز المظلمين مع المنتقمين"
-        },
-        {
-          "en": "Loses her mind when she lets it loose",
-          "ar": "تفقد عقلها حين تُطلق العنان لها"
-        },
-        {
-          "en": "Near-invulnerable, and heals in minutes",
-          "ar": "شبه منيعة، وتلتئم جراحها في دقائق"
-        }
-      ],
-      "origin": {
-        "en": "When the Dark Celestials came, the dying Celestial Eson gave Jen an extra dose of gamma. From then on every change made her larger and angrier, with less of herself left inside.",
-        "ar": "حين جاء السلستيالز المظلمون، منح السلستيال المحتضر إيسون جين جرعة إضافية من غاما. ومنذ ذلك الحين صار كل تحوّل يجعلها أضخم وأشدّ غضبًا، ويبقى من نفسها داخلها أقل."
-      },
-      "titles": [],
-      "placement": {
-        "above": "juggernaut"
-      }
-    }
   ],
   "silver-surfer": [
     {
@@ -8391,7 +9773,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "odin"
       }
-    }
+    },
   ],
   "skaar": [
     {
@@ -8422,8 +9804,8 @@ const drafts: Record<string, VersionDraft[]> = {
           "ar": "نزعها منه السيلفر سيرفر، ثم صار عبدًا له"
         },
         {
-          "en": "Aimed the Old Power across space at Galactus",
-          "ar": "وجّه القوة القديمة عبر الفضاء نحو غالاكتوس"
+          "en": "Threatened to make Galactus hungrier with it",
+          "ar": "هدّد بأن يزيد بها جوع غالاكتوس"
         }
       ],
       "origin": {
@@ -8434,9 +9816,21 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "shadow-king"
       }
-    }
+    },
   ],
   "spider-man": [
+    {
+      "slug": "spider-man-tom",
+      "existing": "spider-man-tom"
+    },
+    {
+      "slug": "spider-man-tobey",
+      "existing": "spider-man-tobey"
+    },
+    {
+      "slug": "spider-man-andrew",
+      "existing": "spider-man-andrew"
+    },
     {
       "slug": "symbiote",
       "nameEn": "Symbiote Spider-Man",
@@ -8484,45 +9878,8 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
-      "slug": "cosmic",
-      "nameEn": "Cosmic Spider-Man",
-      "nameAr": "سبايدر مان الكوني",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ee/Spectacular_Spider-Man_Vol_1_158.jpg/revision/latest?cb=20251207200821",
-      "species": "Human host",
-      "powers": [
-        {
-          "en": "The Uni-Power, borrowed for one mission",
-          "ar": "قوة الوحدة، مُعارة لمهمة واحدة"
-        },
-        {
-          "en": "Punched the Hulk into planetary orbit",
-          "ar": "لكم الهالك حتى بلغ مدار الكوكب"
-        },
-        {
-          "en": "Shattered the Tri-Sentinel with one blast",
-          "ar": "حطّم التراي سنتينل بدفقة واحدة"
-        },
-        {
-          "en": "Flight, and cosmic blasts that beat Graviton",
-          "ar": "طيران، ودفقات كونية هزمت غرافيتون"
-        },
-        {
-          "en": "Webbing shaped by thought, and unbreakable",
-          "ar": "شِباك يشكّلها بفكره ولا تنقطع"
-        },
-        {
-          "en": "Lifted a garbage barge out of the water",
-          "ar": "رفع بارجة نفايات من الماء"
-        }
-      ],
-      "origin": {
-        "en": "During Acts of Vengeance, the Uni-Power chose Peter for one job: stop the Tri-Sentinel. It left once he had.",
-        "ar": "في أحداث «أفعال الانتقام» اختارت قوة الوحدة بيتر لمهمة واحدة: إيقاف التراي سنتينل. ثم رحلت حين أنجزها."
-      },
-      "titles": [],
-      "placement": {
-        "below": "praeter"
-      }
+      "slug": "spider-man-noir",
+      "existing": "spider-man-noir"
     },
     {
       "slug": "iron-spider",
@@ -8564,6 +9921,108 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "green-goblin"
       }
+    },
+    {
+      "slug": "ben-reilly",
+      "existing": "ben-reilly"
+    },
+    {
+      "slug": "spider-ham",
+      "existing": "spider-ham"
+    },
+    {
+      "slug": "cosmic",
+      "nameEn": "Cosmic Spider-Man",
+      "nameAr": "سبايدر مان الكوني",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ee/Spectacular_Spider-Man_Vol_1_158.jpg/revision/latest?cb=20251207200821",
+      "species": "Human host",
+      "powers": [
+        {
+          "en": "The Uni-Power, borrowed for one mission",
+          "ar": "قوة الوحدة، مُعارة لمهمة واحدة"
+        },
+        {
+          "en": "Punched the Hulk into planetary orbit",
+          "ar": "لكم الهالك حتى بلغ مدار الكوكب"
+        },
+        {
+          "en": "Shattered the Tri-Sentinel with one blast",
+          "ar": "حطّم التراي سنتينل بدفقة واحدة"
+        },
+        {
+          "en": "Flight, and cosmic blasts that beat Graviton",
+          "ar": "طيران، ودفقات كونية هزمت غرافيتون"
+        },
+        {
+          "en": "Webbing shaped by thought, and unbreakable",
+          "ar": "شِباك يشكّلها بفكره ولا تنقطع"
+        },
+        {
+          "en": "Lifted a garbage barge out of the water",
+          "ar": "رفع بارجة نفايات من الماء"
+        }
+      ],
+      "origin": {
+        "en": "During Acts of Vengeance, the Uni-Power chose Peter for one job: stop the Tri-Sentinel. It left once he had.",
+        "ar": "في أحداث «أفعال الانتقام» اختارت قوة الوحدة بيتر لمهمة واحدة: إيقاف التراي سنتينل. ثم رحلت حين أنجزها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "praeter"
+      }
+    },
+    {
+      "slug": "zombie",
+      "category": "antihero",
+      "nameEn": "Zombie Spider-Man",
+      "nameAr": "سبايدر مان الزومبي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2c/Marvel_Zombies_Vol_1_1_Second_Printing_Variant_Textless.jpg/revision/latest?cb=20071205235216",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "The Power Cosmic, from eating Galactus",
+          "ar": "القوة الكونية بعد التهام جالاكتوس"
+        },
+        {
+          "en": "All his spider powers after death",
+          "ar": "كل قدرات العنكبوت بعد الموت"
+        },
+        {
+          "en": "Feels no pain",
+          "ar": "لا يشعر بالألم"
+        },
+        {
+          "en": "Full of guilt after every meal",
+          "ar": "يغمره الذنب بعد كل وجبة"
+        },
+        {
+          "en": "One bite spreads the plague",
+          "ar": "عضّة واحدة تنقل الوباء"
+        }
+      ],
+      "origin": {
+        "en": "In Marvel Zombies the hunger won, and Peter ate Mary Jane and Aunt May. He never stopped crying about it and he never stopped eating. He helped devour Galactus, crossed the universe, and decades later turned on the others to end the hunger at last.",
+        "ar": "في عالم زومبي مارفل غلبه الجوع، فالتهم بيتر ماري جين والعمة ماي. لم يكفّ عن البكاء عليهما ولم يكفّ عن الأكل. شارك في التهام جالاكتوس وعبر الكون، وبعد عقود انقلب على البقية لينهي الجوع أخيرًا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "firelord"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "galactus",
+          "kind": "enemy"
+        },
+        {
+          "id": "mary-jane-watson",
+          "kind": "enemy"
+        },
+        {
+          "id": "luke-cage",
+          "kind": "ally"
+        }
+      ]
     },
     {
       "slug": "six-arms",
@@ -8681,89 +10140,16 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
-      "slug": "zombie",
-      "category": "antihero",
-      "nameEn": "Zombie Spider-Man",
-      "nameAr": "سبايدر مان الزومبي",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2c/Marvel_Zombies_Vol_1_1_Second_Printing_Variant_Textless.jpg/revision/latest?cb=20071205235216",
-      "species": "Human mutate",
-      "powers": [
-        {
-          "en": "The Power Cosmic, from eating Galactus",
-          "ar": "القوة الكونية بعد التهام جالاكتوس"
-        },
-        {
-          "en": "All his spider powers after death",
-          "ar": "كل قدرات العنكبوت بعد الموت"
-        },
-        {
-          "en": "Feels no pain",
-          "ar": "لا يشعر بالألم"
-        },
-        {
-          "en": "Full of guilt after every meal",
-          "ar": "يغمره الذنب بعد كل وجبة"
-        },
-        {
-          "en": "One bite spreads the plague",
-          "ar": "عضّة واحدة تنقل الوباء"
-        }
-      ],
-      "origin": {
-        "en": "In Marvel Zombies the hunger won, and Peter ate Mary Jane and Aunt May. He never stopped crying about it and he never stopped eating. He helped devour Galactus, crossed the universe, and decades later turned on the others to end the hunger at last.",
-        "ar": "في عالم زومبي مارفل غلبه الجوع، فالتهم بيتر ماري جين والعمة ماي. لم يكفّ عن البكاء عليهما ولم يكفّ عن الأكل. شارك في التهام جالاكتوس وعبر الكون، وبعد عقود انقلب على البقية لينهي الجوع أخيرًا."
-      },
-      "titles": [],
-      "placement": {
-        "below": "firelord"
-      },
-      "affiliation": [],
-      "related": [
-        {
-          "id": "galactus",
-          "kind": "enemy"
-        },
-        {
-          "id": "mary-jane-watson",
-          "kind": "enemy"
-        },
-        {
-          "id": "luke-cage",
-          "kind": "ally"
-        }
-      ]
-    },
-    {
-      "slug": "spider-man-tobey",
-      "existing": "spider-man-tobey"
-    },
-    {
-      "slug": "spider-man-andrew",
-      "existing": "spider-man-andrew"
-    },
-    {
-      "slug": "spider-man-tom",
-      "existing": "spider-man-tom"
-    },
-    {
-      "slug": "spider-man-noir",
-      "existing": "spider-man-noir"
-    },
-    {
-      "slug": "ben-reilly",
-      "existing": "ben-reilly"
-    },
-    {
       "slug": "old-man-spider",
       "existing": "old-man-spider"
     },
-    {
-      "slug": "spider-ham",
-      "existing": "spider-ham"
-    }
   ],
   "squirrel-girl": [],
   "star-lord": [
+    {
+      "slug": "tchalla",
+      "existing": "star-lord-tchalla"
+    },
     {
       "slug": "celestial",
       "nameEn": "Celestial Star-Lord",
@@ -8807,65 +10193,50 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "ikaris"
       }
     },
-    {
-      "slug": "tchalla",
-      "existing": "star-lord-tchalla"
-    }
   ],
   "starbrand": [
     {
-      "slug": "prehistoric",
-      "nameEn": "Prehistoric Starbrand",
-      "nameAr": "ستاربراند ما قبل التاريخ",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/17/Avengers_Vol_8_26_Textless.jpg/revision/latest?cb=20210825145712",
+      "slug": "ken-connell",
+      "nameEn": "Star Brand (Ken Connell)",
+      "nameAr": "ستار براند (كين كونيل)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/84/Untold_Tales_of_the_New_Universe_Vol_1_1_Textless.jpg/revision/latest?cb=20260717162303",
       "species": "Enhanced human",
       "powers": [
         {
-          "en": "A hulking form no other bearer has",
-          "ar": "هيئة عملاقة لا يملكها حامل آخر"
+          "en": "The original Star Brand of 1986",
+          "ar": "ستار براند الأصلي منذ 1986"
         },
         {
-          "en": "Helped bring down a rampaging Celestial",
-          "ar": "ساعد في إسقاط سماوي هائج"
+          "en": "Erased Pittsburgh by accident",
+          "ar": "محا بيتسبرغ من الخريطة بالخطأ"
         },
         {
-          "en": "Held his own against Doom Supreme",
-          "ar": "صمد في وجه دوم الأعلى"
+          "en": "Incredible strength, and flight into space",
+          "ar": "قوة هائلة، ويطير حتى الفضاء"
         },
         {
-          "en": "Fought Thor and Captain Marvel at once",
-          "ar": "قاتل ثور وكابتن مارفل معًا"
+          "en": "Shrugs off most attacks",
+          "ar": "لا تؤثر فيه معظم الهجمات"
         },
         {
-          "en": "Razed the Garden with his first blast",
-          "ar": "سوّى الجنة بالأرض بأول انفجار له"
+          "en": "Killed once, and the brand revived him",
+          "ar": "قُتل مرة فأعادته القوة إلى الحياة"
         },
         {
-          "en": "An Avenger of 1,000,000 BC",
-          "ar": "من منتقمي مليون سنة قبل الميلاد"
+          "en": "Stopped humanity destroying itself",
+          "ar": "منع البشرية من إفناء نفسها"
         }
       ],
       "origin": {
-        "en": "Vnn, an outcast of the Stone Age, lost the man he loved to the Deviants. In the pit where they fell he found the bones of a dinosaur that still carried the Starbrand.",
-        "ar": "رجل منبوذ من العصر الحجري، قتل المنحرفون الرجل الذي أحبه. وفي الحفرة التي سقطا فيها وجد عظام ديناصور ما زالت تحمل قوة الستاربراند."
+        "en": "A Pittsburgh car mechanic who was handed the Star Brand by an old man he met in the woods. He wanted to help people with it, and mostly could not work out how.",
+        "ar": "ميكانيكي سيارات من بيتسبرغ، سلّمه القوة رجل عجوز التقاه في الغابة. أراد أن يساعد بها الناس، لكنه في الغالب لم يعرف كيف."
       },
       "titles": [],
       "placement": {
-        "above": "thanos"
+        "below": "hulk"
       },
-      "affiliation": [
-        "Avengers"
-      ],
-      "related": [
-        {
-          "id": "odin",
-          "kind": "ally"
-        },
-        {
-          "id": "zgreb",
-          "kind": "enemy"
-        }
-      ]
+      "affiliation": [],
+      "related": []
     },
     {
       "slug": "brandy-selby",
@@ -8926,48 +10297,59 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
-      "slug": "ken-connell",
-      "nameEn": "Star Brand (Ken Connell)",
-      "nameAr": "ستار براند (كين كونيل)",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/84/Untold_Tales_of_the_New_Universe_Vol_1_1_Textless.jpg/revision/latest?cb=20260717162303",
+      "slug": "prehistoric",
+      "nameEn": "Prehistoric Starbrand",
+      "nameAr": "ستاربراند ما قبل التاريخ",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/17/Avengers_Vol_8_26_Textless.jpg/revision/latest?cb=20210825145712",
       "species": "Enhanced human",
       "powers": [
         {
-          "en": "The original Star Brand of 1986",
-          "ar": "ستار براند الأصلي منذ 1986"
+          "en": "A hulking form no other bearer has",
+          "ar": "هيئة عملاقة لا يملكها حامل آخر"
         },
         {
-          "en": "Erased Pittsburgh by accident",
-          "ar": "محا بيتسبرغ من الخريطة بالخطأ"
+          "en": "Helped bring down a rampaging Celestial",
+          "ar": "ساعد في إسقاط سماوي هائج"
         },
         {
-          "en": "Incredible strength, and flight into space",
-          "ar": "قوة هائلة، ويطير حتى الفضاء"
+          "en": "Held his own against Doom Supreme",
+          "ar": "صمد في وجه دوم الأعلى"
         },
         {
-          "en": "Shrugs off most attacks",
-          "ar": "لا تؤثر فيه معظم الهجمات"
+          "en": "Fought Thor and Captain Marvel at once",
+          "ar": "قاتل ثور وكابتن مارفل معًا"
         },
         {
-          "en": "Killed once, and the brand revived him",
-          "ar": "قُتل مرة فأعادته القوة إلى الحياة"
+          "en": "Razed the Garden with his first blast",
+          "ar": "سوّى الجنة بالأرض بأول انفجار له"
         },
         {
-          "en": "Stopped humanity destroying itself",
-          "ar": "منع البشرية من إفناء نفسها"
+          "en": "An Avenger of 1,000,000 BC",
+          "ar": "من منتقمي مليون سنة قبل الميلاد"
         }
       ],
       "origin": {
-        "en": "A Pittsburgh car mechanic who was handed the Star Brand by an old man he met in the woods. He wanted to help people with it, and mostly could not work out how.",
-        "ar": "ميكانيكي سيارات من بيتسبرغ، سلّمه القوة رجل عجوز التقاه في الغابة. أراد أن يساعد بها الناس، لكنه في الغالب لم يعرف كيف."
+        "en": "Vnn, an outcast of the Stone Age, lost the man he loved to the Deviants. In the pit where they fell he found the bones of a dinosaur that still carried the Starbrand.",
+        "ar": "رجل منبوذ من العصر الحجري، قتل المنحرفون الرجل الذي أحبه. وفي الحفرة التي سقطا فيها وجد عظام ديناصور ما زالت تحمل قوة الستاربراند."
       },
       "titles": [],
       "placement": {
-        "below": "hulk"
+        "above": "thanos"
       },
-      "affiliation": [],
-      "related": []
-    }
+      "affiliation": [
+        "Avengers"
+      ],
+      "related": [
+        {
+          "id": "odin",
+          "kind": "ally"
+        },
+        {
+          "id": "zgreb",
+          "kind": "enemy"
+        }
+      ]
+    },
   ],
   "storm": [
     {
@@ -9094,6 +10476,43 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "thanos": [
     {
+      "slug": "infinity-gauntlet",
+      "nameEn": "Thanos with the Infinity Gauntlet (comics)",
+      "nameAr": "ثانوس بقفاز اللانهاية (القصص المصورة)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/95/Thanos_Legacy_Vol_1_1_NYCC_2018_Exclusive_Variant_Textless.jpg/revision/latest?cb=20180928224000",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "All six Infinity Gems, worn as one",
+          "ar": "جواهر اللانهاية الست مجتمعة"
+        },
+        {
+          "en": "Erased half the universe with a snap",
+          "ar": "محا نصف الكون بفرقعة إصبع"
+        },
+        {
+          "en": "Beat Galactus, Order, Chaos and Love at once",
+          "ar": "هزم جالاكتوس والنظام والفوضى والحب معًا"
+        },
+        {
+          "en": "Overcame Eternity and took its place",
+          "ar": "تغلّب على الأبدية وأخذ مكانها"
+        },
+        {
+          "en": "Billions died from the fight's shockwave alone",
+          "ar": "مات المليارات من صدمة المعركة وحدها"
+        }
+      ],
+      "origin": {
+        "en": "In The Infinity Gauntlet (1991), Thanos gathered all six Gems and became master of the universe, until his own doubt let Nebula take it from him.",
+        "ar": "في سلسلة قفاز اللانهاية (1991)، جمع ثانوس الجواهر الست فصار سيّد الكون، حتى سمح له شكّه في نفسه بأن تنتزعه منه نيبيولا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "nemesis"
+      }
+    },
+    {
       "slug": "infinity-war",
       "nameEn": "Thanos with the Infinity Gauntlet (MCU)",
       "nameAr": "ثانوس بقفاز اللانهاية (عالم مارفل السينمائي)",
@@ -9133,43 +10552,6 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
-      "slug": "infinity-gauntlet",
-      "nameEn": "Thanos with the Infinity Gauntlet (comics)",
-      "nameAr": "ثانوس بقفاز اللانهاية (القصص المصورة)",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/95/Thanos_Legacy_Vol_1_1_NYCC_2018_Exclusive_Variant_Textless.jpg/revision/latest?cb=20180928224000",
-      "species": "Eternal",
-      "powers": [
-        {
-          "en": "All six Infinity Gems, worn as one",
-          "ar": "جواهر اللانهاية الست مجتمعة"
-        },
-        {
-          "en": "Erased half the universe with a snap",
-          "ar": "محا نصف الكون بفرقعة إصبع"
-        },
-        {
-          "en": "Beat Galactus, Order, Chaos and Love at once",
-          "ar": "هزم جالاكتوس والنظام والفوضى والحب معًا"
-        },
-        {
-          "en": "Overcame Eternity and took its place",
-          "ar": "تغلّب على الأبدية وأخذ مكانها"
-        },
-        {
-          "en": "Billions died from the fight's shockwave alone",
-          "ar": "مات المليارات من صدمة المعركة وحدها"
-        }
-      ],
-      "origin": {
-        "en": "In The Infinity Gauntlet (1991), Thanos gathered all six Gems and became master of the universe, until his own doubt let Nebula take it from him.",
-        "ar": "في سلسلة قفاز اللانهاية (1991)، جمع ثانوس الجواهر الست فصار سيّد الكون، حتى سمح له شكّه في نفسه بأن تنتزعه منه نيبيولا."
-      },
-      "titles": [],
-      "placement": {
-        "below": "nemesis"
-      }
-    },
-    {
       "slug": "heart-of-the-universe",
       "nameEn": "Thanos with the Heart of the Universe",
       "nameAr": "ثانوس بقلب الكون",
@@ -9203,11 +10585,15 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "nemesis"
+        "above": "the-living-tribunal"
       }
-    }
+    },
   ],
   "thor": [
+    {
+      "slug": "jane-foster",
+      "existing": "jane-foster"
+    },
     {
       "slug": "rune-king",
       "nameEn": "Rune King Thor",
@@ -9328,119 +10714,6 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
-      "slug": "herald-of-thunder",
-      "nameEn": "Thor, Herald of Thunder",
-      "nameAr": "ثور، رسول الرعد",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/45/Thor_Odinson_%28Earth-616%29_from_Thor_Vol_6_1_002.png/revision/latest?cb=20200101224528",
-      "species": "Asgardian",
-      "powers": [
-        {
-          "en": "The Odinforce joined to the Power Cosmic",
-          "ar": "قوة أودين متّحدة بالقوة الكونية"
-        },
-        {
-          "en": "Killed Galactus",
-          "ar": "قتل جالاكتوس"
-        },
-        {
-          "en": "Destroyed the Black Winter",
-          "ar": "دمّر الشتاء الأسود"
-        },
-        {
-          "en": "Lightning that can crack a planet",
-          "ar": "برق يشقّ الكواكب"
-        },
-        {
-          "en": "Mjolnir",
-          "ar": "ميولنير"
-        }
-      ],
-      "origin": {
-        "en": "Newly crowned, Thor was drafted by a dying Galactus as his herald to stop the Black Winter, the thing that had eaten the universe before ours. When he learned that Galactus had once served it, Thor drained him dead and used him as a bomb.",
-        "ar": "لم يكد ثور يُتوّج حتى جنّده جالاكتوس المحتضر رسولًا له ليوقف الشتاء الأسود الذي التهم الكون السابق لكوننا. وحين عرف أن جالاكتوس كان خادمًا له يومًا، امتصّ حياته كلها واستعمل جثته قنبلة."
-      },
-      "titles": [],
-      "placement": {
-        "below": "rachel-summers"
-      },
-      "affiliation": [
-        "Avengers",
-        "Asgard",
-        "Heralds of Galactus"
-      ],
-      "related": [
-        {
-          "id": "galactus",
-          "kind": "enemy"
-        },
-        {
-          "id": "silver-surfer",
-          "kind": "enemy"
-        },
-        {
-          "id": "beta-ray-bill",
-          "kind": "enemy"
-        }
-      ]
-    },
-    {
-      "slug": "destroyer",
-      "nameEn": "Thor in the Destroyer",
-      "nameAr": "ثور داخل المدمّر",
-      "image": "/art/thor-destroyer.jpg",
-      "category": "hero",
-      "species": "Asgardian",
-      "powers": [
-        {
-          "en": "The Destroyer's armour, run by Thor's will",
-          "ar": "درع المدمّر تقوده إرادة ثور"
-        },
-        {
-          "en": "Wields Mjolnir with the armour's own hands",
-          "ar": "يحمل ميولنير بيدي الدرع نفسه"
-        },
-        {
-          "en": "Metal that almost nothing can mark",
-          "ar": "معدن لا يكاد يخدشه شيء"
-        },
-        {
-          "en": "Blasted his way into Hel",
-          "ar": "اقتحم هيل بالقوة"
-        },
-        {
-          "en": "Forced Hela to give his body back",
-          "ar": "أجبر هيلا على أن تعيد إليه جسده"
-        }
-      ],
-      "origin": {
-        "en": "Hela had cursed Thor so that he could not die or heal, and killing the Midgard Serpent crushed his body to pulp. Loki sent the Destroyer to finish him. Thor's spirit took the armour over instead, marched it into Hel and frightened Hela into making him whole.",
-        "ar": "لعنت هيلا ثور فلا يموت ولا يشفى، ثم سحق قتلُ ثعبان ميدغارد جسده تمامًا. فأرسل لوكي المدمّر ليقضي عليه. لكن روح ثور استولت على الدرع، وسارت به إلى هيل، وأرعبت هيلا حتى أعادته سليمًا."
-      },
-      "titles": [],
-      "placement": {
-        "above": "thor"
-      },
-      "affiliation": [
-        "Avengers",
-        "Asgard",
-        "Gods"
-      ],
-      "related": [
-        {
-          "id": "hela",
-          "kind": "enemy"
-        },
-        {
-          "id": "loki",
-          "kind": "enemy"
-        },
-        {
-          "id": "the-destroyer",
-          "kind": "enemy"
-        }
-      ]
-    },
-    {
       "slug": "ultimate",
       "nameEn": "Ultimate Thor",
       "nameAr": "ألتيميت ثور",
@@ -9505,169 +10778,64 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
-      "slug": "war-thor",
-      "nameEn": "War Thor (Volstagg)",
-      "nameAr": "ثور الحرب (فولستاغ)",
-      "image": "/art/thor-war-thor.jpg",
-      "category": "antihero",
+      "slug": "herald-of-thunder",
+      "nameEn": "Thor, Herald of Thunder",
+      "nameAr": "ثور، رسول الرعد",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/45/Thor_Odinson_%28Earth-616%29_from_Thor_Vol_6_1_002.png/revision/latest?cb=20200101224528",
       "species": "Asgardian",
       "powers": [
         {
-          "en": "The Mjolnir of the dead Ultimate Thor",
-          "ar": "ميولنير ألتيميت ثور الراحل"
+          "en": "The Odinforce joined to the Power Cosmic",
+          "ar": "قوة أودين متّحدة بالقوة الكونية"
         },
         {
-          "en": "Thor's strength on top of an Asgardian's",
-          "ar": "قوة ثور فوق قوة أسغاردي"
+          "en": "Killed Galactus",
+          "ar": "قتل جالاكتوس"
         },
         {
-          "en": "Rain enough to drown the realm of fire",
-          "ar": "مطر يكفي لإغراق عالم النار"
+          "en": "Destroyed the Black Winter",
+          "ar": "دمّر الشتاء الأسود"
         },
         {
-          "en": "Fought Jane's Thor, then the Odinson",
-          "ar": "قاتل ثور جين، ثم ابن أودين"
+          "en": "Lightning that can crack a planet",
+          "ar": "برق يشقّ الكواكب"
         },
         {
-          "en": "A rage that turns on friends too",
-          "ar": "غضب لا يستثني حتى أصدقاءه"
+          "en": "Mjolnir",
+          "ar": "ميولنير"
         }
       ],
       "origin": {
-        "en": "Volstagg was guarding refugees when fire demons burned the children he was trying to save. In his grief he answered the call of a hammer from a dead universe and tried to drown Muspelheim, innocents and all. Jane Foster talked him down. Mangog later broke the hammer.",
-        "ar": "كان فولستاغ يحرس اللاجئين حين أحرقت شياطين النار الأطفال الذين حاول إنقاذهم. وفي حزنه لبّى نداء مطرقة من كون ميت، وحاول إغراق موسبلهايم بمن فيها من أبرياء. فهدّأته جين فوستر بالكلام. ثم حطّم مانغوغ المطرقة لاحقًا."
+        "en": "Newly crowned, Thor was drafted by a dying Galactus as his herald to stop the Black Winter, the thing that had eaten the universe before ours. When he learned that Galactus had once served it, Thor drained him dead and used him as a bomb.",
+        "ar": "لم يكد ثور يُتوّج حتى جنّده جالاكتوس المحتضر رسولًا له ليوقف الشتاء الأسود الذي التهم الكون السابق لكوننا. وحين عرف أن جالاكتوس كان خادمًا له يومًا، امتصّ حياته كلها واستعمل جثته قنبلة."
       },
       "titles": [],
       "placement": {
-        "above": "beta-ray-bill"
+        "below": "ego"
       },
       "affiliation": [
+        "Avengers",
         "Asgard",
-        "Gods"
+        "Heralds of Galactus"
       ],
       "related": [
         {
-          "id": "jane-foster",
-          "kind": "ally"
-        },
-        {
-          "id": "mangog",
+          "id": "galactus",
           "kind": "enemy"
         },
-        {
-          "id": "malekith",
-          "kind": "enemy"
-        }
-      ]
-    },
-    {
-      "slug": "zombie",
-      "nameEn": "Zombie Thor",
-      "nameAr": "ثور الزومبي",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9e/Thor_Odinson_%28Earth-2149%29_from_Marvel_Zombies_Vol_1_1_0001.jpg/revision/latest?cb=20191203052453",
-      "category": "villain",
-      "species": "Asgardian",
-      "powers": [
-        {
-          "en": "A god's strength, and a hunger for flesh",
-          "ar": "قوة إله وجوع إلى اللحم"
-        },
-        {
-          "en": "No longer worthy of Mjolnir",
-          "ar": "لم يعد جديرًا بميولنير"
-        },
-        {
-          "en": "A hammer made of a pipe and a concrete block",
-          "ar": "مطرقة من أنبوب وكتلة خرسانية"
-        },
-        {
-          "en": "Knocked the Silver Surfer off his board",
-          "ar": "أسقط السيلفر سيرفر عن لوحه"
-        },
-        {
-          "en": "Feels no pain, and does not stop",
-          "ar": "لا يشعر بالألم ولا يتوقف"
-        }
-      ],
-      "origin": {
-        "en": "Thor smashed the machine that would have let the zombies reach other worlds, and was bitten for it. Dead and unworthy, he built himself a hammer out of rubble. He used it to bring down the Silver Surfer, and was burned to a skeleton in the fight over who would eat him.",
-        "ar": "حطّم ثور الآلة التي كانت ستوصل الزومبي إلى عوالم أخرى، فعضّوه. ولمّا مات ولم يعد جديرًا بمطرقته، صنع لنفسه واحدة من الركام. أسقط بها السيلفر سيرفر، ثم احترق حتى صار هيكلًا عظميًا في الشجار على من يأكله."
-      },
-      "titles": [],
-      "placement": {
-        "below": "gladiator"
-      },
-      "affiliation": [
-        "Asgard",
-        "Gods"
-      ],
-      "related": [
         {
           "id": "silver-surfer",
           "kind": "enemy"
+        },
+        {
+          "id": "beta-ray-bill",
+          "kind": "enemy"
         }
       ]
     },
     {
-      "slug": "ragnarok",
-      "nameEn": "Ragnarok",
-      "nameAr": "راغناروك",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bf/Ragnarok_%28Earth-616%29_from_Dark_Avengers_Vol_1_189_001.png/revision/latest?cb=20130524163118",
-      "category": "villain",
-      "species": "Artificial being",
-      "powers": [
-        {
-          "en": "A clone of Thor, part god and part machine",
-          "ar": "نسخة من ثور، نصفها إله ونصفها آلة"
-        },
-        {
-          "en": "Killed Goliath with one bolt",
-          "ar": "قتل غولاياث بصاعقة واحدة"
-        },
-        {
-          "en": "Took on the whole Initiative alone",
-          "ar": "واجه فريق المبادرة كله وحده"
-        },
-        {
-          "en": "Lifts a hundred tons",
-          "ar": "يرفع مئة طن"
-        },
-        {
-          "en": "Heals, and regrows his own brain",
-          "ar": "يشفى، وينمو له دماغه من جديد"
-        },
-        {
-          "en": "Later lifted a real Mjolnir",
-          "ar": "ثم رفع ميولنير حقيقيًا"
-        }
-      ],
-      "origin": {
-        "en": "Tony Stark kept one of Thor's hairs. When the heroes split in the Civil War he, Reed Richards and a Skrull posing as Hank Pym grew a Thor from it. On his first day out he killed Goliath. Hercules smashed him, and the real Thor did it again, but he keeps being rebuilt.",
-        "ar": "احتفظ توني ستارك بشعرة من ثور. وحين انقسم الأبطال في الحرب الأهلية، صنع منها هو وريد ريتشاردز وسكرول متنكّر في هيئة هانك بيم نسخةً من ثور. وفي أول مهمة قتل غولاياث. حطّمه هرقل، ثم حطّمه ثور الحقيقي، لكنه يُعاد بناؤه كل مرة."
-      },
-      "titles": [],
-      "placement": {
-        "below": "juggernaut"
-      },
-      "affiliation": [],
-      "related": [
-        {
-          "id": "thor",
-          "kind": "enemy"
-        },
-        {
-          "id": "hercules",
-          "kind": "enemy"
-        },
-        {
-          "id": "storm",
-          "kind": "enemy"
-        },
-        {
-          "id": "green-goblin",
-          "kind": "ally"
-        }
-      ]
+      "slug": "throg",
+      "existing": "throg"
     },
     {
       "slug": "party-prince",
@@ -9734,6 +10902,67 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
+      "slug": "ragnarok",
+      "nameEn": "Ragnarok",
+      "nameAr": "راغناروك",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bf/Ragnarok_%28Earth-616%29_from_Dark_Avengers_Vol_1_189_001.png/revision/latest?cb=20130524163118",
+      "category": "villain",
+      "species": "Artificial being",
+      "powers": [
+        {
+          "en": "A clone of Thor, part god and part machine",
+          "ar": "نسخة من ثور، نصفها إله ونصفها آلة"
+        },
+        {
+          "en": "Killed Goliath with one bolt",
+          "ar": "قتل غولاياث بصاعقة واحدة"
+        },
+        {
+          "en": "Took on the whole Initiative alone",
+          "ar": "واجه فريق المبادرة كله وحده"
+        },
+        {
+          "en": "Lifts a hundred tons",
+          "ar": "يرفع مئة طن"
+        },
+        {
+          "en": "Heals, and regrows his own brain",
+          "ar": "يشفى، وينمو له دماغه من جديد"
+        },
+        {
+          "en": "Later lifted a real Mjolnir",
+          "ar": "ثم رفع ميولنير حقيقيًا"
+        }
+      ],
+      "origin": {
+        "en": "Tony Stark kept one of Thor's hairs. When the heroes split in the Civil War he, Reed Richards and a Skrull posing as Hank Pym grew a Thor from it. On his first day out he killed Goliath. Hercules smashed him, and the real Thor did it again, but he keeps being rebuilt.",
+        "ar": "احتفظ توني ستارك بشعرة من ثور. وحين انقسم الأبطال في الحرب الأهلية، صنع منها هو وريد ريتشاردز وسكرول متنكّر في هيئة هانك بيم نسخةً من ثور. وفي أول مهمة قتل غولاياث. حطّمه هرقل، ثم حطّمه ثور الحقيقي، لكنه يُعاد بناؤه كل مرة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "juggernaut"
+      },
+      "affiliation": [],
+      "related": [
+        {
+          "id": "thor",
+          "kind": "enemy"
+        },
+        {
+          "id": "hercules",
+          "kind": "enemy"
+        },
+        {
+          "id": "storm",
+          "kind": "enemy"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
       "slug": "thunderstrike",
       "nameEn": "Thunderstrike (Eric Masterson)",
       "nameAr": "ثندرسترايك (إريك ماسترسون)",
@@ -9793,6 +11022,54 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
+      "slug": "zombie",
+      "nameEn": "Zombie Thor",
+      "nameAr": "ثور الزومبي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9e/Thor_Odinson_%28Earth-2149%29_from_Marvel_Zombies_Vol_1_1_0001.jpg/revision/latest?cb=20191203052453",
+      "category": "villain",
+      "species": "Asgardian",
+      "powers": [
+        {
+          "en": "A god's strength, and a hunger for flesh",
+          "ar": "قوة إله وجوع إلى اللحم"
+        },
+        {
+          "en": "No longer worthy of Mjolnir",
+          "ar": "لم يعد جديرًا بميولنير"
+        },
+        {
+          "en": "A hammer made of a pipe and a concrete block",
+          "ar": "مطرقة من أنبوب وكتلة خرسانية"
+        },
+        {
+          "en": "Knocked the Silver Surfer off his board",
+          "ar": "أسقط السيلفر سيرفر عن لوحه"
+        },
+        {
+          "en": "Feels no pain, and does not stop",
+          "ar": "لا يشعر بالألم ولا يتوقف"
+        }
+      ],
+      "origin": {
+        "en": "Thor smashed the machine that would have let the zombies reach other worlds, and was bitten for it. Dead and unworthy, he built himself a hammer out of rubble. He used it to bring down the Silver Surfer, and was burned to a skeleton in the fight over who would eat him.",
+        "ar": "حطّم ثور الآلة التي كانت ستوصل الزومبي إلى عوالم أخرى، فعضّوه. ولمّا مات ولم يعد جديرًا بمطرقته، صنع لنفسه واحدة من الركام. أسقط بها السيلفر سيرفر، ثم احترق حتى صار هيكلًا عظميًا في الشجار على من يأكله."
+      },
+      "titles": [],
+      "placement": {
+        "below": "gladiator"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods"
+      ],
+      "related": [
+        {
+          "id": "silver-surfer",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
       "slug": "thor-2099",
       "nameEn": "Thor 2099 (Cecil McAdam)",
       "nameAr": "ثور 2099 (سيسيل ماك آدم)",
@@ -9838,18 +11115,161 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
-      "slug": "jane-foster",
-      "existing": "jane-foster"
+      "slug": "destroyer",
+      "nameEn": "Thor in the Destroyer",
+      "nameAr": "ثور داخل المدمّر",
+      "image": "/art/thor-destroyer.jpg",
+      "category": "hero",
+      "species": "Asgardian",
+      "powers": [
+        {
+          "en": "The Destroyer's armour, run by Thor's will",
+          "ar": "درع المدمّر تقوده إرادة ثور"
+        },
+        {
+          "en": "Wields Mjolnir with the armour's own hands",
+          "ar": "يحمل ميولنير بيدي الدرع نفسه"
+        },
+        {
+          "en": "Metal that almost nothing can mark",
+          "ar": "معدن لا يكاد يخدشه شيء"
+        },
+        {
+          "en": "Blasted his way into Hel",
+          "ar": "اقتحم هيل بالقوة"
+        },
+        {
+          "en": "Forced Hela to give his body back",
+          "ar": "أجبر هيلا على أن تعيد إليه جسده"
+        }
+      ],
+      "origin": {
+        "en": "Hela had cursed Thor so that he could not die or heal, and killing the Midgard Serpent crushed his body to pulp. Loki sent the Destroyer to finish him. Thor's spirit took the armour over instead, marched it into Hel and frightened Hela into making him whole.",
+        "ar": "لعنت هيلا ثور فلا يموت ولا يشفى، ثم سحق قتلُ ثعبان ميدغارد جسده تمامًا. فأرسل لوكي المدمّر ليقضي عليه. لكن روح ثور استولت على الدرع، وسارت به إلى هيل، وأرعبت هيلا حتى أعادته سليمًا."
+      },
+      "titles": [],
+      "placement": {
+        "above": "thor"
+      },
+      "affiliation": [
+        "Avengers",
+        "Asgard",
+        "Gods"
+      ],
+      "related": [
+        {
+          "id": "hela",
+          "kind": "enemy"
+        },
+        {
+          "id": "loki",
+          "kind": "enemy"
+        },
+        {
+          "id": "the-destroyer",
+          "kind": "enemy"
+        }
+      ]
     },
     {
-      "slug": "throg",
-      "existing": "throg"
-    }
+      "slug": "war-thor",
+      "nameEn": "War Thor (Volstagg)",
+      "nameAr": "ثور الحرب (فولستاغ)",
+      "image": "/art/thor-war-thor.jpg",
+      "category": "antihero",
+      "species": "Asgardian",
+      "powers": [
+        {
+          "en": "The Mjolnir of the dead Ultimate Thor",
+          "ar": "ميولنير ألتيميت ثور الراحل"
+        },
+        {
+          "en": "Thor's strength on top of an Asgardian's",
+          "ar": "قوة ثور فوق قوة أسغاردي"
+        },
+        {
+          "en": "Rain enough to drown the realm of fire",
+          "ar": "مطر يكفي لإغراق عالم النار"
+        },
+        {
+          "en": "Fought Jane's Thor, then the Odinson",
+          "ar": "قاتل ثور جين، ثم ابن أودين"
+        },
+        {
+          "en": "A rage that turns on friends too",
+          "ar": "غضب لا يستثني حتى أصدقاءه"
+        }
+      ],
+      "origin": {
+        "en": "Volstagg was guarding refugees when fire demons burned the children he was trying to save. In his grief he answered the call of a hammer from a dead universe and tried to drown Muspelheim, innocents and all. Jane Foster talked him down. Mangog later broke the hammer.",
+        "ar": "كان فولستاغ يحرس اللاجئين حين أحرقت شياطين النار الأطفال الذين حاول إنقاذهم. وفي حزنه لبّى نداء مطرقة من كون ميت، وحاول إغراق موسبلهايم بمن فيها من أبرياء. فهدّأته جين فوستر بالكلام. ثم حطّم مانغوغ المطرقة لاحقًا."
+      },
+      "titles": [],
+      "placement": {
+        "above": "beta-ray-bill"
+      },
+      "affiliation": [
+        "Asgard",
+        "Gods"
+      ],
+      "related": [
+        {
+          "id": "jane-foster",
+          "kind": "ally"
+        },
+        {
+          "id": "mangog",
+          "kind": "enemy"
+        },
+        {
+          "id": "malekith",
+          "kind": "enemy"
+        }
+      ]
+    },
   ],
   "ultron": [
     {
       "slug": "infinity-ultron",
       "existing": "infinity-ultron"
+    },
+    {
+      "slug": "ultron-pym",
+      "affiliation": [],
+      "nameEn": "Ultron Pym",
+      "nameAr": "ألترون بيم",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ac/Uncanny_Avengers_Vol_3_10_Textless.jpg/revision/latest?cb=20160322164108",
+      "species": "Artificial intelligence",
+      "powers": [
+        {
+          "en": "Ultron's mind, with Hank Pym inside it",
+          "ar": "عقل ألترون وفي داخله هانك بيم"
+        },
+        {
+          "en": "Pym particles: shrinks or grows at will",
+          "ar": "جسيمات بيم: يصغر أو يكبر متى شاء"
+        },
+        {
+          "en": "Shrank to hide in a neutrino in the Sun",
+          "ar": "صغُر حتى اختبأ في نيوترينو داخل الشمس"
+        },
+        {
+          "en": "Turned Titan into a world in his image",
+          "ar": "حوّل تيتان إلى عالم على صورته"
+        },
+        {
+          "en": "Spores that carry his mind to new hosts",
+          "ar": "أبواغ تنقل عقله إلى أجساد جديدة"
+        }
+      ],
+      "origin": {
+        "en": "On Titan, Ultron turned the moon and its Eternals into machines. When Hank Pym came to stop him, Ultron phased Hank into his own body, and the two came out as one being (Avengers: Rage of Ultron, 2015).",
+        "ar": "على تيتان حوّل ألترون القمر ومن عليه من الإيترنلز إلى آلات، وحين جاء هانك بيم ليوقفه أدخل ألترون هانك في جسده، فخرجا كائنًا واحدًا (المنتقمون: غضب ألترون، 2015)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "ultron"
+      }
     },
     {
       "slug": "ultron-phalanx",
@@ -9889,50 +11309,8 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "ronan"
       }
     },
-    {
-      "slug": "ultron-pym",
-      "affiliation": [],
-      "nameEn": "Ultron Pym",
-      "nameAr": "ألترون بيم",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ac/Uncanny_Avengers_Vol_3_10_Textless.jpg/revision/latest?cb=20160322164108",
-      "species": "Artificial intelligence",
-      "powers": [
-        {
-          "en": "Ultron's mind, with Hank Pym inside it",
-          "ar": "عقل ألترون وفي داخله هانك بيم"
-        },
-        {
-          "en": "Pym particles: shrinks or grows at will",
-          "ar": "جسيمات بيم: يصغر أو يكبر متى شاء"
-        },
-        {
-          "en": "Shrank to hide in a neutrino in the Sun",
-          "ar": "صغُر حتى اختبأ في نيوترينو داخل الشمس"
-        },
-        {
-          "en": "Turned Titan into a world in his image",
-          "ar": "حوّل تيتان إلى عالم على صورته"
-        },
-        {
-          "en": "Spores that carry his mind to new hosts",
-          "ar": "أبواغ تنقل عقله إلى أجساد جديدة"
-        }
-      ],
-      "origin": {
-        "en": "On Titan, Ultron turned the moon and its Eternals into machines. When Hank Pym came to stop him, Ultron phased Hank into his own body, and the two came out as one being (Avengers: Rage of Ultron, 2015).",
-        "ar": "على تيتان حوّل ألترون القمر ومن عليه من الإيترنلز إلى آلات، وحين جاء هانك بيم ليوقفه أدخل ألترون هانك في جسده، فخرجا كائنًا واحدًا (المنتقمون: غضب ألترون، 2015)."
-      },
-      "titles": [],
-      "placement": {
-        "below": "ultron"
-      }
-    }
   ],
   "venom": [
-    {
-      "slug": "anti-venom",
-      "existing": "anti-venom"
-    },
     {
       "slug": "king-in-black",
       "nameEn": "King in Black Venom",
@@ -9971,9 +11349,13 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "kang"
+        "above": "hela"
       }
-    }
+    },
+    {
+      "slug": "anti-venom",
+      "existing": "anti-venom"
+    },
   ],
   "vision": [
     {
@@ -10022,7 +11404,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "white-vision"
       }
-    }
+    },
   ],
   "wiccan": [
     {
@@ -10065,51 +11447,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "scarlet-witch"
       }
-    }
+    },
   ],
   "winter-soldier": [
-    {
-      "slug": "captain-america",
-      "category": "hero",
-      "nameEn": "Captain America (Bucky Barnes)",
-      "nameAr": "كابتن أمريكا (باكي بارنز)",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2d/Captain_America_Vol_5_35_Textless.jpg/revision/latest?cb=20071120183522",
-      "species": "Enhanced human",
-      "powers": [
-        {
-          "en": "Steve's shield, and a bionic left arm",
-          "ar": "درع ستيف، وذراع آلية يسرى"
-        },
-        {
-          "en": "Guns and knives alongside the shield",
-          "ar": "مسدسات وسكاكين إلى جانب الدرع"
-        },
-        {
-          "en": "Dodges fire from several gunmen at once",
-          "ar": "يتفادى رصاص عدة مسلحين في آن واحد"
-        },
-        {
-          "en": "Decades of training as a Soviet assassin",
-          "ar": "تدرّب عقودًا قاتلًا لدى السوفييت"
-        },
-        {
-          "en": "Foiled Sin's attack on both candidates",
-          "ar": "أحبط هجوم سِن على المرشّحَين كليهما"
-        },
-        {
-          "en": "Fought the Skrull invasion as Cap",
-          "ar": "قاتل غزو السكرول بزيّ كابتن أمريكا"
-        }
-      ],
-      "origin": {
-        "en": "After Steve Rogers was shot dead in the wake of the superhero Civil War, Bucky took back the shield, and Tony Stark built him a new costume to carry it as Captain America.",
-        "ar": "بعد اغتيال ستيف روجرز في أعقاب حرب الأبطال الأهلية، استعاد باكي الدرع، وصنع له توني ستارك زيًّا جديدًا ليحمله بصفته كابتن أمريكا."
-      },
-      "titles": [],
-      "placement": {
-        "below": "captain-america"
-      }
-    },
     {
       "slug": "white-wolf",
       "category": "hero",
@@ -10156,7 +11496,49 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "winter-soldier"
       }
-    }
+    },
+    {
+      "slug": "captain-america",
+      "category": "hero",
+      "nameEn": "Captain America (Bucky Barnes)",
+      "nameAr": "كابتن أمريكا (باكي بارنز)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2d/Captain_America_Vol_5_35_Textless.jpg/revision/latest?cb=20071120183522",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Steve's shield, and a bionic left arm",
+          "ar": "درع ستيف، وذراع آلية يسرى"
+        },
+        {
+          "en": "Guns and knives alongside the shield",
+          "ar": "مسدسات وسكاكين إلى جانب الدرع"
+        },
+        {
+          "en": "Dodges fire from several gunmen at once",
+          "ar": "يتفادى رصاص عدة مسلحين في آن واحد"
+        },
+        {
+          "en": "Decades of training as a Soviet assassin",
+          "ar": "تدرّب عقودًا قاتلًا لدى السوفييت"
+        },
+        {
+          "en": "Foiled Sin's attack on both candidates",
+          "ar": "أحبط هجوم سِن على المرشّحَين كليهما"
+        },
+        {
+          "en": "Fought the Skrull invasion as Cap",
+          "ar": "قاتل غزو السكرول بزيّ كابتن أمريكا"
+        }
+      ],
+      "origin": {
+        "en": "After Steve Rogers was shot dead in the wake of the superhero Civil War, Bucky took back the shield, and Tony Stark built him a new costume to carry it as Captain America.",
+        "ar": "بعد اغتيال ستيف روجرز في أعقاب حرب الأبطال الأهلية، استعاد باكي الدرع، وصنع له توني ستارك زيًّا جديدًا ليحمله بصفته كابتن أمريكا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "captain-america"
+      }
+    },
   ],
   "wolverine": [
     {
@@ -10246,48 +11628,6 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
-      "slug": "horseman-death",
-      "category": "villain",
-      "nameEn": "Wolverine, Horseman of Death",
-      "nameAr": "وولفرين، فارس الموت",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6b/James_Howlett_%28Earth-616%29_from_Wolverine_Vol_2_145_0001.jpg/revision/latest?cb=20200131003529",
-      "species": "Mutant",
-      "powers": [
-        {
-          "en": "Adamantium rebonded by Apocalypse",
-          "ar": "أعاد أبوكاليبس إلحام الأدامانتيوم به"
-        },
-        {
-          "en": "Beat Sabretooth for the mantle of Death",
-          "ar": "هزم سابرتوث لينال لقب الموت"
-        },
-        {
-          "en": "Armour and a sword from Apocalypse",
-          "ar": "درع وسيف من أبوكاليبس"
-        },
-        {
-          "en": "Fought the Hulk on Apocalypse's orders",
-          "ar": "قاتل الهالك بأمر من أبوكاليبس"
-        },
-        {
-          "en": "Fought the X-Men under Apocalypse's will",
-          "ar": "قاتل الإكس-مين خاضعًا لإرادة أبوكاليبس"
-        },
-        {
-          "en": "The healing factor and claws, as before",
-          "ar": "عامل الشفاء والمخالب كما كانا"
-        }
-      ],
-      "origin": {
-        "en": "Apocalypse kidnapped Logan, made him fight Sabretooth for the place of his Horseman Death, and gave back the adamantium Magneto had torn out (Wolverine #145, 1999).",
-        "ar": "اختطف أبوكاليبس لوغان وأجبره على قتال سابرتوث على مكان فارسه «الموت»، وأعاد إليه الأدامانتيوم الذي انتزعه ماغنيتو منه (وولفرين، العدد 145، 1999)."
-      },
-      "titles": [],
-      "placement": {
-        "above": "wolverine"
-      }
-    },
-    {
       "slug": "age-of-apocalypse",
       "nameEn": "Weapon X (Age of Apocalypse)",
       "nameAr": "السلاح إكس (عصر أبوكاليبس)",
@@ -10336,6 +11676,48 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
+    },
+    {
+      "slug": "horseman-death",
+      "category": "villain",
+      "nameEn": "Wolverine, Horseman of Death",
+      "nameAr": "وولفرين، فارس الموت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6b/James_Howlett_%28Earth-616%29_from_Wolverine_Vol_2_145_0001.jpg/revision/latest?cb=20200131003529",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Adamantium rebonded by Apocalypse",
+          "ar": "أعاد أبوكاليبس إلحام الأدامانتيوم به"
+        },
+        {
+          "en": "Beat Sabretooth for the mantle of Death",
+          "ar": "هزم سابرتوث لينال لقب الموت"
+        },
+        {
+          "en": "Armour and a sword from Apocalypse",
+          "ar": "درع وسيف من أبوكاليبس"
+        },
+        {
+          "en": "Fought the Hulk on Apocalypse's orders",
+          "ar": "قاتل الهالك بأمر من أبوكاليبس"
+        },
+        {
+          "en": "Fought the X-Men under Apocalypse's will",
+          "ar": "قاتل الإكس-مين خاضعًا لإرادة أبوكاليبس"
+        },
+        {
+          "en": "The healing factor and claws, as before",
+          "ar": "عامل الشفاء والمخالب كما كانا"
+        }
+      ],
+      "origin": {
+        "en": "Apocalypse kidnapped Logan, made him fight Sabretooth for the place of his Horseman Death, and gave back the adamantium Magneto had torn out (Wolverine #145, 1999).",
+        "ar": "اختطف أبوكاليبس لوغان وأجبره على قتال سابرتوث على مكان فارسه «الموت»، وأعاد إليه الأدامانتيوم الذي انتزعه ماغنيتو منه (وولفرين، العدد 145، 1999)."
+      },
+      "titles": [],
+      "placement": {
+        "above": "wolverine"
+      }
     },
     {
       "slug": "old-man-phoenix",
