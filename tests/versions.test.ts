@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { VERSIONS } from "@/content/character-versions";
 import { allCharacters, characterOf } from "@/lib/characters";
-import { CHIPS } from "@/lib/character-filters";
+import { CHIPS, teamShowsVersion } from "@/lib/character-filters";
 import { titles } from "@/content/build";
 import {
   versionEntries,
@@ -256,8 +256,8 @@ describe("V. character versions", () => {
       expect(c.affiliation.filter((a) => a === "Avengers" || a === "Avengers (MCU)").length, c.id).toBeLessThan(2);
     const teams = (id: string, slug: string) =>
       asVersion(characterOf(id)!, versionOf(id, slug)!).affiliation;
-    expect(teams("thor", "rune-king")).toContain("Avengers");
-    expect(teams("thor", "rune-king")).not.toContain("Avengers (MCU)");
+    expect(teams("thor", "unworthy-thor")).toContain("Avengers");
+    expect(teams("thor", "unworthy-thor")).not.toContain("Avengers (MCU)");
     expect(teams("captain-america", "worthy")).toContain("Avengers (MCU)");
     expect(teams("spider-man", "six-arms").join()).not.toContain("Avengers");
     /* Kang served; his other forms did not, on screen or off. */
@@ -274,6 +274,50 @@ describe("V. character versions", () => {
       "luke-cage",
       "punisher",
     ]);
+  });
+
+  it("V12 a team lists the version that was on it, and no other", () => {
+    const ids = new Set(allCharacters.map((c) => c.id));
+    const forms = versionEntries([...ids]).filter((e) => e.form);
+    const on = (chip: string) => {
+      const rule = CHIPS.find((x) => x.id === chip)!.match;
+      const faces = versionFaces("en");
+      const matches = (id: string) => {
+        const c = characterOf(id)!;
+        return rule({ ...c, spiderVerse: false } as never);
+      };
+      return [
+        ...[...ids].filter(matches),
+        ...forms
+          .filter((e) =>
+            rule({ ...e.form!, category: faces[e.base]![e.key]!.category }) &&
+            teamShowsVersion(chip, matches(e.base)),
+          )
+          .map((e) => `${e.base}/${e.key}`),
+      ].sort();
+    };
+    expect(on("guardians-multiverse")).toEqual([
+      "black-panther/killmonger-what-if",
+      "black-widow/what-if",
+      "captain-carter",
+      "doctor-strange/strange-supreme",
+      "gamora/what-if",
+      "star-lord-tchalla",
+      "thor/party-prince",
+    ]);
+    expect(on("original-six")).toEqual([
+      "black-widow", "captain-america", "hawkeye", "hulk", "iron-man", "thor",
+    ]);
+    expect(on("young-avengers")).toContain("kang/iron-lad");
+    expect(on("young-avengers")).not.toContain("kang");
+    expect(on("avengers")).toContain("doctor-octopus/superior-spider-man");
+    expect(on("avengers")).not.toContain("doctor-octopus");
+    /* The character was on the team: its versions wait for the tick box. */
+    expect(on("avengers").filter((k) => k.startsWith("thor/"))).toEqual([]);
+    /* With every version listed, a version on a closed team is still only
+       the one that was there. */
+    for (const label of ["Original Six", "Revengers", "Defenders", "Team Iron Man"])
+      expect(forms.filter((e) => e.form!.affiliation.includes(label)).map((e) => e.key), label).toEqual([]);
   });
 
   it("V10 a form is a hero or a villain in its own right", () => {

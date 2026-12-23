@@ -12036,6 +12036,15 @@ html[data-tier-dragging] * {
     min-block-size: 2.75rem;
     padding-inline-end: 8rem;
   }
+  /* The bar reaches down over the Hide button, which hangs in the corner. */
+  .tier-maker > .tier-pool .tier-selected {
+    min-block-size: calc(2.75rem + var(--space-3));
+    padding-block-start: var(--space-3);
+  }
+  .tier-maker > .tier-pool[data-closed] .tier-selected {
+    min-block-size: 100%;
+    padding-block: 0;
+  }
   /* No Hide button to leave room for while choosing. */
   .tier-maker[data-choosing] .tier-pool-head {
     padding-inline-end: 0;

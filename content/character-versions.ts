@@ -50,9 +50,12 @@ const NewVersion = z
     titles: z.array(z.string()).default([]),
     /** Where it sits in the power ranking: directly above or below someone. */
     placement: Placement,
+    /** THE TEAMS THIS FORM WAS ON, itself. Always written, empty for none: a
+        form used to take its character's teams, which put every Thor in the
+        Guardians of the Multiverse when only Party Thor was. */
+    affiliation: z.array(z.string().trim().min(1)),
     /** For a mantle, whose versions are different people (Starbrand): this
-        bearer's own team and connections. Left out, they are the base's. */
-    affiliation: z.array(z.string().trim().min(1)).optional(),
+        bearer's own connections. Left out, they are the base's. */
     related: z
       .array(z.object({ id: z.string(), kind: z.enum(["ally", "enemy"]) }).strict())
       .optional(),
@@ -197,6 +200,59 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "yelena-belova",
       "existing": "yelena-belova"
+    },
+    {
+      "slug": "what-if",
+      "nameEn": "Black Widow, the Last Survivor",
+      "nameAr": "الأرملة السوداء، آخر الناجين",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5d/Black_Widow_-_Age_of_Ultron_Infobox.png/revision/latest?cb=20210801231312",
+      "category": "hero",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Put the arrow that beat Ultron through his eye",
+          "ar": "أطلقت في عين ألترون السهم الذي هزمه"
+        },
+        {
+          "en": "Fights with Red Guardian's shield",
+          "ar": "تقاتل بدرع الحارس الأحمر"
+        },
+        {
+          "en": "Shoots Hawkeye's bow as well as he did",
+          "ar": "ترمي بقوس هوك آي ببراعته"
+        },
+        {
+          "en": "Beat Ultron's sentries hand to hand",
+          "ar": "هزمت حرّاس ألترون بيديها"
+        }
+      ],
+      "origin": {
+        "en": "Ultron won and burned her Earth, and Clint gave his life so that she could get away. She was the last person left on it when the Guardians of the Multiverse arrived. She fired the arrow that ended Ultron, and the Watcher gave her a new home on an Earth that had lost its own Black Widow.",
+        "ar": "انتصر ألترون وأحرق أرضها، وضحّى كلينت بحياته كي تنجو. كانت آخر من بقي عليها حين وصل حرّاس الأكوان المتعددة. أطلقت السهم الذي قضى على ألترون، ثم منحها المراقب بيتًا جديدًا على أرض فقدت الأرملة السوداء."
+      },
+      "titles": [
+        "what-if-s1"
+      ],
+      "placement": {
+        "above": "black-widow"
+      },
+      "affiliation": [
+        "Guardians of the Multiverse"
+      ],
+      "related": [
+        {
+          "id": "hawkeye",
+          "kind": "ally"
+        },
+        {
+          "id": "captain-carter",
+          "kind": "ally"
+        },
+        {
+          "id": "ultron",
+          "kind": "enemy"
+        }
+      ]
     },
     {
       "slug": "ultimate",
@@ -2327,6 +2383,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ronin",
+      "affiliation": ["Avengers (MCU)"],
       "category": "antihero",
       "nameEn": "Ronin",
       "nameAr": "رونين",
@@ -2517,6 +2574,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "goliath",
+      "affiliation": ["Avengers"],
       "nameEn": "Goliath",
       "nameAr": "غولاياث",
       "image": "/art/hawkeye-goliath.jpg",
@@ -3304,6 +3362,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "human-torch": [
     {
       "slug": "light-brigade",
+      "affiliation": ["Fantastic Four"],
       "nameEn": "Human Torch, Lord of the Annihilation Wave",
       "nameAr": "الشعلة البشرية، سيّد موجة الإبادة",
       "image": "/art/human-torch-light-brigade.jpg",
@@ -4414,6 +4473,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "apocalypse": [
     {
       "slug": "age-of-apocalypse",
+      "affiliation": [],
       "nameEn": "Apocalypse (Age of Apocalypse)",
       "nameAr": "أبوكاليبس (عصر أبوكاليبس)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3e/En_Sabah_Nur_%28Earth-295%29_from_Age_of_Apocalypse_The_Chosen_Vol_1_1_0001.jpg/revision/latest?cb=20050907062703",
@@ -4525,6 +4585,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "carnage": [
     {
       "slug": "dark-carnage",
+      "affiliation": ["Symbiotes"],
       "nameEn": "Dark Carnage",
       "nameAr": "دارك كارنيج",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/97/Absolute_Carnage_Vol_1_3_Textless.jpg/revision/latest?cb=20190828215244",
@@ -4578,6 +4639,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "psylocke": [
     {
       "slug": "captain-britain",
+      "affiliation": [],
       "nameEn": "Captain Britain",
       "nameAr": "كابتن بريطانيا",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3d/Elizabeth_Braddock_%28Earth-616%29_from_Excalibur_Vol_4_4_001.jpg/revision/latest?cb=20191222223949",
@@ -4801,6 +4863,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "hercules": [
     {
       "slug": "chaos-war",
+      "affiliation": ["Gods"],
       "nameEn": "Hercules the Skyfather",
       "nameAr": "هرقل، سيّد الآلهة",
       "image": "/art/hercules-chaos-war.jpg",
@@ -5687,6 +5750,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "blue-marvel": [
     {
       "slug": "mighty-avengers",
+      "affiliation": ["Avengers"],
       "nameEn": "Blue Marvel of the Mighty Avengers",
       "nameAr": "بلو مارفل مع المنتقمين الأشدّاء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/93/Adam_Brashear_%28Earth-616%29_from_Captain_America_and_the_Mighty_Avengers_Vol_1_2.jpg/revision/latest?cb=20141128172037",
@@ -5848,6 +5912,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "monica-rambeau": [
     {
       "slug": "photon",
+      "affiliation": ["Avengers"],
       "nameEn": "Photon (Monica Rambeau)",
       "nameAr": "فوتون (مونيكا رامبو)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/35/Monica_Rambeau_Photon_Vol_1_1_Textless.jpg/revision/latest?cb=20220928214953",
@@ -5903,6 +5968,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "spectrum",
+      "affiliation": ["Avengers"],
       "nameEn": "Spectrum (Monica Rambeau)",
       "nameAr": "سبكتروم (مونيكا رامبو)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/36/Monica_Rambeau_%28Earth-616%29_from_Mighty_Avengers_Vol_2_1_cover_001.jpg/revision/latest?cb=20200324082735",
@@ -5966,6 +6032,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "captain-marvel",
+      "affiliation": ["Avengers"],
       "nameEn": "Captain Marvel (Monica Rambeau)",
       "nameAr": "كابتن مارفل (مونيكا رامبو)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/36/Captain_Marvel_Vol_2_1_Textless.jpg/revision/latest?cb=20210413180700",
@@ -6021,6 +6088,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "nextwave",
+      "affiliation": [],
       "nameEn": "Monica Rambeau of Nextwave",
       "nameAr": "مونيكا رامبو من نكستويف",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/78/Monica_Rambeau_%28Earth-616%29_from_Nextwave_Vol_1_12_001.jpg/revision/latest?cb=20211022202057",
@@ -6240,6 +6308,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "adam-warlock": [
     {
       "slug": "magus",
+      "affiliation": [],
       "category": "villain",
       "nameEn": "Magus",
       "nameAr": "الماغوس",
@@ -6282,6 +6351,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infinity-gauntlet",
+      "affiliation": [],
       "nameEn": "Adam Warlock with the Infinity Gauntlet",
       "nameAr": "آدم وارلوك بقفاز اللانهاية",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/de/Adam_Warlock_from_Marvel_Snap_007.jpg/revision/latest?cb=20241111101310",
@@ -6325,6 +6395,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "beta-ray-bill": [
     {
       "slug": "twilight",
+      "affiliation": ["Asgard"],
       "nameEn": "Beta Ray Bill, wielder of Twilight",
       "nameAr": "بيتا راي بيل حامل سيف الغسق",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b3/Beta_Ray_Bill_%28Earth-616%29_from_Immortal_Thor_Vol_1_19_002.jpg/revision/latest?cb=20250119121939",
@@ -6368,6 +6439,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "black-bolt": [
     {
       "slug": "earth-838",
+      "affiliation": ["Illuminati"],
       "nameEn": "Black Bolt of the Illuminati (Earth-838)",
       "nameAr": "بلاك بولت من الإلوميناتي (الأرض-838)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2b/Blackagar_Boltagon_%28Earth-838%29_from_Doctor_Strange_in_the_Multiverse_of_Madness_002.jpg/revision/latest?cb=20220908223821",
@@ -6411,6 +6483,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "prisoner",
+      "affiliation": ["Inhumans"],
       "nameEn": "Black Bolt, Prisoner of the Jailer",
       "nameAr": "بلاك بولت، سجين السجّان",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/dc/Black_Bolt_Vol_1_1_Textless.jpg/revision/latest?cb=20170221204657",
@@ -6465,7 +6538,67 @@ const drafts: Record<string, VersionDraft[]> = {
       "existing": "killmonger"
     },
     {
+      "slug": "killmonger-what-if",
+      "nameEn": "Black Panther (Killmonger)",
+      "nameAr": "بلاك بانثر (كيلمونجر)",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/ba/Erik_Killmonger_-_Killmonger%27s_War_Infobox.png/revision/latest?cb=20231021045057",
+      "category": "villain",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Enhanced by the heart-shaped herb",
+          "ar": "تعززه عشبة القلب"
+        },
+        {
+          "en": "The Panther suit absorbs what hits it",
+          "ar": "بدلة النمر تمتص ما يصيبها"
+        },
+        {
+          "en": "Special forces training, and MIT",
+          "ar": "تدريب قوات خاصة، وتخرّج في إم آي تي"
+        },
+        {
+          "en": "Built an army of combat drones with Stark",
+          "ar": "بنى مع ستارك جيشًا من مسيّرات القتال"
+        },
+        {
+          "en": "Briefly wore Ultron's armour, Stones and all",
+          "ar": "لبس درع ألترون بأحجارها لوقت قصير"
+        }
+      ],
+      "origin": {
+        "en": "In What If...? he saved Tony Stark in Afghanistan, then killed him and T'Challa, set America and Wakanda against each other, and was made Black Panther for saving the country. The Watcher took him to fight Ultron, and he tried to keep the Infinity Stones for himself.",
+        "ar": "في «ماذا لو...؟» أنقذ توني ستارك في أفغانستان، ثم قتله وقتل تشالا، وأوقع بين أمريكا وواكاندا، ونُصّب بلاك بانثر مكافأةً على إنقاذ البلاد. أخذه المراقب ليقاتل ألترون، فحاول أن يحتفظ بأحجار الإنفينيتي لنفسه."
+      },
+      "titles": [
+        "what-if-s1",
+        "what-if-s2"
+      ],
+      "placement": {
+        "below": "black-panther"
+      },
+      "affiliation": [
+        "Wakandans",
+        "Guardians of the Multiverse"
+      ],
+      "related": [
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "shuri",
+          "kind": "enemy"
+        },
+        {
+          "id": "ultron",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
       "slug": "king-of-the-dead",
+      "affiliation": ["Avengers", "Wakandans"],
       "nameEn": "T'Challa, King of the Dead",
       "nameAr": "تشالا، ملك الموتى",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bf/T%27Challa_%28Earth-616%29_from_Fantastic_Four_Vol_3_608_0001.jpg/revision/latest?cb=20130926032022",
@@ -6775,6 +6908,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "worthy",
+      "affiliation": ["Avengers (MCU)"],
       "nameEn": "Captain America, Worthy of Mjolnir",
       "nameAr": "كابتن أمريكا حامل ميولنير",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7b/Steven_Rogers_%28Earth-616%29_from_Fear_Itself_Vol_1_7_001.jpg/revision/latest?cb=20181004202337",
@@ -6818,6 +6952,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "hydra-supreme",
+      "affiliation": ["HYDRA"],
       "category": "villain",
       "nameEn": "Hydra Supreme",
       "nameAr": "قائد هايدرا الأعلى",
@@ -7128,6 +7263,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "captain-marvel": [
     {
       "slug": "ms-marvel",
+      "affiliation": ["Avengers", "Kree"],
       "nameEn": "Ms. Marvel (Carol Danvers)",
       "nameAr": "مِس مارفل (كارول دانفرز)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/82/Ms._Marvel_Vol_1_9_Textless.jpg/revision/latest?cb=20230302132712",
@@ -7169,6 +7305,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "binary-form",
+      "affiliation": ["Avengers (MCU)", "Kree"],
       "nameEn": "Binary (Carol Danvers)",
       "nameAr": "باينري (كارول دانفرز)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6f/Uncanny_X-Men_Vol_1_164_Textless.jpg/revision/latest?cb=20260726223737",
@@ -7213,6 +7350,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "warbird",
+      "affiliation": ["Avengers", "Kree"],
       "nameEn": "Warbird",
       "nameAr": "واربيرد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/25/Carol_Danvers_%28Earth-616%29_from_Avengers_Vol_3_70_001.jpg/revision/latest?cb=20210410092745",
@@ -7256,6 +7394,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "colossus": [
     {
       "slug": "phoenix-five",
+      "affiliation": ["X-Men"],
       "category": "antivillain",
       "nameEn": "Phoenix Five Colossus",
       "nameAr": "كولوسس من خماسي الفينيكس",
@@ -7294,6 +7433,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "juggernaut",
+      "affiliation": ["X-Men"],
       "nameEn": "Colossus as the Juggernaut",
       "nameAr": "كولوسس الجاغرنوت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/Uncanny_X-Men_Vol_1_543_Textless.jpg/revision/latest?cb=20110821003820",
@@ -7333,6 +7473,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "cyclops": [
     {
       "slug": "phoenix-five",
+      "affiliation": ["X-Men"],
       "category": "antivillain",
       "nameEn": "Phoenix Five Cyclops",
       "nameAr": "سايكلوبس من خماسي الفينيكس",
@@ -7375,6 +7516,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "dark-phoenix",
+      "affiliation": [],
       "category": "villain",
       "nameEn": "Dark Phoenix Cyclops",
       "nameAr": "سايكلوبس الفينيكس المظلم",
@@ -7419,6 +7561,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "daredevil": [
     {
       "slug": "shadowland",
+      "affiliation": ["The Hand"],
       "category": "villain",
       "nameEn": "Shadowland Daredevil",
       "nameAr": "ديرديفل أرض الظلال",
@@ -7461,6 +7604,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "god-without-fear",
+      "affiliation": [],
       "nameEn": "God Without Fear",
       "nameAr": "الإله الذي لا يعرف الخوف",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/22/War_of_the_Realms_Vol_1_3_Young_Guns_Variant_Textless.jpg/revision/latest?cb=20190220202027",
@@ -7502,6 +7646,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "hand-of-god",
+      "affiliation": [],
       "nameEn": "Daredevil, Hand of God",
       "nameAr": "ديرديفل، يد الله",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d8/Matthew_Murdock_%28Earth-616%29_from_Daredevil_Vol_7_12_001.jpg/revision/latest?cb=20230707041933",
@@ -7592,11 +7737,12 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "kills-the-marvel-universe",
+      "affiliation": [],
       "category": "villain",
       "nameEn": "Deadpool Kills the Marvel Universe",
       "nameAr": "ديدبول يقتل عالم مارفل",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9a/Deadpool_Kills_the_Marvel_Universe_Vol_1_1_Textless.jpg/revision/latest?cb=20120517034104",
-      "species": "Mutant",
+      "species": "Mutate",
       "powers": [
         {
           "en": "Wade's healing factor, blades and guns",
@@ -7683,6 +7829,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "weapon-xi",
+      "affiliation": ["Weapon X"],
       "category": "villain",
       "nameEn": "Weapon XI",
       "nameAr": "السلاح الحادي عشر",
@@ -7971,6 +8118,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "back-in-black",
+      "affiliation": [],
       "nameEn": "Deadpool: Back in Black",
       "nameAr": "ديدبول بالأسود",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c8/Deadpool_Back_in_Black_Vol_1_1_Textless.jpg/revision/latest?cb=20160725205555",
@@ -8051,6 +8199,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "doctor-doom": [
     {
       "slug": "god-emperor",
+      "affiliation": ["Magic"],
       "nameEn": "God Emperor Doom",
       "nameAr": "الإمبراطور الإله دووم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/16/Secret_Wars_Vol_1_4_Textless.jpg/revision/latest?cb=20191224161630",
@@ -8092,6 +8241,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infamous-iron-man",
+      "affiliation": ["Magic"],
       "category": "antihero",
       "nameEn": "Infamous Iron Man",
       "nameAr": "الرجل الحديدي سيّئ السمعة",
@@ -8134,6 +8284,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "sorcerer-supreme",
+      "affiliation": ["Magic"],
       "nameEn": "Doom, Sorcerer Supreme",
       "nameAr": "دووم، الساحر الأعظم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3f/Victor_von_Doom_%28Earth-616%29_from_Blood_Hunt_Vol_1_5_003.jpg/revision/latest?cb=20260220202354",
@@ -8177,6 +8328,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "doctor-strange": [
     {
       "slug": "strange-supreme",
+      "affiliation": ["Masters of the Mystic Arts", "Magic", "Guardians of the Multiverse"],
       "category": "antivillain",
       "nameEn": "Strange Supreme",
       "nameAr": "سترينج الأعظم",
@@ -8218,6 +8370,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "sinister-strange",
+      "affiliation": ["Masters of the Mystic Arts", "Magic"],
       "category": "villain",
       "nameEn": "Sinister Strange",
       "nameAr": "سترينج الشرير",
@@ -8260,6 +8413,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "drax": [
     {
       "slug": "classic",
+      "affiliation": [],
       "nameEn": "Classic Drax the Destroyer",
       "nameAr": "دراكس المدمّر الكلاسيكي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ae/Arthur_Douglas_%28Earth-616%29_from_Official_Handbook_of_the_Marvel_Universe_Vol_2_17_0001.jpg/revision/latest?cb=20111020074655",
@@ -8301,6 +8455,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "annihilation",
+      "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Annihilation Drax",
       "nameAr": "دراكس حرب الإبادة",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ec/Drax_the_Destroyer_Vol_1_4_Textless.jpg/revision/latest?cb=20130222211439",
@@ -8342,6 +8497,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infinity-watch",
+      "affiliation": [],
       "nameEn": "Drax, Keeper of the Power Gem",
       "nameAr": "دراكس حارس حجر القوة",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0d/Drax_Vol_1_2_Marvel_%2792_Variant_Textless.jpg/revision/latest?cb=20150917021745",
@@ -8385,6 +8541,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "emma-frost": [
     {
       "slug": "phoenix-five",
+      "affiliation": ["X-Men"],
       "category": "antivillain",
       "nameEn": "Phoenix Five Emma Frost",
       "nameAr": "إيما فروست من خماسي الفينيكس",
@@ -8429,6 +8586,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "flash-thompson": [
     {
       "slug": "agent-venom",
+      "affiliation": ["New Warriors", "Avengers"],
       "category": "hero",
       "nameEn": "Agent Venom",
       "nameAr": "الوكيل فينوم",
@@ -8475,6 +8633,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "franklin-richards": [
     {
       "slug": "adult",
+      "affiliation": ["Fantastic Four"],
       "nameEn": "Adult Franklin Richards",
       "nameAr": "فرانكلين ريتشاردز البالغ",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/20/Franklin_Richards_%28Earth-10774%29_from_Fantastic_Four_Vol_3_574_001.jpg/revision/latest?cb=20231114222423",
@@ -8516,6 +8675,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "psi-lord",
+      "affiliation": [],
       "nameEn": "Psi-Lord",
       "nameAr": "ساي لورد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/43/Franklin_Richards_%28Earth-6311%29_from_Marvel_Masterpieces_%28Trading_Cards%29_1996_001.jpg/revision/latest?cb=20160615050307",
@@ -8559,6 +8719,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "galactus": [
     {
       "slug": "lifebringer",
+      "affiliation": ["Cosmic entities"],
       "category": "hero",
       "nameEn": "Galactus the Lifebringer",
       "nameAr": "جالاكتوس واهب الحياة",
@@ -8602,7 +8763,62 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "gamora": [
     {
+      "slug": "what-if",
+      "nameEn": "Gamora, Destroyer of Thanos",
+      "nameAr": "جامورا، قاتلة ثانوس",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d7/Gamora_-_Sakaarian_Iron_Man_Infobox.png/revision/latest?cb=20231021045255",
+      "category": "hero",
+      "species": "Zehoberei",
+      "powers": [
+        {
+          "en": "Killed Thanos and took his armour",
+          "ar": "قتلت ثانوس وأخذت درعه"
+        },
+        {
+          "en": "His double-edged sword cuts vibranium",
+          "ar": "سيفه ذو الحدّين يقطع الفيبرانيوم"
+        },
+        {
+          "en": "The Infinity Crusher, made to destroy the Stones",
+          "ar": "ساحقة الإنفينيتي المصنوعة لتدمير الأحجار"
+        },
+        {
+          "en": "Superhuman strength, speed and reflexes",
+          "ar": "قوة وسرعة وردود فعل خارقة"
+        }
+      ],
+      "origin": {
+        "en": "In her universe Tony Stark flew out of the wormhole and crashed on Sakaar. Gamora came to kill him and left as his friend, and together they turned on her father. She killed Thanos, put on his armour, and the Watcher chose her to face Ultron.",
+        "ar": "في كونها خرج توني ستارك من الثقب الدودي ليتحطم على ساكار. جاءت جامورا لتقتله فغادرت صديقةً له، وانقلبا معًا على والدها. قتلت ثانوس ولبست درعه، ثم اختارها المراقب لمواجهة ألترون."
+      },
+      "titles": [
+        "what-if-s1",
+        "what-if-s2"
+      ],
+      "placement": {
+        "above": "gamora"
+      },
+      "affiliation": [
+        "Guardians of the Multiverse"
+      ],
+      "related": [
+        {
+          "id": "iron-man",
+          "kind": "ally"
+        },
+        {
+          "id": "thanos",
+          "kind": "enemy"
+        },
+        {
+          "id": "ultron",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
       "slug": "infinity",
+      "affiliation": [],
       "category": "antivillain",
       "nameEn": "Infinity Gamora",
       "nameAr": "جامورا وأحجار اللانهاية",
@@ -8651,6 +8867,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "king-of-hell",
+      "affiliation": ["Midnight Sons"],
       "nameEn": "Johnny Blaze, King of Hell",
       "nameAr": "جوني بليز ملك الجحيم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a2/Johnathon_Blaze_%28Earth-616%29_from_Doctor_Strange_Damnation_Vol_1_4_001.jpg/revision/latest?cb=20180429034225",
@@ -8694,6 +8911,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "gorr": [
     {
       "slug": "god-butcher",
+      "affiliation": [],
       "nameEn": "Gorr the God Butcher, at his peak",
       "nameAr": "غور ذابح الآلهة في أوج قوته",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/09/Gorr_%28Earth-616%29_and_All-Black_%28Symbiote%29_%28Earth-616%29_from_Thor_God_of_Thunder_Vol_1_9_001.jpg/revision/latest?cb=20200709050734",
@@ -8735,6 +8953,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "necroverse",
+      "affiliation": [],
       "nameEn": "Gorr, All-Black the Necroverse",
       "nameAr": "غور، السواد المطلق كونُ الموت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4d/Gorr_%28Earth-616%29_from_King_Thor_Vol_1_1_001.jpg/revision/latest?cb=20210702214444",
@@ -8778,6 +8997,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "groot": [
     {
       "slug": "baby-groot",
+      "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Baby Groot",
       "nameAr": "جروت الصغير",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8f/Groot_%28Earth-199999%29_from_Guardians_of_the_Galaxy_Vol._2_%28film%29_002.png/revision/latest?cb=20170503200256",
@@ -8820,6 +9040,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "teen-groot",
+      "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Teen Groot",
       "nameAr": "جروت المراهق",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bc/Groot_%28Earth-199999%29_from_Avengers_Infinity_War_poster_024.jpg/revision/latest?cb=20180531234309",
@@ -8861,6 +9082,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "grown-groot",
+      "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Grown Groot",
       "nameAr": "جروت البالغ",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a2/Groot_II_%28Earth-199999%29_from_Guardians_of_the_Galaxy_Vol._3_%28film%29_001.jpeg/revision/latest?cb=20230425131100",
@@ -8905,6 +9127,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "giant-groot",
+      "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Giant Groot",
       "nameAr": "جروت العملاق",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/55/Groot_II_%28Earth-199999%29_from_Guardians_of_the_Galaxy_Vol._3_%28film%29_002.jpg/revision/latest?cb=20250617202006",
@@ -8946,6 +9169,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "hela": [
     {
       "slug": "queen-in-black",
+      "affiliation": ["Asgard", "Gods"],
       "nameEn": "Hela, Queen in Black",
       "nameAr": "هيلا، الملكة السوداء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/90/Queen_in_Black_Vol_1_1_Campbell_Virgin_Variant.jpg/revision/latest?cb=20260803174757",
@@ -8987,6 +9211,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "queen-of-hel",
+      "affiliation": ["Asgard", "Gods"],
       "nameEn": "Hela, Queen of Hel (comics)",
       "nameAr": "هيلا، ملكة هيل (القصص المصورة)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0a/Hela_%28Earth-616%29_from_Marvel_Fanfare_Vol_1_20_001.jpg/revision/latest?cb=20251127174121",
@@ -9088,6 +9313,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "hulk": [
     {
       "slug": "world-breaker",
+      "affiliation": ["Hulks"],
       "category": "antihero",
       "nameEn": "World Breaker Hulk",
       "nameAr": "هالك محطّم العوالم",
@@ -9130,6 +9356,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "immortal-hulk",
+      "affiliation": ["Hulks"],
       "category": "antihero",
       "nameEn": "Immortal Hulk",
       "nameAr": "هالك الخالد",
@@ -9172,6 +9399,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "professor-hulk",
+      "affiliation": ["Avengers (MCU)", "Hulks"],
       "nameEn": "Professor Hulk",
       "nameAr": "البروفيسور هالك",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Bruce_Banner_%28Earth-199999%29_from_Avengers_Endgame_promotional_art_001.jpg/revision/latest?cb=20190504203933",
@@ -9217,6 +9445,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "grey-hulk",
+      "affiliation": ["Hulks"],
       "category": "antihero",
       "nameEn": "Grey Hulk (Joe Fixit)",
       "nameAr": "هالك الرمادي (جو فيكسِت)",
@@ -9315,6 +9544,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "host-of-the-one-below-all",
+      "affiliation": ["Hulks"],
       "category": "villain",
       "nameEn": "Hulk, Host of the One Below All",
       "nameAr": "هالك، وعاء الواحد تحت الجميع",
@@ -9359,6 +9589,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "iceman": [
     {
       "slug": "unleashed",
+      "affiliation": ["X-Men"],
       "nameEn": "Iceman Unleashed",
       "nameAr": "آيسمان بلا قيود",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/50/Astonishing_X-Men_Vol_3_62_Textless.jpg/revision/latest?cb=20130214181942",
@@ -9402,6 +9633,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "iron-fist": [
     {
       "slug": "immortal-iron-fist",
+      "affiliation": ["Avengers"],
       "nameEn": "The Immortal Iron Fist",
       "nameAr": "آيرون فيست الخالد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3e/Immortal_Iron_Fist_Vol_1_1_Textless.jpg/revision/latest?cb=20070206134031",
@@ -9443,6 +9675,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ghost-fist",
+      "affiliation": [],
       "nameEn": "Ghost Fist",
       "nameAr": "قبضة الشبح",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b8/Undead_Iron_Fist_Vol_1_1_Textless.jpg/revision/latest?cb=20250823030912",
@@ -9486,6 +9719,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "iron-man": [
     {
       "slug": "superior-iron-man",
+      "affiliation": [],
       "category": "villain",
       "nameEn": "Superior Iron Man",
       "nameAr": "الرجل الحديدي المتفوّق",
@@ -9528,6 +9762,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "extremis",
+      "affiliation": ["Avengers"],
       "nameEn": "Extremis Iron Man",
       "nameAr": "الرجل الحديدي بإكستريميس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bf/Iron_Man_Extremis_TPB_Vol_1_1_Granov_Variant_Textless.jpg/revision/latest?cb=20170618182846",
@@ -9565,6 +9800,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "godkiller",
+      "affiliation": ["Avengers"],
       "nameEn": "Godkiller Iron Man",
       "nameAr": "الرجل الحديدي قاتل الآلهة",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/98/Iron_Man_Armor_Model_61_from_Avengers_Vol_8_6_001.jpg/revision/latest?cb=20191227012449",
@@ -9665,6 +9901,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "jean-grey": [
     {
       "slug": "dark-phoenix",
+      "affiliation": [],
       "category": "villain",
       "nameEn": "Dark Phoenix",
       "nameAr": "العنقاء المظلمة",
@@ -9707,6 +9944,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "phoenix",
+      "affiliation": ["X-Men"],
       "nameEn": "Phoenix",
       "nameAr": "العنقاء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8f/X-Men_Vol_5_19_JTC_Exclusive_Green_Phoenix_Negative_Space_Variant.jpg/revision/latest?cb=20210819234304",
@@ -9750,6 +9988,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "white-phoenix",
+      "affiliation": [],
       "nameEn": "White Phoenix of the Crown",
       "nameAr": "العنقاء البيضاء صاحبة التاج",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/97/X-Men_Vol_5_19_JTC_Exclusive_White_Phoenix_of_the_Crown_Negative_Space_Variant.jpg/revision/latest?cb=20210819234325",
@@ -9797,6 +10036,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "victor-timely",
+      "affiliation": [],
       "category": "supporting",
       "nameEn": "Victor Timely",
       "nameAr": "فيكتور تايملي",
@@ -9838,6 +10078,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "immortus",
+      "affiliation": [],
       "category": "antivillain",
       "nameEn": "Immortus",
       "nameAr": "إيمورتس",
@@ -9882,6 +10123,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "iron-lad",
+      "affiliation": ["Young Avengers"],
       "category": "hero",
       "nameEn": "Iron Lad",
       "nameAr": "آيرون لاد",
@@ -9924,6 +10166,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "rama-tut",
+      "affiliation": [],
       "nameEn": "Rama-Tut",
       "nameAr": "راما توت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5b/Nathaniel_Richards_%28Rama-Tut%29_%28Earth-6311%29_from_Avengers_Vol_7_4_001.jpg/revision/latest?cb=20170202083006",
@@ -9965,6 +10208,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "scarlet-centurion",
+      "affiliation": [],
       "nameEn": "Scarlet Centurion",
       "nameAr": "القائد القرمزي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/12/Nathaniel_Richards_%28Scarlet_Centurion%29_%28Earth-6311%29_from_Official_Handbook_of_the_Marvel_Universe_Update_%2789_Vol_1_6_001.jpg/revision/latest?cb=20180106194955",
@@ -10008,6 +10252,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "legion": [
     {
       "slug": "dan-stevens",
+      "affiliation": [],
       "nameEn": "Legion (Dan Stevens)",
       "nameAr": "ليجن (دان ستيفنز)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7b/David_Haller_%28Earth-17040%29.jpg/revision/latest?cb=20251222182051",
@@ -10061,6 +10306,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "god-mutant",
+      "affiliation": [],
       "nameEn": "Legion, the God-Mutant",
       "nameAr": "ليجن، المتحوّل الإله",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5e/New_Mutants_Vol_3_21_Textless.jpg/revision/latest?cb=20111202164532",
@@ -10108,6 +10354,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "force-warrior",
+      "affiliation": [],
       "nameEn": "Legion, Force Warrior (Age of X)",
       "nameAr": "ليجن، محارب القوة (عصر إكس)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e9/David_Haller_%28Earth-11326%29_from_X-Men_Legacy_Vol_1_245_0001.jpg/revision/latest?cb=20110226202020",
@@ -10146,6 +10393,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "evolution",
+      "affiliation": [],
       "nameEn": "Legion (X-Men: Evolution)",
       "nameAr": "ليجن (إكس مِن: التطوّر)",
       "image": "/art/legion-evolution.jpg",
@@ -10185,6 +10433,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "sentinel-one",
+      "affiliation": [],
       "nameEn": "Legion, Sentinel One (Ultimate Universe)",
       "nameAr": "ليجن، سنتينل ون (عالم ألتيميت)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/73/David_Haller_%28Earth-6160%29_from_Ultimate_Wolverine_Vol_1_9_001.jpg/revision/latest?cb=20251211114238",
@@ -10317,6 +10566,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "god-of-stories",
+      "affiliation": ["Asgard", "Gods", "Magic", "Loki variants"],
       "category": "hero",
       "nameEn": "God of Stories Loki",
       "nameAr": "لوكي إله الحكايات",
@@ -10369,6 +10619,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "king-loki",
+      "affiliation": ["Asgard", "Gods", "Magic", "Loki variants"],
       "category": "villain",
       "nameEn": "King Loki",
       "nameAr": "الملك لوكي",
@@ -10755,6 +11006,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "magik": [
     {
       "slug": "darkchylde",
+      "affiliation": ["New Mutants"],
       "category": "villain",
       "nameEn": "Darkchylde",
       "nameAr": "داركتشايلد",
@@ -10797,6 +11049,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "phoenix-five",
+      "affiliation": ["X-Men"],
       "category": "antivillain",
       "nameEn": "Phoenix Five Magik",
       "nameAr": "ماجيك من خماسي الفينيكس",
@@ -10841,6 +11094,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "magneto": [
     {
       "slug": "ultimate-magneto",
+      "affiliation": ["Brotherhood"],
       "category": "villain",
       "nameEn": "Ultimate Magneto",
       "nameAr": "ألتيميت ماغنيتو",
@@ -10879,6 +11133,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "horseman-of-apocalypse",
+      "affiliation": [],
       "category": "villain",
       "nameEn": "Magneto, Horseman of Apocalypse",
       "nameAr": "ماغنيتو، فارس أبوكاليبس",
@@ -10921,6 +11176,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "miles-morales": [
     {
       "slug": "captain-universe",
+      "affiliation": [],
       "nameEn": "Captain Universe Miles",
       "nameAr": "مايلز كابتن يونيفرس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/00/Enigma_Force_%28Earth-616%29_and_Miles_Morales_%28Earth-1610%29_from_Spider-Geddon_Vol_1_5_001.jpg/revision/latest?cb=20181220053454",
@@ -10962,6 +11218,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "vampire",
+      "affiliation": [],
       "nameEn": "Vampire Miles Morales",
       "nameAr": "مايلز موراليس مصاص الدماء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b5/Blood_Hunters_Vol_2_1_Textless.jpg/revision/latest?cb=20240804134622",
@@ -11009,6 +11266,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "beyonder-powered",
+      "affiliation": ["Fantastic Four"],
       "nameEn": "Beyonder-Powered Reed",
       "nameAr": "ريد بقوة البيوندرز",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3a/Secret_Wars_Vol_1_9_Textless.jpg/revision/latest?cb=20191224163521",
@@ -11052,6 +11310,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "mister-sinister": [
     {
       "slug": "celestial",
+      "affiliation": [],
       "nameEn": "Mister Sinister, Celestial-powered",
       "nameAr": "مستر سِنِستر بقوة السماويين",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5e/Uncanny_X-Men_Vol_2_2_Textless.jpg/revision/latest?cb=20180224020225",
@@ -11093,6 +11352,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "moira-engine",
+      "affiliation": [],
       "nameEn": "Mister Sinister and the Moira Engine",
       "nameAr": "مستر سِنِستر ومحرّك مويرا",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7e/Sins_of_Sinister_Vol_1_1_Checchetto_Variant_Textless.jpg/revision/latest?cb=20240526091013",
@@ -11136,6 +11396,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "moon-knight": [
     {
       "slug": "mr-knight",
+      "affiliation": [],
       "nameEn": "Mr. Knight",
       "nameAr": "مستر نايت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/53/Marc_Spector_%28Earth-616%29_from_Moon_Knight_Vol_7_1_001.jpg/revision/latest?cb=20140306002600",
@@ -11175,6 +11436,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "age-of-khonshu",
+      "affiliation": [],
       "nameEn": "Moon Knight (Age of Khonshu)",
       "nameAr": "موون نايت (عصر خونشو)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b7/Marc_Spector_%28Earth-616%29_from_Avengers_Vol_8_36_002.jpg/revision/latest?cb=20210406182742",
@@ -11218,6 +11480,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "namor": [
     {
       "slug": "phoenix-five",
+      "affiliation": ["X-Men", "Talokanil"],
       "category": "antivillain",
       "nameEn": "Phoenix Five Namor",
       "nameAr": "نامور من خماسي الفينيكس",
@@ -11262,6 +11525,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "odin": [
     {
       "slug": "destroyer",
+      "affiliation": ["Asgard", "Gods"],
       "nameEn": "Odin in the Destroyer",
       "nameAr": "أودين في درع المدمّر",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c0/Destroyer_%28Enchanted_Armor%29_from_Marvel_Rivals_001.jpg/revision/latest?cb=20250823090500",
@@ -11305,6 +11569,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "pepper-potts": [
     {
       "slug": "rescue",
+      "affiliation": ["Avengers (MCU)", "Stark Industries"],
       "category": "hero",
       "nameEn": "Rescue",
       "nameAr": "ريسكيو",
@@ -11351,6 +11616,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "phyla-vell": [
     {
       "slug": "quasar",
+      "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Quasar (Phyla-Vell)",
       "nameAr": "كوازار (فيلا-فيل)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/81/Annihilation_Conquest_Prologue_Vol_1_1_Textless.jpg/revision/latest?cb=20150214040608",
@@ -11392,6 +11658,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "captain-marvel",
+      "affiliation": [],
       "nameEn": "Captain Marvel (Phyla-Vell)",
       "nameAr": "كابتن مارفل (فيلا-فيل)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/56/Phyla-Vell_%28Earth-616%29_from_Captain_Marvel_Vol_5_21_001.jpg/revision/latest?cb=20220905094045",
@@ -11433,6 +11700,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "martyr",
+      "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Martyr (Phyla-Vell)",
       "nameAr": "الشهيدة (فيلا-فيل)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/74/Guardians_of_the_Galaxy_Vol_2_12_Textless.jpg/revision/latest?cb=20241217110042",
@@ -11476,6 +11744,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "polaris": [
     {
       "slug": "pestilence",
+      "affiliation": [],
       "category": "villain",
       "nameEn": "Polaris, Horseman of Pestilence",
       "nameAr": "بولاريس، فارسة الوباء",
@@ -11524,6 +11793,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "logan",
+      "affiliation": [],
       "nameEn": "Charles Xavier (Logan)",
       "nameAr": "تشارلز إكزافييه (لوغان)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3b/Charles_Xavier_%28Earth-17315%29_from_Logan_%28film%29_002.jpg/revision/latest?cb=20200815160711",
@@ -11563,6 +11833,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "illuminati",
+      "affiliation": ["Illuminati"],
       "nameEn": "Professor X (Illuminati)",
       "nameAr": "بروفيسور إكس (الإلوميناتي)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6b/Charles_Xavier_%28Earth-838%29_from_Doctor_Strange_in_the_Multiverse_of_Madness_003.png/revision/latest?cb=20220908222425",
@@ -11608,6 +11879,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "war-machine",
+      "affiliation": [],
       "nameEn": "Punisher in the War Machine Armor",
       "nameAr": "المعاقب بدرع آلة الحرب",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/59/Punisher_Vol_11_218_Textless.jpg/revision/latest?cb=20170823112706",
@@ -11649,6 +11921,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "franken-castle",
+      "affiliation": [],
       "nameEn": "Franken-Castle",
       "nameAr": "فرانكن كاسل",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/37/Punisher_Vol_8_11_Textless.jpg/revision/latest?cb=20100406100256",
@@ -11690,6 +11963,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "fist-of-the-beast",
+      "affiliation": ["The Hand"],
       "nameEn": "Punisher, Fist of the Beast",
       "nameAr": "المعاقب، قبضة الوحش",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/00/Punisher_Vol_13_1_Eastside_Comics_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20220224234102",
@@ -11733,6 +12007,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "quicksilver": [
     {
       "slug": "son-of-m",
+      "affiliation": [],
       "category": "antihero",
       "nameEn": "Quicksilver, Son of M",
       "nameAr": "كويك سيلفر، ابن إم",
@@ -11777,6 +12052,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "red-skull": [
     {
       "slug": "red-onslaught",
+      "affiliation": [],
       "nameEn": "Red Onslaught",
       "nameAr": "أونسلوت الأحمر",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/97/Avengers_%26_X-Men_AXIS_Vol_1_1_Young_Guns_Variant_Textless.jpg/revision/latest?cb=20140915204905",
@@ -11818,6 +12094,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "stonekeeper",
+      "affiliation": [],
       "nameEn": "Red Skull, Keeper of the Soul Stone",
       "nameAr": "الجمجمة الحمراء، حارس حجر الروح",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/22/Johann_Schmidt_%28Earth-199999%29_from_Avengers_Infinity_War_001.png/revision/latest?cb=20220205171943",
@@ -11862,6 +12139,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "cosmic-cube",
+      "affiliation": ["HYDRA"],
       "nameEn": "Red Skull with the Cosmic Cube",
       "nameAr": "الجمجمة الحمراء والمكعب الكوني",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d5/Bring_on_the_Bad_Guys_Red_Skull_Vol_1_1_Iconic_Variant.jpg/revision/latest?cb=20250816164016",
@@ -11905,6 +12183,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "richard-rider": [
     {
       "slug": "human-rocket",
+      "affiliation": ["Nova Corps"],
       "nameEn": "Nova, the Human Rocket",
       "nameAr": "نوفا الصاروخ البشري",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/67/Nova_Vol_1_1_Textless.jpg/revision/latest?cb=20190724191730",
@@ -11948,6 +12227,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "rogue": [
     {
       "slug": "one-woman-army",
+      "affiliation": ["X-Men"],
       "nameEn": "Rogue, One-Woman Army",
       "nameAr": "روغ، جيش في امرأة واحدة",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d1/X-Treme_X-Men_Vol_1_14_Textless.jpg/revision/latest?cb=20081116053945",
@@ -11985,6 +12265,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "wonder-man-powers",
+      "affiliation": ["X-Men", "Avengers"],
       "nameEn": "Rogue, with Wonder Man's Powers",
       "nameAr": "روغ بقوى وندر مان",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/25/Rogue_%28Anna_Marie%29_%28Earth-616%29_from_Uncanny_Avengers_Vol_3_9_001.jpg/revision/latest?cb=20160521231906",
@@ -12028,6 +12309,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "scarlet-witch": [
     {
       "slug": "house-of-m",
+      "affiliation": ["Magic"],
       "nameEn": "House of M Scarlet Witch",
       "nameAr": "الساحرة القرمزية في «بيت إم»",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/71/House_of_M_Vol_1_1_Quesada_Variant_Textless.jpg/revision/latest?cb=20240712030141",
@@ -12069,6 +12351,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "darkhold",
+      "affiliation": ["Magic"],
       "category": "villain",
       "nameEn": "Darkhold Scarlet Witch",
       "nameAr": "ساحرة الداركهولد",
@@ -12172,6 +12455,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "sentry": [
     {
       "slug": "the-void",
+      "affiliation": [],
       "category": "villain",
       "nameEn": "The Void",
       "nameAr": "الفراغ",
@@ -12216,6 +12500,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "void-sentry",
+      "affiliation": [],
       "category": "villain",
       "nameEn": "Void Sentry",
       "nameAr": "الحارس الفراغ",
@@ -12260,6 +12545,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "shang-chi": [
     {
       "slug": "phoenix",
+      "affiliation": [],
       "nameEn": "Phoenix Shang-Chi",
       "nameAr": "شانغ تشي العنقاء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/fa/Zheng_Shang-Chi_%28Earth-616%29_from_Avengers_Vol_8_42_001.jpg/revision/latest?cb=20210412000705",
@@ -12301,6 +12587,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "avenger",
+      "affiliation": ["Avengers"],
       "nameEn": "Shang-Chi, the Avenger",
       "nameAr": "شانغ تشي المنتقم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4f/Avengers_World_Vol_1_3_Textless.jpg/revision/latest?cb=20131113174156",
@@ -12344,6 +12631,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "she-hulk": [
     {
       "slug": "savage",
+      "affiliation": ["Hulks", "Avengers"],
       "nameEn": "Savage She-Hulk",
       "nameAr": "شي هالك المتوحشة",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/be/Jennifer_Walters_%28Earth-616%29_from_Avengers_Vol_8_4_cover_001.jpg/revision/latest?cb=20180920040815",
@@ -12381,6 +12669,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "grey",
+      "affiliation": ["Hulks"],
       "nameEn": "Grey She-Hulk",
       "nameAr": "شي هالك الرمادية",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/22/Hulk_Vol_4_5_Textless.jpg/revision/latest?cb=20170124204117",
@@ -12420,6 +12709,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "silver-surfer": [
     {
       "slug": "black",
+      "affiliation": ["Cosmic entities", "Heralds of Galactus"],
       "nameEn": "Silver Surfer Black",
       "nameAr": "السيلفر سيرفر الأسود",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7a/Silver_Surfer_Black_Vol_1_5_Textless.jpg/revision/latest?cb=20190828175739",
@@ -12461,6 +12751,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "fallen-one",
+      "affiliation": ["Cosmic entities", "Heralds of Galactus"],
       "nameEn": "Silver Surfer, the Fallen One",
       "nameAr": "السيلفر سيرفر، الساقط",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c9/Norrin_Radd_%28Earth-TRN666%29_from_Thanos_Vol_2_15_001.jpg/revision/latest?cb=20180304042705",
@@ -12502,6 +12793,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "annihilation",
+      "affiliation": ["Cosmic entities", "Heralds of Galactus"],
       "nameEn": "Silver Surfer (Annihilation)",
       "nameAr": "السيلفر سيرفر (الإبادة)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/02/Annihilation_Silver_Surfer_Vol_1_3_Textless.jpg/revision/latest?cb=20200906200733",
@@ -12545,6 +12837,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "skaar": [
     {
       "slug": "son-of-sakaar",
+      "affiliation": ["Hulks"],
       "nameEn": "Skaar, Son of Sakaar",
       "nameAr": "سكار، ابن ساكار",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/1e/Skaar_Son_of_Hulk_Vol_1_1_Pagulayan_Variant_Textless.jpg/revision/latest?cb=20221018055630",
@@ -12600,6 +12893,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "symbiote",
+      "affiliation": [],
       "nameEn": "Symbiote Spider-Man",
       "nameAr": "سبايدر مان بالبدلة السوداء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5a/Symbiote_Spider-Man_Vol_1_2_Textless.jpg/revision/latest?cb=20190314210437",
@@ -12650,6 +12944,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "iron-spider",
+      "affiliation": ["Avengers (MCU)"],
       "nameEn": "Iron Spider",
       "nameAr": "العنكبوت الحديدي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/40/Amazing_Spider-Man_Vol_2_529_Textless.jpg/revision/latest?cb=20251015140959",
@@ -12699,6 +12994,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "cosmic",
+      "affiliation": ["Avengers"],
       "nameEn": "Cosmic Spider-Man",
       "nameAr": "سبايدر مان الكوني",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ee/Spectacular_Spider-Man_Vol_1_158.jpg/revision/latest?cb=20251207200821",
@@ -12793,6 +13089,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "six-arms",
+      "affiliation": [],
       "nameEn": "Six-Armed Spider-Man",
       "nameAr": "سبايدر مان بستة أذرع",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/36/Peter_Parker_%28Earth-616%29_with_six_arms_from_Amazing_Spider-Man_Vol_1_100.jpg/revision/latest?cb=20150713182041",
@@ -12828,6 +13125,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "man-spider",
+      "affiliation": [],
       "nameEn": "Man-Spider",
       "nameAr": "مان سبايدر",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4b/Savage_Spider-Man_Vol_1_2_Sandoval_Variant_Textless.jpg/revision/latest?cb=20240627105159",
@@ -12867,6 +13165,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "the-other",
+      "affiliation": ["Avengers"],
       "nameEn": "Spider-Man, after The Other",
       "nameAr": "سبايدر مان بعد «الآخر»",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/88/Marvel_Knights_Spider-Man_Vol_1_22_Textless.jpg/revision/latest?cb=20121228204906",
@@ -12919,6 +13218,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "celestial",
+      "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Celestial Star-Lord",
       "nameAr": "ستار لورد السماوي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c4/Peter_Quill_%28Earth-199999%29_and_Ego_%28Earth-199999%29_from_Guardians_of_the_Galaxy_Vol._2_%28film%29_002.png/revision/latest?cb=20230415000058",
@@ -13121,6 +13421,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "storm": [
     {
       "slug": "goddess-of-thunder",
+      "affiliation": ["X-Men", "Gods"],
       "nameEn": "Storm, Goddess of Thunder",
       "nameAr": "ستورم، إلهة الرعد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9b/Ororo_Munroe_%28Earth-616%29_from_X-Men_Gold_Vol_2_25_001.jpg/revision/latest?cb=20180408063114",
@@ -13158,6 +13459,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mohawk",
+      "affiliation": ["X-Men"],
       "nameEn": "Mohawk Storm (powerless)",
       "nameAr": "ستورم بقصّة الموهوك (بلا قوى)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/67/Uncanny_X-Men_Vol_1_201.jpg/revision/latest?cb=20180406023050",
@@ -13244,6 +13546,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "thanos": [
     {
       "slug": "infinity-gauntlet",
+      "affiliation": ["Titans"],
       "nameEn": "Thanos with the Infinity Gauntlet (comics)",
       "nameAr": "ثانوس بقفاز اللانهاية (القصص المصورة)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/95/Thanos_Legacy_Vol_1_1_NYCC_2018_Exclusive_Variant_Textless.jpg/revision/latest?cb=20180928224000",
@@ -13281,6 +13584,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infinity-war",
+      "affiliation": ["Titans"],
       "nameEn": "Thanos with the Infinity Gauntlet (MCU)",
       "nameAr": "ثانوس بقفاز اللانهاية (عالم مارفل السينمائي)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bc/Thanos_%28Earth-199999%29_from_Avengers_Infinity_War_-_The_Official_Movie_Special_001.jpg/revision/latest?cb=20180501065444",
@@ -13320,6 +13624,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "heart-of-the-universe",
+      "affiliation": ["Titans"],
       "nameEn": "Thanos with the Heart of the Universe",
       "nameAr": "ثانوس بقلب الكون",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6f/Marvel_Universe_The_End_Vol_1_1_Textless.jpg/revision/latest?cb=20220718015852",
@@ -13363,6 +13668,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "rune-king",
+      "affiliation": ["Asgard", "Gods"],
       "nameEn": "Rune King Thor",
       "nameAr": "ثور ملك الرونات",
       "image": "/art/rune-king-thor.jpg",
@@ -13404,6 +13710,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "king-thor",
+      "affiliation": ["Asgard", "Gods"],
       "nameEn": "King Thor",
       "nameAr": "الملك ثور",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/43/Battleworld_Vol_1_4_King_Thor_Variant_Textless.jpg/revision/latest?cb=20260811033740",
@@ -13445,6 +13752,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "unworthy-thor",
+      "affiliation": ["Avengers", "Asgard", "Gods"],
       "nameEn": "Unworthy Thor",
       "nameAr": "ثور غير الجدير",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/Unworthy_Thor_Vol_1_1_Textless.jpg/revision/latest?cb=20160823165804",
@@ -14080,6 +14388,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "venom": [
     {
       "slug": "king-in-black",
+      "affiliation": ["Symbiotes"],
       "nameEn": "King in Black Venom",
       "nameAr": "فينوم ملك السواد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d0/King_in_Black_Vol_1_5_Spoiler_Variant_Textless.jpg/revision/latest?cb=20210409185401",
@@ -14131,6 +14440,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "westview-vision",
+      "affiliation": [],
       "nameEn": "Westview Vision",
       "nameAr": "فيجن ويستفيو",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/58/Vision_%28Construct%29_%28Earth-199999%29_from_WandaVision_Season_1_7_002.jpg/revision/latest?cb=20210306124309",
@@ -14176,6 +14486,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "wiccan": [
     {
       "slug": "demiurge",
+      "affiliation": ["Young Avengers", "Magic"],
       "nameEn": "Wiccan, the Demiurge",
       "nameAr": "ويكان، الديميورغ",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/1d/William_Kaplan_%28Earth-616%29_from_Young_Avengers_Vol_2_13_001.png/revision/latest?cb=20151003031317",
@@ -14219,6 +14530,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "winter-soldier": [
     {
       "slug": "white-wolf",
+      "affiliation": ["Avengers (MCU)"],
       "category": "hero",
       "nameEn": "White Wolf",
       "nameAr": "الذئب الأبيض",
@@ -14266,6 +14578,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "captain-america",
+      "affiliation": ["Avengers"],
       "category": "hero",
       "nameEn": "Captain America (Bucky Barnes)",
       "nameAr": "كابتن أمريكا (باكي بارنز)",
@@ -14310,6 +14623,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "wolverine": [
     {
       "slug": "old-man-logan",
+      "affiliation": ["X-Men"],
       "nameEn": "Old Man Logan",
       "nameAr": "لوغان العجوز",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/67/Old_Man_Logan_Vol_2_1_Textless.jpg/revision/latest?cb=20151020183000",
@@ -14351,6 +14665,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "weapon-x",
+      "affiliation": ["Weapon X"],
       "nameEn": "Weapon X",
       "nameAr": "السلاح إكس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/56/Wolverine_Weapon_X_Gallery_Edition_HC_Vol_1_1.jpg/revision/latest?cb=20250417092208",
@@ -14446,6 +14761,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "horseman-death",
+      "affiliation": [],
       "category": "villain",
       "nameEn": "Wolverine, Horseman of Death",
       "nameAr": "وولفرين، فارس الموت",

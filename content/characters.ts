@@ -161,7 +161,6 @@ const avengers: CharacterDraft[] = [
       "Revengers",
       "Gods",
       "Original Six",
-      "Guardians of the Multiverse",
     ],
     universe: ["mcu"],
     species: "Asgardian",
@@ -260,7 +259,6 @@ const avengers: CharacterDraft[] = [
       "S.H.I.E.L.D.",
       "Team Iron Man",
       "Original Six",
-      "Guardians of the Multiverse",
     ],
     universe: ["mcu"],
     species: "Human",
@@ -746,7 +744,6 @@ const avengers: CharacterDraft[] = [
       "Masters of the Mystic Arts",
       "Midnight Sons",
       "Magic",
-      "Guardians of the Multiverse",
     ],
     universe: ["mcu"],
     species: "Human",
@@ -1319,7 +1316,7 @@ const guardians: CharacterDraft[] = [
     nameAr: "جامورا",
     aliases: ["Gamora"],
     category: "hero",
-    affiliation: ["Guardians of the Galaxy", "Guardians of the Multiverse"],
+    affiliation: ["Guardians of the Galaxy"],
     universe: ["mcu"],
     species: "Zehoberei",
     powers: [
@@ -2353,7 +2350,7 @@ const spiderVerse: CharacterDraft[] = [
       "Superior Octopus",
     ],
     category: "villain",
-    affiliation: ["Sinister Six", "Avengers"],
+    affiliation: ["Sinister Six"],
     universe: ["sony", "mcu"],
     species: "Human",
     powers: [
@@ -2812,7 +2809,7 @@ const defenders: CharacterDraft[] = [
     nameAr: "إيكو",
     aliases: ["Echo", "Maya Lopez", "Maya"],
     category: "antihero",
-    affiliation: ["Young Avengers", "Avengers"],
+    affiliation: ["Avengers"],
     universe: ["mcu"],
     /* NOT an ordinary human. Photographic reflexes, and in the MCU the ancestral power that comes with them. */
     species: "Enhanced human",
@@ -3618,7 +3615,7 @@ const villains: CharacterDraft[] = [
     aliases: ["Killmonger", "Erik Killmonger", "N'Jadaka", "Erik Stevens"],
     /* ANTIVILLAIN, not villain. His grievance is correct and the film agrees with him: Wakanda did abandon the diaspora. What he does with that is the part he is opposed for. */
     category: "antivillain",
-    affiliation: ["Wakandans", "Guardians of the Multiverse"],
+    affiliation: ["Wakandans"],
     universe: ["mcu"],
     /* NOT plain Human. Took the herb too, and beat T'Challa with it. */
     species: "Enhanced human",
@@ -4307,7 +4304,7 @@ const supporting: CharacterDraft[] = [
     aliases: ["White Queen", "Emma Frost", "The White Queen"],
     category: "antihero",
     /* THE HELLFIRE CLUB, not the Brotherhood. She is its White Queen, which is the whole of her, and the corpus already had the affiliation for it. */
-    affiliation: ["Hellfire Club", "Hellions"],
+    affiliation: ["X-Men", "Hellfire Club", "Hellions"],
     universe: ["fox"],
     species: "Mutant",
     mutantClass: "alpha",
@@ -9140,7 +9137,7 @@ const hulks: CharacterDraft[] = [
     nameAr: "سكار",
     aliases: ["Skaar"],
     category: "antihero",
-    affiliation: ["Hulks", "Young Avengers"],
+    affiliation: ["Hulks"],
     universe: ["mcu"],
     species: "Gamma mutate",
     powers: [
@@ -11017,7 +11014,7 @@ const others: CharacterDraft[] = [
        record, because the corpus holds people rather than costumes. */
     aliases: ["Harry Osborn", "New Goblin", "Kindred"],
     category: "antivillain",
-    affiliation: ["New Warriors"],
+    affiliation: [],
     universe: ["sony"],
     species: "Human mutate",
     powers: [
@@ -11085,7 +11082,7 @@ const others: CharacterDraft[] = [
     nameAr: "ماري جين واتسون",
     aliases: ["Mary Jane Watson", "Mary Jane"],
     category: "supporting",
-    affiliation: ["New Warriors"],
+    affiliation: [],
     universe: ["sony", "animation"],
     species: "Human",
     powers: [
@@ -11652,7 +11649,7 @@ const others: CharacterDraft[] = [
     nameAr: "آيرون هارت",
     aliases: ["Ironheart", "Riri Williams"],
     category: "hero",
-    affiliation: ["Young Avengers"],
+    affiliation: [],
     universe: ["mcu"],
     species: "Human",
     powers: [
@@ -11814,7 +11811,7 @@ const others: CharacterDraft[] = [
      */
     aliases: ["Love", "Gorr's Daughter"],
     category: "hero",
-    affiliation: ["Young Avengers"],
+    affiliation: [],
     universe: ["mcu"],
     species: "God",
     powers: [
@@ -13975,7 +13972,7 @@ const laterHeroes: CharacterDraft[] = [
     nameAr: "فلاش تومسون",
     aliases: ["Flash Thompson", "Agent Venom"],
     category: "supporting",
-    affiliation: ["New Warriors", "Avengers"],
+    affiliation: [],
     universe: ["mcu", "sony", "fox", "animation"],
     species: "Human",
     powers: [
@@ -14430,7 +14427,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "ماجيك",
     aliases: ["Magik", "Illyana Rasputin", "Illyana"],
     category: "antihero",
-    affiliation: ["New Mutants", "Avengers"],
+    affiliation: ["X-Men", "New Mutants", "Avengers"],
     universe: ["fox"],
     species: "Mutant",
     powers: [

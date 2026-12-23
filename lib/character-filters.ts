@@ -532,6 +532,26 @@ export const GROUPS: {
 
 export const CHIPS = GROUPS.flatMap((g) => g.chips);
 
+const TEAM_CHIPS = new Set(
+  GROUPS.find((g) => g.group === "team")!.chips.map((c) => c.id),
+);
+
+/** Teams made of versions, so every version on them is listed. */
+const VERSION_CHIPS = new Set(["loki-variants", "guardians-multiverse"]);
+
+/**
+ * WHEN A TEAM SHOWS A VERSION WITH "SHOW VERSIONS" OFF.
+ *
+ * A team lists whoever was on it. When that was not the character but one of
+ * its versions, the version stands in: the Guardians of the Multiverse had
+ * Party Thor, not Thor, and the Young Avengers had Iron Lad, not Kang. When
+ * the character was on the team its own card is enough, and its versions wait
+ * for the tick box. Teams only: a role or a kind would bring in dozens.
+ */
+export function teamShowsVersion(chip: string, baseMatches: boolean): boolean {
+  return TEAM_CHIPS.has(chip) && (VERSION_CHIPS.has(chip) || !baseMatches);
+}
+
 /** Every chip id a character matches, "all" excluded. */
 export function chipsOf(c: FilterableCharacter): string[] {
   return CHIPS.filter((x) => x.id !== "all" && x.match(c)).map((x) => x.id);

@@ -289,6 +289,7 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "captain-america/hydra-stomper",
+    "gamora/what-if",
     "black-widow/ultimate",
     "harry-osborn/patrioteer",
     "harry-osborn/ultimate-universe",
@@ -327,6 +328,7 @@ export const VERSION_TIES: string[][] = [
     "hawkeye/ronin",
   ],
   [
+    "black-widow/what-if",
     "hawkeye/what-if",
     "hawkeye/old-man-hawkeye",
     "hawkeye/charli-ramsey",

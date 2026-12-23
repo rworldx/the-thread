@@ -149,29 +149,6 @@ export function versionSortRank(v: NewVersion): number {
   return versionGap(v) + (withinGap.get(v) ?? 0.5);
 }
 
-const mcuTitles = new Set(
-  allTitles.filter((t) => t.universe === "mcu").map((t) => t.id),
-);
-
-/**
- * THE BASE'S TEAMS, with the Avengers label that fits the form. A comics form
- * (no titles) is a comics Avenger, whatever team the films gave its base. A
- * form on screen keeps the MCU label only if it is in an MCU title, and never
- * the comics one: the Spider-Man of a 1994 cartoon is on neither roster, nor
- * is Victor Timely of Loki.
- */
-function teamsOf(base: Character, v: NewVersion): string[] {
-  const inMcu = v.titles.some((t) => mcuTitles.has(t));
-  return base.affiliation.flatMap((a) => {
-    if (a !== "Avengers" && a !== "Avengers (MCU)") return [a];
-    /* A villain's spell on the team (Kang, Doom, Ultron) was his own, not
-       that of every other form of him. */
-    if (v.titles.length === 0)
-      return base.category.endsWith("villain") ? [] : ["Avengers"];
-    return inMcu && a === "Avengers (MCU)" ? [a] : [];
-  });
-}
-
 /** What a version is also called: see content/version-names.ts. A name its
     title already says is left out. */
 export function versionNames(baseId: string, v: NewVersion): string[] {
@@ -192,8 +169,9 @@ function versionMutantClass(base: Character, v: NewVersion) {
 /**
  * THE PAGE AS THAT FORM: the base record with the version's own art, name,
  * abilities, origin and species, and only the titles this form is on screen
- * in. Team and connections stay the base's, as it is the same person, unless
- * the version names its own: a mantle's other bearers are other people.
+ * in. Its teams are its own. Connections stay the base's, as it is the same
+ * person, unless the version names its own: a mantle's other bearers are
+ * other people.
  */
 export function asVersion(base: Character, v: NewVersion): Character {
   /* The form's own titles, in release order. A title the base is not
@@ -216,7 +194,7 @@ export function asVersion(base: Character, v: NewVersion): Character {
     spoilerNames: [],
     category: v.category ?? base.category,
     species: v.species,
-    affiliation: v.affiliation ?? teamsOf(base, v),
+    affiliation: v.affiliation,
     related: v.related ?? base.related,
     mutantClass: versionMutantClass(base, v),
     symbioteClass: VERSION_SYMBIOTE_CLASS[`${base.id}/${v.slug}`] ?? null,

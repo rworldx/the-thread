@@ -110,6 +110,7 @@ export async function TierPage({
                 tags: chipsOf({ ...form, category: face.category }),
                 note: null,
                 version: "form",
+                base,
                 of: baseName(base),
               },
             ];
@@ -132,6 +133,7 @@ export async function TierPage({
             ...(VERSION_ONLY.has(c.id)
               ? {
                   version: "record" as const,
+                  base: recordBase.get(c.id),
                   of: recordBase.has(c.id)
                     ? baseName(recordBase.get(c.id)!)
                     : undefined,

@@ -10,7 +10,7 @@ import { normalise, squash } from "@/lib/search";
 import { Avatar, SplitAvatar } from "@/app/components/avatar";
 import type { MutantClass } from "@/content/character-schema";
 import { dismissOnEnter } from "./keyboard";
-import { GROUPS, CHIPS } from "@/lib/character-filters";
+import { GROUPS, CHIPS, teamShowsVersion } from "@/lib/character-filters";
 import { singleRecords, useVersionChoices } from "@/lib/version-choice";
 import type { VersionEntry, VersionFace } from "@/lib/versions";
 
@@ -97,9 +97,6 @@ const CHAR_DEFAULTS: { show: string; chip: string; q: string; sort: string } = {
 /** With the versions listed no card wears a pick: each form is its own card. */
 const NO_PICKS: Record<string, string> = {};
 
-/** Chips that ask for versions by name, so the characters list keeps them. */
-const VERSION_CHIPS = new Set(["loki-variants", "guardians-multiverse"]);
-
 export function CharacterBrowser({
   index: characters,
   locale,
@@ -124,8 +121,7 @@ export function CharacterBrowser({
   /* Any other value counts as on, so a link saved from the old Versions
      list still opens with the versions in it. */
   const listForms = show !== CHAR_DEFAULTS.show;
-  const choices = listForms ? NO_PICKS : picks;
-  const looking = query.trim() !== "" || VERSION_CHIPS.has(chip);
+  const looking = query.trim() !== "";
   const setChip = (v: string) => set({ chip: v });
   const setQuery = (v: string) => set({ q: v });
   const setSort = (v: string) => set({ sort: v });
@@ -135,13 +131,9 @@ export function CharacterBrowser({
    * every chip, sort and search below works on them unchanged. A form also
    * answers to its character's names: "Thor" finds all of Thor's.
    */
-  const index = useMemo(() => {
-    /* Browsing shows people once. A search, or a chip that is about versions,
-       is somebody looking for a form, and still finds it here. */
-    if (!listForms)
-      return looking ? characters : characters.filter((c) => !c.versionOnly);
+  const cards = useMemo(() => {
     const byId = new Map(characters.map((c) => [c.id, c]));
-    const cards = forms.flatMap(({ base, key, form }): CharacterCard[] => {
+    return forms.flatMap(({ base, key, form }): CharacterCard[] => {
       const of = byId.get(base);
       const face = versions[base]?.[key];
       if (!of || !face) return [];
@@ -180,6 +172,47 @@ export function CharacterBrowser({
         },
       ];
     });
+  }, [characters, forms, versions]);
+
+  /**
+   * THE PICKS THE CARDS WEAR. A pick shows only where it belongs: with Doom
+   * turned into God Emperor Doom, the Avengers list shows Doctor Doom, who
+   * served, and not the God Emperor, who did not. The role chips go by the
+   * pick itself, so Hydra Supreme is a villain and never under Heroes.
+   */
+  const choices = useMemo(() => {
+    if (listForms) return NO_PICKS;
+    const role = GROUPS[0]!.chips.some((c) => c.id === chip);
+    const rule = CHIPS.find((c) => c.id === chip)?.match;
+    if (role || !rule) return picks;
+    const card = new Map(cards.map((c) => [c.id, c]));
+    const byId = new Map(characters.map((c) => [c.id, c]));
+    return Object.fromEntries(
+      Object.entries(picks).filter(([base, key]) => {
+        const of = byId.get(base);
+        const form = card.get(`${base}/${key}`) ?? byId.get(key);
+        return !of || !form || rule(form) || !rule(of);
+      }),
+    );
+  }, [listForms, picks, chip, cards, characters]);
+
+  const index = useMemo(() => {
+    const byId = new Map(characters.map((c) => [c.id, c]));
+    /* Browsing shows people once. A search, or a team that had a version on
+       it, still finds the version here. */
+    const rule = CHIPS.find((c) => c.id === chip)?.match;
+    const extra = listForms
+      ? cards
+      : cards.filter((c) => {
+          const base = c.of!.id;
+          return (
+            rule?.(c) &&
+            teamShowsVersion(chip, rule(byId.get(base)!)) &&
+            /* Already there, worn by its character. */
+            `${base}/${choices[base]}` !== c.id
+          );
+        });
+    if (!listForms && looking && !extra.length) return characters;
     /* Every card on its own: a version stands where its own fame puts it, not
        beside its character. Kate Bishop is in Hawkeye's menu but is a person
        here already, so she is not repeated. */
@@ -189,9 +222,15 @@ export function CharacterBrowser({
     for (const { base, key, fame: at } of forms) fame.set(`${base}/${key}`, at);
     return [
       ...own,
-      ...cards.filter((c) => !c.of?.record || !people.has(c.of.record)),
+      ...extra.filter((c) => !c.of?.record || !people.has(c.of.record)),
+      /* A search finds the versions with a page of their own too. */
+      ...(looking && !listForms
+        ? characters.filter(
+            (c) => c.versionOnly && !extra.some((x) => x.of?.record === c.id),
+          )
+        : []),
     ].sort((a, b) => fame.get(a.id)! - fame.get(b.id)!);
-  }, [listForms, looking, characters, forms, versions]);
+  }, [listForms, looking, characters, forms, cards, chip, choices]);
 
   /**
    * NAMES, AND ALSO WHAT SOMEBODY IS.
@@ -292,11 +331,17 @@ export function CharacterBrowser({
        what "all" means, rather than a non-null assertion. */
     const rule = CHIPS.find((x) => x.id === chip)?.match ?? (() => true);
     const q = normalise(query);
-    /* The same for the Heroes and Villains chips: Hydra Supreme's card is
-       under Villains, not Heroes. */
+    /* A card is judged as the form it wears: Hydra Supreme is under
+       Villains, not Heroes. */
+    const formCard = new Map(cards.map((c) => [c.id, c]));
     const asShown = (c: CharacterCard): CharacterCard => {
       const face = versions[c.id]?.[choices[c.id] ?? ""];
-      return face ? { ...c, category: face.category } : c;
+      return face
+        ? (formCard.get(`${c.id}/${choices[c.id]}`) ?? {
+            ...c,
+            category: face.category,
+          })
+        : c;
     };
     const kept = index.filter(
       (c) =>
@@ -374,7 +419,7 @@ export function CharacterBrowser({
     return [...single].sort(
       (a, b) => dir * a.name.localeCompare(b.name, locale),
     );
-  }, [index, chip, query, haystack, names, sort, locale, versions, choices]);
+  }, [index, chip, query, haystack, names, sort, locale, versions, choices, cards]);
 
   /**
    * BACK TO THE CARD YOU LEFT FROM, where it is NOW. Turning the Hulk into

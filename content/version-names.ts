@@ -105,7 +105,10 @@ export const VERSION_NAMES: Record<
   "adam-warlock": { person: ["Adam Warlock", "Him"] },
   "beta-ray-bill": { person: [] },
   "black-bolt": { person: ["Blackagar Boltagon"] },
-  "black-panther": { person: ["T'Challa", "Black Panther"] },
+  "black-panther": {
+    person: ["T'Challa", "Black Panther"],
+    only: { "killmonger-what-if": ["Erik Killmonger", "N'Jadaka", "Erik Stevens"] },
+  },
   "captain-america": {
     person: ["Steve Rogers", "Captain America"],
     only: { zombie: ["Steve Rogers", "Colonel America"], "hydra-stomper": ["Steve Rogers"] },

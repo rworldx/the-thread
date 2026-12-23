@@ -18,6 +18,7 @@ import { imageSources } from "@/image-loader";
 import { normalise } from "@/lib/search";
 import { storageGet, storageSet } from "@/lib/storage";
 import { SafeImage } from "./safe-image";
+import { teamShowsVersion } from "@/lib/character-filters";
 import { singleRecords, useVersionChoices } from "@/lib/version-choice";
 import { onRadioKeys, tabStop } from "./radio-keys";
 import {
@@ -68,8 +69,11 @@ export type TierItem = {
    * finds it either way, as on the characters page.
    */
   version?: "form" | "record";
-  /** Whose version it is, so that searching the character finds it. */
+  /** Whose version it is: the character's id, and the name to search by. */
+  base?: string;
   of?: string;
+  /** The version this tile wears just now, as "base/key". */
+  wears?: string;
   /** A year, for titles. Shown to screen readers, not on the tile. */
   note: string | null;
   /** A character's forms, by the key a pick is saved under. */
@@ -437,12 +441,28 @@ export function TierMaker({
       .filter((i) => !taken.has(i.id))
       .map((i) => {
         const v = i.versions?.[choices[i.id] ?? ""];
-        return v ? { ...i, name: v.name, nameEn: v.nameEn, src: v.image } : i;
+        /* The filters judge the form it wears, not the character under it. */
+        const form = v && (byId.get(`${i.id}/${choices[i.id]}`) ?? byId.get(v.record ?? ""));
+        return v
+          ? {
+              ...i,
+              name: v.name,
+              nameEn: v.nameEn,
+              src: v.image,
+              tags: form?.tags ?? i.tags,
+              wears: `${i.id}/${choices[i.id]}`,
+            }
+          : i;
       });
   }, [baseItems, saved, showVersions, placedSet, pickSet]);
 
   const itemMap = useMemo(() => new Map(items.map((i) => [i.id, i])), [items]);
   const known = useMemo(() => new Set(baseItems.map((i) => i.id)), [baseItems]);
+  /** Each character's own chips, whatever form its tile wears. */
+  const ownTags = useMemo(
+    () => new Map(baseItems.map((i) => [i.id, i.tags])),
+    [baseItems],
+  );
 
   const [ready, setReady] = useState(false);
   const [held, setHeld] = useState<Held | null>(null);
@@ -466,6 +486,13 @@ export function TierMaker({
   const peekHeight = useRef(0);
   const activeChips = Object.values(active);
   const matches = (i: TierItem) => activeChips.every((c) => i.tags.includes(c));
+  /* A team that had this version on it and not its character shows the
+     version, as the characters page does, unless the character wears it. */
+  const standsIn = (i: TierItem) =>
+    itemMap.get(i.base ?? "")?.wears !== i.id &&
+    activeChips.some((c) =>
+      teamShowsVersion(c, !!ownTags.get(i.base ?? "")?.includes(c)),
+    );
   const [editing, setEditing] = useState<string | null>(null);
   const [focusIn, setFocusIn] = useState<Record<string, string>>({});
   const [live, setLive] = useState("");
@@ -1271,7 +1298,10 @@ export function TierMaker({
     const gone = new Set([...Object.values(b.placed).flat(), ...(b.out ?? [])]);
     const from = items
       .filter(
-        (i) => !gone.has(i.id) && (showVersions || !i.version) && matches(i),
+        (i) =>
+          !gone.has(i.id) &&
+          (showVersions || !i.version || standsIn(i)) &&
+          matches(i),
       )
       .map((i) => i.id);
     for (let i = from.length - 1; i > 0; i--) {
@@ -1455,9 +1485,13 @@ export function TierMaker({
   /* What is still to rank: everything unplaced and not removed, or only that
      part of the pick. The picker shows every picture there is. Versions wait
      for their tick box, unless they are ranked or picked already. */
-  const inTray = (i: TierItem, searching: boolean) => {
+  const inTray = (i: TierItem, looking: boolean) => {
     const listed =
-      showVersions || !i.version || (searching && i.version === "record");
+      showVersions ||
+      !i.version ||
+      (looking &&
+        ((nq !== "" && i.version === "record") ||
+          (standsIn(i) && matches(i))));
     if (choosing)
       return (
         listed ||
@@ -1471,7 +1505,7 @@ export function TierMaker({
   const left = items.filter((i) => inTray(i, false));
   const pool = items.filter(
     (i) =>
-      inTray(i, nq !== "") &&
+      inTray(i, true) &&
       matches(i) &&
       (!nq ||
         [i.name, i.nameEn, i.of ?? ""].some((n) => normalise(n).includes(nq))),
