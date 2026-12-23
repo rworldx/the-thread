@@ -915,7 +915,7 @@ const avengers: CharacterDraft[] = [
     id: "loki",
     nameEn: "Loki",
     nameAr: "لوكي",
-    aliases: ["Loki", "Loki Laufeyson"],
+    aliases: ["Loki", "Loki Laufeyson", "God of Mischief"],
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
