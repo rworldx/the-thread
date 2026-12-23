@@ -19,6 +19,7 @@
  */
 
 import { allCharacters } from "@/lib/characters";
+import { POWER_ORDER } from "@/content/power-order";
 import type { Character } from "@/content/character-schema";
 
 interface Tier {
@@ -1480,8 +1481,8 @@ export const PEAK_HEAD: string[] = [
  * THIS IS A HEURISTIC AND IT IS BOUNDED BY THE TIER. It cannot move anyone
  * across a tier boundary, and it never overrides a hand-ranked head — it only
  * decides the part that was previously alphabetical, where the alternative is
- * the alphabet. Where it is obviously wrong for a specific pair, OUTRANKS
- * still wins.
+ * the alphabet. Where it is obviously wrong for a specific pair,
+ * content/power-order.ts wins.
  */
 /* ascii-ok: every pattern here is matched against `powers[].en` and
    `origin.en` — the ENGLISH text, which is Latin by construction. The Arabic
@@ -1928,364 +1929,6 @@ export function claimScore(c: Character): number {
   return scaleScore(bare as Character);
 }
 
-/**
- * WHEN THE ALPHABET MAKES A CLAIM — the one escape hatch from alphabetical.
- *
- * Inside a tier the order is alphabetical and is meant to mean nothing. That
- * holds right up until two characters share a name, and then it means
- * something loudly and wrongly: the six Loki variants are all Frost Giants, so
- * they all land in tier 5, and the alphabet handed the tier to BOASTFUL LOKI —
- * whose entire character is that he lies about feats he never performed — at
- * 123, with Kid Loki at 136 and Loki himself at 139.
- *
- * Nobody reading the sort would take that as "we don't know". They would take
- * it as the site claiming a child beats the god he is a copy of.
- *
- * A general rule was tried first and does not work: the corpus HAS variant
- * edges, but they are symmetric, so nothing marks which one is the original —
- * and "a variant never outranks its base" is false anyway, since Onslaught
- * came out of Professor X and the Cosmic Ghost Rider out of the Punisher, and
- * both dwarf what they came from.
- *
- * So: an explicit order, applied to the slots those characters already hold.
- * Everyone else keeps their position exactly. A group must sit in ONE tier,
- * because reordering across a tier boundary would make rank contradict tier,
- * which is the thing C28 exists to prevent.
- */
-export const OUTRANKS: string[][] = [
-  /* The Deadpool the films follow, then the one from the Corps. Same
-     healing factor, but Wade beat a Wolverine and she only joins the fight. */
-  ["deadpool", "lady-deadpool"],
-  /* POWERS (2015), its three young Powers under the one the city loves.
-     Krispin's score read "returned from death" as a power level; he is a
-     seventeen-year-old one episode into having any. */
-  ["retro-girl", "zora", "krispin-stockley"],
-  /**
-   * THE STARK AIs, in the order of what each was trusted with. Score cannot
-   * see this: they all say roughly the same words, and it had EDITH and KAREN
-   * above JARVIS, who ran the tower, flew a suit with nobody in it, held
-   * Ultron off long enough for it to matter, and then became VISION.
-   *
-   * Then Friday, who replaced him and still runs the armour. Then Edith, who
-   * commands an armed drone fleet and is the most directly lethal of them.
-   * Then Veronica, who exists for one bad day. Then Karen, who talks a
-   * sixteen-year-old through a fight, which is the smallest brief here and
-   * the one she does best.
-   */
-  /* KAREN ABOVE VERONICA, reversing what I wrote earlier today. I ordered
-     these by "what each was trusted with" and put Karen last as the smallest
-     brief -- and then Part 16 gave her the richest record of the group: 576
-     web-shooter combinations, the ferry's weak points, the reconnaissance
-     drone, Instant Kill. She scores 27 to Veronica's 9 and was ranked below
-     both Veronica and U, which is a robot arm holding a camera.
-
-     THE TWO ARMS JOIN THE GROUP, because leaving them out of it was the same
-     bug in a different place: D.U.M.-E. sorted on his own score and landed
-     above Karen anyway. All seven of Stark's are ordered here now, so none of
-     them can drift past another on a wording change. */
-  ["jarvis", "friday", "edith", "karen", "veronica", "dum-e", "u"],
-  /**
-   * THE BLACK ORDER, and Supergiant leads it. She is an
-   * omnipath and a mental parasite who possesses any mind she reaches, devours
-   * the intellect she takes, and turns the strongest minds on their own -- and
-   * the sources add that she is virtually immune to damage and phases through
-   * anything. The telling detail is the Order's own behaviour: they WATCHED
-   * her, and sent her only where her powers were worth the risk of having her
-   * in the room. Nobody rations Cull Obsidian.
-   *
-   * CORVUS GLAIVE HAD TO COME DOWN A TIER FIRST, and the gate was misreading
-   * him rather than the ranking being wrong. His record says "Cannot die while
-   * the blade is whole" -- a switch, and one his enemies have thrown -- but
-   * the bullet beside it read "Comes back every time it is", and `comes back
-   * every time` is the literal clause tier 6 admits on. That clause is for
-   * beings who cannot be put down AT ALL, which is the opposite of a man with
-   * a documented off switch. The sentence now carries its own condition and he
-   * sits with the rest of them.
-   *
-   * Then the Maw, who takes a mind with his voice and has done it to Doctor
-   * Strange; then Proxima, whose own record calls her the finest fighter of
-   * the four; then Corvus, who leads because Thanos says so; then Cull, who is
-   * the strongest and the least dangerous.
-   */
-  [
-    "supergiant",
-    "ebony-maw",
-    "proxima-midnight",
-    "corvus-glaive",
-    "cull-obsidian",
-  ],
-  /* TWO GROUPS, NOT ONE, and the tier guard is what found that. Loki and
-     Sylvie carry the "Gods" affiliation and stay in tier 5; the lesser
-     variants carry nothing and fall to 6 — which is the correct answer and
-     not one I would have thought to write.
-
-     The god, then the one who killed He Who Remains. */
-  ["loki", "sylvie"],
-  /* Then the one who cast an illusion big enough to hide a city, a thug, a
-     child, and a liar whose whole character is feats he never performed. */
-  ["classic-loki", "president-loki", "kid-loki", "boastful-loki"],
-  /* Three suits, and the scorer reads the newest record as the best one
-     because Riri's bullets are wordier than Tony's. Decades of iteration and
-     military hardware beat a first build, whatever the prose count says. */
-  ["iron-man", "war-machine", "ironheart"],
-  /* Both score nothing and both are powerless, so the order between them was
-     the alphabet. One of them runs the intelligence service. */
-  ["nick-fury", "betty-ross"],
-  /* Intangibility beats a shield. Enriching Ghost's record closed the gap to
-     three points and no further, because the scorer counts abilities and
-     cannot weigh "walks through you" against "carries a shield". */
-  ["ghost", "john-walker"],
-  /* Sam's Falcon under John Walker: the serum, and in The Falcon and the
-     Winter Soldier Walker holds off Sam and Bucky together. Read alone, the
-     scorer had Sam a place above him on a longer ability list. */
-  ["john-walker", "falcon"],
-  /* SHANG-CHI OVER STEVE AND TONY. With the Ten Rings he beat Wenwu, who had
-     held them a thousand years, and killed the Dweller-in-Darkness. Read
-     alone, the scorer put him a place under both on a shorter list. */
-  ["shang-chi", "captain-america", "iron-man"],
-  /**
-   * THE GUARDIANS, reordered once all eleven records finally said what the
-   * characters do. The old order was written when most of them had three
-   * bullets, and it shows: Groot came SIXTH on "Grows and reshapes /
-   * Regenerates / Great strength", and Phyla-Vell was left out of the group
-   * entirely to "trail it" on a record that read "Kree physiology / Raised in
-   * a cage / Newest of the team".
-   *
-   * Groot first, who lifts a hundred tons, commands every plant on a world and
-   * grows back entire from a twig. Then Gamora, then Drax, the two built by
-   * Thanos to kill things. Star-Lord channels a star, but late and briefly.
-   * Mantis stuns Thor with a nerve strike. Nebula and Rocket are an assassin
-   * and an engineer. Cosmo is a dog who stops a ship. Kraglin has a whistle.
-   *
-   * Phyla is not in this group: the record is the film's child, a Star Child
-   * with energy she has barely shown, and she scores a tier below. Her
-   * Quantum Bands and Oblivion's blade are comics forms, kept as versions.
-   *
-   * Adam Warlock leads from tier 5 and is not in this group.
-   */
-  [
-    "groot",
-    "gamora",
-    "drax",
-    "star-lord",
-    "mantis",
-    "nebula",
-    "rocket",
-    "cosmo",
-    "kraglin",
-  ],
-  /**
-   * THE TEN ETERNALS, in the order Part 3 settles.
-   *
-   * Their records were differentiated once already, to break the block they
-   * had sorted into. Part 3 then arrived with the feats -- Sersi turning an
-   * EMERGING CELESTIAL to stone, Druig putting one to SLEEP, Sprite rewriting
-   * reality -- and adding those made the scores worse, not better, because
-   * the six bullet slots went to deeds and the keyword-heavy lines came out.
-   * Ikaris ended up EIGHTH of ten on a record whose second line reads "The
-   * most powerful of the ten".
-   *
-   * So it is stated. Sersi first: "the greatest transmuter among all the
-   * Eternals", and she turned a rising Celestial to stone, which is the
-   * largest single act any of them performs alone. Then Ikaris, who spreads
-   * his cosmic energy across everything rather than specialising and whom the
-   * dossier calls the best-rounded. Thena, the fiercest of them, then
-   * Gilgamesh, the physically strongest, then Sprite -- whose own
-   * transmutation is "second only to Sersi" and whose reality rewrite was
-   * borrowed from a Uni-Mind and a Celestial, so it is not his to be ranked
-   * on. Druig, who put Tiamut down. Then Phastos and Kingo, who both mostly
-   * decline to use what they have, Ajak the healer, and Makkari, who traded
-   * flight and every psionic away for speed.
-   */
-  [
-    "sersi",
-    "ikaris",
-    "thena",
-    "gilgamesh",
-    "sprite",
-    "druig",
-    "phastos",
-    "kingo",
-    "ajak",
-    "makkari",
-  ],
-  /**
-   * THE HERALDS OF GALACTUS, in the order the sources settle rather than the
-   * one the word count produces.
-   *
-   * Differentiating their records fixed the block and broke the order:
-   * FIRELORD came out first of the nine on 562, because "cosmic flame as hot
-   * as a living sun" stacks three scoring words, and STARDUST came out eighth
-   * on 219 despite being rated a UNIVERSAL THREAT by the Nova Corps and
-   * fighting Beta Ray Bill on even terms. The scorer counts words; it cannot
-   * weigh "slices a planet in half" against "hot as a sun".
-   *
-   * Morg leads: he beat the Silver Surfer AND several former heralds at once,
-   * and Galactus himself had to step in. Then Stardust. Then Terrax, whose
-   * axe cut a planet in two, then Firelord, who fought Thor to a standstill,
-   * then Frankie Raye, whose fire kills stars. Red Shift cuts holes in space
-   * and needed a black hole to stop. The Fallen One is powered by dark energy
-   * and was a threat to Galactus, and was also killed by two Proemial Gods.
-   * Air-Walker has been destroyed and rebuilt repeatedly. Praeter was a
-   * pastor for one appearance.
-   *
-   * Norrin Radd and Shalla-Bal are hand-ranked above this group and are not
-   * in it: the dossier calls Norrin the acknowledged master and nothing here
-   * disputes that.
-   */
-  [
-    "morg",
-    "stardust",
-    "terrax",
-    "firelord",
-    "frankie-raye",
-    "red-shift",
-    "the-fallen-one",
-    "air-walker",
-    "praeter",
-  ],
-  /**
-   * THE SPIDER-SOCIETY, thirty-three of them, ordered.
-   *
-   * This is the group the scorer handles worst, and for a structural reason:
-   * thirty-four characters with near-identical powers, so the ranking turned on
-   * how each record happens to be WORDED. Spider-UK, Spider-Byte and Spinstress
-   * led the chip because their origins talk about walking between realities;
-   * Silk, Kaine, Ben Reilly, Spider-Punk and Spider-Man 2099 scored ZERO,
-   * because "Bitten by the same spider" and "Marks his kills" contain no word
-   * the patterns know. Spider-Man himself was ninth.
-   *
-   * So the order is stated. Miles first — he has everything Peter has plus the
-   * venom strike and invisibility, which is the usual verdict. Then Peter, the
-   * benchmark. Then the ones who are measurably more than baseline: Miguel's
-   * talons and accelerated vision, Billy's Captain Britain powers, Cindy's
-   * superior spider-sense, Kaine's healing. The three live-action Peters sit
-   * together in the middle, since they are one character performed three ways.
-   * Madame Web is last of the tier: precognition is not a fight.
-   */
-  [
-    /**
-     * RE-ORDERED ON THE RECORDS, which is the half of the job I left undone.
-     * This order was written when most of the thirty-three had two or three
-     * bullets; Part 15 gave every one of them a full record, so the SCORES
-     * moved and the ORDER DID NOT -- which is exactly what an OUTRANKS group
-     * is for, and exactly the trap this file has hit before: a stated order
-     * does not notice that its evidence changed.
-     *
-     * What it looked like: SPIDER-REX, a tyrannosaur carrying the entire
-     * spider kit, scored 88 and sat 564th, below Spider-Punk on 6 and
-     * Spider-Man Noir on 14. MADAME WEB was LAST of the thirty-three on a
-     * record that now reads precognition, telepathy, astral projection and
-     * psychic surgery. Ten of them were still on three bullets and had to be
-     * written before anything could honestly be ordered.
-     *
-     * The axis is what each has BEYOND the baseline, which is the source's
-     * own framing: "nearly all share a spider baseline... only the
-     * distinctions are listed per entry." So the ones whose records say
-     * outright that they beat Peter lead -- Miguel O'Hara is "stronger and
-     * faster than the original", Silk is "faster and more agile than he is",
-     * Kaine is "stronger than the man he came from" -- then the ones carrying
-     * something he has not got, then the plain baselines, then the ones whose
-     * power is a device, and last the one the source calls dialed down.
-     */
-    "spider-man-2099",
-    "miles-morales",
-    "silk",
-    /* BRAND NEW DAY SPLIT THE TRIO, and that still holds. This group's own
-       note said the three live-action Peters "sit together in the middle,
-       since they are one character performed three ways", and that stopped
-       being true in July: a secondary mutation gives this one organic webbing
-       that never runs out, radar-like senses that read a room before it
-       moves, and strength past his own old limits. He is measurably more than
-       baseline, so he stays up here and the other two stay each other's
-       equals further down. */
-    "spider-man-tom",
-    "spider-man",
-    "kaine",
-    "gwen-stacy",
-    /* A TYRANNOSAUR WITH A SPIDER-SENSE. Absurd, and the mass is real: the
-       whole kit at dinosaur scale, and he was ranked below a man with a
-       revolver. */
-    "spider-rex",
-    "spider-uk",
-    "spider-woman",
-    "ben-reilly",
-    "julia-carpenter",
-    /* NOT LAST ANY MORE. She has no spider-powers at all, which is why she
-       was thirty-third of thirty-three -- and precognition, telepathy and
-       astral projection outrank a great many people here whose distinction is
-       that they can climb a wall. */
-    "madame-web",
-    "mattie-franklin",
-    "charlotte-witter",
-    "spider-man-andrew",
-    "spider-man-tobey",
-    "mayday-parker",
-    "bride-of-nine-spiders",
-    "web-slinger",
-    "spider-smasher",
-    /* HE WAS NEVER IN THIS GROUP, which is how he ended up 186th and above
-       every Spider in it. Baseline plus a genre that will not let him die --
-       useful, unquantifiable, and not a reason to outrank the people who can
-       actually hurt something. */
-    "spider-ham",
-    "spider-punk",
-    "anya-corazon",
-    "spider-man-2211",
-    "peni-parker",
-    "spider-byte",
-    "spinstress",
-    "pavitr-prabhakar",
-    "spider-boy",
-    "web-weaver",
-    "sun-spider",
-    "spider-man-noir",
-    /* Last because the source says it plainly: "baseline dialed down by age,
-       backed by a lifetime of skill and experience". */
-    "old-man-spider",
-  ],
-  /* THE DEFENDERS, researched. Iron Fist first is the ranking ScreenRant's
-     survey of the Netflix corner gives, and the reasoning holds: the Fist is
-     the only power among them that scales — it shatters steel, heals its owner
-     and kills the electricity in a building. Luke is the most durable and
-     Jessica the strongest by raw lift, and one source ranks HER first on
-     exactly that; she is third here because she is the least trained of the
-     three and cannot hurt Luke at all. Daredevil has no superhuman strength.
-     The Punisher has no powers and sits a tier below, unnamed. */
-  ["iron-fist", "luke-cage", "jessica-jones", "daredevil"],
-  /* POWERS (2015). Wolfe first: he is the one it took Walker and Retro Girl
-     together to cage, and he grows by eating Powers. His record scores low
-     because "consumes" and "ancient" are not words the scorer pays, so he was
-     landing at the foot of the tier below both of them. Johnny Royalle last:
-     he teleports and sells power, and fights neither of them. */
-  ["wolfe", "retro-girl", "johnny-royalle"],
-  /* SHURI DIRECTLY UNDER HER BROTHER. The same herb, a suit she built, and
-     Namor beaten in single combat; read alone, the scorer put her under
-     Spider-Man and the Goblin. The rest keep their order, one place down.
-     LAST IN THE LIST on purpose: it reseats the final order, so the groups
-     above must already have run. */
-  [
-    "black-panther",
-    "shuri",
-    "ant-man",
-    "star-lord",
-    "magma",
-    "jubilee",
-    "sentinels",
-    "zeitgeist",
-    "marrow",
-    "attuma",
-    "jack-o-lantern",
-    "ghost",
-    "velocidad",
-    "wolfsbane",
-    "green-goblin",
-    "spider-man",
-    "kaine",
-    "banshee",
-  ],
-];
-
 /** Ordered strongest to weakest, every character exactly once. */
 export const powerOrder: { c: Character; tier: number; ranked: boolean }[] =
   (() => {
@@ -2326,29 +1969,23 @@ export const powerOrder: { c: Character; tier: number; ranked: boolean }[] =
     if (missed.length)
       throw new Error(`unplaced: ${missed.map((c) => c.id).join(", ")}`);
 
-    /* Reseat each group into the slots its own members already occupy. */
-    for (const group of OUTRANKS) {
-      const slots = group
-        .map((id) => out.findIndex((x) => x.c.id === id))
-        .sort((a, b) => a - b);
-      if (slots.some((i) => i === -1)) {
-        throw new Error(
-          `OUTRANKS names an id that is not ranked: ${group.join(", ")}`,
-        );
-      }
-      const tiers = new Set(slots.map((i) => out[i]!.tier));
-      if (tiers.size > 1) {
-        throw new Error(
-          `OUTRANKS group [${group.join(", ")}] spans tiers ${[...tiers].join(", ")}. ` +
-            `Reordering across a tier boundary would make rank contradict tier.`,
-        );
-      }
-      const rows = group.map((id) => out.find((x) => x.c.id === id)!);
-      slots.forEach((slot, i) => {
-        out[slot] = rows[i]!;
-      });
-    }
-    return out;
+    /* Below the top hundred the order is stated, in content/power-order.ts.
+       Whoever is not in it keeps their place after the character the rules
+       above put them after. The tier belongs to the place, not the person, so
+       rank and tier never disagree. */
+    const stated = new Set(POWER_ORDER);
+    const order = [...POWER_ORDER];
+    out.forEach(({ c }, i) => {
+      if (stated.has(c.id)) return;
+      const prev = out[i - 1];
+      order.splice(prev ? order.indexOf(prev.c.id) + 1 : 0, 0, c.id);
+    });
+    const ranked = new Set(out.filter((x) => x.ranked).map((x) => x.c.id));
+    return order.map((id, i) => {
+      const c = byId.get(id);
+      if (!c) throw new Error(`POWER_ORDER names "${id}", which is not a character`);
+      return { c, tier: out[i]!.tier, ranked: ranked.has(id) || stated.has(id) };
+    });
   })();
 
 const rankById = new Map(powerOrder.map((x, i) => [x.c.id, i + 1]));

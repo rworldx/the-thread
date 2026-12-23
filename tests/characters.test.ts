@@ -10,12 +10,12 @@ import { characters as authored } from "@/content/characters";
 import { CharacterSource } from "@/content/character-schema";
 import { titles } from "@/content/build";
 import {
-  OUTRANKS,
   powerOrder,
   powerRankOf,
   powerTierOf,
   POWER_TIERS,
 } from "@/lib/power";
+import { POWER_ORDER } from "@/content/power-order";
 import artRaw from "@/content/character-art.generated.json";
 import { visibleLength } from "@/content/schema";
 import { releaseOrder } from "@/lib/graph";
@@ -83,11 +83,13 @@ describe("C. the character corpus", () => {
   });
 
   it("C28b the hand-ranked heads keep the order they were researched in", () => {
+    /* Down to where content/power-order.ts takes over. */
+    const stated = new Set(POWER_ORDER);
     for (const t of POWER_TIERS) {
-      for (const [i, id] of (t.ranked ?? []).entries()) {
+      for (const [i, id] of (t.ranked ?? []).filter((x) => !stated.has(x)).entries()) {
         expect(powerTierOf(id), `${id} left tier ${t.n}`).toBe(t.n);
         if (i === 0) continue;
-        const prev = t.ranked![i - 1]!;
+        const prev = t.ranked!.filter((x) => !stated.has(x))[i - 1]!;
         expect(powerRankOf(prev), `${prev} must outrank ${id}`).toBeLessThan(
           powerRankOf(id),
         );
@@ -96,21 +98,27 @@ describe("C. the character corpus", () => {
   });
 
   /**
-   * C28c A hand-ordered group must actually come out in that order. The
-   * mechanism reseats characters into slots they already hold, so a typo in a
-   * name throws, but a group listed in the wrong order would quietly ship.
+   * C28c THE STATED ORDER IS THE ORDER. Real ids, each once, coming out in the
+   * order written, with the anchors a reader checks first.
    */
-  it("C28c every OUTRANKS group holds, and sits in one tier", () => {
-    for (const group of OUTRANKS) {
-      const tiers = new Set(group.map((id) => powerTierOf(id)));
-      expect(tiers.size, `[${group.join(", ")}] spans tiers`).toBe(1);
-      for (let i = 1; i < group.length; i += 1) {
-        expect(
-          powerRankOf(group[i - 1]!),
-          `${group[i - 1]} must outrank ${group[i]}`,
-        ).toBeLessThan(powerRankOf(group[i]!));
-      }
-    }
+  it("C28c the stated order below the top hundred holds", () => {
+    expect(new Set(POWER_ORDER).size).toBe(POWER_ORDER.length);
+    const ranks = POWER_ORDER.map((id) => powerRankOf(id));
+    expect([...ranks].sort((a, b) => a - b)).toEqual(ranks);
+    for (const [a, b] of [
+      ["sentry", "thor"],
+      ["thor", "thanos"],
+      ["hulk", "skaar"],
+      ["hulk", "abomination"],
+      ["the-thing", "luke-cage"],
+      ["colossus", "spider-man"],
+      ["spider-man", "captain-america"],
+      ["captain-america", "black-widow"],
+      ["loki", "classic-loki"],
+      ["iron-man", "war-machine"],
+      ["emma-frost", "stepford-cuckoos"],
+    ] as const)
+      expect(powerRankOf(a), `${a} must outrank ${b}`).toBeLessThan(powerRankOf(b));
   });
 
   it("C4 every relation points at a character that exists", () => {

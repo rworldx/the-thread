@@ -49,6 +49,10 @@ export const VERSION_TIES: string[][] = [
     "hela/queen-in-black",
   ],
   [
+    "silver-surfer/annihilation",
+    "emma-frost/phoenix-five",
+  ],
+  [
     "loki/king-loki",
     "cable/messiah",
   ],
@@ -96,11 +100,12 @@ export const VERSION_TIES: string[][] = [
     "hulk/professor-hulk",
   ],
   [
+    "skaar/son-of-sakaar",
     "thor/war-thor",
     "loki/worthy",
   ],
   [
-    "gladiator/majestor",
+    "thor/unworthy-thor",
     "hyperion/king-hyperion",
   ],
   [
@@ -108,9 +113,9 @@ export const VERSION_TIES: string[][] = [
     "hyperion/mark-milton",
     "thor/zombie",
     "gladiator/old-man-quill",
+    "monica-rambeau/spectrum",
   ],
   [
-    "monica-rambeau/spectrum",
     "blue-marvel/mighty-avengers",
     "hyperion/supreme-power",
     "gladiator/x-men-animated",
@@ -160,142 +165,170 @@ export const VERSION_TIES: string[][] = [
     "doctor-doom/infamous-iron-man",
   ],
   [
+    "captain-marvel/warbird",
     "kitty-pryde/black-vortex",
     "phyla-vell/martyr",
   ],
   [
+    "richard-rider/human-rocket",
+    "quasar/marvel-man",
+    "rogue/wonder-man-powers",
+    "rogue/one-woman-army",
+    "captain-america/worthy",
+    "black-widow/worthy",
+    "shang-chi/phoenix",
+    "drax/classic",
+  ],
+  [
+    "gwen-stacy/thorgwen",
+    "thor/thunderstrike",
+  ],
+  [
     "franklin-richards/psi-lord",
-    "psylocke/captain-britain",
-  ],
-  [
-    "wolverine/old-man-logan",
-    "wolverine/age-of-apocalypse",
-  ],
-  [
-    "deadpool/weapon-xi",
     "professor-x/logan",
+    "legion/force-warrior",
+    "legion/evolution",
   ],
   [
+    "iron-man/superior-iron-man",
+    "shang-chi/avenger",
+  ],
+  [
+    "kang/scarlet-centurion",
+    "kang/rama-tut",
+  ],
+  [
+    "daredevil/hand-of-god",
     "daredevil/god-without-fear",
     "daredevil/shadowland",
-  ],
-  [
     "punisher/fist-of-the-beast",
-    "jane-foster/valkyrie",
-    "deadpool/back-in-black",
-    "deadpool/king-deadpool",
   ],
   [
-    "phyla-vell/captain-marvel",
-    "hulk/grey-hulk",
-    "harry-osborn/venom",
+    "groot/grown-groot",
+    "drax/annihilation",
   ],
   [
     "spider-man/symbiote",
     "gwen-stacy/gwenom",
     "mary-jane-watson/venom",
+    "mary-jane-watson/carnage",
+    "deadpool/back-in-black",
+    "flash-thompson/agent-venom",
   ],
   [
     "green-goblin/spider-goblin",
-    "black-widow/venom",
+    "wolverine/age-of-apocalypse",
+    "wolverine/horseman-death",
   ],
   [
-    "drax/classic",
-    "groot/giant-groot",
+    "wolverine/old-man-logan",
+    "wolverine/weapon-x",
+    "deadpool/weapon-xi",
+    "deadpool/king-deadpool",
   ],
   [
-    "captain-america/worthy",
-    "gwen-stacy/thorgwen",
-    "drax/annihilation",
-  ],
-  [
-    "iron-fist/immortal-iron-fist",
     "iron-fist/ghost-fist",
+    "iron-fist/immortal-iron-fist",
   ],
   [
-    "richard-rider/human-rocket",
-    "shang-chi/avenger",
+    "miles-morales/vampire",
+    "spider-man/the-other",
+    "spider-man/iron-spider",
   ],
   [
-    "captain-america/ultimate",
-    "captain-america/cap-wolf",
+    "spider-man/six-arms",
+    "spider-man/man-spider",
+    "doctor-octopus/superior-spider-man",
   ],
   [
-    "gwen-stacy/captain-america",
-    "captain-america/zombie",
-    "winter-soldier/captain-america",
-  ],
-  [
-    "black-widow/claire-voyant",
-    "blade/blade-knight",
-  ],
-  [
-    "black-bolt/prisoner",
-    "moon-knight/mr-knight",
-  ],
-  [
-    "kang/iron-lad",
-    "harry-osborn/american-son",
-    "green-goblin/iron-patriot",
-  ],
-  [
-    "pepper-potts/rescue",
-    "captain-america/hydra-stomper",
-    "harry-osborn/patrioteer",
+    "green-goblin/spider-man",
+    "green-goblin/spider-norman",
+    "mary-jane-watson/spinneret",
   ],
   [
     "black-panther/king-of-the-dead",
     "black-panther/ultimate-universe",
+    "captain-america/cap-wolf",
   ],
   [
-    "spider-man/iron-spider",
+    "blade/blade-knight",
+    "black-widow/claire-voyant",
+  ],
+  [
+    "hawkeye/goliath",
+    "hank-pym/wasp",
+    "hank-pym/giant-man",
+  ],
+  [
+    "black-widow/venom",
+    "gwen-stacy/carnage",
+  ],
+  [
+    "beast/dark-beast",
+    "angel/archangel",
+  ],
+  [
+    "green-goblin/ultimate",
+    "harry-osborn/hobgoblin",
+    "captain-america/zombie",
+  ],
+  [
+    "gwen-stacy/captain-america",
+    "winter-soldier/captain-america",
+  ],
+  [
+    "groot/teen-groot",
+    "green-goblin/iron-patriot",
+    "punisher/war-machine",
+  ],
+  [
+    "kang/iron-lad",
+    "harry-osborn/american-son",
+    "pepper-potts/rescue",
+  ],
+  [
+    "captain-america/hydra-stomper",
+    "harry-osborn/patrioteer",
+  ],
+  [
     "harry-osborn/green-goblin",
     "green-goblin/gold-goblin",
     "green-goblin/goblin-king",
   ],
   [
-    "spider-man/man-spider",
-    "spider-man/six-arms",
-    "green-goblin/spider-man",
-  ],
-  [
-    "doctor-octopus/superior-spider-man",
-    "mary-jane-watson/spinneret",
-    "green-goblin/spider-norman",
-  ],
-  [
-    "janet-van-dyne/ultimate-universe",
-    "mary-jane-watson/ultimate",
     "harry-osborn/earth-65",
+    "harry-osborn/dane-dehaan",
+    "harry-osborn/ultimate-universe",
   ],
   [
+    "janet-van-dyne/ultimate",
     "hank-pym/what-if-yellowjacket",
-    "wasp/zombie",
-  ],
-  [
     "hank-pym/ultimate",
     "hank-pym/yellowjacket",
-    "ant-man/eric-ogrady",
   ],
   [
     "wasp/red-queen",
-    "janet-van-dyne/zombie",
-  ],
-  [
-    "harry-osborn/ultimate-universe",
-    "groot/baby-groot",
-  ],
-  [
-    "nick-fury/unseen",
-    "red-skull/stonekeeper",
-  ],
-  [
     "ant-man/ultimate",
-    "hawkeye/goliath",
+  ],
+  [
+    "ant-man/eric-ogrady",
+    "janet-van-dyne/zombie",
+    "nightcrawler/age-of-apocalypse",
+  ],
+  [
+    "mary-jane-watson/spider-woman",
+    "mary-jane-watson/ultimate",
+    "mary-jane-watson/jackpot",
+    "mary-jane-watson/iron-spider",
+    "gwen-stacy/wolverine",
+  ],
+  [
+    "black-widow/ultimate",
+    "black-widow/space-stone",
   ],
   [
     "hawkeye/ultimate",
-    "deadpool/dogpool",
+    "hawkeye/ronin",
   ],
   [
     "hawkeye/what-if",
@@ -304,23 +337,23 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "storm/mohawk",
+    "deadpool/dogpool",
+    "deadpool/headpool",
     "howard-the-duck/iron-duck",
+    "green-goblin/noir",
+    "hawkeye/zombie",
   ],
   [
-    "deadpool/kidpool",
     "gwen-stacy/nightbird",
-    "hawkeye/zombie",
+    "deadpool/kidpool",
   ],
   [
     "nick-fury/1602",
     "captain-america/old-man",
   ],
   [
-    "silver-surfer/annihilation",
-    "emma-frost/phoenix-five",
-  ],
-  [
-    "skaar/son-of-sakaar",
-    "legion/dan-stevens",
+    "captain-marvel-maria/pilot",
+    "howard-the-duck/zombie",
+    "howard-the-duck/film-1986",
   ],
 ];
