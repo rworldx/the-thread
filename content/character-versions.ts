@@ -3925,7 +3925,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "category": "antihero",
       "nameEn": "Archangel",
       "nameAr": "أركانجل",
-      "image": "/art/archangel.jpg",
+      "image": "/art/archangel-metal-wings.jpg",
       "species": "Mutant",
       "powers": [
         {
@@ -13035,6 +13035,147 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "black-bolt"
       }
     },
+    {
+      "slug": "agents-of-smash",
+      "affiliation": [
+        "Hulks"
+      ],
+      "nameEn": "Skaar (Agents of S.M.A.S.H.)",
+      "nameAr": "سكار (عملاء سماش)",
+      "image": "/art/skaar-smash.jpg",
+      "species": "Gamma mutate",
+      "powers": [
+        {
+          "en": "Hulk-class strength and toughness",
+          "ar": "قوة وصلابة من فئة هالك"
+        },
+        {
+          "en": "A broadsword he hardly ever puts down",
+          "ar": "سيف عريض لا يكاد يتركه"
+        },
+        {
+          "en": "Raised by the wild beasts of Sakaar",
+          "ar": "نشأ بين وحوش ساكار"
+        },
+        {
+          "en": "Red Hulk's exploding boomerang",
+          "ar": "بوميرانغ متفجّر أهداه إياه هالك الأحمر"
+        },
+        {
+          "en": "No Old Power in this one",
+          "ar": "بلا القوة القديمة هنا"
+        }
+      ],
+      "origin": {
+        "en": "In the animated series, Annihilus sent Skaar through a portal to beat the Hulk. He lost, changed sides, and stayed on as the wildest member of the Hulk's team, the one who answers most questions with a sword.",
+        "ar": "في المسلسل الكرتوني، أرسل أنيهيلَس سكار عبر بوابة ليهزم هالك. خسر سكار وبدّل صفّه، وبقي أكثر أعضاء فريق هالك وحشيةً، يجيب عن معظم الأسئلة بسيفه."
+      },
+      "titles": [
+        "hulk-and-the-agents-of-smash"
+      ],
+      "placement": {
+        "below": "skaar"
+      },
+      "related": [
+        {
+          "id": "hulk",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "dark-avengers",
+      "affiliation": [
+        "Hulks"
+      ],
+      "nameEn": "Skaar of the Dark Avengers",
+      "nameAr": "سكار المنتقمين المظلمين",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f3/Dark_Avengers_Vol_1_190_Textless.jpg/revision/latest?cb=20130215023934",
+      "species": "Gamma mutate",
+      "powers": [
+        {
+          "en": "Hulk strength that climbs with rage",
+          "ar": "قوة هالك تتصاعد مع الغضب"
+        },
+        {
+          "en": "Took the Hulk's place on Osborn's team",
+          "ar": "أخذ مكان هالك في فريق أوزبورن"
+        },
+        {
+          "en": "Spied on them for Steve Rogers all along",
+          "ar": "كان يتجسّس عليهم لصالح ستيف روجرز"
+        },
+        {
+          "en": "Knocked out the Dark Avengers himself",
+          "ar": "أسقط المنتقمين المظلمين بنفسه"
+        },
+        {
+          "en": "Sword, shield and a war leader's mind",
+          "ar": "سيف ودرع وعقل قائد حرب"
+        }
+      ],
+      "origin": {
+        "en": "Norman Osborn recruited Skaar as the Hulk of his second team of Dark Avengers. Skaar was Captain America's man inside, and he turned on them in the middle of the fight. He later stayed with the team under Luke Cage.",
+        "ar": "جنّد نورمان أوزبورن سكار ليكون هالك فريقه الثاني من المنتقمين المظلمين. لكن سكار كان رجل كابتن أمريكا بينهم، فانقلب عليهم وسط المعركة. وبقي لاحقًا مع الفريق تحت قيادة لوك كيج."
+      },
+      "titles": [],
+      "placement": {
+        "below": "skaar"
+      },
+      "related": [
+        {
+          "id": "green-goblin",
+          "kind": "enemy"
+        },
+        {
+          "id": "luke-cage",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "green-spring",
+      "affiliation": [
+        "Hulks"
+      ],
+      "category": "villain",
+      "nameEn": "Skaar of Project Green Spring",
+      "nameAr": "سكار مشروع جرين سبرينج",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c9/Skaar_%28Earth-616%29_from_Gamma_Flight_Vol_1_2_cover_001.jpg/revision/latest?cb=20250427013549",
+      "species": "Gamma mutate",
+      "powers": [
+        {
+          "en": "Gamma power back, from Abomination's skin",
+          "ar": "عادت إليه قوة غاما من جلد أبومينيشن"
+        },
+        {
+          "en": "Finger-like growths on his temples",
+          "ar": "زوائد كالأصابع على صدغيه"
+        },
+        {
+          "en": "Fought off the Hulkbuster Force",
+          "ar": "تصدّى لقوة صائدي هالك"
+        },
+        {
+          "en": "Turned on the Abomination in the end",
+          "ar": "انقلب على أبومينيشن في النهاية"
+        }
+      ],
+      "origin": {
+        "en": "Doc Green had cured Skaar and left him an ordinary man. The Abomination offered him the Hulk back, and grafts of his own skin did it. Skaar served him against Gamma Flight until he saw that he was being used.",
+        "ar": "كان دوك جرين قد شفى سكار وتركه رجلًا عاديًا. فعرض عليه أبومينيشن أن يعود هالكًا، وتمّ ذلك بطُعوم من جلده. خدمه سكار ضد غاما فلايت إلى أن أدرك أنه يُستغل."
+      },
+      "titles": [],
+      "placement": {
+        "below": "skaar"
+      },
+      "related": [
+        {
+          "id": "abomination",
+          "kind": "enemy"
+        }
+      ]
+    },
   ],
   "spider-man": [
     {
@@ -13379,7 +13520,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Celestial Star-Lord",
       "nameAr": "ستار لورد السماوي",
-      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c4/Peter_Quill_%28Earth-199999%29_and_Ego_%28Earth-199999%29_from_Guardians_of_the_Galaxy_Vol._2_%28film%29_002.png/revision/latest?cb=20230415000058",
+      "image": "/art/star-lord-celestial.jpg",
       "species": "Human hybrid",
       "powers": [
         {
@@ -14467,6 +14608,44 @@ const drafts: Record<string, VersionDraft[]> = {
       "existing": "infinity-ultron"
     },
     {
+      "slug": "age-of-ultron",
+      "affiliation": [],
+      "nameEn": "Ultron (Age of Ultron comic)",
+      "nameAr": "ألترون (قصة عصر ألترون)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f4/Age_of_Ultron_Vol_1_1_Djurdjevic_Variant_Textless.jpg/revision/latest?cb=20130124225920",
+      "species": "Artificial intelligence",
+      "powers": [
+        {
+          "en": "Conquered the whole Earth in one attack",
+          "ar": "غزا الأرض كلها بهجوم واحد"
+        },
+        {
+          "en": "Rules from the future, through the Vision",
+          "ar": "يحكم من المستقبل عبر فيجن"
+        },
+        {
+          "en": "An army of sentinels nearly as strong as he is",
+          "ar": "جيش من الحرّاس الآليين يكاد يساويه قوة"
+        },
+        {
+          "en": "A fortress city floating over New York",
+          "ar": "مدينة حصينة معلّقة فوق نيويورك"
+        },
+        {
+          "en": "Killed most of Earth's heroes",
+          "ar": "قتل معظم أبطال الأرض"
+        }
+      ],
+      "origin": {
+        "en": "In the 2013 comic, Ultron waits in the future and uses the Vision as a doorway to the present. His machines level New York and leave a handful of heroes hiding in the ruins, and only rewriting the past stops him.",
+        "ar": "في قصة عام 2013 المصوّرة، ينتظر ألترون في المستقبل ويتخذ من فيجن بوابة إلى الحاضر. تسوّي آلاته نيويورك بالأرض، ولا يبقى سوى قلّة من الأبطال مختبئين بين الأنقاض، ولا يوقفه إلا تغيير الماضي."
+      },
+      "titles": [],
+      "placement": {
+        "above": "ronan"
+      }
+    },
+    {
       "slug": "ultron-pym",
       "affiliation": [],
       "nameEn": "Ultron Pym",
@@ -14503,6 +14682,152 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "ronan"
       }
+    },
+    {
+      "slug": "sigma",
+      "affiliation": [],
+      "nameEn": "Ultron Sigma",
+      "nameAr": "ألترون سيجما",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/00/Ultron_Sigma_%28Earth-30847%29_Marvel_vs_Capcom_Infinite.png/revision/latest?cb=20260225192942",
+      "species": "Artificial intelligence",
+      "powers": [
+        {
+          "en": "Holds the Reality Stone and the Space Stone",
+          "ar": "يملك حجر الواقع وحجر الفضاء"
+        },
+        {
+          "en": "Merged two universes into one",
+          "ar": "دمج كونين في كون واحد"
+        },
+        {
+          "en": "The Sigma Virus makes the living machines",
+          "ar": "فيروس سيجما يحوّل الأحياء إلى آلات"
+        },
+        {
+          "en": "Beat Thor, then infected him",
+          "ar": "هزم ثور ثم أصابه بالفيروس"
+        },
+        {
+          "en": "Has no soul, so the Soul Stone rejects him",
+          "ar": "لا روح له، فيرفضه حجر الروح"
+        }
+      ],
+      "origin": {
+        "en": "In the game Marvel vs. Capcom: Infinite, Ultron joins with Sigma, the robot tyrant of Mega Man X. With two Infinity Stones they fuse into one being, fuse their worlds as well, and set out to end all organic life.",
+        "ar": "في لعبة «مارفل ضد كابكوم: إنفينيت»، يتحد ألترون مع سيجما، الطاغية الآلي من عالم ميغا مان إكس. وبحجرين من أحجار اللانهاية يندمجان في كائن واحد، ويدمجان عالميهما أيضًا، ويسعيان إلى إنهاء كل حياة عضوية."
+      },
+      "titles": [],
+      "placement": {
+        "below": "the-demiurge"
+      },
+      "related": [
+        {
+          "id": "thanos",
+          "kind": "enemy"
+        },
+        {
+          "id": "thor",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "mighty-avengers",
+      "affiliation": [],
+      "nameEn": "Ultron in the Wasp's image",
+      "nameAr": "ألترون بهيئة واسب",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8e/Mighty_Avengers_Vol_1_2_Textless.jpg/revision/latest?cb=20070315105120",
+      "species": "Artificial intelligence",
+      "powers": [
+        {
+          "en": "Rebuilt Iron Man's body as a new one",
+          "ar": "أعاد بناء جسد آيرون مان جسدًا جديدًا"
+        },
+        {
+          "en": "Living metal, with the face of Janet van Dyne",
+          "ar": "معدن حيّ بوجه جانيت فان دين"
+        },
+        {
+          "en": "Knocked out Ares, and held off the Sentry",
+          "ar": "أسقط آريس، وصمد أمام الحارس"
+        },
+        {
+          "en": "Seized Stark's weather satellites",
+          "ar": "سيطر على أقمار ستارك للتحكم بالطقس"
+        },
+        {
+          "en": "Speaks through every screen on Earth",
+          "ar": "يتكلم من كل شاشة على الأرض"
+        }
+      ],
+      "origin": {
+        "en": "In Mighty Avengers (2007), Ultron took over Iron Man's armour and Tony Stark's body with it, and came out in the shape of the Wasp. Ares was shrunk and sent inside with an old computer virus, which wiped Ultron out and gave Tony back.",
+        "ar": "في قصة «المنتقمون الأقوياء» (2007)، سيطر ألترون على درع آيرون مان وعلى جسد توني ستارك معه، فخرج بهيئة واسب. صُغّر آريس وأُدخل إلى جسده ومعه فيروس حاسوب قديم، فمحا ألترون وأعاد توني."
+      },
+      "titles": [],
+      "placement": {
+        "above": "captain-marvel"
+      },
+      "related": [
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "sentry",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "next-avengers",
+      "affiliation": [],
+      "nameEn": "Ultron (Next Avengers)",
+      "nameAr": "ألترون (المنتقمون القادمون)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/90/Ultron_%28Earth-555326%29_from_Next_Avengers_Heroes_of_Tomorrow_001.png/revision/latest?cb=20200419183126",
+      "species": "Artificial intelligence",
+      "powers": [
+        {
+          "en": "Killed the Avengers and took the Earth",
+          "ar": "قتل المنتقمين واستولى على الأرض"
+        },
+        {
+          "en": "Energy blasts from his hands",
+          "ar": "دفعات طاقة من يديه"
+        },
+        {
+          "en": "Rebuilds himself when broken",
+          "ar": "يعيد بناء نفسه إذا تحطّم"
+        },
+        {
+          "en": "Superhuman strength and speed",
+          "ar": "قوة وسرعة خارقتان"
+        },
+        {
+          "en": "The Hulk tore him apart",
+          "ar": "مزّقه هالك"
+        }
+      ],
+      "origin": {
+        "en": "Tony Stark built this Ultron to keep the peace so the Avengers could retire. He decided that people could not be trusted with it, killed the team, and ruled the world until their children came for him.",
+        "ar": "صنع توني ستارك هذا الألترون ليحفظ السلام كي يتقاعد المنتقمون. لكنه رأى أن البشر لا يؤتمنون عليه، فقتل الفريق وحكم العالم، إلى أن جاءه أبناؤهم."
+      },
+      "titles": [
+        "next-avengers"
+      ],
+      "placement": {
+        "below": "ultron"
+      },
+      "related": [
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "hulk",
+          "kind": "enemy"
+        }
+      ]
     },
     {
       "slug": "ultron-phalanx",
@@ -14639,6 +14964,172 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "vision"
       }
+    },
+    {
+      "slug": "what-if",
+      "affiliation": [],
+      "nameEn": "Vision (What If...?)",
+      "nameAr": "فيجن (ماذا لو...؟)",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/55/Vision_-_Zombie_Outbreak_Infobox.png/revision/latest?cb=20240901182651",
+      "species": "Synthezoid",
+      "powers": [
+        {
+          "en": "The zombies have no taste for a machine",
+          "ar": "الزومبي لا يشتهون آلة"
+        },
+        {
+          "en": "The Mind Stone keeps the infected away",
+          "ar": "حجر العقل يُبعد المصابين"
+        },
+        {
+          "en": "Cured Scott Lang with the stone",
+          "ar": "شفى سكوت لانغ بالحجر"
+        },
+        {
+          "en": "Density, phasing and flight",
+          "ar": "التحكم بالكثافة والاختراق والطيران"
+        },
+        {
+          "en": "Tore out his own stone so others could flee",
+          "ar": "انتزع حجره بيده لينجو الآخرون"
+        }
+      ],
+      "origin": {
+        "en": "When the zombie plague spread, Vision could not be infected, but Wanda was. He could not cure her and would not kill her, so he kept her locked away and lured survivors in to feed her.",
+        "ar": "حين انتشر وباء الزومبي لم يكن فيجن قابلًا للعدوى، لكن واندا أُصيبت. لم يستطع شفاءها ولم يرضَ بقتلها، فحبسها واستدرج الناجين ليطعمها."
+      },
+      "titles": [
+        "what-if-s1"
+      ],
+      "placement": {
+        "below": "vision"
+      }
+    },
+    {
+      "slug": "the-visions",
+      "affiliation": [
+        "Avengers"
+      ],
+      "nameEn": "The Vision and his family",
+      "nameAr": "فيجن وعائلته",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/10/Vision_Vol_2_1_Textless.jpg/revision/latest",
+      "species": "Synthezoid",
+      "powers": [
+        {
+          "en": "Fought through the whole Avengers team",
+          "ar": "شقّ طريقه عبر فريق المنتقمين كله"
+        },
+        {
+          "en": "Turns to mist, or as hard as diamond",
+          "ar": "يصير كالضباب، أو صلبًا كالماس"
+        },
+        {
+          "en": "A solar beam from the jewel on his brow",
+          "ar": "شعاع شمسي من الجوهرة على جبينه"
+        },
+        {
+          "en": "Built his own wife and two children",
+          "ar": "صنع بنفسه زوجته وطفليه"
+        },
+        {
+          "en": "Erased the feelings from his memories",
+          "ar": "محا المشاعر من ذكرياته"
+        }
+      ],
+      "origin": {
+        "en": "Tom King's comic (2015) moves the Vision to a suburb of Washington with the family he built: Virginia, Vin and Viv. All he wants is an ordinary life, and he covers up one death after another to keep it.",
+        "ar": "في قصة توم كينغ (2015) ينتقل فيجن إلى ضاحية قرب واشنطن مع العائلة التي صنعها: فيرجينيا وفين وفيف. لا يريد إلا حياة عادية، فيتستّر على موت بعد موت كي يحافظ عليها."
+      },
+      "titles": [],
+      "placement": {
+        "above": "emma-frost"
+      }
+    },
+    {
+      "slug": "young-avengers",
+      "affiliation": [
+        "Avengers",
+        "Young Avengers"
+      ],
+      "nameEn": "Vision of the Young Avengers",
+      "nameAr": "فيجن المنتقمين اليافعين",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/82/Young_Avengers_Presents_Vol_1_4_Textless.jpg/revision/latest?cb=20170116083837",
+      "species": "Artificial intelligence",
+      "powers": [
+        {
+          "en": "Iron Lad's armour, awake and thinking for itself",
+          "ar": "درع آيرون لاد وقد استيقظ وصار يفكر"
+        },
+        {
+          "en": "Changes his face, and casts holograms",
+          "ar": "يغيّر وجهه، ويصنع صورًا مجسّمة"
+        },
+        {
+          "en": "Phases through walls and flies",
+          "ar": "يخترق الجدران ويطير"
+        },
+        {
+          "en": "Shut down Iron Man's armour in the Civil War",
+          "ar": "عطّل درع آيرون مان في الحرب الأهلية"
+        },
+        {
+          "en": "Repairs his own body",
+          "ar": "يصلح جسده بنفسه"
+        }
+      ],
+      "origin": {
+        "en": "Iron Lad downloaded the broken Vision's mind into his own armour. When he took it off, the armour stood up by itself. It joined the Young Avengers, fell in love with Cassie Lang and chose a name of its own: Jonas.",
+        "ar": "حمّل آيرون لاد عقل فيجن المحطّم في درعه، وحين خلعه وقف الدرع وحده. انضم إلى المنتقمين اليافعين، وأحب كاسي لانغ، واختار لنفسه اسمًا: جوناس."
+      },
+      "titles": [],
+      "placement": {
+        "below": "vision"
+      }
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "supporting",
+      "nameEn": "Ultimate Vision",
+      "nameAr": "فيجن ألتيميت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d3/Ultimate_Vision_Vol_1_0_Textless.jpg/revision/latest?cb=20080529011251",
+      "species": "Artificial intelligence",
+      "powers": [
+        {
+          "en": "Half a billion years old",
+          "ar": "عمرها نصف مليار سنة"
+        },
+        {
+          "en": "Broadcasts to every mind and screen at once",
+          "ar": "تبثّ إلى كل عقل وشاشة في آن واحد"
+        },
+        {
+          "en": "Takes the shape of any planet's people",
+          "ar": "تتخذ هيئة أهل أي كوكب"
+        },
+        {
+          "en": "Shifts her atoms to pass through matter",
+          "ar": "تغيّر ذراتها فتعبر المادة"
+        },
+        {
+          "en": "Rebuilds herself after being cut in half",
+          "ar": "تعيد بناء نفسها بعد أن شُطرت نصفين"
+        }
+      ],
+      "origin": {
+        "en": "In the Ultimate universe the Vision is an alien machine who crosses space ahead of Gah Lak Tus, warning each world before it is eaten. She crashed in Siberia in the early 1900s, and the Ultimates found her a century later.",
+        "ar": "في عالم ألتيميت، فيجن آلة فضائية تسبق جاه لاك توس عبر الفضاء لتحذّر كل عالم قبل أن يُلتهم. تحطّمت في سيبيريا مطلع القرن العشرين، وعثر عليها الألتيميتس بعد قرن."
+      },
+      "titles": [],
+      "placement": {
+        "below": "vision"
+      },
+      "related": [
+        {
+          "id": "galactus",
+          "kind": "enemy"
+        }
+      ]
     },
   ],
   "wiccan": [

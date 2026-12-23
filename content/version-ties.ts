@@ -164,6 +164,7 @@ export const VERSION_TIES: string[][] = [
   [
     "monica-rambeau/photon",
     "thor/party-prince",
+    "ultron/mighty-avengers",
   ],
   [
     "monica-rambeau/captain-marvel",
@@ -359,5 +360,20 @@ export const VERSION_TIES: string[][] = [
     "captain-carter/captain-america",
     "captain-carter/strike",
     "captain-america/zombie",
+  ],
+  [
+    "ultron/ultron-phalanx",
+    "ultron/age-of-ultron",
+  ],
+  [
+    "skaar/dark-avengers",
+    "skaar/green-spring",
+    "skaar/agents-of-smash",
+  ],
+  [
+    "vision/what-if",
+    "vision/young-avengers",
+    "vision/ultimate",
+    "vision/westview-vision",
   ],
 ];
