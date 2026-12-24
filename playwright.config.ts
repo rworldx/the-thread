@@ -9,7 +9,10 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
-  reporter: process.env.CI ? "github" : "list",
+  /* The HTML report beside the annotations: CI uploads `playwright-report/`
+     when this step fails, and with "github" alone there was never one to
+     upload. */
+  reporter: process.env.CI ? [["github"], ["html", { open: "never" }]] : "list",
 
   use: {
     baseURL: "http://127.0.0.1:3100",

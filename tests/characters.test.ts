@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import {
   allCharacters,
@@ -5,6 +6,7 @@ import {
   charactersIn,
   revealsIn,
   shownCharacters,
+  staleExclusions,
 } from "@/lib/characters";
 import { characters as authored } from "@/content/characters";
 import { CharacterSource } from "@/content/character-schema";
@@ -42,6 +44,35 @@ describe("C. the character corpus", () => {
        726: Sam Wilson as Captain America, and Joaquin Torres as the Falcon.
        727: Devil Dinosaur, half the title of his own show. */
     expect(authored).toHaveLength(733);
+  });
+
+  /**
+   * C27b The sync refreshes the cast every night, and an unreleased title's
+   * credits come and go. Losing the one Nomad is kept off must not stop it;
+   * losing one on a title that is out still must.
+   */
+  it("C27b an exclusion only goes stale once its title is out", () => {
+    const rules = new Map([["nomad", new Set(["upcoming", "released"])]]);
+    const out = (id: string) => id === "released";
+    expect(staleExclusions(rules, new Set(), out)).toEqual([
+      { id: "nomad", titleId: "released" },
+    ]);
+    expect(staleExclusions(rules, new Set(["nomad/released"]), out)).toEqual([]);
+  });
+
+  /**
+   * C17c The artwork file is rewritten by the sync, so a picture chosen by hand
+   * and saved only there lasts until the next night. Ten were lost that way.
+   */
+  it("C17c every hand-picked picture is pinned in the sync", () => {
+    const script = readFileSync(
+      new URL("../scripts/sync-characters.ts", import.meta.url),
+      "utf8",
+    );
+    const unpinned = Object.entries(artRaw)
+      .filter(([, a]) => a.source === "chosen" && !script.includes(`"${a.image}"`))
+      .map(([id]) => id);
+    expect(unpinned).toEqual([]);
   });
 
   /**

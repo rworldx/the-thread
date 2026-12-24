@@ -364,7 +364,8 @@ export const CharacterSource = z.object({
    * So this names the titles where the word is a different person. It is the
    * narrowest possible statement — one character, one title — and it CANNOT
    * rot: an entry that stops matching throws at build time rather than quietly
-   * doing nothing, the same rule the poster-wall swaps run under.
+   * doing nothing, the same rule the poster-wall swaps run under. A title that
+   * is not out yet is the one exception, because its credits still change.
    *
    * It is not a way to prune appearances that are merely surprising. If a
    * credit really is the character, it stays.

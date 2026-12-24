@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { VIEWS, offTheLine, openView, stations } from "./thread";
 
 /**
  * The 320px hard floor (WCAG 1.4.10 reflow) and the 400% zoom case, measured in
@@ -112,14 +113,15 @@ test.describe("reflow", () => {
     );
     expect(over).toBeLessThanOrEqual(0);
 
-    // Reflow to ONE column: no panel may sit beside another.
-    const columns = await page.evaluate(() => {
-      const lefts = [...document.querySelectorAll(".thread-panel")].map(
-        (el) => Math.round(el.getBoundingClientRect().left),
-      );
-      return new Set(lefts).size;
-    });
-    expect(columns).toBeLessThanOrEqual(1);
+    // Reflow to ONE column: no panel may sit beside another, in either view.
+    for (const view of VIEWS) {
+      await openView(page, view);
+      const lefts = await page
+        .locator(`${view} .thread-panel`)
+        .evaluateAll((els) => els.map((el) => Math.round(el.getBoundingClientRect().left)));
+      expect(lefts.length).toBeGreaterThan(1);
+      expect(new Set(lefts).size, `${view} is not one column`).toBe(1);
+    }
   });
 
   test("the alternating desktop layout does not reorder the DOM", async ({ page }) => {
@@ -127,6 +129,7 @@ test.describe("reflow", () => {
     // follow the DOM, and the DOM order IS the watch order.
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto(`/${LOCALE}/path/deadpool-and-wolverine`);
+    await openView(page, "#view-full");
 
     /**
      * The panel's TITLE link, not every link inside the panel.
@@ -138,7 +141,7 @@ test.describe("reflow", () => {
      * this test has always been about.
      */
     const domOrder = await page.evaluate(() =>
-      [...document.querySelectorAll(".thread-panel .panel-title a")].map((a) =>
+      [...document.querySelectorAll("#view-full .thread-panel .panel-title a")].map((a) =>
         a.textContent?.trim(),
       ),
     );
@@ -149,7 +152,7 @@ test.describe("reflow", () => {
     // spans the full grid width so it can own its row without an inline style,
     // and the left/right split happens inside it.
     const lefts = await page.evaluate(() =>
-      [...document.querySelectorAll(".panel-body")].map((el) =>
+      [...document.querySelectorAll("#view-full .panel-body")].map((el) =>
         Math.round(el.getBoundingClientRect().left),
       ),
     );
@@ -163,7 +166,7 @@ test.describe("reflow", () => {
 
     // Each panel occupies its own row: no two share a vertical position.
     const tops = await page.evaluate(() =>
-      [...document.querySelectorAll(".panel-body")].map((el) =>
+      [...document.querySelectorAll("#view-full .panel-body")].map((el) =>
         Math.round(el.getBoundingClientRect().top),
       ),
     );
@@ -174,23 +177,28 @@ test.describe("reflow", () => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto(`/${LOCALE}/path/deadpool-and-wolverine`);
 
-    // One rail, not two. A second <Thread> for the target would break the
-    // continuous line, split the list for screen readers, and reset nth-child
-    // parity so the target always landed left.
-    expect(await page.locator(".thread-wrap").count()).toBe(1);
-    expect(await page.locator("ol.thread-list").count()).toBe(1);
+    // One rail per view, not two. A second <Thread> for the target would break
+    // the continuous line, split the list for screen readers, and reset
+    // nth-child parity so the target always landed left.
+    for (const view of VIEWS) {
+      await openView(page, view);
+      await expect(page.locator(`${view} .thread-wrap`)).toHaveCount(1);
+      await expect(page.locator(`${view} ol.thread-list`)).toHaveCount(1);
 
-    const sides = await page.evaluate(() =>
-      [...document.querySelectorAll(".thread-panel")].map((p) => ({
-        left: Math.round(p.querySelector(".panel-body")!.getBoundingClientRect().left),
-        target: p.getAttribute("data-target") === "true",
-      })),
-    );
+      const sides = await page.locator(`${view} .thread-panel`).evaluateAll((els) =>
+        els.map((p) => ({
+          left: Math.round(p.querySelector(".panel-body")!.getBoundingClientRect().left),
+          target: p.getAttribute("data-target") === "true",
+        })),
+      );
 
-    const last = sides.at(-1)!;
-    const prev = sides.at(-2)!;
-    expect(last.target).toBe(true);
-    expect(last.left, "target did not alternate off the previous panel").not.toBe(prev.left);
+      const last = sides.at(-1)!;
+      const prev = sides.at(-2)!;
+      expect(last.target, view).toBe(true);
+      expect(last.left, `${view}: target did not alternate off the previous panel`).not.toBe(
+        prev.left,
+      );
+    }
   });
 
   test("every node centres on the rail, at every width, whatever its size", async ({ page }) => {
@@ -207,36 +215,24 @@ test.describe("reflow", () => {
      *
      * Centring is now computed from a per-panel --node variable, so a node can
      * change size without anyone recomputing anything. This asserts that.
+     *
+     * Two claims, since the line became a curve fitted to the nodes: every node
+     * stands on one vertical, and the line passes through each of them. The
+     * second alone would follow a drifting node and call it centred.
      */
     for (const width of [320, 390, 768, 820, 1024, 1280, 1440]) {
       await page.setViewportSize({ width, height: 800 });
       await page.goto(`/${LOCALE}/path/deadpool-and-wolverine`);
 
-      const drift = await page.evaluate(() => {
-        const rail = document.querySelector(".thread-rail")!.getBoundingClientRect();
-        const railX = rail.left + rail.width / 2;
-        // PHYSICAL left/marginLeft, not the logical pair. `insetInlineStart`
-        // is measured from the RIGHT edge in RTL, so adding it to rect.left
-        // reports the node ~318px adrift on a layout that is actually correct.
-        // The resolved physical values are direction-agnostic.
-        const centre = (el: Element) => {
-          const s = getComputedStyle(el, "::before");
-          return (
-            el.getBoundingClientRect().left +
-            parseFloat(s.left) +
-            parseFloat(s.marginLeft || "0") +
-            parseFloat(s.width) / 2
-          );
-        };
-        return [...document.querySelectorAll(".thread-panel")]
-          .map((p) => ({
-            id: p.getAttribute("data-target") ? "target" : (p.textContent ?? "").slice(0, 24),
-            off: +(centre(p) - railX).toFixed(1),
-          }))
-          .filter((r) => Math.abs(r.off) > 0.6);
-      });
-
-      expect(drift, `nodes off the rail at ${width}px`).toEqual([]);
+      for (const view of VIEWS) {
+        await openView(page, view);
+        /* Polled: the curve is redrawn a frame after the layout it follows. */
+        await expect
+          .poll(async () => offTheLine(await stations(page, view)), {
+            message: `${view}: nodes off the rail at ${width}px`,
+          })
+          .toEqual([]);
+      }
     }
   });
 
@@ -253,49 +249,35 @@ test.describe("reflow", () => {
       await page.goto("/ar/path/deadpool-and-wolverine");
       expect(await page.getAttribute("html", "dir")).toBe("rtl");
 
-      const ar = await page.evaluate(() => {
-        const rail = document.querySelector(".thread-rail")!.getBoundingClientRect();
-        // PHYSICAL left/marginLeft, not the logical pair. `insetInlineStart`
-        // is measured from the RIGHT edge in RTL, so adding it to rect.left
-        // reports the node ~318px adrift on a layout that is actually correct.
-        // The resolved physical values are direction-agnostic.
-        const centre = (el: Element) => {
-          const s = getComputedStyle(el, "::before");
-          return (
-            el.getBoundingClientRect().left +
-            parseFloat(s.left) +
-            parseFloat(s.marginLeft || "0") +
-            parseFloat(s.width) / 2
-          );
-        };
-        return {
-          railX: rail.left + rail.width / 2,
-          vw: window.innerWidth,
-          drift: [...document.querySelectorAll(".thread-panel")]
-            .map((p) => +(centre(p) - (rail.left + rail.width / 2)).toFixed(1))
-            .filter((d) => Math.abs(d) > 0.6),
-        };
-      });
+      await openView(page, "#view-essentials");
+      await expect
+        .poll(async () => offTheLine(await stations(page, "#view-essentials")), {
+          message: `nodes off the mirrored rail at ${width}px`,
+        })
+        .toEqual([]);
 
       // Below the desktop breakpoint the rail hugs the END edge, which is the
       // RIGHT in RTL. At ≥1024 it centres in both directions.
+      const railX = (await stations(page, "#view-essentials"))[0]!.line;
+      const vw = await page.evaluate(() => document.documentElement.clientWidth);
       if (width < 1024) {
-        expect(ar.railX, `rail did not mirror at ${width}px`).toBeGreaterThan(ar.vw / 2);
+        expect(railX, `rail did not mirror at ${width}px`).toBeGreaterThan(vw / 2);
       } else {
-        expect(Math.abs(ar.railX - ar.vw / 2)).toBeLessThan(2);
+        expect(Math.abs(railX - vw / 2)).toBeLessThan(2);
       }
-      expect(ar.drift, `nodes off the mirrored rail at ${width}px`).toEqual([]);
     }
   });
 
   test("RTL and LTR are mirror images, not different layouts", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 900 });
+    /* The line, not the rail's box: the box is as wide as the thread once the
+       curve is drawn, so it is the same distance from both edges anywhere. */
     const inset = async (route: string) => {
       await page.goto(route);
-      return page.evaluate(() => {
-        const r = document.querySelector(".thread-rail")!.getBoundingClientRect();
-        return { fromStart: Math.round(r.left), fromEnd: Math.round(window.innerWidth - r.right) };
-      });
+      await openView(page, "#view-full");
+      const x = (await stations(page, "#view-full"))[0]!.line;
+      const vw = await page.evaluate(() => document.documentElement.clientWidth);
+      return { fromStart: Math.round(x), fromEnd: Math.round(vw - x) };
     };
     const en = await inset("/en/path/iron-man");
     const ar = await inset("/ar/path/iron-man");
@@ -488,20 +470,23 @@ test.describe("the nav fold", () => {
  *
  * A regression would look exactly like that again, and nothing else would fail:
  * the line is present, the page builds, every other test passes. So this
- * measures the one thing that actually broke — that dash offset moves DOWN as
- * you scroll, roughly linearly, rather than bottoming out at the top.
+ * measures the one thing that actually broke — that the red grows as you
+ * scroll, roughly linearly, rather than being full at the top.
+ *
+ * The red is a clip sized by script now (hand-rail.tsx), in every browser, so
+ * its height is what is read. The dash offset this used to read is switched off
+ * once the curve is in, and sat at 0 however far the page had scrolled.
  */
 test.describe("the saga spine", () => {
   test("draws against its own extent, not the document", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto("/en/universes/mcu/release/timeline");
 
-    const supported = await page.evaluate(() =>
-      CSS.supports("animation-timeline", "view()"),
-    );
-    test.skip(!supported, "no view timelines in this engine");
+    const clip = page.locator(".saga-rail[data-hand] .thread-tip-clip");
+    await expect(clip).toBeAttached();
 
-    const offsetAt = async (frac: number) => {
+    /** How much of the line is red, from 0 to 1. */
+    const drawnAt = async (frac: number) => {
       /* `behavior: instant` because the document now scrolls smoothly, and a
          smooth scroll is still in flight when the measurement runs — the test
          was reading a position the page was on its way through. */
@@ -512,22 +497,19 @@ test.describe("the saga spine", () => {
         });
       }, frac);
       await page.waitForTimeout(220);
-      return page.evaluate(() => {
-        const el = document.querySelector(".saga-rail .thread-progress");
-        return parseFloat(getComputedStyle(el!).strokeDashoffset);
-      });
+      return clip.evaluate((el) => new DOMMatrix(getComputedStyle(el).transform).d);
     };
 
-    const top = await offsetAt(0);
-    const mid = await offsetAt(0.5);
-    const end = await offsetAt(1);
+    const top = await drawnAt(0);
+    const mid = await drawnAt(0.5);
+    const end = await drawnAt(1);
 
     /* Undrawn at the top, half drawn in the middle, complete at the bottom.
-       The root-scroller bug put `top` near zero — already full before the
+       The root-scroller bug put `top` near one — already full before the
        reader had moved. */
-    expect(top).toBeGreaterThan(0.8);
+    expect(top).toBeLessThan(0.2);
     expect(mid).toBeGreaterThan(0.3);
     expect(mid).toBeLessThan(0.7);
-    expect(end).toBeLessThan(0.05);
+    expect(end).toBeGreaterThan(0.95);
   });
 });
