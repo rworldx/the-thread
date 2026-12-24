@@ -427,17 +427,21 @@ test.describe("the nav fold", () => {
       expect(shown.toLowerCase()).not.toContain("settings");
       expect(shown.trim().length).toBeGreaterThan(0);
 
-      /* Titles, then language, then theme, then spoilers — in that order. */
+      /* Titles, then language, theme, spoilers, versions — in that order. */
       const order = await page
         .locator(".settings-panel > *")
         .evaluateAll((els) =>
           els
             .filter((e) => e.checkVisibility())
-            .map((e) => e.className.split(" ")[0]),
+            /* The reset borrows the spoiler toggle's look, so its first class
+               is the toggle's. Its own name is the one that tells them apart. */
+            .map((e) =>
+              e.classList.contains("version-reset") ? "version-reset" : e.className.split(" ")[0],
+            ),
         );
       /* Sections, a heading that separates them from the switches, then
-         language, theme, spoilers. The heading is part of the contract:
-         `nav-hierarchy` says primary navigation and settings must not read as
+         language, theme, spoilers, and the versions reset. The heading is part
+         of the contract: `nav-hierarchy` says primary navigation and settings must not read as
          one undifferentiated stack. */
       expect(order).toEqual([
         "settings-nav",
@@ -445,6 +449,7 @@ test.describe("the nav fold", () => {
         "locale-switch",
         "theme-switch",
         "shield-toggle",
+        "version-reset",
       ]);
 
       /* Still a 44px target, which a link in a dropdown loses by default. */

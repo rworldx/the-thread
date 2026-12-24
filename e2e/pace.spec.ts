@@ -37,7 +37,9 @@ test.describe("pace", () => {
     const text = (await pace.innerText()).replace(/\s+/g, " ");
     expect(text).toMatch(/\d+% done/);
     expect(text).toMatch(/\d+ titles left/);
-    expect(text).toMatch(/\d+ hours left/);
+    /* "320+": the plus is the page being honest that a film still ahead has no
+       running time yet, so the hours are a floor. */
+    expect(text).toMatch(/\d+\+? hours left/);
     /* Secret Wars is still ahead, so the deadline clause must be there. */
     expect(text).toMatch(/hrs\/week to finish in \d+/);
 
