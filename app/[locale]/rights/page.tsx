@@ -71,7 +71,7 @@ export default async function RightsPage({
 
       <section className="rights-payoff">
         <p>{t("rights.payoff")}</p>
-        <Link className="cta" href={`/${locale}/universes/mcu`}>
+        <Link className="cta" href={`/${locale}/universes`}>
           {t("rights.cta")}
           <ArrowIcon />
         </Link>

@@ -117,7 +117,7 @@ export default async function WhatIsMarvel({
       <section className="what-payoff">
         <h2>{t("what.payoffHeading")}</h2>
         <p>{t("what.payoff")}</p>
-        <Link className="door-cta" href={`/${locale}/universes/mcu`}>
+        <Link className="door-cta" href={`/${locale}/universes`}>
           {t("what.payoffCta")}{" "}
           <ArrowIcon />
         </Link>

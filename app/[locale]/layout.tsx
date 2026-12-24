@@ -104,6 +104,25 @@ export function generateStaticParams() {
   return localeParams();
 }
 
+const FOOTER_LISTS = [
+  {
+    title: "footerWatch",
+    links: [
+      ["mcu", "universes/mcu"],
+      ["universes", "universes"],
+      ["projects", "projects"],
+    ],
+  },
+  {
+    title: "footerExplore",
+    links: [
+      ["characters", "characters"],
+      ["tierList", "tier-list"],
+      ["whatIsMarvel", "what-is-marvel"],
+    ],
+  },
+] as const;
+
 export default async function RootLayout({
   children,
   params,
@@ -170,43 +189,30 @@ export default async function RootLayout({
           <ProgressIsland />
           {children}
           <footer>
-            {/* Three columns and one legal line, replacing three stacked
-                paragraphs of small print. The type credit is gone: the licence
-                does not ask for it and no reader wants it. What belongs at the
-                bottom of a page is where to go next and what this is. */}
+            {/* The mark, then two even lists of three: what to watch, and what
+                there is to look around in. Every main page is here once. */}
             <div className="footer-grid">
               <div>
                 <p className="footer-mark">
-                  <ThreadMark size={30} />
-                  <span>{t("name")}</span>
+                  <Link href={`/${locale}`} translate="no">
+                    <ThreadMark size={30} />
+                    <span>{t("name")}</span>
+                  </Link>
                 </p>
                 <p className="footer-line">{t("tagline")}</p>
               </div>
-              <div className="footer-col">
-                <h2>{tn("browse")}</h2>
-                <ul>
-                  <li>
-                    <Link href={`/${locale}/universes/mcu`}>{tn("mcu")}</Link>
-                  </li>
-                  <li>
-                    <Link href={`/${locale}/universes`}>{tn("universes")}</Link>
-                  </li>
-                  <li>
-                    <Link href={`/${locale}/projects`}>{tn("projects")}</Link>
-                  </li>
-                  <li>
-                    <Link href={`/${locale}/characters`}>{tn("characters")}</Link>
-                  </li>
-                </ul>
-              </div>
-              <div className="footer-col">
-                <h2>{tn("about")}</h2>
-                <ul>
-                  <li>
-                    <Link href={`/${locale}/what-is-marvel`}>{tn("whatIsMarvel")}</Link>
-                  </li>
-                </ul>
-              </div>
+              {FOOTER_LISTS.map((list) => (
+                <nav key={list.title} className="footer-col" aria-labelledby={`footer-${list.title}`}>
+                  <h2 id={`footer-${list.title}`}>{tn(list.title)}</h2>
+                  <ul>
+                    {list.links.map(([key, path]) => (
+                      <li key={key}>
+                        <Link href={`/${locale}/${path}`}>{tn(key)}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
+              ))}
             </div>
             <p className="footer-legal">
               {t("copyright", { year: new Date().getFullYear() })} {t("disclaimer")}

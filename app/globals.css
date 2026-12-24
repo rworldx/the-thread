@@ -6074,8 +6074,9 @@ body > footer {
   margin-block-start: var(--space-7);
   border-block-start: 1px solid var(--color-hairline);
 }
-/* On a phone the mark takes the full width and the two link lists sit side by
-   side under it, instead of stacking into a 180px-longer column. */
+/* On a phone the mark takes the full width and the two lists sit side by side
+   under it. From tablet up the lists keep to their own width at the end, close
+   enough to read as a pair. */
 .footer-grid {
   display: grid;
   gap: var(--space-5) var(--space-4);
@@ -6086,8 +6087,8 @@ body > footer {
 }
 @media (min-width: 48rem) {
   .footer-grid {
-    grid-template-columns: 1.4fr 1fr 1fr;
-    gap: var(--space-6);
+    grid-template-columns: 1fr auto auto;
+    column-gap: clamp(var(--space-6), 8vw, 8rem);
   }
   .footer-grid > :first-child {
     grid-column: auto;
@@ -6096,15 +6097,26 @@ body > footer {
     padding-block-start: var(--space-7);
   }
 }
+
 .footer-mark {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
   font-family: var(--font-display);
   font-weight: 700;
   font-size: var(--text-xl);
   letter-spacing: -0.03em;
   text-transform: uppercase;
+}
+body > footer .footer-mark {
+  /* Tight, so the mark starts level with the column titles beside it. */
+  line-height: 1.2;
+  margin-block-start: 0;
+}
+body > footer .footer-mark a {
+  display: inline-flex;
+  align-items: center;
+  padding-block: 0;
+  gap: var(--space-2);
+  color: inherit;
+  text-decoration: none;
 }
 .footer-mark:lang(ar) {
   font-family: var(--font-ar-display);
@@ -6117,42 +6129,42 @@ body > footer {
   max-inline-size: 40ch;
 }
 .footer-col h2 {
-  font-family: var(--font-mono);
-  font-size: var(--step-data);
-  font-weight: 400;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
   color: var(--color-ink-soft);
   margin: 0 0 var(--space-2);
-}
-.footer-col h2:lang(ar) {
-  font-family: var(--font-ar-body);
-  text-transform: none;
-  letter-spacing: normal;
 }
 .footer-col ul {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: grid;
-  gap: var(--space-1);
 }
-.footer-col a {
+/* The whole row is the target: 44px under a thumb, tighter with a mouse. */
+body > footer .footer-col a {
+  display: flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding-block: 0;
   color: var(--color-ink);
   text-decoration: none;
-  min-block-size: 0;
+}
+@media (min-width: 48rem) and (pointer: fine) {
+  body > footer .footer-col a {
+    min-block-size: 2.25rem;
+  }
 }
 .footer-col a:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
 .footer-legal {
   margin-block-start: var(--space-6);
   padding-block-start: var(--space-4);
+  /* The rule runs the full width; only the text keeps to a readable measure. */
+  padding-inline-end: max(0px, 100% - 70ch);
   border-block-start: 1px solid var(--color-hairline);
   font-size: var(--text-sm);
   color: var(--color-ink-soft);
-  max-inline-size: 70ch;
+  max-inline-size: none;
 }
 
 /* ===========================================================================

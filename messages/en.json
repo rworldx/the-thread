@@ -13,8 +13,6 @@
     "projects": "Projects",
     "whatIsMarvel": "What is Marvel?",
     "characters": "Characters",
-    "browse": "Browse",
-    "about": "About",
     "universes": "Multiverse",
     "mcu": "MCU",
     "settings": "Settings",
@@ -23,7 +21,9 @@
     "resetVersions": "Reset versions",
     "resetVersionsHint": "Every character back to its usual form",
     "resetVersionsNone": "Every character is in its usual form",
-    "tierList": "Tier list"
+    "tierList": "Tier list",
+    "footerWatch": "Watch",
+    "footerExplore": "Explore"
   },
   "index": {},
   "path": {
