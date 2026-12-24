@@ -149,6 +149,28 @@ const excluded = new Map(
 );
 const isExcluded = (id: string, titleId: string) => excluded.get(id)?.has(titleId) ?? false;
 
+/**
+ * The exclusions that matched no credit, and should have.
+ *
+ * ONLY FOR TITLES THAT ARE OUT. Before release a cast list on TMDB is still
+ * being written: Secret Wars credited Chris Evans as "Nomad" for a while and
+ * then did not, and the daily sync died on it every night although nothing
+ * here was wrong. The exclusion has to stay through that, because the credit
+ * can come back and would print a reveal. Once the title is out its cast is
+ * settled, and an exclusion that matches nothing is stale again.
+ */
+export function staleExclusions(
+  exclusions: ReadonlyMap<string, ReadonlySet<string>>,
+  matched: ReadonlySet<string>,
+  released: (titleId: string) => boolean,
+): { id: string; titleId: string }[] {
+  return [...exclusions].flatMap(([id, titleIds]) =>
+    [...titleIds]
+      .filter((titleId) => released(titleId) && !matched.has(`${id}/${titleId}`))
+      .map((titleId) => ({ id, titleId })),
+  );
+}
+
 const aliasIndex = new Map<string, string[]>();
 for (const c of parsed) {
   for (const alias of [c.nameEn, ...c.aliases]) {
@@ -275,14 +297,12 @@ function build(): Character[] {
    * rule the poster-wall swaps run under, and for the same reason: a silent
    * no-op is how hand-tuning rots.
    */
-  for (const [id, ids] of excluded) {
-    for (const titleId of ids) {
-      if (fired.has(`${id}/${titleId}`)) continue;
-      throw new Error(
-        `${id} excludes ${titleId}, but nothing there matches it any more. ` +
-          `Re-check the credit — the exclusion is either stale or was wrong.`,
-      );
-    }
+  const [stale] = staleExclusions(excluded, fired, isOut);
+  if (stale) {
+    throw new Error(
+      `${stale.id} excludes ${stale.titleId}, but nothing there matches it any more. ` +
+        `Re-check the credit — the exclusion is either stale or was wrong.`,
+    );
   }
 
   /**

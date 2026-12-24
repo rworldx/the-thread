@@ -23,16 +23,17 @@ test.describe("search", () => {
     await page.getByRole("button", { name: "Search" }).click();
     await page.getByRole("combobox").fill("deadpool");
 
-    // EVERY row carries a cost line — either a count or "Start here" for a
-    // root. The first hit for "deadpool" is Deadpool itself, which is a root,
-    // so asserting "titles before it" on row one was wrong.
+    // EVERY row carries a cost line — a count, or "Start here" for a root. The
+    // first hit for "deadpool" is Deadpool itself, which is a root, so
+    // asserting "titles before it" on row one was wrong. A title with a short
+    // path quotes that one: "6 essentials first", not the 63 behind it.
     for (const row of (await page.getByRole("option").all()).slice(0, 3)) {
-      await expect(row).toContainText(/(titles? before it|Start here)/);
+      await expect(row).toContainText(/(\d+ titles? before it|\d+ essentials? first|Start here)/);
       await expect(row).toContainText(/\d{4}/);
     }
     // And at least one row shows a real count — a search that returns only
     // titles is one anyone can build.
-    await expect(page.getByRole("option").filter({ hasText: "titles before it" }).first()).toBeVisible();
+    await expect(page.getByRole("option").filter({ hasText: /\d+ (titles? before it|essentials? first)/ }).first()).toBeVisible();
   });
 
   test("a root title says start here rather than 0 titles", async ({ page }) => {

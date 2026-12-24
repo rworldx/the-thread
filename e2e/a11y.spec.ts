@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { VIEWS, openView } from "./thread";
 
 /**
  * The accessibility floor (§8 / ISO 40500), checked in a browser.
@@ -44,31 +45,48 @@ test.describe("accessibility", () => {
      * The saga timeline replaced the flat thread on /universes/mcu/release/timeline, so this points
      * at a path page, which still renders one. The rule it guards is unchanged
      * and is the oldest one in the project: the ORDER lives in a real list, so
-     * a screen reader hears "list, 77 items" and "item 3 of 77". The timeline's
+     * a screen reader hears "list, 64 items" and "item 3 of 64". The timeline's
      * own list semantics are asserted separately in tests/render.test.ts.
      */
-    await page.goto("/en/path/deadpool-and-wolverine", { waitUntil: "networkidle" });
-    const list = page.getByRole("list").filter({ has: page.locator(".thread-panel") }).first();
-    await expect(list).toHaveCount(1);
+    await page.goto("/en/path/deadpool-and-wolverine");
     /**
      * DIRECT CHILDREN, because the thread now nests a list inside a panel.
      *
      * An editor's note renders the titles it names as links, and that is a
      * `<ul>` inside a `.thread-panel`, which is itself an `<li>`. Nesting a
      * list inside a list item is correct HTML and a screen reader still hears
-     * "list, 77 items" for the outer one — but `getByRole("listitem")` returns
+     * "list, 64 items" for the outer one — but `getByRole("listitem")` returns
      * every descendant, so it counted the note's chips too.
      *
      * The claim being made is about the OUTER list, so the count is taken from
      * its own children. That is also what a screen reader announces.
      */
-    const items = await page.evaluate(
-      () => document.querySelectorAll("ol.thread-list > li").length,
-    );
-    /* 77, not 34. An MCU path is the whole MCU line behind the target now,
-       not the dependency closure alone — which makes this list longer and the
-       claim it guards more important, not less. */
-    expect(items).toBe(77);
+    /**
+     * TWO LISTS, ONE AT A TIME: the essentials, then the full order behind a
+     * switch. A screen reader must meet exactly one, and it must be whole.
+     *
+     * Each count is what the page itself promises plus the destination, which
+     * is the row the thread ends on. It was pinned at 77, and went stale when
+     * the side seasons became extras — a number nobody was wrong about. The
+     * floors keep it honest: two counts that agree on nothing also agree.
+     */
+    const stated = {
+      "#view-essentials": Number(
+        (await page.locator(".title-answer-jump").innerText()).match(/\d+/)?.[0],
+      ),
+      "#view-full": Number(
+        (await page.locator("#view-full .view-lead").textContent())!.match(/\d+/)?.[0],
+      ),
+    };
+    expect(stated["#view-essentials"]).toBeGreaterThanOrEqual(5);
+    expect(stated["#view-full"]).toBeGreaterThanOrEqual(60);
+    for (const view of VIEWS) {
+      await openView(page, view);
+      const list = page.getByRole("list").and(page.locator("ol.thread-list"));
+      await expect(list, `${view}: one list, not two`).toHaveCount(1);
+      const items = await page.locator(`${view} ol.thread-list > li`).count();
+      expect(items, view).toBe(stated[view] + 1);
+    }
   });
 
   test("the thread rail is decoration, invisible to assistive tech", async ({ page }) => {
@@ -89,8 +107,11 @@ test.describe("accessibility", () => {
     await expect(page.locator(".thread-rail")).toHaveAttribute("aria-hidden", "true");
 
     // The ordinal duplicates the position the list already announces.
+    // One rail per view, and neither may be announced.
     await page.goto("/en/path/deadpool-and-wolverine", { waitUntil: "networkidle" });
-    await expect(page.locator(".thread-rail")).toHaveAttribute("aria-hidden", "true");
+    for (const view of VIEWS) {
+      await expect(page.locator(`${view} .thread-rail`)).toHaveAttribute("aria-hidden", "true");
+    }
     await expect(page.locator(".panel-index").first()).toHaveAttribute("aria-hidden", "true");
   });
 

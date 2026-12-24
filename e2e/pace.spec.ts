@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { openView } from "./thread";
 
 /**
  * THE PACE LINE, which only exists once somebody has watched something.
@@ -27,18 +28,27 @@ test.describe("pace", () => {
     });
     await page.reload();
 
-    const pace = page.locator(".pace");
-    await expect(pace).toHaveCount(1);
+    /* In the FULL order: neither Iron Man film is one of the essentials, so
+       that view has nothing ticked and rightly shows no pace. */
+    await openView(page, "#view-full");
+    await expect(page.locator(".pace")).toHaveCount(1);
+    const pace = page.locator("#view-full .pace");
+    await expect(pace).toBeVisible();
     const text = (await pace.innerText()).replace(/\s+/g, " ");
     expect(text).toMatch(/\d+% done/);
     expect(text).toMatch(/\d+ titles left/);
-    expect(text).toMatch(/\d+ hours left/);
+    /* "320+": the plus is the page being honest that a film still ahead has no
+       running time yet, so the hours are a floor. */
+    expect(text).toMatch(/\d+\+? hours left/);
     /* Secret Wars is still ahead, so the deadline clause must be there. */
     expect(text).toMatch(/hrs\/week to finish in \d+/);
 
-    /* The fill is a real width, not a placeholder. */
-    const w = await page.locator(".pace-fill").evaluate((el) => (el as HTMLElement).style.inlineSize);
-    expect(w).toMatch(/^\d+%$/);
-    expect(w).not.toBe("0%");
+    /* The fill is a real width, not a placeholder. Measured, not read from the
+       `style` attribute: the CSP allows none, so the width is a rule in the
+       stylesheet keyed on `data-pct`, and a missing rule renders nothing. */
+    const w = await pace.locator(".pace-fill").evaluate((el) => el.getBoundingClientRect().width);
+    const bar = await pace.locator(".pace-bar").evaluate((el) => el.getBoundingClientRect().width);
+    expect(w).toBeGreaterThan(0);
+    expect(w).toBeLessThan(bar);
   });
 });

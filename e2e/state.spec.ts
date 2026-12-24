@@ -118,17 +118,23 @@ test.describe("spoiler shield", () => {
      * test doing it too is the honest reflection of that. What is asserted is
      * unchanged: default on, click flips it, and it survives a reload.
      */
-    await page.goto("/en/path/iron-man", { waitUntil: "networkidle" });
+    /* Not "networkidle", here or on the reload: the page's remote images
+       decide when that comes, and it did not always come inside the test. */
+    await page.goto("/en/path/iron-man");
     const settings = page.locator(".settings > summary");
     await settings.click();
 
     const toggle = page.getByRole("button", { name: /spoilers/i });
     await expect(toggle).toHaveAttribute("aria-pressed", "true");
 
-    await toggle.click();
-    await expect(toggle).toHaveAttribute("aria-pressed", "false");
+    /* Pressed until it takes: before hydration a press does nothing. Only
+       while it still reads "true", so a slow press is never undone. */
+    await expect(async () => {
+      if ((await toggle.getAttribute("aria-pressed")) === "true") await toggle.click();
+      await expect(toggle).toHaveAttribute("aria-pressed", "false", { timeout: 500 });
+    }).toPass();
 
-    await page.reload({ waitUntil: "networkidle" });
+    await page.reload();
     /* A native `<details>` does not remember its state across a load, so it
        has to be reopened. The SHIELD state is what persists, and that is what
        is being asserted. */

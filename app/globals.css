@@ -10395,8 +10395,25 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   /* The rule sits on the bar's own bottom hairline, as an index tab would. */
   box-shadow: inset 0 -2px 0 transparent;
 }
+/* THE TARGET IS THE ROW'S FULL HEIGHT, THE PILL IS NOT. A 34px pill is the
+   right weight for a second level and ten pixels short of a thumb, so the
+   control takes the 44px the row already has and the pill is drawn inside it. */
+.page-jump .page-links a,
+.page-jump .page-view {
+  position: relative;
+  isolation: isolate;
+  min-block-size: var(--jump-links-h);
+}
+.page-jump .page-links a::before,
+.page-jump .page-view::before {
+  content: "";
+  position: absolute;
+  inset-block: 0.3125rem;
+  inset-inline: 0;
+  z-index: -1;
+  border-radius: 999px;
+}
 .page-jump .page-links a {
-  min-block-size: 2.125rem;
   padding-inline: 0.75rem;
   border-radius: 999px;
   font-size: 0.8125rem;
@@ -10405,7 +10422,6 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
 .page-jump .page-view {
   display: inline-flex;
   align-items: center;
-  min-block-size: 2.125rem;
   padding-inline: 0.75rem;
   border: 0;
   border-radius: 999px;
@@ -10419,8 +10435,6 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
 }
 .page-jump .page-view[aria-checked="true"] {
   color: var(--color-ink);
-  background: var(--color-surface-2);
-  box-shadow: inset 0 0 0 1px var(--color-hairline);
 }
 @media (hover: hover) {
   .page-jump .page-view:hover {
@@ -10428,6 +10442,10 @@ html[data-hide-watched] .saga-row:has(.watched input:checked) {
   }
 }
 .page-jump .page-links a[aria-current] {
+  box-shadow: none;
+}
+.page-jump .page-view[aria-checked="true"]::before,
+.page-jump .page-links a[aria-current]::before {
   background: var(--color-surface-2);
   box-shadow: inset 0 0 0 1px var(--color-hairline);
 }

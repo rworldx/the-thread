@@ -44,7 +44,11 @@ test.describe("poster sizes", () => {
     test(`${label}: declared sizes matches the rendered box`, async ({ page }) => {
       for (const width of WIDTHS) {
         await page.setViewportSize({ width, height: 900 });
-        await page.goto(route, { waitUntil: "networkidle" });
+        /* Not "networkidle". This measures boxes, which layout gives without
+           a single poster arriving, and a page of remote posters loaded four
+           times over has to be silent four times inside one 30s test. */
+        await page.goto(route);
+        await expect(page.locator(".poster img").first()).toBeVisible();
 
         const imgs = await page.locator(".poster img").all();
         expect(imgs.length).toBeGreaterThan(0);

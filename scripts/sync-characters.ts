@@ -60,6 +60,29 @@ const WIKIS = [
  * host — those URLs expire.
  */
 const IMAGE_OVERRIDES: Record<string, string> = {
+  /* THESE TEN WERE PICKED BY HAND, BUT ONLY IN THE GENERATED FILE.
+     The sync rewrites that file from this list, so it would have blanked three
+     of them and taken whatever the wiki shows for the rest. */
+  toussaint:
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/64/Toussaint_T%27Challa_Infobox.png/revision/latest?cb=20230203191355",
+  "lady-deadpool":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/0d/Ladypool.png/revision/latest?cb=20241001190421",
+  quake:
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/79/Quake.jpg/revision/latest?cb=20190412001710",
+  "pip-the-troll":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6e/Pip.jpg/revision/latest?cb=20231024223352",
+  "george-stacy":
+    "https://static.wikia.nocookie.net/marvelmovies/images/2/2c/CaptainGeorgeStacy-TASM.jpg/revision/latest?cb=20140125235447",
+  "richard-parker":
+    "https://static.wikia.nocookie.net/marvelmovies/images/4/4e/Richard_Parker.jpg/revision/latest?cb=20110720214541",
+  "gustav-fiers":
+    "https://static.wikia.nocookie.net/marvelmovies/images/1/10/Gustav_Fiers_TAS2.png/revision/latest?cb=20190211120545",
+  "mrs-chen":
+    "https://static.wikia.nocookie.net/marvelmovies/images/f/ff/Mrs._Chen_SatLotTR.png/revision/latest?cb=20211114165507",
+  zora:
+    "https://static.wikia.nocookie.net/fx-powers/images/7/73/Zora.jpg/revision/latest?cb=20150403171652",
+  "krispin-stockley":
+    "https://static.wikia.nocookie.net/fx-powers/images/6/63/Krispin.png/revision/latest?cb=20160720034241",
   /* Galacta alone, close up: the Marvel Rivals Infinity Comic #2 (2024). */
   galacta:
     "https://static.wikia.nocookie.net/marveldatabase/images/d/d1/Gali_%28Earth-610102%29_from_Marvel_Rivals_Infinity_Comic_Vol_1_2_001.jpg/revision/latest?cb=20241229212819",

@@ -30,6 +30,7 @@
  * private or region-locked out of existence.
  */
 
+import { existsSync } from "node:fs";
 import { titles, posterOf, backdropOf, castOf, postersOf, videosOf, imdbIdOf } from "../content/build";
 import { allCharacters } from "../lib/characters";
 import { stones } from "../content/stones";
@@ -196,7 +197,20 @@ async function once(t: Target): Promise<number> {
   }
 }
 
+/**
+ * A PICTURE THE SITE HOSTS ITSELF IS A FILE, NOT A URL.
+ *
+ * Portraits may point at `/art/…`, served from `public/`. `fetch` cannot
+ * resolve a path with no host, so the first of them (Angel) came back as a
+ * network failure and stopped CI before the build and every test, on a picture
+ * that was fine. The question is the same one asked another way: is it there?
+ */
+const isLocal = (url: string) => url.startsWith("/");
+const onDisk = (url: string) =>
+  existsSync(new URL(`../public${url}`, import.meta.url));
+
 async function check(t: Target): Promise<number> {
+  if (isLocal(t.url)) return onDisk(t.url) ? 200 : 404;
   let status = await once(t);
   for (
     let attempt = 1;

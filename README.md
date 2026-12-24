@@ -166,7 +166,7 @@ absolute:
 |          | For                                                                                                                                                                | Fails how                                                                       |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
 | `alsoIn` | An appearance that is real and **uncredited**. TMDB lists four credits for the whole 1967 Fantastic Four series, and the Silver Surfer carries one of its episodes | Nothing — it is additive, so it is kept narrow by review                        |
-| `notIn`  | A credit that uses the character's word for **somebody else**. Daredevil season 2 credits a bit part as "Leader"; the Hulk's Leader is not in that show            | **Throws at build time** if it stops matching, so a stale exclusion cannot hide |
+| `notIn`  | A credit that uses the character's word for **somebody else**. Daredevil season 2 credits a bit part as "Leader"; the Hulk's Leader is not in that show            | **Throws at build time** if it stops matching, so a stale exclusion cannot hide. A title not out yet is exempt: its credits still change |
 
 `alsoIn` earns its place constantly: TMDB lists fourteen cast credits for The
 Super Hero Squad Show and the series has thirty-five characters, so more than
