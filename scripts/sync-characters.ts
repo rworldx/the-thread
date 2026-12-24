@@ -60,6 +60,9 @@ const WIKIS = [
  * host — those URLs expire.
  */
 const IMAGE_OVERRIDES: Record<string, string> = {
+  /* Galacta alone, close up: the Marvel Rivals Infinity Comic #2 (2024). */
+  galacta:
+    "https://static.wikia.nocookie.net/marveldatabase/images/d/d1/Gali_%28Earth-610102%29_from_Marvel_Rivals_Infinity_Comic_Vol_1_2_001.jpg/revision/latest?cb=20241229212819",
   /* Moondragon alone, mid-leap: the Guardians of the Galaxy #14 cover (2021). */
   moondragon:
     "https://static.wikia.nocookie.net/marveldatabase/images/0/03/Heather_Douglas_%28Earth-616%29_from_Guardians_of_the_Galaxy_Vol_7_14_cover_001.jpg/revision/latest?cb=20210729022728",
