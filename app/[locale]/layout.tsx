@@ -189,6 +189,9 @@ export default async function RootLayout({
                     <Link href={`/${locale}/universes/mcu`}>{tn("mcu")}</Link>
                   </li>
                   <li>
+                    <Link href={`/${locale}/universes`}>{tn("universes")}</Link>
+                  </li>
+                  <li>
                     <Link href={`/${locale}/projects`}>{tn("projects")}</Link>
                   </li>
                   <li>
@@ -201,9 +204,6 @@ export default async function RootLayout({
                 <ul>
                   <li>
                     <Link href={`/${locale}/what-is-marvel`}>{tn("whatIsMarvel")}</Link>
-                  </li>
-                  <li>
-                    <Link href={`/${locale}/universes`}>{tn("universes")}</Link>
                   </li>
                 </ul>
               </div>
