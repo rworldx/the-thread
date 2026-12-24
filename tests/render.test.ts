@@ -530,8 +530,29 @@ describe("R. tabular discipline", () => {
   });
 });
 
+describe("U. universes and projects", () => {
+  it("U1 the universes index opens with the MCU and links no Everything page", () => {
+    for (const locale of ["en", "ar"]) {
+      const d = parse(readFileSync(`${OUT}${locale}/universes.html`, "utf8"));
+      const doors = d.querySelectorAll(".gateway").map((a) => a.getAttribute("href"));
+      expect(doors[0]).toBe(`/${locale}/universes/mcu`);
+      expect(doors).toHaveLength(8);
+      expect(doors).not.toContain(`/${locale}/universes/all`);
+    }
+  });
+
+  it("U2 projects offers both views and starts on posters", () => {
+    const d = parse(readFileSync(`${OUT}en/projects.html`, "utf8"));
+    const views = d.querySelectorAll(".project-bar [role=radio]");
+    expect(views.map((v) => [v.text, v.getAttribute("aria-checked")])).toEqual([
+      ["Posters", "true"],
+      ["Timeline", "false"],
+    ]);
+  });
+});
+
 describe("P. posters — §14, asserted as written", () => {
-  const routes = ["path/deadpool-and-wolverine", "universes/all", "universes/x-men"];
+  const routes = ["path/deadpool-and-wolverine", "universes/mcu", "universes/x-men"];
 
   it("P1 every poster box reserves 2:3 and carries a tint key", () => {
     // aspect-ratio on the box is what keeps CLS < 0.1; data-tint is what lets
@@ -550,7 +571,7 @@ describe("P. posters — §14, asserted as written", () => {
 
   it("P2 every data-tint has a rule in the generated stylesheet, or no poster", () => {
     const css = readFileSync(new URL("../app/poster-tints.css", import.meta.url).pathname, "utf8");
-    const d = parse(readFileSync(`${OUT}en/universes/all.html`, "utf8"), { comment: false });
+    const d = parse(readFileSync(`${OUT}en/universes/mcu.html`, "utf8"), { comment: false });
     for (const p of d.querySelectorAll(".poster")) {
       const id = p.getAttribute("data-tint")!;
       const hasImage = p.querySelectorAll("img").length > 0;
@@ -569,7 +590,7 @@ describe("P. posters — §14, asserted as written", () => {
       expect(preloads.length, `${locale} title page`).toBe(1);
 
       // The 130-panel order page preloads nothing at all.
-      const order = parse(readFileSync(`${OUT}${locale}/universes/all.html`, "utf8"));
+      const order = parse(readFileSync(`${OUT}${locale}/universes/mcu.html`, "utf8"));
       const orderPreloads = order
         .querySelectorAll("link[rel=preload]")
         .filter((l) => (l.getAttribute("as") ?? "") === "image");
@@ -578,7 +599,7 @@ describe("P. posters — §14, asserted as written", () => {
   });
 
   it("P4 every non-priority poster is lazy", () => {
-    const d = parse(readFileSync(`${OUT}en/universes/all.html`, "utf8"), { comment: false });
+    const d = parse(readFileSync(`${OUT}en/universes/mcu.html`, "utf8"), { comment: false });
     const imgs = d.querySelectorAll(".poster img");
     expect(imgs.length).toBeGreaterThan(50);
     for (const img of imgs) {
@@ -595,7 +616,7 @@ describe("P. posters — §14, asserted as written", () => {
      *
      * The real check measures, and lives in e2e/posters.spec.ts.
      */
-    const d = parse(readFileSync(`${OUT}en/universes/all.html`, "utf8"), { comment: false });
+    const d = parse(readFileSync(`${OUT}en/universes/mcu.html`, "utf8"), { comment: false });
     for (const img of d.querySelectorAll(".poster img")) {
       /**
        * `sizes` OR A WIDTH BAKED INTO THE URL — two mechanisms, one job.
@@ -670,7 +691,7 @@ describe("P. posters — §14, asserted as written", () => {
 
   it("P7 poster alt is empty — the title beside it is the accessible name", () => {
     // A poster repeated as alt text makes every row announce its title twice.
-    const d = parse(readFileSync(`${OUT}en/universes/all.html`, "utf8"), { comment: false });
+    const d = parse(readFileSync(`${OUT}en/universes/mcu.html`, "utf8"), { comment: false });
     for (const img of d.querySelectorAll(".poster img")) {
       expect(img.getAttribute("alt")).toBe("");
     }

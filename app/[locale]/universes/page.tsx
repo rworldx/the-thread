@@ -4,7 +4,7 @@ import { SafeImage } from "@/app/components/safe-image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import {
   bandFor,
-  INDEXED_COLLECTIONS,
+  COLLECTIONS,
   membersOf,
   spanOf,
   hasStoryOrder,
@@ -12,17 +12,8 @@ import {
 import { totalRuntime } from "@/lib/describe";
 import { uiMessages } from "@/lib/ui-messages";
 import { localeParams } from "@/lib/locales";
-import { titles } from "@/content/build";
 import { social } from "@/lib/page-meta";
 import { UniverseThreads } from "@/app/components/universe-threads";
-
-/** First release to last — the corpus is the only authority on both. */
-const SPAN_YEARS = (() => {
-  const ys = titles
-    .map((t) => Number(String(t.releaseDate).slice(0, 4)))
-    .filter((y) => Number.isFinite(y) && y > 0);
-  return Math.max(...ys) - Math.min(...ys);
-})();
 
 /**
  * THE EIGHT DOORS, each behind its own hero.
@@ -91,15 +82,14 @@ export default async function UniversesPage({
         <p className="page-lede">{t("universes.lede")}</p>
       </header>
 
-      {/* An ORDERED list, and the MCU is deliberately NOT in it: it has its own
-          place in the nav, and everything at once is a button on /projects.
-          Both still have identical pages — see INDEXED_COLLECTIONS. */}
+      {/* The MCU comes first and takes the full row: it is the widest door.
+          Everything at once is /projects. */}
       {/* The same thread as the homepage grid: one thin curve from each door
           to the next, behind the cards. */}
       <div className="universe-web">
         <UniverseThreads />
         <ol className="gateway-list" role="list">
-          {INDEXED_COLLECTIONS.map((id) => {
+          {COLLECTIONS.map((id) => {
             const span = spanOf(id);
             const band = bandFor(id);
             return (
@@ -127,16 +117,8 @@ export default async function UniversesPage({
                     <span className="gateway-name">
                       {t(`universes.name.${id}`)}
                     </span>
-                    {/* THE SAME PARAMS AS THE DETAIL PAGE. "all" carries {n} and {years},
-                      and this call site did not pass them — so the index
-                      printed the braces raw. A parameterised string has to be
-                      given its numbers EVERYWHERE it renders, which is the
-                      cost of not hardcoding them. */}
                     <span className="gateway-lede">
-                      {t(`universes.bridge.${id}`, {
-                        n: titles.length,
-                        years: SPAN_YEARS,
-                      })}
+                      {t(`universes.bridge.${id}`)}
                     </span>
                     <span className="gateway-meta">
                       <bdi>

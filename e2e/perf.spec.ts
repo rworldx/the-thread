@@ -8,7 +8,7 @@ import { expect, test } from "@playwright/test";
  * measurement, because §14.6 fixed a MEASURED problem and adding it blind would
  * mean debugging two unproven things at once.
  *
- * Measured: LCP 212ms and CLS 0.019 on /universes/all at 390px under a 4× CPU
+ * Measured: LCP 212ms and CLS 0.019 on the old /universes/all at 390px under a 4× CPU
  * throttle, with 130 panels and lazy images. There is no problem to fix, so
  * content-visibility is NOT applied — and if these budgets ever fail, the fix
  * goes on the POSTER GRID (uniform 2:3 cells, exact intrinsic size), never on
@@ -68,7 +68,7 @@ test.describe("performance budget", () => {
   test("content-visibility is NOT on the thread panels", async ({ page }) => {
     // Decided by measurement, not by memory. If it ever returns it goes on the
     // poster grid — uniform cells — never on the variable-height panels.
-    // The thread lives on path pages and the MCU timeline now; /universes/all is a
+    // The thread lives on path pages and the MCU timeline now; /universes/mcu is a
     // grid and has no `.thread-panel` at all, so this timed out looking for one.
     await page.goto("/en/path/deadpool-and-wolverine");
     const cv = await page

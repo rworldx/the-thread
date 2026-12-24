@@ -10,7 +10,7 @@ test.describe("search", () => {
     // Autofocus on mobile yanks the keyboard up and shifts the layout out from
     // under whoever was reading (§13.6).
     await page.setViewportSize({ width: 390, height: 800 });
-    await page.goto("/en/universes/all");
+    await page.goto("/en/universes/mcu");
     expect(await page.evaluate(() => document.activeElement?.tagName)).not.toBe("INPUT");
 
     await page.getByRole("button", { name: "Search" }).click();
@@ -19,7 +19,7 @@ test.describe("search", () => {
 
   test("results carry the cost, not just the title", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 800 });
-    await page.goto("/en/universes/all");
+    await page.goto("/en/universes/mcu");
     await page.getByRole("button", { name: "Search" }).click();
     await page.getByRole("combobox").fill("deadpool");
 
@@ -37,7 +37,7 @@ test.describe("search", () => {
 
   test("a root title says start here rather than 0 titles", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 800 });
-    await page.goto("/en/universes/all");
+    await page.goto("/en/universes/mcu");
     await page.getByRole("button", { name: "Search" }).click();
     await page.getByRole("combobox").fill("iron man");
     await expect(page.getByRole("option").first()).toContainText("Start here");
@@ -45,7 +45,7 @@ test.describe("search", () => {
 
   test("arrows move the selection, Enter follows it, Escape closes", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 });
-    await page.goto("/en/universes/all");
+    await page.goto("/en/universes/mcu");
     await page.getByRole("button", { name: "Search" }).click();
     const box = page.getByRole("combobox");
     await box.fill("spider");
@@ -67,7 +67,7 @@ test.describe("search", () => {
 
   test("the empty state offers the fuzzy hit as a link", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 800 });
-    await page.goto("/en/universes/all");
+    await page.goto("/en/universes/mcu");
     await page.getByRole("button", { name: "Search" }).click();
     await page.getByRole("combobox").fill("venum");
     // "venum" is close enough to rank, so it appears as a result rather than as
@@ -77,7 +77,7 @@ test.describe("search", () => {
 
   test("rows clear 44px and the input clears 16px", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 800 });
-    await page.goto("/en/universes/all");
+    await page.goto("/en/universes/mcu");
     await page.getByRole("button", { name: "Search" }).click();
     await page.getByRole("combobox").fill("spider");
 
@@ -98,7 +98,7 @@ test.describe("search", () => {
       [1280, false],
     ] as const) {
       await page.setViewportSize({ width, height: 800 });
-      await page.goto("/en/universes/all");
+      await page.goto("/en/universes/mcu");
       await page.getByRole("button", { name: "Search" }).click();
       const box = (await page.getByRole("dialog").boundingBox())!;
       if (expectFull) expect(box.width).toBeGreaterThan(width * 0.9);
@@ -108,7 +108,7 @@ test.describe("search", () => {
 
   test("Arabic query finds the title, in the AR locale", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 800 });
-    await page.goto("/ar/universes/all");
+    await page.goto("/ar/universes/mcu");
     await page.getByRole("button", { name: "بحث" }).click();
     await page.getByRole("combobox").fill("سبايدر");
     await expect(page.getByRole("option").first()).toContainText("Spider-Man");

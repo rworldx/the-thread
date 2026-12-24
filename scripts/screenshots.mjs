@@ -66,7 +66,7 @@ const ROUTES = [
   ["/path/deadpool-and-wolverine", "path-deep"],
   ["/path/doctor-strange-in-the-multiverse-of-madness", "path-recommendations"],
   ["/path/echo-s1", "path-defenders"],
-  ["/universes/all", "collection-all"],
+  ["/universes/mcu", "collection-mcu-posters"],
   ["/universes/mcu/release/timeline", "collection-mcu"],
   ["/universes", "universes-index"],
   ["/universes/x-men", "universe-x-men"],

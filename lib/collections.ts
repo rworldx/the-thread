@@ -22,12 +22,12 @@ import { releaseOrder } from "@/lib/graph";
  * projects filter chips and the universes index all read THIS list, so adding a
  * collection is one edit rather than four that drift.
  *
- * `all` is a real member and not a special case. It is the only honest home for
- * the 167 titles as one body of work, and it behaves like every other member.
+ * THERE IS NO `all` HERE. Every title as one body of work is /projects, which
+ * shows it as posters or on a timeline, with search and filters. The old
+ * /universes/all addresses redirect there (next.config.ts).
  */
 
 export const COLLECTIONS = [
-  "all",
   "mcu",
   "x-men",
   "fantastic-four",
@@ -43,33 +43,6 @@ export type Collection = (typeof COLLECTIONS)[number];
 export function isCollection(v: string): v is Collection {
   return (COLLECTIONS as readonly string[]).includes(v);
 }
-
-/**
- * WHAT THE /universes INDEX LISTS — every universe EXCEPT the MCU.
- *
- * The MCU is a top-level nav item. It is what most readers came for, and
- * sending them through an index to reach it is a click of ceremony. Everything
- * else is here, `all` included and first: it is the widest door and it reads as
- * the way in rather than as one of the set.
- *
- * The exclusion is from the INDEX, never from the set. `/universes/mcu` has
- * exactly the same four pages as every other collection.
- */
-export const INDEXED_COLLECTIONS = COLLECTIONS.filter((c) => c !== "mcu");
-
-/**
- * THE HOMEPAGE SECTION — the same list, without `all`.
- *
- * The homepage tile grid used to read the seven RIGHTS buckets, which meant it
- * showed one "Fox: X-Men and Fantastic Four" tile while /universes showed two
- * separate doors for them. Two pages disagreeing about how many universes
- * there are is the exact confusion the collections list exists to end, so both
- * read it now.
- *
- * `all` is left out here only because the homepage is already the door to
- * everything.
- */
-export const HOME_COLLECTIONS = COLLECTIONS.filter((c) => c !== "all");
 
 /**
  * Which collection a title belongs to. DERIVED from fields the corpus already
@@ -112,7 +85,7 @@ export function inCollectionOrder(t: Pick<TitleSource, "type">, c: Collection): 
 
 /** The titles in a collection, unordered. */
 export function membersOf(c: Collection): TitleSource[] {
-  const all = c === "all" ? [...titles] : titles.filter((t) => collectionOf(t) === c);
+  const all = titles.filter((t) => collectionOf(t) === c);
   return all.filter((t) => inCollectionOrder(t, c));
 }
 
@@ -249,9 +222,9 @@ export function collectionForUniverse(u: string): Collection {
    * `universe` field — some rows explain a deal rather than a bucket. Casting
    * an unchecked string into a route segment is how a link 404s silently on a
    * route with `dynamicParams: false`, so anything unrecognised lands on the
-   * collection that contains everything rather than on nothing.
+   * MCU, the widest collection, rather than on nothing.
    */
-  return isCollection(u) ? u : "all";
+  return isCollection(u) ? u : "mcu";
 }
 
 

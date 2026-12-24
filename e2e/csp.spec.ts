@@ -12,7 +12,7 @@ import { expect, test } from "@playwright/test";
 const ROUTES = [
   "/en",
   "/en/path/deadpool-and-wolverine",
-  "/en/universes/all",
+  "/en/universes/mcu",
   "/en/universes/x-men",
   "/en/what-is-marvel",
   "/ar/path/deadpool-and-wolverine",
@@ -59,7 +59,7 @@ test.describe("content security policy", () => {
   });
 
   test("images may load ONLY from TMDB", async ({ page }) => {
-    const res = await page.goto("/en/universes/all");
+    const res = await page.goto("/en/universes/mcu");
     const csp = res!.headers()["content-security-policy"] ?? "";
     const img = csp.split(";").find((d) => d.trim().startsWith("img-src"))!;
     expect(img).toContain("https://image.tmdb.org");
@@ -83,7 +83,7 @@ test.describe("content security policy", () => {
   test("the things the CSP would have broken still work", async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     /**
-     * /universes/all is a flat grid now and /universes/mcu/release/timeline is the saga timeline;
+     * /universes/mcu is a flat grid now and /universes/mcu/release/timeline is the saga timeline;
      * the ALTERNATING desktop thread this asserts lives on a path page. Pointed
      * there rather than relaxed: the alternating layout is the thing a blocked
      * `style` attribute would silently collapse, so it still has to be checked

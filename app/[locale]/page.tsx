@@ -23,7 +23,7 @@ import { SoonSlip, soonOf } from "@/app/components/soon-slip";
 import type { SearchItem } from "@/lib/search";
 import { JsonLd } from "@/app/components/json-ld";
 import { absolute } from "@/lib/site-url";
-import { bandFor, HOME_COLLECTIONS, membersOf } from "@/lib/collections";
+import { bandFor, COLLECTIONS, membersOf } from "@/lib/collections";
 import { UniverseThreads } from "@/app/components/universe-threads";
 
 /**
@@ -394,7 +394,7 @@ export default async function Home({
          * two separate doors for them, and folded the Defenders into Marvel
          * Television in one place and not the other. Two pages disagreeing
          * about how many universes there are is the exact confusion the
-         * collections list exists to end. Both read HOME_COLLECTIONS now.
+         * collections list exists to end. Both read COLLECTIONS now.
          *
          * It wraps. There is no `overflow-x` and never was one, despite what
          * the name says: all of them are visible without a gesture.
@@ -404,7 +404,7 @@ export default async function Home({
         <div className="universe-web">
           <UniverseThreads />
           <ul className="universe-rail" role="list">
-            {HOME_COLLECTIONS.map((id) => {
+            {COLLECTIONS.map((id) => {
               const own = membersOf(id);
               return (
                 <li key={id} data-universe={id}>

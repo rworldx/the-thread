@@ -2,7 +2,7 @@ import { IntentLink } from "@/app/components/intent-link";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { posterOf, ratingsOf, titles } from "@/content/build";
+import { posterOf, ratingsOf } from "@/content/build";
 import {
   collectionRoutes,
   hasStoryOrder,
@@ -51,14 +51,6 @@ import { SoonSlip, soonOf } from "@/app/components/soon-slip";
  * is absent rather than half-populated. A list where a third of the titles have
  * no rank puts them in a lump at one end and looks like an answer.
  */
-
-/** First release to last, computed once — the corpus is the only authority. */
-const SPAN_YEARS = (() => {
-  const ys = titles
-    .map((t) => Number(String(t.releaseDate).slice(0, 4)))
-    .filter((y) => Number.isFinite(y) && y > 0);
-  return Math.max(...ys) - Math.min(...ys);
-})();
 
 export const dynamicParams = false;
 
@@ -120,32 +112,23 @@ export default async function CollectionPage({ params }: Params) {
   const order: Order = readOpts(opts).order === "story" && hasStoryOrder(id) ? "story" : "release";
   const list = orderedMembers(id, order);
   const base = `/${locale}/universes/${id}`;
+  const Back = id === "mcu" ? Link : BackLink;
   const href = (o: Order, v: View) => (o === "release" && v === "posters" ? base : `${base}/${o}/${v}`);
 
   return (
     <main id="main" tabIndex={-1}>
-      {/* NOT ON THE MCU PAGE. The MCU is its own item in the top bar and is
-          deliberately not listed on /universes — "the other universes" is what
-          that index is — so an arrow back to a page it was never on is a lie
-          about where the reader came from. */}
-      {id !== "mcu" && (
-        <p>
-          <BackLink href={`/${locale}/universes`}>
-            <ArrowIcon back /> {t("universes.backToAll")}
-          </BackLink>
-        </p>
-      )}
+      {/* The MCU is also in the top bar, so most readers did not come from the
+          index. BackLink would send them to whatever page they were on; a plain
+          link always goes where the words say. */}
+      <p className="back-link">
+        <Back href={`/${locale}/universes`}>
+          <ArrowIcon back /> {t("universes.backToAll")}
+        </Back>
+      </p>
 
       <header className="page-head">
         <h1>{t(`universes.name.${id}`)}</h1>
-        {/* THE NUMBERS ARE PASSED, NOT WRITTEN. This line said "167 of them" and
-            "twenty-seven years" while the corpus held 170 across 41 — copy that
-            was true once and quietly went wrong three separate times as titles
-            were added. A count in prose is a second source of truth; the only
-            fix that lasts is to hand it the real one. */}
-        <p className="page-lede">
-          {t(`universes.bridge.${id}`, { n: titles.length, years: SPAN_YEARS })}
-        </p>
+        <p className="page-lede">{t(`universes.bridge.${id}`)}</p>
         <p className="page-meta">
           <bdi>
             {t("universe.count", { n: list.length, runtime: totalRuntime(list, msg) })}

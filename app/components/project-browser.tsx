@@ -7,6 +7,7 @@ import Link from "next/link";
 import { imageSources } from "@/image-loader";
 import { SafeImage } from "./safe-image";
 import { SoonSlip } from "./soon-slip";
+import { IntentLink } from "./intent-link";
 import { useTranslations } from "next-intl";
 import { normalise, squash } from "@/lib/search";
 import { dismissOnEnter } from "./keyboard";
@@ -39,8 +40,10 @@ export interface ProjectCard {
   score: number | null;
   poster: string | null;
   runtime: string | null;
+  /** "3 seasons", for shows. Printed on the timeline only. */
+  seasons: string | null;
   /** Set only while the title is not out: the slip's date, as precisely as it
-      was announced. Computed on the server, with the hourly revalidation. */
+      was announced. Computed on the server, with the daily revalidation. */
   soon: { label: string; when: string; dateTime: string; note: string | null } | null;
 }
 
@@ -55,8 +58,15 @@ export interface ProjectCard {
 /** Module-level, so the hook's mount effect runs once per mount. */
 const PROJECT_DEFAULTS: {
   order: string; kind: string; cat: string; studio: string;
-  genre: string; decade: string; q: string;
-} = { order: "oldest", kind: "all", cat: "all", studio: "all", genre: "all", decade: "all", q: "" };
+  genre: string; decade: string; q: string; view: string;
+} = { view: "posters", order: "oldest", kind: "all", cat: "all", studio: "all", genre: "all", decade: "all", q: "" };
+
+/**
+ * TWO WAYS TO LOOK AT THE SAME LIST. The timeline was its own page,
+ * /universes/all, with the same titles and none of the filters. Here it obeys
+ * every filter, and `?view=timeline` is what the old address redirects to.
+ */
+const VIEWS = ["posters", "timeline"] as const;
 
 const CATEGORIES = [
   "all",
@@ -78,6 +88,7 @@ export function ProjectBrowser({
   locale: string;
 }) {
   const t = useTranslations("projects");
+  const tu = useTranslations("universes");
   /**
    * FILM, SERIES OR SPECIAL — the first question most people actually have.
    *
@@ -95,6 +106,7 @@ export function ProjectBrowser({
   const [st, set] = useUrlState(PROJECT_DEFAULTS);
   const newestFirst = st.order === "newest";
   const { kind, cat, studio, genre, decade, q: query } = st;
+  const view = st.view === "timeline" ? "timeline" : "posters";
   const setNewestFirst = (v: boolean) => set({ order: v ? "newest" : "oldest" });
   const setKind = (v: string) => set({ kind: v });
   const setCat = (v: string) => set({ cat: v });
@@ -323,6 +335,7 @@ export function ProjectBrowser({
         ))}
       </div>
 
+      <div className="project-bar">
       <p className="section-count" role="status" aria-live="polite">
         {t("count", { n: shown.length })}
         {filtered && (
@@ -334,9 +347,31 @@ export function ProjectBrowser({
           </>
         )}
       </p>
+        <div
+          className="seg"
+          role="radiogroup"
+          aria-label={tu("viewLabel")}
+          onKeyDown={onRadioKeys}
+        >
+          {VIEWS.map((v, i) => (
+            <button
+              key={v}
+              type="button"
+              role="radio"
+              aria-checked={view === v}
+              tabIndex={tabStop(view === v, i === 0, true)}
+              onClick={() => set({ view: v })}
+            >
+              {tu(v === "timeline" ? "viewTimeline" : "viewPosters")}
+            </button>
+          ))}
+        </div>
+      </div>
 
       {shown.length === 0 ? (
         <p className="char-empty">{t("empty")}</p>
+      ) : view === "timeline" ? (
+        <ProjectTimeline list={shown} locale={locale} />
       ) : (
         /* An ORDERED list: release order is the information, and it survives
            every filter because filtering removes rows without reordering them. */
@@ -417,5 +452,92 @@ export function ProjectBrowser({
         </ol>
       )}
     </>
+  );
+}
+
+/**
+ * THE SAME LIST ON THE SPINE, drawn like the timelines on the universe pages:
+ * one title left, one right, and the year printed once where it changes.
+ */
+function ProjectTimeline({ list, locale }: { list: ProjectCard[]; locale: string }) {
+  return (
+    <div className="saga-wrap">
+      <svg
+        className="thread-rail saga-rail"
+        aria-hidden="true"
+        focusable="false"
+        preserveAspectRatio="none"
+        viewBox="0 0 4 100"
+      >
+        <line className="thread-track" x1="2" y1="0" x2="2" y2="100" />
+      </svg>
+      <ol className="phase-titles" role="list">
+        {list.map((x, i) => (
+          <li key={x.id} className="saga-row" data-unreleased={x.soon ? "true" : undefined}>
+            {list[i - 1]?.year !== x.year && (
+              <span className="saga-year tabular" aria-hidden="true">
+                {x.year}
+              </span>
+            )}
+            <div className="panel-card" data-soon={x.soon ? "true" : undefined}>
+              <div className="poster" data-tint={x.id} data-size="panel">
+                <SafeImage
+                  plain
+                  sources={
+                    x.poster
+                      ? imageSources(
+                          x.poster.startsWith("http")
+                            ? x.poster
+                            : `https://image.tmdb.org/t/p/w342${x.poster}`,
+                          342,
+                        )
+                      : []
+                  }
+                  fallback={
+                    <span className="poster-fallback" aria-hidden="true">
+                      <bdi lang="en" className="poster-fallback-title">
+                        {x.titleEn}
+                      </bdi>
+                    </span>
+                  }
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="panel-card-body">
+                <span className="panel-title">
+                  <IntentLink href={`/${locale}/path/${x.id}`}>
+                    <bdi lang="en">{x.titleEn}</bdi>
+                  </IntentLink>
+                </span>
+                <span className="panel-title-ar">
+                  <bdi lang="ar">{x.titleAr}</bdi>
+                </span>
+                {x.soon && (
+                  <p className="panel-soon">
+                    <SoonSlip {...x.soon} />
+                  </p>
+                )}
+                <p className="panel-meta">
+                  {!x.soon && <span className="tabular">{x.year}</span>}
+                  {x.seasons && <span>{x.seasons}</span>}
+                  {x.runtime && (
+                    <span className="runtime">
+                      <bdi>{x.runtime}</bdi>
+                    </span>
+                  )}
+                  {!x.soon && x.score !== null && (
+                    <span className="saga-score tabular">
+                      {"★"} {x.score.toFixed(1)}
+                    </span>
+                  )}
+                </p>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
   );
 }

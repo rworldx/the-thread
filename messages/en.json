@@ -16,7 +16,7 @@
     "rights": "What is Marvel?",
     "browse": "Browse",
     "about": "About",
-    "universes": "Universes",
+    "universes": "Multiverse",
     "mcu": "MCU",
     "settings": "Settings",
     "sections": "Sections",
@@ -625,10 +625,10 @@
     "current": "English"
   },
   "universes": {
-    "metaTitle": "Universes",
-    "metaDescription": "The X-Men, the Fantastic Four, the Spider-Verse, Marvel television, the animation, and what came before — each in release or story order, as posters or on a timeline.",
-    "heading": "The other universes",
-    "lede": "Marvel is not one thing. The MCU has its own page; everything else is here, each with the same two orders and two views.",
+    "metaTitle": "Multiverse",
+    "metaDescription": "The MCU, the X-Men, the Fantastic Four, the Spider-Verse, Marvel television, the animation, and what came before — each in release or story order, as posters or on a timeline.",
+    "heading": "The Multiverse",
+    "lede": "Marvel is not one universe. Pick one: each has the same two views, and some can also be put in story order.",
     "hasStory": "Story order available",
     "backToAll": "All universes",
     "orderLabel": "Order",
@@ -638,7 +638,6 @@
     "spoilerTitle": "Story order spoils things.",
     "spoilerBody": "A post-credits scene is written to surprise you at the end of one film and pay off in the next. Sorting by when events happen puts several of them before the films they were made to sell. Release order does not do this, which is why it is the default.",
     "name": {
-      "all": "Everything",
       "mcu": "Marvel Cinematic Universe",
       "x-men": "X-Men",
       "fantastic-four": "Fantastic Four",
@@ -649,7 +648,6 @@
       "defenders": "The Defenders Saga"
     },
     "bridge": {
-      "all": "Every title this site holds, in one order. {n} of them, across seven studios and {years} years.",
       "mcu": "The spine everything else connects to. Twenty-three films to the end of the Infinity Saga, then the Multiverse Saga. The One-Shots are in the catalogue, not in the order.",
       "x-men": "Fox held these until Disney bought the studio in 2019, and the timeline was rewritten mid-run. This is why Deadpool & Wolverine reaches back two decades.",
       "fantastic-four": "The same studio, an entirely separate thing. Three attempts before Marvel Studios got the rights back.",
@@ -696,8 +694,7 @@
       "marvel-tv": "Marvel Television",
       "legacy": "Legacy",
       "animated": "Animated"
-    },
-    "timelineCta": "Every project on one timeline"
+    }
   },
   "people": {
     "heading": "The two people behind it",

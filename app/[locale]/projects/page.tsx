@@ -1,15 +1,14 @@
-import Link from "next/link";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { localeParams } from "@/lib/locales";
 import { titles, posterOf, ratingsOf, genresOf , episodesOf } from "@/content/build";
 import { releaseOrder } from "@/lib/graph";
 import { formatRuntimeIntl } from "@/lib/runtime";
+import { seasonLabel } from "@/lib/describe";
 import { uiMessages } from "@/lib/ui-messages";
 import { isReleased } from "@/lib/saga";
 import { categoriesOf } from "@/lib/categories";
 import { soonOf } from "@/app/components/soon-slip";
 import { ProjectBrowser, type ProjectCard } from "@/app/components/project-browser";
-import { ArrowIcon } from "@/app/components/icons";
 import { social } from "@/lib/page-meta";
 
 /**
@@ -26,6 +25,10 @@ import { social } from "@/lib/page-meta";
  * under one studio, Fox held the X-Men and the Fantastic Four as two entirely
  * separate things, and "animated" cuts across every one of them.
  */
+
+/** Once a day, so a title loses its "upcoming" slip on release day without a
+    deploy. The same rule as the universe pages. */
+export const revalidate = 86400;
 
 export function generateStaticParams() {
   return localeParams();
@@ -63,6 +66,7 @@ export default async function ProjectsPage({
     genres: genresOf(x.id),
     score: ratingsOf(x.id).imdb?.score ?? null,
     poster: posterOf(x.id),
+    seasons: seasonLabel(x, msg) || null,
     runtime: x.runtimeMin !== null ? formatRuntimeIntl(x.runtimeMin, msg) : null,
     soon: isReleased(x)
       ? null
@@ -74,22 +78,6 @@ export default async function ProjectsPage({
       <header className="page-head">
         <h1>{t("projects.heading")}</h1>
         <p className="page-lede">{t("projects.lede")}</p>
-        {/**
-         * EVERY PROJECT ON ONE TIMELINE, from the page that holds every
-         * project.
-         *
-         * This is the `all` collection, and it is reached from here rather than
-         * from the universes index on purpose: "show me all of this on a
-         * timeline" is a question you ask while looking at all of it, not while
-         * choosing between universes. It is the same four pages every other
-         * collection has — two orders, two views — behind one button.
-         */}
-        <p className="page-actions">
-          <Link className="cta" href={`/${locale}/universes/all/release/timeline`}>
-            {t("projects.timelineCta")}
-            <ArrowIcon />
-          </Link>
-        </p>
       </header>
       <ProjectBrowser index={index} locale={locale} />
     </main>

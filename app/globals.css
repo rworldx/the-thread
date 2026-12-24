@@ -7027,7 +7027,7 @@ body > footer {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-6);
   }
-  /* Everything is the widest door into the site, so it takes the full row and
+  /* The MCU is the widest door into the site, so it takes the full row and
      reads as the way in rather than as one of the set. */
   .gateway-list > li:first-child {
     grid-column: 1 / -1;
@@ -7169,6 +7169,19 @@ body > footer {
   margin-block: var(--space-5);
 }
 
+/* Projects: how many are shown, and how they are shown, on one line. */
+.project-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-block: var(--space-4);
+}
+.project-bar .section-count {
+  margin: 0;
+}
+
 /**
  * A SEGMENTED CONTROL made of real links.
  *
@@ -7176,6 +7189,9 @@ body > footer {
  * buttons: they work without JavaScript, they can be opened in a new tab, and
  * `aria-current="page"` is the honest way to say which one you are on — this is
  * navigation, not a form control.
+ *
+ * /projects is the exception: its view is filter state on one page, so there
+ * the two halves are radio buttons with the same look.
  */
 .seg {
   display: inline-flex;
@@ -7183,7 +7199,11 @@ body > footer {
   border-radius: var(--radius-control);
   overflow: hidden;
 }
-.seg a {
+.seg :is(a, button) {
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
   padding: var(--space-2) var(--space-4);
   min-block-size: 44px;
   display: inline-flex;
@@ -7192,10 +7212,10 @@ body > footer {
   text-decoration: none;
   white-space: nowrap;
 }
-.seg a + a {
+.seg :is(a + a, button + button) {
   border-inline-start: 1px solid var(--color-hairline);
 }
-.seg a[aria-current="page"] {
+.seg :is(a[aria-current="page"], button[aria-checked="true"]) {
   background: var(--color-muted);
   color: var(--color-ink);
 }
@@ -7302,11 +7322,6 @@ body > footer {
   max-inline-size: 64ch;
   color: var(--color-ink-faint);
   font-size: var(--text-sm);
-}
-
-/* The one action in a page header. Sits under the lede, never beside the h1. */
-.page-actions {
-  margin-block-start: var(--space-4);
 }
 
 /* ==========================================================================

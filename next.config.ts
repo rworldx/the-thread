@@ -97,6 +97,18 @@ const config: NextConfig = {
         destination: "/:locale/characters/flash-thompson/agent-venom",
         permanent: true,
       },
+      /* "Everything" was a universe page with the same titles as /projects.
+         Projects has the timeline now. */
+      {
+        source: "/:locale(en|ar)/universes/all/:order(release|story)/timeline",
+        destination: "/:locale/projects?view=timeline",
+        permanent: true,
+      },
+      {
+        source: "/:locale(en|ar)/universes/all/:rest*",
+        destination: "/:locale/projects",
+        permanent: true,
+      },
     ];
   },
 
