@@ -6161,20 +6161,6 @@ body > footer .footer-col a {
   padding-block-start: var(--space-4);
   border-block-start: 1px solid var(--color-hairline);
 }
-/* One row on a wide screen, on the same columns as the lists above: the
-   signature starts under the first list. */
-@media (min-width: 64rem) {
-  .footer-base {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
-    column-gap: var(--space-5);
-    align-items: center;
-  }
-  .footer-base > .footer-end {
-    grid-column: 2 / -1;
-    margin-block-start: 0;
-  }
-}
 .footer-legal {
   margin: 0;
   font-size: var(--text-sm);
