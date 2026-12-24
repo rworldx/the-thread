@@ -6075,8 +6075,8 @@ body > footer {
   border-block-start: 1px solid var(--color-hairline);
 }
 /* On a phone the mark takes the full width and the two lists sit side by side
-   under it. From tablet up the lists keep to their own width at the end, close
-   enough to read as a pair. */
+   under it. From tablet up the lists start at the middle of the page, so no
+   hole opens between them and the mark on a wide screen. */
 .footer-grid {
   display: grid;
   gap: var(--space-5) var(--space-4);
@@ -6087,8 +6087,8 @@ body > footer {
 }
 @media (min-width: 48rem) {
   .footer-grid {
-    grid-template-columns: 1fr auto auto;
-    column-gap: clamp(var(--space-6), 8vw, 8rem);
+    grid-template-columns: 2fr 1fr 1fr;
+    column-gap: var(--space-5);
   }
   .footer-grid > :first-child {
     grid-column: auto;
@@ -6156,15 +6156,30 @@ body > footer .footer-col a {
   text-underline-offset: 3px;
 }
 
-.footer-legal {
+.footer-base {
   margin-block-start: var(--space-6);
   padding-block-start: var(--space-4);
-  /* The rule runs the full width; only the text keeps to a readable measure. */
-  padding-inline-end: max(0px, 100% - 70ch);
   border-block-start: 1px solid var(--color-hairline);
+}
+/* One row on a wide screen, on the same columns as the lists above: the
+   signature starts under the first list. */
+@media (min-width: 64rem) {
+  .footer-base {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    column-gap: var(--space-5);
+    align-items: center;
+  }
+  .footer-base > .footer-end {
+    grid-column: 2 / -1;
+    margin-block-start: 0;
+  }
+}
+.footer-legal {
+  margin: 0;
   font-size: var(--text-sm);
   color: var(--color-ink-soft);
-  max-inline-size: none;
+  max-inline-size: 70ch;
 }
 
 /* ===========================================================================

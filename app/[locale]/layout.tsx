@@ -214,26 +214,28 @@ export default async function RootLayout({
                 </nav>
               ))}
             </div>
-            <p className="footer-legal">
-              {t("copyright", { year: new Date().getFullYear() })} {t("disclaimer")}
-            </p>
-
-            {/**
-             * THE ONE FIRST-PERSON LINE on the whole site.
-             *
-             * Everything above it is a record written in the third person. This
-             * says a person made it, so it is set in a hand rather than in a
-             * weight of the same grotesk as the disclaimer above it — the only
-             * script face in the type system, used once.
-             */}
-            <div className="footer-end">
-              <p className="signature">
-                <span className="signature-lead">{t("designedByLead")}</span>
-                <span className="signature-name">Rashid</span>
+            <div className="footer-base">
+              <p className="footer-legal">
+                {t("copyright", { year: new Date().getFullYear() })} {t("disclaimer")}
               </p>
-              {/* The other language, spelled out in itself, where people look
-                  for it: the bottom of the page. */}
-              <LocaleSwitch locale={locale} full />
+
+              {/**
+               * THE ONE FIRST-PERSON LINE on the whole site.
+               *
+               * Everything above it is a record written in the third person. This
+               * says a person made it, so it is set in a hand rather than in a
+               * weight of the same grotesk as the disclaimer above it — the only
+               * script face in the type system, used once.
+               */}
+              <div className="footer-end">
+                <p className="signature">
+                  <span className="signature-lead">{t("designedByLead")}</span>
+                  <span className="signature-name">Rashid</span>
+                </p>
+                {/* The other language, spelled out in itself, where people look
+                    for it: the bottom of the page. */}
+                <LocaleSwitch locale={locale} full />
+              </div>
             </div>
           </footer>
         </NextIntlClientProvider>
