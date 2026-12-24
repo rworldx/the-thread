@@ -4000,7 +4000,10 @@ const villains: CharacterDraft[] = [
       "fantastic-four-rise-of-the-silver-surfer",
       "the-super-hero-squad-show",
     ],
-    related: [{ id: "silver-surfer", kind: "enemy" }],
+    related: [
+      { id: "silver-surfer", kind: "enemy" },
+      { id: "galacta", kind: "family" },
+    ],
   },
 ];
 
@@ -13781,6 +13784,57 @@ const knowhere: CharacterDraft[] = [
  * does not match this record and would need one of his own.
  */
 const laterHeroes: CharacterDraft[] = [
+  /**
+   * GALACTA, comics and games only. The record is Gali, Adam Warren's
+   * character of 2009. The Earth-616 Gail Arakawa carries the name without
+   * being anybody's daughter, so she is a version (content/character-versions.ts),
+   * as is Marvel Rivals' announcer. Her hunger is told in the origin; the six
+   * chips are what she can do.
+   */
+  {
+    id: "galacta",
+    nameEn: "Galacta",
+    nameAr: "جالاكتا",
+    aliases: ["Galacta", "Gali", "Galacta, Daughter of Galactus"],
+    category: "hero",
+    affiliation: ["Cosmic entities"],
+    universe: ["mcu"],
+    species: "Cosmic entity",
+    powers: [
+      {
+        en: "The Power Cosmic, though less than her father's",
+        ar: "القوة الكونية، وإن كانت أقل من قوة أبيها",
+      },
+      {
+        en: "Senses a disturbance anywhere in the universe",
+        ar: "تستشعر أي اضطراب في أنحاء الكون",
+      },
+      {
+        en: "Turned aside a cosmic ray burst and an asteroid",
+        ar: "حرفت دفقة أشعة كونية وكويكبًا عن الأرض",
+      },
+      {
+        en: "Teleports herself and others across space-time",
+        ar: "تنقل نفسها وغيرها آنيًا عبر الزمان والمكان",
+      },
+      {
+        en: "Rebuilds matter, molecule by molecule",
+        ar: "تعيد تشكيل المادة جزيئًا جزيئًا",
+      },
+      {
+        en: "Flies, cloaks herself, and speeds up her senses",
+        ar: "تطير وتتخفّى وتسرّع إدراكها",
+      },
+    ],
+    origin: {
+      en: "Galactus never planned a daughter. She took shape by herself inside his Power Cosmic, and she has his hunger. She lives on Earth as a woman called Gali and feeds it on alien plagues and invaders, so that she never has to eat the planet. Most people met her as the announcer of Marvel Rivals.",
+      ar: "لم يخطّط جالاكتوس لإنجاب ابنة. تكوّنت من تلقاء نفسها داخل قوته الكونية، وورثت جوعه. تعيش على الأرض باسم غالي، وتُسكت جوعها بالأوبئة والغزاة القادمين من الفضاء كي لا تضطر إلى التهام الكوكب. وعرفها معظم الناس معلّقةً في لعبة مارفل رايفلز.",
+    },
+    related: [
+      { id: "galactus", kind: "family" },
+      { id: "wolverine", kind: "ally" },
+    ],
+  },
   /* MOONDRAGON, comics only. Her wife is the comics' Phyla-Vell, but that
      record is the film's child, so the tie is told in the origin and not
      linked. The Mind Gem was lent to her, so it is not a chip. */

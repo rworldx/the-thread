@@ -293,6 +293,11 @@ const TIERS: Tier[] = [
       "marquis-of-death",
       "jamie-braddock",
       "rachel-summers",
+      /* GALACTA, for the count and not the title. content/power-order.ts puts
+         her beside Odin and the Surfer, who hold places in this tier; matched
+         on "Cosmic entities" she widened tier 3 instead and carried Legion
+         up into it. */
+      "galacta",
       /* MISTER M IS NOT NAMED HERE ANY MORE, and his own record is what
          removed him. This tier is mortals who rewrite REALITY. His six
          bullets say matter and only matter -- "controls all matter at the

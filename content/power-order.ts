@@ -125,6 +125,10 @@ export const POWER_ORDER: string[] = [
   "the-runner",
   "annihilus",
   "odin",
+  /* Not a herald's share of the Power Cosmic but her own, so above every
+     herald; her father's by her own account is greater, she rations what she
+     has, and she has no win that puts her past Odin. */
+  "galacta",
   "silver-surfer",
   "cosmic-ghost-rider",
   "rachel-summers",

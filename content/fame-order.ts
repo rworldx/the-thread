@@ -66,7 +66,7 @@ export const FAME_ORDER: string[] = [
   "the-one-above-all", "the-beyonder", "arishem", "sersi", "ikaris", "surtur",
   "ned-leeds", "falcon-joaquin-torres", "michelle-jones", "darcy-lewis",
   "erik-selvig", "luis", "tombstone", "prowler", "peni-parker", "silk",
-  "ben-reilly", "gwenpool", "lady-deadpool", "friday", "baymax", "hiro-hamada",
+  "ben-reilly", "galacta", "gwenpool", "lady-deadpool", "friday", "baymax", "hiro-hamada",
   "cosmo", "crossbones", "justin-hammer", "malekith", "mordo", "enchantress",
   "ghost",
   /* Read or watched a fair amount. */

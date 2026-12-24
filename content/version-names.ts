@@ -165,6 +165,10 @@ export const VERSION_NAMES: Record<
   "emma-frost": { person: ["White Queen"] },
   "flash-thompson": { person: ["Flash Thompson", "Eugene Thompson"] },
   "franklin-richards": { person: ["Franklin Richards"] },
+  galacta: {
+    person: ["Gali"],
+    only: { "gail-arakawa": ["Galacta"], galactako: [] },
+  },
   galactus: { person: ["Galan"] },
   gamora: { person: [], also: { infinity: ["Requiem"] } },
   "ghost-rider": { person: ["Johnny Blaze", "Ghost Rider"] },

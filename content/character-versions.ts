@@ -9351,6 +9351,122 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
   ],
+  "galacta": [
+    {
+      "slug": "marvel-rivals",
+      "nameEn": "Galacta of Marvel Rivals",
+      "nameAr": "جالاكتا في مارفل رايفلز",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d1/Gali_%28Earth-610102%29_from_Marvel_Rivals_001.png/revision/latest?cb=20241208212403",
+      "category": "hero",
+      "species": "Cosmic entity",
+      "powers": [
+        {
+          "en": "Keeps a handful of timelines from collapsing",
+          "ar": "تحمي عددًا من الخطوط الزمنية من الانهيار"
+        },
+        {
+          "en": "Feeds on Chronovium, time turned to crystal",
+          "ar": "تتغذّى على الكرونوفيوم، زمن تحوّل إلى بلورات"
+        },
+        {
+          "en": "Swaps fighters in and out of the battle",
+          "ar": "تبدّل المقاتلين في قلب المعركة"
+        },
+        {
+          "en": "Speaks to every fighter at once",
+          "ar": "تخاطب كل المقاتلين في وقت واحد"
+        },
+        {
+          "en": "Knows she has an audience, and talks to it",
+          "ar": "تعرف أن لها جمهورًا، وتخاطبه"
+        },
+        {
+          "en": "The Power Cosmic, nearly all of it spent",
+          "ar": "القوة الكونية، وقد استُنفد معظمها"
+        }
+      ],
+      "origin": {
+        "en": "Two Doctor Dooms broke time, and whole worlds began crashing together. Her father told her to eat what was left. She kept a few timelines alive instead, partly for the crystals they shed, and it drained her too far to fight. So she watches the battles and announces them.",
+        "ar": "حطّم نسختان من دكتور دوم الزمن، فأخذت عوالم كاملة يصطدم بعضها ببعض. نصحها أبوها بالتهام ما بقي، لكنها أبقت بضعة خطوط زمنية حيّة، طمعًا في بلوراتها أيضًا، فاستنزفها ذلك حتى لم تعد تقوى على القتال. لذلك تشاهد المعارك وتعلّق عليها."
+      },
+      "titles": [],
+      "placement": { "above": "mephisto" },
+      "affiliation": ["Cosmic entities"],
+      "related": [{ "id": "galactus", "kind": "ally" }, { "id": "doctor-doom", "kind": "enemy" }]
+    },
+    {
+      "slug": "gail-arakawa",
+      "nameEn": "Gail Arakawa",
+      "nameAr": "غيل أراكاوا",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3a/Gail_Arakawa_%28Earth-616%29_from_Storm_Earth%27s_Mightiest_Mutant_Vol_1_5_001.jpg/revision/latest?cb=20260605034944",
+      "category": "antivillain",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The Power Cosmic, drawn out of Galactus",
+          "ar": "القوة الكونية، مستخرجة من جالاكتوس"
+        },
+        {
+          "en": "Fights with a giant hammer",
+          "ar": "تقاتل بمطرقة عملاقة"
+        },
+        {
+          "en": "Armour built to look like Galactus's",
+          "ar": "درع صُنع على هيئة درع جالاكتوس"
+        },
+        {
+          "en": "Beat Armor of the X-Men",
+          "ar": "هزمت آرمر من الإكس مين"
+        },
+        {
+          "en": "Leads a team of FBI super-agents",
+          "ar": "تقود فريقًا من عملاء إف بي آي الخارقين"
+        }
+      ],
+      "origin": {
+        "en": "The Galacta of the main Marvel comics since 2026, and nobody's daughter. When Galactus fell to Earth wounded, the FBI drained some of his essence and put it into Gail, an ordinary human. They called it Project Galacta, and sent her after Storm's sanctuary.",
+        "ar": "هي جالاكتا في قصص مارفل الرئيسية منذ 2026، وليست ابنة أحد. حين سقط جالاكتوس جريحًا على الأرض، سحب مكتب التحقيقات الفيدرالي شيئًا من جوهره ووضعه في غيل، وهي إنسانة عادية. سمّوه مشروع جالاكتا، ثم أرسلوها إلى ملاذ ستورم."
+      },
+      "titles": [],
+      "placement": { "below": "praeter" },
+      "affiliation": [],
+      "related": [{ "id": "storm", "kind": "enemy" }, { "id": "armor", "kind": "enemy" }]
+    },
+    {
+      "slug": "galactako",
+      "nameEn": "Galactako",
+      "nameAr": "جالاكتاكو",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/65/Sai_Dimensional_Rivals_Vol_1_1_Virgin_Variant.jpg/revision/latest?cb=20260119055801",
+      "category": "supporting",
+      "species": "Cosmic entity",
+      "powers": [
+        {
+          "en": "Owns all six Infinity Stones",
+          "ar": "تملك أحجار اللانهاية الستة كلها"
+        },
+        {
+          "en": "Cuts doorways between universes",
+          "ar": "تشقّ أبوابًا بين الأكوان"
+        },
+        {
+          "en": "Shrinks people to trinkets with a touch",
+          "ar": "تصغّر الناس بلمسة حتى يصيروا كالحلي"
+        },
+        {
+          "en": "Sent Sai to find a seventh Stone",
+          "ar": "أرسلت ساي لتجد حجرًا سابعًا"
+        }
+      ],
+      "origin": {
+        "en": "Peach Momoko's Galacta, from the folklore world of Demon Days. She already has six Infinity Stones when she learns of a seventh, hidden somewhere in the multiverse, and she picks the swordswoman Sai to go and look for it.",
+        "ar": "جالاكتا كما تخيّلتها بيتش موموكو في عالم ديمون دايز المستوحى من الحكايات الشعبية. لديها ستة من أحجار اللانهاية حين تعلم بوجود سابع مخبّأ في مكان ما من الأكوان المتعددة، فتختار المبارزة ساي لتبحث عنه."
+      },
+      "titles": [],
+      "placement": { "below": "the-stranger" },
+      "affiliation": [],
+      "related": [{ "id": "psylocke", "kind": "ally" }, { "id": "beast", "kind": "ally" }]
+    },
+  ],
   "galactus": [
     {
       "slug": "lifebringer",

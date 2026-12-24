@@ -341,6 +341,14 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     ],
   ],
   /* A run of their own, or one good episode. */
+  /* Marvel Rivals' announcer is how most people met Galacta, so this form
+     stands just above her. */
+  [
+    "ben-reilly",
+    [
+      "galacta/marvel-rivals",
+    ],
+  ],
   [
     "madame-web",
     [
@@ -647,6 +655,8 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "starbrand/ken-connell",
       "starbrand/prehistoric",
       "starbrand/brandy-selby",
+      "galacta/gail-arakawa",
+      "galacta/galactako",
     ],
   ],
 ];
