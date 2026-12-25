@@ -3141,7 +3141,7 @@ const fantasticFour: CharacterDraft[] = [
    * "Shalla-Bal / Silver Surfer", and everything else credits a bare "Silver
    * Surfer" — so she matches on her own name, and Norrin keeps the bare alias
    * he needs for the other four titles with First Steps excluded by name. See
-   * `notIn`: it throws if it ever stops matching.
+   * `notIn`: `npm run validate` warns if it ever stops matching.
    */
   {
     id: "silver-surfer",
