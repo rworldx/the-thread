@@ -142,15 +142,15 @@ export const VERSION_TIES: string[][] = [
   [
     "blue-marvel/1962",
     "gladiator/x-men-animated",
-    "ultron/age-of-ultron",
     "thor/party-prince",
+    "ultron/age-of-ultron",
   ],
   [
     "quasar/avril-kincaid",
     "hyperion/squadron-supreme-of-america",
     "gladiator/brood",
-    "phyla-vell/martyr",
     "ultron/ultron-phalanx",
+    "phyla-vell/martyr",
   ],
   [
     "quasar/quantum-energy",
@@ -354,8 +354,8 @@ export const VERSION_TIES: string[][] = [
     "janet-van-dyne/ultimate-universe",
   ],
   [
-    "janet-van-dyne/ultimate",
     "wasp/nadia",
+    "janet-van-dyne/ultimate",
   ],
   [
     "black-widow/venom",
@@ -373,8 +373,8 @@ export const VERSION_TIES: string[][] = [
     "amadeus-cho/iron-spider",
     "black-widow/ultimate",
     "harry-osborn/ultimate-universe",
-    "lizard/earth-65",
     "green-goblin/goblin-king",
+    "lizard/earth-65",
   ],
   [
     "green-goblin/gold-goblin",
@@ -382,17 +382,13 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "harry-osborn/green-goblin",
-    "doctor-octopus/olivia-octavius",
     "hobgoblin/ned-leeds",
+    "doctor-octopus/olivia-octavius",
   ],
   [
     "harry-osborn/patrioteer",
-    "doctor-octopus/marvels-spider-man",
     "absorbing-man/mcu",
-  ],
-  [
-    "nebula/nova-corps",
-    "mantis/celestial-madonna",
+    "doctor-octopus/marvels-spider-man",
   ],
   [
     "captain-america/ultimate",
@@ -402,13 +398,19 @@ export const VERSION_TIES: string[][] = [
   [
     "captain-america/zombie",
     "luke-cage/power-man",
-    "black-cat/animated-1994",
+  ],
+  [
+    "mary-jane-watson/iron-spider",
     "gwen-stacy/captain-america",
+    "black-cat/animated-1994",
+  ],
+  [
+    "captain-carter/strike",
     "winter-soldier/captain-america",
   ],
   [
-    "black-panther/killmonger-what-if",
     "groot/teen-groot",
+    "black-panther/killmonger-what-if",
   ],
   [
     "dracula/blade-trinity",

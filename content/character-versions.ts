@@ -2158,7 +2158,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "star-lord"
+        "below": "hellion"
       }
     },
   ],
@@ -4890,7 +4890,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "jessica-jones"
+        "below": "ezekiel-sims"
       },
       "affiliation": ["Super-soldiers"],
       "related": []
@@ -10325,7 +10325,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "avengers-earths-mightiest-heroes"
       ],
       "placement": {
-        "below": "john-walker"
+        "below": "sun-spider"
       },
       "related": [
         {
@@ -17403,7 +17403,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-1994"
       ],
       "placement": {
-        "below": "jessica-jones"
+        "below": "ezekiel-sims"
       },
       "related": [
         {
@@ -20407,7 +20407,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "jessica-jones"
+        "below": "captain-america"
       }
     },
   ],
