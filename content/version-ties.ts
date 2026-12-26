@@ -38,6 +38,10 @@ export const VERSION_TIES: string[][] = [
     "captain-carter/infinity",
   ],
   [
+    "legion/god-mutant",
+    "sentry/void-sentry",
+  ],
+  [
     "rachel-summers/phoenix",
     "cyclops/dark-phoenix",
     "wiccan/demiurge",
@@ -49,6 +53,10 @@ export const VERSION_TIES: string[][] = [
   [
     "thor/king-thor",
     "gorr/necroverse",
+  ],
+  [
+    "sentry/the-void",
+    "loki/ultimate",
   ],
   [
     "gorr/god-butcher",
@@ -69,15 +77,10 @@ export const VERSION_TIES: string[][] = [
     "cable/messiah",
   ],
   [
-    "sentry/void-sentry",
     "red-skull/cosmic-cube",
     "magik/phoenix-five",
     "colossus/phoenix-five",
     "namor/phoenix-five",
-  ],
-  [
-    "sentry/the-void",
-    "captain-america/hydra-supreme",
   ],
   [
     "the-hood/infinity-gems",

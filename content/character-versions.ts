@@ -16029,7 +16029,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "thunderbolts"
       ],
       "placement": {
-        "above": "the-watcher"
+        "below": "jamie-braddock"
       }
     },
     {
@@ -16050,8 +16050,8 @@ const drafts: Record<string, VersionDraft[]> = {
           "ar": "فتّت لوكي بمجسّ واحد"
         },
         {
-          "en": "Was beating Thor until a helicarrier hit",
-          "ar": "كان يهزم ثور حتى صدمته حاملة طائرات"
+          "en": "Rebuilt himself and beat the Molecule Man",
+          "ar": "أعاد تكوين نفسه وهزم رجل الجزيئات"
         },
         {
           "en": "Took on every hero at Asgard at once",
@@ -16072,7 +16072,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "zeus"
+        "above": "captain-universe"
       }
     },
   ],
