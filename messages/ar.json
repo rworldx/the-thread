@@ -247,7 +247,7 @@
       "villain": "الأشرار",
       "mutant": "المتحوّلون",
       "avengers": "المنتقمون",
-      "avengers-mcu": "منتقمو الكون السينمائي",
+      "avengers-mcu": "فريق الكون السينمائي",
       "x-men": "إكس مِن",
       "defenders": "المدافعون",
       "defenders-netflix": "مسلسلات نتفليكس",
@@ -330,9 +330,9 @@
       "talokanil": "التالوكانيون",
       "new-warriors": "المحاربون الجدد (الكرتون)",
       "spider-mans-team": "فريق سبايدر مان (الكرتون)",
-      "original-six": "المنتقمون الستة الأوائل",
+      "original-six": "الستة الأوائل (الكون السينمائي)",
       "black-order": "النظام الأسود",
-      "avengers-founders": "المؤسسون",
+      "avengers-founders": "المؤسسون (القصص المصوّرة 1963)",
       "avengers-west-coast": "الساحل الغربي",
       "avengers-new": "المنتقمون الجدد (2005)",
       "avengers-secret": "المنتقمون السريون",
@@ -601,7 +601,6 @@
     "playedByHeading": "الوجوه التي جسّدتها",
     "chipGroup": {
       "role": "الدور",
-      "team": "الفريق",
       "kind": "النوع",
       "illuminati": "التشكيلة",
       "x-force": "التشكيلة",
@@ -624,7 +623,12 @@
       "marauders": "التشكيلة",
       "new-mutants": "التشكيلة",
       "alien": "السلالة",
-      "monster": "نوع الوحش"
+      "monster": "نوع الوحش",
+      "team-avengers": "المنتقمون وحلفاؤهم",
+      "team-mutants": "فرق المتحوّلين",
+      "team-spider": "فرق سبايدر مان",
+      "team-space": "الفضاء والأكوان المتعددة",
+      "team": "الفريق"
     },
     "category_": {
       "hero": "بطل",

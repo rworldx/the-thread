@@ -3068,16 +3068,13 @@ a.wtw-provider:focus-visible {
 @media (min-width: 48rem) {
   .chip-band {
     /**
-     * A LABEL COLUMN THAT CANNOT BE OVERRUN.
+     * A LABEL COLUMN THAT CANNOT BE OVERRUN, and one width for every band.
      *
-     * This was a flat 4.5rem, which held while the labels were ROLE, KIND and
-     * TEAM and broke the moment a child band arrived carrying "Kind of magic":
-     * the text ran straight across the chips beside it. `minmax` gives it a
-     * floor wide enough to align the three parents and a ceiling it can grow
-     * to, and the label wraps inside its own column instead of over its
-     * neighbour.
+     * Each band is its own grid, so sizing the column to its label gave
+     * "Role" and "Mutant teams" two different left edges. A longer label
+     * wraps inside the column instead of running over the chips.
      */
-    grid-template-columns: minmax(4.5rem, max-content) 1fr;
+    grid-template-columns: 9rem minmax(0, 1fr);
     align-items: baseline;
   }
 }

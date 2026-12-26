@@ -247,7 +247,7 @@
       "villain": "Villains",
       "mutant": "Mutants",
       "avengers": "Avengers",
-      "avengers-mcu": "Avengers (MCU)",
+      "avengers-mcu": "MCU team",
       "x-men": "X-Men",
       "defenders": "Defenders",
       "defenders-netflix": "Netflix series",
@@ -330,9 +330,9 @@
       "talokanil": "Talokanil",
       "new-warriors": "New Warriors (cartoon)",
       "spider-mans-team": "Spider-Man's Team (cartoon)",
-      "original-six": "Original Six Avengers",
+      "original-six": "Original six (MCU)",
       "black-order": "Black Order",
-      "avengers-founders": "Founders",
+      "avengers-founders": "Founders (1963 comic)",
       "avengers-west-coast": "West Coast",
       "avengers-new": "New Avengers (2005)",
       "avengers-secret": "Secret Avengers",
@@ -601,7 +601,6 @@
     "playedByHeading": "The faces that played them",
     "chipGroup": {
       "role": "Role",
-      "team": "Team",
       "kind": "Kind",
       "illuminati": "Lineup",
       "x-force": "Lineup",
@@ -624,7 +623,12 @@
       "marauders": "Lineup",
       "new-mutants": "Lineup",
       "alien": "Species",
-      "monster": "Kind of monster"
+      "monster": "Kind of monster",
+      "team-avengers": "Avengers & allies",
+      "team-mutants": "Mutant teams",
+      "team-spider": "Spider-Man teams",
+      "team-space": "Space & multiverse",
+      "team": "Team"
     },
     "category_": {
       "hero": "Hero",

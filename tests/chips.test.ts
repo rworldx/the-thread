@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { allCharacters, shownCharacters } from "@/lib/characters";
-import { CHIPS, GROUPS } from "@/lib/character-filters";
+import { CHIPS, GROUPS, isTeamGroup } from "@/lib/character-filters";
 import { VERSIONS } from "@/content/character-versions";
 import type { MutantClass } from "@/content/character-schema";
 
@@ -89,7 +89,7 @@ const CHILDREN: { id: string; parent: string; match: (c: C) => boolean }[] = [
 /* The lineups are read from the page's own rules: twenty-seven of them, and a copy here
    would be a second list to keep in step. */
 const isTeam = (id: string) =>
-  GROUPS.find((g) => g.group === "team")!.chips.some((c) => c.id === id);
+  GROUPS.some((g) => isTeamGroup(g.group) && g.chips.some((c) => c.id === id));
 const LINEUPS = GROUPS.flatMap((g) => g.chips).filter(
   (c) => c.parent && (isTeam(c.id) || c.parent === "alien" || c.parent === "monster"),
 );

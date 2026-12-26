@@ -12,7 +12,7 @@ import {
   type TierItem,
   type FilterGroup,
 } from "@/app/components/tier-maker";
-import { GROUPS, chipsOf } from "@/lib/character-filters";
+import { chipsOf, ONE_TEAM_ROW } from "@/lib/character-filters";
 import { episodesOf } from "@/content/build";
 import { LOCALES } from "@/lib/locales";
 
@@ -207,7 +207,7 @@ export async function TierPage({
             ),
           },
         ]
-      : GROUPS.map((g) => ({
+      : ONE_TEAM_ROW.map((g) => ({
           id: g.group,
           label: t(`characters.chipGroup.${g.group}`),
           chips: keep(
