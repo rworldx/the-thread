@@ -50,6 +50,68 @@ const is =
   (c) =>
     c.species !== null && names.includes(c.species);
 
+const any =
+  (...rules: Rule[]): Rule =>
+  (c) =>
+    rules.some((r) => r(c));
+
+const kree = any(is("Kree"), aff("Kree"));
+const skrull = any(is("Skrull"), aff("Skrull"));
+const shiar = any(is("Shi'ar", "Strontian"), aff("Shi'ar"));
+const alien = any(
+  kree,
+  skrull,
+  shiar,
+  is(
+    "Alien",
+    "Alien dragon",
+    "Birjian",
+    "Centaurian",
+    "Empath",
+    "Engineered being",
+    "Flora colossus",
+    "Human-Kree hybrid",
+    "Insectivorid",
+    "Korbinite",
+    "Kree-Skrull hybrid",
+    "Kronan",
+    "Kylosian",
+    "Lem",
+    "Luphomoid",
+    "Mephitisoid",
+    "Mojoworlder",
+    "Pluvian",
+    "Technarch",
+    // Pip: a Laxidazian prince, whatever he was turned into.
+    "Troll",
+    "Uplifted raccoon",
+    "Xandarian",
+    "Zehoberei",
+    "Zenn-Lavian",
+  ),
+);
+const vampire = any(is("Vampire", "Dhampir"), aff("Kind: Vampire"));
+const demon = is("Demon", "Fire demon");
+const monster = any(
+  vampire,
+  demon,
+  aff("Kind: Zombie"),
+  is("Werewolf", "Cursed being", "Plant elemental", "Kumiho"),
+);
+const animal = any(
+  aff("Kind: Animal"),
+  is(
+    "Alien dragon",
+    "Alligator",
+    "Frog",
+    "Land shark",
+    "Sabretooth tiger",
+    "Tyrannosaurus",
+    "Uplifted animal",
+    "Uplifted raccoon",
+  ),
+);
+
 /**
  * A CHIP CAN HAVE A PARENT, and children only appear once the parent is on.
  *
@@ -100,9 +162,9 @@ export const GROUPS: {
      * own and nobody needs the word explained. Then Asgardians and gods, then
      * sorcerers, then the Hulks -- each of them a person somebody can name.
      *
-     * Then the peoples, in the order the films made them legible: Wakandans,
-     * Eternals, Kree, Skrulls, Inhumans, Talokanil. The Shi'ar are last of
-     * those because they have never been on screen at all.
+     * Then aliens, the AIs, monsters and animals, and then the peoples of
+     * Earth in the order the films made them legible: Wakandans, Eternals,
+     * Inhumans, Talokanil.
      *
      * COSMIC CLOSES THE BAND and takes its four children with it -- Abstracts,
      * Celestials, Elders, Heralds. It is the deep end, and a reader who wants
@@ -356,6 +418,14 @@ export const GROUPS: {
         match: (c) => c.magicSchools.includes("green"),
       },
       { id: "hulks", match: aff("Hulks") },
+      /* ALIENS, by name of species and not by "from space": Asgardians,
+         Eternals and the cosmic beings have chips of their own, and a reader
+         after Gamora does not want Galactus. The Kree, the Skrulls and the
+         Shi'ar were chips of their own; they are peoples of this one. */
+      { id: "alien", match: alien },
+      { id: "kree", parent: "alien", match: kree },
+      { id: "skrull", parent: "alien", match: skrull },
+      { id: "shiar", parent: "alien", match: shiar },
       /* AI SITS HERE, between the Hulks and the peoples, because Ultron and
          Vision are names anybody can produce and JARVIS is the voice from
          eight films. It takes SYNTHEZOIDS too: Vision and White Vision are
@@ -375,21 +445,23 @@ export const GROUPS: {
            body at all. */
         match: is("Artificial intelligence", "Synthezoid"),
       },
+      /* MONSTERS OF FOLKLORE: vampires, demons, werewolves, the walking dead.
+         Not a villain with a monstrous body, or the Lizard and half the
+         Sinister Six would be here. The label catches a monster whose species
+         field says what he was first, as Morbius's does. */
+      { id: "monster", match: monster },
+      { id: "monster-vampire", parent: "monster", match: vampire },
+      { id: "monster-demon", parent: "monster", match: demon },
+      { id: "animal", match: animal },
       /* Peoples, not teams. Wakandans sat in the team band, which said the
          nation is something you join rather than somewhere you are from —
          the same category error as filing Kree under teams. */
       { id: "wakandan", match: aff("Wakandans") },
       { id: "eternal", match: is("Eternal") },
-      { id: "kree", match: (c) => is("Kree")(c) || aff("Kree")(c) },
-      { id: "skrull", match: (c) => is("Skrull")(c) || aff("Skrull")(c) },
       { id: "inhuman", match: (c) => is("Inhuman")(c) || aff("Inhumans")(c) },
       {
         id: "talokanil",
         match: (c) => is("Talokanil")(c) || aff("Talokanil")(c),
-      },
-      {
-        id: "shiar",
-        match: (c) => is("Shi'ar", "Strontian")(c) || aff("Shi'ar")(c),
       },
       {
         id: "cosmic",

@@ -358,7 +358,12 @@
       "marauders-sinister": "فريق سينستر",
       "marauders-pryde": "طاقم كيت برايد",
       "new-mutants-film": "فيلم 2020",
-      "new-mutants-founders": "الخمسة المؤسسون"
+      "new-mutants-founders": "الخمسة المؤسسون",
+      "alien": "الفضائيون",
+      "animal": "الحيوانات",
+      "monster": "الوحوش",
+      "monster-vampire": "مصاصو الدماء",
+      "monster-demon": "الشياطين"
     },
     "appearsIn": "يظهر في",
     "appearanceCount": "{n, plural, zero {لا عناوين} one {عنوان واحد} two {عنوانان} few {# عناوين} many {# عنوانًا} other {# عنوان}}",
@@ -579,7 +584,10 @@
       "marauders-sinister-s": "فريق سينستر",
       "marauders-kate-pryde-s": "طاقم كيت برايد",
       "new-mutants-2020-film": "فيلم 2020",
-      "new-mutants-founders": "الخمسة المؤسسون"
+      "new-mutants-founders": "الخمسة المؤسسون",
+      "kind-animal": "حيوان",
+      "kind-vampire": "مصاص دماء",
+      "kind-zombie": "زومبي"
     },
     "versions": "النسخ",
     "powerRank": "ترتيب القوة",
@@ -614,7 +622,9 @@
       "x-factor": "التشكيلة",
       "hellions": "التشكيلة",
       "marauders": "التشكيلة",
-      "new-mutants": "التشكيلة"
+      "new-mutants": "التشكيلة",
+      "alien": "السلالة",
+      "monster": "نوع الوحش"
     },
     "category_": {
       "hero": "بطل",

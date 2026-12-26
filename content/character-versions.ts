@@ -2505,7 +2505,9 @@ const drafts: Record<string, VersionDraft[]> = {
   "jeff-the-land-shark": [
     {
       "slug": "venom",
-      "affiliation": [],
+      "affiliation": [
+        "Kind: Animal"
+      ],
       "category": "antihero",
       "nameEn": "Venom Jeff",
       "nameAr": "فينوم جيف",
@@ -3216,7 +3218,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "prodigy"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Kind: Zombie"
+      ],
       "related": [
         {
           "id": "black-panther",
@@ -3373,7 +3377,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "ant-man"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Kind: Zombie"
+      ],
       "related": [
         {
           "id": "spider-man",
@@ -5310,7 +5316,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "kate-bishop"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Kind: Zombie"
+      ],
       "related": [
         {
           "id": "magneto",
@@ -6638,7 +6646,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "firelord"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Kind: Zombie"
+      ],
       "related": [
         {
           "id": "black-panther",
@@ -8174,7 +8184,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "richard-rider"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Kind: Zombie"
+      ],
       "related": [
         {
           "id": "forge",
@@ -9211,7 +9223,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "peggy-carter"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Kind: Zombie"
+      ],
       "related": [
         {
           "id": "scarlet-witch",
@@ -9935,7 +9949,8 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "killmonger"
       },
       "affiliation": [
-        "Wakandans"
+        "Wakandans",
+        "Kind: Zombie"
       ],
       "related": [
         {
@@ -10155,7 +10170,10 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "jessica-jones"
       },
-      "affiliation": ["Super-soldiers"],
+      "affiliation": [
+        "Super-soldiers",
+        "Kind: Zombie"
+      ],
       "related": [
         {
           "id": "red-skull",
@@ -11008,7 +11026,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "jeff-the-land-shark"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Kind: Animal"
+      ],
       "related": [
         {
           "id": "wolverine",
@@ -11099,7 +11119,8 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "peggy-carter"
       },
       "affiliation": [
-        "Deadpool Corps"
+        "Deadpool Corps",
+        "Kind: Zombie"
       ],
       "related": [
         {
@@ -16051,7 +16072,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "korvac"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Kind: Zombie"
+      ],
       "related": [
         {
           "id": "hulk",
@@ -17217,7 +17240,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "firelord"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Kind: Zombie"
+      ],
       "related": [
         {
           "id": "galactus",
@@ -18787,7 +18812,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "storm"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Kind: Vampire"
+      ],
       "related": [
         {
           "id": "havok",
@@ -19523,7 +19550,8 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "affiliation": [
         "Asgard",
-        "Gods"
+        "Gods",
+        "Kind: Zombie"
       ],
       "related": [
         {

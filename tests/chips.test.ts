@@ -88,7 +88,11 @@ const CHILDREN: { id: string; parent: string; match: (c: C) => boolean }[] = [
 
 /* The lineups are read from the page's own rules: twenty-seven of them, and a copy here
    would be a second list to keep in step. */
-const LINEUPS = GROUPS.find((g) => g.group === "team")!.chips.filter((c) => c.parent);
+const isTeam = (id: string) =>
+  GROUPS.find((g) => g.group === "team")!.chips.some((c) => c.id === id);
+const LINEUPS = GROUPS.flatMap((g) => g.chips).filter(
+  (c) => c.parent && (isTeam(c.id) || c.parent === "alien" || c.parent === "monster"),
+);
 
 describe("a team holds every one of its lineups", () => {
   const cards = [

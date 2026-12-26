@@ -2534,7 +2534,7 @@ const spiderVerse: CharacterDraft[] = [
     nameAr: "موربيوس",
     aliases: ["Morbius", "Michael Morbius", "Dr. Michael Morbius"],
     category: "antihero",
-    affiliation: ["Midnight Sons"],
+    affiliation: ["Midnight Sons", "Kind: Vampire"],
     universe: ["sony"],
     species: "Human mutate",
     powers: [
@@ -9118,7 +9118,7 @@ const inhumans: CharacterDraft[] = [
     nameAr: "لوك‌جو",
     aliases: ["Lockjaw"],
     category: "supporting",
-    affiliation: ["Inhumans", "Guardians of the Galaxy"],
+    affiliation: ["Inhumans", "Guardians of the Galaxy", "Kind: Animal"],
     universe: ["marvel-tv"],
     species: "Inhuman",
     powers: [
@@ -26025,7 +26025,7 @@ const spiderVariants: CharacterDraft[] = [
     nameAr: "سبايدر ريكس",
     aliases: ["Spider-Rex", "Pter Ptarker"],
     category: "hero",
-    affiliation: ["Spider-Society", "Spider-Society: Across the Spider-Verse"],
+    affiliation: ["Spider-Society", "Spider-Society: Across the Spider-Verse", "Kind: Animal"],
     universe: ["sony"],
     reality: "Earth-66",
     species: "Mutate",
