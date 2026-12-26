@@ -3071,10 +3071,10 @@ a.wtw-provider:focus-visible {
      * A LABEL COLUMN THAT CANNOT BE OVERRUN, and one width for every band.
      *
      * Each band is its own grid, so sizing the column to its label gave
-     * "Role" and "Mutant teams" two different left edges. A longer label
+     * two labels two different left edges. A longer label
      * wraps inside the column instead of running over the chips.
      */
-    grid-template-columns: 9rem minmax(0, 1fr);
+    grid-template-columns: 5rem minmax(0, 1fr);
     align-items: baseline;
   }
 }
@@ -8352,12 +8352,20 @@ html:has(:target) {
   font-size: var(--text-sm);
   font-weight: 500;
 }
-.chip-sub .chip {
+.chip-band-row .chip {
   max-inline-size: 100%;
 }
 /* Chosen is the page's own ground, cut into the panel. */
-.chip-sub .chip[aria-checked="true"] {
+.chip-sub .chip:is([aria-checked="true"], [data-open="true"]) {
   background: var(--color-ground);
+}
+/* A team's lineups open inside its family's panel, so the two surfaces trade
+   places and the inner one still reads as a step in. */
+.chip-sub .chip-sub {
+  background: var(--color-ground);
+}
+.chip-sub .chip-sub .chip[aria-checked="true"] {
+  background: var(--color-elevated);
 }
 @media (prefers-reduced-motion: no-preference) {
   .chip-sub {

@@ -363,7 +363,11 @@
       "animal": "الحيوانات",
       "monster": "الوحوش",
       "monster-vampire": "مصاصو الدماء",
-      "monster-demon": "الشياطين"
+      "monster-demon": "الشياطين",
+      "team-avengers": "المنتقمون وحلفاؤهم",
+      "team-mutants": "إكس مِن والمتحوّلون",
+      "team-spider": "سبايدر مان",
+      "team-space": "الفضاء والأكوان المتعددة"
     },
     "appearsIn": "يظهر في",
     "appearanceCount": "{n, plural, zero {لا عناوين} one {عنوان واحد} two {عنوانان} few {# عناوين} many {# عنوانًا} other {# عنوان}}",
@@ -624,10 +628,10 @@
       "new-mutants": "التشكيلة",
       "alien": "السلالة",
       "monster": "نوع الوحش",
-      "team-avengers": "المنتقمون وحلفاؤهم",
-      "team-mutants": "فرق المتحوّلين",
-      "team-spider": "فرق سبايدر مان",
-      "team-space": "الفضاء والأكوان المتعددة",
+      "team-avengers": "الفرق",
+      "team-mutants": "الفرق",
+      "team-spider": "الفرق",
+      "team-space": "الفرق",
       "team": "الفريق"
     },
     "category_": {

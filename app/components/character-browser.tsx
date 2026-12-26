@@ -2,7 +2,7 @@
 
 import { onRadioKeys, tabStop } from "./radio-keys";
 import { UnfoldRow } from "./unfold-row";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { useUrlState } from "@/lib/use-url-state";
 import Link from "next/link";
 import { RETURN_KEY } from "@/app/components/rank-link";
@@ -11,7 +11,12 @@ import { normalise, squash } from "@/lib/search";
 import { Avatar, SplitAvatar } from "@/app/components/avatar";
 import type { MutantClass } from "@/content/character-schema";
 import { dismissOnEnter } from "./keyboard";
-import { GROUPS, CHIPS, teamShowsVersion } from "@/lib/character-filters";
+import {
+  GROUPS,
+  CHIPS,
+  isTeamFamily,
+  teamShowsVersion,
+} from "@/lib/character-filters";
 import { singleRecords, useVersionChoices } from "@/lib/version-choice";
 import type { VersionEntry, VersionFace } from "@/lib/versions";
 
@@ -402,7 +407,9 @@ export function CharacterBrowser({
      * character and a reader browsing a Spider chip wants every Peter listed.
      */
     const merged =
-      chip === "avengers" || chip === "avengers-mcu" || chip === "team-iron-man"
+      ["team-avengers", "avengers", "avengers-mcu", "team-iron-man"].includes(
+        chip,
+      )
         ? (() => {
             const replaced = new Set(
               kept.flatMap((c) => (c.performerOf ? [c.performerOf] : [])),
@@ -508,6 +515,97 @@ export function CharacterBrowser({
     return () => clearTimeout(timer);
   }, [shown]);
 
+  /**
+   * THE CHOICE AND EVERYTHING IT SITS INSIDE, outermost first: Gamma is
+   * [mutant, mutant-gamma]. Keying the open panels off the choice alone made
+   * a panel vanish the moment you chose something in it.
+   */
+  const path: string[] = [];
+  for (
+    let c = CHIPS.find((x) => x.id === chip);
+    c;
+    c = CHIPS.find((x) => x.id === c!.parent)
+  )
+    path.unshift(c.id);
+  const nameOf = (ids: string[]) => ids.map((x) => t(`chip.${x}`)).join(": ");
+
+  /** One row of chips, and inside it the panel of whichever one is open. */
+  const chipRow = (g: (typeof GROUPS)[number], parent?: string): ReactNode => {
+    const row = g.chips.filter((c) => c.parent === parent);
+    const at = row.findIndex((c) => path.includes(c.id));
+    const open = row[at]?.id;
+    /* A second press on the open chip puts its panel away and leaves the list
+       as it was; the chip then names the choice inside it. */
+    const family = g.chips.filter((c) => open && c.parent === open);
+    const unfolded = family.length > 0 && folded !== open;
+    const all = parent !== undefined && (
+      /* ALL FIRST: the parent's own answer, said inside its panel, so
+         "everyone" and each part of it are the same kind of choice. */
+      <button
+        key="all-of"
+        type="button"
+        role="radio"
+        aria-checked={chip === parent}
+        tabIndex={tabStop(chip === parent, true, true)}
+        className="chip"
+        onClick={() => setChip(parent)}
+      >
+        {t("chip.all")}
+      </button>
+    );
+    const chips = row.map((c, i) => (
+      <button
+        key={c.id}
+        type="button"
+        role="radio"
+        /* Only the real choice is checked: two checked radios in one group is
+           invalid. A chip whose panel is open keeps the chosen LOOK through
+           data-open, which the CSS styles the same way. */
+        aria-checked={open === c.id && !unfolded}
+        data-open={(open === c.id && unfolded) || undefined}
+        data-kids={g.chips.some((x) => x.parent === c.id) || undefined}
+        tabIndex={tabStop(open === c.id, i === 0 && !all, at >= 0)}
+        className="chip"
+        /* A level nobody carries is shown but not pressable: it teaches the
+           system without offering a dead end. */
+        disabled={parent !== undefined && !index.some((x) => c.match(x))}
+        onClick={() =>
+          open === c.id && family.length > 0
+            ? setFolded(unfolded ? c.id : null)
+            : setChip(c.id)
+        }
+      >
+        {t(`chip.${c.id}`)}
+        {open === c.id &&
+          chip !== c.id &&
+          !unfolded &&
+          `: ${nameOf(path.slice(path.indexOf(c.id) + 1))}`}
+      </button>
+    ));
+    return (
+      <UnfoldRow
+        key={parent ?? g.group}
+        className={parent ? "chip-sub-row" : "chip-band-row"}
+        label={
+          parent
+            ? `${t(`chip.${parent}`)}: ${t(`chipGroup.${parent}`)}`
+            : t(`chipGroup.${g.group}`)
+        }
+        open={unfolded ? at + (all ? 1 : 0) : -1}
+        chips={all ? [all, ...chips] : chips}
+      >
+        {unfolded && open && (
+          <div key={`${open}-kids`} className="chip-sub">
+            <span className="chip-sub-label" aria-hidden="true">
+              {t(`chipGroup.${open}`)}
+            </span>
+            {chipRow(g, open)}
+          </div>
+        )}
+      </UnfoldRow>
+    );
+  };
+
   return (
     <>
       <div className="char-controls">
@@ -580,21 +678,6 @@ export function CharacterBrowser({
            * under its line, so the hierarchy is visible rather than implied.
            */}
           {GROUPS.map((g) => {
-            const parents = g.chips.filter((c) => !c.parent);
-            /**
-             * THE OPEN PARENT IS THE SELECTION *OR* THE SELECTION'S PARENT.
-             *
-             * Keying the child band off `parent === chip` alone made it vanish
-             * the moment you chose a child: nothing has "mutant-gamma" as its
-             * parent, so the band emptied and the row you were standing in
-             * disappeared under you. Choosing Gamma means Mutants AND Gamma
-             * are both active, and the band has to stay open to say so.
-             */
-            const openParent = CHIPS.find((c) => c.id === chip)?.parent ?? chip;
-            const family = g.chips.filter((c) => c.parent === openParent);
-            /* A second press on the parent puts the panel away and leaves the
-               list as it was; the parent then names a chosen child itself. */
-            const kids = folded === openParent ? [] : family;
             return (
               <div key={g.group} className="chip-band-group">
                 <div className="chip-band">
@@ -652,115 +735,16 @@ export function CharacterBrowser({
                        */}
                       {g.chips.some((c) => c.id === chip) && chip !== "all" && (
                         <span className="chip-fold-value">
-                          {/* "Founders" alone does not say whose. */}
-                          {openParent !== chip &&
-                            `${t(`chip.${openParent}`)}: `}
-                          {t(`chip.${chip}`)}
+                          {/* "Founders" alone does not say whose. A family is
+                              left out once a team inside it is chosen. */}
+                          {nameOf(path.filter((x) => x === chip || !isTeamFamily(x)))}
                         </span>
                       )}
                     </summary>
                     {/* Each band is its own arrow-key row and a named group,
                         so a screen reader hears "Teams, group" even above
                         48rem, where the summary carrying the name is hidden. */}
-                    <UnfoldRow
-                      label={t(`chipGroup.${g.group}`)}
-                      open={
-                        kids.length > 0
-                          ? parents.findIndex((c) => c.id === openParent)
-                          : -1
-                      }
-                      chips={parents.map((c, i) => (
-                        <button
-                          key={c.id}
-                          type="button"
-                          role="radio"
-                          /* Only the real choice is checked: two checked
-                             radios in one group is invalid. A parent whose
-                             own band is open keeps the chosen LOOK through
-                             data-open, which the CSS styles the same way. */
-                          aria-checked={openParent === c.id && kids.length === 0}
-                          data-open={
-                            openParent === c.id && kids.length > 0
-                              ? "true"
-                              : undefined
-                          }
-                          data-kids={
-                            g.chips.some((x) => x.parent === c.id) || undefined
-                          }
-                          tabIndex={tabStop(
-                            chip === c.id || openParent === c.id,
-                            i === 0,
-                            parents.some(
-                              (x) => x.id === chip || x.id === openParent,
-                            ),
-                          )}
-                          className="chip"
-                          onClick={() =>
-                            openParent === c.id && family.length > 0
-                              ? setFolded(kids.length > 0 ? c.id : null)
-                              : setChip(c.id)
-                          }
-                        >
-                          {t(`chip.${c.id}`)}
-                          {openParent === c.id &&
-                            chip !== c.id &&
-                            kids.length === 0 &&
-                            `: ${t(`chip.${chip}`)}`}
-                        </button>
-                      ))}
-                    >
-                      {kids.length > 0 && (
-                        <div
-                          key={`${openParent}-kids`}
-                          className="chip-sub"
-                          role="group"
-                          aria-label={`${t(`chip.${openParent}`)}: ${t(`chipGroup.${openParent}`)}`}
-                          data-radio-scope
-                        >
-                          {/* The PARENT names this band, not the selection. Keying
-                              it to `chip` printed "chipGroup.mutant-alpha", which
-                              has no message and rendered as the raw key. */}
-                          <span className="chip-sub-label" aria-hidden="true">
-                            {t(`chipGroup.${openParent}`)}
-                          </span>
-                          <div className="chip-sub-row">
-                            {/* ALL FIRST, as on the tier list: the parent's own answer,
-                              said inside its band, so "everyone" and each part of
-                              it are the same kind of choice. */}
-                            <button
-                              type="button"
-                              role="radio"
-                              aria-checked={chip === openParent}
-                              tabIndex={tabStop(
-                                chip === openParent,
-                                true,
-                                true,
-                              )}
-                              className="chip"
-                              onClick={() => setChip(openParent)}
-                            >
-                              {t("chip.all")}
-                            </button>
-                            {kids.map((c) => (
-                              <button
-                                key={c.id}
-                                type="button"
-                                role="radio"
-                                aria-checked={chip === c.id}
-                                tabIndex={tabStop(chip === c.id, false, true)}
-                                className="chip"
-                                /* A level nobody carries is shown but not pressable:
-                                 it teaches the system without offering a dead end. */
-                                disabled={!index.some((x) => c.match(x))}
-                                onClick={() => setChip(c.id)}
-                              >
-                                {t(`chip.${c.id}`)}
-                              </button>
-                            ))}
-                          </div>
-                        </div>
-                      )}
-                    </UnfoldRow>
+                    {chipRow(g)}
                   </details>
                 </div>
               </div>

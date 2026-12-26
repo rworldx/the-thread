@@ -363,7 +363,11 @@
       "animal": "Animals",
       "monster": "Monsters",
       "monster-vampire": "Vampires",
-      "monster-demon": "Demons"
+      "monster-demon": "Demons",
+      "team-avengers": "Avengers & allies",
+      "team-mutants": "X-Men & mutants",
+      "team-spider": "Spider-Man",
+      "team-space": "Space & multiverse"
     },
     "appearsIn": "Appears in",
     "appearanceCount": "{n, plural, one {# title} other {# titles}}",
@@ -624,10 +628,10 @@
       "new-mutants": "Lineup",
       "alien": "Species",
       "monster": "Kind of monster",
-      "team-avengers": "Avengers & allies",
-      "team-mutants": "Mutant teams",
-      "team-spider": "Spider-Man teams",
-      "team-space": "Space & multiverse",
+      "team-avengers": "Teams",
+      "team-mutants": "Teams",
+      "team-spider": "Teams",
+      "team-space": "Teams",
       "team": "Team"
     },
     "category_": {

@@ -19,12 +19,14 @@ export function UnfoldRow({
   chips,
   open,
   label,
+  className,
   children,
 }: {
   chips: ReactNode[];
   /** Index of the chip whose children show, or -1. */
   open: number;
   label: string;
+  className: string;
   children: ReactNode;
 }) {
   const row = useRef<HTMLDivElement>(null);
@@ -58,7 +60,7 @@ export function UnfoldRow({
   return (
     <div
       ref={row}
-      className="chip-band-row"
+      className={className}
       role="group"
       aria-label={label}
       data-radio-scope

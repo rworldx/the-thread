@@ -152,15 +152,15 @@ test.describe("sub-categories", () => {
       await page.goto(`/${locale}/characters?chip=avengers-founders`, {
         waitUntil: "networkidle",
       });
-      const parent = page.locator('.chip-band-row > .chip[data-open="true"]');
-      const panel = page.locator(".chip-sub");
+      const parent = page.locator('.chip-sub .chip[data-open="true"]');
+      const panel = page.locator(".chip-sub .chip-sub");
       await expect(panel).toBeVisible();
       const count = await page.locator(".char-count").textContent();
       await parent.click();
       await expect(panel).toHaveCount(0);
       await expect(page.locator(".char-count")).toHaveText(count!);
       /* The chosen child is hidden with the panel, so the parent names it. */
-      const chosen = page.locator('.chip-band-row > .chip[aria-checked="true"][data-kids]');
+      const chosen = page.locator('.chip-sub .chip[aria-checked="true"][data-kids]');
       await expect(chosen).toContainText(": ");
       await chosen.click();
       await expect(panel).toBeVisible();

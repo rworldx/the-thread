@@ -132,10 +132,8 @@ const animal = any(
  * mind and would search it. Kind also owns the child bands, so putting it
  * mid-page keeps the unfolding near the top rather than below fifty chips.
  */
-export const GROUPS: {
-  group: string;
-  chips: { id: string; match: Rule; parent?: string }[];
-}[] = [
+type Chip = { id: string; match: Rule; parent?: string };
+const ROWS: { group: string; chips: Chip[] }[] = [
   {
     group: "role",
     chips: [
@@ -525,9 +523,10 @@ export const GROUPS: {
      * for. Inside a band the order is a judgement and not a measurement.
      * A team's lineups follow it, best known first too.
      *
-     * FOUR ROWS, BY FAMILY. Thirty-six teams in one row was a list to search
-     * rather than a map. Each family is its own group, in the same order of
-     * fame, so a reader who knows "it was an X-Men thing" has one row to scan.
+     * FOUR FAMILIES, one press deep. Thirty-six teams in one row was a list to
+     * search, and four rows of them was half a screen of buttons that never
+     * said they were teams. The Team row now holds the four families; each
+     * opens its teams, and a team opens its lineups.
      */
     chips: [
       /* "Avengers (MCU)" is the screen team, a lineup of this one; plain
@@ -691,26 +690,36 @@ export const GROUPS: {
   },
 ];
 
-export const CHIPS = GROUPS.flatMap((g) => g.chips);
+const isFamilyRow = (r: { group: string }) => r.group.startsWith("team-");
+const FAMILIES = ROWS.filter(isFamilyRow);
+const NOT_TEAMS = ROWS.filter((r) => !isFamilyRow(r));
 
-/** The four rows of teams, as against a role or a kind. */
-export const isTeamGroup = (group: string) => group.startsWith("team-");
-
-/**
- * THE SAME CHIPS WITH THE TEAMS BACK IN ONE ROW, for the tier list. Its
- * filters sit over the pictures, and four rows of teams left room for one
- * thin strip of them. Rows there also combine, so "X-Men" and "Avengers" in
- * two rows would have meant only the people on both.
- */
-export const ONE_TEAM_ROW: typeof GROUPS = [
-  ...GROUPS.filter((g) => !isTeamGroup(g.group)),
+/** The characters page: a family of teams is a chip like any other parent,
+    and lists everyone on any team inside it. */
+export const GROUPS: typeof ROWS = [
+  ...NOT_TEAMS,
   {
     group: "team",
-    chips: GROUPS.filter((g) => isTeamGroup(g.group)).flatMap((g) => g.chips),
+    chips: FAMILIES.flatMap((f): Chip[] => [
+      { id: f.group, match: any(...f.chips.map((c) => c.match)) },
+      ...f.chips.map((c) => ({ ...c, parent: c.parent ?? f.group })),
+    ]),
   },
 ];
 
-const TEAM_CHIPS = new Set(ONE_TEAM_ROW.at(-1)!.chips.map((c) => c.id));
+/** The tier list: the same teams in one row and no families, because its row
+    scrolls sideways over the pictures and has no room for a third level. */
+export const TIER_GROUPS: typeof ROWS = [
+  ...NOT_TEAMS,
+  { group: "team", chips: FAMILIES.flatMap((f) => f.chips) },
+];
+
+export const CHIPS = GROUPS.flatMap((g) => g.chips);
+
+/** A family is a way in to its teams, and not a team itself. */
+export const isTeamFamily = (id: string) => FAMILIES.some((f) => f.group === id);
+
+const TEAM_CHIPS = new Set(GROUPS.at(-1)!.chips.map((c) => c.id));
 
 /** Teams made of versions, so every version on them is listed. */
 const VERSION_CHIPS = new Set(["loki-variants", "guardians-multiverse"]);
