@@ -97,6 +97,12 @@ const config: NextConfig = {
         destination: "/:locale/characters/flash-thompson/agent-venom",
         permanent: true,
       },
+      /* Hit-Monkey's two seasons are one page now. */
+      {
+        source: "/:locale(en|ar)/path/:old(hit-monkey-s1|hit-monkey-s2)",
+        destination: "/:locale/path/hit-monkey",
+        permanent: true,
+      },
       /* "Everything" was a universe page with the same titles as /projects.
          Projects has the timeline now. */
       {

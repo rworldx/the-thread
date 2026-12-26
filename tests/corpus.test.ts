@@ -43,7 +43,7 @@ describe("F. regression guards on the real corpus", () => {
   });
 
   it("F1 node count is stable — adding a title is a deliberate diff", () => {
-    expect(titles).toHaveLength(224);
+    expect(titles).toHaveLength(223);
   });
 
   it("F1b universe distribution is stable", () => {
@@ -68,9 +68,9 @@ describe("F. regression guards on the real corpus", () => {
       sony: 15,
       fox: 18,
       defenders: 13,
-      /* +3: M.O.D.O.K. and the two Hit-Monkey seasons, the Hulu adult
+      /* +2: M.O.D.O.K. and Hit-Monkey (both seasons in one), the Hulu adult
          animations that had been missing entirely. */
-      "marvel-tv": 9,
+      "marvel-tv": 8,
       legacy: 31,
       animation: 60,
     });

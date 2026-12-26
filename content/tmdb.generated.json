@@ -53283,11 +53283,11 @@
       "Sci-Fi & Fantasy"
     ]
   },
-  "hit-monkey-s1": {
+  "hit-monkey": {
     "tmdbId": 133903,
     "tmdbType": "tv",
     "releaseDate": "2021-11-17",
-    "runtimeMin": 270,
+    "runtimeMin": 516,
     "episodes": [
       {
         "season": 1,
@@ -53358,114 +53358,7 @@
         "name": "The End (2)",
         "still": "/CukmcXFdx3MVT1kkSOGK51z6Hq.jpg",
         "runtime": 27
-      }
-    ],
-    "posterPath": "/y3ee57YPBhP8RHadX920UjURAWu.jpg",
-    "posterTint": "#5a3425",
-    "overviewEn": "After a high-profile political assassination goes sideways, an injured hitman hides out amongst a tribe of snow monkeys in the mountains of Japan.",
-    "overviewAr": null,
-    "providers": {
-      "GB": [
-        "Disney Plus"
-      ],
-      "US": [
-        "Hulu"
-      ]
-    },
-    "providersGlobal": [
-      "Disney+",
-      "Hulu"
-    ],
-    "imdbId": "tt9811316",
-    "rtScore": null,
-    "metacritic": null,
-    "tmdbRating": 7.76,
-    "tmdbVotes": 217,
-    "trailerKey": "gb72HBB1QbA",
-    "videos": [
-      {
-        "key": "xAITKKBJBxM",
-        "name": "Date Announcement",
-        "type": "Teaser",
-        "official": true,
-        "publishedAt": "2021-09-17T16:48:59.000Z"
       },
-      {
-        "key": "gb72HBB1QbA",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "official": true,
-        "publishedAt": "2021-10-18T15:04:08.000Z"
-      }
-    ],
-    "posters": [
-      "/8tJxLPRK8AStbFuTJUdk77vNsKW.jpg",
-      "/y3ee57YPBhP8RHadX920UjURAWu.jpg",
-      "/1aK7hApRSDUv8xxDQXyQil7qBjN.jpg",
-      "/c63jLejCDACyChWNvw8ufSOf25q.jpg",
-      "/qeyRoNXlykxcbYy0rAFQW460PTg.jpg",
-      "/8CXMGtMqfhZCSCAYtxuI8FVQDvF.jpg",
-      "/YS1JG9T2mPLA0uXpXU3MzvcIyu.jpg",
-      "/AaZ2RVrevEReuLJ00tIdJRruinp.jpg"
-    ],
-    "backdrop": "/yT5ZZ3kOtCzJJVLKKp2YCNrOKrh.jpg",
-    "cast": [
-      {
-        "actor": "Fred Tatasciore",
-        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
-        "character": "Monkey (voice)"
-      },
-      {
-        "actor": "Jason Sudeikis",
-        "actorPhoto": "/mtyHlptqMhIwnUhTGRQX55evvsz.jpg",
-        "character": "Bryce (voice)"
-      },
-      {
-        "actor": "George Takei",
-        "actorPhoto": "/kfpkgfcuxcOrw2OCoAyQpPamQVv.jpg",
-        "character": "Shinji (voice)"
-      },
-      {
-        "actor": "Olivia Munn",
-        "actorPhoto": "/ha4W3WfxBopQK2FZmVochNrN1GT.jpg",
-        "character": "Akiko (voice)"
-      },
-      {
-        "actor": "Ally Maki",
-        "actorPhoto": "/jLeL0NSbV1j0snQugmFGzXhFbmv.jpg",
-        "character": "Haruka (voice)"
-      },
-      {
-        "actor": "Nobi Nakanishi",
-        "actorPhoto": null,
-        "character": "Ito (voice)"
-      },
-      {
-        "actor": "Reiko Aylesworth",
-        "actorPhoto": "/bznmFIKDFalcTDUxneXgY33YOn0.jpg",
-        "character": "Yuki"
-      }
-    ],
-    "authors": [
-      "Will Speck",
-      "Josh Gordon"
-    ],
-    "authorPhotos": [
-      "/mTOCnOOKkvCzjdVQpWzykNrytUe.jpg",
-      "/z6KBPmop2V1Affmwr1qnkBP1ZP6.jpg"
-    ],
-    "authorRole": "creator",
-    "genres": [
-      "Animation",
-      "Action & Adventure"
-    ]
-  },
-  "hit-monkey-s2": {
-    "tmdbId": 133903,
-    "tmdbType": "tv",
-    "releaseDate": "2024-07-15",
-    "runtimeMin": 246,
-    "episodes": [
       {
         "season": 2,
         "number": 1,
@@ -53598,6 +53491,11 @@
         "character": "Bryce (voice)"
       },
       {
+        "actor": "George Takei",
+        "actorPhoto": "/kfpkgfcuxcOrw2OCoAyQpPamQVv.jpg",
+        "character": "Shinji (voice)"
+      },
+      {
         "actor": "Olivia Munn",
         "actorPhoto": "/ha4W3WfxBopQK2FZmVochNrN1GT.jpg",
         "character": "Akiko (voice)"
@@ -53606,6 +53504,16 @@
         "actor": "Ally Maki",
         "actorPhoto": "/jLeL0NSbV1j0snQugmFGzXhFbmv.jpg",
         "character": "Haruka (voice)"
+      },
+      {
+        "actor": "Nobi Nakanishi",
+        "actorPhoto": null,
+        "character": "Ito (voice)"
+      },
+      {
+        "actor": "Reiko Aylesworth",
+        "actorPhoto": "/bznmFIKDFalcTDUxneXgY33YOn0.jpg",
+        "character": "Yuki"
       },
       {
         "actor": "Eric Roberts",
@@ -53646,11 +53554,6 @@
         "actor": "Keith David",
         "actorPhoto": "/jJLJuR7FNHYL1fB5igjj7IXzOel.jpg",
         "character": "The Devil"
-      },
-      {
-        "actor": "Reiko Aylesworth",
-        "actorPhoto": "/bznmFIKDFalcTDUxneXgY33YOn0.jpg",
-        "character": "Yuki"
       },
       {
         "actor": "Ivana Miličević",

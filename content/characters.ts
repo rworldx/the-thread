@@ -32372,7 +32372,7 @@ const powersSeries: CharacterDraft[] = [
     nameAr: "ليدي بولزآي",
     aliases: ["Lady Bullseye", "Maki Matsumoto"],
     /* On screen but in no TMDB credit there: the Marvel wiki's episode pages list her. */
-    alsoIn: ["hit-monkey-s1", "hit-monkey-s2"],
+    alsoIn: ["hit-monkey"],
     category: "villain",
     affiliation: ["The Hand"],
     universe: ["animation"],
@@ -32402,7 +32402,7 @@ const powersSeries: CharacterDraft[] = [
     nameAr: "فات كوبرا",
     aliases: ["Fat Cobra"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list him. */
-    alsoIn: ["hit-monkey-s1"],
+    alsoIn: ["hit-monkey"],
     category: "hero",
     affiliation: [],
     universe: ["animation"],

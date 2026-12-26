@@ -792,13 +792,9 @@ export const spoilerSafe: Record<string, Line> = {
     en: "A giant floating head runs a supervillain company badly and a marriage worse.",
     ar: "رأس عملاق عائم يسيء إدارة شركته الشريرة، ويسيء إدارة زواجه أكثر.",
   },
-  "hit-monkey-s1": {
+  "hit-monkey": {
     en: "A Japanese snow monkey takes up a dead assassin's work, and his ghost.",
     ar: "قرد ثلج ياباني يرث عمل قاتل مأجور راحل… ويرث شبحه أيضًا.",
-  },
-  "hit-monkey-s2": {
-    en: "The monkey goes to New York, where the work is the same and louder.",
-    ar: "ينتقل القرد إلى نيويورك، فيجد العمل نفسه… لكن بصخب أعلى.",
   },
   helstrom: {
     en: "A brother and sister with a monstrous inheritance, hunting the worst of it.",

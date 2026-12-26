@@ -4123,29 +4123,16 @@ const marvelTv: Draft[] = [
     showId: "modok",
     optional: true,
   },
+  /* One entry for both seasons, like every other finished show outside the MCU. */
   {
-    id: "hit-monkey-s1",
-    titleEn: "Hit-Monkey: Season 1",
-    titleAr: "هيت مانكي: الموسم الأول",
+    id: "hit-monkey",
+    titleEn: "Hit-Monkey",
+    titleAr: "هيت مانكي",
     type: "animation",
     universe: "marvel-tv",
     releaseDate: "2021-11-17",
-    seasons: [1],
+    seasons: [1, 2],
     showId: "hit-monkey",
-    optional: true,
-  },
-  {
-    id: "hit-monkey-s2",
-    titleEn: "Hit-Monkey: Season 2",
-    titleAr: "هيت مانكي: الموسم الثاني",
-    type: "animation",
-    universe: "marvel-tv",
-    releaseDate: "2024-07-15",
-    seasons: [2],
-    showId: "hit-monkey",
-    /* No `requires`: D16 forbids an optional title as a prerequisite, because
-       that pulls it into a minimum path. Season order is carried by the dates
-       and by the story rank, which is where it belongs. */
     optional: true,
   },
 ];
