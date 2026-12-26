@@ -195,7 +195,8 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "iron-spider",
       "affiliation": [
-        "S.H.I.E.L.D."
+        "S.H.I.E.L.D.",
+        "New Warriors"
       ],
       "category": "hero",
       "nameEn": "Iron Spider (Ultimate Spider-Man series)",
@@ -286,7 +287,8 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "power-man",
       "affiliation": [
-        "Defenders"
+        "Defenders",
+        "Fantastic Four"
       ],
       "category": "hero",
       "nameEn": "Power Man",
@@ -526,9 +528,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "days-of-future-past",
-      "affiliation": [
-        "X-Men"
-      ],
+      "affiliation": [],
       "category": "hero",
       "nameEn": "Bishop (Days of Future Past)",
       "nameAr": "بيشوب (أيام المستقبل الماضي)",
@@ -839,7 +839,9 @@ const drafts: Record<string, VersionDraft[]> = {
   "blob": [
     {
       "slug": "age-of-apocalypse",
-      "affiliation": [],
+      "affiliation": [
+        "Brotherhood"
+      ],
       "category": "villain",
       "nameEn": "Blob (Age of Apocalypse)",
       "nameAr": "بلوب (عصر أبوكاليبس)",
@@ -915,7 +917,8 @@ const drafts: Record<string, VersionDraft[]> = {
       "slug": "exiles",
       "affiliation": [
         "X-Men",
-        "Avengers"
+        "Avengers",
+        "New Mutants"
       ],
       "category": "hero",
       "nameEn": "Morph (Exiles)",
@@ -2206,9 +2209,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "wondra",
-      "affiliation": [
-        "New Warriors"
-      ],
+      "affiliation": [],
       "category": "hero",
       "nameEn": "Wondra",
       "nameAr": "ووندرا",
@@ -2243,7 +2244,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "age-of-apocalypse",
-      "affiliation": [],
+      "affiliation": [
+        "X-Men"
+      ],
       "category": "hero",
       "nameEn": "Jubilee (Age of Apocalypse)",
       "nameAr": "جوبيلي (عصر أبوكاليبس)",
@@ -2848,7 +2851,8 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "longshot"
       },
       "affiliation": [
-        "Guardians of the Multiverse"
+        "Guardians of the Multiverse",
+        "Avengers"
       ],
       "related": [
         {
@@ -2955,9 +2959,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "sleeper"
       },
-      "affiliation": [
-        "Avengers"
-      ],
+      "affiliation": [],
       "related": [
         {
           "id": "venom",
@@ -3063,9 +3065,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "eli-bradley"
       },
-      "affiliation": [
-        "Avengers"
-      ],
+      "affiliation": [],
       "related": [
         {
           "id": "wolverine",
@@ -3541,7 +3541,10 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "yellowjacket"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Avengers",
+        "S.H.I.E.L.D."
+      ],
       "related": [
         {
           "id": "captain-america",
@@ -3804,7 +3807,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "kaine"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Spider-Society"
+      ],
       "related": [
         {
           "id": "spider-man",
@@ -4002,9 +4007,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "web-weaver"
       },
-      "affiliation": [
-        "New Warriors"
-      ],
+      "affiliation": [],
       "related": [
         {
           "id": "spider-man",
@@ -4423,7 +4426,8 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "gamora"
       },
       "affiliation": [
-        "New Warriors"
+        "New Warriors",
+        "S.H.I.E.L.D."
       ],
       "related": [
         {
@@ -4969,7 +4973,8 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "mysterio"
       },
       "affiliation": [
-        "Oscorp"
+        "Oscorp",
+        "Sinister Six"
       ],
       "related": [
         {
@@ -4994,7 +4999,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ronin",
-      "affiliation": ["Avengers (MCU)"],
+      "affiliation": [
+        "Avengers"
+      ],
       "category": "antihero",
       "nameEn": "Ronin",
       "nameAr": "رونين",
@@ -5167,7 +5174,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "hawkeye"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Avengers"
+      ],
       "related": [
         {
           "id": "black-widow",
@@ -5676,7 +5685,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "wallop"
+        "below": "gamora"
       },
       "affiliation": [],
       "related": [
@@ -6100,7 +6109,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
-      "affiliation": [],
+      "affiliation": [
+        "Sinister Six"
+      ],
       "nameEn": "Ultimate Doctor Octopus",
       "nameAr": "دكتور أوكتوبوس ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/80/Ultimate_Spider-Man_Vol_1_55_Textless.jpg/revision/latest?cb=20160516133520",
@@ -6501,7 +6512,11 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "janet-van-dyne"
       },
-      "affiliation": ["Avengers", "Defenders"],
+      "affiliation": [
+        "Avengers",
+        "Defenders",
+        "Illuminati"
+      ],
       "related": [
         {
           "id": "janet-van-dyne",
@@ -6823,7 +6838,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "beast"
       },
-      "affiliation": [],
+      "affiliation": [
+        "Morlocks"
+      ],
       "related": [
         {
           "id": "apocalypse",
@@ -7760,10 +7777,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "red-shift"
       },
-      "affiliation": [
-        "X-Men",
-        "Guardians of the Galaxy"
-      ],
+      "affiliation": [],
       "related": [
         {
           "id": "star-lord",
@@ -8544,7 +8558,8 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "affiliation": [
         "S.H.I.E.L.D.",
-        "Protectors of the Universe"
+        "Protectors of the Universe",
+        "Guardians of the Galaxy"
       ],
       "related": [
         {
@@ -8594,8 +8609,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "mad-jim-jaspers"
       },
       "affiliation": [
-        "Protectors of the Universe",
-        "Avengers"
+        "Protectors of the Universe"
       ],
       "related": [
         {
@@ -8699,8 +8713,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "richard-rider"
       },
       "affiliation": [
-        "Protectors of the Universe",
-        "Avengers"
+        "Protectors of the Universe"
       ],
       "related": [
         {
@@ -9700,7 +9713,6 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "korvac"
       },
       "affiliation": [
-        "Avengers",
         "Wakandans"
       ],
       "related": [
@@ -9980,7 +9992,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "hydra-supreme",
-      "affiliation": ["HYDRA", "Super-soldiers"],
+      "affiliation": [
+        "HYDRA",
+        "Super-soldiers",
+        "S.H.I.E.L.D."
+      ],
       "category": "villain",
       "nameEn": "Hydra Supreme",
       "nameAr": "قائد هايدرا الأعلى",
@@ -10551,7 +10567,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "binary-form",
-      "affiliation": ["Avengers (MCU)", "Kree"],
+      "affiliation": [
+        "Kree"
+      ],
       "nameEn": "Binary (Carol Danvers)",
       "nameAr": "باينري (كارول دانفرز)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6f/Uncanny_X-Men_Vol_1_164_Textless.jpg/revision/latest?cb=20260726223737",
@@ -11832,7 +11850,11 @@ const drafts: Record<string, VersionDraft[]> = {
   "flash-thompson": [
     {
       "slug": "agent-venom",
-      "affiliation": ["New Warriors", "Avengers"],
+      "affiliation": [
+        "New Warriors",
+        "Avengers",
+        "Guardians of the Galaxy"
+      ],
       "category": "hero",
       "nameEn": "Agent Venom",
       "nameAr": "الوكيل فينوم",
@@ -11879,7 +11901,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "franklin-richards": [
     {
       "slug": "adult",
-      "affiliation": ["Fantastic Four"],
+      "affiliation": [],
       "nameEn": "Adult Franklin Richards",
       "nameAr": "فرانكلين ريتشاردز البالغ",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/20/Franklin_Richards_%28Earth-10774%29_from_Fantastic_Four_Vol_3_574_001.jpg/revision/latest?cb=20231114222423",
@@ -12949,7 +12971,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "iceman": [
     {
       "slug": "unleashed",
-      "affiliation": ["X-Men"],
+      "affiliation": [],
       "nameEn": "Iceman Unleashed",
       "nameAr": "آيسمان بلا قيود",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/50/Astonishing_X-Men_Vol_3_62_Textless.jpg/revision/latest?cb=20130214181942",
@@ -13122,7 +13144,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "extremis",
-      "affiliation": ["Avengers", "Illuminati"],
+      "affiliation": [
+        "Avengers",
+        "Illuminati",
+        "S.H.I.E.L.D."
+      ],
       "nameEn": "Extremis Iron Man",
       "nameAr": "الرجل الحديدي بإكستريميس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bf/Iron_Man_Extremis_TPB_Vol_1_1_Granov_Variant_Textless.jpg/revision/latest?cb=20170618182846",
@@ -13304,7 +13330,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "phoenix",
-      "affiliation": ["X-Men"],
+      "affiliation": [
+        "X-Men",
+        "Hellfire Club"
+      ],
       "nameEn": "Phoenix",
       "nameAr": "العنقاء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8f/X-Men_Vol_5_19_JTC_Exclusive_Green_Phoenix_Negative_Space_Variant.jpg/revision/latest?cb=20210819234304",
@@ -14057,7 +14086,12 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "sylvie"
       },
-      "affiliation": ["Asgard", "Gods", "Magic", "Loki variants", "Defenders"],
+      "affiliation": [
+        "Asgard",
+        "Gods",
+        "Magic",
+        "Loki variants"
+      ],
       "related": [
         {
           "id": "thor",
@@ -14751,7 +14785,9 @@ const drafts: Record<string, VersionDraft[]> = {
   "moon-knight": [
     {
       "slug": "mr-knight",
-      "affiliation": [],
+      "affiliation": [
+        "Midnight Sons"
+      ],
       "nameEn": "Mr. Knight",
       "nameAr": "مستر نايت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/53/Marc_Spector_%28Earth-616%29_from_Moon_Knight_Vol_7_1_001.jpg/revision/latest?cb=20140306002600",
@@ -14924,7 +14960,9 @@ const drafts: Record<string, VersionDraft[]> = {
   "pepper-potts": [
     {
       "slug": "rescue",
-      "affiliation": ["Avengers (MCU)", "Stark Industries"],
+      "affiliation": [
+        "Stark Industries"
+      ],
       "category": "hero",
       "nameEn": "Rescue",
       "nameAr": "ريسكيو",
@@ -15717,7 +15755,10 @@ const drafts: Record<string, VersionDraft[]> = {
   "richard-rider": [
     {
       "slug": "human-rocket",
-      "affiliation": ["Nova Corps", "New Warriors", "Defenders"],
+      "affiliation": [
+        "Nova Corps",
+        "Defenders"
+      ],
       "nameEn": "Nova, the Human Rocket",
       "nameAr": "نوفا الصاروخ البشري",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/67/Nova_Vol_1_1_Textless.jpg/revision/latest?cb=20190724191730",
@@ -17051,7 +17092,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "cosmic",
-      "affiliation": ["Avengers"],
+      "affiliation": [],
       "nameEn": "Cosmic Spider-Man",
       "nameAr": "سبايدر مان الكوني",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ee/Spectacular_Spider-Man_Vol_1_158.jpg/revision/latest?cb=20251207200821",
@@ -17473,7 +17514,8 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "francine-frye",
       "affiliation": [
-        "Sinister Syndicate"
+        "Sinister Syndicate",
+        "Sinister Six"
       ],
       "category": "villain",
       "nameEn": "Electro (Francine Frye)",
@@ -18232,7 +18274,9 @@ const drafts: Record<string, VersionDraft[]> = {
   "scorpion": [
     {
       "slug": "venom",
-      "affiliation": [],
+      "affiliation": [
+        "Sinister Six"
+      ],
       "category": "villain",
       "nameEn": "Venom (Mac Gargan)",
       "nameAr": "فينوم (ماك غارغان)",
@@ -18611,7 +18655,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mohawk",
-      "affiliation": ["X-Men", "Morlocks", "X-Force"],
+      "affiliation": [
+        "X-Men",
+        "Morlocks"
+      ],
       "nameEn": "Mohawk Storm (powerless)",
       "nameAr": "ستورم بقصّة الموهوك (بلا قوى)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/67/Uncanny_X-Men_Vol_1_201.jpg/revision/latest?cb=20180406023050",
@@ -19177,7 +19224,6 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "ego"
       },
       "affiliation": [
-        "Avengers",
         "Asgard",
         "Heralds of Galactus"
       ],
@@ -20321,7 +20367,9 @@ const drafts: Record<string, VersionDraft[]> = {
   "winter-soldier": [
     {
       "slug": "white-wolf",
-      "affiliation": ["Avengers (MCU)", "Super-soldiers"],
+      "affiliation": [
+        "Super-soldiers"
+      ],
       "category": "hero",
       "nameEn": "White Wolf",
       "nameAr": "الذئب الأبيض",

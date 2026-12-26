@@ -598,12 +598,7 @@ const avengers: CharacterDraft[] = [
       "The Winter Soldier",
     ],
     category: "antihero",
-    affiliation: [
-      "Avengers (MCU)",
-      "Team Captain America",
-      "Thunderbolts",
-      "Super-soldiers",
-    ],
+    affiliation: ["Team Captain America", "Thunderbolts", "Super-soldiers", "Avengers"],
     universe: ["mcu"],
     species: "Enhanced human",
     powers: [
@@ -963,7 +958,7 @@ const avengers: CharacterDraft[] = [
        roster and in none of those credits. */
     alsoIn: ["the-super-hero-squad-show"],
     category: "antihero",
-    affiliation: ["Asgard", "Revengers", "Gods", "Magic", "Loki variants"],
+    affiliation: ["Asgard", "Revengers", "Gods", "Magic", "Loki variants", "Defenders"],
     universe: ["mcu"],
     species: "Frost Giant",
     magicSchools: ["asgardian"],
@@ -1050,7 +1045,7 @@ const avengers: CharacterDraft[] = [
        credit uses the word, so it is safe as a join key. */
     aliases: ["Pepper Potts", "Virginia Potts", "Rescue"],
     category: "supporting",
-    affiliation: ["Avengers (MCU)", "Stark Industries"],
+    affiliation: ["Stark Industries"],
     universe: ["mcu"],
     species: "Human",
     powers: [
@@ -3358,7 +3353,7 @@ const villains: CharacterDraft[] = [
     aliases: ["Infinity Ultron"],
     alsoIn: ["what-if-s1"],
     category: "villain",
-    affiliation: [],
+    affiliation: ["Guardians of the Multiverse"],
     universe: ["animation"],
     /* Ultron's mind in Vision's synthezoid body, which is the whole point of
        him: he took the Mind Stone by taking the body it was set in. */
@@ -4835,7 +4830,7 @@ const supporting: CharacterDraft[] = [
     /* ANTIVILLAIN, not villain. A working man whose salvage contract is cancelled by Stark's cleanup company, who turns to crime to keep his crew employed and stops short of killing the boy dating his daughter. */
     category: "antivillain",
     affiliation: ["Sinister Six"],
-    universe: ["mcu"],
+    universe: ["mcu", "sony"],
     species: "Human",
     powers: [
       {
@@ -24258,7 +24253,7 @@ const mutantsE: CharacterDraft[] = [
     nameAr: "كيتي برايد",
     aliases: ["Kitty Pryde", "Shadowcat", "Katherine Pryde", "Kate Pryde"],
     category: "hero",
-    affiliation: ["X-Men"],
+    affiliation: ["X-Men", "Guardians of the Galaxy"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -25916,7 +25911,7 @@ const powerList: CharacterDraft[] = [
     nameAr: "كوزميك غوست رايدر",
     aliases: ["Cosmic Ghost Rider"],
     category: "antihero",
-    affiliation: ["Cosmic entities"],
+    affiliation: ["Cosmic entities", "Guardians of the Galaxy"],
     universe: ["mcu"],
     /* NOT plain Human. Frank Castle carrying the Power Cosmic and the Spirit of Vengeance at once. */
     species: "Enhanced human",
@@ -31162,7 +31157,7 @@ const newWarriors: CharacterDraft[] = [
        Banner and into himself and spent years as the Totally Awesome Hulk
        before settling into Brawn — which is why he is no longer an ordinary
        human, whatever his file said when he was only the smart one. */
-    affiliation: ["New Warriors", "Hulks", "Avengers", "Illuminati"],
+    affiliation: ["Hulks", "Avengers", "Illuminati"],
     universe: ["mcu"],
     species: "Gamma mutate",
     powers: [

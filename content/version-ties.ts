@@ -389,6 +389,7 @@ export const VERSION_TIES: string[][] = [
     "harry-osborn/patrioteer",
     "absorbing-man/mcu",
     "doctor-octopus/marvels-spider-man",
+    "green-goblin/spider-man",
   ],
   [
     "captain-america/ultimate",

@@ -305,6 +305,7 @@ describe("V. character versions", () => {
       "captain-carter",
       "doctor-strange/strange-supreme",
       "gamora/what-if",
+      "infinity-ultron",
       "star-lord-tchalla",
       "thor/party-prince",
     ]);

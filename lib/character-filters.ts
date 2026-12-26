@@ -525,7 +525,7 @@ export const GROUPS: {
         match: aff("Illuminati (Earth-838)"),
       },
       /* THE OTHER GUARDIANS, and the reason this chip is worth having is that
-         six of its seven members are filed under records a reader would never
+         most of its members are filed under records a reader would never
          think to open: Party Thor is on Thor's page, Strange Supreme is on
          Strange's, Gamora of the Blade is on Gamora's. The team is the only
          thing that gathers them, and it is the one team on this page whose
