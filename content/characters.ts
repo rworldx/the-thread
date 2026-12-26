@@ -19543,8 +19543,8 @@ const spiderRogues: CharacterDraft[] = [
     species: "Mutate",
     powers: [
       {
-        en: "Ten tons, and faster than a sprinter",
-        ar: "يرفع عشرة أطنان، ويسبق العدّائين",
+        en: "Lifts about a ton, and outruns sprinters",
+        ar: "يرفع نحو طن، ويسبق العدّائين",
       },
       {
         en: "Claws that gnaw through soft metal",
