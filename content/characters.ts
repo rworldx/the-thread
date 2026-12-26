@@ -26240,7 +26240,7 @@ const minorRogues: CharacterDraft[] = [
     species: "Mutate",
     powers: [
       { en: "A body built in virtual reality", ar: "جسد صُنع في الواقع الافتراضي" },
-      { en: "Strength to match the Hulk", ar: "قوة تضاهي قوة هالك" },
+      { en: "Lifts about sixty tons", ar: "ترفع نحو ستين طنًا" },
       { en: "Doctor Octopus made it for her", ar: "صنعه لها دكتور أوكتوبوس" },
     ],
     origin: {

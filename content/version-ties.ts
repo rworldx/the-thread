@@ -23,19 +23,22 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "hercules/chaos-war",
+    "thor/herald-of-thunder",
     "jean-grey/dark-phoenix",
   ],
   [
     "scarlet-witch/house-of-m",
     "quasar/avatar-of-infinity",
     "iron-man/iron-god",
-    "doctor-strange/strange-supreme",
   ],
   [
     "thanos/infinity-war",
     "scarlet-witch/red-queen",
-    "hulk/infinity-hulk",
     "captain-carter/infinity",
+  ],
+  [
+    "sentry/merged",
+    "odin/destroyer",
   ],
   [
     "legion/god-mutant",
@@ -83,12 +86,13 @@ export const VERSION_TIES: string[][] = [
     "namor/phoenix-five",
   ],
   [
+    "captain-america/hydra-supreme",
     "the-hood/infinity-gems",
-    "thor/destroyer",
   ],
   [
     "adam-warlock/magus",
     "hulk/immortal-hulk",
+    "hulk/infinity-hulk",
     "starbrand/prehistoric",
   ],
   [
@@ -108,6 +112,10 @@ export const VERSION_TIES: string[][] = [
   [
     "iceman/unleashed",
     "magneto/horseman-of-apocalypse",
+  ],
+  [
+    "magneto/ultimate-magneto",
+    "mister-sinister/celestial",
   ],
   [
     "spider-man/cosmic",
@@ -153,11 +161,18 @@ export const VERSION_TIES: string[][] = [
     "quasar/avril-kincaid",
     "hyperion/squadron-supreme-of-america",
     "gladiator/brood",
+    "ultron/age-of-ultron",
+    "ultron/ultron-phalanx",
   ],
   [
     "quasar/quantum-energy",
     "hyperion/squadron-sinister",
     "gladiator/zombie",
+  ],
+  [
+    "ultron/next-avengers",
+    "ultron/ultron-pym",
+    "ultron/mighty-avengers",
   ],
   [
     "hank-pym/zombie",
@@ -181,7 +196,6 @@ export const VERSION_TIES: string[][] = [
   [
     "monica-rambeau/photon",
     "rogue/wonder-man-powers",
-    "ultron/mighty-avengers",
     "thor/party-prince",
   ],
   [
@@ -203,7 +217,6 @@ export const VERSION_TIES: string[][] = [
   [
     "skaar/dark-avengers",
     "super-skrull/earths-mightiest-heroes",
-    "loki/lady-loki",
     "phyla-vell/quasar",
   ],
   [
@@ -212,16 +225,7 @@ export const VERSION_TIES: string[][] = [
     "devil-dinosaur/phoenix",
   ],
   [
-    "ultron/ultron-pym",
-    "magik/darkchylde",
-  ],
-  [
-    "ultron/ultron-phalanx",
-    "abomination/she-hulk-series",
-  ],
-  [
     "the-hood/dormammu",
-    "ultron/age-of-ultron",
     "mister-sinister/moira-engine",
   ],
   [
@@ -260,8 +264,11 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "daredevil/hand-of-god",
-    "punisher/fist-of-the-beast",
     "clea/disciple",
+  ],
+  [
+    "daredevil/shadowland",
+    "dracula/mutant-x",
   ],
   [
     "enchantress/ultimate",
@@ -270,6 +277,10 @@ export const VERSION_TIES: string[][] = [
   [
     "groot/grown-groot",
     "drax/annihilation",
+  ],
+  [
+    "rhino/amazing-spider-man-2",
+    "blob/age-of-apocalypse",
   ],
   [
     "dylan-brock/venom",
@@ -304,12 +315,14 @@ export const VERSION_TIES: string[][] = [
     "deadpool/zenpool",
   ],
   [
+    "iron-fist/immortal-iron-fist",
     "kaine/the-other",
     "spider-man/the-other",
   ],
   [
     "miles-morales/vampire",
     "spider-man/iron-spider",
+    "thor/thor-2099",
   ],
   [
     "doctor-octopus/superior-spider-man",
@@ -370,6 +383,10 @@ export const VERSION_TIES: string[][] = [
     "amadeus-cho/iron-spider",
     "black-widow/ultimate",
     "harry-osborn/ultimate-universe",
+  ],
+  [
+    "nebula/nova-corps",
+    "mantis/celestial-madonna",
   ],
   [
     "captain-america/ultimate",

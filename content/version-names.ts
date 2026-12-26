@@ -251,7 +251,7 @@ export const VERSION_NAMES: Record<
   "richard-rider": { person: ["Richard Rider"] },
   rogue: { person: ["Anna Marie"] },
   "scarlet-witch": { person: ["Wanda Maximoff", "Scarlet Witch"] },
-  sentry: { person: ["Robert Reynolds", "Sentry"], also: { "the-void": ["Dark Sentry"] } },
+  sentry: { person: ["Robert Reynolds", "Sentry"], also: { "the-void": ["Dark Sentry"], "void-victorious": ["Dark Sentry"] } },
   "shang-chi": { person: ["Master of Kung Fu"] },
   "she-hulk": { person: ["Jennifer Walters"] },
   "silver-surfer": { person: ["Norrin Radd"] },

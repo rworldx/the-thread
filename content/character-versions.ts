@@ -358,7 +358,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "korg"
+        "below": "thunderbird"
       }
     },
   ],
@@ -869,7 +869,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "warpath"
+        "below": "rhino"
       }
     },
   ],
@@ -1830,7 +1830,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "blackheart"
+        "below": "krakoa"
       }
     },
   ],
@@ -1912,7 +1912,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "the-watcher"
+        "below": "zeus"
       }
     },
     {
@@ -2111,7 +2111,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "speed-demon"
+        "below": "phil-urich"
       }
     },
   ],
@@ -2526,7 +2526,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "A symbiote got onto Jeff when Knull attacked, and hid in his closet afterwards. During Venom War it came back. They fought over the body, then agreed on what mattered, went to Coney Island, and ate everything there.",
-        "ar": "علق سيمبيوت بجيف حين هاجم نول الأرض، ثم اختبأ في خزانته. وعاد خلال «حرب فينوم». تنازعا على الجسد، ثم اتفقا على الأهم، فذهبا إلى كوني آيلاند وأكلا كل ما فيها."
+        "ar": "علق سيمبيوت بجيف حين هاجم نال الأرض، ثم اختبأ في خزانته. وعاد خلال «حرب فينوم». تنازعا على الجسد، ثم اتفقا على الأهم، فذهبا إلى كوني آيلاند وأكلا كل ما فيها."
       },
       "titles": [],
       "placement": {
@@ -2565,7 +2565,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "squirrel-girl"
+        "below": "angel-dust"
       }
     },
   ],
@@ -5114,7 +5114,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "domino"
+        "below": "bullseye"
       },
       "affiliation": [],
       "related": [
@@ -7479,7 +7479,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "red-shift"
+        "above": "gladiator"
       },
       "related": [
         {
@@ -7758,7 +7758,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "the-fallen-one"
+        "below": "red-shift"
       },
       "affiliation": [
         "X-Men",
@@ -8293,7 +8293,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "jane-foster"
+        "below": "beta-ray-bill"
       },
       "affiliation": [],
       "related": [
@@ -10757,7 +10757,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "odin"
+        "below": "annihilus"
       }
     },
     {
@@ -11567,7 +11567,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "odin"
+        "below": "annihilus"
       }
     },
   ],
@@ -11611,7 +11611,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s2"
       ],
       "placement": {
-        "below": "infinity-ultron"
+        "below": "dormammu"
       }
     },
     {
@@ -12308,7 +12308,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "odin"
+        "below": "annihilus"
       }
     },
     {
@@ -12566,7 +12566,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "odin"
+        "below": "annihilus"
       }
     },
     {
@@ -12880,7 +12880,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "marvel-zombies-s1"
       ],
       "placement": {
-        "below": "korvac"
+        "below": "thor"
       },
       "affiliation": [],
       "related": [
@@ -13030,7 +13030,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "solus"
+        "below": "daken"
       }
     },
     {
@@ -13889,7 +13889,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "super-skrull"
+        "below": "loki"
       },
       "affiliation": [
         "Asgard",
@@ -14399,7 +14399,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "clea"
+        "below": "he-who-remains"
       }
     },
     {
@@ -14702,7 +14702,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "apocalypse"
+        "below": "magneto"
       }
     },
     {
@@ -14744,7 +14744,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "ronan"
+        "below": "doctor-voodoo"
       }
     },
   ],
@@ -14828,7 +14828,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "odin"
+        "below": "annihilus"
       }
     },
   ],
@@ -15534,7 +15534,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "wong"
+        "above": "ares"
       }
     },
   ],
@@ -16075,6 +16075,88 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "captain-universe"
       }
     },
+    {
+      "slug": "merged",
+      "affiliation": ["Super-soldiers"],
+      "category": "antihero",
+      "nameEn": "Sentry, merged with the Void",
+      "nameAr": "الحارس المندمج بالفراغ",
+      "image": "/art/sentry-merged.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The Sentry and the Void as one, at full power",
+          "ar": "الحارس والفراغ واحد، بكامل قوتيهما"
+        },
+        {
+          "en": "Knocked Thor and the Avengers aside with ease",
+          "ar": "أزاح ثور والمنتقمين بسهولة"
+        },
+        {
+          "en": "Killed a Celestial that Knull controlled",
+          "ar": "قتل سماويًا كان نال يسيطر عليه"
+        },
+        {
+          "en": "Warped a whole town without meaning to",
+          "ar": "غيّر واقع بلدة كاملة دون قصد"
+        },
+        {
+          "en": "Crushed a man with the same serum in him",
+          "ar": "سحق رجلًا في دمه المصل نفسه"
+        },
+        {
+          "en": "Knull still tore him in half",
+          "ar": "ومع ذلك شطره نال نصفين"
+        }
+      ],
+      "origin": {
+        "en": "In 2018 Bob Reynolds stopped fighting his other half. When his old sidekick tried to take his place, he snapped, and the Sentry and the Void became one man. Even Reed Richards could not part them in our universe.",
+        "ar": "في عام 2018 كفّ بوب رينولدز عن مقاتلة نصفه الآخر. حين حاول مساعده القديم أن يحل محله انهار، وصار الحارس والفراغ رجلًا واحدًا. وحتى ريد ريتشاردز عجز عن فصلهما في كوننا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "umar"
+      }
+    },
+    {
+      "slug": "void-victorious",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "The Void Who Won",
+      "nameAr": "الفراغ المنتصر",
+      "image": "/art/sentry-void-won.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Killed every living thing on Earth",
+          "ar": "قتل كل حي على الأرض"
+        },
+        {
+          "en": "Destroyed the Moon, with its Watcher on it",
+          "ar": "دمّر القمر ومعه المراقب الذي يسكنه"
+        },
+        {
+          "en": "Killed Thor, Doom, Magneto and all the rest",
+          "ar": "قتل ثور ودووم وماغنيتو وكل الباقين"
+        },
+        {
+          "en": "Went on to the rest of the universe",
+          "ar": "ثم مضى إلى بقية الكون"
+        },
+        {
+          "en": "The Void in full control, no Robert left",
+          "ar": "الفراغ مسيطر تمامًا، ولا أثر لروبرت"
+        }
+      ],
+      "origin": {
+        "en": "What if Norman Osborn had won at Asgard? Loki and Doctor Doom showed the Sentry who had really killed his wife, hoping he would turn on Osborn. He gave himself to the Void instead, and nobody on Earth lived to regret it.",
+        "ar": "ماذا لو انتصر نورمان أوزبورن في أسغارد؟ كشف لوكي والدكتور دووم للحارس قاتل زوجته الحقيقي، أملًا في أن ينقلب على أوزبورن. لكنه أسلم نفسه للفراغ، ولم يبق على الأرض من يندم."
+      },
+      "titles": [],
+      "placement": {
+        "above": "umar"
+      }
+    },
   ],
   "shang-chi": [
     {
@@ -16251,15 +16333,15 @@ const drafts: Record<string, VersionDraft[]> = {
       "powers": [
         {
           "en": "The Power Cosmic, stained black by Knull",
-          "ar": "القوة الكونية، وقد صبغها نَل بالسواد"
+          "ar": "القوة الكونية، وقد صبغها نال بالسواد"
         },
         {
           "en": "Fought Knull at the dawn of the universe",
-          "ar": "قاتل نَل في فجر الكون"
+          "ar": "قاتل نال في فجر الكون"
         },
         {
           "en": "Blasted Knull across the cosmos with a star",
-          "ar": "قذف نَل عبر الكون بنجم صنعه في وجهه"
+          "ar": "قذف نال عبر الكون بنجم صنعه في وجهه"
         },
         {
           "en": "Fell through a black hole to time's dawn",
@@ -16276,11 +16358,11 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "Thrown back through a black hole to the dawn of time, Norrin met Knull, fought him, and came home with the darkness worked into his silver.",
-        "ar": "قذفه ثقب أسود إلى فجر الزمن، فالتقى نورين بنَل وقاتله، وعاد وقد تغلغل الظلام في فضّته."
+        "ar": "قذفه ثقب أسود إلى فجر الزمن، فالتقى نورين بنال وقاتله، وعاد وقد تغلغل الظلام في فضّته."
       },
       "titles": [],
       "placement": {
-        "above": "odin"
+        "below": "annihilus"
       }
     },
     {
@@ -16322,7 +16404,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "annihilus"
+        "below": "the-runner"
       }
     },
     {
@@ -17232,7 +17314,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "guardians-of-the-galaxy-vol-2"
       ],
       "placement": {
-        "below": "ikaris"
+        "below": "wiccan"
       }
     },
   ],
@@ -17603,7 +17685,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "tombstone"
+        "below": "hammerhead"
       },
       "related": [
         {
@@ -17781,7 +17863,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "blink"
+        "below": "fantomex"
       },
       "related": [
         {
@@ -18739,7 +18821,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "colossus"
+        "below": "ares"
       },
       "related": [
         {
@@ -19092,7 +19174,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "ego"
+        "above": "galactus"
       },
       "affiliation": [
         "Avengers",
@@ -19385,7 +19467,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "throg"
+        "above": "spider-man-2099"
       },
       "affiliation": [],
       "related": [
@@ -19601,7 +19683,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "luke-cage"
+        "below": "rockslide"
       },
       "related": [
         {
@@ -19702,7 +19784,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "ronan"
+        "below": "quasar"
       }
     },
     {
@@ -19740,7 +19822,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "agatha-harkness"
+        "below": "ultron"
       }
     },
     {
@@ -19826,7 +19908,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "captain-marvel"
+        "below": "ultron"
       },
       "related": [
         {
@@ -19924,7 +20006,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "doctor-voodoo"
+        "below": "quasar"
       }
     },
   ],
@@ -19947,7 +20029,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "en": "Killed Knull, then took his throne",
-          "ar": "قتل نَل ثم ورث عرشه"
+          "ar": "قتل نال ثم ورث عرشه"
         },
         {
           "en": "Sees and travels through time via the Hive",
@@ -19964,7 +20046,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "In the King in Black war, Eddie Brock killed Knull, the god who made the symbiotes, and took his place at the heart of their hive.",
-        "ar": "في حرب ملك السواد قتل إيدي بروك نَل، الإله الذي صنع السيمبيوت، وأخذ مكانه في قلب خليتهم."
+        "ar": "في حرب ملك السواد قتل إيدي بروك نال، الإله الذي صنع السيمبيوت، وأخذ مكانه في قلب خليتهم."
       },
       "titles": [],
       "placement": {
@@ -20182,7 +20264,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "human-torch"
+        "below": "man-thing"
       },
       "related": [
         {

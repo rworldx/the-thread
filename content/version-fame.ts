@@ -461,6 +461,8 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "silver-surfer/annihilation",
       "ultron/ultron-phalanx",
       "sentry/void-sentry",
+      "sentry/merged",
+      "sentry/void-victorious",
     ],
   ],
   [
