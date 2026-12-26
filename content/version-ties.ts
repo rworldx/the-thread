@@ -449,10 +449,6 @@ export const VERSION_TIES: string[][] = [
     "kingpin/spider-verse",
   ],
   [
-    "groot/baby-groot",
-    "red-skull/stonekeeper",
-  ],
-  [
     "talos/party-thor",
     "war-machine/raava",
   ],

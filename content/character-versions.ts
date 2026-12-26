@@ -6309,7 +6309,8 @@ const drafts: Record<string, VersionDraft[]> = {
       "slug": "light-brigade",
       "affiliation": [
         "Fantastic Four",
-        "Fantastic Four: Family"
+        "Fantastic Four: Family",
+        "Fantastic Four: Founders"
       ],
       "nameEn": "Human Torch, Lord of the Annihilation Wave",
       "nameAr": "الشعلة البشرية، سيّد موجة الإبادة",
@@ -12200,7 +12201,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s2"
       ],
       "placement": {
-        "below": "iron-fist"
+        "below": "brix"
       },
       "affiliation": [
         "Guardians of the Multiverse"
@@ -12438,7 +12439,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "i-am-groot-s2"
       ],
       "placement": {
-        "below": "rocket"
+        "below": "yondu"
       }
     },
     {
@@ -13045,7 +13046,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "iron-fist": [
     {
       "slug": "immortal-iron-fist",
-      "affiliation": ["Avengers", "Defenders", "Midnight Sons"],
+      "affiliation": [
+        "Avengers",
+        "Defenders",
+        "Midnight Sons",
+        "New Avengers"
+      ],
       "nameEn": "The Immortal Iron Fist",
       "nameAr": "آيرون فيست الخالد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3e/Immortal_Iron_Fist_Vol_1_1_Textless.jpg/revision/latest?cb=20070206134031",
@@ -13177,7 +13183,8 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Avengers",
         "Illuminati",
-        "S.H.I.E.L.D."
+        "S.H.I.E.L.D.",
+        "New Avengers"
       ],
       "nameEn": "Extremis Iron Man",
       "nameAr": "الرجل الحديدي بإكستريميس",
@@ -14687,7 +14694,8 @@ const drafts: Record<string, VersionDraft[]> = {
       "slug": "beyonder-powered",
       "affiliation": [
         "Fantastic Four",
-        "Fantastic Four: Family"
+        "Fantastic Four: Family",
+        "Fantastic Four: Founders"
       ],
       "nameEn": "Beyonder-Powered Reed",
       "nameAr": "ريد بقوة البيوندرز",
@@ -15873,7 +15881,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "wonder-man-powers",
-      "affiliation": ["X-Men", "Avengers"],
+      "affiliation": [
+        "X-Men",
+        "Avengers",
+        "Avengers Unity Division"
+      ],
       "nameEn": "Rogue, with Wonder Man's Powers",
       "nameAr": "روغ بقوى وندر مان",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/25/Rogue_%28Anna_Marie%29_%28Earth-616%29_from_Uncanny_Avengers_Vol_3_9_001.jpg/revision/latest?cb=20160521231906",
@@ -17075,7 +17087,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "iron-spider",
-      "affiliation": ["Avengers (MCU)"],
+      "affiliation": [
+        "Avengers (MCU)",
+        "New Avengers"
+      ],
       "nameEn": "Iron Spider",
       "nameAr": "العنكبوت الحديدي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/40/Amazing_Spider-Man_Vol_2_529_Textless.jpg/revision/latest?cb=20251015140959",
@@ -17296,7 +17311,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "the-other",
-      "affiliation": ["Avengers"],
+      "affiliation": [
+        "Avengers",
+        "New Avengers"
+      ],
       "nameEn": "Spider-Man, after The Other",
       "nameAr": "سبايدر مان بعد «الآخر»",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/88/Marvel_Knights_Spider-Man_Vol_1_22_Textless.jpg/revision/latest?cb=20121228204906",
