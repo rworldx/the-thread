@@ -356,7 +356,9 @@
       "hellions-squad": "فرقة معهد إكزافييه",
       "hellions-sinister": "فريق سينستر",
       "marauders-sinister": "فريق سينستر",
-      "marauders-pryde": "طاقم كيت برايد"
+      "marauders-pryde": "طاقم كيت برايد",
+      "new-mutants-film": "فيلم 2020",
+      "new-mutants-founders": "الخمسة المؤسسون"
     },
     "appearsIn": "يظهر في",
     "appearanceCount": "{n, plural, zero {لا عناوين} one {عنوان واحد} two {عنوانان} few {# عناوين} many {# عنوانًا} other {# عنوان}}",
@@ -575,7 +577,9 @@
       "hellions-xavier-institute": "فرقة معهد إكزافييه",
       "hellions-sinister-s": "فريق سينستر",
       "marauders-sinister-s": "فريق سينستر",
-      "marauders-kate-pryde-s": "طاقم كيت برايد"
+      "marauders-kate-pryde-s": "طاقم كيت برايد",
+      "new-mutants-2020-film": "فيلم 2020",
+      "new-mutants-founders": "الخمسة المؤسسون"
     },
     "versions": "النسخ",
     "powerRank": "ترتيب القوة",
@@ -609,7 +613,8 @@
       "spider-society": "التشكيلة",
       "x-factor": "التشكيلة",
       "hellions": "التشكيلة",
-      "marauders": "التشكيلة"
+      "marauders": "التشكيلة",
+      "new-mutants": "التشكيلة"
     },
     "category_": {
       "hero": "بطل",

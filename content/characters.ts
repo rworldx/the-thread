@@ -16986,7 +16986,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "ميراج",
     aliases: ["Mirage", "Dani Moonstar", "Danielle Moonstar"],
     category: "hero",
-    affiliation: ["New Mutants", "X-Force", "X-Men", "Hellions", "Hellions: Emma Frost's students"],
+    affiliation: ["New Mutants", "X-Force", "X-Men", "Hellions", "Hellions: Emma Frost's students", "New Mutants: 2020 film", "New Mutants: Founders"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -17027,7 +17027,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "ماجيك",
     aliases: ["Magik", "Illyana Rasputin", "Illyana"],
     category: "antihero",
-    affiliation: ["X-Men", "New Mutants", "Avengers", "Midnight Sons", "Hellions", "Savage Avengers", "Hellions: Emma Frost's students"],
+    affiliation: ["X-Men", "New Mutants", "Avengers", "Midnight Sons", "Hellions", "Savage Avengers", "Hellions: Emma Frost's students", "New Mutants: 2020 film"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -17071,7 +17071,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "كانونبول",
     aliases: ["Cannonball", "Sam Guthrie", "Samuel Guthrie"],
     category: "hero",
-    affiliation: ["New Mutants", "Avengers", "X-Force", "X-Men", "Hellions", "Hellions: Emma Frost's students"],
+    affiliation: ["New Mutants", "Avengers", "X-Force", "X-Men", "Hellions", "Hellions: Emma Frost's students", "New Mutants: 2020 film", "New Mutants: Founders"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -17112,7 +17112,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "وولفسباين",
     aliases: ["Wolfsbane", "Rahne Sinclair", "Rahne"],
     category: "hero",
-    affiliation: ["New Mutants", "X-Factor", "X-Force", "X-Men", "Hellions", "X-Factor: Government team", "X-Factor: Investigations", "Hellions: Emma Frost's students"],
+    affiliation: ["New Mutants", "X-Factor", "X-Force", "X-Men", "Hellions", "X-Factor: Government team", "X-Factor: Investigations", "Hellions: Emma Frost's students", "New Mutants: 2020 film", "New Mutants: Founders"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -17153,7 +17153,7 @@ const smallScreen: CharacterDraft[] = [
     nameAr: "صنسبوت",
     aliases: ["Sunspot", "Roberto da Costa", "Bobby da Costa"],
     category: "hero",
-    affiliation: ["New Mutants", "Avengers", "X-Force", "X-Men", "Hellfire Club"],
+    affiliation: ["New Mutants", "Avengers", "X-Force", "X-Men", "Hellfire Club", "New Mutants: 2020 film", "New Mutants: Founders"],
     universe: ["fox"],
     species: "Mutant",
     powers: [
@@ -19875,7 +19875,7 @@ const namedMutants: CharacterDraft[] = [
     nameAr: "كارما",
     aliases: ["Karma"],
     category: "hero",
-    affiliation: ["New Mutants", "X-Men"],
+    affiliation: ["New Mutants", "X-Men", "New Mutants: Founders"],
     universe: ["fox"],
     species: "Mutant",
     powers: [

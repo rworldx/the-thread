@@ -86,7 +86,7 @@ const CHILDREN: { id: string; parent: string; match: (c: C) => boolean }[] = [
   { id: "herald", parent: "cosmic", match: aff("Heralds of Galactus") },
 ];
 
-/* The lineups are read from the page's own rules: twenty-five of them, and a copy here
+/* The lineups are read from the page's own rules: twenty-seven of them, and a copy here
    would be a second list to keep in step. */
 const LINEUPS = GROUPS.find((g) => g.group === "team")!.chips.filter((c) => c.parent);
 

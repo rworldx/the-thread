@@ -356,7 +356,9 @@
       "hellions-squad": "Xavier Institute squad",
       "hellions-sinister": "Sinister's team",
       "marauders-sinister": "Sinister's team",
-      "marauders-pryde": "Kate Pryde's crew"
+      "marauders-pryde": "Kate Pryde's crew",
+      "new-mutants-film": "2020 film",
+      "new-mutants-founders": "Founding five"
     },
     "appearsIn": "Appears in",
     "appearanceCount": "{n, plural, one {# title} other {# titles}}",
@@ -575,7 +577,9 @@
       "hellions-xavier-institute": "Xavier Institute squad",
       "hellions-sinister-s": "Sinister's team",
       "marauders-sinister-s": "Sinister's team",
-      "marauders-kate-pryde-s": "Kate Pryde's crew"
+      "marauders-kate-pryde-s": "Kate Pryde's crew",
+      "new-mutants-2020-film": "2020 film",
+      "new-mutants-founders": "Founding five"
     },
     "versions": "Versions",
     "powerRank": "Power rank",
@@ -609,7 +613,8 @@
       "spider-society": "Lineup",
       "x-factor": "Lineup",
       "hellions": "Lineup",
-      "marauders": "Lineup"
+      "marauders": "Lineup",
+      "new-mutants": "Lineup"
     },
     "category_": {
       "hero": "Hero",

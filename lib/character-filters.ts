@@ -556,6 +556,8 @@ export const GROUPS: {
       { id: "ravagers", match: aff("Ravagers") },
       { id: "revengers", match: aff("Revengers") },
       { id: "new-mutants", match: aff("New Mutants") },
+      { id: "new-mutants-film", parent: "new-mutants", match: aff("New Mutants: 2020 film") },
+      { id: "new-mutants-founders", parent: "new-mutants", match: aff("New Mutants: Founders") },
       /* THE OTHER GUARDIANS, and the reason this chip is worth having is that
          most of its members are filed under records a reader would never
          think to open: Party Thor is on Thor's page, Strange Supreme is on
