@@ -3753,5 +3753,10 @@
     "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2f/Bloodline_Daughter_of_Blade_Vol_1_1_616_Comics_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20221225230243",
     "source": "chosen",
     "matchedAs": "hand-picked"
+  },
+  "karen-page": {
+    "image": "/art/karen-page.jpg",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
   }
 }

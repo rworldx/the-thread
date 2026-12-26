@@ -2659,6 +2659,7 @@ const defenders: CharacterDraft[] = [
       { id: "kingpin", kind: "enemy" },
       { id: "elektra", kind: "family" },
       { id: "punisher", kind: "ally" },
+      { id: "karen-page", kind: "ally" },
     ],
   },
   {
@@ -13787,6 +13788,44 @@ const knowhere: CharacterDraft[] = [
  * does not match this record and would need one of his own.
  */
 const laterHeroes: CharacterDraft[] = [
+  /* "karen" is the A.I. in Spider-Man's suit. */
+  {
+    id: "karen-page",
+    nameEn: "Karen Page",
+    nameAr: "كارين بيج",
+    aliases: ["Karen Page"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      {
+        en: "Digs until the truth has nowhere to hide",
+        ar: "تنقّب حتى لا يبقى للحقيقة مخبأ",
+      },
+      {
+        en: "Shoots a pistol well, and chooses it with care",
+        ar: "تجيد الرماية وتختار مسدسها بعناية",
+      },
+      {
+        en: "Fought off a killer in her own cell",
+        ar: "تصدّت لقاتل داخل زنزانتها",
+      },
+      { en: "Saw the man behind the Punisher", ar: "رأت الإنسان خلف المعاقب" },
+      { en: "Meets her sources in disguise", ar: "تلتقي مصادرها متخفية" },
+    ],
+    origin: {
+      en: "She found something in her company's accounts that she was not meant to see, and woke up framed for murder. Matt Murdock and Foggy Nelson took her case, and she stayed to run their office. The work showed her what she was good at: finding out what powerful people want hidden. She became a reporter.",
+      ar: "وجدت في حسابات شركتها ما لم يكن لها أن تراه، فأفاقت متهمة بجريمة قتل لم ترتكبها. تولى مات مردوك وفوغي نيلسون قضيتها، فبقيت تدير مكتبهما. وكشف لها العمل ما تبرع فيه: معرفة ما يريد الأقوياء إخفاءه. فصارت صحفية.",
+    },
+    related: [
+      { id: "daredevil", kind: "ally" },
+      { id: "foggy-nelson", kind: "ally" },
+      { id: "punisher", kind: "ally" },
+      { id: "ben-urich", kind: "ally" },
+      { id: "kingpin", kind: "enemy" },
+    ],
+  },
   /* TWELVE SIDE CHARACTERS the site lacked. Sharon, Foggy, Ben Urich, Betty
      Brant, Lyla and Alicia are on screen and carry credits; the other six
      have none here. */
@@ -13935,13 +13974,14 @@ const laterHeroes: CharacterDraft[] = [
     ],
     origin: {
       en: "Matt Murdock's roommate at law school, and then his partner in a firm with no paying clients. He believed for years that his best friend was only blind. Learning the truth nearly ended the friendship. Hell's Kitchen has one hero in a mask, and one in a cheap suit.",
-      ar: "رفيق سكن مات ميردوك في كلية الحقوق، ثم شريكه في مكتب بلا زبائن يدفعون. ظل سنوات يعتقد أن صديقه كفيف وحسب، وحين عرف الحقيقة كادت الصداقة تنتهي. لهيلز كيتشن بطل بقناع، وبطل ببدلة رخيصة.",
+      ar: "رفيق سكن مات مردوك في كلية الحقوق، ثم شريكه في مكتب بلا زبائن يدفعون. ظل سنوات يعتقد أن صديقه كفيف وحسب، وحين عرف الحقيقة كادت الصداقة تنتهي. لهيلز كيتشن بطل بقناع، وبطل ببدلة رخيصة.",
     },
     related: [
       { id: "daredevil", kind: "ally" },
       { id: "kingpin", kind: "enemy" },
       { id: "punisher", kind: "ally" },
       { id: "jessica-jones", kind: "ally" },
+      { id: "karen-page", kind: "ally" },
     ],
   },
   /* The 2003 film credits him as "Urich" alone. */

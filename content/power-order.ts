@@ -766,6 +766,7 @@ export const POWER_ORDER: string[] = [
   "peter-wisdom",
   "ramonda",
   "christine-palmer",
+  "karen-page",
   "sharon-davis",
   "miss-minutes",
   "darcy-lewis",

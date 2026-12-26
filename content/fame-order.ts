@@ -75,7 +75,7 @@ export const FAME_ORDER: string[] = [
   "lady-deathstrike", "sunspot", "northstar", "dazzler", "forge", "omega-red",
   "black-knight", "super-skrull", "a-bomb", "skaar", "amadeus-cho",
   "absorbing-man", "echo", "frigga", "zeus", "nakia", "ramonda",
-  "everett-ross", "robbie-robertson", "alicia-masters", "betty-brant", "foggy-nelson", "ben-urich", "hydro-man", "mister-negative",
+  "everett-ross", "robbie-robertson", "alicia-masters", "betty-brant", "karen-page", "foggy-nelson", "ben-urich", "hydro-man", "mister-negative",
   "molecule-man", "annihilus", "nightmare", "high-evolutionary", "ajax",
   "william-stryker", "yukio", "firestar", "cannonball", "wolfsbane",
   "multiple-man", "blink", "warpath", "sebastian-shaw", "onslaught",

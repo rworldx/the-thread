@@ -60,6 +60,9 @@ const WIKIS = [
  * host — those URLs expire.
  */
 const IMAGE_OVERRIDES: Record<string, string> = {
+  /* Karen on her Born Again poster, cropped clear of the graffiti. */
+  "karen-page":
+    "/art/karen-page.jpg",
   /* Sharon Carter alone, from Captain America: Sentinel of Liberty #11. */
   "sharon-carter":
     "https://static.wikia.nocookie.net/marveldatabase/images/6/6c/Sharon_Carter_%28Earth-616%29_from_Captain_America_Sentinel_of_Liberty_Vol_2_11_001.jpg/revision/latest?cb=20230415234335",

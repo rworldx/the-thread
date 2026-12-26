@@ -45,8 +45,9 @@ describe("C. the character corpus", () => {
        727: Devil Dinosaur, half the title of his own show.
        734: Galacta, the daughter of Galactus.
        739: the five Marvel Rivals heroes the site lacked.
-       751: twelve side characters, from Sharon Carter to Bloodline. */
-    expect(authored).toHaveLength(751);
+       751: twelve side characters, from Sharon Carter to Bloodline.
+       752: Karen Page. */
+    expect(authored).toHaveLength(752);
   });
 
   /**
