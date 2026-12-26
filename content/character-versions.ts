@@ -321,7 +321,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "captain-carter"
+        "below": "jessica-jones"
       }
     },
   ],
@@ -2111,7 +2111,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "phil-urich"
+        "below": "jack-o-lantern"
       }
     },
   ],
@@ -2565,7 +2565,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "angel-dust"
+        "below": "graymalkin"
       }
     },
   ],
@@ -3158,7 +3158,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "janet-van-dyne"
+        "below": "cassie-lang"
       },
       "affiliation": [],
       "related": [
@@ -3260,7 +3260,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "janet-van-dyne"
+        "below": "wasp"
       },
       "affiliation": [],
       "related": [
@@ -3319,7 +3319,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "wasp"
+        "below": "cassie-lang"
       },
       "affiliation": [
         "Avengers"
@@ -3368,7 +3368,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s1"
       ],
       "placement": {
-        "below": "hank-pym"
+        "below": "ant-man"
       },
       "affiliation": [],
       "related": [
@@ -4098,7 +4098,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "harry-osborn"
+        "below": "hobgoblin"
       },
       "affiliation": [],
       "related": [
@@ -4749,7 +4749,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "wonder-man"
+        "below": "richard-rider"
       },
       "affiliation": [
         "Asgard"
@@ -4890,7 +4890,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "captain-america"
+        "below": "jessica-jones"
       },
       "affiliation": ["Super-soldiers"],
       "related": []
@@ -5996,7 +5996,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-into-the-spider-verse"
       ],
       "placement": {
-        "below": "doctor-octopus"
+        "below": "hobgoblin"
       },
       "related": [
         {
@@ -6038,7 +6038,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "doctor-octopus"
+        "below": "gamora"
       },
       "related": [
         {
@@ -6129,7 +6129,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "wolfe"
+        "below": "beast"
       },
       "related": [
         {
@@ -6175,7 +6175,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "vulture"
+        "below": "green-goblin"
       },
       "related": [
         {
@@ -6323,7 +6323,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "firelord"
+        "below": "morg"
       },
       "related": [
         {
@@ -6444,7 +6444,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "maximus"
+        "below": "karnak"
       },
       "affiliation": [
         "Avengers"
@@ -6499,7 +6499,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "hank-pym"
+        "below": "janet-van-dyne"
       },
       "affiliation": ["Avengers", "Defenders"],
       "related": [
@@ -6550,7 +6550,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s1"
       ],
       "placement": {
-        "below": "hank-pym"
+        "below": "triton"
       },
       "affiliation": [],
       "related": [
@@ -6937,7 +6937,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "x-men-apocalypse"
       ],
       "placement": {
-        "below": "mayday-parker"
+        "below": "daken"
       },
       "affiliation": ["X-Men", "X-Factor", "X-Force"],
       "related": [
@@ -9603,7 +9603,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s2"
       ],
       "placement": {
-        "below": "black-panther"
+        "below": "winter-soldier"
       },
       "affiliation": [
         "Wakandans",
@@ -9808,7 +9808,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "shuri"
+        "below": "tchaka"
       },
       "affiliation": [
         "Wakandans"
@@ -10121,7 +10121,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "captain-carter"
+        "below": "jessica-jones"
       },
       "affiliation": ["Super-soldiers"],
       "related": [
@@ -10166,7 +10166,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "nick-fury"
+        "below": "peggy-carter"
       },
       "affiliation": [
         "Avengers"
@@ -10325,7 +10325,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "avengers-earths-mightiest-heroes"
       ],
       "placement": {
-        "below": "captain-america"
+        "below": "john-walker"
       },
       "related": [
         {
@@ -10502,7 +10502,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "captain-carter"
+        "below": "captain-america"
       }
     }
   ],
@@ -11116,7 +11116,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "deadpool-2"
       ],
       "placement": {
-        "above": "wolverine"
+        "below": "hybrid"
       }
     },
     {
@@ -11397,7 +11397,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "venom"
+        "below": "scorn"
       }
     },
     {
@@ -11431,7 +11431,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "deadpool"
+        "below": "x-23"
       },
       "affiliation": [],
       "related": [
@@ -11525,7 +11525,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "mister-fantastic"
+        "below": "kang"
       }
     },
     {
@@ -12002,7 +12002,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "praeter"
+        "below": "absorbing-man"
       },
       "affiliation": ["Cosmic entities"],
       "related": [{ "id": "galactus", "kind": "ally" }, { "id": "doctor-doom", "kind": "enemy" }]
@@ -12160,7 +12160,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s2"
       ],
       "placement": {
-        "below": "ebony-maw"
+        "below": "iron-fist"
       },
       "affiliation": [
         "Guardians of the Multiverse"
@@ -13651,7 +13651,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "legion"
       ],
       "placement": {
-        "below": "the-maker"
+        "below": "shadow-king"
       },
       "related": [
         {
@@ -15008,7 +15008,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "super-skrull"
+        "below": "richard-rider"
       }
     },
     {
@@ -15092,7 +15092,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "sam-alexander"
+        "below": "quasar"
       }
     },
   ],
@@ -16154,7 +16154,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "ziran"
+        "below": "gammenon"
       }
     },
   ],
@@ -16362,7 +16362,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "grandmaster"
+        "below": "mangog"
       }
     },
     {
@@ -17217,7 +17217,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-1994"
       ],
       "placement": {
-        "below": "spider-man"
+        "below": "ben-reilly"
       }
     },
     {
@@ -17403,7 +17403,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-1994"
       ],
       "placement": {
-        "above": "captain-america"
+        "below": "jessica-jones"
       },
       "related": [
         {
@@ -17597,7 +17597,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "daredevil-born-again-s2"
       ],
       "placement": {
-        "below": "kingpin"
+        "below": "callisto"
       },
       "related": [
         {
@@ -17732,7 +17732,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "daredevil-2003"
       ],
       "placement": {
-        "below": "kingpin"
+        "below": "colleen-wing"
       },
       "related": [
         {
@@ -17777,7 +17777,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "kingpin"
+        "below": "misty-knight"
       },
       "related": [
         {
@@ -17954,7 +17954,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "kraven"
+        "below": "karolina-dean"
       },
       "related": [
         {
@@ -19683,7 +19683,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "miek"
+        "below": "gorgon"
       },
       "related": [
         {
@@ -19784,7 +19784,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "quasar"
+        "below": "blue-marvel"
       }
     },
     {
@@ -19822,7 +19822,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "ultron"
+        "below": "danny-ketch"
       }
     },
     {
@@ -19908,7 +19908,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "ultron"
+        "below": "loki"
       },
       "related": [
         {
@@ -20104,7 +20104,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "wandavision-s1"
       ],
       "placement": {
-        "below": "vision"
+        "below": "namor"
       }
     },
     {
@@ -20364,7 +20364,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "the-falcon-and-the-winter-soldier-s1"
       ],
       "placement": {
-        "above": "spider-byte"
+        "below": "tombstone"
       }
     },
     {
@@ -20407,7 +20407,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "captain-america"
+        "below": "jessica-jones"
       }
     },
   ],

@@ -359,6 +359,19 @@ describe("V. character versions", () => {
     ]);
   });
 
+  it("V14 no two forms on one character's menu show the same rank", () => {
+    const shared: string[] = [];
+    for (const [base, forms] of Object.entries(versionFaces("en"))) {
+      const seen = new Map<number, string>();
+      for (const [slug, f] of Object.entries(forms)) {
+        const other = seen.get(f.rank);
+        if (other) shared.push(`${base}: ${other} and ${slug} at ${f.rank}`);
+        seen.set(f.rank, slug);
+      }
+    }
+    expect(shared).toEqual([]);
+  });
+
   it("V10 a form is a hero or a villain in its own right", () => {
     const cat = (id: string, slug: string) =>
       asVersion(characterOf(id)!, versionOf(id, slug)!).category;
