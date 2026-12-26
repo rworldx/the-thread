@@ -47,8 +47,9 @@ describe("C. the character corpus", () => {
        739: the five Marvel Rivals heroes the site lacked.
        751: twelve side characters, from Sharon Carter to Bloodline.
        752: Karen Page.
-       784: thirty-two more, from Claire Temple to Graviton. */
-    expect(authored).toHaveLength(784);
+       784: thirty-two more, from Claire Temple to Graviton.
+       802: the casts of Mutant X, Hit-Monkey and Item 47. */
+    expect(authored).toHaveLength(802);
   });
 
   /**
@@ -248,7 +249,9 @@ describe("C. the character corpus", () => {
     // Nefaria and Graviton, who are in no credits here.
     // 261: every season of eleven older shows, and the wiki's episode lists
     // for them, gave thirteen characters their first title.
-    expect(offScreen).toHaveLength(261);
+    // 259: Bob, Agent of Hydra is Deadpool's Bob, and the Technarch Warlock is
+    // the X-Men cartoon's. Both had been given to somebody else.
+    expect(offScreen).toHaveLength(259);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);

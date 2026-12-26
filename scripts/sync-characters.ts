@@ -267,6 +267,44 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/fx-powers/images/9/9a/Triphammer.jpg/revision/latest?cb=20150403172010",
   calista:
     "https://static.wikia.nocookie.net/fx-powers/images/0/05/Calista-secor.png/revision/latest?cb=20150402225809",
+  /* Mutant X, Hit-Monkey and Item 47: cast photographs and character art from
+     the wikis, since TMDB has no picture of any of these people. */
+  "shalimar-fox":
+    "https://static.wikia.nocookie.net/m__/images/9/9c/Shalimar.jpg/revision/latest?cb=20230618091747&path-prefix=mutantx",
+  "brennan-mulwray":
+    "https://static.wikia.nocookie.net/m__/images/3/32/Brennan.jpg/revision/latest?cb=20230618094905&path-prefix=mutantx",
+  "emma-delauro":
+    "https://static.wikia.nocookie.net/marveldatabase/images/7/75/Emma_DeLauro_%28Earth-704509%29_from_Mutant_X_%28TV_series%29_Season_1_1_001.png/revision/latest?cb=20201019175821",
+  "jesse-kilmartin":
+    "https://static.wikia.nocookie.net/m__/images/d/db/Jesse.jpg/revision/latest?cb=20230618095421&path-prefix=mutantx",
+  "lexa-pierce":
+    "https://static.wikia.nocookie.net/m__/images/3/30/Lexa.jpg/revision/latest?cb=20230618100057&path-prefix=mutantx",
+  "adam-kane":
+    "https://static.wikia.nocookie.net/marveldatabase/images/3/35/Adam_Kane_%28Earth-704509%29_from_Mutant_X_%28TV_series%29_Season_1_1_001.png/revision/latest?cb=20201004152258",
+  "mason-eckhart":
+    "https://static.wikia.nocookie.net/marveldatabase/images/e/e9/Mason_Eckhart_%28Earth-704509%29_from_Mutant_X_%28TV_series%29_Season_1_2_001.jpg/revision/latest?cb=20220227034835",
+  "gabriel-ashlocke":
+    "https://static.wikia.nocookie.net/m__/images/b/bb/Gabriel.jpg/revision/latest?cb=20230618160313&path-prefix=mutantx",
+  "hit-monkey":
+    "https://static.wikia.nocookie.net/marveldatabase/images/9/97/Hit-Monkey_%28Earth-616%29_from_Deadpool_Vol_3_61_0002.jpg/revision/latest?cb=20141018182308",
+  "bryce":
+    "https://static.wikia.nocookie.net/marveldatabase/images/8/8c/Bryce_McHenry_%28Earth-1226%29_from_Marvel%27s_Hit-Monkey_Season_1_1_001.png/revision/latest?cb=20211120220443",
+  "akiko-yokohama":
+    "https://static.wikia.nocookie.net/marveldatabase/images/5/59/Akiko_Yokohama_%28Earth-1226%29_from_Marvel%27s_Hit-Monkey_Season_1_5_001.png/revision/latest?cb=20211120224600",
+  "haruka":
+    "https://static.wikia.nocookie.net/marveldatabase/images/c/ce/Haruka_%28Earth-1226%29_from_Marvel%27s_Hit-Monkey_Season_1_10_001.png/revision/latest?cb=20211121101750",
+  "lady-bullseye":
+    "https://static.wikia.nocookie.net/marveldatabase/images/6/60/Daredevil_Vol_2_111_Textless.jpg/revision/latest?cb=20211123101539",
+  "fat-cobra":
+    "https://static.wikia.nocookie.net/marveldatabase/images/0/0e/Fat_Cobra_%28Earth-616%29_from_Wolverine_Vol_4_18_001.jpg/revision/latest?cb=20210921192228",
+  "jasper-sitwell":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/fa/Eob6.jpg/revision/latest?cb=20190925114801",
+  "felix-blake":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4c/Eob4.jpg/revision/latest?cb=20160724090237",
+  "claire-wise":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/ea/ClaireWise-Item47.png/revision/latest?cb=20230923172909",
+  "bennie-pollack":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6f/BennyPollack-Item47.png/revision/latest?cb=20230923172815",
   /* A race has no page image, and C17b requires every character to have art.
      The Original Sin #8 textless cover is the Watcher council itself. */
   "captain-marvel-maria":

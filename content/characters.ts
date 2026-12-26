@@ -569,7 +569,8 @@ const avengers: CharacterDraft[] = [
       "The Winter Soldier",
     ],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers"],
+    /* On screen but in no TMDB credit. The special is named after him. */
+    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers", "marvel-zombies-the-winter-soldier"],
     category: "antihero",
     affiliation: ["Team Captain America", "Thunderbolts", "Super-soldiers", "Avengers"],
     universe: ["mcu"],
@@ -2640,7 +2641,8 @@ const defenders: CharacterDraft[] = [
     nameAr: "ديرديفل",
     aliases: ["Daredevil", "Matt Murdock", "Matthew Murdock"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["spider-man-amazing-friends"],
+    /* On screen but in no TMDB credit. The 2009 short has no cast list there. */
+    alsoIn: ["spider-man-amazing-friends", "elektra-the-hand-and-the-devil"],
     category: "hero",
     affiliation: ["Defenders (Netflix)", "Avengers", "Midnight Sons", "New Avengers"],
     universe: ["defenders", "mcu", "legacy"],
@@ -2747,7 +2749,7 @@ const defenders: CharacterDraft[] = [
     id: "iron-fist",
     nameEn: "Iron Fist",
     nameAr: "آيرون فيست",
-    aliases: ["Iron Fist", "Danny Rand", "Danny"],
+    aliases: ["Iron Fist", "Danny Rand"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
     alsoIn: ["marvel-future-avengers"],
     category: "hero",
@@ -2806,6 +2808,8 @@ const defenders: CharacterDraft[] = [
     nameEn: "Elektra",
     nameAr: "إلكترا",
     aliases: ["Elektra", "Elektra Natchios"],
+    /* On screen but in no TMDB credit. The 2009 short has no cast list there. */
+    alsoIn: ["elektra-the-hand-and-the-devil"],
     category: "antihero",
     affiliation: ["The Hand", "Avengers", "Savage Avengers"],
     universe: ["defenders", "legacy"],
@@ -2851,7 +2855,8 @@ const defenders: CharacterDraft[] = [
     nameAr: "كينغ بن",
     aliases: ["Kingpin", "Wilson Fisk", "Fisk", "The Kingpin"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["spider-man-amazing-friends", "spider-man-1967"],
+    /* On screen but in no TMDB credit. The 2009 short has no cast list there. */
+    alsoIn: ["spider-man-amazing-friends", "spider-man-1967", "elektra-the-hand-and-the-devil"],
     category: "villain",
     affiliation: ["Hellfire Club"],
     universe: ["sony", "defenders", "mcu"],
@@ -2886,6 +2891,8 @@ const defenders: CharacterDraft[] = [
     nameEn: "Echo",
     nameAr: "إيكو",
     aliases: ["Echo", "Maya Lopez", "Maya"],
+    /* A girl called Echo in the family Eddie meets, not Maya Lopez. */
+    notIn: ["venom-the-last-dance"],
     category: "antihero",
     affiliation: ["Avengers", "New Avengers"],
     universe: ["mcu"],
@@ -3044,7 +3051,8 @@ const fantasticFour: CharacterDraft[] = [
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
-    alsoIn: ["the-super-hero-squad-show"],
+    /* On screen but in no TMDB credit. */
+    alsoIn: ["the-super-hero-squad-show", "fred-and-barney-meet-the-thing"],
     category: "hero",
     affiliation: ["Fantastic Four", "Avengers", "Guardians of the Galaxy", "West Coast Avengers", "New Avengers", "Fantastic Four: Family", "Fantastic Four: Founders"],
     universe: ["fox", "mcu"],
@@ -3387,6 +3395,8 @@ const villains: CharacterDraft[] = [
        uncredited: it is the antagonist's weapon for the whole third act of
        Thor, and Hela smashes it in Odin's vault in Ragnarok. */
     alsoIn: ["thor", "thor-ragnarok"],
+    /* Keene Marlowe, the wartime hero, not the Asgardian armour. */
+    notIn: ["spider-man-1994"],
     category: "villain",
     affiliation: [],
     universe: ["mcu"],
@@ -4304,6 +4314,8 @@ const supporting: CharacterDraft[] = [
     nameEn: "Bullseye",
     nameAr: "بولزآي",
     aliases: ["Bullseye", "Benjamin Poindexter"],
+    /* On screen but in no TMDB credit. The 2009 short has no cast list there. */
+    alsoIn: ["elektra-the-hand-and-the-devil"],
     category: "villain",
     affiliation: [],
     universe: ["defenders", "legacy"],
@@ -4543,6 +4555,8 @@ const supporting: CharacterDraft[] = [
     nameEn: "Havok",
     nameAr: "هافوك",
     aliases: ["Havok", "Alex Summers"],
+    /* Credited there as "Alex": Alex Masters. */
+    alsoIn: ["x-men-evolution"],
     category: "hero",
     affiliation: ["X-Men", "Avengers", "X-Factor", "Hellions", "Avengers Unity Division", "X-Men: Fox films", "X-Factor: Government team", "X-Factor: Investigations", "Hellions: Sinister's"],
     universe: ["fox"],
@@ -5558,6 +5572,8 @@ const supporting: CharacterDraft[] = [
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
     alsoIn: ["the-super-hero-squad-show", "spider-man-amazing-friends"],
+    /* A nickname, not Mortimer Toynbee. */
+    notIn: ["agents-of-shield"],
     category: "villain",
     affiliation: ["Brotherhood", "Brotherhood: Fox films"],
     universe: ["fox"],
@@ -9294,6 +9310,8 @@ const thunderbolts: CharacterDraft[] = [
       "The Void",
       "Bob",
     ],
+    /* Deadpool's Bob is the Hydra agent, and the 1994 cartoon's Sentry is a Kree robot. Neither is Bob Reynolds. */
+    notIn: ["deadpool", "fantastic-four-1994"],
     category: "antihero",
     affiliation: ["Thunderbolts", "Avengers", "Super-soldiers", "New Avengers"],
     universe: ["mcu"],
@@ -9382,6 +9400,8 @@ const thunderbolts: CharacterDraft[] = [
     nameEn: "Red Guardian",
     nameAr: "الحارس الأحمر",
     aliases: ["Red Guardian", "Alexei Shostakov", "Alexei"],
+    /* That Alexei is a man in Hell's Kitchen, not Shostakov. */
+    notIn: ["daredevil-s1"],
     category: "antihero",
     affiliation: ["Thunderbolts", "Super-soldiers"],
     universe: ["mcu"],
@@ -10962,7 +10982,7 @@ const others: CharacterDraft[] = [
     nameAr: "هوارد البطة",
     /* "Howard T. Duck" is how his own 1986 film credits him; without it the
        film was missing from his page. */
-    aliases: ["Howard the Duck", "Howard", "Howard T. Duck"],
+    aliases: ["Howard the Duck", "Howard T. Duck"],
     category: "hero",
     affiliation: ["Defenders"],
     universe: ["mcu", "legacy"],
@@ -11044,9 +11064,11 @@ const others: CharacterDraft[] = [
     id: "adam-warlock",
     nameEn: "Adam Warlock",
     nameAr: "آدم وارلوك",
-    aliases: ["Adam Warlock", "Adam", "Him", "Warlock"],
+    aliases: ["Adam Warlock", "Him", "Warlock"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
     alsoIn: ["the-super-hero-squad-show"],
+    /* The X-Men cartoon's Warlock is the Technarch. */
+    notIn: ["x-men-the-animated-series"],
     category: "antihero",
     affiliation: ["Guardians of the Galaxy", "Guardians of the Galaxy: MCU"],
     universe: ["mcu", "legacy"],
@@ -11143,6 +11165,8 @@ const others: CharacterDraft[] = [
     nameEn: "Speed",
     nameAr: "سبيد",
     aliases: ["Speed", "Tommy Maximoff", "Tommy Shepherd", "Tommy"],
+    /* Other boys called Tommy. */
+    notIn: ["the-punisher-1989", "x-men", "x-men-97", "x-men-97-s3"],
     category: "hero",
     affiliation: ["Young Avengers"],
     universe: ["mcu"],
@@ -11355,6 +11379,8 @@ const others: CharacterDraft[] = [
     nameEn: "Peter",
     nameAr: "بيتر",
     aliases: ["Peter", "Peter W."],
+    /* "Peter / Quicksilver" is Peter Maximoff. */
+    notIn: ["x-men-days-of-future-past"],
     category: "hero",
     affiliation: ["X-Force (Deadpool 2)"],
     universe: ["fox"],
@@ -14543,6 +14569,8 @@ const laterHeroes: CharacterDraft[] = [
     nameEn: "Jigsaw (Billy Russo)",
     nameAr: "جيغسو (بيلي روسو)",
     aliases: ["Billy Russo", "Jigsaw", "Billy 'The Beaut' Russoti"],
+    /* A vampire with the same nickname. */
+    notIn: ["blade-ii"],
     category: "villain",
     affiliation: [],
     universe: ["defenders", "legacy"],
@@ -16034,6 +16062,8 @@ const laterHeroes: CharacterDraft[] = [
     nameEn: "Bob, Agent of Hydra",
     nameAr: "بوب عميل هايدرا",
     aliases: ["Bob, Agent of Hydra", "Bob Dobalina"],
+    /* Credited only as "Bob", which is too common a name to match on. */
+    alsoIn: ["deadpool"],
     category: "supporting",
     affiliation: ["HYDRA"],
     universe: ["mcu"],
@@ -16850,6 +16880,8 @@ const smallScreen: CharacterDraft[] = [
     nameEn: "Nico Minoru",
     nameAr: "نيكو مينورو",
     aliases: ["Nico Minoru", "Nico"],
+    /* Two men called Nico. */
+    notIn: ["the-falcon-and-the-winter-soldier-s1", "thunderbolts"],
     category: "hero",
     affiliation: ["Magic", "Avengers", "Midnight Sons"],
     universe: ["marvel-tv"],
@@ -16976,6 +17008,8 @@ const smallScreen: CharacterDraft[] = [
     nameEn: "Chase Stein",
     nameAr: "تشيس ستاين",
     aliases: ["Chase Stein", "Chase"],
+    /* A vampire called Chase. */
+    notIn: ["blade-the-series"],
     category: "hero",
     affiliation: [],
     universe: ["marvel-tv"],
@@ -17017,6 +17051,8 @@ const smallScreen: CharacterDraft[] = [
     nameEn: "Molly Hernandez",
     nameAr: "مولي هيرنانديز",
     aliases: ["Molly Hernandez", "Molly"],
+    /* Peggy's neighbour Molly. */
+    notIn: ["agent-carter"],
     category: "hero",
     affiliation: [],
     universe: ["marvel-tv"],
@@ -17058,6 +17094,8 @@ const smallScreen: CharacterDraft[] = [
     nameEn: "Alex Wilder",
     nameAr: "أليكس وايلدر",
     aliases: ["Alex Wilder", "Alex"],
+    /* That Alex is Alex Masters, who is Havok. */
+    notIn: ["x-men-evolution"],
     category: "antihero",
     affiliation: [],
     universe: ["marvel-tv"],
@@ -17141,6 +17179,8 @@ const smallScreen: CharacterDraft[] = [
     nameEn: "Ana Helstrom",
     nameAr: "آنا هيلستروم",
     aliases: ["Ana Helstrom", "Ana"],
+    /* Two other people called Ana. */
+    notIn: ["hawkeye-s1", "hulk-where-monsters-dwell"],
     category: "antihero",
     affiliation: ["Magic"],
     universe: ["marvel-tv"],
@@ -17827,6 +17867,8 @@ const antagonists: CharacterDraft[] = [
     aliases: ["Arnim Zola", "Zola"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
     alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers"],
+    /* A role named after the actor, Zola Williams. */
+    notIn: ["black-panther-wakanda-forever"],
     category: "villain",
     affiliation: [],
     universe: ["mcu"],
@@ -18499,7 +18541,7 @@ const antagonists: CharacterDraft[] = [
     id: "ajax",
     nameEn: "Ajax",
     nameAr: "أجاكس",
-    aliases: ["Ajax", "Francis Freeman", "Francis"],
+    aliases: ["Ajax", "Francis Freeman"],
     category: "villain",
     affiliation: ["Weapon X"],
     universe: ["fox"],
@@ -29633,6 +29675,8 @@ const lateAdditions: CharacterDraft[] = [
     nameEn: "Warlock (Technarch)",
     nameAr: "وارلوك (التكنارك)",
     aliases: ["Technarch Warlock", "Warlock of the Technarchy"],
+    /* Credited there as "Warlock", which is Adam's name too. */
+    alsoIn: ["x-men-the-animated-series"],
     category: "hero",
     affiliation: ["New Mutants", "X-Men", "X-Factor"],
     universe: ["fox"],
@@ -30752,6 +30796,8 @@ const wakanda: CharacterDraft[] = [
     nameEn: "Nakia",
     nameAr: "ناكيا",
     aliases: ["Nakia", "Nakia Shauku"],
+    /* Kamala's friend Nakia Bahadir, not the Wakandan spy. */
+    notIn: ["ms-marvel-s1"],
     category: "hero",
     affiliation: ["Wakandans"],
     universe: ["mcu"],
@@ -31913,6 +31959,8 @@ const powersSeries: CharacterDraft[] = [
     nameEn: "Wolfe",
     nameAr: "وولف",
     aliases: ["Wolfe"],
+    /* Another Wolfe. Powers is its own world. */
+    notIn: ["blade-trinity"],
     category: "villain",
     affiliation: [],
     universe: ["legacy"],
@@ -31994,6 +32042,487 @@ const powersSeries: CharacterDraft[] = [
     related: [
       { id: "retro-girl", kind: "ally" },
       { id: "johnny-royalle", kind: "ally" },
+    ],
+  },
+  /* THE TITLES THAT LISTED NOBODY: Mutant X, Hit-Monkey and Item 47. */
+  /* Mutant X calls its people "New Mutants", but they were altered in a
+     laboratory, so they are mutates here and not under the Mutant filter. */
+  {
+    id: "shalimar-fox",
+    nameEn: "Shalimar Fox",
+    nameAr: "شاليمار فوكس",
+    aliases: ["Shalimar Fox"],
+    category: "hero",
+    affiliation: ["Mutant X"],
+    universe: ["legacy"],
+    species: "Human mutate",
+    powers: [
+      { en: "Cat reflexes, and strength past any human", ar: "ردود فعل قط وقوة تفوق أي إنسان" },
+      { en: "Leaps rooftops and lands on her feet", ar: "تقفز بين الأسطح وتهبط على قدميها" },
+      { en: "Tracks people by scent and sound", ar: "تتعقّب الناس بالرائحة والصوت" },
+      { en: "Eyes that glow when the animal wakes", ar: "عيناها تتوهجان حين يستيقظ الحيوان فيها" },
+      { en: "A trained martial artist", ar: "متمرسة في فنون القتال" },
+    ],
+    origin: {
+      en: "One of the New Mutants, people altered by a secret company before they were born. Animal DNA was mixed into hers. She was living on the run when Adam found her, and she became the first fighter of the team he was building.",
+      ar: "واحدة من «المتحوّرين الجدد» الذين عدّلتهم شركة سرية قبل أن يولدوا، وقد مُزج حمضها النووي بحمض حيواني. كانت تعيش هاربة حين عثر عليها آدم، فصارت أول مقاتلة في الفريق الذي كان يؤسسه.",
+    },
+    related: [
+      { id: "adam-kane", kind: "team" },
+      { id: "brennan-mulwray", kind: "team" },
+      { id: "jesse-kilmartin", kind: "team" },
+      { id: "emma-delauro", kind: "team" },
+      { id: "mason-eckhart", kind: "enemy" },
+    ],
+  },
+  {
+    id: "brennan-mulwray",
+    nameEn: "Brennan Mulwray",
+    nameAr: "برينان مولراي",
+    aliases: ["Brennan Mulwray"],
+    category: "hero",
+    affiliation: ["Mutant X"],
+    universe: ["legacy"],
+    species: "Human mutate",
+    powers: [
+      { en: "Throws lightning from his hands", ar: "يطلق البرق من يديه" },
+      { en: "Shorts out locks, cars and alarms", ar: "يعطّل الأقفال والسيارات وأجهزة الإنذار" },
+      { en: "Shapes a charge into a bolt or a ball", ar: "يشكّل الشحنة صاعقة أو كرة" },
+      { en: "A thief who knows every way in", ar: "لص سابق يعرف كل مدخل" },
+    ],
+    origin: {
+      en: "A small-time thief who used the electricity in his body to start other people's cars. The men hunting New Mutants came for him, Mutant X came first, and he stayed with the team because it was the first place that had a use for him.",
+      ar: "لص صغير كان يستعمل الكهرباء في جسده لتشغيل سيارات غيره. جاء في طلبه من يطاردون المتحوّرين الجدد، لكن فريق ميوتانت إكس وصل أولًا، فبقي معهم لأنه أول مكان احتاج إليه.",
+    },
+    related: [
+      { id: "shalimar-fox", kind: "team" },
+      { id: "emma-delauro", kind: "team" },
+      { id: "jesse-kilmartin", kind: "team" },
+      { id: "adam-kane", kind: "team" },
+      { id: "mason-eckhart", kind: "enemy" },
+    ],
+  },
+  {
+    id: "emma-delauro",
+    nameEn: "Emma DeLauro",
+    nameAr: "إيما ديلورو",
+    aliases: ["Emma DeLauro"],
+    category: "hero",
+    affiliation: ["Mutant X"],
+    universe: ["legacy"],
+    species: "Human mutate",
+    powers: [
+      { en: "Feels what everyone in the room is feeling", ar: "تشعر بما يشعر به كل من حولها" },
+      { en: "Puts an emotion into someone else", ar: "تزرع شعورًا في شخص آخر" },
+      { en: "Shows people things that are not there", ar: "تُري الناس ما لا وجود له" },
+      { en: "A blast of pure thought, as she grows", ar: "دفقة ذهنية تكتسبها مع نموّ قدرتها" },
+    ],
+    origin: {
+      en: "She worked in a shop and thought she was only good at reading customers. Then agents tried to take her, and Mutant X told her why: she is a telempath, made in a laboratory. The first episode is the day she finds out.",
+      ar: "كانت تعمل في متجر وتظن أنها بارعة في فهم الزبائن فحسب. ثم حاول عملاء اختطافها، فأخبرها فريق ميوتانت إكس بالسبب: هي قارئة مشاعر صُنعت في مختبر. والحلقة الأولى هي يوم اكتشافها ذلك.",
+    },
+    related: [
+      { id: "shalimar-fox", kind: "team" },
+      { id: "brennan-mulwray", kind: "team" },
+      { id: "jesse-kilmartin", kind: "team" },
+      { id: "adam-kane", kind: "team" },
+      { id: "mason-eckhart", kind: "enemy" },
+    ],
+  },
+  {
+    id: "jesse-kilmartin",
+    nameEn: "Jesse Kilmartin",
+    nameAr: "جيسي كيلمارتن",
+    aliases: ["Jesse Kilmartin"],
+    category: "hero",
+    affiliation: ["Mutant X"],
+    universe: ["legacy"],
+    species: "Human mutate",
+    powers: [
+      { en: "Turns intangible and walks through walls", ar: "يصير بلا كثافة فيعبر الجدران" },
+      { en: "Turns dense enough to stop bullets", ar: "يتصلّب حتى يوقف الرصاص" },
+      { en: "Holds each state only for a breath", ar: "لا يصمد في أي حالة إلا بقدر نَفَس" },
+      { en: "The team's computer expert", ar: "خبير الحواسيب في الفريق" },
+    ],
+    origin: {
+      en: "The son of a covert operative who was rarely home. Jesse can change the density of his own body, and he found in Mutant X the family he had been missing. Small spaces still frighten him, though no wall can hold him.",
+      ar: "ابن عميل سري قلّما كان في البيت. يستطيع جيسي تغيير كثافة جسده، ووجد في فريق ميوتانت إكس العائلة التي افتقدها. وما زالت الأماكن الضيقة تخيفه، مع أن لا جدار يحبسه.",
+    },
+    related: [
+      { id: "shalimar-fox", kind: "team" },
+      { id: "brennan-mulwray", kind: "team" },
+      { id: "emma-delauro", kind: "team" },
+      { id: "lexa-pierce", kind: "team" },
+      { id: "adam-kane", kind: "team" },
+    ],
+  },
+  {
+    id: "lexa-pierce",
+    nameEn: "Lexa Pierce",
+    nameAr: "ليكسا بيرس",
+    aliases: ["Lexa Pierce"],
+    category: "hero",
+    affiliation: ["Mutant X"],
+    universe: ["legacy"],
+    species: "Human mutate",
+    powers: [
+      { en: "Fires light as a cutting laser", ar: "تطلق الضوء ليزرًا قاطعًا" },
+      { en: "Bends light and disappears", ar: "تحني الضوء فتختفي" },
+      { en: "Hides others by touching them", ar: "تخفي غيرها بلمسة" },
+      { en: "Blinds a room with one flash", ar: "تعمي من في الغرفة بومضة" },
+      { en: "A trained field agent", ar: "عميلة ميدانية مدرّبة" },
+    ],
+    origin: {
+      en: "She arrives in the third season with orders of her own, sent by the powerful group that stands behind everything. She controls light, she trusts nobody, and the team has to decide how far to trust her.",
+      ar: "تصل في الموسم الثالث ومعها أوامرها الخاصة من الجهة النافذة التي تقف وراء كل شيء. تتحكم بالضوء ولا تثق بأحد، وعلى الفريق أن يقرر إلى أي حد يثق بها.",
+    },
+    related: [
+      { id: "jesse-kilmartin", kind: "team" },
+      { id: "shalimar-fox", kind: "team" },
+      { id: "brennan-mulwray", kind: "team" },
+      { id: "mason-eckhart", kind: "enemy" },
+    ],
+  },
+  {
+    id: "adam-kane",
+    nameEn: "Adam Kane",
+    nameAr: "آدم كين",
+    aliases: ["Adam Kane"],
+    category: "hero",
+    affiliation: ["Mutant X"],
+    universe: ["legacy"],
+    species: "Human",
+    powers: [
+      { en: "The geneticist who made the New Mutants", ar: "عالم الوراثة الذي صنع المتحوّرين الجدد" },
+      { en: "Knows how each one's power works", ar: "يعرف كيف تعمل قدرة كل واحد منهم" },
+      { en: "Plans every mission", ar: "يخطط لكل مهمة" },
+      { en: "A martial artist with no powers", ar: "مقاتل متمرّس بلا قدرات خارقة" },
+    ],
+    origin: {
+      en: "The chief geneticist of Genomex, until he understood what the company meant to do with the people he had altered. He walked out, went into hiding, and gathered some of them into Mutant X to protect the rest.",
+      ar: "كبير علماء الوراثة في شركة جينومكس، إلى أن أدرك ما تنوي الشركة فعله بمن عدّلهم. فتركها واختفى، وجمع بعضهم في فريق ميوتانت إكس ليحموا الباقين.",
+    },
+    related: [
+      { id: "shalimar-fox", kind: "team" },
+      { id: "jesse-kilmartin", kind: "team" },
+      { id: "brennan-mulwray", kind: "team" },
+      { id: "emma-delauro", kind: "team" },
+      { id: "mason-eckhart", kind: "enemy" },
+      { id: "gabriel-ashlocke", kind: "enemy" },
+    ],
+  },
+  {
+    id: "mason-eckhart",
+    nameEn: "Mason Eckhart",
+    nameAr: "ميسون إيكهارت",
+    aliases: ["Mason Eckhart"],
+    category: "villain",
+    affiliation: [],
+    universe: ["legacy"],
+    species: "Human",
+    powers: [
+      { en: "Runs the agency that hunts New Mutants", ar: "يدير الجهاز الذي يطارد المتحوّرين الجدد" },
+      { en: "Holds them in stasis pods", ar: "يحتجزهم في كبسولات سبات" },
+      { en: "Controls their powers with an implant", ar: "يتحكم بقدراتهم بشريحة مزروعة" },
+      { en: "No immune system: a touch could kill him", ar: "بلا مناعة، وقد تقتله لمسة" },
+    ],
+    origin: {
+      en: "He was Adam's friend at Genomex. An accident there destroyed his immune system, and he blames Adam for it. Now he wears a white wig, gloves and a layer of false skin to stay alive, and he hunts the people Adam protects.",
+      ar: "كان صديق آدم في جينومكس. دمّر حادث هناك جهازه المناعي، وهو يحمّل آدم المسؤولية. يرتدي اليوم شعرًا أبيض مستعارًا وقفازات وطبقة من الجلد الصناعي ليبقى حيًّا، ويطارد من يحميهم آدم.",
+    },
+    related: [
+      { id: "adam-kane", kind: "enemy" },
+      { id: "shalimar-fox", kind: "enemy" },
+      { id: "brennan-mulwray", kind: "enemy" },
+      { id: "gabriel-ashlocke", kind: "enemy" },
+    ],
+  },
+  {
+    id: "gabriel-ashlocke",
+    nameEn: "Gabriel Ashlocke",
+    nameAr: "غابرييل أشلوك",
+    aliases: ["Gabriel Ashlocke"],
+    category: "villain",
+    affiliation: [],
+    universe: ["legacy"],
+    species: "Human mutate",
+    powers: [
+      { en: "Moves people and objects with his mind", ar: "يحرّك الناس والأشياء بعقله" },
+      { en: "Throws energy that levels a room", ar: "يطلق طاقة تدمّر غرفة كاملة" },
+      { en: "Reads minds and bends feelings", ar: "يقرأ العقول ويتلاعب بالمشاعر" },
+      { en: "Heals fast, and is stronger than he looks", ar: "يُشفى سريعًا وأقوى مما يبدو" },
+      { en: "Too much power for his body to hold", ar: "قوة أكبر من أن يحتملها جسده" },
+    ],
+    origin: {
+      en: "Patient Zero, the first New Mutant and the most powerful. He frightened his makers so badly that they sealed him in a stasis pod as a child. He wakes 25 years later, grown, and looking for the people who put him there.",
+      ar: "«المريض صفر»، أول المتحوّرين الجدد وأقواهم. أخاف صانعيه حتى حبسوه طفلًا في كبسولة سبات. ثم استيقظ بعد 25 عامًا وقد كبر، وبدأ يبحث عمّن وضعوه فيها.",
+    },
+    related: [
+      { id: "adam-kane", kind: "enemy" },
+      { id: "mason-eckhart", kind: "enemy" },
+      { id: "shalimar-fox", kind: "enemy" },
+    ],
+  },
+  {
+    id: "hit-monkey",
+    nameEn: "Hit-Monkey",
+    nameAr: "هيت مانكي",
+    aliases: ["Hit-Monkey", "Monkey"],
+    category: "antihero",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Japanese macaque",
+    powers: [
+      { en: "Shoots with hands and feet at once", ar: "يطلق النار بيديه وقدميه معًا" },
+      { en: "A marksman who learned by watching", ar: "رامٍ بارع تعلّم بالمشاهدة" },
+      { en: "Swordplay and martial arts", ar: "يجيد السيف وفنون القتال" },
+      { en: "Small, fast, and climbs anything", ar: "صغير وسريع ويتسلّق أي شيء" },
+      { en: "Understands every word, says none", ar: "يفهم كل كلمة ولا ينطق بواحدة" },
+    ],
+    origin: {
+      en: "A snow monkey from the mountains of Japan. His troop took in a wounded assassin, and the men hunting the assassin killed them all. He picked up the guns, put on a suit, and went to Tokyo to find who was responsible.",
+      ar: "قرد ثلوج من جبال اليابان. آوت جماعته قاتلًا مأجورًا جريحًا، فقتلهم جميعًا من كانوا يطاردونه. فحمل القرد السلاح وارتدى بذلة ومضى إلى طوكيو بحثًا عن المسؤول.",
+    },
+    related: [
+      { id: "bryce", kind: "ally" },
+      { id: "haruka", kind: "ally" },
+      { id: "akiko-yokohama", kind: "ally" },
+      { id: "lady-bullseye", kind: "enemy" },
+      { id: "fat-cobra", kind: "enemy" },
+    ],
+  },
+  {
+    id: "bryce",
+    nameEn: "Bryce",
+    nameAr: "برايس",
+    aliases: ["Bryce"],
+    /* Helstrom has a boy called Bryce. */
+    notIn: ["helstrom"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "A ghost only the monkey can hear", ar: "شبح لا يسمعه سوى القرد" },
+      { en: "Scouts ahead, and nobody sees him", ar: "يستطلع الطريق دون أن يراه أحد" },
+      { en: "A professional killer's experience", ar: "خبرة قاتل محترف" },
+      { en: "Cannot touch anything himself", ar: "لا يستطيع لمس أي شيء" },
+    ],
+    origin: {
+      en: "An American assassin betrayed after a job in Japan. Monkeys sheltered him in the mountains, and he died there. His ghost is tied to the one who survived, so he became the talking half of a two-man team.",
+      ar: "قاتل مأجور أمريكي تعرّض للخيانة بعد مهمة في اليابان. آوته قرود في الجبال، ومات هناك. ارتبط شبحه بالقرد الناجي، فصار النصف المتكلم من ثنائي لا يفترق.",
+    },
+    related: [
+      { id: "hit-monkey", kind: "ally" },
+      { id: "akiko-yokohama", kind: "ally" },
+      { id: "haruka", kind: "ally" },
+    ],
+  },
+  {
+    id: "akiko-yokohama",
+    nameEn: "Akiko Yokohama",
+    nameAr: "أكيكو يوكوهاما",
+    aliases: ["Akiko Yokohama", "Akiko"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "Writes the speeches that win votes", ar: "تكتب الخطب التي تكسب الأصوات" },
+      { en: "Knows Tokyo's politics from inside", ar: "تعرف سياسة طوكيو من الداخل" },
+      { en: "Speaks up when it is dangerous to", ar: "تجهر برأيها حين يكون الكلام خطرًا" },
+    ],
+    origin: {
+      en: "She works on her uncle Shinji's campaign to lead Japan, and believes in it. When his rival is killed she starts asking who wanted it done, and a monkey with two guns turns out to be on her side.",
+      ar: "تعمل في حملة عمها شينجي لقيادة اليابان، وتؤمن بها. وحين يُقتل منافسه تبدأ بالسؤال عمّن أراد ذلك، فتجد في صفها قردًا يحمل مسدسين.",
+    },
+    related: [
+      { id: "hit-monkey", kind: "ally" },
+      { id: "haruka", kind: "ally" },
+      { id: "bryce", kind: "ally" },
+    ],
+  },
+  {
+    id: "haruka",
+    nameEn: "Haruka",
+    nameAr: "هاروكا",
+    aliases: ["Haruka"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "A detective who will not drop a case", ar: "محققة لا تتخلى عن قضية" },
+      { en: "Honest in a department that is not", ar: "نزيهة في جهاز ليس كذلك" },
+      { en: "Fights with a katana when she must", ar: "تقاتل بالكاتانا عند الضرورة" },
+    ],
+    origin: {
+      en: "A police officer from a small island who transferred to Tokyo to do bigger work. Her first case there is a string of killings, and the only suspect anyone can describe to her is a monkey in a suit.",
+      ar: "شرطية من جزيرة صغيرة انتقلت إلى طوكيو طلبًا لعمل أكبر. أول قضاياها هناك سلسلة اغتيالات، والمشتبه به الوحيد الذي يصفه لها الشهود قرد يرتدي بذلة.",
+    },
+    related: [
+      { id: "hit-monkey", kind: "ally" },
+      { id: "akiko-yokohama", kind: "ally" },
+      { id: "bryce", kind: "ally" },
+    ],
+  },
+  {
+    id: "lady-bullseye",
+    nameEn: "Lady Bullseye",
+    nameAr: "ليدي بولزآي",
+    aliases: ["Lady Bullseye", "Maki Matsumoto"],
+    /* On screen but in no TMDB credit there: the Marvel wiki's episode pages list her. */
+    alsoIn: ["hit-monkey-s1", "hit-monkey-s2"],
+    category: "villain",
+    affiliation: ["The Hand"],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "Kills with anything she can throw", ar: "تقتل بأي شيء تستطيع رميه" },
+      { en: "Shuriken and katana, both without a miss", ar: "نجوم النينجا والكاتانا، ولا تخطئ بأيهما" },
+      { en: "Trained in many martial arts", ar: "متمرسة في فنون قتال عدة" },
+      { en: "A lawyer by day, so nobody suspects", ar: "محامية نهارًا فلا يشك بها أحد" },
+      { en: "Fought Daredevil and Iron Fist", ar: "قاتلت ديرديفل وآيرون فيست" },
+    ],
+    origin: {
+      en: "As a child she was held by the yakuza, until Bullseye came for her captors and killed them all. She saw it and decided to become him. She took his mark for her mask and sold her skill to the Hand.",
+      ar: "احتجزتها الياكوزا وهي طفلة، إلى أن جاء بولزآي في طلب خاطفيها فقتلهم جميعًا. شهدت ذلك وقررت أن تصير مثله. فحملت علامته على قناعها، ووضعت مهارتها في خدمة اليد.",
+    },
+    related: [
+      { id: "bullseye", kind: "variant" },
+      { id: "daredevil", kind: "enemy" },
+      { id: "iron-fist", kind: "enemy" },
+      { id: "hit-monkey", kind: "enemy" },
+      { id: "moon-girl", kind: "enemy" },
+    ],
+  },
+  {
+    id: "fat-cobra",
+    nameEn: "Fat Cobra",
+    nameAr: "فات كوبرا",
+    aliases: ["Fat Cobra"],
+    /* On screen but in no TMDB credit: the Marvel wiki's episode pages list him. */
+    alsoIn: ["hit-monkey-s1"],
+    category: "hero",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Enhanced human",
+    powers: [
+      { en: "Chi that makes his fists hit like cannon", ar: "طاقة تشي تجعل قبضتيه كالمدافع" },
+      { en: "Lightning around his hands", ar: "برق يلتف حول يديه" },
+      { en: "A huge man who moves like a dancer", ar: "ضخم الجسد خفيف الحركة كراقص" },
+      { en: "Over a century old, and still winning", ar: "تجاوز القرن وما زال ينتصر" },
+      { en: "Beat Iron Fist in their tournament", ar: "هزم آيرون فيست في بطولتهما" },
+    ],
+    origin: {
+      en: "The champion of Peng Lai, one of the Seven Capital Cities of Heaven, as Iron Fist is of K'un-Lun. He has fought, eaten and celebrated for so long that he has forgotten most of his own life.",
+      ar: "بطل بنغ لاي، إحدى «مدن السماء السبع»، كما أن آيرون فيست بطل كون لون. قاتل وأكل واحتفل زمنًا طويلًا حتى نسي معظم حياته.",
+    },
+    related: [
+      { id: "iron-fist", kind: "ally" },
+      { id: "bride-of-nine-spiders", kind: "ally" },
+      { id: "hit-monkey", kind: "enemy" },
+    ],
+  },
+  {
+    id: "jasper-sitwell",
+    nameEn: "Jasper Sitwell",
+    nameAr: "جاسبر سيتويل",
+    aliases: ["Jasper Sitwell", "Agent Jasper Sitwell", "Agent Sitwell"],
+    /* The Time Heist scene, in no TMDB credit. */
+    alsoIn: ["avengers-endgame"],
+    category: "supporting",
+    affiliation: ["S.H.I.E.L.D."],
+    universe: ["mcu", "marvel-tv"],
+    species: "Human",
+    powers: [
+      { en: "Level 7 clearance", ar: "تصريح أمني من المستوى السابع" },
+      { en: "A trained field agent", ar: "عميل ميداني مدرّب" },
+      { en: "Runs operations from the control room", ar: "يدير العمليات من غرفة التحكم" },
+      { en: "Talks his way out of trouble", ar: "يخرج من المآزق بالكلام" },
+    ],
+    origin: {
+      en: "The calm S.H.I.E.L.D. agent beside Coulson from the first Thor film on. He watches the screens when the Avengers are called in, and Item 47 sends him out alone after a stolen alien gun.",
+      ar: "عميل شيلد الهادئ الذي يقف إلى جانب كولسون منذ أول أفلام ثور. يراقب الشاشات حين يُستدعى المنتقمون، وفي «القطعة 47» يخرج وحده وراء سلاح فضائي مسروق.",
+    },
+    related: [
+      { id: "phil-coulson", kind: "ally" },
+      { id: "nick-fury", kind: "ally" },
+      { id: "maria-hill", kind: "ally" },
+      { id: "felix-blake", kind: "ally" },
+    ],
+  },
+  {
+    id: "felix-blake",
+    nameEn: "Felix Blake",
+    nameAr: "فيليكس بليك",
+    aliases: ["Felix Blake"],
+    /* On screen but in no TMDB credit there. */
+    alsoIn: ["agents-of-shield"],
+    category: "supporting",
+    affiliation: ["S.H.I.E.L.D."],
+    universe: ["mcu", "marvel-tv"],
+    species: "Human",
+    powers: [
+      { en: "Level 7 clearance", ar: "تصريح أمني من المستوى السابع" },
+      { en: "A trained field agent", ar: "عميل ميداني مدرّب" },
+      { en: "Tracks alien weapons after New York", ar: "يتعقّب الأسلحة الفضائية بعد نيويورك" },
+      { en: "By the book, every time", ar: "ملتزم باللوائح في كل مرة" },
+    ],
+    origin: {
+      en: "The S.H.I.E.L.D. agent who had to account for every alien weapon left after the Battle of New York. One was missing, Item 47, so he sent Sitwell to get it back. He later works beside Coulson's team.",
+      ar: "عميل شيلد المكلف بحصر كل سلاح فضائي خلّفته معركة نيويورك. نقص منها واحد هو القطعة 47، فأرسل سيتويل لاستعادته. وعمل لاحقًا إلى جانب فريق كولسون.",
+    },
+    related: [
+      { id: "jasper-sitwell", kind: "ally" },
+      { id: "phil-coulson", kind: "ally" },
+      { id: "nick-fury", kind: "ally" },
+    ],
+  },
+  {
+    id: "claire-wise",
+    nameEn: "Claire Wise",
+    nameAr: "كلير وايز",
+    aliases: ["Claire Wise", "Claire Weiss"],
+    category: "antihero",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Robs banks with an alien gun", ar: "تسرق المصارف بسلاح فضائي" },
+      { en: "Sees the chance before anyone else", ar: "ترى الفرصة قبل غيرها" },
+      { en: "Never lets a plan stop halfway", ar: "لا تترك خطة في منتصفها" },
+    ],
+    origin: {
+      en: "After the Battle of New York a broken alien gun fell into her boyfriend's hands, and he made it work. They were broke and nobody was hiring. She called it a sign, and they started robbing banks.",
+      ar: "بعد معركة نيويورك وقع سلاح فضائي معطّل في يد حبيبها فأعاد تشغيله. كانا مفلسين ولا أحد يوظفهما. فعدّت ذلك علامة، وبدآ يسرقان المصارف.",
+    },
+    related: [
+      { id: "bennie-pollack", kind: "ally" },
+      { id: "jasper-sitwell", kind: "enemy" },
+    ],
+  },
+  {
+    id: "bennie-pollack",
+    nameEn: "Bennie Pollack",
+    nameAr: "بيني بولاك",
+    aliases: ["Bennie Pollack", "Benjamin Pollack", "Benny Pollack"],
+    category: "antihero",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Repaired a Chitauri gun by himself", ar: "أصلح سلاحًا تشيتاوريًا بمفرده" },
+      { en: "The only one who made one work again", ar: "الوحيد الذي أعاد تشغيل واحد منها" },
+      { en: "A scientist without a job", ar: "عالِم بلا وظيفة" },
+    ],
+    origin: {
+      en: "An unemployed scientist who found one of the guns the Chitauri left behind and did what S.H.I.E.L.D. could not: he switched it back on. Then Claire asked what they could do with it.",
+      ar: "عالِم عاطل عن العمل عثر على أحد الأسلحة التي خلّفها التشيتاوري، ففعل ما عجزت عنه شيلد: أعاد تشغيله. ثم سألته كلير عمّا يمكنهما فعله به.",
+    },
+    related: [
+      { id: "claire-wise", kind: "ally" },
+      { id: "jasper-sitwell", kind: "enemy" },
     ],
   },
 ];
