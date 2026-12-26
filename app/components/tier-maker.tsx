@@ -15,7 +15,7 @@ import {
 } from "react";
 import { useTranslations } from "next-intl";
 import { imageSources } from "@/image-loader";
-import { normalise } from "@/lib/search";
+import { normalise, squash } from "@/lib/search";
 import { storageGet, storageSet } from "@/lib/storage";
 import { SafeImage } from "./safe-image";
 import { teamShowsVersion } from "@/lib/character-filters";
@@ -72,6 +72,11 @@ export type TierItem = {
   /** Whose version it is: the character's id, and the name to search by. */
   base?: string;
   of?: string;
+  /** Its other names, to search by. */
+  also?: string[];
+  /** What its versions are called. With versions off they have no tile, so
+      "Cosmic Ghost Rider" finds the Punisher, as on the characters page. */
+  formNames?: string[];
   /** The version this tile wears just now, as "base/key". */
   wears?: string;
   /** A year, for titles. Shown to screen readers, not on the tile. */
@@ -1482,6 +1487,7 @@ export function TierMaker({
 
   const outSet = useMemo(() => new Set(board.out), [board.out]);
   const nq = normalise(q.trim());
+  const sq = squash(q);
   /* What is still to rank: everything unplaced and not removed, or only that
      part of the pick. The picker shows every picture there is. Versions wait
      for their tick box, unless they are ranked or picked already. */
@@ -1508,10 +1514,17 @@ export function TierMaker({
       inTray(i, true) &&
       matches(i) &&
       (!nq ||
-        [i.name, i.nameEn, i.of ?? ""].some((n) => normalise(n).includes(nq))),
+        [
+          i.name,
+          i.nameEn,
+          i.of ?? "",
+          ...(i.also ?? []),
+          ...(showVersions ? [] : (i.formNames ?? [])),
+        ].some((n) => normalise(n).includes(nq) || squash(n).includes(sq))),
   );
-  /* With versions off a search keeps them off, unless nobody else answers
-     it: "ghost" is not Cosmic Ghost Rider, "maestro" is Maestro. */
+  /* With versions off a search keeps them off and shows whose version it is:
+     "maestro" is the Hulk. The version itself only when nobody else answers,
+     as when its character is ranked already. */
   const asked = (i: TierItem) => inTray(i, false) || standsIn(i);
   const pool = found.some(asked) ? found.filter(asked) : found;
   const poolIds = pool.map((i) => i.id);

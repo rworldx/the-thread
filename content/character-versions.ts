@@ -12226,10 +12226,6 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "ghost-rider": [
     {
-      "slug": "cosmic-ghost-rider",
-      "existing": "cosmic-ghost-rider"
-    },
-    {
       "slug": "king-of-hell",
       "affiliation": ["Midnight Sons"],
       "nameEn": "Johnny Blaze, King of Hell",

@@ -46,8 +46,9 @@ describe("C. the character corpus", () => {
        734: Galacta, the daughter of Galactus.
        739: the five Marvel Rivals heroes the site lacked.
        751: twelve side characters, from Sharon Carter to Bloodline.
-       752: Karen Page. */
-    expect(authored).toHaveLength(752);
+       752: Karen Page.
+       784: thirty-two more, from Claire Temple to Graviton. */
+    expect(authored).toHaveLength(784);
   });
 
   /**
@@ -243,7 +244,9 @@ describe("C. the character corpus", () => {
     // 256: Jeff the Land Shark, comics and games only. 257: Moondragon.
     // 258: Galacta, comics and games only.
     // 261: Angela, Luna Snow and White Fox, the same.
-    expect(offScreen).toHaveLength(266);
+    // 274: Danny Ketch, Hulkling, Ares, Brian Braddock, Daken, Stryfe,
+    // Nefaria and Graviton, who are in no credits here.
+    expect(offScreen).toHaveLength(274);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);

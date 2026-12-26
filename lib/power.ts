@@ -842,6 +842,7 @@ const TIERS: Tier[] = [
       Boolean(c.symbioteClass) ||
       sp(
         "Asgardian",
+        "Vanir",
         "Frost Giant",
         /* THE LANDING GROUND FOR TIER 5's GATE, and the second time this exact
            hole has been dug. Gaea, Oshtur, Agamotto and Hoggoth have magic to
@@ -1013,6 +1014,7 @@ const TIERS: Tier[] = [
         "God",
         "Human hybrid",
         "Human-Kree hybrid",
+        "Kree-Skrull hybrid",
         "Human host",
         "Human avatar",
         "Empath",

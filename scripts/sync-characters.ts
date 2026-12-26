@@ -60,6 +60,102 @@ const WIKIS = [
  * host — those URLs expire.
  */
 const IMAGE_OVERRIDES: Record<string, string> = {
+  /* Claire's Defenders poster, cropped to her. */
+  "claire-temple":
+    "/art/claire-temple.jpg",
+  /* Misty's Defenders poster, cropped to her. */
+  "misty-knight":
+    "/art/misty-knight.jpg",
+  /* Colleen's Iron Fist character poster. */
+  "colleen-wing":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/70/Colleen_Wing.jpg/revision/latest?cb=20170306022333",
+  /* Trish's Jessica Jones poster, cropped above the lettering. */
+  "trish-walker":
+    "/art/trish-walker.jpg",
+  /* Stick in The Defenders. */
+  stick:
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4f/Stick_Infobox.png/revision/latest?cb=20230829023245",
+  /* Billy Russo's poster for The Punisher, season 2. */
+  jigsaw:
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/de/BRussoProfilePic.jpg/revision/latest?cb=20231020224732",
+  /* Klaue's Black Panther poster, cropped to him. */
+  "ulysses-klaue":
+    "/art/ulysses-klaue.jpg",
+  /* Jimmy's WandaVision poster. */
+  "jimmy-woo":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/ee/Jimmy_Woo_-_WandaVision.jpg/revision/latest?cb=20210209171716",
+  /* Xialing's character poster. */
+  xialing:
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a3/Xialing_infobox_poster.jpg/revision/latest?cb=20231210194009",
+  /* Renslayer's Loki character poster. */
+  "ravonna-renslayer":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/94/Judge_Renslayer.png/revision/latest?cb=20231020213615",
+  /* B-15 in Loki, season 2. */
+  "hunter-b-15":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c6/B-15_Infobox.png/revision/latest?cb=20260604183039",
+  /* H.E.R.B.I.E.'s First Steps poster. */
+  herbie:
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6f/HERBIE_Infobox.png/revision/latest?cb=20250716011355",
+  /* Volstagg's Dark World poster, cropped to him. */
+  volstagg:
+    "/art/volstagg.jpg",
+  /* Fandral's Dark World poster. */
+  fandral:
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/68/Fandral_profile.jpg/revision/latest?cb=20180423125928",
+  /* Hogun in The Dark World, cropped to him. */
+  hogun:
+    "/art/hogun.jpg",
+  /* Skurge's Ragnarok poster. */
+  skurge:
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/82/Skurgetheexecutionerprofile.png/revision/latest?cb=20231020204642",
+  /* Vanessa in Deadpool & Wolverine. */
+  "vanessa-carlysle":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3b/Vanessa_Carlysle.png/revision/latest?cb=20241001162733",
+  /* Blind Al in Deadpool & Wolverine. */
+  "blind-al":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1f/Blind_Al.png/revision/latest?cb=20241001162520",
+  /* Dopinder in Deadpool & Wolverine. */
+  dopinder:
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/72/Dopinder.png/revision/latest?cb=20241001021323",
+  /* Robbie alone on a textless Empyre #4 variant. */
+  "robbie-reyes":
+    "https://static.wikia.nocookie.net/marveldatabase/images/7/70/Empyre_Vol_1_4_Avengers_Variant_Textless.jpg/revision/latest?cb=20210327105221",
+  /* Danny on the Midnight Sons: Blood Hunt cover, cropped to him. */
+  "danny-ketch":
+    "/art/danny-ketch.jpg",
+  /* Mockingbird on the textless cover of her first issue, cropped to her. */
+  mockingbird:
+    "/art/mockingbird.jpg",
+  /* Hulkling alone on a textless Empyre #1 variant. */
+  hulkling:
+    "https://static.wikia.nocookie.net/marveldatabase/images/5/5e/Empyre_Vol_1_1_Kree_Skrull_Variant_Textless.jpg/revision/latest?cb=20210327110547",
+  /* Ares in helmet and suit, from Punisher #2 (2022). */
+  ares:
+    "https://static.wikia.nocookie.net/marveldatabase/images/a/a0/Ares_%28Earth-616%29_from_Punisher_Vol_13_2_001.jpg/revision/latest?cb=20230401173331",
+  /* Brian in his Union Flag suit, from the War of Heroes card, frame cut away. */
+  "captain-britain":
+    "/art/captain-britain.jpg",
+  /* Daken in his mask, from Daken: Dark Wolverine #1. */
+  daken:
+    "https://static.wikia.nocookie.net/marveldatabase/images/0/0c/Akihiro_%28Earth-616%29_from_Daken_Dark_Wolverine_Vol_1_1_001.jpg/revision/latest?cb=20100814151544",
+  /* Stryfe in full armour, from the Legendary: Dark City card, text cut away. */
+  stryfe:
+    "/art/stryfe.jpg",
+  /* Lilandra alone on the virgin variant of Imperial #2. */
+  lilandra:
+    "https://static.wikia.nocookie.net/marveldatabase/images/a/a6/Imperial_Vol_1_2_Lilandra_Virgin_Variant.jpg/revision/latest?cb=20250721031157",
+  /* Mojo on the virgin cover of X-Men Black: Mojo, cropped to him. */
+  mojo:
+    "/art/mojo.jpg",
+  /* Mary with fire in her hand, from Daredevil #20 (2020). */
+  "typhoid-mary":
+    "https://static.wikia.nocookie.net/marveldatabase/images/c/c7/Mary_Walker_%28Earth-616%29_from_Daredevil_Vol_6_20_002.jpg/revision/latest?cb=20241226021906",
+  /* Nefaria from the War of Heroes card, frame cut away. */
+  "count-nefaria":
+    "/art/count-nefaria.jpg",
+  /* Graviton in flight, from Uncanny Avengers #27. */
+  graviton:
+    "https://static.wikia.nocookie.net/marveldatabase/images/c/ca/Franklin_Hall_%28Earth-616%29_from_Uncanny_Avengers_Vol_3_27_001.jpg/revision/latest?cb=20170916235844",
   /* Karen on her Born Again poster, cropped clear of the graffiti. */
   "karen-page":
     "/art/karen-page.jpg",

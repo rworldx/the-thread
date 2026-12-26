@@ -71,6 +71,17 @@ export async function TierPage({
   const baseName = (id: string) =>
     `${baseOf.get(id)!.nameAr} ${baseOf.get(id)!.nameEn}`;
   const recordBase = new Map(entries.map((e) => [e.key, e.base]));
+  /* The names a character's versions go by, minus the people in the same menu
+     who have a tile of their own (Kate Bishop in Hawkeye's). */
+  const formNames = new Map<string, string[]>();
+  for (const { base, key, form } of entries) {
+    const face = faces[base]?.[key];
+    if (!face || face.person) continue;
+    const aliases = form ? form.aliases : (baseOf.get(key)?.aliases ?? []);
+    formNames.set(base, [
+      ...new Set([...(formNames.get(base) ?? []), face.name, face.nameEn, ...aliases]),
+    ]);
+  }
 
   const items: TierItem[] =
     kind === "projects"
@@ -112,6 +123,7 @@ export async function TierPage({
                 version: "form",
                 base,
                 of: baseName(base),
+                also: form.aliases,
               },
             ];
           }),
@@ -130,6 +142,8 @@ export async function TierPage({
             note: null,
             /* Its forms, so the tile can wear the one the reader picked. */
             versions: faces[c.id],
+            also: c.aliases,
+            formNames: formNames.get(c.id),
             ...(VERSION_ONLY.has(c.id)
               ? {
                   version: "record" as const,

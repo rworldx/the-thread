@@ -189,10 +189,13 @@ describe("V. character versions", () => {
       hulk: "maestro",
       thor: "king-thor",
     });
+    /* Cosmic Ghost Rider is Frank Castle: the Punisher's form, not Johnny
+       Blaze's, and an old pick saved on Ghost Rider wears nothing. */
+    expect(faces.punisher!["cosmic-ghost-rider"]).toBeDefined();
+    expect(faces["ghost-rider"]!["cosmic-ghost-rider"]).toBeUndefined();
     /* One record on two bases stays on the first. */
-    expect(worn({ punisher: "cosmic-ghost-rider", "ghost-rider": "cosmic-ghost-rider" })).toEqual({
-      punisher: "cosmic-ghost-rider",
-    });
+    const shared = (_: string, k: string) => ({ record: k });
+    expect(singleRecords({ a: "x", b: "x", c: "y" }, shared)).toEqual({ a: "x", c: "y" });
     for (const [base, list] of Object.entries(faces))
       for (const [key, f] of Object.entries(list))
         if (f.record)

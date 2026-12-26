@@ -35,9 +35,9 @@ function read(): Record<string, string> {
 
 /**
  * `record` marks a form that is a character of its own. One record is one
- * card, so it can be picked on one base at a time: Cosmic Ghost Rider is a
- * form of both the Punisher and Ghost Rider, and picking him on one puts the
- * other back to its base rather than showing him twice.
+ * card, so it can be picked on one base at a time: where a record is a form
+ * of two characters, picking it on one puts the other back to its base
+ * rather than showing it twice.
  */
 export function chooseVersion(baseId: string, key: string, record = false): void {
   const next = { ...read() };

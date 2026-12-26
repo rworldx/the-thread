@@ -115,3 +115,26 @@ test.describe("search", () => {
     await expect(page.getByRole("option").first()).toContainText("Spider-Man");
   });
 });
+
+/* WITH VERSIONS OFF, A VERSION'S NAME FINDS WHOSE VERSION IT IS, on the
+   characters page and in the tier list's picker. */
+test.describe("a version's name finds its character", () => {
+  for (const [typed, id, not] of [
+    ["cosmic ghost rider", "punisher", "ghost-rider"],
+    ["maestro", "hulk", "maestro"],
+    ["breaker of worlds", "hulk", "hulk/host-of-the-one-below-all"],
+  ] as const) {
+    test(`characters: ${typed}`, async ({ page }) => {
+      await page.goto(`/en/characters?q=${encodeURIComponent(typed)}`);
+      await expect(page.locator(`[data-char="${id}"]`)).toBeVisible();
+      await expect(page.locator(`[data-char="${not}"]`)).toHaveCount(0);
+    });
+  }
+
+  test("tier list picker", async ({ page }) => {
+    await page.goto("/en/tier-list/characters");
+    await page.getByRole("searchbox").first().fill("cosmic ghost rider");
+    await expect(page.locator(".tier-pool").getByText("Punisher").first()).toBeAttached();
+    await expect(page.locator(".tier-pool").getByText("Cosmic Ghost Rider")).toHaveCount(0);
+  });
+});

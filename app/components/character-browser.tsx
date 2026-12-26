@@ -249,6 +249,27 @@ export function CharacterBrowser({
    * deliberately tiny: it exists for the handful of cases where the word people
    * use is not the word the data holds, not as a place to bolt on keywords.
    */
+  /**
+   * WHAT A CHARACTER'S VERSIONS ARE CALLED, for when they have no cards of
+   * their own: "Cosmic Ghost Rider" finds the Punisher, and "Breaker of
+   * Worlds" the Hulk. Not somebody else in the same menu: Kate Bishop has a
+   * card, so she does not bring Clint Barton with her.
+   */
+  const versionNames = useMemo(() => {
+    const out = new Map<string, string[]>();
+    if (listForms) return out;
+    const people = new Set(
+      characters.filter((c) => !c.versionOnly).map((c) => c.id),
+    );
+    for (const c of cards) {
+      if (c.of!.record && people.has(c.of!.record)) continue;
+      const list = out.get(c.of!.id) ?? [];
+      list.push(c.name, c.nameEn, ...c.aliases);
+      out.set(c.of!.id, list);
+    }
+    return out;
+  }, [listForms, characters, cards]);
+
   const haystack = useMemo(() => {
     /* A card turned into one of its forms is that form's hero or villain. */
     const categoryOf = (c: CharacterCard) =>
@@ -286,11 +307,12 @@ export function CharacterBrowser({
             /* Squashed too, so "spiderman" and "msmarvel" both land. */
             squash(c.name),
             squash(c.nameEn),
+            ...(versionNames.get(c.id) ?? []).flatMap((n) => [n, squash(n)]),
           ].join(" "),
         ),
       ]),
     );
-  }, [index, versions, choices]);
+  }, [index, versions, choices, versionNames]);
 
   /** What each character is called, to lead a search with: the name on the
       card, then the other names. */
@@ -303,10 +325,11 @@ export function CharacterBrowser({
         {
           card: forms([c.name, c.nameEn]),
           other: forms([...c.aliases, ALSO_FIND[c.of?.id ?? c.id] ?? ""]),
+          version: forms(versionNames.get(c.id) ?? []),
         },
       ]),
     );
-  }, [index]);
+  }, [index, versionNames]);
 
   /**
    * EVERY CARD'S PLACE IN THE WHOLE STRONGEST LIST, with the reader's picks
@@ -350,9 +373,10 @@ export function CharacterBrowser({
           (haystack.get(c.id) ?? "").includes(q) ||
           (haystack.get(c.id) ?? "").includes(squash(query))),
     );
-    /* WITH VERSIONS OFF A SEARCH KEEPS THEM OFF: "ghost" is Ghost Rider and
-       Ghost, not Cosmic Ghost Rider too. Unless the versions are all there is
-       to find: "maestro" still finds Maestro, not an empty page. */
+    /* WITH VERSIONS OFF A SEARCH KEEPS THEM OFF and shows whose version it
+       is: "maestro" is the Hulk, "cosmic ghost rider" the Punisher. Unless
+       the versions are all there is to find, under a filter their character
+       does not pass: then the version shows, not an empty page. */
     const isVersion = (c: CharacterCard) =>
       !listForms && Boolean(c.versionOnly) && !c.of;
     const kept = found.some((c) => !isVersion(c))
@@ -396,14 +420,15 @@ export function CharacterBrowser({
       /* A NAME BEFORE A CREDIT. "jeff" also matches everybody Jeff Goldblum
          or Jeff Bridges plays, all of them better known than Jeff the Land
          Shark, who came last of twelve. So the card's own name leads, then
-         aliases (Box is Madison Jeffries), then actors, teams and species,
+         aliases (Box is Madison Jeffries), then the names of its versions,
+         then actors, teams and species,
          each group still in fame order. Only in this sort: Strongest and A-Z
          are orders the reader picked. */
       const hit = (list: string[]) =>
         list.some((n) => n.includes(q) || n.includes(squash(query)));
       const place = (c: CharacterCard) => {
         const n = names.get(c.id)!;
-        return hit(n.card) ? 0 : hit(n.other) ? 1 : 2;
+        return hit(n.card) ? 0 : hit(n.other) ? 1 : hit(n.version) ? 2 : 3;
       };
       return [...single].sort((a, b) => place(a) - place(b));
     }

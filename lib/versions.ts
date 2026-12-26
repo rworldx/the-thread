@@ -238,8 +238,7 @@ export function switcherFor(
   locale: string,
   id: string,
   slug?: string,
-  /** The menu to show, when a record is the form of more than one base
-      (Cosmic Ghost Rider is the Punisher's and Ghost Rider's). */
+  /** The menu to show, when a record is the form of more than one base. */
   menuBase?: string,
 ): SwitcherItem[] | null {
   const baseId = menuBase ?? baseIdOf(id);

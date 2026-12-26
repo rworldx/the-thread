@@ -210,6 +210,9 @@ const avengers: CharacterDraft[] = [
       { id: "loki", kind: "family" },
       { id: "hulk", kind: "ally" },
       { id: "hela", kind: "family" },
+      { id: "volstagg", kind: "ally" },
+      { id: "fandral", kind: "ally" },
+      { id: "hogun", kind: "ally" },
     ],
   },
   {
@@ -345,6 +348,7 @@ const avengers: CharacterDraft[] = [
     related: [
       { id: "black-widow", kind: "ally" },
       { id: "kate-bishop", kind: "ally" },
+      { id: "mockingbird", kind: "family" },
     ],
   },
   {
@@ -717,6 +721,7 @@ const avengers: CharacterDraft[] = [
     related: [
       { id: "wasp", kind: "ally" },
       { id: "kang", kind: "enemy" },
+      { id: "jimmy-woo", kind: "ally" },
     ],
   },
   {
@@ -866,6 +871,7 @@ const avengers: CharacterDraft[] = [
     related: [
       { id: "shuri", kind: "family" },
       { id: "killmonger", kind: "enemy" },
+      { id: "ulysses-klaue", kind: "enemy" },
     ],
   },
   {
@@ -942,7 +948,10 @@ const avengers: CharacterDraft[] = [
       en: "Raised from childhood to be a weapon by his father, he runs away to San Francisco and parks cars for a living until the past sends someone to collect him.",
       ar: "ربّاه أبوه منذ الطفولة ليكون سلاحًا، فهرب إلى سان فرانسيسكو وعاش من صفّ السيارات، حتى أرسل الماضي من يعيده.",
     },
-    related: [{ id: "the-mandarin", kind: "family" }],
+    related: [
+      { id: "the-mandarin", kind: "family" },
+      { id: "xialing", kind: "family" },
+    ],
   },
   {
     id: "loki",
@@ -1583,6 +1592,7 @@ const xmen: CharacterDraft[] = [
       { id: "sabretooth", kind: "enemy" },
       { id: "deadpool", kind: "ally" },
       { id: "jean-grey", kind: "ally" },
+      { id: "daken", kind: "family" },
     ],
   },
   {
@@ -1635,6 +1645,7 @@ const xmen: CharacterDraft[] = [
       { id: "magneto", kind: "ally" },
       { id: "wolverine", kind: "ally" },
       { id: "jean-grey", kind: "ally" },
+      { id: "lilandra", kind: "family" },
     ],
   },
   {
@@ -2095,6 +2106,9 @@ const xmen: CharacterDraft[] = [
     related: [
       { id: "wolverine", kind: "ally" },
       { id: "colossus", kind: "ally" },
+      { id: "vanessa-carlysle", kind: "family" },
+      { id: "blind-al", kind: "ally" },
+      { id: "dopinder", kind: "ally" },
     ],
   },
   {
@@ -2660,6 +2674,9 @@ const defenders: CharacterDraft[] = [
       { id: "elektra", kind: "family" },
       { id: "punisher", kind: "ally" },
       { id: "karen-page", kind: "ally" },
+      { id: "claire-temple", kind: "ally" },
+      { id: "stick", kind: "ally" },
+      { id: "typhoid-mary", kind: "enemy" },
     ],
   },
   {
@@ -2685,7 +2702,10 @@ const defenders: CharacterDraft[] = [
       en: "A private investigator who is strong enough to stop a car and would rather be left alone. What happened to her happened to her mind, and the series is honest about it.",
       ar: "محققة خاصة تكفي قوتها لإيقاف سيارة، وتفضّل أن يتركها الجميع وشأنها. ما أصابها أصاب عقلها، والمسلسل صادق في تناوله.",
     },
-    related: [{ id: "luke-cage", kind: "ally" }],
+    related: [
+      { id: "luke-cage", kind: "ally" },
+      { id: "trish-walker", kind: "family" },
+    ],
   },
   {
     id: "luke-cage",
@@ -2731,7 +2751,11 @@ const defenders: CharacterDraft[] = [
       en: "A man convicted of something he did not do, who came out of a prison experiment with skin nothing gets through, and went to Harlem to be left alone.",
       ar: "رجل أُدين بجريمة لم يرتكبها، خرج من تجربة في السجن بجلد لا يخترقه شيء، ومضى إلى هارلم ليُترك وشأنه.",
     },
-    related: [{ id: "jessica-jones", kind: "ally" }],
+    related: [
+      { id: "jessica-jones", kind: "ally" },
+      { id: "claire-temple", kind: "ally" },
+      { id: "misty-knight", kind: "ally" },
+    ],
   },
   {
     id: "iron-fist",
@@ -2764,7 +2788,10 @@ const defenders: CharacterDraft[] = [
       en: "The heir to a fortune, presumed dead in a plane crash as a child, who comes back fifteen years later with a title from a city nobody believes exists.",
       ar: "وريث ثروة ظنّه الجميع ميتًا في حادث طائرة وهو طفل، يعود بعد خمسة عشر عامًا حاملًا لقبًا من مدينة لا يصدّق أحد بوجودها.",
     },
-    related: [{ id: "luke-cage", kind: "ally" }],
+    related: [
+      { id: "luke-cage", kind: "ally" },
+      { id: "colleen-wing", kind: "ally" },
+    ],
   },
   {
     id: "punisher",
@@ -2786,7 +2813,10 @@ const defenders: CharacterDraft[] = [
       en: "A marine who came home and lost his family in a park, and has been finishing the sentence ever since. He has no powers and he is the most frightening person in the room.",
       ar: "جندي من مشاة البحرية عاد إلى بلده ففقد عائلته في حديقة، ومنذ ذلك الحين وهو يُكمل الحكم بنفسه. لا يملك أي قدرات، ومع ذلك هو أكثر من في الغرفة إثارةً للرعب.",
     },
-    related: [{ id: "daredevil", kind: "ally" }],
+    related: [
+      { id: "daredevil", kind: "ally" },
+      { id: "jigsaw", kind: "enemy" },
+    ],
   },
   {
     id: "elektra",
@@ -2827,7 +2857,10 @@ const defenders: CharacterDraft[] = [
       en: "A law student and the daughter of a diplomat, trained by people who found her before anyone else did, and very hard to keep on one side of anything.",
       ar: "طالبة قانون وابنة دبلوماسي، درّبها أناس عثروا عليها قبل أي أحد آخر، ومن الصعب جدًا إبقاؤها في صف واحد من أي شيء.",
     },
-    related: [{ id: "daredevil", kind: "family" }],
+    related: [
+      { id: "daredevil", kind: "family" },
+      { id: "stick", kind: "ally" },
+    ],
   },
   {
     id: "kingpin",
@@ -2860,6 +2893,7 @@ const defenders: CharacterDraft[] = [
     related: [
       { id: "daredevil", kind: "enemy" },
       { id: "echo", kind: "family" },
+      { id: "typhoid-mary", kind: "family" },
     ],
   },
   {
@@ -2939,6 +2973,7 @@ const fantasticFour: CharacterDraft[] = [
     related: [
       { id: "invisible-woman", kind: "family" },
       { id: "doctor-doom", kind: "enemy" },
+      { id: "herbie", kind: "ally" },
     ],
   },
   {
@@ -3511,6 +3546,7 @@ const villains: CharacterDraft[] = [
     related: [
       { id: "phil-coulson", kind: "ally" },
       { id: "mister-hyde", kind: "family" },
+      { id: "mockingbird", kind: "ally" },
     ],
   },
   {
@@ -3840,6 +3876,7 @@ const villains: CharacterDraft[] = [
       { id: "thor", kind: "family" },
       { id: "loki", kind: "family" },
       { id: "odin", kind: "family" },
+      { id: "skurge", kind: "ally" },
     ],
   },
   {
@@ -3941,7 +3978,10 @@ const villains: CharacterDraft[] = [
       en: "The man who has held the rings for a thousand years, and who built an organisation the first films only ever mentioned by name.",
       ar: "الرجل الذي حمل الخواتم ألف عام، وبنى منظمة لم تذكرها الأفلام الأولى إلا بالاسم.",
     },
-    related: [{ id: "shang-chi", kind: "family" }],
+    related: [
+      { id: "shang-chi", kind: "family" },
+      { id: "xialing", kind: "family" },
+    ],
   },
   {
     id: "galactus",
@@ -4044,9 +4084,11 @@ const legacyCharacters: CharacterDraft[] = [
   },
   {
     id: "ghost-rider",
-    nameEn: "Ghost Rider",
-    nameAr: "غوست رايدر",
+    nameEn: "Ghost Rider (Johnny Blaze)",
+    nameAr: "غوست رايدر (جوني بليز)",
     aliases: ["Ghost Rider", "Johnny Blaze"],
+    /* S.H.I.E.L.D. credits "Robbie Reyes / Ghost Rider": his page, not this. */
+    notIn: ["agents-of-shield"],
     category: "antihero",
     affiliation: ["Midnight Sons", "Avengers", "Defenders"],
     universe: ["legacy"],
@@ -4078,7 +4120,10 @@ const legacyCharacters: CharacterDraft[] = [
       en: "A stunt rider who signed something to save his father's life, and pays the interest on it every night.",
       ar: "سائق دراجات استعراضي وقّع على شيء لينقذ حياة أبيه، وما زال يدفع فوائده كل ليلة.",
     },
-    related: [],
+    related: [
+      { id: "danny-ketch", kind: "family" },
+      { id: "robbie-reyes", kind: "ally" },
+    ],
   },
 ];
 
@@ -4285,7 +4330,12 @@ const supporting: CharacterDraft[] = [
       en: "A warrior of Asgard who earned her place in a hall that did not want to give it, and stayed the better fighter for it.",
       ar: "محاربة من أسغارد انتزعت مكانها في قاعة لم تشأ أن تمنحها إياه، فصقلها ذلك وبقيت المقاتلة الأمهر.",
     },
-    related: [{ id: "thor", kind: "ally" }],
+    related: [
+      { id: "thor", kind: "ally" },
+      { id: "volstagg", kind: "ally" },
+      { id: "fandral", kind: "ally" },
+      { id: "hogun", kind: "ally" },
+    ],
   },
   {
     id: "black-bolt",
@@ -4650,6 +4700,7 @@ const supporting: CharacterDraft[] = [
     related: [
       { id: "professor-x", kind: "enemy" },
       { id: "magneto", kind: "enemy" },
+      { id: "stryfe", kind: "enemy" },
     ],
   },
   {
@@ -5028,7 +5079,10 @@ const supporting: CharacterDraft[] = [
       en: "A soldier from a future that went badly, who came back to stop it and is not interested in discussing the cost.",
       ar: "جندي من مستقبل انتهى إلى الخراب، عاد ليمنعه، ولا رغبة لديه في الحديث عن الثمن.",
     },
-    related: [{ id: "deadpool", kind: "ally" }],
+    related: [
+      { id: "deadpool", kind: "ally" },
+      { id: "stryfe", kind: "enemy" },
+    ],
   },
   {
     id: "domino",
@@ -5116,7 +5170,10 @@ const supporting: CharacterDraft[] = [
       en: "A girl made in a laboratory from someone else's genes, raised as a weapon, and very good at the only thing she was taught.",
       ar: "فتاة صُنعت في مختبر من جينات شخص آخر، ونشأت لتكون سلاحًا، فبرعت في الشيء الوحيد الذي علّموها إياه.",
     },
-    related: [{ id: "wolverine", kind: "family" }],
+    related: [
+      { id: "wolverine", kind: "family" },
+      { id: "daken", kind: "family" },
+    ],
   },
   {
     id: "ego",
@@ -5970,6 +6027,7 @@ const supporting: CharacterDraft[] = [
       { id: "jane-foster", kind: "ally" },
       { id: "thor", kind: "ally" },
       { id: "scarlet-witch", kind: "ally" },
+      { id: "jimmy-woo", kind: "ally" },
     ],
   },
 
@@ -10316,6 +10374,7 @@ const others: CharacterDraft[] = [
     related: [
       { id: "thor", kind: "enemy" },
       { id: "zeus", kind: "family" },
+      { id: "ares", kind: "family" },
     ],
   },
   {
@@ -10361,6 +10420,7 @@ const others: CharacterDraft[] = [
     related: [
       { id: "hercules", kind: "family" },
       { id: "thor", kind: "enemy" },
+      { id: "ares", kind: "family" },
     ],
   },
   {
@@ -10643,6 +10703,7 @@ const others: CharacterDraft[] = [
       { id: "scarlet-witch", kind: "family" },
       { id: "speed", kind: "family" },
       { id: "agatha-harkness", kind: "enemy" },
+      { id: "hulkling", kind: "family" },
     ],
   },
   {
@@ -11964,6 +12025,8 @@ const others: CharacterDraft[] = [
     related: [
       { id: "loki", kind: "ally" },
       { id: "ouroboros", kind: "ally" },
+      { id: "ravonna-renslayer", kind: "ally" },
+      { id: "hunter-b-15", kind: "ally" },
     ],
   },
   {
@@ -12156,6 +12219,7 @@ const others: CharacterDraft[] = [
       { id: "captain-marvel", kind: "family" },
       { id: "ms-marvel", kind: "team" },
       { id: "scarlet-witch", kind: "ally" },
+      { id: "jimmy-woo", kind: "ally" },
     ],
   },
   {
@@ -13788,6 +13852,1253 @@ const knowhere: CharacterDraft[] = [
  * does not match this record and would need one of his own.
  */
 const laterHeroes: CharacterDraft[] = [
+  /* THIRTY-TWO MORE: nineteen from the films and series, then comics heroes
+     and villains. Robbie Reyes and Danny Ketch are different people from
+     Johnny Blaze, so each has a page and not a form on his. */
+  /* The nurse in five Netflix series. */
+  {
+    id: "claire-temple",
+    nameEn: "Claire Temple",
+    nameAr: "كلير تمبل",
+    aliases: ["Claire Temple", "Night Nurse"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["defenders"],
+    species: "Human",
+    powers: [
+      {
+        en: "Stitches heroes who cannot go to a hospital",
+        ar: "تخيط جراح الأبطال الذين لا يستطيعون دخول مستشفى",
+      },
+      {
+        en: "Keeps her head while the room falls apart",
+        ar: "تحافظ على هدوئها والفوضى من حولها",
+      },
+      {
+        en: "Emergency medicine with whatever is at hand",
+        ar: "طب طوارئ بما يتيسّر لها من أدوات",
+      },
+      {
+        en: "Tells armed vigilantes the truth to their face",
+        ar: "تقول الحقيقة للمقنّعين في وجوههم",
+      },
+      {
+        en: "Learned to fight so she could stop hiding",
+        ar: "تعلّمت القتال كي لا تختبئ بعد اليوم",
+      },
+    ],
+    origin: {
+      en: "A night nurse in Hell's Kitchen who pulled a bleeding man in a mask out of a dumpster and saved his life. After that they kept coming. She knows more heroes in New York than anyone, and wishes they would learn to duck.",
+      ar: "ممرضة ليلية في هيلز كيتشن، انتشلت رجلًا مقنّعًا ينزف من حاوية قمامة وأنقذت حياته. ومن بعده توالى الآخرون. تعرف من أبطال نيويورك أكثر مما يعرف أي أحد، وتتمنى لو يتعلمون تفادي الضربات.",
+    },
+    related: [
+      { id: "daredevil", kind: "ally" },
+      { id: "luke-cage", kind: "ally" },
+      { id: "jessica-jones", kind: "ally" },
+      { id: "iron-fist", kind: "ally" },
+      { id: "misty-knight", kind: "ally" },
+      { id: "colleen-wing", kind: "ally" },
+    ],
+  },
+  {
+    id: "misty-knight",
+    nameEn: "Misty Knight",
+    nameAr: "ميستي نايت",
+    aliases: ["Misty Knight", "Mercedes Knight", "Mercedes 'Misty' Knight"],
+    category: "hero",
+    affiliation: [],
+    universe: ["defenders"],
+    species: "Enhanced human",
+    powers: [
+      {
+        en: "A bionic right arm stronger than any man's",
+        ar: "ذراع يمنى آلية أقوى من ذراع أي رجل",
+      },
+      {
+        en: "Rebuilds a crime scene in her mind",
+        ar: "تعيد بناء مسرح الجريمة في ذهنها",
+      },
+      {
+        en: "A police detective's instincts and patience",
+        ar: "حدس محققة شرطة وصبرها",
+      },
+      { en: "A crack shot", ar: "رامية لا تخطئ" },
+      {
+        en: "Blocks blades and crowbars with her forearm",
+        ar: "تصدّ النصال والعتلات بساعدها",
+      },
+    ],
+    origin: {
+      en: "A Harlem detective who can look at a room and see the crime happen. She trusts the badge and the law, and then a bulletproof man starts cleaning up her streets without either.",
+      ar: "محققة من هارلم، تنظر إلى الغرفة فترى الجريمة وهي تقع. تؤمن بالشارة والقانون، ثم يظهر رجل لا يخترقه الرصاص ويبدأ تنظيف شوارعها من دونهما.",
+    },
+    related: [
+      { id: "luke-cage", kind: "ally" },
+      { id: "colleen-wing", kind: "ally" },
+      { id: "iron-fist", kind: "ally" },
+      { id: "claire-temple", kind: "ally" },
+    ],
+  },
+  {
+    id: "colleen-wing",
+    nameEn: "Colleen Wing",
+    nameAr: "كولين وينغ",
+    aliases: ["Colleen Wing"],
+    category: "hero",
+    affiliation: [],
+    universe: ["defenders"],
+    species: "Human",
+    powers: [
+      {
+        en: "Swordplay that holds off the Hand",
+        ar: "مبارزة بالسيف تصدّ «اليد»",
+      },
+      {
+        en: "Her grandfather's katana, never far from her",
+        ar: "كاتانا جدّها لا تفارقها",
+      },
+      {
+        en: "Judo, karate and the way of the samurai",
+        ar: "جودو وكاراتيه وطريق الساموراي",
+      },
+      {
+        en: "Runs her own dojo and trains street kids",
+        ar: "تدير دوجو خاصًا وتدرّب أولاد الشارع",
+      },
+      {
+        en: "Undefeated in the underground cage",
+        ar: "لم تُهزم في قفص النزال السري",
+      },
+    ],
+    origin: {
+      en: "She runs a small dojo in Chinatown and barely makes the rent. Then a barefoot man walks in and says he is Danny Rand, back from the dead. She has a sword, a code, and a past of her own to answer for.",
+      ar: "تدير دوجو صغيرًا في الحي الصيني وبالكاد تدفع إيجاره. ثم يدخل عليها رجل حافٍ يقول إنه داني راند العائد من الموت. معها سيف ومبدأ، وماضٍ عليها أن تواجهه.",
+    },
+    related: [
+      { id: "iron-fist", kind: "ally" },
+      { id: "misty-knight", kind: "ally" },
+      { id: "claire-temple", kind: "ally" },
+      { id: "davos", kind: "enemy" },
+    ],
+  },
+  /* The Avengers and Defenders are Hellcat's, from the comics; she is not one of the Netflix Defenders. */
+  {
+    id: "trish-walker",
+    nameEn: "Trish Walker",
+    nameAr: "تريش ووكر",
+    aliases: ["Trish Walker", "Patricia 'Trish' Walker", "Patricia \"Trish\" Walker", "Hellcat", "Patsy Walker"],
+    category: "hero",
+    affiliation: ["Avengers", "Defenders"],
+    universe: ["defenders"],
+    species: "Enhanced human",
+    powers: [
+      { en: "Cat-like agility and reflexes", ar: "رشاقة وردود فعل كالقطط" },
+      {
+        en: "Lands on her feet from any fall",
+        ar: "تهبط على قدميها من أي سقوط",
+      },
+      { en: "Years of Krav Maga", ar: "سنوات من التدرب على الكراف ماغا" },
+      { en: "Sees in the dark", ar: "ترى في الظلام" },
+      {
+        en: "A voice the whole city listens to",
+        ar: "صوت تصغي إليه المدينة كلها",
+      },
+    ],
+    origin: {
+      en: "A child star turned radio host, and Jessica Jones's sister in everything but blood. She always wanted to be the one with the powers. In the comics she is Hellcat, who fought beside the Avengers and the Defenders.",
+      ar: "نجمة طفولة صارت مذيعة، وهي أخت جيسيكا جونز في كل شيء إلا الدم. تمنّت دائمًا لو كانت القوى لها. وهي في القصص المصوّرة «هيلكات» التي قاتلت إلى جانب المنتقمين والمدافعين.",
+    },
+    related: [
+      { id: "jessica-jones", kind: "family" },
+      { id: "kilgrave", kind: "enemy" },
+      { id: "daimon-helstrom", kind: "family" },
+    ],
+  },
+  /* Terence Stamp in Elektra, Scott Glenn in the Netflix series: one man, both credited as Stick. */
+  {
+    id: "stick",
+    nameEn: "Stick",
+    nameAr: "ستيك",
+    aliases: ["Stick"],
+    category: "antihero",
+    affiliation: [],
+    universe: ["defenders", "legacy"],
+    species: "Enhanced human",
+    powers: [
+      {
+        en: "Blind, and reads a room by sound and smell",
+        ar: "أعمى، ويقرأ المكان بالصوت والرائحة",
+      },
+      {
+        en: "Trained both Daredevil and Elektra",
+        ar: "درّب ديرديفل وإلكترا معًا",
+      },
+      {
+        en: "Fights ninjas half his age and wins",
+        ar: "يقاتل نينجا في نصف عمره ويفوز",
+      },
+      {
+        en: "Master of the staff, the sword and the bow",
+        ar: "أستاذ في العصا والسيف والقوس",
+      },
+      {
+        en: "Leads the Chaste in their war on the Hand",
+        ar: "يقود «العفيفين» في حربهم على «اليد»",
+      },
+    ],
+    origin: {
+      en: "An old blind man who found a newly blind boy and taught him that the dark was a gift. He was not being kind. He was building a soldier for a war older than either of them.",
+      ar: "عجوز أعمى وجد فتى فقد بصره للتو، وعلّمه أن الظلام هبة. لم يكن ذلك لطفًا منه، بل كان يصنع جنديًا لحرب أقدم منهما معًا.",
+    },
+    related: [
+      { id: "daredevil", kind: "ally" },
+      { id: "elektra", kind: "ally" },
+      { id: "nobu", kind: "enemy" },
+    ],
+  },
+  {
+    id: "jigsaw",
+    nameEn: "Jigsaw (Billy Russo)",
+    nameAr: "جيغسو (بيلي روسو)",
+    aliases: ["Billy Russo", "Jigsaw", "Billy 'The Beaut' Russoti"],
+    category: "villain",
+    affiliation: [],
+    universe: ["defenders", "legacy"],
+    species: "Human",
+    powers: [
+      {
+        en: "Fights the Punisher to a standstill",
+        ar: "يجاري المعاقب في القتال",
+      },
+      {
+        en: "Marine training, scout sniper's aim",
+        ar: "تدريب مشاة البحرية ودقة قنّاص",
+      },
+      { en: "Commands his own private army", ar: "يقود جيشًا خاصًا به" },
+      {
+        en: "Feels almost no pain through the scars",
+        ar: "بالكاد يشعر بالألم من تحت ندوبه",
+      },
+      {
+        en: "Charms people right up to the knife",
+        ar: "يسحر الناس حتى لحظة الطعن",
+      },
+    ],
+    origin: {
+      en: "A handsome man who loves what he sees in the mirror, until he meets the Punisher. His face is put back together like a puzzle, and from then on he wants only one thing. In the series he is also Frank Castle's old friend from the Marines.",
+      ar: "رجل وسيم يعشق ما يراه في المرآة، إلى أن يلتقي المعاقب. يُعاد تركيب وجهه كقطع الأحجية، ولا يعود يريد إلا شيئًا واحدًا. وهو في المسلسل أيضًا صديق فرانك كاسل القديم من مشاة البحرية.",
+    },
+    related: [
+      { id: "punisher", kind: "enemy" },
+    ],
+  },
+  {
+    id: "ulysses-klaue",
+    nameEn: "Ulysses Klaue",
+    nameAr: "يوليسيس كلاو",
+    aliases: ["Ulysses Klaue", "Ulysses Klaw", "Klaue", "Klaw"],
+    category: "villain",
+    affiliation: [],
+    universe: ["mcu", "animation"],
+    species: "Human",
+    powers: [
+      {
+        en: "An arm that opens into a sonic cannon",
+        ar: "ذراع تنفتح فتصير مدفعًا صوتيًا",
+      },
+      { en: "Blasts that flip cars", ar: "دفعات تقلب السيارات" },
+      {
+        en: "Stole vibranium and lived to sell it",
+        ar: "سرق الفيبرانيوم وعاش ليبيعه",
+      },
+      { en: "Smuggles anything to anyone", ar: "يهرّب أي شيء لأي أحد" },
+      {
+        en: "Enjoys the chase far too much",
+        ar: "يستمتع بالمطاردة أكثر مما ينبغي",
+      },
+    ],
+    origin: {
+      en: "An arms dealer who got into Wakanda, stole its vibranium and got out alive. Wakanda has wanted him ever since. In the comics he goes further and becomes Klaw, a being made of solid sound.",
+      ar: "تاجر سلاح دخل واكاندا وسرق فيبرانيومها وخرج حيًا، وواكاندا تطلبه منذ ذلك اليوم. وهو في القصص المصوّرة يمضي أبعد، فيصير «كلاو»، كائنًا من صوت صلب.",
+    },
+    related: [
+      { id: "black-panther", kind: "enemy" },
+      { id: "tchaka", kind: "enemy" },
+      { id: "killmonger", kind: "ally" },
+      { id: "everett-ross", kind: "enemy" },
+      { id: "wkabi", kind: "enemy" },
+    ],
+  },
+  /* S.H.I.E.L.D. is the comics and Earth's Mightiest Heroes; the films have him in the FBI. */
+  {
+    id: "jimmy-woo",
+    nameEn: "Jimmy Woo",
+    nameAr: "جيمي وو",
+    aliases: ["Jimmy Woo", "James Woo"],
+    category: "supporting",
+    affiliation: ["S.H.I.E.L.D."],
+    universe: ["mcu", "animation"],
+    species: "Human",
+    powers: [
+      {
+        en: "Runs a case no one else believes in",
+        ar: "يتولى قضية لا يصدّقها غيره",
+      },
+      {
+        en: "Turns a crisis camp into a team",
+        ar: "يحوّل مخيّم الأزمة إلى فريق",
+      },
+      {
+        en: "Close-up magic, learned from Scott Lang",
+        ar: "خدع سحرية تعلّمها من سكوت لانغ",
+      },
+      { en: "Slips out of handcuffs", ar: "يتخلّص من الأصفاد" },
+      { en: "Never stops being polite", ar: "لا يتخلى عن لباقته أبدًا" },
+    ],
+    origin: {
+      en: "The FBI agent who had to keep Scott Lang inside his own house, and ended up asking him for the card trick. When a whole town in New Jersey goes missing, he is the one standing at the edge of it with a notepad.",
+      ar: "عميل المباحث الفيدرالية الذي كُلّف بإبقاء سكوت لانغ في بيته، فانتهى به الأمر يسأله عن خدعة الورق. وحين تختفي بلدة كاملة في نيوجيرسي، يكون هو الواقف على حدودها ومعه دفتر ملاحظات.",
+    },
+    related: [
+      { id: "ant-man", kind: "ally" },
+      { id: "monica-rambeau", kind: "ally" },
+      { id: "darcy-lewis", kind: "ally" },
+      { id: "scarlet-witch", kind: "ally" },
+    ],
+  },
+  {
+    id: "xialing",
+    nameEn: "Xialing",
+    nameAr: "شيالينغ",
+    aliases: ["Xialing", "Xu Xialing"],
+    category: "antihero",
+    affiliation: ["Ten Rings"],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      {
+        en: "A rope dart that strikes from across the room",
+        ar: "سهم حبلي يصيب من آخر القاعة",
+      },
+      {
+        en: "Taught herself what her brother was taught",
+        ar: "علّمت نفسها ما لُقّنه أخوها",
+      },
+      { en: "Beat Shang-Chi in the ring", ar: "هزمت شانغ تشي في الحلبة" },
+      {
+        en: "Built a fight club from nothing at sixteen",
+        ar: "أسست نادي قتال من الصفر في السادسة عشرة",
+      },
+      { en: "Rode a dragon into battle", ar: "خاضت المعركة على ظهر تنين" },
+    ],
+    origin: {
+      en: "Their father trained her brother and told her to stay out of the way. So she watched, practised alone at night, and left. By the time Shang-Chi finds her in Macau, she owns the building.",
+      ar: "درّب والدهما أخاها وأمرها أن تبتعد. فراحت تراقب وتتدرب وحدها ليلًا، ثم رحلت. وحين يعثر عليها شانغ تشي في ماكاو يكون المبنى كله ملكها.",
+    },
+    related: [
+      { id: "shang-chi", kind: "family" },
+      { id: "the-mandarin", kind: "family" },
+      { id: "wong", kind: "ally" },
+      { id: "trevor-slattery", kind: "ally" },
+    ],
+  },
+  {
+    id: "ravonna-renslayer",
+    nameEn: "Ravonna Renslayer",
+    nameAr: "رافونا رينسلاير",
+    aliases: ["Ravonna Renslayer", "Judge Renslayer", "Ravonna Lexus Renslayer"],
+    category: "villain",
+    affiliation: ["TVA"],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      {
+        en: "Sentences whole timelines from the bench",
+        ar: "تحكم على خطوط زمنية كاملة من منصتها",
+      },
+      { en: "Rose from hunter to judge", ar: "ترقّت من صيّادة إلى قاضية" },
+      { en: "Commands the TVA's soldiers", ar: "تقود جنود هيئة الزمن" },
+      {
+        en: "Prunes a target with a single touch",
+        ar: "تمحو هدفها بلمسة واحدة",
+      },
+      {
+        en: "Travels anywhere in time with a TemPad",
+        ar: "تنتقل إلى أي زمن بجهاز «تيم باد»",
+      },
+    ],
+    origin: {
+      en: "A judge of the Time Variance Authority, who worked her way up from the hunters. She believes in the Sacred Timeline and in the Time-Keepers, and in her friend Mobius up to a point. In the comics she is a princess whom Kang conquered a kingdom for.",
+      ar: "قاضية في هيئة الزمن بدأت صيّادة ثم ارتقت. تؤمن بالخط الزمني المقدّس وبحرّاس الزمن، وتؤمن بصديقها موبيوس إلى حد ما. وهي في القصص المصوّرة أميرة غزا كانغ مملكة من أجلها.",
+    },
+    related: [
+      { id: "mobius", kind: "ally" },
+      { id: "hunter-b-15", kind: "ally" },
+      { id: "loki", kind: "enemy" },
+      { id: "sylvie", kind: "enemy" },
+      { id: "kang", kind: "ally" },
+    ],
+  },
+  {
+    id: "hunter-b-15",
+    nameEn: "Hunter B-15",
+    nameAr: "الصيّادة بي-15",
+    aliases: ["Hunter B-15", "B-15"],
+    category: "hero",
+    affiliation: ["TVA"],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      {
+        en: "Slows a target to a sixteenth of its speed",
+        ar: "تبطئ هدفها إلى جزء من ستة عشر من سرعته",
+      },
+      { en: "Fights Loki hand to hand", ar: "تقاتل لوكي يدًا بيد" },
+      {
+        en: "Leads Minutemen into any century",
+        ar: "تقود رجال الدقيقة إلى أي قرن",
+      },
+      {
+        en: "A time stick that prunes on contact",
+        ar: "عصا زمنية تمحو ما تلمسه",
+      },
+      { en: "Speaks up when the truth is hard", ar: "تجهر بالحقيقة حين تصعب" },
+    ],
+    origin: {
+      en: "One of the best hunters in the Time Variance Authority, and the least impressed by Loki. She does her job without doubts, until someone shows her something she cannot forget.",
+      ar: "من أفضل صيّادي هيئة الزمن، وأقلّهم انبهارًا بلوكي. تؤدي عملها بلا شكوك، إلى أن يريها أحدهم شيئًا لا تستطيع نسيانه.",
+    },
+    related: [
+      { id: "mobius", kind: "ally" },
+      { id: "loki", kind: "ally" },
+      { id: "ravonna-renslayer", kind: "ally" },
+      { id: "ouroboros", kind: "ally" },
+    ],
+  },
+  {
+    id: "herbie",
+    nameEn: "H.E.R.B.I.E.",
+    nameAr: "هيربي",
+    aliases: ["H.E.R.B.I.E.", "HERBIE"],
+    category: "supporting",
+    affiliation: ["Fantastic Four"],
+    universe: ["mcu", "animation"],
+    species: "Artificial intelligence",
+    powers: [
+      { en: "Runs Reed Richards's lab", ar: "يدير مختبر ريد ريتشاردز" },
+      { en: "Cooks, cleans and pilots", ar: "يطبخ وينظّف ويقود المركبات" },
+      {
+        en: "Handles what would burn a human hand",
+        ar: "يمسك بما يحرق يد الإنسان",
+      },
+      {
+        en: "Works out a problem as fast as Reed",
+        ar: "يحلّ المسألة بسرعة ريد",
+      },
+      {
+        en: "Will be a very careful babysitter",
+        ar: "سيكون جليس أطفال شديد الحرص",
+      },
+    ],
+    origin: {
+      en: "A small robot who keeps the Fantastic Four's home and lab running, and has opinions about both. He was invented for the 1978 cartoon, which had no Human Torch, and was so well liked that the comics kept him.",
+      ar: "روبوت صغير يدير بيت الأربعة الرائعين ومختبرهم، وله رأي في الاثنين. ابتُكر لمسلسل الرسوم المتحركة عام 1978 الذي خلا من الشعلة البشرية، وأحبّه الناس حتى احتفظت به القصص المصوّرة.",
+    },
+    related: [
+      { id: "mister-fantastic", kind: "ally" },
+      { id: "invisible-woman", kind: "ally" },
+      { id: "the-thing", kind: "ally" },
+      { id: "human-torch", kind: "ally" },
+      { id: "franklin-richards", kind: "ally" },
+    ],
+  },
+  /* The Warriors Three and Skurge. */
+  {
+    id: "volstagg",
+    nameEn: "Volstagg",
+    nameAr: "فولستاغ",
+    aliases: ["Volstagg"],
+    category: "hero",
+    affiliation: ["Asgard"],
+    universe: ["mcu", "animation"],
+    species: "Asgardian",
+    powers: [
+      {
+        en: "Strength even other Asgardians respect",
+        ar: "قوة يحترمها الأسغارديون أنفسهم",
+      },
+      { en: "Swings an axe as heavy as a man", ar: "يلوّح بفأس في وزن رجل" },
+      {
+        en: "His bulk stops charges cold",
+        ar: "جسده الضخم يوقف أي هجوم في مكانه",
+      },
+      { en: "Lives for thousands of years", ar: "يعيش آلاف السنين" },
+      { en: "Eats like an army", ar: "يأكل ما يكفي جيشًا" },
+    ],
+    origin: {
+      en: "The largest of the Warriors Three, the loudest at the table and the first to the food. He has followed Thor into every bad idea since they were young, and has a wife and a great many children waiting at home.",
+      ar: "أضخم المحاربين الثلاثة، وأعلاهم صوتًا على المائدة وأولهم إلى الطعام. تبع ثور في كل فكرة سيئة منذ شبابهما، وتنتظره في البيت زوجة وأطفال كثيرون.",
+    },
+    related: [
+      { id: "thor", kind: "ally" },
+      { id: "sif", kind: "ally" },
+      { id: "fandral", kind: "ally" },
+      { id: "hogun", kind: "ally" },
+      { id: "loki", kind: "enemy" },
+    ],
+  },
+  {
+    id: "fandral",
+    nameEn: "Fandral",
+    nameAr: "فاندرال",
+    aliases: ["Fandral"],
+    category: "hero",
+    affiliation: ["Asgard"],
+    universe: ["mcu", "animation"],
+    species: "Asgardian",
+    powers: [
+      {
+        en: "The finest swordsman in Asgard, he says",
+        ar: "أمهر مبارز في أسغارد، على حد قوله",
+      },
+      {
+        en: "Quick enough to duel several at once",
+        ar: "سريع حتى إنه يبارز عدة خصوم معًا",
+      },
+      {
+        en: "Asgardian strength and stamina",
+        ar: "قوة أسغاردية وقدرة على التحمّل",
+      },
+      {
+        en: "Heals from wounds that kill mortals",
+        ar: "يتعافى من جراح تقتل البشر",
+      },
+      {
+        en: "Charm he uses as often as the blade",
+        ar: "جاذبية يستخدمها بقدر ما يستخدم سيفه",
+      },
+    ],
+    origin: {
+      en: "The dashing one of the Warriors Three: a blade in one hand, a smile ready, and a story about a lady for every scar. Thor's friend since boyhood, and never far behind him in a fight.",
+      ar: "أكثر المحاربين الثلاثة أناقة: سيف في يده وابتسامة جاهزة، ولكل ندبة عنده حكاية عن سيدة. صديق ثور منذ الصبا، ولا يتأخر عنه في معركة.",
+    },
+    related: [
+      { id: "thor", kind: "ally" },
+      { id: "sif", kind: "ally" },
+      { id: "volstagg", kind: "ally" },
+      { id: "hogun", kind: "ally" },
+      { id: "loki", kind: "enemy" },
+    ],
+  },
+  {
+    id: "hogun",
+    nameEn: "Hogun",
+    nameAr: "هوغون",
+    aliases: ["Hogun"],
+    category: "hero",
+    affiliation: ["Asgard"],
+    universe: ["mcu", "animation"],
+    species: "Vanir",
+    powers: [
+      { en: "A mace that breaks shields", ar: "صولجان يحطّم الدروع" },
+      { en: "Thrown blades that do not miss", ar: "نصال يرميها فلا تخطئ" },
+      {
+        en: "Vanir strength, equal to an Asgardian's",
+        ar: "قوة فانيرية تعادل قوة الأسغارديين",
+      },
+      {
+        en: "Reads an enemy before the first blow",
+        ar: "يقرأ خصمه قبل الضربة الأولى",
+      },
+      { en: "Says little, and means it", ar: "قليل الكلام، ويعني ما يقول" },
+    ],
+    origin: {
+      en: "The quiet one of the Warriors Three, called Hogun the Grim. He is not from Asgard but from Vanaheim, and fights for Thor because he chose to.",
+      ar: "الصامت بين المحاربين الثلاثة، ويلقّبونه هوغون العابس. ليس من أسغارد بل من فاناهايم، ويقاتل مع ثور لأنه اختار ذلك.",
+    },
+    related: [
+      { id: "thor", kind: "ally" },
+      { id: "sif", kind: "ally" },
+      { id: "volstagg", kind: "ally" },
+      { id: "fandral", kind: "ally" },
+      { id: "loki", kind: "enemy" },
+    ],
+  },
+  {
+    id: "skurge",
+    nameEn: "Skurge",
+    nameAr: "سكورج",
+    aliases: ["Skurge", "Executioner"],
+    category: "antivillain",
+    affiliation: ["Asgard"],
+    universe: ["mcu", "animation"],
+    species: "Asgardian",
+    powers: [
+      {
+        en: "Swings an axe forged for executions",
+        ar: "يلوّح بفأس صُنعت للإعدام",
+      },
+      {
+        en: "Fires two rifles at once, one in each hand",
+        ar: "يطلق النار ببندقيتين، واحدة في كل يد",
+      },
+      {
+        en: "Asgardian strength and stamina",
+        ar: "قوة أسغاردية وقدرة على التحمّل",
+      },
+      { en: "Opens the Bifrost", ar: "يفتح البايفروست" },
+      {
+        en: "Collects trophies from across the realms",
+        ar: "يجمع الغنائم من أنحاء العوالم",
+      },
+    ],
+    origin: {
+      en: "An Asgardian warrior who takes over the Bifrost while Heimdall is away and uses it to impress people. Then Hela arrives looking for an executioner. In the comics he is the Executioner, forever in love with the Enchantress.",
+      ar: "محارب أسغاردي يتولى البايفروست في غياب هيمدال ويستخدمه ليبهر الناس. ثم تصل هيلا وهي تبحث عن جلّاد. وهو في القصص المصوّرة «الجلّاد» الغارق أبدًا في حب الساحرة.",
+    },
+    related: [
+      { id: "hela", kind: "ally" },
+      { id: "thor", kind: "enemy" },
+      { id: "enchantress", kind: "ally" },
+      { id: "heimdall", kind: "enemy" },
+    ],
+  },
+  /* "Vanessa" is all the Deadpool films credit, and Blade credits his mother the same way. */
+  {
+    id: "vanessa-carlysle",
+    nameEn: "Vanessa Carlysle",
+    nameAr: "فانيسا كارلايل",
+    aliases: ["Vanessa", "Vanessa Carlysle", "Copycat"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["fox", "mcu"],
+    species: "Human",
+    powers: [
+      { en: "Out-jokes Deadpool", ar: "تغلب ديدبول في المزاح" },
+      { en: "Sees the man under the mask", ar: "ترى الرجل خلف القناع" },
+      {
+        en: "Quick with anything she can grab",
+        ar: "سريعة بأي شيء تصل إليه يدها",
+      },
+      { en: "Never waits to be rescued", ar: "لا تنتظر من ينقذها" },
+      {
+        en: "In the comics she is Copycat, a shapeshifter",
+        ar: "هي في القصص المصوّرة كوبي كات المتحوّلة",
+      },
+    ],
+    origin: {
+      en: "She met Wade Wilson in a bar full of mercenaries and won the argument about whose childhood was worse. She is the reason he does most of what he does, including the parts he should not.",
+      ar: "التقت ويد ويلسون في حانة تعجّ بالمرتزقة، وفازت عليه في جدال عن أسوأ طفولة. هي السبب وراء معظم ما يفعله، حتى ما لا ينبغي له أن يفعله.",
+    },
+    related: [
+      { id: "deadpool", kind: "family" },
+      { id: "ajax", kind: "enemy" },
+      { id: "blind-al", kind: "ally" },
+    ],
+    notIn: ["blade"],
+  },
+  {
+    id: "blind-al",
+    nameEn: "Blind Al",
+    nameAr: "بلايند آل",
+    aliases: ["Blind Al", "Althea"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["fox", "mcu"],
+    species: "Human",
+    powers: [
+      {
+        en: "Out-insults Deadpool, daily",
+        ar: "تغلب ديدبول في الشتائم كل يوم",
+      },
+      { en: "Handles a gun she cannot see", ar: "تستعمل مسدسًا لا تراه" },
+      {
+        en: "Puts flat-pack furniture together blind",
+        ar: "تركّب الأثاث الجاهز وهي لا تبصر",
+      },
+      { en: "Knows where everything is hidden", ar: "تعرف أين خُبّئ كل شيء" },
+      { en: "Afraid of nothing at her age", ar: "لا تخاف شيئًا في عمرها هذا" },
+    ],
+    origin: {
+      en: "Deadpool's elderly, blind flatmate, found through an advert. She builds his furniture, hears his confessions and gives back every insult with interest.",
+      ar: "عجوز كفيفة تشارك ديدبول السكن، وجدها عبر إعلان. تركّب أثاثه وتسمع اعترافاته، وتردّ له كل شتيمة ومعها فوائدها.",
+    },
+    related: [
+      { id: "deadpool", kind: "ally" },
+      { id: "dopinder", kind: "ally" },
+    ],
+  },
+  {
+    id: "dopinder",
+    nameEn: "Dopinder",
+    nameAr: "دوبيندر",
+    aliases: ["Dopinder"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["fox", "mcu"],
+    species: "Human",
+    powers: [
+      { en: "Gets a mercenary there on time", ar: "يوصل المرتزق في موعده" },
+      {
+        en: "Takes terrible advice and follows it",
+        ar: "يأخذ أسوأ النصائح ويعمل بها",
+      },
+      {
+        en: "Holds down a job nobody should have",
+        ar: "يثبت في وظيفة لا يتمناها أحد",
+      },
+      { en: "Endless courage, no training", ar: "شجاعة بلا حدود ولا تدريب" },
+      {
+        en: "Drives into the fight, not away from it",
+        ar: "يقود نحو المعركة لا بعيدًا عنها",
+      },
+    ],
+    origin: {
+      en: "A New York taxi driver who picked up Deadpool one morning and asked him about love. He was paid with a high five. He has wanted to be a hired killer ever since, and he would be very bad at it.",
+      ar: "سائق تاكسي في نيويورك أقلّ ديدبول ذات صباح وسأله عن الحب، وكانت الأجرة ضربة كفّ. ومنذ ذلك اليوم يحلم بأن يصير قاتلًا مأجورًا، ولن يجيد ذلك أبدًا.",
+    },
+    related: [
+      { id: "deadpool", kind: "ally" },
+      { id: "blind-al", kind: "ally" },
+    ],
+  },
+  /* A different man from Johnny Blaze, so a page of his own. */
+  {
+    id: "robbie-reyes",
+    nameEn: "Ghost Rider (Robbie Reyes)",
+    nameAr: "غوست رايدر (روبي رييس)",
+    aliases: ["Robbie Reyes", "Robbie Reyes / Ghost Rider"],
+    category: "antihero",
+    affiliation: ["Avengers", "Midnight Sons"],
+    universe: ["mcu", "marvel-tv"],
+    species: "Human host",
+    powers: [
+      {
+        en: "Took on Thor and Captain Marvel hand to hand",
+        ar: "نازل ثور وكابتن مارفل يدًا بيد",
+      },
+      {
+        en: "Drives the Hell Charger through anything",
+        ar: "يقود «هيل تشارجر» عبر أي شيء",
+      },
+      { en: "Hellfire that burns the soul", ar: "نار جحيم تحرق الروح" },
+      {
+        en: "Flaming chains and blades, called at will",
+        ar: "سلاسل ونصال مشتعلة يستدعيها متى شاء",
+      },
+      {
+        en: "Turns any vehicle into a machine from Hell",
+        ar: "يحوّل أي مركبة إلى آلة من الجحيم",
+      },
+      {
+        en: "Steps in and out of his car's shadow",
+        ar: "يعبر إلى سيارته ومنها أينما كانت",
+      },
+    ],
+    origin: {
+      en: "A young mechanic in East Los Angeles who raises his little brother alone. He borrowed a black car for a street race to win them a way out, and something was already sitting in it. The third famous Ghost Rider, and the only one on four wheels.",
+      ar: "ميكانيكي شاب في شرق لوس أنجلوس يربّي أخاه الصغير وحده. استعار سيارة سوداء لسباق شوارع يفوز به بمخرج لهما، وكان في السيارة من سبقه إليها. ثالث غوست رايدر مشهور، والوحيد على أربع عجلات.",
+    },
+    related: [
+      { id: "ghost-rider", kind: "ally" },
+      { id: "danny-ketch", kind: "ally" },
+      { id: "quake", kind: "ally" },
+      { id: "phil-coulson", kind: "ally" },
+      { id: "captain-marvel", kind: "ally" },
+    ],
+  },
+  {
+    id: "danny-ketch",
+    nameEn: "Ghost Rider (Danny Ketch)",
+    nameAr: "غوست رايدر (داني كيتش)",
+    aliases: ["Danny Ketch", "Daniel Ketch"],
+    category: "antihero",
+    affiliation: ["Midnight Sons"],
+    universe: ["mcu"],
+    species: "Human host",
+    powers: [
+      {
+        en: "A Penance Stare that returns every pain",
+        ar: "نظرة التكفير تعيد كل ألم سبّبه صاحبه",
+      },
+      { en: "Hellfire that burns the soul", ar: "نار جحيم تحرق الروح" },
+      {
+        en: "A chain that breaks into flying blades",
+        ar: "سلسلة تتفكك إلى نصال طائرة",
+      },
+      {
+        en: "A bike that rides up walls and over water",
+        ar: "دراجة تصعد الجدران وتسير على الماء",
+      },
+      {
+        en: "Wounds close as fast as they open",
+        ar: "جراحه تلتئم بسرعة ما تُفتح",
+      },
+      {
+        en: "Rises when innocent blood is spilled",
+        ar: "ينهض حين تُراق دماء بريئة",
+      },
+    ],
+    origin: {
+      en: "An ordinary young man from Brooklyn. He was hiding in a junkyard with his wounded sister when he touched a glowing medallion on an old motorcycle. The Ghost Rider of the 1990s, and later revealed to be Johnny Blaze's lost brother.",
+      ar: "شاب عادي من بروكلين. كان مختبئًا في ساحة خردة مع أخته الجريحة حين لمس ميدالية متوهجة على دراجة قديمة. هو غوست رايدر التسعينيات، وتبيّن لاحقًا أنه أخو جوني بليز المفقود.",
+    },
+    related: [
+      { id: "ghost-rider", kind: "family" },
+      { id: "robbie-reyes", kind: "ally" },
+      { id: "mephisto", kind: "enemy" },
+      { id: "blackheart", kind: "enemy" },
+      { id: "wolverine", kind: "ally" },
+      { id: "punisher", kind: "ally" },
+    ],
+  },
+  {
+    id: "mockingbird",
+    nameEn: "Mockingbird",
+    nameAr: "موكينغبيرد",
+    aliases: ["Mockingbird", "Bobbi Morse", "Barbara Morse"],
+    category: "hero",
+    affiliation: ["Avengers", "West Coast Avengers", "S.H.I.E.L.D."],
+    universe: ["mcu", "marvel-tv", "animation"],
+    species: "Enhanced human",
+    powers: [
+      {
+        en: "Twin battle staves that join into one",
+        ar: "عصوان قتاليتان تتّحدان في واحدة",
+      },
+      {
+        en: "A blend of super-soldier serum in her blood",
+        ar: "مزيج من مصل الجندي الخارق في دمها",
+      },
+      { en: "Dents steel with her bare hands", ar: "تبعج الفولاذ بيديها" },
+      { en: "Heals from wounds that should kill", ar: "تتعافى من جراح قاتلة" },
+      { en: "A doctorate in biology", ar: "دكتوراه في علم الأحياء" },
+      {
+        en: "Years undercover for S.H.I.E.L.D.",
+        ar: "سنوات من العمل السري لصالح شيلد",
+      },
+    ],
+    origin: {
+      en: "A biologist recruited by S.H.I.E.L.D. to remake the super-soldier serum, who turned out to be an even better spy. She married Hawkeye, helped him start the West Coast Avengers, and never needed him to save her.",
+      ar: "عالمة أحياء جنّدتها شيلد لإعادة صنع مصل الجندي الخارق، فتبيّن أنها جاسوسة أبرع. تزوجت هوك آي وساعدته على تأسيس منتقمي الساحل الغربي، ولم تحتج يومًا إلى أن ينقذها.",
+    },
+    related: [
+      { id: "hawkeye", kind: "family" },
+      { id: "phil-coulson", kind: "ally" },
+      { id: "quake", kind: "ally" },
+      { id: "nick-fury", kind: "ally" },
+      { id: "spider-woman", kind: "ally" },
+    ],
+  },
+  {
+    id: "hulkling",
+    nameEn: "Hulkling",
+    nameAr: "هالكلينغ",
+    aliases: ["Hulkling", "Teddy Altman", "Dorrek VIII"],
+    category: "hero",
+    affiliation: ["Young Avengers", "Avengers", "Kree", "Skrull"],
+    universe: ["mcu"],
+    species: "Kree-Skrull hybrid",
+    powers: [
+      {
+        en: "Strength from a Kree father, shape from a Skrull",
+        ar: "قوة من أبيه الكري وتحوّل من أمه السكرول",
+      },
+      { en: "Takes any form he can picture", ar: "يتخذ أي شكل يتخيّله" },
+      {
+        en: "Grows wings, claws and armoured skin",
+        ar: "تنبت له أجنحة ومخالب وجلد مدرّع",
+      },
+      {
+        en: "Wields Excelsior, a sword of star-metal",
+        ar: "يحمل «إكسلسيور»، سيف الإمبراطوريتين",
+      },
+      {
+        en: "Heals fast, even from surgery",
+        ar: "يتعافى سريعًا من أخطر الجراح",
+      },
+      {
+        en: "Emperor of the Kree and the Skrulls",
+        ar: "إمبراطور الكري والسكرول",
+      },
+    ],
+    origin: {
+      en: "Teddy Altman thought he was a mutant who could change shape, and joined the Young Avengers. He is really the son of a Kree hero and a Skrull princess, heir to two empires that hate each other. He is married to Wiccan.",
+      ar: "ظنّ تيدي ألتمان أنه متحوّل يغيّر شكله، فانضم إلى المنتقمين الشباب. والحقيقة أنه ابن بطل من الكري وأميرة من السكرول، ووريث إمبراطوريتين تكره إحداهما الأخرى. وهو زوج ويكان.",
+    },
+    related: [
+      { id: "wiccan", kind: "family" },
+      { id: "speed", kind: "ally" },
+      { id: "super-skrull", kind: "ally" },
+      { id: "kate-bishop", kind: "ally" },
+      { id: "eli-bradley", kind: "ally" },
+      { id: "captain-marvel", kind: "ally" },
+    ],
+  },
+  {
+    id: "ares",
+    nameEn: "Ares",
+    nameAr: "آريس",
+    aliases: ["Ares", "John Aaron"],
+    category: "antihero",
+    affiliation: ["Avengers", "Gods"],
+    universe: ["mcu"],
+    species: "Olympian",
+    powers: [
+      { en: "Lifts about seventy tons", ar: "يرفع نحو سبعين طنًا" },
+      { en: "Every weapon ever made, mastered", ar: "يتقن كل سلاح صُنع" },
+      {
+        en: "The god of war, with an army of the dead",
+        ar: "إله الحرب، ومعه جيش من الموتى",
+      },
+      { en: "Skin that turns bullets away", ar: "جلد يردّ الرصاص" },
+      { en: "Thousands of years of battle", ar: "آلاف السنين من المعارك" },
+      { en: "Does not age or fall ill", ar: "لا يشيخ ولا يمرض" },
+    ],
+    origin: {
+      en: "The Greek god of war, tired of his family. He quit Olympus to raise his son as a construction worker in New York. Tony Stark hired him for the Mighty Avengers because he wanted a Thor and a Wolverine in one man.",
+      ar: "إله الحرب الإغريقي وقد سئم عائلته. ترك أوليمبوس ليربّي ابنه، وعمل في البناء في نيويورك. ضمّه توني ستارك إلى المنتقمين لأنه أراد ثور ووولفرين في رجل واحد.",
+    },
+    related: [
+      { id: "zeus", kind: "family" },
+      { id: "hercules", kind: "family" },
+      { id: "sentry", kind: "enemy" },
+      { id: "iron-man", kind: "ally" },
+      { id: "green-goblin", kind: "ally" },
+    ],
+  },
+  /* Named in full because Betsy holds the title now, and her form is /psylocke/captain-britain. */
+  {
+    id: "captain-britain",
+    nameEn: "Captain Britain (Brian Braddock)",
+    nameAr: "كابتن بريطانيا (براين برادوك)",
+    aliases: ["Brian Braddock", "Captain Avalon"],
+    category: "hero",
+    affiliation: ["Avengers", "Illuminati", "S.H.I.E.L.D."],
+    universe: ["mcu"],
+    species: "Human hybrid",
+    powers: [
+      {
+        en: "Strength and flight fed by magic",
+        ar: "قوة وطيران يغذّيهما السحر",
+      },
+      {
+        en: "A force field that turns blades and bullets",
+        ar: "حقل طاقة يصدّ النصال والرصاص",
+      },
+      { en: "Draws power from Otherworld", ar: "يستمد قوته من العالم الآخر" },
+      {
+        en: "His suit carries that power anywhere",
+        ar: "بزّته تحمل تلك القوة معه أينما ذهب",
+      },
+      { en: "Wielded the sword Excalibur", ar: "حمل سيف إكسكاليبر" },
+      { en: "A trained physicist", ar: "فيزيائي متمرّس" },
+    ],
+    origin: {
+      en: "A shy physics student who was dying on a moor when Merlyn offered him a choice: the Amulet or the Sword. He chose the Amulet and became Britain's champion. He is Betsy Braddock's twin, helped found Excalibur, and later passed the name on to her.",
+      ar: "طالب فيزياء خجول كان يحتضر في أرض قفر حين خيّره ميرلين بين التميمة والسيف. اختار التميمة فصار بطل بريطانيا. وهو توأم بيتسي برادوك، شارك في تأسيس إكسكاليبر، ثم سلّمها الاسم لاحقًا.",
+    },
+    related: [
+      { id: "psylocke", kind: "family" },
+      { id: "jamie-braddock", kind: "family" },
+      { id: "nightcrawler", kind: "ally" },
+      { id: "kitty-pryde", kind: "ally" },
+      { id: "rachel-summers", kind: "ally" },
+      { id: "mad-jim-jaspers", kind: "enemy" },
+      { id: "black-knight", kind: "ally" },
+    ],
+  },
+  {
+    id: "daken",
+    nameEn: "Daken",
+    nameAr: "داكن",
+    aliases: ["Daken", "Akihiro"],
+    category: "antivillain",
+    affiliation: ["X-Factor", "X-Force", "Brotherhood", "Alpha Flight"],
+    universe: ["mcu"],
+    species: "Mutant",
+    powers: [
+      { en: "Heals like his father, Wolverine", ar: "يتعافى مثل أبيه وولفرين" },
+      {
+        en: "Two bone claws on top, one under the wrist",
+        ar: "مخلبان من العظم فوق يده وثالث تحت معصمه",
+      },
+      {
+        en: "Scents that change how people feel",
+        ar: "روائح تبدّل مشاعر من حوله",
+      },
+      { en: "Senses as sharp as an animal's", ar: "حواس حادة كحواس الحيوان" },
+      {
+        en: "Fought for decades, looks thirty",
+        ar: "قاتل عقودًا ويبدو في الثلاثين",
+      },
+      { en: "Beat the Punisher to pieces", ar: "قطّع المعاقب إربًا" },
+    ],
+    origin: {
+      en: "Wolverine's son, taken before he was born and raised to hate him. For years he wore his father's costume to ruin his father's name. It took a very long time, and a sister, to make him want something else.",
+      ar: "ابن وولفرين، انتُزع قبل أن يولد ونشأ على كراهيته. لبس بزّة أبيه سنوات ليلطّخ اسمه. واحتاج إلى وقت طويل جدًا، وإلى أخت، كي يريد شيئًا آخر.",
+    },
+    related: [
+      { id: "wolverine", kind: "family" },
+      { id: "x-23", kind: "family" },
+      { id: "punisher", kind: "enemy" },
+      { id: "sabretooth", kind: "enemy" },
+      { id: "winter-soldier", kind: "enemy" },
+      { id: "green-goblin", kind: "ally" },
+    ],
+  },
+  {
+    id: "stryfe",
+    nameEn: "Stryfe",
+    nameAr: "سترايف",
+    aliases: ["Stryfe"],
+    category: "villain",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Mutant",
+    powers: [
+      {
+        en: "Cable's telekinesis with nothing holding it back",
+        ar: "تحريك عن بُعد كقوة كايبل بلا قيد",
+      },
+      {
+        en: "Telepathy he ranks third on Earth",
+        ar: "تخاطر يعدّه الثالث على الأرض",
+      },
+      { en: "Shields that stop whole teams", ar: "دروع طاقة توقف فرقًا كاملة" },
+      {
+        en: "Bladed armour and future weapons",
+        ar: "درع ذو شفرات وأسلحة من المستقبل",
+      },
+      { en: "Released the Legacy Virus", ar: "أطلق فيروس الإرث" },
+      { en: "Moves through time", ar: "ينتقل عبر الزمن" },
+    ],
+    origin: {
+      en: "A clone of Cable, made in the far future in case the boy died. Apocalypse stole him and raised him as an heir. He has the same face and the same powers without the virus eating them, and he blames everyone in the Summers family.",
+      ar: "نسخة مستنسخة من كايبل، صُنعت في المستقبل البعيد تحسّبًا لموت الصبي. سرقه أبوكاليبس وربّاه وريثًا له. له الوجه نفسه والقوى نفسها من دون الفيروس الذي ينهشها، ويلوم آل سمرز جميعًا.",
+    },
+    related: [
+      { id: "cable", kind: "enemy" },
+      { id: "apocalypse", kind: "enemy" },
+      { id: "cyclops", kind: "enemy" },
+      { id: "jean-grey", kind: "enemy" },
+      { id: "bishop", kind: "enemy" },
+      { id: "madelyne-pryor", kind: "family" },
+    ],
+  },
+  {
+    id: "lilandra",
+    nameEn: "Lilandra",
+    nameAr: "ليلاندرا",
+    aliases: ["Lilandra", "Empress Lilandra", "Lilandra Neramani"],
+    category: "hero",
+    affiliation: ["Shi'ar"],
+    universe: ["mcu", "fox", "animation"],
+    species: "Alien",
+    powers: [
+      {
+        en: "Commands the Shi'ar Imperial Guard",
+        ar: "تأمر الحرس الإمبراطوري للشيعار",
+      },
+      {
+        en: "Rules a galaxy of conquered worlds",
+        ar: "تحكم مجرة من العوالم الخاضعة",
+      },
+      {
+        en: "A mind bonded to Charles Xavier's",
+        ar: "عقل مرتبط بعقل تشارلز زافيير",
+      },
+      {
+        en: "Trained in the Shi'ar arts of combat",
+        ar: "متدربة على فنون القتال الشيعارية",
+      },
+      {
+        en: "Stronger and tougher than a human",
+        ar: "أقوى من البشر وأشدّ احتمالًا",
+      },
+    ],
+    origin: {
+      en: "A princess who rebelled when her mad brother D'Ken tried to use the M'Kraan Crystal, and called across the galaxy for help. The mind that answered was Charles Xavier's. She became Majestrix of the Shi'ar, and the love of his life.",
+      ar: "أميرة تمرّدت حين حاول أخوها المجنون دكين استخدام بلورة مكران، وأطلقت نداء عبر المجرة. فأجابها عقل تشارلز زافيير. صارت إمبراطورة الشيعار، وحب حياته.",
+    },
+    related: [
+      { id: "professor-x", kind: "family" },
+      { id: "gladiator", kind: "ally" },
+      { id: "vulcan", kind: "enemy" },
+      { id: "cyclops", kind: "ally" },
+      { id: "phoenix", kind: "enemy" },
+    ],
+  },
+  {
+    id: "mojo",
+    nameEn: "Mojo",
+    nameAr: "موجو",
+    aliases: ["Mojo"],
+    category: "villain",
+    affiliation: [],
+    universe: ["fox", "mcu", "animation"],
+    species: "Mojoworlder",
+    powers: [
+      {
+        en: "Rules a dimension that runs on television",
+        ar: "يحكم بُعدًا يقوم على التلفاز",
+      },
+      {
+        en: "Grows stronger as his ratings rise",
+        ar: "تزداد قوته كلما ارتفع عدد مشاهديه",
+      },
+      {
+        en: "Magic bolts and mind control",
+        ar: "دفعات سحرية وسيطرة على العقول",
+      },
+      {
+        en: "His presence alone kills living things",
+        ar: "حضوره وحده يقتل الأحياء",
+      },
+      {
+        en: "A walking platform bristling with weapons",
+        ar: "منصة تمشي به وتعجّ بالأسلحة",
+      },
+      {
+        en: "Turns heroes into shows they cannot leave",
+        ar: "يحبس الأبطال في برامج لا مخرج منها",
+      },
+    ],
+    origin: {
+      en: "A spineless tyrant in every sense, who rules the Mojoverse from a mechanical platform and lives for viewing figures. Nothing rates like the X-Men, so he keeps kidnapping them.",
+      ar: "طاغية بلا عمود فقري بكل معنى الكلمة، يحكم عالم موجو من فوق منصة آلية ويعيش لأرقام المشاهدة. ولا شيء يجذب المشاهدين مثل الإكس مِن، فلا يكفّ عن خطفهم.",
+    },
+    related: [
+      { id: "longshot", kind: "enemy" },
+      { id: "dazzler", kind: "enemy" },
+      { id: "psylocke", kind: "enemy" },
+      { id: "wolverine", kind: "enemy" },
+      { id: "shatterstar", kind: "enemy" },
+    ],
+  },
+  /* Mary Walker in Iron Fist, Typhoid in Elektra. */
+  {
+    id: "typhoid-mary",
+    nameEn: "Typhoid Mary",
+    nameAr: "تايفويد ماري",
+    aliases: ["Typhoid Mary", "Mary Walker", "Typhoid"],
+    category: "antivillain",
+    affiliation: ["The Hand"],
+    universe: ["defenders", "legacy"],
+    species: "Mutant",
+    powers: [
+      {
+        en: "Sets fire to whatever she looks at",
+        ar: "تشعل النار في ما تنظر إليه",
+      },
+      { en: "Throws blades with her mind", ar: "تقذف النصال بعقلها" },
+      { en: "Puts weak minds to sleep", ar: "تنوّم العقول الضعيفة" },
+      { en: "Fights Daredevil as an equal", ar: "تقاتل ديرديفل ندًّا لند" },
+      {
+        en: "Changes her very heartbeat with each self",
+        ar: "يتبدّل حتى نبض قلبها مع كل شخصية",
+      },
+      {
+        en: "Skilled with a machete in each hand",
+        ar: "بارعة بساطور في كل يد",
+      },
+    ],
+    origin: {
+      en: "Three people share her: gentle Mary, wild Typhoid and brutal Bloody Mary. The Kingpin hired Typhoid to break Daredevil's heart, while Mary was falling in love with him. Neither knew what the other was doing.",
+      ar: "يتقاسمها ثلاثة: ماري الوديعة، وتايفويد الجامحة، وماري الدموية القاسية. استأجر كينغ بن تايفويد لتحطّم قلب ديرديفل، بينما كانت ماري تقع في حبه. ولم تكن أيّ منهما تعرف ما تفعله الأخرى.",
+    },
+    related: [
+      { id: "daredevil", kind: "enemy" },
+      { id: "kingpin", kind: "family" },
+      { id: "elektra", kind: "enemy" },
+      { id: "iron-fist", kind: "enemy" },
+      { id: "deadpool", kind: "ally" },
+      { id: "davos", kind: "ally" },
+    ],
+  },
+  {
+    id: "count-nefaria",
+    nameEn: "Count Nefaria",
+    nameAr: "الكونت نيفاريا",
+    aliases: ["Count Nefaria", "Luchino Nefaria"],
+    category: "villain",
+    affiliation: ["Maggia"],
+    universe: ["mcu"],
+    species: "Human mutate",
+    powers: [
+      {
+        en: "Held off a whole Avengers line-up alone",
+        ar: "صمد وحده أمام تشكيلة كاملة من المنتقمين",
+      },
+      {
+        en: "Three villains' powers, a hundred times over",
+        ar: "قوى ثلاثة أشرار مضاعفة مئة مرة",
+      },
+      {
+        en: "A body of ionic energy that needs no air",
+        ar: "جسد من طاقة أيونية لا يحتاج إلى هواء",
+      },
+      { en: "Traded blows with Thor", ar: "تبادل الضربات مع ثور" },
+      {
+        en: "Lasers from his eyes, and flight",
+        ar: "أشعة من عينيه وقدرة على الطيران",
+      },
+      { en: "Drains other ionic beings", ar: "يمتص طاقة الكائنات الأيونية" },
+    ],
+    origin: {
+      en: "An Italian nobleman with a cape, a fortune and a seat at the head of the Maggia. He paid a scientist to give him the powers of three other villains, multiplied. Then he set out to ask Thor how it feels to be a god.",
+      ar: "نبيل إيطالي له عباءة وثروة ومقعد على رأس الماجيا. دفع لعالِم كي يمنحه قوى ثلاثة أشرار آخرين مضاعفة. ثم خرج يسأل ثور عن شعور المرء بأن يكون إلهًا.",
+    },
+    related: [
+      { id: "madame-masque", kind: "family" },
+      { id: "wonder-man", kind: "enemy" },
+      { id: "thor", kind: "enemy" },
+      { id: "iron-man", kind: "enemy" },
+      { id: "moon-knight", kind: "enemy" },
+      { id: "thunderbird", kind: "enemy" },
+    ],
+  },
+  {
+    id: "graviton",
+    nameEn: "Graviton",
+    nameAr: "غرافيتون",
+    aliases: ["Graviton", "Franklin Hall"],
+    category: "villain",
+    affiliation: [],
+    universe: ["mcu", "marvel-tv", "animation"],
+    species: "Human mutate",
+    powers: [
+      {
+        en: "Controls gravity across the whole planet",
+        ar: "يتحكم في الجاذبية على الكوكب كله",
+      },
+      { en: "Lifted a city into the sky", ar: "رفع مدينة إلى السماء" },
+      {
+        en: "Crushes a team without touching it",
+        ar: "يسحق فريقًا كاملًا دون أن يلمسه",
+      },
+      { en: "Flies, and holds others down", ar: "يطير ويثبّت غيره على الأرض" },
+      {
+        en: "Force fields that bent Thor's hammer away",
+        ar: "حقول طاقة تحرف مطرقة ثور",
+      },
+      {
+        en: "Pins the Avengers under their own weight",
+        ar: "يثقل المنتقمين بأوزانهم",
+      },
+    ],
+    origin: {
+      en: "Doctor Franklin Hall's teleportation experiment blew up and mixed him with the particles that carry gravity. He tried to hide what he could do for about a day. The Avengers have never beaten him by being stronger.",
+      ar: "انفجرت تجربة الدكتور فرانكلين هول للانتقال الآني فامتزج بالجسيمات التي تحمل الجاذبية. حاول إخفاء ما يقدر عليه يومًا أو نحوه. ولم يهزمه المنتقمون قط بأن يكونوا أقوى منه.",
+    },
+    related: [
+      { id: "thor", kind: "enemy" },
+      { id: "iron-man", kind: "enemy" },
+      { id: "blue-marvel", kind: "enemy" },
+      { id: "quake", kind: "enemy" },
+      { id: "phil-coulson", kind: "enemy" },
+    ],
+  },
   /* "karen" is the A.I. in Spider-Man's suit. */
   {
     id: "karen-page",
@@ -15737,7 +17048,10 @@ const antagonists: CharacterDraft[] = [
       en: "An actor with real powers auditioning to play someone with fake ones, in a town that cannot tell the difference and would rather not find out.",
       ar: "ممثل يملك قدرات حقيقية، يتقدّم لتجربة أداء دور بطل قدراته مزيّفة، في مدينة لا تميّز بين الاثنين ولا ترغب في أن تعرف.",
     },
-    related: [{ id: "iron-man", kind: "ally" }],
+    related: [
+      { id: "iron-man", kind: "ally" },
+      { id: "count-nefaria", kind: "enemy" },
+    ],
   },
   {
     id: "obadiah-stane",
@@ -17761,6 +19075,7 @@ const namedMutants: CharacterDraft[] = [
     related: [
       { id: "professor-x", kind: "ally" },
       { id: "wolverine", kind: "ally" },
+      { id: "captain-britain", kind: "family" },
     ],
   },
   {
@@ -20294,7 +21609,10 @@ const heralds: CharacterDraft[] = [
       en: "The commander of the Shi'ar Imperial Guard, whose strength rises and falls with his own conviction, and who has carried out orders he disagreed with because the empire asked.",
       ar: "قائد الحرس الإمبراطوري للشيعار، تعلو قوته وتهبط مع يقينه، وقد نفّذ أوامر لا يوافق عليها لأن الإمبراطورية طلبت ذلك.",
     },
-    related: [{ id: "professor-x", kind: "enemy" }],
+    related: [
+      { id: "professor-x", kind: "enemy" },
+      { id: "lilandra", kind: "ally" },
+    ],
   },
   {
     id: "hyperion",
@@ -22075,7 +23393,10 @@ const mutantsE: CharacterDraft[] = [
       en: "A rebel bred in an entertainment dimension to be a television star, whose luck works only when his motives are clean. He is not a mutant, which the roster marks and which the corpus keeps.",
       ar: "متمرّد استُولد في بُعد للترفيه ليكون نجمًا تلفزيونيًا، ولا يحالفه الحظ إلا إذا صفت نيّته. وهو ليس متحوّلًا، وهذا ما تشير إليه القائمة ويثبته هذا السجل.",
     },
-    related: [{ id: "dazzler", kind: "ally" }],
+    related: [
+      { id: "dazzler", kind: "ally" },
+      { id: "mojo", kind: "enemy" },
+    ],
   },
   {
     id: "lockheed",
@@ -24721,7 +26042,10 @@ const mutantsF: CharacterDraft[] = [
       en: "Betsy and Brian Braddock's brother, an Omega-level reality manipulator who sees the world as knotted strings and lost his mind somewhere in the untangling.",
       ar: "أخو بيتسي وبراين برادوك، يتلاعب بالواقع بقدرة من مستوى أوميغا، ويرى العالم خيوطًا معقودة، وقد أضاع عقله في مكان ما وهو يفكّها.",
     },
-    related: [{ id: "psylocke", kind: "family" }],
+    related: [
+      { id: "psylocke", kind: "family" },
+      { id: "captain-britain", kind: "family" },
+    ],
   },
 ];
 
@@ -27011,6 +28335,7 @@ const spiderLast: CharacterDraft[] = [
     related: [
       { id: "kingpin", kind: "ally" },
       { id: "iron-man", kind: "enemy" },
+      { id: "count-nefaria", kind: "family" },
     ],
   },
 ];
@@ -29106,7 +30431,10 @@ const squadVillains: CharacterDraft[] = [
       en: "An Asgardian sorceress who learned early that being wanted is a kind of power, and has never once been talked out of using it.",
       ar: "ساحرة أسغاردية أدركت مبكرًا أن الرغبة فيها ضرب من القوة، ولم يفلح أحد يومًا في إقناعها بالتخلي عن استعمالها.",
     },
-    related: [{ id: "thor", kind: "enemy" }],
+    related: [
+      { id: "thor", kind: "enemy" },
+      { id: "skurge", kind: "ally" },
+    ],
   },
 ];
 
