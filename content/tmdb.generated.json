@@ -57810,7 +57810,7 @@
     "tmdbId": 1482,
     "tmdbType": "tv",
     "releaseDate": "1967-09-09",
-    "runtimeMin": 439,
+    "runtimeMin": 1094,
     "episodes": [
       {
         "season": 1,
@@ -58077,6 +58077,279 @@
         "name": "Trick or Treachery",
         "still": "/7flNm4QMZw0P9U3CO7BRYUaS4fs.jpg",
         "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "The Origin of Spiderman",
+        "still": "/p29NWegVgUsHkskSDSeZVgDmxF2.jpg",
+        "runtime": 21
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "King Pinned",
+        "still": "/4hhXlqTINFkf0afzQctndbZ4GyQ.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "Swing City",
+        "still": "/6SMdxHept5gByLEK5MidIMKPEb8.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "Criminals in the Clouds",
+        "still": "/gJVbIT28rxVTu0Tr6TUVcSnm8IR.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "Menace from the Bottom of the World",
+        "still": "/mAh5Y73df3KX4a347uRFrMyskBN.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "Diamond Dust",
+        "still": "/i6eCAi5uc9u8pNDbCWx0M4uZnof.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "Spiderman Battles the Molemen",
+        "still": "/grYgC6YcXhfU2Gsc26uI1DQ20Lf.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "Phantom from the Depths of Time",
+        "still": "/8pK3it86NTRUfqykMeJ7ULrDqxH.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "name": "The Evil Sorcerer",
+        "still": "/7jKkmWQNtF6i5tKVKXbVOVe8MVc.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "name": "Vine",
+        "still": "/pI1TqYba2b76mi4jiGP3piFJvEb.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "name": "Pardo Presents",
+        "still": "/kb7C2aHlmhcj20wzvJ73DRA86PQ.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "name": "Cloud City of Gold",
+        "still": "/zfvw5FeAFDhBGd8cCtsR06yZRts.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "name": "Neptune's Nose Cone",
+        "still": "/9NZX05a58qrVRu0MUjnjFVrGbMi.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 2,
+        "number": 14,
+        "name": "Home",
+        "still": "/3oNyFDAbhEGoMghU6AHPGEpNSwA.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 2,
+        "number": 15,
+        "name": "Blotto",
+        "still": "/6NMRI6UCbXiLZ4W7AwphUjSJyG.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 2,
+        "number": 16,
+        "name": "Thunder Rumble",
+        "still": "/jf0F88LW0MSK8uRJwUeorZoy93t.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 2,
+        "number": 17,
+        "name": "Spiderman Meets Skyboy",
+        "still": "/npFGDO9XooK4cW7GxvZog4yYqrS.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 2,
+        "number": 18,
+        "name": "Cold Storage",
+        "still": "/5QxmsPLR50d54OF3tHFC2eBBl8W.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 2,
+        "number": 19,
+        "name": "To Cage a Spider",
+        "still": "/yi6AfTVBeqhWZqReQyshg8VvcGB.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 1,
+        "name": "The Winged Thing",
+        "still": "/8eNpaUvzxeXmM76x03AvjmNpAaT.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 2,
+        "name": "Conner's Reptiles",
+        "still": "/bQwrfZQjMpMFQl168DACFRlwxo8.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 3,
+        "name": "Trouble With Snow",
+        "still": "/9hTpZ8OJqmrmFW9oXbqkiyUU9d5.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 4,
+        "name": "Spiderman Vs. Desperado",
+        "still": "/seDVQYeqGDJTuXkTOADOHQhrc5N.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 5,
+        "name": "Sky Harbor",
+        "still": "/vvl9l4fFg4DDGG9yRJjBfi0jsgZ.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 6,
+        "name": "The Big Brainwasher",
+        "still": "/4XASwHWlea70mnaGel15PMITRKx.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 7,
+        "name": "The Vanishing Doctor Vespasian",
+        "still": "/v8fadJ6bGVdtnInCGYyEqJn4avS.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 8,
+        "name": "The Scourge of the Scarf",
+        "still": "/3TRMHbqZgox8KDh3RYe0MlzTV0H.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 9,
+        "name": "Super Swami",
+        "still": "/kqzVmDGKxVqBf0kz8soez6NuEC8.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 10,
+        "name": "The Birth of Micro Man",
+        "still": "/bFgccxphliUA1qX4DxcyHU5ISsf.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 11,
+        "name": "Knight Must Fall",
+        "still": "/detcdHcgv5d1CnmotReBjhkirT6.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 12,
+        "name": "The Devious Dr. Dumpty",
+        "still": "/vV43UmaC9kHl0nE3gucy4zCaQjb.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 13,
+        "name": "Up from Nowhere",
+        "still": "/fBbPkEhDuRTLwqkEujOsrDCyNxC.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 14,
+        "name": "Rollarama",
+        "still": "/hC6o8AESNFNNdYJ4mXd3Si5F4BI.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 15,
+        "name": "Rhino",
+        "still": "/iexU1V50NNzzLI8B2ZRhvrMC1yX.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 16,
+        "name": "The Madness of Mysterio",
+        "still": "/bcP0SQ0qLkN6iKD4PIkR2ILepzf.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 17,
+        "name": "Revolt in the Fifth Dimension",
+        "still": "/zAm0zZj9mwa07pG7fstCrERofXL.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 18,
+        "name": "Specialists and Slaves",
+        "still": "/8enGF8QiWHTHFUGeZGmvYsI3VhK.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 19,
+        "name": "Down to Earth",
+        "still": "/8Ku9b5xGRfoRx32yhvaKCb00q7H.jpg",
+        "runtime": 15
+      },
+      {
+        "season": 3,
+        "number": 20,
+        "name": "Trip to Tomorrow",
+        "still": "/6z75SfktfOM0o1xCS1lRSkVLCUf.jpg",
+        "runtime": 15
       }
     ],
     "posterPath": "/y85QOYMhcZsEfHbrntBv5SZXH1w.jpg",
@@ -58124,7 +58397,7 @@
       },
       {
         "actor": "Paul Kligman",
-        "actorPhoto": null,
+        "actorPhoto": "/5ca4ROVyr07iA9ZZIoz8jcQ7jYa.jpg",
         "character": "J. Jonah Jameson (voice)"
       },
       {
@@ -58134,12 +58407,12 @@
       },
       {
         "actor": "Alfie Scopp",
-        "actorPhoto": null,
+        "actorPhoto": "/y9EXbtXpY9MgkJOUz60JyZmDiGI.jpg",
         "character": "Artie (voice) (uncredited)"
       },
       {
         "actor": "Billie Mae Richards",
-        "actorPhoto": null,
+        "actorPhoto": "/mnFyJ80WVBOBZf5qyHtBP4irmgM.jpg",
         "character": "Paperboy (voice) (uncredited)"
       },
       {
@@ -58370,7 +58643,7 @@
     "tmdbId": 4552,
     "tmdbType": "tv",
     "releaseDate": "1978-04-05",
-    "runtimeMin": 232,
+    "runtimeMin": 610,
     "episodes": [
       {
         "season": 1,
@@ -58406,6 +58679,62 @@
         "name": "Escort to Danger",
         "still": "/Aq1x5pnk9KXcUXhAQonVt1zv8lo.jpg",
         "runtime": 46
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "The Captive Tower",
+        "still": "/gJBNCAsbxjcXGj8COi95JQr5kPo.jpg",
+        "runtime": 46
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "A Matter of State",
+        "still": "/fsLMD3yYqBkxXBKBgz7PT2WXq1F.jpg",
+        "runtime": 48
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "The Con Caper",
+        "still": "/yz5IVWapl1yxLVlVCLuyZ2uAxMu.jpg",
+        "runtime": 47
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "The Kirkwood Haunting",
+        "still": "/uH5aI5QvfY3gyhFgWXc05oNwWax.jpg",
+        "runtime": 47
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "Photo Finish",
+        "still": "/t648jG3sHiiMqbe9vUBBgc9u8fr.jpg",
+        "runtime": 47
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "Wolfpack",
+        "still": "/klSrERhBlWOBSMbEZmxwX0qozXf.jpg",
+        "runtime": 47
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "The Chinese Web (1)",
+        "still": "/5abThargVaIASYKghMybNTHJmKF.jpg",
+        "runtime": 48
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "The Chinese Web (2)",
+        "still": "/73Ka9xo2ETzhQvJ1y2cKFTDsrml.jpg",
+        "runtime": 48
       }
     ],
     "posterPath": "/kUTCJhSnH3Dt0KVzcQp8DnbmsjN.jpg",
@@ -58449,6 +58778,11 @@
         "character": "Rita Conway"
       },
       {
+        "actor": "Ellen Bry",
+        "actorPhoto": "/hXay7n5gTLFep5JcfpnIYyGmwMk.jpg",
+        "character": "Julie Masters"
+      },
+      {
         "actor": "Michael Pataki",
         "actorPhoto": "/sBhGgVS3o8oWiD85lmh4W3n15OK.jpg",
         "character": "Captain Barbera"
@@ -58457,6 +58791,56 @@
         "actor": "JoAnna Cameron",
         "actorPhoto": "/fmwrNgd7Jrs26EvnOrRxeIarIBf.jpg",
         "character": "Gale Hoffman"
+      },
+      {
+        "actor": "Benson Fong",
+        "actorPhoto": "/4NBsPZcoERIJNvMqJN6lyO7gm87.jpg",
+        "character": "Min Lo Chan"
+      },
+      {
+        "actor": "Richard Erdman",
+        "actorPhoto": "/xcG7hxTE6LEWD12f5axrqjIOCxd.jpg",
+        "character": "Mr. Zeider"
+      },
+      {
+        "actor": "Ted Danson",
+        "actorPhoto": "/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg",
+        "character": "Maj. Collings"
+      },
+      {
+        "actor": "Myron Healey",
+        "actorPhoto": "/fBokJvil9CnupCjfrBylnWmYyjB.jpg",
+        "character": "Lt. Olson"
+      },
+      {
+        "actor": "John Milford",
+        "actorPhoto": "/ii3TWeydkcRO3UboUhjpcdH599P.jpg",
+        "character": "Prof. Roderick Dent/Jonathan Fleming"
+      },
+      {
+        "actor": "Anthony Charnota",
+        "actorPhoto": "/yeTSqc9UEdZX2eP0GyJhwyi8PjZ.jpg",
+        "character": "Quinn"
+      },
+      {
+        "actor": "Hagan Beggs",
+        "actorPhoto": "/vLoBnb5QY6yphz12N9QeKaujp1l.jpg",
+        "character": "Evans"
+      },
+      {
+        "actor": "George Cheung",
+        "actorPhoto": "/kUXxjH3tyxbiiTqDcqoXbuTTFGM.jpg",
+        "character": "Dr. Pai"
+      },
+      {
+        "actor": "Tony Clark",
+        "actorPhoto": null,
+        "character": "Joe"
+      },
+      {
+        "actor": "Rosalind Chao",
+        "actorPhoto": "/ejUMD59T6txpKmNqIBroXBjyDHx.jpg",
+        "character": "Emily Chan"
       },
       {
         "actor": "Madeleine Stowe",
@@ -58512,6 +58896,61 @@
         "actor": "Danna Hansen",
         "actorPhoto": null,
         "character": "Miss Galaxy Beauty Pageant Director"
+      },
+      {
+        "actor": "Dolph Sweet",
+        "actorPhoto": "/wDQZk5M9uqTs0sKPS0TpfXaikI6.jpg",
+        "character": "Ben Sorgenson"
+      },
+      {
+        "actor": "Gavan O'Herlihy",
+        "actorPhoto": "/eMSGX3288RWuxTaENQRg8NBXmb9.jpg",
+        "character": "David"
+      },
+      {
+        "actor": "Will Seltzer",
+        "actorPhoto": "/gffBUQIC2WJaPaTka8UZ5pebExr.jpg",
+        "character": "Art"
+      },
+      {
+        "actor": "George Petrie",
+        "actorPhoto": "/68jl4QHsNFeBoTQwp6xLMaHChha.jpg",
+        "character": "Defense Lawyer"
+      },
+      {
+        "actor": "Tom Stewart",
+        "actorPhoto": null,
+        "character": "Judge H. Rasner"
+      },
+      {
+        "actor": "Joseph G. Medalis",
+        "actorPhoto": "/mDjhNNvHS3yQ2bdU2uO6aFz7DTc.jpg",
+        "character": "Doctor Stillwell"
+      },
+      {
+        "actor": "Robert Miano",
+        "actorPhoto": "/5kVa6TValftXzWjWX8JZzJepHD0.jpg",
+        "character": "Assault Team Bravo Member"
+      },
+      {
+        "actor": "Ted Noose",
+        "actorPhoto": null,
+        "character": "Brandon"
+      },
+      {
+        "actor": "Terrence E. McNally",
+        "actorPhoto": "/o4aMgMtTVL0AYKxkKvzl1587eb2.jpg",
+        "character": "Hypnotist"
+      },
+      {
+        "actor": "Allan Arbus",
+        "actorPhoto": "/tsQdkA9Fm7sVvvBt6C8StnLtkJr.jpg",
+        "character": "George Hanson"
+      },
+      {
+        "actor": "Bill Giorgio",
+        "actorPhoto": null,
+        "character": "Security Guard"
       }
     ],
     "authors": [],
@@ -58526,7 +58965,7 @@
     "tmdbId": 648,
     "tmdbType": "tv",
     "releaseDate": "1977-11-04",
-    "runtimeMin": 790,
+    "runtimeMin": 5025,
     "episodes": [
       {
         "season": 1,
@@ -58611,6 +59050,496 @@
         "name": "The Waterfront Story",
         "still": "/xCkynbjeAdNQXRz6SlOwrISNaM2.jpg",
         "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "Married",
+        "still": "/zn1ogNk2vHr4F4HMoD7RnGXWx2K.jpg",
+        "runtime": 95
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "The Antowuk Horror",
+        "still": "/jpyHydlmdxDL5cf0MwtJrIJyH49.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "Ricky",
+        "still": "/9mq0xjgt8oPWdxExzymPUGQVAfR.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "Rainbow's End",
+        "still": "/bHxSxrhrpkRY3nSirF1iYApSL9E.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "A Child in Need",
+        "still": "/5uReepC9Ps5YQKLTwaV4SR6IPC0.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "Another Path",
+        "still": "/mU5eBUp7DiWCM06zxncxCoUzZYB.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "Alice in Disco Land",
+        "still": "/m0WCmZNDhoodBYyWEThx2vx3Stt.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "Killer Instinct",
+        "still": "/uwfngPZSCDOn2w1KKiqgrsxy9ue.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "name": "Stop the Presses",
+        "still": "/dGpET6uz2vNykTTQN7dm1BklT5x.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "name": "Escape from Los Santos",
+        "still": "/rLxa2zAeatRLfAWlfdU71e2WBiZ.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "name": "Wildfire",
+        "still": "/eQDnStegMmCBKAtPWwZFjipgqY8.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "name": "A Solitary Place",
+        "still": "/7LcGfhJBtmmQWv1JFGbk1WBHksf.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "name": "Like a Brother",
+        "still": "/LNvNB280WtxLch7YLn3PZkTIM3.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 14,
+        "name": "Haunted",
+        "still": "/AiLiSj6mJOGNJPFximAgmFzumxH.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 15,
+        "name": "Mystery Man (1)",
+        "still": "/68QVatvHJRqqQBw1S09YD3e4vPZ.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 16,
+        "name": "Mystery Man (2)",
+        "still": "/5gWpA0MpLCgTODmG5rPbwOyoF5w.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 17,
+        "name": "The Disciple",
+        "still": "/6qNIusXVaVmABWDH9Aqqs49eJvY.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 18,
+        "name": "No Escape",
+        "still": "/2am2EEKCvij8G2G47fCoNRoDGa2.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 19,
+        "name": "Kindred Spirits",
+        "still": "/tk85T5x76nVgm1SvzboKbiVysSV.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 20,
+        "name": "The Confession",
+        "still": "/73qkGwapdXZsRP8Epz4yPuWFj9Q.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 21,
+        "name": "The Quiet Room",
+        "still": "/mtRJ2ug3od5uMj69dwqn4L94UvR.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 2,
+        "number": 22,
+        "name": "Vendetta Road",
+        "still": "/gLulIQfdLKkGX0OgHkz4PdutVNT.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 1,
+        "name": "Metamorphosis",
+        "still": "/kKIOjVs1U7RAu7sWlVIDcUTZ0Dd.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 2,
+        "name": "Blind Rage",
+        "still": "/gBXefXQfe6iL9uFqn2Z41JeibqL.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 3,
+        "name": "Brain Child",
+        "still": "/loiwKxXYTwQwRynHGpSZURdSlp5.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 4,
+        "name": "The Slam",
+        "still": "/5KiNmwl5Wt2GaPYYt0QRvANcIaP.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 5,
+        "name": "My Favorite Magician",
+        "still": "/DwRJUNluzUpJJPY1EFUQeLVJS7.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 6,
+        "name": "Jake",
+        "still": "/uAQlfxbf5BwdolBPx41pf7CnN47.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 7,
+        "name": "Behind the Wheel",
+        "still": "/3ja3OaqSIMyy2DNhIKx1xZzlCyu.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 8,
+        "name": "Homecoming",
+        "still": "/gPMTpcso7Jn8tzLcfegHv3s2SYG.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 9,
+        "name": "The Snare",
+        "still": "/n5Ow67JoaTYBIZuUMnNp47DUZo.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 10,
+        "name": "Babalao",
+        "still": "/ttx0TjUOeglkcYekokfMqBIShrS.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 11,
+        "name": "Captive Night",
+        "still": "/kghQWlLlgfbtrj7UXthy2DPA1HQ.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 12,
+        "name": "Broken Image",
+        "still": "/lFRLAk5Q1A0KM9JuixFVQ3LsKNB.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 13,
+        "name": "Proof Positive",
+        "still": "/1g9ByzHyDIyE7xATMzs3kdKGJx8.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 14,
+        "name": "Sideshow",
+        "still": "/uLeSf5NOEOgD4Sqli3EVUcen6Xl.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 15,
+        "name": "Long Run Home",
+        "still": "/mWJemnYJQTulZ8Ge0TLkYoaNxz.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 16,
+        "name": "Falling Angels",
+        "still": "/2q1STOrfmEqN75ymjhth0XoN8G4.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 17,
+        "name": "The Lottery",
+        "still": "/qHx9KoZgO6oPkhTTc4PxokvTVih.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 18,
+        "name": "The Psychic",
+        "still": "/lx2fsDjP0iFebmCce9fokWGNLo.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 19,
+        "name": "A Rock and a Hard Place",
+        "still": "/tdKL5ZbKO0LDHhSJRtXlTDsbzx9.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 20,
+        "name": "Deathmask",
+        "still": "/zF0uS2nS91pvtPbQ2QzgSZtIjZg.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 21,
+        "name": "Equinox",
+        "still": "/whPyCWtljpCVkG77MmEFZ6VUhT1.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 22,
+        "name": "Nine Hours",
+        "still": "/gtDw44SIk3K8jzBipJhhjsplJv0.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 3,
+        "number": 23,
+        "name": "On the Line",
+        "still": "/7JZHZJLR75vLawqjuAB6xR3Qinl.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 1,
+        "name": "Prometheus (1)",
+        "still": "/bpEKPQSi8xpvLelVbJC1FBKypo5.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 2,
+        "name": "Prometheus (2)",
+        "still": "/lj0qHMaaptv54i24PPgmXbNCPh2.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 3,
+        "name": "Free Fall",
+        "still": "/ilx74iCTGyZ2kPEUn909TPWHAy4.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 4,
+        "name": "Dark Side",
+        "still": "/bQZ1jZX6gkLXxa6Y7Nv8ORUo13c.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 5,
+        "name": "Deep Shock",
+        "still": "/yazZ8KNXVjflVWxxOWADuu0GxAE.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 6,
+        "name": "Bring Me the Head of the Hulk",
+        "still": "/6OA9HfJn3Ahrd9YWNyFvhe5P3Qy.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 7,
+        "name": "Fast Lane",
+        "still": "/xf2XQkLvWviPWyAw6Lu7LonVbjX.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 8,
+        "name": "Goodbye Eddie Cain",
+        "still": "/eAivUaYFCmsEWBuQYOb58BBY38A.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 9,
+        "name": "King of the Beach",
+        "still": "/2ZldUVwfa6xElASLX9HZoyVbGhB.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 10,
+        "name": "Wax Museum",
+        "still": "/trzc8M3iusyVaxep0UIRjzAHDJA.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 11,
+        "name": "East Winds",
+        "still": "/fHctdPIu5UkjHSHg9tAQGlWH5Cv.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 12,
+        "name": "The First (1)",
+        "still": "/f6N4fTpf8ClJnQ3cx3P32Kx8Z37.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 13,
+        "name": "The First (2)",
+        "still": "/1rokySfBEq7Tk5UAXrNWKHfdazY.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 14,
+        "name": "The Harder They Fall",
+        "still": "/iAL5fnETO4W3neriAo2ruB1aOVC.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 15,
+        "name": "Interview with the Hulk",
+        "still": "/7iIpsO0gvU4Z3xWnLTNjROO8fIU.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 16,
+        "name": "Half Nelson",
+        "still": "/636JWstTWrlarG6PNJB4vaxrXd6.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 17,
+        "name": "Danny",
+        "still": "/n78iTHONNvD7Ms0AiVatSpGaaEZ.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 4,
+        "number": 18,
+        "name": "Patterns",
+        "still": "/gorsg5nqbtP6iR5OiEXxZEx4LDl.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 5,
+        "number": 1,
+        "name": "The Phenom",
+        "still": "/h6gmeTKoRPsc8fYOVxZPNX4A4w7.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 5,
+        "number": 2,
+        "name": "Two Godmothers",
+        "still": "/yymsbLo1i20dy6NceN5mV5HUgMT.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 5,
+        "number": 3,
+        "name": "Veteran",
+        "still": "/lNfPJ1uiefvZN3Ifhlj63UCUjsp.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 5,
+        "number": 4,
+        "name": "Sanctuary",
+        "still": "/8VHNJ8IXZf8Kzd0HNts6bz8g6pW.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 5,
+        "number": 5,
+        "name": "Triangle",
+        "still": "/fDyWN2LU6bWXS8lBDZAQkBgRzuy.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 5,
+        "number": 6,
+        "name": "Slaves",
+        "still": "/vpfHioLjVd2UHo7dzxBdHnNBeaN.jpg",
+        "runtime": 60
+      },
+      {
+        "season": 5,
+        "number": 7,
+        "name": "A Minor Problem",
+        "still": "/yLBR48GtvwadpI2UgNhjOdzZQn6.jpg",
+        "runtime": 60
       }
     ],
     "posterPath": "/8q7uFuNuMWTWfcpnCpBuZa3KZXx.jpg",
@@ -58630,7 +59559,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 7.231,
-    "tmdbVotes": 534,
+    "tmdbVotes": 535,
     "trailerKey": "vKu2V7pEVas",
     "videos": [
       {
@@ -58669,9 +59598,104 @@
         "character": "Jack McGee"
       },
       {
+        "actor": "Charles Napier",
+        "actorPhoto": "/w16LEJlHDtqGWeFCk5a7a2GDeBK.jpg",
+        "character": "Hulk (voice) / John Blake"
+      },
+      {
+        "actor": "Ted Cassidy",
+        "actorPhoto": "/w3KffYtOTw4bf0a72FUFVkVa3au.jpg",
+        "character": "Narrator / Hulk (voice) (uncredited)"
+      },
+      {
+        "actor": "Charles Napier",
+        "actorPhoto": "/w16LEJlHDtqGWeFCk5a7a2GDeBK.jpg",
+        "character": "Hulk (voice)"
+      },
+      {
         "actor": "Ted Cassidy",
         "actorPhoto": "/w3KffYtOTw4bf0a72FUFVkVa3au.jpg",
         "character": "Narrator / Hulk (voice) (uncredited) / Narrator / Hulk (voice)"
+      },
+      {
+        "actor": "Charles Napier",
+        "actorPhoto": "/w16LEJlHDtqGWeFCk5a7a2GDeBK.jpg",
+        "character": "Hulk (voice) / Bert"
+      },
+      {
+        "actor": "Bob Harks",
+        "actorPhoto": "/wNvgM0pNYk8M6O3rGn9JzWViHaC.jpg",
+        "character": "Cab Driver (uncredited) / Carnival Patron (uncredited) / Monk (uncredited) / Guard (uncredited) / Firefighter (uncredited)"
+      },
+      {
+        "actor": "Barbara Tarbuck",
+        "actorPhoto": "/nSy8TAenwwnHNXU6ECxNFeJAHnE.jpg",
+        "character": "3rd Nurse"
+      },
+      {
+        "actor": "Mako",
+        "actorPhoto": "/x0dZQHKQOZ1ancuRw8slO3rAiPq.jpg",
+        "character": "Li Sung"
+      },
+      {
+        "actor": "Gerald McRaney",
+        "actorPhoto": "/wT7WK9T3ZS3tQTbzPzH9RR1m6NR.jpg",
+        "character": "Sam Roberts / Colin Roark"
+      },
+      {
+        "actor": "Bill Deiz",
+        "actorPhoto": null,
+        "character": "TV Reporter / Newscaster"
+      },
+      {
+        "actor": "Howard Witt",
+        "actorPhoto": null,
+        "character": "Bob Cory"
+      },
+      {
+        "actor": "Marc Alaimo",
+        "actorPhoto": "/6d0WANcmGAKY1xq5SUw6aECXJaH.jpg",
+        "character": "Captain Holt"
+      },
+      {
+        "actor": "Ted Cassidy",
+        "actorPhoto": "/w3KffYtOTw4bf0a72FUFVkVa3au.jpg",
+        "character": "Narrator (voice) (uncredited)"
+      },
+      {
+        "actor": "Bill Baker",
+        "actorPhoto": null,
+        "character": "Juggler (uncredited) / Fleeing Man at Carnival (uncredited)"
+      },
+      {
+        "actor": "Lola Albright",
+        "actorPhoto": "/23OMtkxAnHH9cmWqWZgQLJgtbap.jpg",
+        "character": "Elizabeth Collins"
+      },
+      {
+        "actor": "Laurie Prange",
+        "actorPhoto": "/gG1AXpTbAfNbYBG97b1ZhHHz0Ad.jpg",
+        "character": "Katie Maxwell"
+      },
+      {
+        "actor": "Monte Markham",
+        "actorPhoto": "/bxFKVSQbo4BHZUv6A8hZNJy47yl.jpg",
+        "character": "Brad (voice) (uncredited)"
+      },
+      {
+        "actor": "Bob Harks",
+        "actorPhoto": "/wNvgM0pNYk8M6O3rGn9JzWViHaC.jpg",
+        "character": "Workman (uncredited) / Deputy (uncredited)"
+      },
+      {
+        "actor": "Billy Green Bush",
+        "actorPhoto": "/uQRweSYh4lLufe4OKYIQI9fE80I.jpg",
+        "character": "Sheriff Carl Decker"
+      },
+      {
+        "actor": "Bob Harks",
+        "actorPhoto": "/wNvgM0pNYk8M6O3rGn9JzWViHaC.jpg",
+        "character": "Lumberjack (uncredited) / Passerby (uncredited)"
       },
       {
         "actor": "Carl Franklin",
@@ -59057,101 +60081,6 @@
         "actor": "Tony Miller",
         "actorPhoto": null,
         "character": "Pit Boss"
-      },
-      {
-        "actor": "Wally K. Berns",
-        "actorPhoto": null,
-        "character": "Texan"
-      },
-      {
-        "actor": "David Zellitti",
-        "actorPhoto": null,
-        "character": "2nd Patrolman"
-      },
-      {
-        "actor": "Jennifer Darling",
-        "actorPhoto": "/rDD3Nrpm1m61gsk1i3bFvZw0ljZ.jpg",
-        "character": "Joanie"
-      },
-      {
-        "actor": "Frank Christi",
-        "actorPhoto": null,
-        "character": "Ted"
-      },
-      {
-        "actor": "Grand L. Bush",
-        "actorPhoto": "/s0Ld1HdCrCTpgYuw8D5LTfNuYwC.jpg",
-        "character": "Mike"
-      },
-      {
-        "actor": "Peggy Doyle",
-        "actorPhoto": null,
-        "character": "Woman At Gas Station"
-      },
-      {
-        "actor": "Don Starr",
-        "actorPhoto": "/dw6i4Lm86vrGw9etQeitV9deq0u.jpg",
-        "character": "Storekeeper"
-      },
-      {
-        "actor": "Charles Alvin Bell",
-        "actorPhoto": null,
-        "character": "Man At Gas Station"
-      },
-      {
-        "actor": "Julie Adams",
-        "actorPhoto": "/HFikjdcMo7vNgsXKzcBNo9wAyj.jpg",
-        "character": "Ellen"
-      },
-      {
-        "actor": "Andrew Robinson",
-        "actorPhoto": "/zHlqGUhVgvs4Cx16YALEqX799Oq.jpg",
-        "character": "Dr. Stan Rhodes"
-      },
-      {
-        "actor": "Diane Cary",
-        "actorPhoto": null,
-        "character": "Carrie"
-      },
-      {
-        "actor": "Mitzi Hoag",
-        "actorPhoto": "/cIyCCK8WDmFOpzaml1C1QT4fEsX.jpg",
-        "character": "Chief Nurse"
-      },
-      {
-        "actor": "John Warner Williams",
-        "actorPhoto": null,
-        "character": "Dan"
-      },
-      {
-        "actor": "Sarah Rush",
-        "actorPhoto": null,
-        "character": "Young Woman"
-      },
-      {
-        "actor": "Gilbert Garcia",
-        "actorPhoto": null,
-        "character": "1st Detective"
-      },
-      {
-        "actor": "Judd Laurance",
-        "actorPhoto": null,
-        "character": "2nd Detective"
-      },
-      {
-        "actor": "Lillah McCarthy",
-        "actorPhoto": null,
-        "character": "Tina"
-      },
-      {
-        "actor": "Al Berry",
-        "actorPhoto": null,
-        "character": "Trucker"
-      },
-      {
-        "actor": "Ben Freedman",
-        "actorPhoto": null,
-        "character": "Man In Elevator"
       }
     ],
     "authors": [
@@ -60505,7 +61434,7 @@
     "tmdbId": 1269,
     "tmdbType": "tv",
     "releaseDate": "1981-09-12",
-    "runtimeMin": 344,
+    "runtimeMin": 608,
     "episodes": [
       {
         "season": 1,
@@ -60597,6 +61526,83 @@
         "name": "The Quest of the Red Skull",
         "still": "/caf7NM3IszY0bdUBbKkkcbekEAV.jpg",
         "runtime": null
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "The Origin of the Iceman",
+        "still": "/k5RimNiDG2UWd5CvpujBZABmmc4.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "A Fire-Star is Born",
+        "still": "/v4FMaQB6HCpolydJ7cz19J7MxJ2.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "Along Came Spidey",
+        "still": "/qyF8Py41b1S4Eigpo5qp1uLigHB.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 3,
+        "number": 1,
+        "name": "Spider-Man Unmasked!",
+        "still": "/5e1pmFYmuWuO2eecCvwnJK3SwP5.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 3,
+        "number": 2,
+        "name": "The Bride of Dracula!",
+        "still": "/zvRxsW1ZOWYG0wPIi0WTlxb6siy.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 3,
+        "number": 3,
+        "name": "The Education of a Superhero",
+        "still": "/kWwsCMq5LFztbH33nppN64dH0vP.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 3,
+        "number": 4,
+        "name": "Attack of the Arachnoid",
+        "still": "/3KMXJm6jtIzjPXUDzltQKlCc6U6.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 3,
+        "number": 5,
+        "name": "The Origin of the Spider-Friends",
+        "still": "/m9AOUyygi9jTadnJ8zuW0wh0Wiv.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 3,
+        "number": 6,
+        "name": "Spidey Meets the Girl from Tomorrow",
+        "still": "/lx2PXZJ01qVb3A8Il7rsZePPFr6.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 3,
+        "number": 7,
+        "name": "The X-Men Adventure",
+        "still": "/2tYfvRPevXViNFIUkDqMHbJeL4V.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 3,
+        "number": 8,
+        "name": "Mission: Save the Guardstar",
+        "still": "/5OLpCcbov4WCJkqBsOa6k3Q0dM1.jpg",
+        "runtime": 24
       }
     ],
     "posterPath": "/4GjLlD5u8LtkF5XJ75FlPW16fHG.jpg",
@@ -60617,7 +61623,7 @@
     "imdbId": "tt0083481",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.553,
+    "tmdbRating": 7.6,
     "tmdbVotes": 274,
     "trailerKey": null,
     "videos": [],
@@ -60626,7 +61632,9 @@
       "/4GjLlD5u8LtkF5XJ75FlPW16fHG.jpg",
       "/Amg8OOGPffRLR1LMjCkF7S0JzjM.jpg",
       "/lFE3E8B2csG22gJ343bqbJ8cSq2.jpg",
-      "/wp60Ctc3jajZ9FH7rV96ECSab0o.jpg"
+      "/wp60Ctc3jajZ9FH7rV96ECSab0o.jpg",
+      "/fyloA5NAZ4EjvHeocKJR9aNnwIB.jpg",
+      "/hjGOs7EUTAWajW5KMot2BCE5ZH2.jpg"
     ],
     "backdrop": "/hF2Dnx9g6pm87UJ6RJ58PrpdMWQ.jpg",
     "cast": [
@@ -60704,6 +61712,26 @@
         "actor": "Johnny Haymer",
         "actorPhoto": "/q6v2WhfiI9S4wiEZB7f1RpR11hi.jpg",
         "character": "Skelton (voice)"
+      },
+      {
+        "actor": "Janet Waldo",
+        "actorPhoto": "/liuY8vTRtKsQeDN7HYZD2oRkE80.jpg",
+        "character": "(voice)"
+      },
+      {
+        "actor": "William Woodson",
+        "actorPhoto": "/sNKELHCKM8KzFuaFn30llbgvv7W.jpg",
+        "character": "(voice)"
+      },
+      {
+        "actor": "George DiCenzo",
+        "actorPhoto": "/8L9fr5601BbUs3UzoCEELnxEKVm.jpg",
+        "character": "Cyclops / Scott Summers (voice)"
+      },
+      {
+        "actor": "John Stephenson",
+        "actorPhoto": "/7Tl0KkH3Sw7RMmsvTIv3Alz9vrn.jpg",
+        "character": "Colossus / Piotr Rasputin / Thunderbird / John Proudstar (voice)"
       }
     ],
     "authors": [
@@ -61952,7 +62980,7 @@
     "tmdbId": 1449,
     "tmdbType": "tv",
     "releaseDate": "2001-10-06",
-    "runtimeMin": 967,
+    "runtimeMin": 2851,
     "episodes": [
       {
         "season": 1,
@@ -62107,6 +63135,314 @@
         "name": "Dancing on the Razor",
         "still": "/49F6vepU9Oi4Y2jsweudpwJKgRE.jpg",
         "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "Past as Prologue",
+        "still": "/wIRqjSCXYBNdGpG9dzszn0PGRt.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "Power Play",
+        "still": "/b7qgDprH3Bgs9lzufnNexKY84dv.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "Time Squared",
+        "still": "/6sj3O6PG0Mmi2AYjHBbJDd4RSXk.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "Whose Woods These Are",
+        "still": "/x2E2dYtTfHrITNvSBOsb0XGJPeB.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "The Future Revealed",
+        "still": "/gXINTE1MpRKa7E651pdlJmNAUHk.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "No Man Left Behind",
+        "still": "/o2o0CmgZRQU2dGOj2RFJTXJuaTt.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "Crossroads of the Soul",
+        "still": "/pCsufuqydzTSLA17I4U1A0OSzv9.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "Sign from Above",
+        "still": "/1GHo6DQFWhTRPDVqksOkq72U4nb.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "name": "Body and Soul",
+        "still": "/6AQvSHMLsWJl7ds4RftDS5YmL0C.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "name": "Understudy",
+        "still": "/vLsvHBDfiEzg33Zj5xS8Q67qPXl.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "name": "The Grift",
+        "still": "/mdp9RZgKwCOjBvEQOvyxZMPVtBi.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "name": "At Destiny's End",
+        "still": "/p6MCPXSuFYkKvRw9KveKjV0pvt6.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "name": "Within These Walls",
+        "still": "/sUeeuVIXajs085nJZsAECsrbxCq.jpg",
+        "runtime": null
+      },
+      {
+        "season": 2,
+        "number": 14,
+        "name": "Hard Time",
+        "still": "/6tMBg44QkJzR3227kDIrJ4BOdKZ.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 15,
+        "name": "Under the Cloak of War",
+        "still": "/b3hfu8ujQfl5W2jqvhYFIbbs8B7.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 16,
+        "name": "Once Around",
+        "still": "/5jHc2Zrt9kJjbOrIzMIErxpCQWD.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 17,
+        "name": "Final Judgment",
+        "still": "/SLMbmDpxHXmhwXGGzgsvMJbnPv.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 18,
+        "name": "Inferno",
+        "still": "/40QQXqeS8H87W6t19nIqmVEvpNI.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 19,
+        "name": "One Step Closer",
+        "still": "/gpmJytav7wxGuYu6Fsx3suvfzlz.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 20,
+        "name": "Reality Check",
+        "still": "/4VUjYT64YUKG8XTgE2EGYUP0l18.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 21,
+        "name": "Reawakening",
+        "still": "/hVnEX9JIsU2ddOP0x4OGED2BbKf.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 2,
+        "number": 22,
+        "name": "Lest He Become",
+        "still": "/bnXAPPsFGzZn5hYojxA2UWwmxdr.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 1,
+        "name": "Into the Moonless Night",
+        "still": "/x4qnqHV4ReovI5qx0AeXuZlyQSi.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 2,
+        "name": "Wages of Sin",
+        "still": "/gAJ3YnBgTIaVOCrdOKKbG0QrLv5.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 3,
+        "name": "The Breed",
+        "still": "/a9caDkIkvO34UgzAGpWqrpW9cjk.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 4,
+        "name": "Where Evil Dwells",
+        "still": "/4g0BQ9ePLHeYI2W0o3deybd1j0v.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 5,
+        "name": "The Taking of Crows",
+        "still": "/2ZoJyIhUzu6QqalixEDL1qbeISM.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 6,
+        "name": "Shadows of Darkness",
+        "still": "/lpEf2YVtDMD1JDJvCLabEINPoTD.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 7,
+        "name": "The Hand of God",
+        "still": "/YXrtgTgCPcFNQCW0kpobO7WZQi.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 8,
+        "name": "Wasteland",
+        "still": "/soZaP5snUARyy2fdm24ZFkr4pSa.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 9,
+        "name": "No Exit",
+        "still": "/fkzyuEiyI11mBUpNL8R0nZ9vnAM.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 10,
+        "name": "Brother's Keeper",
+        "still": "/porbDwOGaq6fA1K0xQY98VrYQnj.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 11,
+        "name": "Possibilities",
+        "still": "/4CUUmBJUldMIQK7wlHOv1xkGSf5.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 12,
+        "name": "Conspiracy Theory",
+        "still": "/efFAE3iqwwR6hALycaVHwrJBfO.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 13,
+        "name": "Art of Attraction",
+        "still": "/yEH4LsNmsSJVfKz95vCyQqdYWdZ.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 14,
+        "name": "A Normal Life",
+        "still": "/lDuFlsRt8j2rcJcIeODBd0OPBJH.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 15,
+        "name": "Divided Loyalties",
+        "still": "/fTQoF3GdctaDVWRroV5uB6yRGsI.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 16,
+        "name": "Age of Innocence",
+        "still": "/eU1Hq2pUgLg2T9M4BuBpgzcZ5mY.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 17,
+        "name": "She's Come Undone",
+        "still": "/nCUMWeF6ueAwrlWCcNR5dm1ziOX.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 18,
+        "name": "In Between",
+        "still": "/riVMDNZ3UGK3K1oj6EbduQNratB.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 19,
+        "name": "Dream Lover",
+        "still": "/1m0m5YhXvLgrpA749F9Q9VoleSg.jpg",
+        "runtime": 34
+      },
+      {
+        "season": 3,
+        "number": 20,
+        "name": "The Prophecy",
+        "still": "/1PNnvul6yK9zVlhv96DB2vaUCpB.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 21,
+        "name": "Cirque des Merveilles",
+        "still": "/3lZFGBe7VamYmx0lG6IgFMYGCJq.jpg",
+        "runtime": 43
+      },
+      {
+        "season": 3,
+        "number": 22,
+        "name": "The Assault",
+        "still": "/nNwQfkNMYP1h5ynQFlsiGseLAh2.jpg",
+        "runtime": 43
       }
     ],
     "posterPath": "/yiKg027jdpkSsguVBI9WqliNWez.jpg",
@@ -62178,9 +63514,29 @@
         "character": "Adam Kane"
       },
       {
+        "actor": "Karen Cliche",
+        "actorPhoto": "/xt2sJAOSoYXnDV541SQmWsHXMlT.jpg",
+        "character": "Lexa Pierce"
+      },
+      {
+        "actor": "George Buza",
+        "actorPhoto": "/dQ3auD3785T0o5kJK67HmocMQR2.jpg",
+        "character": "Dominion Contact / The Man"
+      },
+      {
         "actor": "Andrew Gillies",
         "actorPhoto": "/u2kf1FH3GsniNA5QwPOCx0xzfiT.jpg",
         "character": "Dr. Kenneth Harrison"
+      },
+      {
+        "actor": "Michael Easton",
+        "actorPhoto": "/xKbOhFeXVxQoZ2UhTueZ3jHEf38.jpg",
+        "character": "Gabriel Ashlocke"
+      },
+      {
+        "actor": "Jeff Seymour",
+        "actorPhoto": "/kUNwyb3jymxP5nIJEc3l38723Un.jpg",
+        "character": "Dominion Council Head"
       },
       {
         "actor": "Douglas O'Keeffe",
@@ -62201,6 +63557,31 @@
         "actor": "Matthew MacFadzean",
         "actorPhoto": "/oop7xCyqSdfFCiewc2uRwMlmCdh.jpg",
         "character": "Tony Reese"
+      },
+      {
+        "actor": "Sean Orr",
+        "actorPhoto": "/aA3bXbpxZG6eHHsj2osx9RVqKK5.jpg",
+        "character": "Military Guard / Pavel"
+      },
+      {
+        "actor": "James Binkley",
+        "actorPhoto": "/gEnVOvSGBzuMtCuFxvOJ3NpskIS.jpg",
+        "character": "Guard / Thug"
+      },
+      {
+        "actor": "Jessica Greco",
+        "actorPhoto": "/vvdI4a0qk0OjvEsPwHlnqsLUrFU.jpg",
+        "character": "Sandy Fetko"
+      },
+      {
+        "actor": "David J. MacNeil",
+        "actorPhoto": "/2QSGxC5NzshYhIHamqPFzRsVHh7.jpg",
+        "character": "Board Member"
+      },
+      {
+        "actor": "David Frisch",
+        "actorPhoto": "/pw4Gt3Ji2kmISc0mnKC3XouM4d8.jpg",
+        "character": "Board Member"
       },
       {
         "actor": "Cedric Smith",
@@ -62296,11 +63677,6 @@
         "actor": "Danielle Hampton",
         "actorPhoto": "/s87IwvLUSzwh6EsjKDML1E7kFEt.jpg",
         "character": "Michelle Bigelow"
-      },
-      {
-        "actor": "Michael Easton",
-        "actorPhoto": "/xKbOhFeXVxQoZ2UhTueZ3jHEf38.jpg",
-        "character": "Gabriel Ashlocke"
       },
       {
         "actor": "Laura Vandervoort",
@@ -62591,6 +63967,21 @@
         "actor": "James Binkley",
         "actorPhoto": "/gEnVOvSGBzuMtCuFxvOJ3NpskIS.jpg",
         "character": "Guard"
+      },
+      {
+        "actor": "Joanne Kelly",
+        "actorPhoto": "/D1iU7qiyM0Xj4XGFY6tNlqOaYD.jpg",
+        "character": "Kim"
+      },
+      {
+        "actor": "Scott Hylands",
+        "actorPhoto": "/g454cYoeCAhU7Hl76D7j7sHdgBY.jpg",
+        "character": "Clay Preston"
+      },
+      {
+        "actor": "Bree Williamson",
+        "actorPhoto": "/ho68bDjFcGc7paHP9zePzXSmACP.jpg",
+        "character": "Miranda Davis"
       }
     ],
     "authors": [],
@@ -63602,7 +64993,7 @@
     "tmdbId": 21781,
     "tmdbType": "tv",
     "releaseDate": "2009-09-14",
-    "runtimeMin": 572,
+    "runtimeMin": 1144,
     "episodes": [
       {
         "season": 1,
@@ -63785,6 +65176,188 @@
         "name": "This Al Dente Earth!",
         "still": "/gH2bLUyrkp4BmQjZUocvw3igRoU.jpg",
         "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "Another Order of Evil! Part 1",
+        "still": "/iHx1BwVhn7kOwJQmLS5D2hCXeR0.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "Another Order of Evil! Part 2",
+        "still": "/sJmIPsGzRgEC0Qi90aKhWn36oI7.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "World War Witch!",
+        "still": "/p26WgWRKFOc6FJbSHwFmfOMEgPb.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "Villainy Redux Syndrome!",
+        "still": "/oTlMSAbljlJd75qQ3HHydaVNXWh.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "Support Your Local Sky-Father!",
+        "still": "/yYvloRH1ok8ZOqipk055ZNXVrCn.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "Whom Continuity Would Destroy!",
+        "still": "/lTThj1kIV90nrSPcCGif7Djzhar.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "Double Negation at the World's End!",
+        "still": "/oY8EFuvKOdHzeD1nm2kHkOzHfwc.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "Alienating with the Surfer!",
+        "still": "/t0026fT7BwTFLxaBKj1n0Oawnaq.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "name": "Blind Rage Knows No Color!",
+        "still": "/bQXXbQwhCTIKsrh4fyEG7vEf0Er.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "name": "Lo, How the Mighty Hath Abdicated!",
+        "still": "/xbguwvtqSAzSq4obdD9fkUchBSe.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "name": "So Pretty When They Explode!",
+        "still": "/p1hBDylnzxRKm580td3Qmlc9eKI.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "name": "Too Many Wolverines!",
+        "still": "/jXH2CZqIBN3VaMfrKBCjG6nUkR2.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "name": "Pedicure and Facial of Doom!",
+        "still": "/qvBngdIUzvc6nGyvnfrpAQsGKTe.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 14,
+        "name": "Fate of Destiny!",
+        "still": "/iOJBeh0V1vSuOjaupAFt9bVWt4a.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 15,
+        "name": "The Saga of Beta Ray Bill! (Six Against Infinity, Part 1)",
+        "still": "/9IZ66kqbTJeWXCe4QxoLaw8hW58.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 16,
+        "name": "Days, Nights, and Weekends of Future Past! (Six Against Infinity, Part 2)",
+        "still": "/ujfOuZYFhhFiDGS7TbQvZRVwKGp.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 17,
+        "name": "This Man-Thing, This Monster! (Six Against Infinty, Part 3)",
+        "still": "/uupUXibF1j1idusgngZriluBDJu.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 18,
+        "name": "The Devil Dinosaur You Say! (Six Against Infinity, Part 4)",
+        "still": "/7Iyd1B6mIimZx2POkHQW8Z4R2Gb.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 19,
+        "name": "Planet Hulk! (Six Against Infinity, Part 5)",
+        "still": "/8F1ntMhJ2Frf41Ogdgu1AgMn45r.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 20,
+        "name": "1602! (Six Against Infinity, Part 6)",
+        "still": "/oHHd8eD5rzNbKk6iwi0h1srAJ7m.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 21,
+        "name": "Brouhaha at the World’s Bottom!",
+        "still": "/hUabNVpRD4dcYo497IIG5NUyNNx.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 22,
+        "name": "Missing: Impossible!",
+        "still": "/qF0KB02Bj6OFep6OhI3Qy7SDG40.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 23,
+        "name": "Revenge of the Baby Sat!",
+        "still": "/73ajZORw1LNBpZk6R51Io7hQnOl.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 24,
+        "name": "Soul Stone Picnic!",
+        "still": "/uNGbWWnmHZUxgG8HpNlgjDimLUt.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 25,
+        "name": "When Strikes the Surfer!",
+        "still": "/9p3wMVyp8YIGzRPJIGoj6KoW7oh.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 26,
+        "name": "The Final Battle! ('Nuff Said!)",
+        "still": "/d46hd5qMW0CveV5WItDUaVrLoIj.jpg",
+        "runtime": 22
       }
     ],
     "posterPath": "/3CdaaPZdU1Xv2c6hDaSVWhsXtuO.jpg",
@@ -63896,6 +65469,16 @@
         "character": "Storm (voice)"
       },
       {
+        "actor": "Steve Blum",
+        "actorPhoto": "/qgI8Lvzjpo4d7eMEdnahtDkPmiv.jpg",
+        "character": "Wolverine (voice)"
+      },
+      {
+        "actor": "Antony Del Rio",
+        "actorPhoto": null,
+        "character": "Reptil (voice)"
+      },
+      {
         "actor": "Jennifer Morrison",
         "actorPhoto": "/i6dkHIME0BOPhbcPESHZND3vmtk.jpg",
         "character": "Wasp (voice)"
@@ -63909,6 +65492,21 @@
         "actor": "Ray Stevenson",
         "actorPhoto": "/msafbswGI6uisRuNvQ8a1wMF5Ca.jpg",
         "character": "The Punisher (voice)"
+      },
+      {
+        "actor": "Nina Dobrev",
+        "actorPhoto": "/67A1s3I8k831MJ7VRLX59hBNdNt.jpg",
+        "character": "Ellen (voice)"
+      },
+      {
+        "actor": "John Barrowman",
+        "actorPhoto": "/kDx4ynZwEUtBgomulnCEO9mLobU.jpg",
+        "character": "Stranger (voice)"
+      },
+      {
+        "actor": "Jonathan Frakes",
+        "actorPhoto": "/b1C2FQzQPp4GsY0mGMxfvZCsKam.jpg",
+        "character": "High Evolutionary (voice)"
       }
     ],
     "authors": [
@@ -63933,7 +65531,7 @@
     "tmdbId": 7330,
     "tmdbType": "tv",
     "releaseDate": "2009-04-24",
-    "runtimeMin": 572,
+    "runtimeMin": 1144,
     "episodes": [
       {
         "season": 1,
@@ -64116,6 +65714,188 @@
         "name": "Tales of Suspense: Part 2",
         "still": "/A2xO5HNP5wQhkOp16qa6VNqqjIo.jpg",
         "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "The Invincible Iron Man Part 1: Disassembled!",
+        "still": "/6ArgQ6jHimrkv7nRk8AZhVC4auI.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "The Invincible Iron Man Part 2: Reborn!",
+        "still": "/h2fuIz6fKXB1ffPGsh9DMx6BbEU.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "Look Into the Light",
+        "still": "/sc92Fm3RXS1ks0Zo98mpd1ZSe21.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "Ghost in the Machine",
+        "still": "/vs39yZmUAhGUGgr7KLW9V7iSuh9.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "Armor Wars",
+        "still": "/hySP3NNyTXsgIStMS3p2dZgYoVi.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "Line of Fire",
+        "still": "/l8bBcja7iRZ7EN2WJlZcdeRBhA2.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "Titanium vs. Iron",
+        "still": "/tg5UkOsE0XjliFBfIu5aNQMdnYF.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "The Might of Doom",
+        "still": "/f7EaqlT7gip4ZoD98VLzbg0NIN5.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "name": "The Hawk and the Spider",
+        "still": "/y22eFVQ8J9e12MytjOlBauZXvLV.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "name": "Enter: Iron Monger",
+        "still": "/xqxm5uDzcDj7e8fyie9g9M0okn4.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "name": "Fugitive of S.H.I.E.L.D.",
+        "still": "/pNUTJkM09pe2D5kdoLUMFaZ3qVw.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "name": "All the Best People Are Mad",
+        "still": "/ex2pKjjwwQTCWMLvbFALiUSota8.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "name": "Heavy Mettle",
+        "still": "/nueZxSR2lGqxb2K97DhzH1OrXnA.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 14,
+        "name": "Mandarin's Quest",
+        "still": "/chttJhnnR067BNvuMcO1NFVwe7Z.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 15,
+        "name": "Hostile Takeover",
+        "still": "/yWxZr4q7On88XVnahfteQeIcbu4.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 16,
+        "name": "Extremis",
+        "still": "/oxhPG3GWxGmwyOw0k7s7BXFJVnk.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 17,
+        "name": "The X-Factor",
+        "still": "/lvoMJZTb1uOd1v6TW7EDMBO7RRE.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 18,
+        "name": "Iron Man 2099",
+        "still": "/4Gook0cg5eExGEhwWegBtVCOh7H.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 19,
+        "name": "Control-Alt-Delete",
+        "still": "/skDN4I6mKrNDB7i02nkV1ZgfPZU.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 20,
+        "name": "Doomsday",
+        "still": "/lL5gav8wROREfiIIvTiTQ2K68Eu.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 21,
+        "name": "The Hammer Falls",
+        "still": "/c0gI6kTt4kGY6akTIDP56YzPf7X.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 22,
+        "name": "Rage of the Hulk",
+        "still": "/kyXvvp30xVymZyY9HPgwDBHjhGM.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 23,
+        "name": "Iron Monger Lives",
+        "still": "/tTACeNZxD0zS3IwqIspwOFdoNgT.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 24,
+        "name": "The Dragonseed",
+        "still": "/kom3TJRsDUSiA8QPc9uyw0R5hrH.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 25,
+        "name": "The Makluan Invasion Part 1: Annihilate!",
+        "still": "/tW5nh12iMjCjFYZz99wSCFrGje2.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 2,
+        "number": 26,
+        "name": "The Makluan Invasion Part 2: Unite!",
+        "still": "/kQrmb5dOHgxh41au8ZjA5Co79KQ.jpg",
+        "runtime": 22
       }
     ],
     "posterPath": "/kIJGgBwh37V2nfgnJFaN7zDIjdv.jpg",
@@ -64169,6 +65949,11 @@
         "actor": "Michael Kopsa",
         "actorPhoto": "/eGoaXyQMd9mfAkhc6PqMhFxef5m.jpg",
         "character": "Basil Sandhurst / Controller (voice) / Controller (voice)"
+      },
+      {
+        "actor": "Michael Kopsa",
+        "actorPhoto": "/eGoaXyQMd9mfAkhc6PqMhFxef5m.jpg",
+        "character": "Basil Sandhurst / Controller (voice)"
       }
     ],
     "authors": [
@@ -65674,7 +67459,7 @@
     "tmdbId": 42531,
     "tmdbType": "tv",
     "releaseDate": "2015-03-10",
-    "runtimeMin": 400,
+    "runtimeMin": 800,
     "episodes": [
       {
         "season": 1,
@@ -65744,6 +67529,76 @@
         "number": 10,
         "name": "F@#K the Big Chiller",
         "still": "/1YepgvD8mVJPF5lPyTbr4DhK6pE.jpg",
+        "runtime": 40
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "Caracas 1967",
+        "still": "/lj3l4NemJtojAO0fsR3mTvGvs27.jpg",
+        "runtime": 40
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "Funeral of the Century",
+        "still": "/k7GPUSe6PK9OuOttUTyvE8LeV2.jpg",
+        "runtime": 40
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "Hell Night",
+        "still": "/vIBjSpDN2ub2o7aXlVA9eH1wqd9.jpg",
+        "runtime": 40
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "Stealing Fire",
+        "still": "/c8lfgi3dEkLAsP4Q12dpSk87PeA.jpg",
+        "runtime": 40
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "Shaking the Tree",
+        "still": "/fVXK3sgxPffZG4dAQr4ZmiLPSJU.jpg",
+        "runtime": 40
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "Requiem",
+        "still": "/lKQ0a0FJDASJSYz729QABLdJbdx.jpg",
+        "runtime": 40
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "Origins",
+        "still": "/dzGoDKSyPnQKaRLLWDYLmyjTdPj.jpg",
+        "runtime": 40
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "Chasing Ghosts",
+        "still": "/eDx4sQop0iSq3b3I2TmtfZY8BLC.jpg",
+        "runtime": 40
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "name": "Slain Dragons",
+        "still": "/tSGTNNu2dvv3iMGt4ex7PfVeWav.jpg",
+        "runtime": 40
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "name": "Legacy",
+        "still": "/gSkZX6dNDvQnk0DG6f0kzbFO9Pf.jpg",
         "runtime": 40
       }
     ],
@@ -65830,6 +67685,11 @@
         "character": "Wolfe"
       },
       {
+        "actor": "Michael Madsen",
+        "actorPhoto": "/fvr2EXEPrVwsF2JlfRp0Olbj4g8.jpg",
+        "character": "SuperShock"
+      },
+      {
         "actor": "Aaron Farb",
         "actorPhoto": "/4c7Inyq6ieEvofOFO2dQUOCowuZ.jpg",
         "character": "Simons"
@@ -65850,6 +67710,11 @@
         "character": "Triphammer"
       },
       {
+        "actor": "Raul Casso",
+        "actorPhoto": "/qQe9Eiavr70X44EjVjWYz4aXqyQ.jpg",
+        "character": "Sgt. Tiberio Martinez"
+      },
+      {
         "actor": "Pete Burris",
         "actorPhoto": "/9FfIl5oggZOkQNzXakbBqAHXSam.jpg",
         "character": "Adlard"
@@ -65858,6 +67723,11 @@
         "actor": "Johnny Giacalone",
         "actorPhoto": "/8Tz5D1hlwOCcbTssB61y00GnkjA.jpg",
         "character": "Cancilarra"
+      },
+      {
+        "actor": "Teri Wyble",
+        "actorPhoto": "/zOdjLw4GCDRT2kswPXIHH4ZT6d.jpg",
+        "character": "Nicole Glantz"
       },
       {
         "actor": "Claire Bronson",
@@ -65875,6 +67745,11 @@
         "character": "Craig Sherman"
       },
       {
+        "actor": "Jason Wesley",
+        "actorPhoto": "/8JCfBfuC3Ur6JmmznMNNPICrMTi.jpg",
+        "character": "Terrance Pelham"
+      },
+      {
         "actor": "Nicky Buggs",
         "actorPhoto": "/2yhO7xNP2rdzrR0J5IoGm4LoF3y.jpg",
         "character": "Eva Hamdam"
@@ -65883,6 +67758,21 @@
         "actor": "Shelby Steel",
         "actorPhoto": "/tBwM9FtxSMku1PSNjr8c7ONzfpp.jpg",
         "character": "Chaotic Chick"
+      },
+      {
+        "actor": "Timothy Douglas Perez",
+        "actorPhoto": "/dF0YE73txZNcIma2QiYV90X9t4H.jpg",
+        "character": "FBI Special Agent Schlag"
+      },
+      {
+        "actor": "Tricia Helfer",
+        "actorPhoto": "/cXwa8yT2Qv7EmCI8yjs5ldvMHmw.jpg",
+        "character": "Angela Lange"
+      },
+      {
+        "actor": "Atkins Estimond",
+        "actorPhoto": "/1ZJR7tkKiqT7J2R72MqqNzqntai.jpg",
+        "character": "Edison Fuller"
       },
       {
         "actor": "David Ury",
@@ -65915,6 +67805,21 @@
         "character": "Delia Alexander"
       },
       {
+        "actor": "Enrico Colantoni",
+        "actorPhoto": "/yxxy8IrGRwnRPbLmgyfwF26Feve.jpg",
+        "character": "Senator Bailey Brown"
+      },
+      {
+        "actor": "Matt Mercurio",
+        "actorPhoto": "/GgvUolaiAFTnTxj6YnbSFPT45b.jpg",
+        "character": "Sergeant Kabatov / Sgt. Kabatov"
+      },
+      {
+        "actor": "Robin Spriggs",
+        "actorPhoto": null,
+        "character": "The Ghost / Morrison"
+      },
+      {
         "actor": "Mickey Cole Jr.",
         "actorPhoto": "/uuTOyWsKHu0fq6ZWyxZghgK7k9x.jpg",
         "character": "Levitation Boy"
@@ -65938,6 +67843,31 @@
         "actor": "Amy Lynn Tuttle",
         "actorPhoto": "/vIkSxYLCDjE6KhYK9UDK0MP7Rav.jpg",
         "character": "Jump Striker"
+      },
+      {
+        "actor": "Gregory Alan Williams",
+        "actorPhoto": "/3IM9qtI4c4zgraPNtRI3kCPivAo.jpg",
+        "character": "Waldo Pilgrim"
+      },
+      {
+        "actor": "William Mapother",
+        "actorPhoto": "/k4TqA37bSoMz1VTyw9wPh3ptGch.jpg",
+        "character": "Todd Secor"
+      },
+      {
+        "actor": "Valerie Sue Love",
+        "actorPhoto": "/aMJsPgrfU0PdWjawyEzEH8jRgcS.jpg",
+        "character": "Craig's Assistant / Betsy"
+      },
+      {
+        "actor": "Stefan Rollins",
+        "actorPhoto": "/awisKZPJ4MrBj1T8sABSaMrhzYO.jpg",
+        "character": "Heavy"
+      },
+      {
+        "actor": "Wil Wheaton",
+        "actorPhoto": "/3Jn3uSa79TwsK4D5fFyFzKag6ST.jpg",
+        "character": "Conrad Moody"
       },
       {
         "actor": "Sterling Beaumon",
@@ -66005,6 +67935,31 @@
         "character": "Red Hawk"
       },
       {
+        "actor": "Matthew Yang King",
+        "actorPhoto": "/4ck5cTZit0GZVynMSPOEbrF6qTp.jpg",
+        "character": "THX"
+      },
+      {
+        "actor": "Dominic Rains",
+        "actorPhoto": "/fOTgkYQWryERySm6nX4wkfjRx1H.jpg",
+        "character": "The Lance"
+      },
+      {
+        "actor": "Andrew Benator",
+        "actorPhoto": "/nlBSUWmZPEtEiwCxG4lx1u9U4Z6.jpg",
+        "character": "Producer"
+      },
+      {
+        "actor": "Chase Steven Anderson",
+        "actorPhoto": "/3YppwVB9cYufW8QoF1ZOGZd4fUW.jpg",
+        "character": "EMT"
+      },
+      {
+        "actor": "Azie Tesfai",
+        "actorPhoto": "/fWQtyjPDHArabFap9w4GuDhv7Qf.jpg",
+        "character": "Dr. Michelle Marrs"
+      },
+      {
         "actor": "Hannah Riley",
         "actorPhoto": "/kVmXvOP3FnFyOczS7eZIa1dVcjn.jpg",
         "character": "Annabel"
@@ -66051,7 +68006,7 @@
       },
       {
         "actor": "Will Blagrove",
-        "actorPhoto": "/iYmDCSLqiE3VKBOfH7xQQ7pYpEC.jpg",
+        "actorPhoto": "/hTAMDjY0xvvZ9GgSSmslRSMSgIr.jpg",
         "character": "Righteous Thunder"
       },
       {
@@ -66135,11 +68090,6 @@
         "character": "Hurricane Victim"
       },
       {
-        "actor": "Gregory Alan Williams",
-        "actorPhoto": "/3IM9qtI4c4zgraPNtRI3kCPivAo.jpg",
-        "character": "Waldo Pilgrim"
-      },
-      {
         "actor": "Lane Carlock",
         "actorPhoto": "/auMYoNWWk0FMOm7Kxp3B2kSuT2z.jpg",
         "character": "Patty Chaykin"
@@ -66188,41 +68138,6 @@
         "actor": "Tiffany Furbee",
         "actorPhoto": null,
         "character": "Raver"
-      },
-      {
-        "actor": "Samantha Michelsen",
-        "actorPhoto": null,
-        "character": "Singer"
-      },
-      {
-        "actor": "Sean Michelsen",
-        "actorPhoto": null,
-        "character": "Backup Singer"
-      },
-      {
-        "actor": "Shea McHugh",
-        "actorPhoto": null,
-        "character": "School Girl"
-      },
-      {
-        "actor": "Leela Whitehead",
-        "actorPhoto": null,
-        "character": "School Girl"
-      },
-      {
-        "actor": "Drew Giles",
-        "actorPhoto": null,
-        "character": "Guard"
-      },
-      {
-        "actor": "Andrene Ward-Hammond",
-        "actorPhoto": "/w47gGojio6d18H52DZqamcNA0bL.jpg",
-        "character": "Control Tech"
-      },
-      {
-        "actor": "Justin Gant",
-        "actorPhoto": "/4tCNbb09jWgC7oJeZeTCgd23Ion.jpg",
-        "character": "Lead Suppression Specialist"
       }
     ],
     "authors": [
@@ -66370,7 +68285,7 @@
     "tmdbId": 91278,
     "tmdbType": "tv",
     "releaseDate": "2017-07-22",
-    "runtimeMin": 624,
+    "runtimeMin": 936,
     "episodes": [
       {
         "season": 1,
@@ -66552,6 +68467,97 @@
         "number": 26,
         "name": "The Future Avengers",
         "still": "/A3A5k1okBJpZ0Q4SgjnzKEWa2hq.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "Visco Rebels",
+        "still": "/oez2nQumZZejxGA5RMYyjB36EpB.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "Mission Black Market Auction",
+        "still": "/gVmYfjEMAI3ZH2Wsaz3eF2ah4bu.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "Here Comes Hawkeye",
+        "still": "/xEDmdeCD6HtnFIQRVOhYzHvsiGQ.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "The Boy Who Draws Monsters",
+        "still": "/60AfIxbyDCPgoONZ2ESuCU65hXE.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "The Great Kaiju Showdown",
+        "still": "/f1Us2NiMhw1H528iC0Q6D9VE8F3.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "The Mystery Mist",
+        "still": "/5Jl8zj4RavtfDy1r5lMtxnRf7rC.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "The Hunt for A.I.M.",
+        "still": "/2dLKMTyrUU8gugRd9l07e9T4Fao.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "The Super Adaptoid Strikes",
+        "still": "/xzAj44xef5KCk8nH43YSIZ3SGig.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "name": "The Inhumans Arrive!",
+        "still": "/itI95POTjkh4m0AoExpvdqcywUx.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "name": "Moon Landing",
+        "still": "/cRdL9rRL9joCJrH7KfurmIsIAmF.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "name": "The Rage of Black Bolt",
+        "still": "/sgS878UaUos7HqHttArg01YHwPR.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "name": "The Maximus Armada",
+        "still": "/bfDE1RKcvt1Vz1GqDBg7RiWgwwr.jpg",
+        "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "name": "The Avengers: Last Stand",
+        "still": "/b3OweeRdWwlR1VnMjJsncPR98vO.jpg",
         "runtime": 24
       }
     ],
@@ -67033,7 +69039,7 @@
     "tmdbId": 127635,
     "tmdbType": "tv",
     "releaseDate": "2021-08-06",
-    "runtimeMin": 550,
+    "runtimeMin": 2592,
     "episodes": [
       {
         "season": 1,
@@ -67384,6 +69390,1252 @@
         "name": "The Case of the Burgling Book Bandit",
         "still": "/6D1bez4rvMJ3cvB2orLdD3BUBVV.jpg",
         "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "Electro's Gotta Glow",
+        "still": "/vdD4ADrHJs6hxg8NbQwJvNIQrcR.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "Black Cat Chaos",
+        "still": "/eD2IaDivYfO9YzLUHok9OIUmT2l.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "Lights Out",
+        "still": "/gbt3NZjerjFLm5SFvpxc9eebUwM.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "Sandman Won't Share!",
+        "still": "/axB7afoC9CBMTqWxhpm22VCCHNI.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "Bootsie's Day Out",
+        "still": "/quFhsxrGQdpAF5wkFfog0sgLwVO.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "Trouble at Tony's",
+        "still": "/qPaM2i9FzgLpVNht0NtyCcUwLia.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "Sonic Boom Boom",
+        "still": "/qQp8k6xyEmNSbHOc7FGdIgMqHrj.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "Mini Golf Goof",
+        "still": "/oEE99gqA4sZ8WtY5evaeUvh6fXd.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "name": "Li'l Hulk",
+        "still": "/e8p7A43sEk0js5kJqD0Dkp82Vde.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "name": "Surprise Party Surprise",
+        "still": "/buvh7cses7Ki3F5SiVL6V0XstHB.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "name": "Can't Stop Dancing!",
+        "still": "/zHEqPQUIULSCmw57rABEt3AYcx5.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "name": "The Ant Thief",
+        "still": "/8eQPm0QZ59aRXnfTOIg8vInIIsC.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "name": "Sand Trapped",
+        "still": "/ayGnMdYbYiPzg4MxkM58brtKcnM.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 14,
+        "name": "Too Much Fun",
+        "still": "/qy5xtDAC8AES8oy9PGoMEZvpBWr.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 15,
+        "name": "Halted Holiday",
+        "still": "/7YaOrw2JOBOJ4wRRdlfo02vvhmY.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 16,
+        "name": "Merry Spidey Christmas",
+        "still": "/mnHYSdyDEvSjwYNBd1zAGI69iy.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 17,
+        "name": "An Egg-Cellent Adventure",
+        "still": "/A0uKiznmzAqiyUObU0LIE6HrCGq.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 18,
+        "name": "The Hangout Headache",
+        "still": "/kOigC3BzH8fse6tkmpTq2NuJQad.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 19,
+        "name": "Follow That Sea Monster!",
+        "still": "/3SUlJOPWHH4S2Tq6gZKYeL4IOG9.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 20,
+        "name": "It's Bad to be Gooed",
+        "still": "/u4Joj5OepZuX0bhewDKnBHZ8eBA.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 21,
+        "name": "Liberty on the Loose",
+        "still": "/dkXxbN54Cq5qRJK2gxES8vWyUut.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 22,
+        "name": "Green Goblin's Dino Disaster",
+        "still": "/mnS0MiHqUDA1jvZKAs3pFB9jHa0.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 23,
+        "name": "Spidey Tidies Up",
+        "still": "/qznFDpN5aQacNYQvzNVv2UQf9XL.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 24,
+        "name": "Oh No, Tomatoes!",
+        "still": "/226Yme6g1IgkuxvrTsReIvnHAo3.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 25,
+        "name": "Clean Power",
+        "still": "/pqF2adTp5VZ1zAmeRBMKzRRxjWH.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 26,
+        "name": "Doc Ock & The Rocktobots",
+        "still": "/kYEBSPOlowK3SypkSCjFhxGVUrn.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 27,
+        "name": "Pirate Plunder Blunder",
+        "still": "/kuFNcg3RP5yer7It0os8e2RCqsx.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 2,
+        "number": 28,
+        "name": "Bad Bot",
+        "still": "/qTNvrKeAJtambN83ngcLBmtHGMP.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 2,
+        "number": 29,
+        "name": "Spin Saves the Day",
+        "still": "/xYFvRuicqEdLHWN3UdAnzS3wf3A.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 30,
+        "name": "Water Woes",
+        "still": "/de0bx1p6rBI3P5yBK2qw6QSuKhx.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 31,
+        "name": "Tunnel Trouble",
+        "still": "/7MI3ycDPoBGt5nw9gya0V0SwgUD.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 32,
+        "name": "Mystery on Goblin Island",
+        "still": "/6emlKf03M7J5mcluDWNG2o2xh62.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 33,
+        "name": "The Maltese Kitten",
+        "still": "/dd3fJ1H5o2flRmDYCI0f9DTRutO.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 34,
+        "name": "A Day With Black Panther",
+        "still": "/dHMniLH4wpBo1qeKPDvpxBy7Epp.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 35,
+        "name": "The New Villain in Town",
+        "still": "/hdXATStqixrjAEYzrnqPhrhtjQ0.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 36,
+        "name": "Spidey Cat",
+        "still": "/mXcVXVbnx38jtNtKUTOdr9LznUh.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 37,
+        "name": "A Syrupy Solution",
+        "still": "/8HIQDInhXSlM0zEpv7EZM5kGGhe.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 38,
+        "name": "Little Ant, Big Problem",
+        "still": "/lJLeWco33irZVJEcYTstbEjli3O.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 39,
+        "name": "Ock Tower",
+        "still": "/Ruka5U72JAeXxnFpg8fVUB9xFA.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 40,
+        "name": "Outsmarted by Art",
+        "still": "/4pFa5VOpaIZxVQvTAUQCtzCW77G.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 41,
+        "name": "Super Scooter",
+        "still": "/qpQm8DXq0KjSHghYxFY5XMVaPzu.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 42,
+        "name": "The Lost Web Shooter",
+        "still": "/c85kANXzQVNGyHMrEUcm4CqDqS0.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 43,
+        "name": "Catnap Caper",
+        "still": "/1GE43LaCENAj0XrTlRayxSlx67t.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 44,
+        "name": "Bunny Bonanza",
+        "still": "/5Mf2bWc0bRKi23Pv2Iq0pJZF7Ml.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 45,
+        "name": "Dino-Rama",
+        "still": "/16TNIDwaHVjMe8Ym2xwcT3BkMyc.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 46,
+        "name": "Daytime at Nighttime",
+        "still": "/15lP2aoq1qzJGjKasR5fWSeNbsA.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 47,
+        "name": "Stolen WEB-Quarters",
+        "still": "/5XJGwNfbPLF3oqShhxI9hfwRMKy.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 48,
+        "name": "Spideys in Space!",
+        "still": "/u0fUr7t2JYgPFnmV5a5md9k2AAI.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 49,
+        "name": "Hide & Seek",
+        "still": "/lGUq1AtookoKZDeHuU1cTVIMuUn.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 50,
+        "name": "Whale of a Time",
+        "still": "/bLKDG2BU1sM6xmERUcLVLZGAbJ7.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 51,
+        "name": "Rollin Rhino",
+        "still": "/bfcaEgvTdoiko4sYiZlm7zjOR4f.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 52,
+        "name": "The Octopus and the Kitty Cat",
+        "still": "/dDTRXe9qHEihig2qf46IieJ9b95.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 53,
+        "name": "Go with the Lava Flow",
+        "still": "/d2oXaZGsoK00WEsLSwC7goIT0fs.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 54,
+        "name": "An Un-bee-lievable Rosh Hashanah",
+        "still": "/xFlRT1uXPhNca9DPfW3djPjI4Lc.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 55,
+        "name": "Bootsie's Haunted Adventure",
+        "still": "/bq70bSRstv1rhZJr9fCBjysBOTP.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 56,
+        "name": "Too Many Tricks, Not Enough Treats",
+        "still": "/ivTPnx6iI7s7lZV4crwZYYuBvv5.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 57,
+        "name": "How to Train Your Doggy",
+        "still": "/2VWKYKBvJpeZjPSL7HlLBok1Jh7.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 2,
+        "number": 58,
+        "name": "Dome Alone",
+        "still": "/r84Uskp5iLqvwtydinuBJfG8KNK.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 1,
+        "name": "The Friendly Neighborhood",
+        "still": "/2Ugw3jBnCtZgdOD8EKwWqrf92Ib.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 2,
+        "name": "Flight of the Butterflies",
+        "still": "/yoCjf85MumztAjUlNlHFqGs4txB.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 3,
+        "name": "Ock's Obey Ray",
+        "still": "/f8H29D7EHFvdBBoJ4VCeKkWAUHg.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 4,
+        "name": "Lemur at Large",
+        "still": "/fSmAJobkthf9FynAE3F65P5PLpK.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 5,
+        "name": "Tree Trouble",
+        "still": "/ohr3MeMwoiXiijlKZVeSmPw2Tqk.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 6,
+        "name": "Stuck in Space",
+        "still": "/c2PAqISha8KaprgleMj91hDO1eK.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 7,
+        "name": "Antarctic Adventure",
+        "still": "/6GPH5AszFKyseAxqZxpbDWVrOQA.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 8,
+        "name": "Let It Snowball, Let It Snowball, Let It Snowball",
+        "still": "/kYRSb38AKijHNIN3Bl1qhhG9fPR.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 9,
+        "name": "Bubble Trouble",
+        "still": "/1026EUuStXlZ2ZQ4tAD7HySyRqQ.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 10,
+        "name": "Rainy River Run",
+        "still": "/a7nlNiTTK84L3lffjxqR5XAytim.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 11,
+        "name": "The Rhino and the Goose",
+        "still": "/m6xkavyYRIWPaHIwOLGsHJaV4p6.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 12,
+        "name": "Dog vs Cat",
+        "still": "/bMgLUX6WCeHPK1X1kuWNrnSP7g8.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 13,
+        "name": "Journey Through Zola",
+        "still": "/hFqKs5moYDUWxGdIJUjmWBJggjz.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 14,
+        "name": "Villaintines Day",
+        "still": "/vnWhjY00C4LXr0Rri0fL4FOVGCk.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 15,
+        "name": "Now You See Me, Now You Don't",
+        "still": "/1LHYN2mz7zGd4miRKVZkDekFohH.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 16,
+        "name": "Meet Squirrel Girl",
+        "still": "/168cwugZvdbQwNYs5T50OnhrshH.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 17,
+        "name": "Car-Tastrophe",
+        "still": "/ucAn0IbDwWuGPXGg9iEwcrTom1C.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 18,
+        "name": "Sandman and the Tortoise",
+        "still": "/byqeHQtn2WcfKR2WWwgDn09OIc.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 19,
+        "name": "Tiny Car Caper",
+        "still": "/gDza1euLv2D6MzSye2vliZ5GgQm.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 20,
+        "name": "Toothy Fairy Tricks",
+        "still": "/1fgfsNSaK9nus5W9pr0903DObGG.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 21,
+        "name": "Picture Perfect Pandemonium",
+        "still": "/5EezKp75TaDxv8B9jumdYbuN1Vb.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 22,
+        "name": "Catch That Panther Pod",
+        "still": "/uHWV1FQTq2YYRUI2mkZmSp8PDsB.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 23,
+        "name": "Iron Zola",
+        "still": "/zkPqXCbpN8ZiBwiBW8DRPqmjjCS.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 24,
+        "name": "Aunt May's Birthday Blowout",
+        "still": "/6gk8MaFaUmIi6P5gLR8QHqJQvMC.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 25,
+        "name": "Freeze, It's Dock Ock!",
+        "still": "/xacsSOEFkP4NoVExuemvGkxIXkK.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 26,
+        "name": "Go, Go, Jeff",
+        "still": "/AoCLZ7N7wX0MwzhEYDc8xdpIV2T.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 27,
+        "name": "Zola's Novel Idea",
+        "still": "/jepqkS6zxJBYqQ07KTdcUsiDkxO.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 28,
+        "name": "Greatest Hits",
+        "still": "/69vEdSxo8YnXW575PKjjqnbCqlo.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 29,
+        "name": "Go Dino-Webs Go!",
+        "still": "/gGSmMK0QU19M5RXXwDJHRvTDBXq.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 30,
+        "name": "Ghost in the Museum",
+        "still": "/w9njOxsnZhLdVF4dMtJCS5FYHz0.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 31,
+        "name": "Grow Webs Grow",
+        "still": "/mn9hVNcSFbDKbLxTEpq0xfpnPfG.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 32,
+        "name": "Rio in Space",
+        "still": "/2VF3874MFDn6q5skh0YndpNeGXl.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 33,
+        "name": "The Goblin and the Geyser",
+        "still": "/tsdoECok9uFFZcbiU8E1cfjBpNM.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 34,
+        "name": "Skeleton Stomp",
+        "still": "/xRfxT6NdeY0iQ6LGI23HrONFKAA.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 35,
+        "name": "Fool's Gold",
+        "still": "/c7JW1zAGanoiSlOzpCd2tEOFb0r.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 36,
+        "name": "The Sundae Save",
+        "still": "/y6Y4wbXtBQTxtTpeExIDjkX4ZM8.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 37,
+        "name": "Adventures in Fossil Hunting",
+        "still": "/u9KshGym92lmhCESj3UhuaVtGHi.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 38,
+        "name": "Lizard's Buggy Bonanza",
+        "still": "/65H2FoDHO8xKnfbz4lsY8GWPQgv.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 39,
+        "name": "Odd Bot Team Up",
+        "still": "/jiIV8gmEy2hEMQQBoYgRr5IuDdS.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 3,
+        "number": 40,
+        "name": "The Lost King",
+        "still": "/dqyTTkNfsCPmIAb7bgEdB8vsnEP.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 3,
+        "number": 41,
+        "name": "The Curse of the Corn Dog King",
+        "still": "/b4CrpppcWr3DkcIBhIKp7JCbdGk.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 42,
+        "name": "Zola's Halloween Heist",
+        "still": "/nNJxGxZQU0okXQWoa9FbUMkG8nC.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 3,
+        "number": 43,
+        "name": "Too Many Zolas",
+        "still": "/wJGiQmuC6TQZe7n2HZDONeo2Xj1.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 3,
+        "number": 44,
+        "name": "Electro's Glow Show",
+        "still": "/qisf9xeu3ITEoPbvNRvvMOsdyQ.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 3,
+        "number": 45,
+        "name": "Robo-Spideys",
+        "still": "/cBVD9ZIeDoz6LaVjlaApBfj6JWn.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 46,
+        "name": "Saber-Toothed Kitten",
+        "still": "/nKQZYa8L8dFz2kHxu9gMdnAeuff.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 47,
+        "name": "Tree House Takeover",
+        "still": "/tH5VdPdTLXWhLzd9BbKYb7XiDOC.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 48,
+        "name": "The Incredible Shrinking Zola",
+        "still": "/4PWsVWUIeuGzZzvGpyocQYdmhw3.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 49,
+        "name": "Moon Girl and the Dino Dilemma",
+        "still": "/43P2inTIArDDtz1MbVKgjoWOVcd.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 50,
+        "name": "Hulk's Squirrley Switch",
+        "still": "/1n49GDifSOWTqcRg0JyKgkWIJXj.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 51,
+        "name": "A Snow Day for Aunt May",
+        "still": "/22szx4HQSy5kLzxMOT9IIujZ6t6.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 52,
+        "name": "Hanukkah Heist",
+        "still": "/bAY9eQ3O0o5mqgrVNknZVqW2YIW.jpg",
+        "runtime": 11
+      },
+      {
+        "season": 3,
+        "number": 53,
+        "name": "Tricky Tricky Trapster",
+        "still": "/mp9VafVcSzrgqFSMvBSwuvkT4hG.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 3,
+        "number": 54,
+        "name": "Tractor Beam Trouble",
+        "still": "/cXEwYSCq5TT1qhzHqIcSAgtxRgw.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 3,
+        "number": 55,
+        "name": "The Campout Mystery",
+        "still": "/mBXyJtQfQjRRSP89CUc1hWo2dbK.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 3,
+        "number": 56,
+        "name": "Gobby's Metal Menace",
+        "still": "/xCdXaPSCZniW3o7oBVU768EQrrs.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 3,
+        "number": 57,
+        "name": "Dinosaurs on the Loose",
+        "still": "/dbpZxEHZSTgRQoGyu8vaE7vSvdi.jpg",
+        "runtime": null
+      },
+      {
+        "season": 3,
+        "number": 58,
+        "name": "WEB-STER'S Big Bad Bug",
+        "still": "/tCdbhplPX46mdjSYBxwS064OQSf.jpg",
+        "runtime": null
+      },
+      {
+        "season": 3,
+        "number": 59,
+        "name": "Groundhog's Day Out",
+        "still": "/A3d3ai2YOkkLPnSoRibeaj9n0Ih.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 3,
+        "number": 60,
+        "name": "Ploofy Power",
+        "still": "/xSTKPpxE8hkqCQxlHGi68tbkx60.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 1,
+        "name": "Voyage to Spider Island",
+        "still": "/tcE7PqosFf2nRKpzE1VYE3qe5ZL.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 2,
+        "name": "Superhero Soak",
+        "still": "/fD0fGEBARkUodHX6sBVWu0jMcfx.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 3,
+        "name": "Giant-Sized Lizard",
+        "still": "/zFdqF4s7GlwyhnEYg8UTxVmFcVW.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 4,
+        "name": "Rhino's Wild Bunch",
+        "still": "/dfcKUvnKvOfjaCFRJQMfvybkptu.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 5,
+        "name": "The Bots vs. Ock",
+        "still": "/brbku4qsiDjmNR0eVGyGSm4H24T.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 6,
+        "name": "The Battery Boost",
+        "still": "/7gS4ZWfdJ56HF7EQU4S5Pjsbu3a.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 7,
+        "name": "King Lizard",
+        "still": "/yb86iGpjyH16c1g7do5W5XWHbME.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 8,
+        "name": "Go Rhino Go",
+        "still": "/isXjdHh14G9tm5GaIdXZPqjN4YE.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 9,
+        "name": "Campout Chaos",
+        "still": "/8UM1VUtodLSQNX42q4y6K03EZ0m.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 10,
+        "name": "Panther Pod to the Rescue",
+        "still": "/qcezUtedUuiU45BzSTJ1GM9Ci36.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 11,
+        "name": "Two Teleporters Too Many",
+        "still": "/zmGzfGv6VFFF6mHGPFZkVGqtysA.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 12,
+        "name": "Dinos Are Forever",
+        "still": "/9guPBY5tFvzhYF46hk9TGJ64xFq.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 13,
+        "name": "The Lost Lair of Web-Beard",
+        "still": "/vFD8HoIkaeoaHX6o3cvEncy9shc.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 14,
+        "name": "Captain Gobby",
+        "still": "/q19AQX4kkBjGJNeIgsRcvTW2YKU.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 15,
+        "name": "Mixing Up Trouble",
+        "still": "/pPRySkaMIJYXXxiDh1ha0W06WAu.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 16,
+        "name": "To Catch a Cat",
+        "still": "/iJDUwRyak70MR9VQyNZgc3qayhU.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 17,
+        "name": "How to Catch a Caterpillar",
+        "still": "/yhtXL9SKRJur6mJGJbvQhvXM6Fr.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 18,
+        "name": "A Jellyfish Tale",
+        "still": "/a5HlrbepwcGGv8MNvoiXHmxhiXl.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 19,
+        "name": "Night of the Goblins",
+        "still": "/9a42AHBaRDKYRoivtWaOqgPhI02.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 20,
+        "name": "Bat Attitude",
+        "still": "/3PntmYX0qSpsDPlhH99wsf7Yv4W.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 21,
+        "name": "Saving Spider Island",
+        "still": "/fEiBGUvPwPud7o6WkRWSyt1e4yu.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 22,
+        "name": "A Ribbiting Rescue",
+        "still": null,
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 23,
+        "name": "A Squirrel Girl and Tippy Toe Pirate Adventure",
+        "still": null,
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 24,
+        "name": "Knight at the Museum",
+        "still": "/rnGb8Gjel5eH1sPFqo2BlrVUkpk.jpg",
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 25,
+        "name": "The Greedy Goose",
+        "still": null,
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 26,
+        "name": "Playpen Pandemonium",
+        "still": null,
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 27,
+        "name": "The Candlelight Christmas Walk",
+        "still": null,
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 28,
+        "name": "The Santa Trap",
+        "still": null,
+        "runtime": 12
+      },
+      {
+        "season": 4,
+        "number": 29,
+        "name": "The Treasure of Billie the Pirate",
+        "still": "/tDdtStsc4EyNjXRvXErN6BnJXAa.jpg",
+        "runtime": null
+      },
+      {
+        "season": 4,
+        "number": 30,
+        "name": "Big City, Little Land Shark",
+        "still": "/lDqsGCcQFvOdoN5iuEWyhU8qaDx.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 4,
+        "number": 31,
+        "name": "A Helping Handful",
+        "still": "/1M62ofTqsQqIVao5WEvIDMzo2gu.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 4,
+        "number": 32,
+        "name": "Adventures Down the Drain",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 4,
+        "number": 33,
+        "name": "Dolphin Rescue",
+        "still": "/bLcaMVRHMG9eJtNuRvk9q0V7i7r.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 4,
+        "number": 34,
+        "name": "Gobby's Trash Day Takeover",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 4,
+        "number": 35,
+        "name": "Motorcycle Madness",
+        "still": "/mWDTrxqHAbRC1P31Vnadt4H2K4Q.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 4,
+        "number": 36,
+        "name": "Oops! I Shrank WEB-Quarters",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 4,
+        "number": 37,
+        "name": "The Return of Web-Beard",
+        "still": "/o8yNKnNjOdgiwi5s6AynYXggGnj.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 4,
+        "number": 38,
+        "name": "Sandman vs Hydro-Man",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 5,
+        "number": 1,
+        "name": "Lights, Sirens, Action",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 5,
+        "number": 2,
+        "name": "Symbies Slimy Scheme",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 3,
+        "name": "One Fantastic Surprise Party",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 4,
+        "name": "Kitty Cat Chaos",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 5,
+        "name": "Remote Controlled Zola",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 6,
+        "name": "Super Cat",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 7,
+        "name": "Sandman's Mountain Mayhem",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 8,
+        "name": "Pufferfish Problems",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 9,
+        "name": "Aunt May's Flying House",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 10,
+        "name": "Spiders vs Flies!",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 11,
+        "name": "Mighty May!",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 12,
+        "name": "Electro Overload",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 13,
+        "name": "Symbie's Blobbies",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 14,
+        "name": "Gobby's Barnyard Blaster",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 15,
+        "name": "Gobby's Leprechaun Caper",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 16,
+        "name": "Kitty Cat Thief",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 17,
+        "name": "Silk Swings In",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 18,
+        "name": "Gobby and Rhino's Webby Adventure",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 19,
+        "name": "It's Raining Pranks",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 20,
+        "name": "Jeff Bites Back",
+        "still": null,
+        "runtime": null
+      },
+      {
+        "season": 5,
+        "number": 21,
+        "name": "A Very Symbie Christmas",
+        "still": null,
+        "runtime": 11
+      },
+      {
+        "season": 5,
+        "number": 22,
+        "name": "Squirrel Girl's Arctic Adventure",
+        "still": null,
+        "runtime": null
       }
     ],
     "posterPath": "/etO5jDS5WgR4Y1lTyXhQcilJ6u2.jpg",
@@ -67392,7 +70644,11 @@
     "overviewAr": "يتعاون بيتر باركر وغوين ستايسي ومايلز موراليس مع أبطال مثل هالك ومس مارفل وبلاك بانثر لمواجهة راينو ودكتور أوك وغرين غوبلن، ويتعلمون أن العمل الجماعي هو أفضل وسيلة لإنقاذ الموقف.",
     "providers": {
       "AE": [
+        "STARZPLAY",
         "TOD"
+      ],
+      "SA": [
+        "STARZPLAY"
       ],
       "KW": [
         "TOD"
@@ -67404,6 +70660,7 @@
         "TOD"
       ],
       "EG": [
+        "STARZPLAY",
         "TOD"
       ],
       "GB": [
@@ -67421,6 +70678,7 @@
     },
     "providersGlobal": [
       "Disney+",
+      "StarzPlay",
       "Hulu",
       "TOD"
     ],
@@ -67452,6 +70710,21 @@
     "backdrop": "/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg",
     "cast": [
       {
+        "actor": "Alkaio Thiele",
+        "actorPhoto": "/umGJFRItwlF6cejtv9Xglzxk4Vl.jpg",
+        "character": "Peter Parker / Spider-Man (Spidey) (voice)"
+      },
+      {
+        "actor": "Audrey Bennett",
+        "actorPhoto": "/eDEkmoRkBD6lsmL6vLitMNuDC4m.jpg",
+        "character": "Gwen Stacy / Ghost-Spider (voice)"
+      },
+      {
+        "actor": "Jakari Fraser",
+        "actorPhoto": "/bjlJKjrptiCJ3kt8u8F6tkFDHne.jpg",
+        "character": "Miles Morales / Spider-Man (Spin) (voice)"
+      },
+      {
         "actor": "Benjamin Valic",
         "actorPhoto": "/vpedWcdmhA9Fa6SiRDD7IKwgDey.jpg",
         "character": "Peter Parker / Spider-Man (Spidey) (voice)"
@@ -67462,9 +70735,14 @@
         "character": "Gwen Stacy / Ghost-Spider (voice)"
       },
       {
-        "actor": "Jakari Fraser",
-        "actorPhoto": "/bjlJKjrptiCJ3kt8u8F6tkFDHne.jpg",
+        "actor": "Carter Young",
+        "actorPhoto": "/ezkMRnYOjsYXrcwHEJ2JIDWTJJq.jpg",
         "character": "Miles Morales / Spider-Man (Spin) (voice)"
+      },
+      {
+        "actor": "Nick Fisher",
+        "actorPhoto": "/k8fEQsNo7HsSePR0WXalDnHi8OS.jpg",
+        "character": "Peter Parker / Spider-Man (Spidey) (voice)"
       },
       {
         "actor": "JP Karliak",
@@ -67487,9 +70765,29 @@
         "character": "Aleksei Sytsevich / Rhino (voice) / Rhino / Civillian #1 / Vendor #2 (voice)"
       },
       {
+        "actor": "Kelly Ohanian",
+        "actorPhoto": "/sHBABIvVMRACGvnSlo5WTqRiGTv.jpg",
+        "character": "Carolyn Trainer / Doctor Octopus (voice) / Carolyn Trainer / Dr. Octopus (voice)"
+      },
+      {
+        "actor": "Stephanie Lemelin",
+        "actorPhoto": "/9PTCuHtpejxzK1MAw0hzQvJpHee.jpg",
+        "character": "Francine Frye / Electro (voice)"
+      },
+      {
         "actor": "Dee Bradley Baker",
         "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
         "character": "Trace-E (voice) / Trace-E / CAL (voice)"
+      },
+      {
+        "actor": "Jaiden Klein",
+        "actorPhoto": "/ubPxGIbs2Z5RZ73OJolNNsR66fb.jpg",
+        "character": "Felicia Hardy / Black Cat (voice)"
+      },
+      {
+        "actor": "Armen Taylor",
+        "actorPhoto": "/3si7GEmEl58PYZ8msDH08ukYR08.jpg",
+        "character": "Bruce Banner / Hulk (voice)"
       },
       {
         "actor": "Sandra Saad",
@@ -67497,14 +70795,44 @@
         "character": "Kamala Khan / Ms. Marvel (voice) / Vendor #1 / Civilian #2 / Mother (voice)"
       },
       {
+        "actor": "John Stamos",
+        "actorPhoto": "/5hFEsxkqI6uGa9ltX2soVqt8r1M.jpg",
+        "character": "Tony Stark / Iron Man (voice)"
+      },
+      {
+        "actor": "Justin Shenkarow",
+        "actorPhoto": "/uxy54aFyWM1Bow5P9EAY4iCyMbu.jpg",
+        "character": "Aleksei Sytsevich / Rhino (voice)"
+      },
+      {
         "actor": "Tru Valentino",
         "actorPhoto": "/asdesapLhK2sS2nUhP6GSxFv715.jpg",
         "character": "T'Challa / Black Panther (voice)"
       },
       {
-        "actor": "Armen Taylor",
-        "actorPhoto": "/3si7GEmEl58PYZ8msDH08ukYR08.jpg",
-        "character": "Bruce Banner / Hulk (voice)"
+        "actor": "Thomas F. Wilson",
+        "actorPhoto": "/mVhm65ZVBIRIptWGiMIvoUy0Khi.jpg",
+        "character": "William Baker / Sandman (voice)"
+      },
+      {
+        "actor": "John Eric Bentley",
+        "actorPhoto": "/2r2ybtn1qDCl3JlKFYklODelvW8.jpg",
+        "character": "Mr. Von Carnegie (voice)"
+      },
+      {
+        "actor": "Gabrielle Ruiz",
+        "actorPhoto": "/7poBl3JxsKYAfm0AJRyzoNEDnJK.jpg",
+        "character": "Rio Morales (voice)"
+      },
+      {
+        "actor": "Scott Porter",
+        "actorPhoto": "/uvkZrnWSwxVn3oau2BwHuvUDzcb.jpg",
+        "character": "George Stacy (voice)"
+      },
+      {
+        "actor": "Kylie Cantrall",
+        "actorPhoto": "/wLEvYdLjfWn7LzxBYHMGgCSs7jV.jpg",
+        "character": "White Tiger (voice)"
       },
       {
         "actor": "Kari Wahlgren",
@@ -67517,14 +70845,179 @@
         "character": "Jefferson Morales (voice)"
       },
       {
-        "actor": "Gabrielle Ruiz",
-        "actorPhoto": "/7poBl3JxsKYAfm0AJRyzoNEDnJK.jpg",
-        "character": "Rio Morales (voice)"
+        "actor": "Sandra Saad",
+        "actorPhoto": "/gmqI2bodZLeeHTmoQTLI3ZO01g4.jpg",
+        "character": "Kamala Khan / Ms. Marvel (voice)"
+      },
+      {
+        "actor": "Sean Giambrone",
+        "actorPhoto": "/aZsln4KlPnQ3CQ85b1aBcofP5K5.jpg",
+        "character": "Hank Pym / Ant-Man (voice)"
+      },
+      {
+        "actor": "Maya Tuttle",
+        "actorPhoto": "/5hoy9xjZftmC9Q3Jzl5QCglGs29.jpg",
+        "character": "Janet Van Dyne / Wasp (voice)"
+      },
+      {
+        "actor": "Hoku Ramirez",
+        "actorPhoto": null,
+        "character": "Humberto Lopez / Reptil (voice)"
+      },
+      {
+        "actor": "JP Karliak",
+        "actorPhoto": "/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg",
+        "character": "Green Goblin (voice)"
+      },
+      {
+        "actor": "Kelly Ohanian",
+        "actorPhoto": "/sHBABIvVMRACGvnSlo5WTqRiGTv.jpg",
+        "character": "Cyrilla Calypso / Doc Ock / Visitor 2 (voice) / Doc Ock (voice)"
+      },
+      {
+        "actor": "Bindi Irwin",
+        "actorPhoto": "/i4MHvUQPywtwqKrIC5TathoPoTE.jpg",
+        "character": "Isla Coralton (voice)"
+      },
+      {
+        "actor": "Sophia Ramos",
+        "actorPhoto": null,
+        "character": "Gloria Morales (voice)"
+      },
+      {
+        "actor": "Melique Berger",
+        "actorPhoto": "/ej2O4IuqRp6j6LquggHbyUAvb8K.jpg",
+        "character": "Mayor (voice)"
+      },
+      {
+        "actor": "Patrick Stump",
+        "actorPhoto": "/eGhFWcVls6L93lij5iY3thHaSQ6.jpg",
+        "character": "Concert Announcer (voice)"
+      },
+      {
+        "actor": "Hayden Bishop",
+        "actorPhoto": "/d252HBSaVAnbpKJ34gMupmz6EWt.jpg",
+        "character": "Jerry (voice)"
+      },
+      {
+        "actor": "Andy Milder",
+        "actorPhoto": "/z7sCgA9TiyVuBosmgBJbAxgm05K.jpg",
+        "character": "The Thing (voice)"
+      },
+      {
+        "actor": "Trevor Devall",
+        "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
+        "character": "Arnim Zola (voice)"
+      },
+      {
+        "actor": "Diamond White",
+        "actorPhoto": "/tyuArlhNIl0WvhefEBXqM6Na7Mj.jpg",
+        "character": "Moon Girl / Lunella (voice)"
+      },
+      {
+        "actor": "Fred Tatasciore",
+        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
+        "character": "Devil Dinosaur (voice)"
       },
       {
         "actor": "John Eric Bentley",
         "actorPhoto": "/2r2ybtn1qDCl3JlKFYklODelvW8.jpg",
-        "character": "Mr. Von Carnegie (voice)"
+        "character": "Mr. Von Cornegie / Visitor 3 (voice)"
+      },
+      {
+        "actor": "Jentel Hawkins",
+        "actorPhoto": "/27NHHotRbgHUBBct8bK7YaamRWb.jpg",
+        "character": "Visitor 1 (voice)"
+      },
+      {
+        "actor": "Justin Shenkarow",
+        "actorPhoto": "/uxy54aFyWM1Bow5P9EAY4iCyMbu.jpg",
+        "character": "Rhino (voice)"
+      },
+      {
+        "actor": "Mo Collins",
+        "actorPhoto": "/o34lPu8SgYNeMnZ9WJS2iBvhzmb.jpg",
+        "character": "Poppy the Bubble Lady (voice)"
+      },
+      {
+        "actor": "Kevin Michael Richardson",
+        "actorPhoto": "/xXt9Nh7RAT5bOen66TaXreNYmCl.jpg",
+        "character": "Santa (voice)"
+      },
+      {
+        "actor": "Jackie Hoffman",
+        "actorPhoto": "/jtvytvZxpRwGlJQxVMkvYRLjGWo.jpg",
+        "character": "Aunt Petunia (voice)"
+      },
+      {
+        "actor": "Nicolas Roye",
+        "actorPhoto": "/mz96EUwWlbAeXrv2ybvx6uAR7Fj.jpg",
+        "character": "WEB-STER (voice)"
+      },
+      {
+        "actor": "Dee Bradley Baker",
+        "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
+        "character": "Lockjaw (voice)"
+      },
+      {
+        "actor": "Tim Dadabo",
+        "actorPhoto": "/9dIuKl7hQdJV7VimlyXPgBTa3Ft.jpg",
+        "character": "H.E.R.B.I.E. (voice)"
+      },
+      {
+        "actor": "Trevor Devall",
+        "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
+        "character": "Zola / Mr. Bretzel (voice)"
+      },
+      {
+        "actor": "Rama Vallury",
+        "actorPhoto": null,
+        "character": "Jeff the Land Shark (voice)"
+      },
+      {
+        "actor": "Deva Marie Gregory",
+        "actorPhoto": null,
+        "character": "Jewelry Vendor (voice)"
+      },
+      {
+        "actor": "Kayleigh Rayne",
+        "actorPhoto": null,
+        "character": "Billie Morales (voice)"
+      },
+      {
+        "actor": "Jaiden Klein",
+        "actorPhoto": "/ubPxGIbs2Z5RZ73OJolNNsR66fb.jpg",
+        "character": "Black Cat (voice)"
+      },
+      {
+        "actor": "Kelly Ohanian",
+        "actorPhoto": "/sHBABIvVMRACGvnSlo5WTqRiGTv.jpg",
+        "character": "Doc Ock (voice)"
+      },
+      {
+        "actor": "Dee Bradley Baker",
+        "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
+        "character": "CAL (voice)"
+      },
+      {
+        "actor": "Tom Wilson",
+        "actorPhoto": "/c0qDRjqAkW9O8Y6eOQtdLdt1UEL.jpg",
+        "character": "Sandman (voice)"
+      },
+      {
+        "actor": "Haley Joel Osment",
+        "actorPhoto": "/2rnMTQB9Q3vLtmRyyUaenVwSgfY.jpg",
+        "character": "Hydro-Man (voice)"
+      },
+      {
+        "actor": "Trevor Devall",
+        "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
+        "character": "Zola (voice)"
+      },
+      {
+        "actor": "Ben Pronsky",
+        "actorPhoto": "/xdHHBqo8iEGRueXyD4tigYoZ4yW.jpg",
+        "character": "Symbie / Caroler #2 (voice)"
       }
     ],
     "authors": [],
@@ -67541,7 +71034,7 @@
     "tmdbId": 92788,
     "tmdbType": "tv",
     "releaseDate": "2023-02-10",
-    "runtimeMin": 402,
+    "runtimeMin": 954,
     "episodes": [
       {
         "season": 1,
@@ -67654,6 +71147,174 @@
         "name": "\"OMG Issue #2\"",
         "still": "/p7dl2PZuGEim4DQ53dTUc3onwsW.jpg",
         "runtime": 24
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "The Great Beyond-Er!",
+        "still": "/ur205HCMUrUZBvvndmIO2xRU1eL.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "Suit Up!",
+        "still": "/bpUrrocjOblB3npkyZilIspTPrZ.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "Belly of the Beast",
+        "still": "/A4u2btGhLGpjvg0gatGAqX9Z0WR.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "Ride or Die",
+        "still": "/4eXOK0FBt1EPJYzpdRCiCpleZyI.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "Kid Kree",
+        "still": "/pqOFHr7yFH0R9tPac8q40fzzZj7.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "Wish-Tar",
+        "still": "/d5dSSQ1xybliiBm2b3fsWF2kx2t.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "Make It, Don't Break It!",
+        "still": "/iJL67lbHq9MuwovIYBVrpfLubGZ.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "The Devil You Know",
+        "still": "/3ONtDea9bGutYowPeBOnYRG1ZlK.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "name": "In the Heist",
+        "still": "/bU8EklEmZzRDBFIkoGKFfRqRRWb.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "name": "Dog Day Mid-Afternoon",
+        "still": "/3O7WPY0URQTdZYtkgdM8JYQ6SZH.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "name": "Roller Jam!",
+        "still": "/hm3svZu5VB4L79WDz13MQFXVsQ4.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "name": "Dancing with Myself",
+        "still": "/eT7XDRCjDtG3NPuGqSDF0vpTxG7.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "name": "Family Matters",
+        "still": "/acOEDj66x95vmpnsHaQGu8Tolqy.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 14,
+        "name": "The Molecular Level",
+        "still": "/uiI1HS5dGU51rzXTbksyIjmSXVs.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 15,
+        "name": "Moon Girl, Grounded",
+        "still": "/b77J8oRQprXI04Blo4TALFy7UVI.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 16,
+        "name": "Ride Along",
+        "still": "/8yEby8cMeSuWPxXG8xVnUDTpHuo.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 17,
+        "name": "Lava Actually",
+        "still": "/ArzStH1pWBawxQNrXZnlmSAvue8.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 18,
+        "name": "Full Moon",
+        "still": "/ew1eMN0BQrtIuAFI6OufHFxD03B.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 19,
+        "name": "To Intervention and Beyond-er",
+        "still": "/CWEJtgFmc1iepvLCShN4x86m5A.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 20,
+        "name": "Crushed",
+        "still": "/ul9m9hDsDmz4vUW6Ru1YPBM8c5U.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 21,
+        "name": "A Devil-ish Birthday",
+        "still": "/l9KBMROtaqyYi3x0Sn43IfVo4AT.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 22,
+        "name": "Party Girl",
+        "still": "/xc4jR6pn6nku4VoHnAGCc4BTzsZ.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 23,
+        "name": "Guess Who's Coming to Dinner",
+        "still": "/oUOPyVrXP7Z0yKbJ6IonH7PSkIE.jpg",
+        "runtime": 23
+      },
+      {
+        "season": 2,
+        "number": 24,
+        "name": "Shoot for the Moon",
+        "still": "/ofZ8gQMM9Llbf8CUkEdYbx9yoHI.jpg",
+        "runtime": 23
       }
     ],
     "posterPath": "/1oFkjiF9fT2asKWjRiJtlbhu3hn.jpg",
@@ -67746,9 +71407,19 @@
         "character": "Beyonder (voice) / Backstory Man (voice) / Foster (voice)"
       },
       {
+        "actor": "Laurence Fishburne",
+        "actorPhoto": "/2GbXERENPpl5MmlqOLlPVaVtifD.jpg",
+        "character": "The Beyonder (voice)"
+      },
+      {
         "actor": "Michael Cimino",
         "actorPhoto": "/hixktl0ssobutw3csX3yQaEbRbA.jpg",
         "character": "Eduardo (voice) / Eduardo (voice) (uncredited)"
+      },
+      {
+        "actor": "Cobie Smulders",
+        "actorPhoto": "/klOl0L9mSV74DRgVRgaY7pUnVXm.jpg",
+        "character": "Agent Hill (voice)"
       },
       {
         "actor": "Lillah Indya Moore",
@@ -67761,6 +71432,56 @@
         "character": "Ahmed (voice)"
       },
       {
+        "actor": "Utkarsh Ambudkar",
+        "actorPhoto": "/vUW5bFrkjWikNFzh5B6F11r5C3X.jpg",
+        "character": "Anand (voice)"
+      },
+      {
+        "actor": "Isabella Gómez",
+        "actorPhoto": "/57Rn6oDA1a5CRUCbSGydxwoWD2z.jpg",
+        "character": "Cecilia (voice)"
+      },
+      {
+        "actor": "Myha'la",
+        "actorPhoto": "/xSzmgj7XUG0lz84EnTsWv0JfwPM.jpg",
+        "character": "Jurnee (voice)"
+      },
+      {
+        "actor": "Michael Cimino",
+        "actorPhoto": "/hixktl0ssobutw3csX3yQaEbRbA.jpg",
+        "character": "Eduardo (voice)"
+      },
+      {
+        "actor": "Tajinae Turner",
+        "actorPhoto": null,
+        "character": "Geri (voice)"
+      },
+      {
+        "actor": "Cree Summer",
+        "actorPhoto": "/7DRq0zPUUWu55pUbnc2roVnzOJ9.jpg",
+        "character": "Aragorn (voice) / Jacy (voice)"
+      },
+      {
+        "actor": "Carol Kane",
+        "actorPhoto": "/dm3Ci8XuVYZBqqlYtaLgth94VUe.jpg",
+        "character": "Bube Bina (voice) / Bubbe Bina (voice)"
+      },
+      {
+        "actor": "Xolo Maridueña",
+        "actorPhoto": "/nEkFWOBLQdpJfJpSnoyRSMMJqGK.jpg",
+        "character": "Marvin / Mel-Varr (voice) / Marvin / Kid Kree (voice)"
+      },
+      {
+        "actor": "Manny Jacinto",
+        "actorPhoto": "/jMbNV4nr5647r6CZJbT6nsnspMz.jpg",
+        "character": "Blue Streak / Brian Glory (voice) / Brian Glory / Blue Streak (voice) / Blue Streak (voice)"
+      },
+      {
+        "actor": "Robin Thede",
+        "actorPhoto": "/zmodX7Rln5W8B8F9u77qCvXGZPP.jpg",
+        "character": "Quickwhip / Zakiya (voice) / Quickwhip (voice)"
+      },
+      {
         "actor": "Craig Robinson",
         "actorPhoto": "/mTyTrOWUSOBJMOlDpnd4OYx7FlJ.jpg",
         "character": "Principal Nelson (voice)"
@@ -67769,11 +71490,6 @@
         "actor": "Ian Alexander",
         "actorPhoto": "/k1EaK6ZuTwhGfNzP8OiU3Nyt3HV.jpg",
         "character": "Tai (voice)"
-      },
-      {
-        "actor": "Tajinae Turner",
-        "actorPhoto": null,
-        "character": "Geri (voice)"
       },
       {
         "actor": "Andy Cohen",
@@ -67786,24 +71502,74 @@
         "character": "Morlak (voice)"
       },
       {
+        "actor": "Asia Kate Dillon",
+        "actorPhoto": "/hroRQpsMb4fe4VS4nC1hwoRCO1B.jpg",
+        "character": "LOS-307 (voice)"
+      },
+      {
+        "actor": "Maya Hawke",
+        "actorPhoto": "/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg",
+        "character": "Abyss (voice)"
+      },
+      {
+        "actor": "Edward James Olmos",
+        "actorPhoto": "/yleTij2PUEgaMLw8xYbLAt7UqIo.jpg",
+        "character": "Molecule Man (voice)"
+      },
+      {
+        "actor": "Alanna Ubach",
+        "actorPhoto": "/ffyBAEoW3bDgVJQV3GaHsZ9x29W.jpg",
+        "character": "Clueless Girl (voice)"
+      },
+      {
+        "actor": "Peter Weller",
+        "actorPhoto": "/ok3XJSPL1VFS2bYY2Y34V3qPbP6.jpg",
+        "character": "Dr. Stern (voice)"
+      },
+      {
+        "actor": "Gerald Isaac Waters",
+        "actorPhoto": "/ecnyibJDlX2XONRVB7YWe5Br2s6.jpg",
+        "character": "Eli (voice)"
+      },
+      {
+        "actor": "Alex Newell",
+        "actorPhoto": "/qAEq19Aw6cP6PbPexQxzS0eny4I.jpg",
+        "character": "Pebble (voice)"
+      },
+      {
+        "actor": "Jackée Harry",
+        "actorPhoto": "/h3DpIDfOrIdRx4EPKbuFc5LJzjC.jpg",
+        "character": "Merle (voice)"
+      },
+      {
+        "actor": "Ann Harada",
+        "actorPhoto": "/AlBue8hWw5MnygmGvEbE4v14GOQ.jpg",
+        "character": "Matsuye (voice)"
+      },
+      {
+        "actor": "Fred Stoller",
+        "actorPhoto": "/zKdycmQYPQe7OoYWaz0KU5yCqXx.jpg",
+        "character": "Toothgnasher (voice) / Tooth Gnasher (voice)"
+      },
+      {
+        "actor": "Angela Bassett",
+        "actorPhoto": "/tKnuviliyeKNGlo26IU5gIrJAtd.jpg",
+        "character": "Decoy (voice)"
+      },
+      {
+        "actor": "Carlee Baker",
+        "actorPhoto": "/cUtOfnoWDqLPun7SwOb0X7QBKck.jpg",
+        "character": "Instantane Girl / Sophie (voice) / Instantane Girl (voice)"
+      },
+      {
         "actor": "Alison Brie",
         "actorPhoto": "/uu16GiwYblS6IJV3o4qFSLWKXOC.jpg",
         "character": "Aftershock (voice)"
       },
       {
-        "actor": "Utkarsh Ambudkar",
-        "actorPhoto": "/vUW5bFrkjWikNFzh5B6F11r5C3X.jpg",
-        "character": "Anand (voice)"
-      },
-      {
         "actor": "Josh Keaton",
         "actorPhoto": "/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg",
         "character": "Angelo (voice)"
-      },
-      {
-        "actor": "Asia Kate Dillon",
-        "actorPhoto": "/hroRQpsMb4fe4VS4nC1hwoRCO1B.jpg",
-        "character": "LOS-307 (voice)"
       },
       {
         "actor": "Jennifer Hudson",
@@ -67824,16 +71590,6 @@
         "actor": "Mae Jemison",
         "actorPhoto": "/mCedv739EUmXBoNX9YOlfmJkwbY.jpg",
         "character": "Skipster (voice)"
-      },
-      {
-        "actor": "Maya Hawke",
-        "actorPhoto": "/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg",
-        "character": "Abyss (voice)"
-      },
-      {
-        "actor": "Cobie Smulders",
-        "actorPhoto": "/1b0mYokcGsfFRge4bjXlS5ihtek.jpg",
-        "character": "Agent Hill (voice)"
       },
       {
         "actor": "Ace Gibson",
@@ -67904,6 +71660,106 @@
         "actor": "Carlee Baker",
         "actorPhoto": "/cUtOfnoWDqLPun7SwOb0X7QBKck.jpg",
         "character": "Instantanegirl (voice)"
+      },
+      {
+        "actor": "Erika Ishii",
+        "actorPhoto": "/bXb3vD7swgJtrTI1OrkWqOoKzcr.jpg",
+        "character": "Turbo (voice)"
+      },
+      {
+        "actor": "David Tennant",
+        "actorPhoto": "/syFdcmvI86Pn5YYfZLZlbkvCsj3.jpg",
+        "character": "Franklin (voice)"
+      },
+      {
+        "actor": "Giancarlo Esposito",
+        "actorPhoto": "/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg",
+        "character": "Granite (voice)"
+      },
+      {
+        "actor": "Arsenio Hall",
+        "actorPhoto": "/8oqVGysLVXkWlTOWIWkWIbL4i2q.jpg",
+        "character": "Vernell (voice)"
+      },
+      {
+        "actor": "SungWon Cho",
+        "actorPhoto": "/jh5Au9smnPwfLoPNrcJ2VsJnbhU.jpg",
+        "character": "General Hyles (voice)"
+      },
+      {
+        "actor": "Marcus Toji",
+        "actorPhoto": "/2PImLFJZ3UlDkew5AJVUfgrm7vg.jpg",
+        "character": "Andy (voice)"
+      },
+      {
+        "actor": "Jonathan Banks",
+        "actorPhoto": "/bswk26L13PvY4iMTwUTAsepXCLv.jpg",
+        "character": "Silvermane (voice)"
+      },
+      {
+        "actor": "Parker Posey",
+        "actorPhoto": "/eWZbjpBmdW4nb2Fo3ekqABGqpzm.jpg",
+        "character": "Kat Swan (voice)"
+      },
+      {
+        "actor": "Cynthia Erivo",
+        "actorPhoto": "/gIAXqZwZCBqkh2ppfAV4xcnMxki.jpg",
+        "character": "Dr. Ojo (voice)"
+      },
+      {
+        "actor": "Ephraim Sykes",
+        "actorPhoto": "/o7ep0QI2rLiGJOhXJ4Gs6GzjwUi.jpg",
+        "character": "Bobby the Myth (voice)"
+      },
+      {
+        "actor": "Andy Garcia",
+        "actorPhoto": "/9EivXoBlczZcFBet96WOoFbDsfF.jpg",
+        "character": "Pad-Varr (voice)"
+      },
+      {
+        "actor": "Miki Yamashita",
+        "actorPhoto": "/8ui5wgNHsxMGwj1WOGlopiKZn9a.jpg",
+        "character": "Lady Bullseye (voice)"
+      },
+      {
+        "actor": "Kari Wahlgren",
+        "actorPhoto": "/kc0BOnSdzCfq8w9qoNVEm5K12x1.jpg",
+        "character": "Stiletto (voice)"
+      },
+      {
+        "actor": "Yvette Nicole Brown",
+        "actorPhoto": "/7cJowCcDPnyXqHJ46GgSNHomUGo.jpg",
+        "character": "President Brown (voice)"
+      },
+      {
+        "actor": "Mayer Hawthorne",
+        "actorPhoto": "/cLVAoiogn1d85aHwIOVZoxqq2D6.jpg",
+        "character": "Drew (voice)"
+      },
+      {
+        "actor": "Chuck D",
+        "actorPhoto": "/bKUsmjaGJYqKF0iRmKrGfTbxJ2W.jpg",
+        "character": "The Beetle (voice)"
+      },
+      {
+        "actor": "Donald Faison",
+        "actorPhoto": "/gNwWP1CHob9Y8fjY69w7EwGxMoz.jpg",
+        "character": "Corey / Blobby (voice)"
+      },
+      {
+        "actor": "Bowen Yang",
+        "actorPhoto": "/qzjyaEe7jjLaKSmzQ2dmtcjyCpe.jpg",
+        "character": "Martin Li / Mr. Negative"
+      },
+      {
+        "actor": "Noel MacNeal",
+        "actorPhoto": "/ndTYKKf9HpwRjVVOSX3XS1xej55.jpg",
+        "character": "Dr. Madness (voice)"
+      },
+      {
+        "actor": "Samuel L. Jackson",
+        "actorPhoto": "/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg",
+        "character": "Nick Fury (voice)"
       }
     ],
     "authors": [],

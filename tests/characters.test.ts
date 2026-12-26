@@ -246,7 +246,9 @@ describe("C. the character corpus", () => {
     // 261: Angela, Luna Snow and White Fox, the same.
     // 274: Danny Ketch, Hulkling, Ares, Brian Braddock, Daken, Stryfe,
     // Nefaria and Graviton, who are in no credits here.
-    expect(offScreen).toHaveLength(274);
+    // 261: every season of eleven older shows, and the wiki's episode lists
+    // for them, gave thirteen characters their first title.
+    expect(offScreen).toHaveLength(261);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);

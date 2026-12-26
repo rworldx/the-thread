@@ -2785,7 +2785,7 @@ const widerCanon: Draft[] = [
        title as a film — searches the movie endpoint and never sums the
        per-episode runtimes, which is why 24 of these arrived with no
     /* See the note above: a series needs a season to be synced as one. */
-    seasons: [1],
+    seasons: [1, 2, 3],
     showId: "spider-man-1967",
     /* PINNED. Name-and-year search resolved this to the wrong work —
        the 1978 Hulk series matched the 2008 FILM and took Edward Norton
@@ -2817,7 +2817,7 @@ const widerCanon: Draft[] = [
        title as a film — searches the movie endpoint and never sums the
        per-episode runtimes, which is why 24 of these arrived with no
     /* See the note above: a series needs a season to be synced as one. */
-    seasons: [1],
+    seasons: [1, 2],
     showId: "the-amazing-spider-man-1977",
     optional: true,
   },
@@ -2832,7 +2832,7 @@ const widerCanon: Draft[] = [
        title as a film — searches the movie endpoint and never sums the
        per-episode runtimes, which is why 24 of these arrived with no
     /* See the note above: a series needs a season to be synced as one. */
-    seasons: [1],
+    seasons: [1, 2, 3, 4, 5],
     showId: "the-incredible-hulk-1978",
     /* PINNED. Name-and-year search resolved this to the wrong work —
        the 1978 Hulk series matched the 2008 FILM and took Edward Norton
@@ -2958,7 +2958,7 @@ const widerCanon: Draft[] = [
        title as a film — searches the movie endpoint and never sums the
        per-episode runtimes, which is why 24 of these arrived with no
     /* See the note above: a series needs a season to be synced as one. */
-    seasons: [1],
+    seasons: [1, 2, 3],
     showId: "spider-man-amazing-friends",
     optional: true,
     context: {
@@ -3070,7 +3070,7 @@ const widerCanon: Draft[] = [
        title as a film — searches the movie endpoint and never sums the
        per-episode runtimes, which is why 24 of these arrived with no
     /* See the note above: a series needs a season to be synced as one. */
-    seasons: [1],
+    seasons: [1, 2, 3],
     showId: "mutant-x",
     /* PINNED. Name-and-year search resolved this to the wrong work —
        the 1978 Hulk series matched the 2008 FILM and took Edward Norton
@@ -3135,7 +3135,7 @@ const widerCanon: Draft[] = [
        title as a film — searches the movie endpoint and never sums the
        per-episode runtimes, which is why 24 of these arrived with no
     /* See the note above: a series needs a season to be synced as one. */
-    seasons: [1],
+    seasons: [1, 2],
     showId: "the-super-hero-squad-show",
     optional: true,
   },
@@ -3150,7 +3150,7 @@ const widerCanon: Draft[] = [
        title as a film — searches the movie endpoint and never sums the
        per-episode runtimes, which is why 24 of these arrived with no
     /* See the note above: a series needs a season to be synced as one. */
-    seasons: [1],
+    seasons: [1, 2],
     showId: "iron-man-armored-adventures",
     optional: true,
   },
@@ -3270,7 +3270,7 @@ const widerCanon: Draft[] = [
        title as a film — searches the movie endpoint and never sums the
        per-episode runtimes, which is why 24 of these arrived with no
     /* See the note above: a series needs a season to be synced as one. */
-    seasons: [1],
+    seasons: [1, 2],
     showId: "powers",
     optional: true,
   },
@@ -3294,7 +3294,7 @@ const widerCanon: Draft[] = [
        title as a film — searches the movie endpoint and never sums the
        per-episode runtimes, which is why 24 of these arrived with no
     /* See the note above: a series needs a season to be synced as one. */
-    seasons: [1],
+    seasons: [1, 2],
     showId: "marvel-future-avengers",
     optional: true,
   },
@@ -3331,7 +3331,7 @@ const widerCanon: Draft[] = [
        title as a film — searches the movie endpoint and never sums the
        per-episode runtimes, which is why 24 of these arrived with no
     /* See the note above: a series needs a season to be synced as one. */
-    seasons: [1],
+    seasons: [1, 2, 3, 4, 5],
     showId: "spidey-and-his-amazing-friends",
     optional: true,
   },
@@ -3346,7 +3346,7 @@ const widerCanon: Draft[] = [
        title as a film — searches the movie endpoint and never sums the
        per-episode runtimes, which is why 24 of these arrived with no
        runtime at all. */
-    seasons: [1],
+    seasons: [1, 2],
     showId: "moon-girl-and-devil-dinosaur",
     optional: true,
   },
