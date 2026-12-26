@@ -126,7 +126,6 @@ export const VERSION_TIES: string[][] = [
   [
     "blade/varnae",
     "kang/immortus",
-    "hulk/professor-hulk",
     "loki/sorcerer-supreme",
   ],
   [
@@ -251,6 +250,10 @@ export const VERSION_TIES: string[][] = [
   [
     "quake/comics",
     "iron-man/extremis",
+  ],
+  [
+    "kang/scarlet-centurion",
+    "kang/rama-tut",
   ],
   [
     "daredevil/god-without-fear",
