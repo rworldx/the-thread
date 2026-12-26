@@ -3559,9 +3559,30 @@ const villains: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Troll",
     powers: [
-      { en: "Teleports in the comics", ar: "ينتقل آنيًا في القصص المصوّرة" },
-      { en: "A prince of Laxidazia", ar: "أمير من لاكسيدازيا" },
-      { en: "Never stops talking", ar: "لا يكفّ عن الكلام" },
+      {
+        en: "Teleports across any distance",
+        ar: "ينتقل آنيًا عبر أي مسافة",
+      },
+      {
+        en: "Finds a person anywhere, then jumps to them",
+        ar: "يحدد مكان أي شخص ثم يقفز إليه",
+      },
+      {
+        en: "Once kept the Space Stone",
+        ar: "كان يحرس حجر الفضاء",
+      },
+      {
+        en: "Stronger than his size suggests",
+        ar: "أقوى مما يوحي به حجمه",
+      },
+      {
+        en: "A prince of Laxidazia",
+        ar: "أمير من لاكسيدازيا",
+      },
+      {
+        en: "Never stops talking",
+        ar: "لا يكفّ عن الكلام",
+      },
     ],
     origin: {
       en: "A troll prince who drinks his way across the cosmos, and Eros's companion when he arrives at the end of Eternals to tell Thena and Druig that Thanos had a brother.",
@@ -3970,9 +3991,30 @@ const villains: CharacterDraft[] = [
     /* NOT an ordinary human. The Ten Rings keep Wenwu alive for a thousand years. Not ageing is a power. */
     species: "Enhanced human",
     powers: [
-      { en: "The Ten Rings", ar: "الحلقات العشر" },
-      { en: "A thousand years of combat", ar: "ألف عام من القتال" },
-      { en: "Does not age", ar: "لا يشيخ" },
+      {
+        en: "The Ten Rings",
+        ar: "الحلقات العشر",
+      },
+      {
+        en: "Blasts, shields and whips of pure force",
+        ar: "دفعات ودروع وسياط من طاقة خالصة",
+      },
+      {
+        en: "Leaps and rides the air on them",
+        ar: "يقفز بها ويركب الهواء",
+      },
+      {
+        en: "A thousand years of combat",
+        ar: "ألف عام من القتال",
+      },
+      {
+        en: "Brought down armies and kingdoms",
+        ar: "أسقط جيوشًا وممالك",
+      },
+      {
+        en: "Does not age",
+        ar: "لا يشيخ",
+      },
     ],
     origin: {
       en: "The man who has held the rings for a thousand years, and who built an organisation the first films only ever mentioned by name.",
@@ -4323,8 +4365,30 @@ const supporting: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Asgardian",
     powers: [
-      { en: "Master swordswoman", ar: "سيّافة بارعة" },
-      { en: "Asgardian strength", ar: "قوة أسغاردية" },
+      {
+        en: "Master swordswoman, trained for war",
+        ar: "مقاتلة بارعة بالسيف، تدربت على الحرب",
+      },
+      {
+        en: "Asgardian strength, above most of her kin",
+        ar: "قوة أسغاردية تفوق معظم قومها",
+      },
+      {
+        en: "Hard to wound, and heals fast",
+        ar: "يصعب جرحها، وتلتئم جراحها سريعًا",
+      },
+      {
+        en: "Cuts a path through space with her sword",
+        ar: "تشق بسيفها طريقًا عبر الفضاء",
+      },
+      {
+        en: "Ages so slowly that centuries barely show",
+        ar: "تشيخ ببطء حتى تكاد القرون لا تظهر عليها",
+      },
+      {
+        en: "Fights beside Thor as an equal",
+        ar: "تقاتل إلى جانب ثور ندًا له",
+      },
     ],
     origin: {
       en: "A warrior of Asgard who earned her place in a hall that did not want to give it, and stayed the better fighter for it.",
@@ -4407,8 +4471,30 @@ const supporting: CharacterDraft[] = [
     universe: ["marvel-tv"],
     species: "Inhuman",
     powers: [
-      { en: "Controls the elements", ar: "تتحكم بالعناصر" },
-      { en: "Earth, air, fire, water", ar: "التراب والهواء والنار والماء" },
+      {
+        en: "Controls all four elements by thought",
+        ar: "تتحكم في العناصر الأربعة بفكرها",
+      },
+      {
+        en: "Raises storms, and flies on the wind",
+        ar: "تثير العواصف، وتطير على الريح",
+      },
+      {
+        en: "Shakes the ground until it splits",
+        ar: "تهز الأرض حتى تنشق",
+      },
+      {
+        en: "Calls fire, and puts it out",
+        ar: "تستدعي النار وتطفئها",
+      },
+      {
+        en: "Binds air into a wall nothing crosses",
+        ar: "تجمع الهواء جدارًا لا يعبره شيء",
+      },
+      {
+        en: "Tires after about an hour of it",
+        ar: "تتعب بعد نحو ساعة من استخدامها",
+      },
     ],
     origin: {
       en: "The younger royal, given the elements and very little say in what her family does with her.",
@@ -5788,12 +5874,30 @@ const supporting: CharacterDraft[] = [
     universe: ["sony"],
     species: "Enhanced human",
     powers: [
-      { en: "Portals he carries on his skin", ar: "بوابات يحملها على جلده" },
+      {
+        en: "Portals he carries on his skin",
+        ar: "بوابات يحملها على جلده",
+      },
       {
         en: "Reaches anywhere from anywhere",
         ar: "يبلغ أي مكان من أي مكان",
       },
-      { en: "Grows with every universe", ar: "يزداد قوة مع كل كون" },
+      {
+        en: "Punches and bullets fall through him",
+        ar: "تمر اللكمات والرصاص من خلاله",
+      },
+      {
+        en: "Grows with every universe",
+        ar: "يزداد قوة مع كل كون",
+      },
+      {
+        en: "In the comics, dying only gives him a new body",
+        ar: "في القصص المصورة يمنحه الموت جسدًا جديدًا",
+      },
+      {
+        en: "A scientist before he was a villain",
+        ar: "كان عالمًا قبل أن يصير شريرًا",
+      },
     ],
     origin: {
       en: "A scientist turned into a walking set of holes by the accident that made Miles Morales Spider-Man. He starts as a joke nobody takes seriously and works out, slowly, exactly whose fault he is.",
@@ -5903,9 +6007,30 @@ const supporting: CharacterDraft[] = [
     universe: ["animation"],
     species: "Inhuman",
     powers: [
-      { en: "The smartest person alive", ar: "أذكى إنسان على قيد الحياة" },
-      { en: "Builds it in a basement", ar: "تبني اختراعاتها في قبو" },
-      { en: "Swaps minds with a dinosaur", ar: "تتبادل العقول مع ديناصور" },
+      {
+        en: "The smartest person alive",
+        ar: "أذكى إنسان على قيد الحياة",
+      },
+      {
+        en: "Solved a test Mister Fantastic could not",
+        ar: "حلّت اختبارًا عجز عنه مستر فانتاستيك",
+      },
+      {
+        en: "Builds her own gear in a secret lab",
+        ar: "تصنع عتادها في مختبر سري",
+      },
+      {
+        en: "Breaks into almost any computer",
+        ar: "تخترق أي حاسوب تقريبًا",
+      },
+      {
+        en: "In the comics, swaps minds with a dinosaur",
+        ar: "في القصص المصورة تتبادل العقل مع ديناصور",
+      },
+      {
+        en: "Devil Dinosaur fights at her side",
+        ar: "ديفل ديناصور يقاتل إلى جانبها",
+      },
     ],
     origin: {
       en: "A thirteen-year-old on the Lower East Side who is cleverer than everyone she has ever met and cannot get any of them to listen, and the red tyrannosaur she pulled through a portal she built herself.",
@@ -6383,8 +6508,30 @@ const ensemble: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Asgardian",
     powers: [
-      { en: "Sees the nine realms", ar: "يرى العوالم التسعة" },
-      { en: "Guards the Bifrost", ar: "يحرس البايفروست" },
+      {
+        en: "Sees and hears across the nine realms",
+        ar: "يرى ويسمع عبر العوالم التسعة",
+      },
+      {
+        en: "Opens and closes the Bifrost",
+        ar: "يفتح البايفروست ويغلقه",
+      },
+      {
+        en: "Stronger than most Asgardians",
+        ar: "أقوى من معظم الأسغارديين",
+      },
+      {
+        en: "One of Asgard's best with a blade",
+        ar: "من أمهر أهل أسغارد بالسيف",
+      },
+      {
+        en: "Needs almost no rest at his post",
+        ar: "لا يكاد يحتاج إلى راحة في موقعه",
+      },
+      {
+        en: "Hard to wound, and heals fast",
+        ar: "يصعب جرحه، وتلتئم جراحه سريعًا",
+      },
     ],
     origin: {
       en: "The gatekeeper who can see and hear everything happening across the nine realms, and who has been quietly deciding what to report for a very long time.",
@@ -7188,8 +7335,26 @@ const ensemble: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Dwarf",
     powers: [
-      { en: "Forges for gods", ar: "يصنع أسلحة الآلهة" },
-      { en: "Master smith", ar: "حدّاد بارع" },
+      {
+        en: "Forges weapons for gods",
+        ar: "يصنع الأسلحة للآلهة",
+      },
+      {
+        en: "Works uru, which almost nothing can melt",
+        ar: "يطوّع معدن أورو الذي يكاد لا ينصهر",
+      },
+      {
+        en: "Made Stormbreaker, and the Gauntlet",
+        ar: "صنع ستورمبريكر والقفاز",
+      },
+      {
+        en: "Fights with sword and hammer",
+        ar: "يقاتل بالسيف والمطرقة",
+      },
+      {
+        en: "More than a thousand years at the forge",
+        ar: "أكثر من ألف عام عند المِحدادة",
+      },
     ],
     origin: {
       en: "The king of the forge that made most of Asgard's weapons, and the last of the smiths who worked there.",
@@ -8900,8 +9065,30 @@ const inhumans: CharacterDraft[] = [
     universe: ["marvel-tv"],
     species: "Inhuman",
     powers: [
-      { en: "Sees the flaw in anything", ar: "يرى موضع الضعف في كل شيء" },
-      { en: "Master martial artist", ar: "بارع في فنون القتال" },
+      {
+        en: "Sees the flaw in anything",
+        ar: "يرى موضع الضعف في كل شيء",
+      },
+      {
+        en: "One strike there breaks stone or steel",
+        ar: "ضربة واحدة هناك تكسر الحجر أو الفولاذ",
+      },
+      {
+        en: "Finds the weak point in plans and people too",
+        ar: "يجد الثغرة في الخطط والناس أيضًا",
+      },
+      {
+        en: "Master martial artist",
+        ar: "بارع في فنون القتال",
+      },
+      {
+        en: "Hands hardened until they hit like hammers",
+        ar: "يدان قسّاهما حتى صارتا كالمطارق",
+      },
+      {
+        en: "Never went through Terrigenesis",
+        ar: "لم يخضع للتحول بالتيريجين قط",
+      },
     ],
     origin: {
       en: "The king's cousin and advisor, who never went through Terrigenesis and does not need to: he can look at any object, plan or person and find the exact point where it breaks.",
@@ -8922,8 +9109,30 @@ const inhumans: CharacterDraft[] = [
     universe: ["marvel-tv"],
     species: "Inhuman",
     powers: [
-      { en: "Hooves that split stone", ar: "حوافر تشقّ الحجر" },
-      { en: "Shockwaves from a stamp", ar: "موجات صدمية من ضربة قدم" },
+      {
+        en: "Hooves that split stone",
+        ar: "حوافر تشقّ الحجر",
+      },
+      {
+        en: "Shockwaves from a stamp",
+        ar: "موجات صدمية من ضربة قدم",
+      },
+      {
+        en: "Lifts at least ten tons",
+        ar: "يرفع عشرة أطنان على الأقل",
+      },
+      {
+        en: "Fights for hours before he tires",
+        ar: "يقاتل ساعات قبل أن يتعب",
+      },
+      {
+        en: "Heals about twice as fast as a human",
+        ar: "يتعافى أسرع من البشر بنحو الضعف",
+      },
+      {
+        en: "Leads Attilan's royal guard",
+        ar: "يقود الحرس الملكي في أتيلان",
+      },
     ],
     origin: {
       en: "Head of the royal guard, cousin to the king, and the one whose Terrigenesis gave him hooves strong enough to crack a city block with a single stamp.",
@@ -8944,8 +9153,26 @@ const inhumans: CharacterDraft[] = [
     universe: ["marvel-tv"],
     species: "Inhuman",
     powers: [
-      { en: "Brilliant strategist", ar: "مخطط استراتيجي بارع" },
-      { en: "Came out of Terrigenesis human", ar: "خرج من تحوّل تيريجن بشريًا" },
+      {
+        en: "Brilliant strategist",
+        ar: "مخطط استراتيجي بارع",
+      },
+      {
+        en: "Turns a crowd against its king with words",
+        ar: "يؤلّب الحشود على ملكها بالكلام",
+      },
+      {
+        en: "Came out of Terrigenesis human",
+        ar: "خرج من تحوّل تيريجن بشريًا",
+      },
+      {
+        en: "In the comics, he controls minds",
+        ar: "في القصص المصورة يتحكم في العقول",
+      },
+      {
+        en: "There, he wipes memories and plants visions",
+        ar: "وفيها يمحو الذكريات ويزرع الأوهام",
+      },
     ],
     origin: {
       en: "The king's brother, who went through Terrigenesis and came out with nothing: in a society that sorts people by what the mist gives them. Every coup he stages starts there.",
@@ -9693,9 +9920,30 @@ const symbiotes: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "lineage",
     powers: [
-      { en: "Stronger than its parents", ar: "أقوى من والديه" },
-      { en: "Senses other symbiotes", ar: "يستشعر السمبيوتات الأخرى" },
-      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
+      {
+        en: "Stronger than Venom and Carnage at birth",
+        ar: "أقوى من فينوم وكارنيج منذ ولادته",
+      },
+      {
+        en: "Takes more fire and sound than its parents",
+        ar: "يحتمل النار والصوت أكثر من والديه",
+      },
+      {
+        en: "Senses other symbiotes",
+        ar: "يستشعر السمبيوتات الأخرى",
+      },
+      {
+        en: "Webs, claws and wall-crawling",
+        ar: "خيوط ومخالب وتسلق للجدران",
+      },
+      {
+        en: "Spider-Man's senses cannot feel it coming",
+        ar: "لا تشعر به حاسة سبايدر مان",
+      },
+      {
+        en: "Fire and sound still tear it apart",
+        ar: "ومع ذلك تمزقه النار والصوت",
+      },
     ],
     origin: {
       en: "Carnage's offspring, and by the arithmetic of the comics the strongest of the three: a symbiote's spawn is always stronger than the parent. Bonded to a police officer, which decides which way it points.",
@@ -9717,8 +9965,30 @@ const symbiotes: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "anomaly",
     powers: [
-      { en: "Cures illness by touch", ar: "يشفي الأمراض باللمس" },
-      { en: "Burns other symbiotes", ar: "يحرق السمبيوتات الأخرى" },
+      {
+        en: "Cures illness by touch",
+        ar: "يشفي الأمراض باللمس",
+      },
+      {
+        en: "Burns other symbiotes",
+        ar: "يحرق السمبيوتات الأخرى",
+      },
+      {
+        en: "Drains poison and radiation from a body",
+        ar: "يسحب السموم والإشعاع من الجسد",
+      },
+      {
+        en: "Venom's strength, and his webs",
+        ar: "قوة فينوم وخيوطه",
+      },
+      {
+        en: "Bullets do little to him",
+        ar: "لا يؤثر فيه الرصاص كثيرًا",
+      },
+      {
+        en: "Closes his host's wounds in moments",
+        ar: "يغلق جراح مضيفه في لحظات",
+      },
     ],
     origin: {
       en: "What the Venom symbiote's residue became in Eddie Brock after it was cured out of him: a white version that heals people and is poison to every symbiote including the one it came from.",
@@ -9737,9 +10007,30 @@ const symbiotes: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "spawn",
     powers: [
-      { en: "Hair that cuts", ar: "شعر يقطع كالنصل" },
-      { en: "Sonic scream", ar: "صرخة صوتية" },
-      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
+      {
+        en: "Hair that cuts, grabs and strangles",
+        ar: "شعر يقطع ويمسك ويخنق",
+      },
+      {
+        en: "Sonic scream",
+        ar: "صرخة صوتية",
+      },
+      {
+        en: "Strength and healing past any human",
+        ar: "قوة وشفاء يفوقان البشر",
+      },
+      {
+        en: "Climbs walls, and shoots webs",
+        ar: "تتسلق الجدران وتطلق الخيوط",
+      },
+      {
+        en: "Blends into whatever is behind her",
+        ar: "تتخفى في ما وراءها",
+      },
+      {
+        en: "Fire and sound tear it apart",
+        ar: "النار والصوت يمزقانه",
+      },
     ],
     origin: {
       en: "One of five symbiotes bred from Venom by the Life Foundation to be sold as private security. The yellow one, and the only one of the five that kept getting stories.",
@@ -9758,9 +10049,30 @@ const symbiotes: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "spawn",
     powers: [
-      { en: "Corrosive acid", ar: "حمض آكل" },
-      { en: "Absorbs chemicals", ar: "تمتص المواد الكيميائية" },
-      { en: "Fire and sound tear it apart", ar: "النار والصوت يمزقانه" },
+      {
+        en: "Corrosive acid",
+        ar: "حمض آكل",
+      },
+      {
+        en: "Absorbs chemicals",
+        ar: "تمتص المواد الكيميائية",
+      },
+      {
+        en: "Muscle that swells on demand",
+        ar: "عضلات تتضخم عند الحاجة",
+      },
+      {
+        en: "Climbs walls, and shoots webs",
+        ar: "يتسلق الجدران ويطلق الخيوط",
+      },
+      {
+        en: "Heals its host fast",
+        ar: "يشفي مضيفه سريعًا",
+      },
+      {
+        en: "Fire and sound tear it apart",
+        ar: "النار والصوت يمزقانه",
+      },
     ],
     origin: {
       en: "Another of the Life Foundation five, purple, built around acid. The set exists mostly so that a symbiote fight can have more than two people in it.",
@@ -10235,9 +10547,30 @@ const others: CharacterDraft[] = [
     /* NOT an ordinary human. He evolved himself first, which is the whole of his method. */
     species: "Mutate",
     powers: [
-      { en: "Rebuilds species from scratch", ar: "يعيد بناء الأنواع من الصفر" },
-      { en: "Builds whole worlds", ar: "يبني عوالم كاملة" },
-      { en: "Cannot tolerate imperfection", ar: "لا يحتمل النقص" },
+      {
+        en: "Rebuilds species from scratch",
+        ar: "يعيد بناء الأنواع من الصفر",
+      },
+      {
+        en: "Builds whole worlds",
+        ar: "يبني عوالم كاملة",
+      },
+      {
+        en: "Evolved his own mind to its limit",
+        ar: "طوّر عقله إلى أقصى حدوده",
+      },
+      {
+        en: "His armour rebuilds him from almost nothing",
+        ar: "درعه تعيد بناءه من لا شيء تقريبًا",
+      },
+      {
+        en: "Telepathy, force fields and giant size",
+        ar: "تخاطر ودروع طاقة وحجم عملاق",
+      },
+      {
+        en: "Cannot tolerate imperfection",
+        ar: "لا يحتمل النقص",
+      },
     ],
     origin: {
       en: "A scientist who decided evolution was too slow and took it over, uplifting animals into people to build a perfect society and destroying every version that disappointed him. Rocket was one of those versions.",
@@ -10258,9 +10591,30 @@ const others: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Dark elf",
     powers: [
-      { en: "Commands the Dark Elves", ar: "يقود الجان المظلمين" },
-      { en: "Wields the Aether", ar: "يستخدم الأيثر" },
-      { en: "Older than Asgard", ar: "أقدم من أسغارد" },
+      {
+        en: "Commands the Dark Elves",
+        ar: "يقود الجان المظلمين",
+      },
+      {
+        en: "Wields the Aether",
+        ar: "يستخدم الأيثر",
+      },
+      {
+        en: "A sorcerer, and a born caster of illusions",
+        ar: "ساحر بارع في الأوهام بالفطرة",
+      },
+      {
+        en: "Lifts about ten tons",
+        ar: "يرفع نحو عشرة أطنان",
+      },
+      {
+        en: "Older than Asgard",
+        ar: "أقدم من أسغارد",
+      },
+      {
+        en: "Iron burns him",
+        ar: "يحرقه الحديد",
+      },
     ],
     origin: {
       en: "The Dark Elf king who wants the universe returned to the darkness it was before there was light, and slept through several ages waiting for the alignment that would let him do it.",
@@ -12458,9 +12812,30 @@ const others: CharacterDraft[] = [
     /* A mystical object or rite, not equipment. */
     magicSchools: ["eldritch"],
     powers: [
-      { en: "The Ebony Blade", ar: "النصل الأبنوسي" },
-      { en: "Cuts anything", ar: "يقطع أي شيء" },
-      { en: "The blade wants to be used", ar: "النصل يتوق إلى أن يُستعمل" },
+      {
+        en: "The Ebony Blade, which cuts anything",
+        ar: "نصل الأبنوس الذي يقطع أي شيء",
+      },
+      {
+        en: "It turns magic and energy aside",
+        ar: "يصدّ السحر والطاقة",
+      },
+      {
+        en: "Swordsman enough to beat the Swordsman",
+        ar: "مبارز هزم سوردزمان نفسه",
+      },
+      {
+        en: "A trained physicist and engineer",
+        ar: "فيزيائي ومهندس متمرس",
+      },
+      {
+        en: "Rides a winged horse in the comics",
+        ar: "يمتطي حصانًا مجنحًا في القصص المصورة",
+      },
+      {
+        en: "The blade wants to be used",
+        ar: "النصل يتوق إلى أن يُستعمل",
+      },
     ],
     origin: {
       en: "A museum historian who finds out what his family has been keeping in a case, and reaches for it in the last thirty seconds of a film that never comes back to explain. The Ebony Blade is cursed and the curse is the whole character.",
@@ -13741,9 +14116,30 @@ const knowhere: CharacterDraft[] = [
     species: "Lem",
     magicSchools: ["eldritch"],
     powers: [
-      { en: "Sorcerer Supreme of his era", ar: "الساحر الأعظم في عصره" },
-      { en: "Casts without speaking", ar: "يلقي تعاويذه دون كلام" },
-      { en: "A very long tail", ar: "ذيل طويل جدًا" },
+      {
+        en: "Sorcerer Supreme of his era",
+        ar: "الساحر الأعظم في عصره",
+      },
+      {
+        en: "Casts without speaking",
+        ar: "يلقي تعاويذه دون كلام",
+      },
+      {
+        en: "Wears the Eye of Agamotto and the Cloak",
+        ar: "يرتدي عين أغاموتو والعباءة",
+      },
+      {
+        en: "Bolts of magic, and an astral form",
+        ar: "صواعق سحرية وجسد أثيري",
+      },
+      {
+        en: "Teleports himself and others far away",
+        ar: "ينقل نفسه وغيره إلى أماكن بعيدة",
+      },
+      {
+        en: "A very long tail",
+        ar: "ذيل طويل جدًا",
+      },
     ],
     origin: {
       en: "A serpentine sorcerer and one of Stakar's original crew, who says nothing at all and does not need to. The mandalas he draws in the air are the same ones Strange learns much later.",
@@ -16188,9 +16584,30 @@ const laterHeroes: CharacterDraft[] = [
     /* A mystical object or rite, not equipment. */
     magicSchools: ["eldritch"],
     powers: [
-      { en: "The Jade Tiger amulet", ar: "تميمة النمر اليشمي" },
-      { en: "Peak agility", ar: "رشاقة في ذروتها" },
-      { en: "Disciplined to a fault", ar: "منضبطة حدّ الإفراط" },
+      {
+        en: "The Jade Tiger amulet",
+        ar: "تميمة النمر اليشمي",
+      },
+      {
+        en: "Strength past any human, up to ten tons",
+        ar: "قوة تفوق البشر، حتى عشرة أطنان",
+      },
+      {
+        en: "A tiger's sight, smell and hearing",
+        ar: "بصر النمر وشمه وسمعه",
+      },
+      {
+        en: "Heals when the amulet touches the wound",
+        ar: "تُشفى حين تلمس التميمة الجرح",
+      },
+      {
+        en: "Vanishes from sight by standing still",
+        ar: "تختفي عن الأنظار إن ثبتت مكانها",
+      },
+      {
+        en: "Disciplined to a fault",
+        ar: "منضبطة حدّ الإفراط",
+      },
     ],
     origin: {
       en: "The youngest of a family the amulet has already cost dearly, who takes it up anyway because leaving it unworn would waste what it took from them.",
@@ -16220,9 +16637,30 @@ const smallScreen: CharacterDraft[] = [
     universe: ["marvel-tv"],
     species: "Enhanced human",
     powers: [
-      { en: "Teleports through darkness", ar: "ينتقل عبر الظلام" },
-      { en: "A cloak of living dark", ar: "عباءة من ظلام حيّ" },
-      { en: "Feeds on light", ar: "يقتات على الضوء" },
+      {
+        en: "Teleports through darkness",
+        ar: "ينتقل عبر الظلام",
+      },
+      {
+        en: "A cloak of living dark",
+        ar: "عباءة من ظلام حيّ",
+      },
+      {
+        en: "Swallows people into the Darkforce",
+        ar: "يبتلع الناس داخل القوة المظلمة",
+      },
+      {
+        en: "Turns his body to shadow, and blows miss",
+        ar: "يحوّل جسده ظلًا فلا تصيبه الضربات",
+      },
+      {
+        en: "Shows people what they fear",
+        ar: "يُري الناس ما يخافونه",
+      },
+      {
+        en: "Feeds on light",
+        ar: "يقتات على الضوء",
+      },
     ],
     origin: {
       en: "A boy who watched his brother shot by a policeman and could do nothing, and who wakes with a darkness inside him that goes wherever he needs to be and takes him with it.",
@@ -16240,9 +16678,30 @@ const smallScreen: CharacterDraft[] = [
     universe: ["marvel-tv"],
     species: "Enhanced human",
     powers: [
-      { en: "Daggers of pure light", ar: "خناجر من ضوء خالص" },
-      { en: "Sees your hope", ar: "ترى أملك" },
-      { en: "Heals what she pierces", ar: "تشفي من تطعنه" },
+      {
+        en: "Daggers of pure light",
+        ar: "خناجر من ضوء خالص",
+      },
+      {
+        en: "They turn in the air and find their target",
+        ar: "تنعطف في الهواء حتى تصيب هدفها",
+      },
+      {
+        en: "Sees your hope",
+        ar: "ترى أملك",
+      },
+      {
+        en: "Heals what she pierces",
+        ar: "تشفي من تطعنه",
+      },
+      {
+        en: "Burns drugs and poison out of a body",
+        ar: "تحرق المخدرات والسموم داخل الجسد",
+      },
+      {
+        en: "Finds Cloak wherever he is",
+        ar: "تجد كلوك أينما كان",
+      },
     ],
     origin: {
       en: "A girl whose father died the same night that boy's brother did, in the same accident, and who has been stealing her way through the city since. The light in her hands shows people what they hope for.",
@@ -16307,9 +16766,30 @@ const smallScreen: CharacterDraft[] = [
        repeating a spell. Closer to Agatha's witchcraft than to Wanda's. */
     magicSchools: ["blood"],
     powers: [
-      { en: "The Staff of One", ar: "عصا الواحد" },
-      { en: "Each spell said once", ar: "كل تعويذة تُقال مرة واحدة" },
-      { en: "Blood opens it", ar: "الدم يفتحها" },
+      {
+        en: "The Staff of One",
+        ar: "عصا الواحد",
+      },
+      {
+        en: "Almost any spell, if she can word it",
+        ar: "أي تعويذة تقريبًا إن وجدت كلماتها",
+      },
+      {
+        en: "Each spell works only once",
+        ar: "كل تعويذة تنجح مرة واحدة فقط",
+      },
+      {
+        en: "Blood opens it",
+        ar: "الدم يفتحها",
+      },
+      {
+        en: "Shields and portals without the staff",
+        ar: "دروع وبوابات من دون العصا",
+      },
+      {
+        en: "Repeat a spell, and anything can happen",
+        ar: "إن كررت تعويذة فقد يحدث أي شيء",
+      },
     ],
     origin: {
       en: "The daughter of two people who turn out to be worse than she suspected, holding a staff that grants any spell she can name and refuses to grant the same one twice.",
@@ -16533,9 +17013,30 @@ const smallScreen: CharacterDraft[] = [
     species: "Human hybrid",
     magicSchools: ["infernal"],
     powers: [
-      { en: "Casts out demons", ar: "يطرد الشياطين" },
-      { en: "Hellfire in the blood", ar: "نار الجحيم في دمه" },
-      { en: "A trident he will not lift", ar: "رمح ثلاثي يأبى أن يرفعه" },
+      {
+        en: "Casts out demons",
+        ar: "يطرد الشياطين",
+      },
+      {
+        en: "Hellfire in the blood",
+        ar: "نار الجحيم في دمه",
+      },
+      {
+        en: "Moves things, and people, with his mind",
+        ar: "يحرك الأشياء والناس بعقله",
+      },
+      {
+        en: "In the comics, he rules a hell of his own",
+        ar: "في القصص المصورة يحكم جحيمًا خاصًا به",
+      },
+      {
+        en: "There, he teleports and heals wounds",
+        ar: "وفيها ينتقل آنيًا ويشفي الجراح",
+      },
+      {
+        en: "A trident he will not lift",
+        ar: "رمح ثلاثي يأبى أن يرفعه",
+      },
     ],
     origin: {
       en: "The son of a serial killer and something worse, teaching ethics by day and pulling demons out of people by night, and refusing the half of himself that makes him good at it.",
@@ -16554,9 +17055,30 @@ const smallScreen: CharacterDraft[] = [
     species: "Human hybrid",
     magicSchools: ["infernal"],
     powers: [
-      { en: "Reads a life by touch", ar: "تقرأ حياة المرء بلمسة" },
-      { en: "Sells antiques", ar: "تبيع التحف" },
-      { en: "Settles her own scores", ar: "تصفّي حساباتها بنفسها" },
+      {
+        en: "Reads a life by touch",
+        ar: "تقرأ حياة المرء بلمسة",
+      },
+      {
+        en: "Kills with the same touch",
+        ar: "وتقتل باللمسة نفسها",
+      },
+      {
+        en: "In the comics, as Satana, she drinks souls",
+        ar: "في القصص المصورة، باسم ساتانا، تمتص الأرواح",
+      },
+      {
+        en: "There, she throws hellfire and flies",
+        ar: "وفيها تقذف نار الجحيم وتطير",
+      },
+      {
+        en: "Settles her own scores",
+        ar: "تصفّي حساباتها بنفسها",
+      },
+      {
+        en: "Sells antiques",
+        ar: "تبيع التحف",
+      },
     ],
     origin: {
       en: "His younger sister, who got the same inheritance and made none of his apologies for it. One touch tells her everything a person has done.",
@@ -17345,9 +17867,26 @@ const antagonists: CharacterDraft[] = [
     species: "Human",
     magicSchools: ["eldritch"],
     powers: [
-      { en: "Mirror-dimension combat", ar: "القتال في بُعد المرآة" },
-      { en: "Space folding", ar: "طيّ المكان" },
-      { en: "Borrowed from the Dark Dimension", ar: "قوة مستعارة من البُعد المظلم" },
+      {
+        en: "Mirror-dimension combat",
+        ar: "القتال في بُعد المرآة",
+      },
+      {
+        en: "Folds streets and buildings around a foe",
+        ar: "يطوي الشوارع والمباني حول خصمه",
+      },
+      {
+        en: "Blades of force that cut matter",
+        ar: "نصال من الطاقة تقطع المادة",
+      },
+      {
+        en: "Borrowed from the Dark Dimension",
+        ar: "قوة مستعارة من البُعد المظلم",
+      },
+      {
+        en: "Fought Doctor Strange and Mordo together",
+        ar: "قاتل دكتور سترينج وموردو معًا",
+      },
     ],
     origin: {
       en: "A student of the Ancient One who read the same book she did and reached a different conclusion about death. He takes three pages and the argument that goes with them.",
@@ -17415,11 +17954,29 @@ const antagonists: CharacterDraft[] = [
     /* NOT Human. He is not human and never was. Gorr is from a desert world that let its god ignore it, and the Necrosword is what he picked up afterwards. */
     species: "Alien",
     powers: [
-      { en: "The Necrosword", ar: "سيف الموت" },
-      { en: "Shadow monsters", ar: "وحوش من الظل" },
       {
-        en: "Cannot be lied to about gods",
-        ar: "لا تنطلي عليه كذبة عن الآلهة",
+        en: "The Necrosword",
+        ar: "سيف الموت",
+      },
+      {
+        en: "Strength to match Thor, or more",
+        ar: "قوة تضاهي ثور أو تفوقه",
+      },
+      {
+        en: "Killed gods beyond counting",
+        ar: "قتل من الآلهة ما لا يُحصى",
+      },
+      {
+        en: "Shadow monsters, armour and wings",
+        ar: "وحوش ظل ودرع وجناحان",
+      },
+      {
+        en: "Regrows a severed arm",
+        ar: "تنمو ذراعه المقطوعة من جديد",
+      },
+      {
+        en: "Does not age while he holds it",
+        ar: "لا يشيخ ما دام يحمله",
       },
     ],
     origin: {
@@ -17479,9 +18036,30 @@ const antagonists: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Kree",
     powers: [
-      { en: "The Universal Weapon", ar: "السلاح الكوني" },
-      { en: "A bangle of her own", ar: "سوار يخصّها" },
-      { en: "Tears holes between places", ar: "تفتح ثغرات بين الأماكن" },
+      {
+        en: "The Universal Weapon",
+        ar: "السلاح الكوني",
+      },
+      {
+        en: "A bangle of her own",
+        ar: "سوار يخصّها",
+      },
+      {
+        en: "Tears holes between places",
+        ar: "تفتح ثغرات بين الأماكن",
+      },
+      {
+        en: "Overpowered Captain Marvel by hand",
+        ar: "تغلبت على كابتن مارفل بيديها",
+      },
+      {
+        en: "Fought three heroes at once and held",
+        ar: "قاتلت ثلاث بطلات معًا وصمدت",
+      },
+      {
+        en: "Takes air, water and sun from other worlds",
+        ar: "تنهب الهواء والماء والشمس من عوالم أخرى",
+      },
     ],
     origin: {
       en: "A Kree accuser inheriting a dying world and a grievance older than she is, who goes looking for the person she holds responsible and takes what that world needs on the way.",
@@ -17652,9 +18230,30 @@ const antagonists: CharacterDraft[] = [
     species: "Human",
     magicSchools: ["eldritch"],
     powers: [
-      { en: "Sling ring", ar: "حلقة العبور" },
-      { en: "Staff of the Living Tribunal", ar: "عصا المحكمة الحيّة" },
-      { en: "Takes power from sorcerers", ar: "يسلب السحرة قواهم" },
+      {
+        en: "Bolts, shields and portals of magic",
+        ar: "صواعق ودروع وبوابات سحرية",
+      },
+      {
+        en: "Staff of the Living Tribunal",
+        ar: "عصا المحكمة الحيّة",
+      },
+      {
+        en: "Boots that step on empty air",
+        ar: "حذاء يخطو به على الهواء",
+      },
+      {
+        en: "Takes power from sorcerers",
+        ar: "يسلب السحرة قواهم",
+      },
+      {
+        en: "Astral form, hypnosis and illusion",
+        ar: "جسد أثيري وتنويم وأوهام",
+      },
+      {
+        en: "A trained martial artist",
+        ar: "متمرس في الفنون القتالية",
+      },
     ],
     origin: {
       en: "The sorcerer who takes Strange in and teaches him the rules, and who then learns that his teacher had been breaking them the whole time. He concludes the world has too many sorcerers in it.",
@@ -17719,9 +18318,30 @@ const antagonists: CharacterDraft[] = [
     universe: ["fox"],
     species: "Human",
     powers: [
-      { en: "Adamantium armour", ar: "درع من الأدامانتيوم" },
-      { en: "A heated blade", ar: "نصل محمّى" },
-      { en: "Wants what cannot be given", ar: "يريد ما لا يُعطى" },
+      {
+        en: "Adamantium armour",
+        ar: "درع من الأدامانتيوم",
+      },
+      {
+        en: "A heated blade",
+        ar: "نصل محمّى",
+      },
+      {
+        en: "It cut through Wolverine's claws",
+        ar: "قطع مخالب وولفرين",
+      },
+      {
+        en: "Drains another's healing to grow young",
+        ar: "يمتص شفاء غيره ليستعيد شبابه",
+      },
+      {
+        en: "In the comics, his blade cuts almost anything",
+        ar: "في القصص المصورة يقطع نصله كل شيء تقريبًا",
+      },
+      {
+        en: "Wants what cannot be given",
+        ar: "يريد ما لا يُعطى",
+      },
     ],
     origin: {
       en: "A dying industrialist inside a suit of adamantium, who owes his life to a soldier at Nagasaki and has spent seventy years working out how to take that soldier's in return.",
@@ -17942,9 +18562,30 @@ const antagonists: CharacterDraft[] = [
     species: "Demon",
     magicSchools: ["infernal"],
     powers: [
-      { en: "Son of Mephisto", ar: "ابن مفيستو" },
-      { en: "Takes the souls of the damned", ar: "يأخذ أرواح الملعونين" },
-      { en: "Wants his father's chair", ar: "يطمع في كرسي أبيه" },
+      {
+        en: "Son of Mephisto",
+        ar: "ابن مفيستو",
+      },
+      {
+        en: "Lifts over a hundred tons",
+        ar: "يرفع أكثر من مئة طن",
+      },
+      {
+        en: "Hellfire, and blasts of dark energy",
+        ar: "نار الجحيم ودفعات من الطاقة المظلمة",
+      },
+      {
+        en: "Takes the souls of the damned",
+        ar: "يأخذ أرواح الملعونين",
+      },
+      {
+        en: "Grows stronger on human evil",
+        ar: "يزداد قوة من شرور البشر",
+      },
+      {
+        en: "Wants his father's chair",
+        ar: "يطمع في كرسي أبيه",
+      },
     ],
     origin: {
       en: "Mephisto's son, who finds his father's arrangements too patient and goes looking for a contract that would let him take a thousand souls at once.",
@@ -17966,9 +18607,30 @@ const antagonists: CharacterDraft[] = [
     species: "Vampire",
     magicSchools: ["infernal"],
     powers: [
-      { en: "Turned, not born", ar: "تحوّل ولم يُولد" },
-      { en: "Reads the old blood scriptures", ar: "يقرأ أسفار الدم القديمة" },
-      { en: "Wants to be a god", ar: "يريد أن يصير إلهًا" },
+      {
+        en: "A vampire's strength, ten times a man's",
+        ar: "قوة مصاص دماء، عشرة أضعاف الإنسان",
+      },
+      {
+        en: "Speed that dodges bullets",
+        ar: "سرعة تتفادى الرصاص",
+      },
+      {
+        en: "Heals almost any wound",
+        ar: "يشفى من أي جرح تقريبًا",
+      },
+      {
+        en: "Became the blood god, La Magra",
+        ar: "صار إله الدم لا ماغرا",
+      },
+      {
+        en: "Reads the old blood scriptures",
+        ar: "يقرأ أسفار الدم القديمة",
+      },
+      {
+        en: "Turned, not born",
+        ar: "تحوّل ولم يُولد",
+      },
     ],
     origin: {
       en: "A vampire who was made rather than born, and who is therefore excluded from everything the pure-blood houses run. He decides to end the argument by summoning the thing they all pray to.",
@@ -18922,9 +19584,30 @@ const spiderRogues: CharacterDraft[] = [
     species: "Demon",
     magicSchools: ["infernal"],
     powers: [
-      { en: "A demon on a glider", ar: "شيطان على منزلقة" },
-      { en: "Judges the guilty", ar: "يحاكم المذنبين" },
-      { en: "Pumpkin bombs of hellfire", ar: "قنابل يقطين من نار الجحيم" },
+      {
+        en: "A demon on a glider",
+        ar: "شيطان على منزلقة",
+      },
+      {
+        en: "Strength close to Spider-Man's",
+        ar: "قوة تقارب قوة سبايدر مان",
+      },
+      {
+        en: "Pumpkin bombs of hellfire",
+        ar: "قنابل يقطين من نار الجحيم",
+      },
+      {
+        en: "Makes his weapons out of magic",
+        ar: "يصنع أسلحته من السحر",
+      },
+      {
+        en: "Claws, fangs and a way to track minds",
+        ar: "مخالب وأنياب وقدرة على تعقب العقول",
+      },
+      {
+        en: "Judges the guilty",
+        ar: "يحاكم المذنبين",
+      },
     ],
     origin: {
       en: "The demon half of a Hobgoblin split in two, which kept the weapons and the glider and decided it was sent to punish sinners. It is the rare goblin that thinks it is the hero.",
@@ -19029,9 +19712,26 @@ const spiderRogues: CharacterDraft[] = [
     /* A mystical object or rite, not equipment. */
     magicSchools: ["voodoo"],
     powers: [
-      { en: "Voodoo and old rites", ar: "سحر الفودو وطقوس قديمة" },
-      { en: "Bends a hunter's will", ar: "تُخضع إرادة الصيّاد" },
-      { en: "Drums that carry", ar: "طبول يبلغ صداها بعيدًا" },
+      {
+        en: "Voodoo and old rites",
+        ar: "سحر الفودو وطقوس قديمة",
+      },
+      {
+        en: "Bends a hunter's will",
+        ar: "تُخضع إرادة الصيّاد",
+      },
+      {
+        en: "Drums that carry her commands",
+        ar: "طبول تحمل أوامرها",
+      },
+      {
+        en: "Raises the dead",
+        ar: "تحيي الموتى",
+      },
+      {
+        en: "Poisons, potions and charms",
+        ar: "سموم وجرعات وتعاويذ",
+      },
     ],
     origin: {
       en: "A priestess who used Kraven as her instrument for years, steering his hunts with ritual and drums. When he was gone she went on hunting in his name.",
@@ -19870,9 +20570,30 @@ const inheritors: CharacterDraft[] = [
     reality: "Earth-001",
     species: "Inheritor",
     powers: [
-      { en: "Hunts as one half of a pair", ar: "يصطاد في ثنائي هو أحد طرفيه" },
-      { en: "Younger, and hungrier for it", ar: "أصغر سنًا، ولهذا أشدّ جوعًا" },
-      { en: "Eats a spider's life-force", ar: "يلتهم قوة حياة العنكبوت" },
+      {
+        en: "Eats a spider's life-force",
+        ar: "يلتهم قوة حياة العنكبوت",
+      },
+      {
+        en: "Strength that grows with each meal",
+        ar: "قوة تزداد مع كل وجبة",
+      },
+      {
+        en: "Takes blows from the spiders he hunts",
+        ar: "يحتمل ضربات العناكب التي يصطادها",
+      },
+      {
+        en: "Does not age or fall ill",
+        ar: "لا يشيخ ولا يمرض",
+      },
+      {
+        en: "Hunts as one half of a pair",
+        ar: "يصطاد في ثنائي هو أحد طرفيه",
+      },
+      {
+        en: "Younger, and hungrier for it",
+        ar: "أصغر سنًا، ولهذا أشدّ جوعًا",
+      },
     ],
     origin: {
       en: "One of the younger Inheritors, who hunts alongside Bora and treats the whole thing as sport. The recklessness is real and so is the appetite.",
@@ -19892,11 +20613,29 @@ const inheritors: CharacterDraft[] = [
     species: "Inheritor",
     powers: [
       {
+        en: "Eats a spider's life-force",
+        ar: "تلتهم قوة حياة العنكبوت",
+      },
+      {
+        en: "Strength that grows with each meal",
+        ar: "قوة تزداد مع كل وجبة",
+      },
+      {
+        en: "Takes blows from the spiders she hunts",
+        ar: "تحتمل ضربات العناكب التي تصطادها",
+      },
+      {
+        en: "Does not age or fall ill",
+        ar: "لا تشيخ ولا تمرض",
+      },
+      {
         en: "Hunts as the other half of a pair",
         ar: "تصطاد في ثنائي هي طرفه الآخر",
       },
-      { en: "Younger, and less careful for it", ar: "أصغر سنًا، ولهذا أقل حذرًا" },
-      { en: "Eats a spider's life-force", ar: "تلتهم قوة حياة العنكبوت" },
+      {
+        en: "Younger, and less careful for it",
+        ar: "أصغر سنًا، ولهذا أقل حذرًا",
+      },
     ],
     origin: {
       en: "One of the younger Inheritors, who hunts with Brix and shares his taste for making a game of it. Together they are less careful than the elders and no less lethal.",
@@ -20113,9 +20852,30 @@ const lifeFoundation: CharacterDraft[] = [
     species: "Symbiote",
     symbioteClass: "lineage",
     powers: [
-      { en: "Commands symbiotes outright", ar: "يأمر السيمبيوتات فتطيع" },
-      { en: "Fire and sound do not touch him", ar: "لا تؤذيه النار ولا الصوت" },
-      { en: "Carries Venom now", ar: "يحمل فينوم الآن" },
+      {
+        en: "Commands symbiotes outright",
+        ar: "يأمر السيمبيوتات فتطيع",
+      },
+      {
+        en: "Cuts one loose from the hive, and evolves it",
+        ar: "يفصل أحدهم عن الخلية ويطوّره",
+      },
+      {
+        en: "Fire and sound do not touch him",
+        ar: "لا تؤذيه النار ولا الصوت",
+      },
+      {
+        en: "Part symbiote himself, since birth",
+        ar: "هو نفسه سيمبيوت جزئيًا منذ ولادته",
+      },
+      {
+        en: "Carries Venom now",
+        ar: "يحمل فينوم الآن",
+      },
+      {
+        en: "Knull could still reach him",
+        ar: "كان نال قادرًا على التأثير فيه",
+      },
     ],
     origin: {
       en: "Eddie Brock's son, born with an authority over symbiotes his father never had, who took up Venom while Eddie was elsewhere and found the suit answered him differently.",
@@ -20196,9 +20956,30 @@ const lifeFoundation: CharacterDraft[] = [
     universe: ["sony"],
     species: "Mutate",
     powers: [
-      { en: "A goblin serum, self-taken", ar: "مصل غوبلن تناولته بإرادتها" },
-      { en: "Glider and pumpkin bombs", ar: "منزلقة وقنابل يقطين" },
-      { en: "Harry Osborn's girlfriend", ar: "حبيبة هاري أوزبورن" },
+      {
+        en: "A goblin serum, self-taken",
+        ar: "مصل غوبلن تناولته بإرادتها",
+      },
+      {
+        en: "Lifts about five tons in either form",
+        ar: "ترفع نحو خمسة أطنان بهيئتيها",
+      },
+      {
+        en: "Turns into the goblin at will",
+        ar: "تتحول إلى الغوبلن متى شاءت",
+      },
+      {
+        en: "Heals fast",
+        ar: "تُشفى سريعًا",
+      },
+      {
+        en: "Glider and pumpkin bombs",
+        ar: "منزلقة وقنابل يقطين",
+      },
+      {
+        en: "Harry Osborn's girlfriend",
+        ar: "حبيبة هاري أوزبورن",
+      },
     ],
     origin: {
       en: "Harry Osborn's girlfriend, who found one of Norman's serums and took it deliberately, then used the transformation to run her father's election from the other side.",
@@ -20276,11 +21057,29 @@ const elders: CharacterDraft[] = [
     species: "Elder of the Universe",
     powers: [
       {
+        en: "Lifts over a hundred tons",
+        ar: "يرفع أكثر من مئة طن",
+      },
+      {
         en: "Unbeaten for millions of years",
         ar: "لم يُهزم منذ ملايين السنين",
       },
-      { en: "Fights only worthy opponents", ar: "لا يقاتل إلا خصمًا كفؤًا" },
-      { en: "Refuses to use powers", ar: "يأبى استعمال قواه" },
+      {
+        en: "Shrugs off the Silver Surfer's blasts",
+        ar: "لا تؤذيه ضربات سيلفر سيرفر",
+      },
+      {
+        en: "Mastered the fighting arts of many worlds",
+        ar: "أتقن فنون القتال في عوالم كثيرة",
+      },
+      {
+        en: "Fights with his hands, not cosmic power",
+        ar: "يقاتل بيديه لا بقوته الكونية",
+      },
+      {
+        en: "Death banned the Elders, so he cannot die",
+        ar: "طرد الموت الشيوخ، فلا يمكن أن يموت",
+      },
     ],
     origin: {
       en: "An Elder who spent his immortality learning to fight and now travels between worlds looking for someone who can last. He will not use his cosmic power in a bout, because that would spoil it.",
@@ -20298,9 +21097,30 @@ const elders: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Elder of the Universe",
     powers: [
-      { en: "Grows life on dead worlds", ar: "يُنبت الحياة في العوالم الميتة" },
-      { en: "Held the Time Stone", ar: "حمل حجر الزمن" },
-      { en: "Prefers plants to people", ar: "يؤثر النبات على البشر" },
+      {
+        en: "Grows life on dead worlds",
+        ar: "يُنبت الحياة في العوالم الميتة",
+      },
+      {
+        en: "Creates living beings out of plants",
+        ar: "يخلق كائنات حية من النبات",
+      },
+      {
+        en: "Commands every plant around him",
+        ar: "يأمر كل نبات من حوله",
+      },
+      {
+        en: "Held the Time Stone, and bent time with it",
+        ar: "حمل حجر الزمن وطوّع به الزمن",
+      },
+      {
+        en: "Age, poison and disease do not touch him",
+        ar: "لا يمسه هرم ولا سم ولا مرض",
+      },
+      {
+        en: "Prefers plants to people",
+        ar: "يؤثر النبات على البشر",
+      },
     ],
     origin: {
       en: "An Elder who has spent millions of years planting gardens on dead worlds, and who used an Infinity Stone mostly to help things grow. Of all of them he is the least interested in power.",
@@ -20359,9 +21179,30 @@ const elders: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Elder of the Universe",
     powers: [
-      { en: "Charts every star there is", ar: "يرسم خرائط كل النجوم" },
-      { en: "Reads what the sky will do", ar: "يقرأ ما ستفعله السماء" },
-      { en: "Found Galactus a world", ar: "دلّ جالاكتوس على عالم" },
+      {
+        en: "Charts every star there is",
+        ar: "يرسم خرائط كل النجوم",
+      },
+      {
+        en: "Cosmic awareness of all the universe",
+        ar: "وعي كوني بالكون كله",
+      },
+      {
+        en: "Teleports across cosmic distances",
+        ar: "ينتقل آنيًا عبر مسافات كونية",
+      },
+      {
+        en: "Beams of light from his hands",
+        ar: "أشعة ضوء من يديه",
+      },
+      {
+        en: "Finds a path even out of a black hole",
+        ar: "يجد طريقًا حتى للخروج من ثقب أسود",
+      },
+      {
+        en: "No fighter at all, and he knows it",
+        ar: "ليس مقاتلًا، وهو يعلم ذلك",
+      },
     ],
     origin: {
       en: "An Elder who maps the heavens and reads what is coming in them. He is the one who pointed Galactus at a planet, which is a thing an astronomer can do and a thing he has to live with.",
@@ -20379,9 +21220,30 @@ const elders: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Elder of the Universe",
     powers: [
-      { en: "Hoards knowledge, not things", ar: "يكنز المعرفة لا الأشياء" },
-      { en: "Held the Power Stone", ar: "حمل حجر القوة" },
-      { en: "Guards what he has learned", ar: "يحرس ما تعلّمه" },
+      {
+        en: "Hoards knowledge, not things",
+        ar: "يكنز المعرفة لا الأشياء",
+      },
+      {
+        en: "A genius in every science",
+        ar: "عبقري في كل العلوم",
+      },
+      {
+        en: "The Runestaff stores and moves life itself",
+        ar: "عصا الرون تخزن الحياة نفسها وتنقلها",
+      },
+      {
+        en: "Crosses dimensions with it, and heals",
+        ar: "يعبر بها الأبعاد ويشفي",
+      },
+      {
+        en: "Reads minds, and steers feelings",
+        ar: "يقرأ العقول ويوجّه المشاعر",
+      },
+      {
+        en: "Death banned the Elders, so he cannot die",
+        ar: "طرد الموت الشيوخ، فلا يمكن أن يموت",
+      },
     ],
     origin: {
       en: "An Elder who collects knowledge the way the Collector gathers objects, keeping every fact he has ever acquired and parting with almost none of it.",
@@ -20399,9 +21261,30 @@ const elders: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Elder of the Universe",
     powers: [
-      { en: "Bargains across galaxies", ar: "يساوم عبر المجرّات" },
-      { en: "Never takes a bad deal", ar: "لا يقبل صفقة خاسرة" },
-      { en: "Everything has a price", ar: "لكل شيء ثمن" },
+      {
+        en: "Bargains across galaxies",
+        ar: "يساوم عبر المجرّات",
+      },
+      {
+        en: "Reads what anyone feels",
+        ar: "يقرأ مشاعر أي أحد",
+      },
+      {
+        en: "Changes into other beings",
+        ar: "يتحول إلى كائنات أخرى",
+      },
+      {
+        en: "Bends gravity, light and magnetism",
+        ar: "يطوّع الجاذبية والضوء والمغناطيسية",
+      },
+      {
+        en: "Flashes of what is coming",
+        ar: "ومضات مما سيأتي",
+      },
+      {
+        en: "Beat Nova with the Infinity Gems",
+        ar: "هزم نوفا بأحجار اللانهاية",
+      },
     ],
     origin: {
       en: "An Elder whose obsession is the deal itself rather than anything he gains from it. He has been trading long enough that entire civilisations have been the currency.",
@@ -20419,9 +21302,26 @@ const elders: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Elder of the Universe",
     powers: [
-      { en: "Goes where nothing has been", ar: "يمضي إلى حيث لم يصل أحد" },
-      { en: "Never stays anywhere", ar: "لا يستقر في مكان" },
-      { en: "Older than most stars", ar: "أقدم من معظم النجوم" },
+      {
+        en: "Goes where nothing has been",
+        ar: "يمضي إلى حيث لم يصل أحد",
+      },
+      {
+        en: "Immortal: age and disease pass him by",
+        ar: "خالد: لا يمسه هرم ولا مرض",
+      },
+      {
+        en: "Never stays anywhere",
+        ar: "لا يستقر في مكان",
+      },
+      {
+        en: "Older than most stars",
+        ar: "أقدم من معظم النجوم",
+      },
+      {
+        en: "No other power of his is known",
+        ar: "لا يُعرف له أي قوة أخرى",
+      },
     ],
     origin: {
       en: "An Elder who has spent his immortality moving, on the reasoning that a universe this large would be wasted on anyone who settled. He has outlasted most of the places he has seen.",
@@ -20522,9 +21422,30 @@ const elders: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Elder of the Universe",
     powers: [
-      { en: "Destroys as a discipline", ar: "يمارس التدمير بانضباط" },
-      { en: "Hunts what cannot be killed", ar: "يصطاد ما لا يُقتل" },
-      { en: "Wields a weapon of pure force", ar: "يحمل سلاحًا من قوة خالصة" },
+      {
+        en: "Wiped out his own species, then moved on",
+        ar: "أباد بني جنسه ثم مضى إلى غيرهم",
+      },
+      {
+        en: "Designs his own weapons",
+        ar: "يصمم أسلحته بنفسه",
+      },
+      {
+        en: "Beams, heat, gas and hunting missiles",
+        ar: "أشعة وحرارة وغاز وصواريخ متعقبة",
+      },
+      {
+        en: "Fires them with the Power Primordial",
+        ar: "يغذيها بالقوة البدئية",
+      },
+      {
+        en: "Flies far faster than light",
+        ar: "يطير أسرع من الضوء بكثير",
+      },
+      {
+        en: "Cannot die, and heals from anything",
+        ar: "لا يموت، ويشفى من أي شيء",
+      },
     ],
     origin: {
       en: "An Elder who chose destruction as his obsession, and hunts targets specifically because they are said to be unkillable. It is the difficulty he is after, not the ruin.",
@@ -24958,9 +25879,30 @@ const powerList: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Mutate",
     powers: [
-      { en: "Turns into an orange giant", ar: "يتحول إلى عملاق برتقالي" },
-      { en: "A physicist underneath", ar: "فيزيائي في حقيقته" },
-      { en: "Borrowed a beast's strength", ar: "استعار قوة وحش" },
+      {
+        en: "Turns into an orange giant",
+        ar: "يتحول إلى عملاق برتقالي",
+      },
+      {
+        en: "Fought the Hulk hand to hand",
+        ar: "قاتل هالك وجهًا لوجه",
+      },
+      {
+        en: "Bullets do not get through his hide",
+        ar: "لا يخترق الرصاص جلده",
+      },
+      {
+        en: "Leaps great distances",
+        ar: "يقفز مسافات هائلة",
+      },
+      {
+        en: "Borrowed a beast's strength",
+        ar: "استعار قوة وحش",
+      },
+      {
+        en: "A physicist underneath",
+        ar: "فيزيائي في حقيقته",
+      },
     ],
     origin: {
       en: "A Canadian physicist who tried to reproduce the Hulk's transformation on himself and instead bound a mythical creature's strength to his body.",
@@ -28561,9 +29503,30 @@ const lateAdditions: CharacterDraft[] = [
     universe: ["fox"],
     species: "Technarch",
     powers: [
-      { en: "A living machine", ar: "آلة حية" },
-      { en: "Reshapes his own body", ar: "يعيد تشكيل جسده" },
-      { en: "Fled his own father", ar: "فرّ من أبيه" },
+      {
+        en: "Reshapes his own body into anything",
+        ar: "يعيد تشكيل جسده إلى أي شيء",
+      },
+      {
+        en: "Turns objects and living things to circuitry",
+        ar: "يحوّل الأشياء والأحياء إلى دوائر تقنية",
+      },
+      {
+        en: "Then drains the energy out of them",
+        ar: "ثم يمتص طاقتها",
+      },
+      {
+        en: "Flies between stars, and needs no air",
+        ar: "يطير بين النجوم ولا يحتاج إلى هواء",
+      },
+      {
+        en: "Repairs himself, and speaks to machines",
+        ar: "يصلح نفسه ويخاطب الآلات",
+      },
+      {
+        en: "Fled his own father",
+        ar: "فرّ من أبيه",
+      },
     ],
     origin: {
       en: "A techno-organic alien who fled his own species because they kill their young to prove strength, and who joined the New Mutants and became the gentlest of them.",
@@ -29240,8 +30203,26 @@ const collectives: CharacterDraft[] = [
         en: "Speaks for magic among mortals",
         ar: "ينطق باسم السحر بين الفانين",
       },
-      { en: "Chosen, not born", ar: "مختار لا مولود" },
-      { en: "Answers to The-Powers-That-Be", ar: "يتبع القوى القائمة" },
+      {
+        en: "Broke Doctor Doom's wards with ease",
+        ar: "حطّم حماية دكتور دووم بسهولة",
+      },
+      {
+        en: "Banished a thing that eats universes",
+        ar: "طرد كائنًا يلتهم الأكوان",
+      },
+      {
+        en: "Portals, barriers and invisibility",
+        ar: "بوابات وحواجز واختفاء",
+      },
+      {
+        en: "Over a thousand years old, and cannot die",
+        ar: "تجاوز ألف عام، ولا يمكن أن يموت",
+      },
+      {
+        en: "Answers to The-Powers-That-Be",
+        ar: "يتبع القوى القائمة",
+      },
     ],
     origin: {
       en: "The mortal chosen to represent The-Powers-That-Be in the world, currently a man called Wyn, whose authority is borrowed and whose judgement is entirely his own.",
