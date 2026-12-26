@@ -247,13 +247,16 @@ describe("V. character versions", () => {
     const chip = (id: string) => CHIPS.find((x) => x.id === id)!.match;
     const has = (id: string, who: string) => chip(id)(characterOf(who)! as never);
     /* Comics Avengers never pass for the film team; the film team is in both. */
-    for (const who of ["starbrand", "wolverine", "storm", "captain-universe", "venom"])
+    for (const who of ["starbrand", "wolverine", "storm", "captain-universe", "venom", "doctor-strange", "black-panther"])
       expect([has("avengers", who), has("avengers-mcu", who)], who).toEqual([true, false]);
-    for (const who of ["iron-man", "okoye", "shuri"])
+    for (const who of ["iron-man", "okoye", "falcon"])
       expect([has("avengers", who), has("avengers-mcu", who)], who).toEqual([true, true]);
     /* The Guardians and the New Avengers are their own teams. */
     for (const who of ["rocket", "nebula", "yelena-belova", "john-walker", "ghost", "red-guardian"])
       expect(has("avengers-mcu", who), who).toBe(false);
+    /* Allies of the team, who never served on any roster. */
+    for (const who of ["shuri", "wong", "pepper-potts", "wasp"])
+      expect(has("avengers", who), who).toBe(false);
     /* One label per card, never both. */
     for (const c of allCharacters)
       expect(c.affiliation.filter((a) => a === "Avengers" || a === "Avengers (MCU)").length, c.id).toBeLessThan(2);

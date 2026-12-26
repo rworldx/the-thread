@@ -498,7 +498,8 @@ export const GROUPS: {
       /* Thanos's five generals. The affiliation and its label already
          existed; only the chip was missing, so the team could be read off a
          card and not searched for. Five now that Supergiant is here — the
-         comics roster. The films used four. */
+         comics roster. The films used four. Thanos and Hela led it, and Thanos's
+         daughters served in it, so they are on the list too. */
       { id: "black-order", match: aff("Black Order") },
       { id: "young-avengers", match: aff("Young Avengers") },
       {
