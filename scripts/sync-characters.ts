@@ -60,6 +60,21 @@ const WIKIS = [
  * host — those URLs expire.
  */
 const IMAGE_OVERRIDES: Record<string, string> = {
+  /* Angela's Marvel Rivals portrait: her comics armour, and no caption. */
+  angela:
+    "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Aldrif_Odinsdottir_%28Earth-TRN1444%29_from_Marvel_Rivals_003.png/revision/latest?cb=20260217095150",
+  /* Dracula in his modern armour, from Dracula: Blood Hunt #2 (2024). */
+  dracula:
+    "https://static.wikia.nocookie.net/marveldatabase/images/0/04/Vlad_Dracula_%28Earth-616%29_from_Dracula_Blood_Hunt_Vol_1_2_001.jpg/revision/latest?cb=20260107160228",
+  /* The Hood as Ironheart shows him. */
+  "the-hood":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/95/Hood_Infobox.png/revision/latest?cb=20250703021520",
+  /* Luna Snow alone: the textless Artgerm cover of Tiger Division #1. */
+  "luna-snow":
+    "https://static.wikia.nocookie.net/marveldatabase/images/5/53/Tiger_Division_Vol_1_1_Artgerm_Virgin_Variant.jpg/revision/latest?cb=20250613233517",
+  /* White Fox riding her spirit fox: the textless 2021 one-shot cover. */
+  "white-fox":
+    "https://static.wikia.nocookie.net/marveldatabase/images/8/8b/Death_of_Doctor_Strange_White_Fox_Vol_1_1_Textless.jpg/revision/latest?cb=20230126122344",
   /* THESE TEN WERE PICKED BY HAND, BUT ONLY IN THE GENERATED FILE.
      The sync rewrites that file from this list, so it would have blanked three
      of them and taken whatever the wiki shows for the rest. */

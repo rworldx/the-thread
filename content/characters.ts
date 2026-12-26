@@ -4037,7 +4037,9 @@ const legacyCharacters: CharacterDraft[] = [
       en: "Born as his mother was dying of a bite, with everything a vampire has and none of what stops one. His film in 1998 is the reason any of the rest of this got made.",
       ar: "وُلد وأمه تحتضر من عضّة، فورث كل ما يملكه مصّاص الدماء دون شيء مما يوقفه. وفيلمه عام 1998 هو السبب في أن كل ما تلاه قد صُنع.",
     },
-    related: [],
+    related: [
+      { id: "dracula", kind: "enemy" },
+    ],
   },
   {
     id: "ghost-rider",
@@ -11758,6 +11760,7 @@ const others: CharacterDraft[] = [
     related: [
       { id: "iron-man", kind: "variant" },
       { id: "kate-bishop", kind: "team" },
+      { id: "the-hood", kind: "enemy" },
     ],
   },
   {
@@ -13784,6 +13787,226 @@ const knowhere: CharacterDraft[] = [
  * does not match this record and would need one of his own.
  */
 const laterHeroes: CharacterDraft[] = [
+  /* THE FIVE MARVEL RIVALS HEROES THE SITE LACKED: Angela, Dracula, Luna
+     Snow, White Fox and the Hood. The game is not a title here, so only the
+     two who are also on screen (Dracula, the Hood) carry credits.
+
+     ANGELA joined the Guardians in the comics (2013). She is Odin's daughter,
+     so the Asgard chip stays. */
+  {
+    id: "angela",
+    nameEn: "Angela",
+    nameAr: "أنجيلا",
+    aliases: ["Angela", "Aldrif Odinsdottir"],
+    category: "antihero",
+    affiliation: ["Asgard", "Guardians of the Galaxy"],
+    universe: ["mcu"],
+    species: "Asgardian",
+    powers: [
+      {
+        en: "Lifts fifty tons, twice an average Asgardian",
+        ar: "ترفع خمسين طنًا، ضعف الأسغاردي العادي",
+      },
+      {
+        en: "Beat an exhausted Thor in single combat",
+        ar: "هزمت ثور المنهك في نزال فردي",
+      },
+      {
+        en: "Flies without wings, even through space",
+        ar: "تطير بلا جناحين، حتى في الفضاء",
+      },
+      {
+        en: "Ribbons that obey her mind, and cut",
+        ar: "أشرطة تطيع عقلها وتقطع خصومها",
+      },
+      { en: "Tracks her prey by scent", ar: "تتعقّب فريستها بالرائحة" },
+      { en: "Took Hel's throne from Hela", ar: "انتزعت عرش هيل من هيلا" },
+    ],
+    origin: {
+      en: "Odin's first daughter, stolen as a baby in a war with the angels of Heven and believed dead. The angels raised her as a hunter and taught her to hate Asgard. She learned who she was only after beating her brother Thor, and chose neither side. Every debt is repaid, she says, and nothing is given for free.",
+      ar: "ابنة أودين البكر، خُطفت رضيعة في حرب مع ملائكة هيفين وظنّها الجميع ميتة. ربّتها الملائكة صيّادة وعلّمتها كره أسغارد. لم تعرف حقيقتها إلا بعد أن هزمت أخاها ثور، ثم لم تختر أيًّا من الطرفين. تقول إن كل دَين يُسدَّد، ولا شيء يُمنح بلا مقابل.",
+    },
+    related: [
+      { id: "odin", kind: "family" },
+      { id: "thor", kind: "family" },
+      { id: "loki", kind: "family" },
+      { id: "hela", kind: "enemy" },
+      { id: "gamora", kind: "ally" },
+    ],
+  },
+  /* DRACULA. Blade: Trinity credits him as "Drake", the name he goes by
+     there, and Avengers Assemble as "Dracula". No other credit is the bare
+     "Drake". */
+  {
+    id: "dracula",
+    nameEn: "Dracula",
+    nameAr: "دراكولا",
+    aliases: ["Dracula", "Drake", "Vlad Dracula", "Vlad Tepes"],
+    category: "villain",
+    affiliation: ["Magic"],
+    universe: ["legacy", "animation"],
+    species: "Vampire",
+    magicSchools: ["blood"],
+    powers: [
+      {
+        en: "Rules every vampire on Earth",
+        ar: "يحكم كل مصّاصي الدماء على الأرض",
+      },
+      { en: "Rises again after every death", ar: "ينهض من جديد بعد كل موت" },
+      {
+        en: "Turns into a bat, a wolf or mist",
+        ar: "يتحوّل إلى خفّاش أو ذئب أو ضباب",
+      },
+      {
+        en: "Commands storms, at a heavy cost",
+        ar: "يأمر العواصف، لكنه يدفع ثمنًا باهظًا",
+      },
+      {
+        en: "Shapes blood, and raises the dead with it",
+        ar: "يتحكم بالدم ويحيي به الموتى",
+      },
+      {
+        en: "One bite makes a new vampire",
+        ar: "عضّة واحدة تصنع مصّاص دماء جديدًا",
+      },
+    ],
+    origin: {
+      en: "Vlad Tepes, a prince of Wallachia, was dying of battle wounds when the healer he was carried to turned out to be a vampire. He avenged his wife, then set out to rule his new kind. Blade has hunted him ever since, and staking him has never been the end of it.",
+      ar: "كان فلاد تيبيش، أمير الأفلاق، يحتضر من جراح المعركة حين تبيّن أن المعالِجة التي حُمل إليها مصّاصة دماء. ثأر لزوجته، ثم مضى ليحكم بني جنسه الجدد. يطارده بليد منذ ذلك الحين، ولم يكن غرس الوتد في قلبه نهايته قط.",
+    },
+    related: [
+      { id: "blade", kind: "enemy" },
+      { id: "doctor-strange", kind: "enemy" },
+      { id: "storm", kind: "enemy" },
+    ],
+  },
+  /* THE HOOD. The series and the comics give the cloak different makers, and
+     the series' answer is one of its surprises (content/surprises.ts), so
+     only the comics' answer is told here. */
+  {
+    id: "the-hood",
+    nameEn: "The Hood",
+    nameAr: "ذا هود",
+    aliases: ["The Hood", "Parker Robbins"],
+    category: "villain",
+    affiliation: ["Magic"],
+    universe: ["mcu"],
+    species: "Human",
+    magicSchools: ["dark-dimension"],
+    powers: [
+      {
+        en: "Turns invisible while he holds his breath",
+        ar: "يختفي عن الأنظار ما دام يحبس أنفاسه",
+      },
+      {
+        en: "Bends the path of his own bullets",
+        ar: "يغيّر مسار رصاصه كما يشاء",
+      },
+      {
+        en: "The cloak lends him inhuman strength",
+        ar: "تمنحه العباءة قوة تفوق البشر",
+      },
+      {
+        en: "Grows claws and fangs under pressure",
+        ar: "تظهر له مخالب وأنياب تحت الضغط",
+      },
+      {
+        en: "Walks on air, in the comics",
+        ar: "يمشي في الهواء في القصص المصوّرة",
+      },
+      {
+        en: "Ran a whole army of supervillains",
+        ar: "قاد جيشًا كاملًا من الأشرار الخارقين",
+      },
+    ],
+    origin: {
+      en: "A small-time thief whose luck changed the night he put on a red cloak. In Ironheart, Parker Robbins runs a crew in Chicago and hires Riri Williams to build for it. In the comics the cloak's power came from Dormammu, who wanted him as a host. Both agree on the price: the longer he wears it, the less of him is left.",
+      ar: "لص صغير تبدّل حظه ليلة ارتدى عباءة حمراء. في مسلسل «آيرون هارت» يقود باركر روبنز عصابة في شيكاغو ويوظّف ريري ويليامز لتصنع لها المعدات. وفي القصص المصوّرة جاءت قوة العباءة من دورمامو الذي أراد جسده مضيفًا. والثمن واحد في الحالتين: كلما طال ارتداؤه لها، قلّ ما يبقى منه.",
+    },
+    related: [
+      { id: "ironheart", kind: "enemy" },
+      { id: "dormammu", kind: "ally" },
+      { id: "doctor-voodoo", kind: "enemy" },
+    ],
+  },
+  /* LUNA SNOW, comics and games only: made for Marvel Future Fight, then
+     brought into the comics in 2019. */
+  {
+    id: "luna-snow",
+    nameEn: "Luna Snow",
+    nameAr: "لونا سنو",
+    aliases: ["Luna Snow", "Seol Hee"],
+    category: "hero",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human mutate",
+    powers: [
+      {
+        en: "Dark ice that freezes and shatters",
+        ar: "جليد داكن يجمّد ويحطّم",
+      },
+      { en: "Light ice that closes wounds", ar: "جليد مضيء يشفي الجروح" },
+      {
+        en: "Raises walls and blades of ice",
+        ar: "تصنع جدرانًا ونصالًا من الجليد",
+      },
+      {
+        en: "Her cold swallows fire and heat",
+        ar: "برودتها تبتلع النار والحرارة",
+      },
+      { en: "No song can hypnotise her", ar: "لا أغنية تستطيع تنويمها" },
+      {
+        en: "A K-pop star who fights between shows",
+        ar: "نجمة كيبوب تقاتل بين الحفلات",
+      },
+    ],
+    origin: {
+      en: "Seol Hee became an idol to support the grandmother who raised her. A.I.M. attacked her group's first show at Stark Arena and locked them inside a cold fusion reactor. It broke down, and the cold went into her. She froze the attackers, and has kept both jobs since: singer, and hero of Korea's Tiger Division.",
+      ar: "صارت سول هي نجمة غناء لتعيل جدتها التي ربّتها. هاجمت منظمة A.I.M. أول حفل لفرقتها في ساحة ستارك وحبستهن داخل مفاعل اندماج بارد. تعطّل المفاعل فسكنتها برودته. جمّدت المهاجمين، ومنذ ذلك الحين تجمع بين العملين: مغنية، وبطلة في فريق «تايغر ديفيجن» الكوري.",
+    },
+    related: [
+      { id: "white-fox", kind: "team" },
+      { id: "shang-chi", kind: "ally" },
+      { id: "silk", kind: "ally" },
+      { id: "amadeus-cho", kind: "ally" },
+    ],
+  },
+  /* WHITE FOX, comics and games only. The last kumiho, a nine-tailed fox of
+     Korean folklore, so she carries her own species. */
+  {
+    id: "white-fox",
+    nameEn: "White Fox",
+    nameAr: "وايت فوكس",
+    aliases: ["White Fox", "Ami Han"],
+    category: "hero",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Kumiho",
+    powers: [
+      { en: "Becomes a nine-tailed fox", ar: "تتحوّل إلى ثعلبة بتسعة ذيول" },
+      { en: "A voice that makes people obey", ar: "صوت يجعل الناس يطيعونها" },
+      { en: "Drains life energy with a kiss", ar: "تمتص طاقة الحياة بقبلة" },
+      {
+        en: "Smells fear, and doors between worlds",
+        ar: "تشمّ الخوف وآثار العوالم الأخرى",
+      },
+      {
+        en: "Claws, speed, and she never tires",
+        ar: "مخالب وسرعة، ولا تتعب أبدًا",
+      },
+      { en: "Talks with animals", ar: "تتحدث مع الحيوانات" },
+    ],
+    origin: {
+      en: "The last of the kumiho, the nine-tailed foxes of Korean legend. As a child Ami Han watched hunters kill her mother, and she hid what she was among ordinary people. Saving a school friend from a gang gave her away to Korea's intelligence service. It hired her, and she ended up running it, and its Tiger Division too.",
+      ar: "آخر الكوميهو، الثعالب ذات الذيول التسعة في الأساطير الكورية. رأت آمي هان في طفولتها الصيّادين يقتلون أمها، فأخفت حقيقتها بين الناس. ثم أنقذت صديقة من عصابة فانكشف أمرها لجهاز الاستخبارات الكوري. وظّفها الجهاز، وانتهى بها الأمر مديرةً له ولفريقه «تايغر ديفيجن».",
+    },
+    related: [
+      { id: "luna-snow", kind: "team" },
+      { id: "shang-chi", kind: "ally" },
+      { id: "silk", kind: "ally" },
+      { id: "amadeus-cho", kind: "ally" },
+    ],
+  },
   /**
    * GALACTA, comics and games only. The record is Gali, Adam Warren's
    * character of 2009. The Earth-616 Gail Arakawa carries the name without

@@ -1023,6 +1023,8 @@ const TIERS: Tier[] = [
         "Alligator",
         /* Jeff, beside the other animal that bites. */
         "Land shark",
+        /* White Fox, the only one: claws, speed and a voice, all bounded. */
+        "Kumiho",
         "Frog",
         "Sabretooth tiger",
         "Insectivorid",

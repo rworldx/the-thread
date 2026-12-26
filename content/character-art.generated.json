@@ -3668,5 +3668,30 @@
     "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d1/Gali_%28Earth-610102%29_from_Marvel_Rivals_Infinity_Comic_Vol_1_2_001.jpg/revision/latest?cb=20241229212819",
     "source": "chosen",
     "matchedAs": "hand-picked"
+  },
+  "angela": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Aldrif_Odinsdottir_%28Earth-TRN1444%29_from_Marvel_Rivals_003.png/revision/latest?cb=20260217095150",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "dracula": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/04/Vlad_Dracula_%28Earth-616%29_from_Dracula_Blood_Hunt_Vol_1_2_001.jpg/revision/latest?cb=20260107160228",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "the-hood": {
+    "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/95/Hood_Infobox.png/revision/latest?cb=20250703021520",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "luna-snow": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/53/Tiger_Division_Vol_1_1_Artgerm_Virgin_Variant.jpg/revision/latest?cb=20250613233517",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "white-fox": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8b/Death_of_Doctor_Strange_White_Fox_Vol_1_1_Textless.jpg/revision/latest?cb=20230126122344",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
   }
 }
