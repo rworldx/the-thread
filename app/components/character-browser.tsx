@@ -1,6 +1,7 @@
 "use client";
 
 import { onRadioKeys, tabStop } from "./radio-keys";
+import { UnfoldRow } from "./unfold-row";
 import { useEffect, useMemo } from "react";
 import { useUrlState } from "@/lib/use-url-state";
 import Link from "next/link";
@@ -395,9 +396,7 @@ export function CharacterBrowser({
      * character and a reader browsing a Spider chip wants every Peter listed.
      */
     const merged =
-      chip === "avengers" ||
-      chip === "avengers-mcu" ||
-      chip === "team-iron-man"
+      chip === "avengers" || chip === "avengers-mcu" || chip === "team-iron-man"
         ? (() => {
             const replaced = new Set(
               kept.flatMap((c) => (c.performerOf ? [c.performerOf] : [])),
@@ -452,7 +451,19 @@ export function CharacterBrowser({
     return [...single].sort(
       (a, b) => dir * a.name.localeCompare(b.name, locale),
     );
-  }, [index, chip, query, haystack, names, sort, locale, versions, choices, cards, listForms]);
+  }, [
+    index,
+    chip,
+    query,
+    haystack,
+    names,
+    sort,
+    locale,
+    versions,
+    choices,
+    cards,
+    listForms,
+  ]);
 
   /**
    * BACK TO THE CARD YOU LEFT FROM, where it is NOW. Turning the Hulk into
@@ -475,8 +486,9 @@ export function CharacterBrowser({
          Rider's is looked for by his own name when the pair is not there. */
       const own = CSS.escape(id!.slice(id!.lastIndexOf("/") + 1));
       const li =
-        document.querySelector<HTMLElement>(`[data-char="${CSS.escape(id!)}"]`) ??
-        document.querySelector<HTMLElement>(`[data-char$="/${own}"]`);
+        document.querySelector<HTMLElement>(
+          `[data-char="${CSS.escape(id!)}"]`,
+        ) ?? document.querySelector<HTMLElement>(`[data-char$="/${own}"]`);
       if (li) {
         li.scrollIntoView({ block: "center" });
         li.querySelector<HTMLElement>("a")?.focus({ preventScroll: true });
@@ -484,8 +496,8 @@ export function CharacterBrowser({
       try {
         sessionStorage.removeItem(RETURN_KEY);
       } catch {
-                    /* Storage refused: the way back just lands where the browser puts it. */
-                  }
+        /* Storage refused: the way back just lands where the browser puts it. */
+      }
     }, 200);
     return () => clearTimeout(timer);
   }, [shown]);
@@ -558,8 +570,8 @@ export function CharacterBrowser({
            *
            * The level chips used to sit inline among their siblings, which put
            * "Omega" next to "Inhumans" and made a narrowing look like a peer.
-           * When a parent is active its children get their own labelled band
-           * underneath, so the hierarchy is visible rather than implied.
+           * When a parent is active its children get their own labelled panel
+           * under its line, so the hierarchy is visible rather than implied.
            */}
           {GROUPS.map((g) => {
             const parents = g.chips.filter((c) => !c.parent);
@@ -631,6 +643,9 @@ export function CharacterBrowser({
                        */}
                       {g.chips.some((c) => c.id === chip) && chip !== "all" && (
                         <span className="chip-fold-value">
+                          {/* "Founders" alone does not say whose. */}
+                          {openParent !== chip &&
+                            `${t(`chip.${openParent}`)}: `}
                           {t(`chip.${chip}`)}
                         </span>
                       )}
@@ -638,13 +653,14 @@ export function CharacterBrowser({
                     {/* Each band is its own arrow-key row and a named group,
                         so a screen reader hears "Teams, group" even above
                         48rem, where the summary carrying the name is hidden. */}
-                    <div
-                      className="chip-band-row"
-                      role="group"
-                      aria-label={t(`chipGroup.${g.group}`)}
-                      data-radio-scope
-                    >
-                      {parents.map((c, i) => (
+                    <UnfoldRow
+                      label={t(`chipGroup.${g.group}`)}
+                      open={
+                        kids.length > 0
+                          ? parents.findIndex((c) => c.id === openParent)
+                          : -1
+                      }
+                      chips={parents.map((c, i) => (
                         <button
                           key={c.id}
                           type="button"
@@ -655,14 +671,20 @@ export function CharacterBrowser({
                              data-open, which the CSS styles the same way. */
                           aria-checked={chip === c.id && kids.length === 0}
                           data-open={
-                            openParent === c.id && (chip !== c.id || kids.length > 0)
+                            openParent === c.id &&
+                            (chip !== c.id || kids.length > 0)
                               ? "true"
                               : undefined
+                          }
+                          data-kids={
+                            g.chips.some((x) => x.parent === c.id) || undefined
                           }
                           tabIndex={tabStop(
                             chip === c.id || openParent === c.id,
                             i === 0,
-                            parents.some((x) => x.id === chip || x.id === openParent),
+                            parents.some(
+                              (x) => x.id === chip || x.id === openParent,
+                            ),
                           )}
                           className="chip"
                           onClick={() => setChip(c.id)}
@@ -670,59 +692,61 @@ export function CharacterBrowser({
                           {t(`chip.${c.id}`)}
                         </button>
                       ))}
-                    </div>
+                    >
+                      {kids.length > 0 && (
+                        <div
+                          key={`${openParent}-kids`}
+                          className="chip-sub"
+                          role="group"
+                          aria-label={`${t(`chip.${openParent}`)}: ${t(`chipGroup.${openParent}`)}`}
+                          data-radio-scope
+                        >
+                          {/* The PARENT names this band, not the selection. Keying
+                              it to `chip` printed "chipGroup.mutant-alpha", which
+                              has no message and rendered as the raw key. */}
+                          <span className="chip-sub-label" aria-hidden="true">
+                            {t(`chipGroup.${openParent}`)}
+                          </span>
+                          <div className="chip-sub-row">
+                            {/* ALL FIRST, as on the tier list: the parent's own answer,
+                              said inside its band, so "everyone" and each part of
+                              it are the same kind of choice. */}
+                            <button
+                              type="button"
+                              role="radio"
+                              aria-checked={chip === openParent}
+                              tabIndex={tabStop(
+                                chip === openParent,
+                                true,
+                                true,
+                              )}
+                              className="chip"
+                              onClick={() => setChip(openParent)}
+                            >
+                              {t("chip.all")}
+                            </button>
+                            {kids.map((c) => (
+                              <button
+                                key={c.id}
+                                type="button"
+                                role="radio"
+                                aria-checked={chip === c.id}
+                                tabIndex={tabStop(chip === c.id, false, true)}
+                                className="chip"
+                                /* A level nobody carries is shown but not pressable:
+                                 it teaches the system without offering a dead end. */
+                                disabled={!index.some((x) => c.match(x))}
+                                onClick={() => setChip(c.id)}
+                              >
+                                {t(`chip.${c.id}`)}
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </UnfoldRow>
                   </details>
                 </div>
-                {kids.length > 0 && (
-                  <div className="chip-band chip-band-child">
-                    {/* The PARENT names this band, not the selection. Keying
-                        it to `chip` printed "chipGroup.mutant-alpha", which
-                        has no message and rendered as the raw key. */}
-                    <span className="chip-band-label" aria-hidden="true">
-                      {t(`chipGroup.${openParent}`)}
-                    </span>
-                    <div
-                      className="chip-band-row"
-                      role="group"
-                      aria-label={t(`chipGroup.${openParent}`)}
-                      data-radio-scope
-                    >
-                      {/* ALL FIRST, as on the tier list: the parent's own answer,
-                          said inside its band, so "everyone" and each part of
-                          it are the same kind of choice. */}
-                      <button
-                        type="button"
-                        role="radio"
-                        aria-checked={chip === openParent}
-                        tabIndex={tabStop(chip === openParent, true, true)}
-                        className="chip chip-child"
-                        onClick={() => setChip(openParent)}
-                      >
-                        {t("chip.all")}
-                      </button>
-                      {kids.map((c) => (
-                        <button
-                          key={c.id}
-                          type="button"
-                          role="radio"
-                          aria-checked={chip === c.id}
-                          tabIndex={tabStop(
-                            chip === c.id,
-                            false,
-                            true,
-                          )}
-                          className="chip chip-child"
-                          /* A level nobody carries is shown but not pressable:
-                             it teaches the system without offering a dead end. */
-                          disabled={!index.some((x) => c.match(x))}
-                          onClick={() => setChip(c.id)}
-                        >
-                          {t(`chip.${c.id}`)}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                )}
               </div>
             );
           })}
@@ -757,61 +781,67 @@ export function CharacterBrowser({
                the base, so the card keeps its place. */
             const face = versions[c.id]?.[choices[c.id] ?? ""];
             return (
-            <li key={c.id} data-char={c.id}>
-              <Link
-                className="char-tile"
-                href={face?.href ?? c.href ?? `/${locale}/characters/${c.id}`}
-                onClick={() => {
-                  try {
-                    sessionStorage.setItem(RETURN_KEY, c.id);
-                  } catch {
-                    /* Storage refused: the way back just lands where the browser puts it. */
-                  }
-                }}
-              >
-                {/**
-                 * A FILTER ASKS A DIFFERENT QUESTION FROM A SEARCH, so the
-                 * badge answers a different one.
-                 *
-                 * Filtering to the X-Men and reading 100, 123, 124 makes the
-                 * reader do the subtraction; 1, 2, 3 answers the question they
-                 * filtered in order to ask. But searching a NAME is a lookup,
-                 * not a category — type "Storm" and the list is one row long,
-                 * and telling her she is 1st of 1 says nothing at all. There
-                 * the only useful number is where she stands in the whole
-                 * corpus.
-                 *
-                 * `.tile-index` is the badge the numbered posters use, down to
-                 * the corner it sits in.
-                 */}
-                {sort === "power" && (
-                  <span className="tile-index tabular">
-                    {query.trim() === "" ? i + 1 : (places.get(c.id) ?? c.rank)}
-                  </span>
-                )}
-                {face ? (
-                  <Avatar src={face.image} name={face.name} />
-                ) : c.performerOf && c.baseImage ? (
-                  <SplitAvatar
-                    characterSrc={c.baseImage}
-                    actorSrc={c.image}
-                    name={c.name}
-                  />
-                ) : (
-                  <Avatar src={c.image} name={c.name} />
-                )}
-                <span className="char-tile-body">
-                  <span className="char-tile-name">
-                    {face ? face.name : c.name}
-                    {c.of && <span className="char-tile-of">{c.of.name}</span>}
-                  </span>
-                  {/* A comics form is in no title here, and a bare 0 says nothing. */}
-                  {(!c.of || c.appearances > 0) && (
-                    <span className="char-tile-meta tabular">{c.appearances}</span>
+              <li key={c.id} data-char={c.id}>
+                <Link
+                  className="char-tile"
+                  href={face?.href ?? c.href ?? `/${locale}/characters/${c.id}`}
+                  onClick={() => {
+                    try {
+                      sessionStorage.setItem(RETURN_KEY, c.id);
+                    } catch {
+                      /* Storage refused: the way back just lands where the browser puts it. */
+                    }
+                  }}
+                >
+                  {/**
+                   * A FILTER ASKS A DIFFERENT QUESTION FROM A SEARCH, so the
+                   * badge answers a different one.
+                   *
+                   * Filtering to the X-Men and reading 100, 123, 124 makes the
+                   * reader do the subtraction; 1, 2, 3 answers the question they
+                   * filtered in order to ask. But searching a NAME is a lookup,
+                   * not a category — type "Storm" and the list is one row long,
+                   * and telling her she is 1st of 1 says nothing at all. There
+                   * the only useful number is where she stands in the whole
+                   * corpus.
+                   *
+                   * `.tile-index` is the badge the numbered posters use, down to
+                   * the corner it sits in.
+                   */}
+                  {sort === "power" && (
+                    <span className="tile-index tabular">
+                      {query.trim() === ""
+                        ? i + 1
+                        : (places.get(c.id) ?? c.rank)}
+                    </span>
                   )}
-                </span>
-              </Link>
-            </li>
+                  {face ? (
+                    <Avatar src={face.image} name={face.name} />
+                  ) : c.performerOf && c.baseImage ? (
+                    <SplitAvatar
+                      characterSrc={c.baseImage}
+                      actorSrc={c.image}
+                      name={c.name}
+                    />
+                  ) : (
+                    <Avatar src={c.image} name={c.name} />
+                  )}
+                  <span className="char-tile-body">
+                    <span className="char-tile-name">
+                      {face ? face.name : c.name}
+                      {c.of && (
+                        <span className="char-tile-of">{c.of.name}</span>
+                      )}
+                    </span>
+                    {/* A comics form is in no title here, and a bare 0 says nothing. */}
+                    {(!c.of || c.appearances > 0) && (
+                      <span className="char-tile-meta tabular">
+                        {c.appearances}
+                      </span>
+                    )}
+                  </span>
+                </Link>
+              </li>
             );
           })}
         </ul>

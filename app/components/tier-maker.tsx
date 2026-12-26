@@ -1879,6 +1879,11 @@ export function TierMaker({
                         role="radio"
                         className="chip"
                         aria-checked={current === o.id}
+                        data-kids={
+                          (o.id !== null && key === g.id &&
+                            g.chips.some((c) => c.parent === o.id)) ||
+                          undefined
+                        }
                         tabIndex={tabStop(current === o.id, i === 0, true)}
                         onClick={() => set(o.id)}
                       >

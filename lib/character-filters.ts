@@ -451,6 +451,7 @@ export const GROUPS: {
      * Four bands, loosely: household names, then anyone who has seen the
      * films, then anyone following them, then the ones you need the comics
      * for. Inside a band the order is a judgement and not a measurement.
+     * A team's lineups follow it, best known first too.
      */
     chips: [
       /* TWO AVENGERS CHIPS. "Avengers (MCU)" is the screen team; plain
@@ -471,27 +472,27 @@ export const GROUPS: {
          Each reads its own label, and every member also carries the team's,
          so the parent always holds its children. */
       { id: "avengers-founders", parent: "avengers", match: aff("Avengers: Founders") },
-      { id: "avengers-west-coast", parent: "avengers", match: aff("West Coast Avengers") },
       { id: "avengers-new", parent: "avengers", match: aff("New Avengers") },
+      { id: "avengers-west-coast", parent: "avengers", match: aff("West Coast Avengers") },
       { id: "avengers-secret", parent: "avengers", match: aff("Secret Avengers") },
-      { id: "avengers-savage", parent: "avengers", match: aff("Savage Avengers") },
       { id: "avengers-unity", parent: "avengers", match: aff("Avengers Unity Division") },
+      { id: "avengers-savage", parent: "avengers", match: aff("Savage Avengers") },
       { id: "avengers-mcu", match: aff("Avengers (MCU)") },
       { id: "x-men", match: aff("X-Men") },
-      { id: "x-men-original", parent: "x-men", match: aff("X-Men: Original five") },
       { id: "x-men-films", parent: "x-men", match: aff("X-Men: Fox films") },
-      { id: "guardians", match: aff("Guardians of the Galaxy") },
-      { id: "guardians-films", parent: "guardians", match: aff("Guardians of the Galaxy: MCU") },
-      { id: "guardians-original", parent: "guardians", match: aff("Guardians of the Galaxy: 31st century") },
+      { id: "x-men-original", parent: "x-men", match: aff("X-Men: Original five") },
+      { id: "spider-verse", match: (c) => c.spiderVerse },
       { id: "fantastic-four", match: aff("Fantastic Four") },
       { id: "fantastic-four-family", parent: "fantastic-four", match: aff("Fantastic Four: Family") },
       { id: "fantastic-four-founders", parent: "fantastic-four", match: aff("Fantastic Four: Founders") },
+      { id: "guardians", match: aff("Guardians of the Galaxy") },
+      { id: "guardians-films", parent: "guardians", match: aff("Guardians of the Galaxy: MCU") },
+      { id: "guardians-original", parent: "guardians", match: aff("Guardians of the Galaxy: 31st century") },
       /* The six who stood in a circle in 2012. A fixed, closed set — it is
          the only team on this page that can never gain a member, which is
-         exactly why people ask for it by name. Kept beside the Avengers
-         rather than inside them: every one of the six is on both chips. */
+         exactly why people ask for it by name. Its own chip
+         and not an Avengers lineup: every one of the six is on both. */
       { id: "original-six", match: aff("Original Six") },
-      { id: "spider-verse", match: (c) => c.spiderVerse },
       /* THREE TEAMS HAVE A SCREEN LINEUP AND A COMICS ONE that share little
          but the name. The team's own chip is everyone; the child is the one
          a series or film showed. A card names one of the two, as with the
@@ -505,14 +506,6 @@ export const GROUPS: {
         parent: "defenders",
         match: aff("Defenders (Netflix)"),
       },
-      { id: "sinister-six", match: aff("Sinister Six") },
-      { id: "sinister-six-original", parent: "sinister-six", match: aff("Sinister Six: Original six") },
-      { id: "brotherhood", match: aff("Brotherhood") },
-      { id: "brotherhood-films", parent: "brotherhood", match: aff("Brotherhood: Fox films") },
-      { id: "thunderbolts", match: aff("Thunderbolts") },
-      { id: "team-cap", match: aff("Team Captain America") },
-      { id: "team-iron-man", match: aff("Team Iron Man") },
-      { id: "agents", match: aff("S.H.I.E.L.D.") },
       /* Thanos's five generals. The affiliation and its label already
          existed; only the chip was missing, so the team could be read off a
          card and not searched for. Five now that Supergiant is here — the
@@ -520,7 +513,10 @@ export const GROUPS: {
          daughters served in it, so they are on the list too. */
       { id: "black-order", match: aff("Black Order") },
       { id: "black-order-generals", parent: "black-order", match: aff("Black Order: Generals") },
-      { id: "young-avengers", match: aff("Young Avengers") },
+      { id: "thunderbolts", match: aff("Thunderbolts") },
+      { id: "agents", match: aff("S.H.I.E.L.D.") },
+      { id: "sinister-six", match: aff("Sinister Six") },
+      { id: "sinister-six-original", parent: "sinister-six", match: aff("Sinister Six: Original six") },
       {
         id: "x-force",
         match: (c) => aff("X-Force")(c) || aff("X-Force (Deadpool 2)")(c),
@@ -530,7 +526,9 @@ export const GROUPS: {
         parent: "x-force",
         match: aff("X-Force (Deadpool 2)"),
       },
-      /* THE OTHER multiverse team, and the two belong beside each other: one
+      { id: "brotherhood", match: aff("Brotherhood") },
+      { id: "brotherhood-films", parent: "brotherhood", match: aff("Brotherhood: Fox films") },
+      /* THE OTHER multiverse team, and the two are easily confused: one
          was assembled to save every universe and the other decided which
          universes were allowed to know things. Captain Carter is on both, and
          she is the only name this page repeats across two teams from two
@@ -544,6 +542,20 @@ export const GROUPS: {
         parent: "illuminati",
         match: aff("Illuminati (Earth-838)"),
       },
+      { id: "young-avengers", match: aff("Young Avengers") },
+      { id: "team-iron-man", match: aff("Team Iron Man") },
+      { id: "team-cap", match: aff("Team Captain America") },
+      { id: "loki-variants", match: aff("Loki variants") },
+      { id: "spider-society", match: aff("Spider-Society") },
+      { id: "spider-society-film", parent: "spider-society", match: aff("Spider-Society: Across the Spider-Verse") },
+      { id: "midnight-sons", match: aff("Midnight Sons") },
+      /* THE RAVAGERS, who had no affiliation at all until now -- so searching
+         the word returned nothing and four of them, Yondu included, belonged
+         to no team on the page. Its roster overlaps the
+         Guardians'. */
+      { id: "ravagers", match: aff("Ravagers") },
+      { id: "revengers", match: aff("Revengers") },
+      { id: "new-mutants", match: aff("New Mutants") },
       /* THE OTHER GUARDIANS, and the reason this chip is worth having is that
          most of its members are filed under records a reader would never
          think to open: Party Thor is on Thor's page, Strange Supreme is on
@@ -554,38 +566,18 @@ export const GROUPS: {
         id: "guardians-multiverse",
         match: aff("Guardians of the Multiverse"),
       },
-      /* THE RAVAGERS, who had no affiliation at all until now -- so searching
-         the word returned nothing and four of them, Yondu included, belonged
-         to no team on the page. Beside the Guardians because the two rosters
-         overlap and a reader looking for one is usually looking for both. */
-      { id: "ravagers", match: aff("Ravagers") },
-      { id: "loki-variants", match: aff("Loki variants") },
-      { id: "midnight-sons", match: aff("Midnight Sons") },
       { id: "weapon-x", match: aff("Weapon X") },
-      { id: "spider-society", match: aff("Spider-Society") },
-      { id: "spider-society-film", parent: "spider-society", match: aff("Spider-Society: Across the Spider-Verse") },
-      { id: "new-mutants", match: aff("New Mutants") },
+      { id: "hellfire", match: aff("Hellfire Club") },
       { id: "x-factor", match: aff("X-Factor") },
+      { id: "x-factor-investigations", parent: "x-factor", match: aff("X-Factor: Investigations") },
       { id: "x-factor-original", parent: "x-factor", match: aff("X-Factor: Original team") },
       { id: "x-factor-government", parent: "x-factor", match: aff("X-Factor: Government team") },
-      { id: "x-factor-investigations", parent: "x-factor", match: aff("X-Factor: Investigations") },
-      { id: "generation-x", match: aff("Generation X") },
-      { id: "hellfire", match: aff("Hellfire Club") },
-      { id: "morlocks", match: aff("Morlocks") },
       { id: "marauders", match: aff("Marauders") },
       { id: "marauders-sinister", parent: "marauders", match: aff("Marauders: Sinister's") },
       { id: "marauders-pryde", parent: "marauders", match: aff("Marauders: Kate Pryde's") },
-      { id: "acolytes", match: aff("Acolytes") },
-      { id: "hellions", match: aff("Hellions") },
-      { id: "hellions-frost", parent: "hellions", match: aff("Hellions: Emma Frost's students") },
-      { id: "hellions-bedlam", parent: "hellions", match: aff("Hellions: King Bedlam's") },
-      { id: "hellions-squad", parent: "hellions", match: aff("Hellions: Xavier Institute") },
-      { id: "hellions-sinister", parent: "hellions", match: aff("Hellions: Sinister's") },
-      { id: "inheritors", match: aff("Inheritors") },
-      /* Ultimate Spider-Man's team, named in seasons 3 and 4. Sits beside
-         Young Avengers because they are the same idea — the next generation,
-         training rather than arrived — and a reader looking for one of them
-         is looking for the other. NOT the comics roster of the same name:
+      { id: "generation-x", match: aff("Generation X") },
+      { id: "morlocks", match: aff("Morlocks") },
+      /* Ultimate Spider-Man's team, named in seasons 3 and 4. NOT the comics roster of the same name:
          Night Thrasher, Speedball and Namorita are a different set of people
          and none of them are here. */
       { id: "new-warriors", match: aff("New Warriors") },
@@ -596,7 +588,13 @@ export const GROUPS: {
          Iron Spider, Ka-Zar and the rest. Peter leads both, and he is the only
          name on both chips. */
       { id: "spider-mans-team", match: aff("Spider-Man's Team") },
-      { id: "revengers", match: aff("Revengers") },
+      { id: "hellions", match: aff("Hellions") },
+      { id: "hellions-frost", parent: "hellions", match: aff("Hellions: Emma Frost's students") },
+      { id: "hellions-sinister", parent: "hellions", match: aff("Hellions: Sinister's") },
+      { id: "hellions-squad", parent: "hellions", match: aff("Hellions: Xavier Institute") },
+      { id: "hellions-bedlam", parent: "hellions", match: aff("Hellions: King Bedlam's") },
+      { id: "inheritors", match: aff("Inheritors") },
+      { id: "acolytes", match: aff("Acolytes") },
     ],
   },
 ];

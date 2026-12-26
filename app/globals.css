@@ -5777,8 +5777,8 @@ a:has(.avatar):focus-visible {
     margin-inline-start: auto;
     inline-size: 0.5em;
     block-size: 0.5em;
-    border-inline-end: 2px solid currentColor;
-    border-block-end: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
     transform: rotate(45deg) translate(-0.1em, -0.1em);
     transition: transform 0.15s ease;
   }
@@ -7390,8 +7390,8 @@ body > footer .footer-col a {
   content: "";
   inline-size: 0.6em;
   block-size: 0.6em;
-  border-inline-end: 2px solid currentColor;
-  border-block-end: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
   transform: rotate(45deg);
   transition: transform var(--motion-quick) var(--ease-standard);
 }
@@ -7449,8 +7449,8 @@ body > footer .footer-col a {
 .settings-caret {
   inline-size: 0.5em;
   block-size: 0.5em;
-  border-inline-end: 2px solid currentColor;
-  border-block-end: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
   transform: rotate(45deg) translate(-0.1em, -0.1em);
   transition: transform var(--motion-quick) var(--ease-standard);
 }
@@ -7607,8 +7607,8 @@ body > footer .footer-col a {
 .note-more-caret {
   inline-size: 0.45em;
   block-size: 0.45em;
-  border-inline-end: 2px solid currentColor;
-  border-block-end: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
   transform: rotate(45deg) translate(-0.1em, -0.1em);
   transition: transform var(--motion-quick) var(--ease-standard);
 }
@@ -8285,25 +8285,23 @@ html:has(:target) {
 }
 
 /**
- * A CHILD CHIP, which is a narrowing of the one before it rather than a
- * sibling of it. Indented by a marker rather than by margin so it still sits
- * in the same wrapping row, and dimmer until chosen so the parent stays the
- * thing the eye lands on.
+ * A CHIP THAT OPENS A ROW OF ITS OWN says so with the caret every fold on the
+ * site wears, so a reader can see which teams have lineups before pressing.
  */
-.chip-child {
-  font-size: 0.85em;
-  opacity: 0.85;
-}
-.chip-child::before {
+/* The caret's right edge is physical on purpose: a turned corner has to point
+   down in Arabic too, and a logical edge made it point sideways. */
+.chip[data-kids]::after {
   content: "";
   display: inline-block;
-  inline-size: 0.45em;
-  block-size: 0.45em;
-  margin-inline-end: 0.4em;
-  border-radius: 50%;
-  background: currentColor;
-  opacity: 0.5;
-  vertical-align: middle;
+  inline-size: 0.4em;
+  block-size: 0.4em;
+  margin-inline-start: 0.6em;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-0.15em) rotate(45deg);
+}
+.chip[data-kids]:is([data-open="true"], [aria-checked="true"])::after {
+  transform: translateY(0.1em) rotate(-135deg);
 }
 
 /**
@@ -8323,19 +8321,49 @@ html:has(:target) {
   interpolate-size: allow-keywords;
 }
 /**
- * THE CHILD BAND, drawn as a branch of the row above it.
- *
- * It is a narrowing of the chip that is already on, so it reads as attached:
- * a rule down the inline start, indented from the parent row, and the whole
- * thing announced on entry rather than appearing without explanation.
+ * THE PANEL A CHIP OPENS, set into the row on the line under it (see
+ * unfold-row.tsx). It takes the whole line and its own surface, so it reads
+ * as belonging to the chip above and not as more teams. Its corners are the
+ * chips' corners plus the padding, so the two curves stay parallel.
  */
-.chip-band-child {
-  margin-block-start: var(--space-2);
-  padding-inline-start: var(--space-3);
-  border-inline-start: 2px solid var(--color-hairline);
+.chip-sub {
+  flex: 0 0 100%;
+  min-inline-size: 0;
+  display: grid;
+  gap: var(--space-1) var(--space-2);
+  padding: var(--space-2);
+  border-radius: calc(var(--radius-control) + var(--space-2));
+  background: var(--color-elevated);
+}
+@media (min-width: 48rem) {
+  /* The label keeps its own column, so a second line of chips starts under
+     the first line and not under the label. */
+  .chip-sub {
+    grid-template-columns: max-content 1fr;
+    align-items: baseline;
+  }
+}
+.chip-sub-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  min-inline-size: 0;
+}
+.chip-sub-label {
+  padding: var(--space-1) var(--space-2) 0;
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+.chip-sub .chip {
+  max-inline-size: 100%;
+}
+/* Chosen is the page's own ground, cut into the panel. */
+.chip-sub .chip[aria-checked="true"] {
+  background: var(--color-ground);
 }
 @media (prefers-reduced-motion: no-preference) {
-  .chip-band-child {
+  .chip-sub {
     animation: chip-band-in 160ms ease-out;
   }
 }
@@ -8386,13 +8414,14 @@ html:has(:target) {
   .chip-fold-summary::-webkit-details-marker {
     display: none;
   }
-  /* The caret, drawn rather than typed, so it flips in RTL with the box. */
+  /* The caret, drawn rather than typed, with physical edges so it
+     points down in Arabic too. */
   .chip-fold-summary::after {
     content: "";
     inline-size: 0.5em;
     block-size: 0.5em;
-    border-inline-end: 2px solid currentColor;
-    border-block-end: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
     transform: rotate(45deg) translate(-0.1em, -0.1em);
     transition: transform 0.15s ease;
   }
@@ -8402,7 +8431,7 @@ html:has(:target) {
   .chip-fold:not([open]) .chip-band-row {
     display: none;
   }
-  .chip-fold[open] .chip-band-row {
+  .chip-fold[open] > .chip-band-row {
     margin-block-start: var(--space-2);
   }
   /**
@@ -8459,6 +8488,8 @@ html:has(:target) {
   .chip-fold-value {
     margin-inline-start: auto;
     margin-inline-end: var(--space-2);
+    min-inline-size: 0;
+    text-align: end;
     color: var(--color-red-ink);
     font-size: var(--step--1);
     letter-spacing: 0.02em;

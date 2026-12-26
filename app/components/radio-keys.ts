@@ -18,7 +18,13 @@ export function onRadioKeys(e: KeyboardEvent<HTMLElement>) {
   const scope = target.closest<HTMLElement>("[data-radio-scope]") ?? e.currentTarget;
   const radios = [
     ...scope.querySelectorAll<HTMLButtonElement>('[role="radio"]'),
-  ].filter((r) => !r.disabled && r.offsetParent !== null);
+  ].filter(
+    (r) =>
+      !r.disabled &&
+      r.offsetParent !== null &&
+      /* A row opened inside this one keeps its own arrows. */
+      (r.closest("[data-radio-scope]") ?? scope) === scope,
+  );
   const i = radios.indexOf(target as HTMLButtonElement);
   if (i < 0) return;
   const back = getComputedStyle(scope).direction === "rtl" ? 1 : -1;
