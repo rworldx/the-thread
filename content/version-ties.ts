@@ -92,6 +92,7 @@ export const VERSION_TIES: string[][] = [
   [
     "spider-man/cosmic",
     "miles-morales/captain-universe",
+    "the-hood/ghost-rider",
   ],
   [
     "thor/ultimate",
@@ -372,6 +373,7 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "ultron/ultron-phalanx",
+    "the-hood/dormammu",
     "ultron/age-of-ultron",
   ],
   [
@@ -443,4 +445,11 @@ export const VERSION_TIES: string[][] = [
     "gwen-stacy/mysterio",
     "mysterio/far-from-home",
   ],
+  ["white-fox/marvel-rivals", "elsa-bloodstone/nextwave"],
+  ["nick-fury/unseen", "rocket/marvel-rivals"],
+  ["cloak/lightforce", "dagger/ultimate"],
+  ["angela/queen-of-hel", "hela/queen-of-hel"],
+  ["the-hood/infinity-gems", "sentry/void-sentry"],
+  ["luna-snow/marvel-rivals", "legion/sentinel-one"],
+  ["jubilee/vampire", "punisher/franken-castle"],
 ];

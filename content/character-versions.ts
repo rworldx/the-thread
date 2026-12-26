@@ -76,6 +76,1091 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  "angela": [
+    {
+      "slug": "queen-of-hel",
+      "affiliation": [
+        "Asgard"
+      ],
+      "category": "antihero",
+      "nameEn": "Angela, Queen of Hel",
+      "nameAr": "أنجيلا ملكة هيل",
+      "image": "/art/angela-queen-of-hel.jpg",
+      "species": "Asgardian",
+      "powers": [
+        {
+          "en": "Beat Hela inside Hela's own realm",
+          "ar": "هزمت هيلا داخل مملكتها"
+        },
+        {
+          "en": "Commands the power of fear itself",
+          "ar": "تتحكم بقوة الخوف نفسه"
+        },
+        {
+          "en": "Rules the armies of the dead",
+          "ar": "تحكم جيوش الموتى"
+        },
+        {
+          "en": "Won three trials no living warrior had",
+          "ar": "اجتازت ثلاثة اختبارات لم يجتزها محارب حي"
+        },
+        {
+          "en": "Every Asgardian gift she already had",
+          "ar": "كل ما كانت تملكه من قوى أسغاردية"
+        }
+      ],
+      "origin": {
+        "en": "Her love, Sera, was dead, so Angela walked into Hel to bring her back. The only way to change its laws was to own them. She passed three trials, overthrew Hela and took the crown, then gave it up as soon as Sera was free.",
+        "ar": "ماتت حبيبتها سيرا، فدخلت أنجيلا هيل لتعيدها. لم يكن تغيير قوانينها ممكنًا إلا بامتلاكها. اجتازت ثلاثة اختبارات وأطاحت بهيلا وأخذت التاج، ثم تخلّت عنه ما إن تحررت سيرا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "the-destroyer"
+      }
+    },
+    {
+      "slug": "queen-of-heven",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Angela, Queen of Heven",
+      "nameAr": "أنجيلا ملكة هيفين",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/30/Aldrif_Odinsdottir_%28Earth-61449%29_from_Angela_Queen_of_Hel_Vol_1_4_001.jpg/revision/latest?cb=20170105010216",
+      "species": "Asgardian",
+      "powers": [
+        {
+          "en": "Killed the temple monster on her own",
+          "ar": "قتلت وحش المعبد وحدها"
+        },
+        {
+          "en": "Rules all the angels of Heven",
+          "ar": "تحكم كل ملائكة هيفين"
+        },
+        {
+          "en": "Fights as well with one arm",
+          "ar": "تقاتل بذراع واحدة بالبراعة نفسها"
+        },
+        {
+          "en": "Asgardian strength and long life",
+          "ar": "قوة أسغاردية وعمر مديد"
+        }
+      ],
+      "origin": {
+        "en": "In this world Angela never met Sera, and no one helped her against the monster in the temple. It cost her an arm. She grew bitter, took the throne of Heven, and died fighting the Sera who came to end her rule.",
+        "ar": "في هذا العالم لم تلتقِ أنجيلا بسيرا قط، ولم يساعدها أحد أمام وحش المعبد، فخسرت ذراعها. ملأتها المرارة واستولت على عرش هيفين، وماتت وهي تقاتل سيرا التي جاءت لتنهي حكمها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "angela"
+      }
+    },
+    {
+      "slug": "witch-hunter",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Witch Hunter Angela",
+      "nameAr": "أنجيلا صائدة الساحرات",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e5/Angela_%28Earth-311%29_from_Angela_Queen_of_Hel_Vol_1_6_001.jpg/revision/latest?cb=20200129020529",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Hunts anyone who bargains with demons",
+          "ar": "تطارد كل من يعقد صفقة مع الشياطين"
+        },
+        {
+          "en": "Cuts a man in half with one swing",
+          "ar": "تشق رجلًا نصفين بضربة واحدة"
+        },
+        {
+          "en": "Recognises enchantment when she sees it",
+          "ar": "تعرف السحر حين تراه"
+        },
+        {
+          "en": "Fights side by side with Lady Serah",
+          "ar": "تقاتل جنبًا إلى جنب مع الليدي سيرا"
+        }
+      ],
+      "origin": {
+        "en": "In the England of 1602, Sister Angela kills monsters for the Church with Lady Serah beside her. When they run out of witches, they turn to people who sold themselves to the Enchantress, and the Enchantress notices.",
+        "ar": "في إنجلترا عام 1602 تقتل الأخت أنجيلا الوحوش باسم الكنيسة ومعها الليدي سيرا. وحين لم تبقَ ساحرات، تحولتا إلى من باعوا أنفسهم للساحرة إنشانترس، فانتبهت لهما."
+      },
+      "titles": [],
+      "placement": {
+        "below": "elektra"
+      }
+    },
+  ],
+  "dracula": [
+    {
+      "slug": "blade-trinity",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Drake (Blade: Trinity)",
+      "nameAr": "دريك (بليد: ترينيتي)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b3/Dracula_%28Earth-26320%29_from_Blade_Trinity_0001.png/revision/latest?cb=20201004194129",
+      "species": "Vampire",
+      "powers": [
+        {
+          "en": "The first vampire, and the strongest",
+          "ar": "أول مصّاص دماء وأقواهم"
+        },
+        {
+          "en": "Walks in daylight unharmed",
+          "ar": "يمشي في ضوء النهار دون أذى"
+        },
+        {
+          "en": "Takes the shape of anyone he meets",
+          "ar": "يتخذ هيئة أي شخص يقابله"
+        },
+        {
+          "en": "Matches Blade sword for sword",
+          "ar": "يجاري بليد سيفًا بسيف"
+        },
+        {
+          "en": "A demon's body under the human one",
+          "ar": "جسد شيطان تحت جسده البشري"
+        }
+      ],
+      "origin": {
+        "en": "The vampires of Blade: Trinity dig up the one who started them all. He slept for centuries because the world bored him, and he finds his descendants weak. Only Blade seems to him a worthy opponent.",
+        "ar": "ينبش مصّاصو الدماء في «بليد: ترينيتي» قبر أولهم جميعًا. نام قرونًا لأن العالم أضجره، ويرى أحفاده ضعفاء. وحده بليد يبدو له خصمًا يستحق."
+      },
+      "titles": [
+        "blade-trinity"
+      ],
+      "placement": {
+        "above": "blade"
+      }
+    },
+    {
+      "slug": "marvel-rivals",
+      "affiliation": [
+        "Magic"
+      ],
+      "category": "villain",
+      "nameEn": "Dracula of Marvel Rivals",
+      "nameAr": "دراكولا في مارفل رايفلز",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5c/Vlad_Dracula_%28Earth-TRN1444%29_from_Marvel_Rivals_001.jpg/revision/latest?cb=20250823085719",
+      "species": "Vampire",
+      "powers": [
+        {
+          "en": "Bends time with a shard of Chronovium",
+          "ar": "يلوي الزمن بشظية من الكرونوفيوم"
+        },
+        {
+          "en": "Held New York in endless night",
+          "ar": "أبقى نيويورك في ليل لا ينتهي"
+        },
+        {
+          "en": "Turned much of a city into vampires",
+          "ar": "حوّل جزءًا كبيرًا من مدينة إلى مصّاصي دماء"
+        },
+        {
+          "en": "Captured Ratatoskr of Asgard",
+          "ar": "أسر راتاتوسكر الأسغاردي"
+        },
+        {
+          "en": "Fights with crystals of blood",
+          "ar": "يقاتل ببلورات من الدم"
+        }
+      ],
+      "origin": {
+        "en": "Doctor Doom gave him a piece of broken time and a deal: keep New York's heroes busy, and his people would walk in daylight. Dracula stopped the sun over the city and let his vampires loose in the streets.",
+        "ar": "أعطاه دكتور دوم قطعة من الزمن المحطّم وعرض عليه صفقة: أشغل أبطال نيويورك، فيمشي شعبك في ضوء النهار. حجب دراكولا الشمس عن المدينة وأطلق مصّاصي دمائه في شوارعها."
+      },
+      "titles": [],
+      "placement": {
+        "above": "dracula"
+      }
+    },
+    {
+      "slug": "mutant-x",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Dracula (Mutant X)",
+      "nameAr": "دراكولا (Mutant X)",
+      "image": "/art/dracula-mutant-x.jpg",
+      "species": "Vampire",
+      "powers": [
+        {
+          "en": "Killed most of the X-Men in one fight",
+          "ar": "قتل معظم الإكس مين في قتال واحد"
+        },
+        {
+          "en": "Beat the Six and the X-Men together",
+          "ar": "هزم فريق الستة والإكس مين معًا"
+        },
+        {
+          "en": "Turned Storm into a vampire",
+          "ar": "حوّل ستورم إلى مصّاصة دماء"
+        },
+        {
+          "en": "Changes shape and commands animals",
+          "ar": "يغيّر هيئته ويأمر الحيوانات"
+        }
+      ],
+      "origin": {
+        "en": "In the Mutant X world, Dracula made Storm a vampire long before the story starts. When thieves lose his coffin in the sewers he gets out, and two teams of mutants go after him. Few come back.",
+        "ar": "في عالم Mutant X حوّل دراكولا ستورم إلى مصّاصة دماء قبل بداية القصة بزمن. وحين أضاع لصوص تابوته في المجاري خرج منه، فطارده فريقان من المتحوّلين، ولم يعد منهم إلا القليل."
+      },
+      "titles": [],
+      "placement": {
+        "above": "blackheart"
+      }
+    },
+  ],
+  "the-hood": [
+    {
+      "slug": "dormammu",
+      "affiliation": [
+        "Magic"
+      ],
+      "category": "villain",
+      "nameEn": "The Hood, Host of Dormammu",
+      "nameAr": "ذا هود مضيف دورمامو",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/18/Parker_Robbins_%28Earth-616%29_from_New_Avengers_Vol_1_51_001.jpg/revision/latest?cb=20091005230738",
+      "species": "Human host",
+      "powers": [
+        {
+          "en": "Dormammu's own magic, through a human",
+          "ar": "سحر دورمامو نفسه عبر جسد بشري"
+        },
+        {
+          "en": "Raises dead supervillains to serve him",
+          "ar": "يحيي الأشرار الموتى ليخدموه"
+        },
+        {
+          "en": "Sees through Doctor Strange's illusions",
+          "ar": "يرى ما وراء أوهام دكتور سترينج"
+        },
+        {
+          "en": "Fires demonic energy as bullets",
+          "ar": "يطلق طاقة شيطانية كالرصاص"
+        },
+        {
+          "en": "Fought the New Avengers as one man",
+          "ar": "قاتل المنتقمين الجدد وحده"
+        }
+      ],
+      "origin": {
+        "en": "The voice in the cloak was Dormammu, and in time it stopped asking. With that power the Hood united New York's supervillains and hunted for the next Sorcerer Supreme. Doctor Voodoo, who got the job, drove Dormammu out of him.",
+        "ar": "كان الصوت في العباءة صوت دورمامو، ومع الوقت لم يعد يستأذن. بهذه القوة وحّد ذا هود أشرار نيويورك وطارد الساحر الأعظم القادم. ثم جاء دكتور فودو الذي نال المنصب وطرد دورمامو منه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "doctor-voodoo"
+      }
+    },
+    {
+      "slug": "infinity-gems",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "The Hood with the Infinity Gems",
+      "nameAr": "ذا هود بأحجار اللانهاية",
+      "image": "/art/the-hood-infinity-gems.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Three Gems at once: Power, Reality, Space",
+          "ar": "ثلاثة أحجار معًا: القوة والواقع والفضاء"
+        },
+        {
+          "en": "Knocked out the Red Hulk",
+          "ar": "أفقد الهلك الأحمر وعيه"
+        },
+        {
+          "en": "Held off Thor, Namor and Red Hulk together",
+          "ar": "صدّ ثور ونيمور والهلك الأحمر معًا"
+        },
+        {
+          "en": "Rewrites what is real",
+          "ar": "يعيد كتابة الواقع"
+        },
+        {
+          "en": "Teleports a team of Avengers away",
+          "ar": "ينقل فريقًا من المنتقمين بعيدًا"
+        }
+      ],
+      "origin": {
+        "en": "Locked up without powers, he heard where the Infinity Gems were hidden and went to collect them. He had three when the Avengers finally tricked him. Then the Gems left him for the one hand holding the others: Iron Man's.",
+        "ar": "سمع وهو سجين بلا قوى أين أُخفيت أحجار اللانهاية، فمضى يجمعها. كان معه ثلاثة حين خدعه المنتقمون أخيرًا. ثم تركته الأحجار إلى اليد التي تحمل بقيتها: يد آيرون مان."
+      },
+      "titles": [],
+      "placement": {
+        "below": "the-watcher"
+      }
+    },
+    {
+      "slug": "ghost-rider",
+      "affiliation": [
+        "Magic"
+      ],
+      "category": "villain",
+      "nameEn": "The Hood, Spirit of Vengeance",
+      "nameAr": "ذا هود روح الانتقام",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/53/Parker_Robbins_%28Earth-616%29_from_Ghost_Rider_Final_Vengeance_Vol_1_1_001.jpg/revision/latest?cb=20240418171645",
+      "species": "Human host",
+      "powers": [
+        {
+          "en": "Carries Zarathos, Johnny Blaze's own spirit",
+          "ar": "يحمل زاراثوس، روح جوني بليز نفسها"
+        },
+        {
+          "en": "Hellfire in his hands and his guns",
+          "ar": "نار الجحيم في يديه ومسدسيه"
+        },
+        {
+          "en": "Ran his chain through Johnny Blaze",
+          "ar": "اخترق جوني بليز بسلسلته"
+        },
+        {
+          "en": "Heals as man and as skeleton",
+          "ar": "يُشفى إنسانًا وهيكلًا عظميًا"
+        }
+      ],
+      "origin": {
+        "en": "Tired of being powerless, he made a deal with Mephisto and took the Ghost Rider from Johnny Blaze. Then came the price: kill his own wife and daughter. He offered his soul instead, and it cost him the fire.",
+        "ar": "سئم العجز فعقد صفقة مع مفيستو وأخذ الغوست رايدر من جوني بليز. ثم جاء الثمن: أن يقتل زوجته وابنته. عرض روحه بدلًا منهما، فخسر النار."
+      },
+      "titles": [],
+      "placement": {
+        "below": "ghost-rider"
+      }
+    },
+    {
+      "slug": "marvel-rivals",
+      "affiliation": [
+        "Magic"
+      ],
+      "category": "villain",
+      "nameEn": "The Hood of Marvel Rivals",
+      "nameAr": "ذا هود في مارفل رايفلز",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b6/Parker_Robbins_%28Earth-TRN1444%29_from_Marvel_Rivals_002.png/revision/latest?cb=20260820211657",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "A cloak that carries the will of Oblivion",
+          "ar": "عباءة تحمل إرادة أوبليفيون"
+        },
+        {
+          "en": "Turns half demon as his power builds",
+          "ar": "يصير نصف شيطان كلما تراكمت قوته"
+        },
+        {
+          "en": "Demon-charged pistols that rarely miss",
+          "ar": "مسدسان مشحونان بقوة شيطانية نادرًا ما يخطئان"
+        },
+        {
+          "en": "Shields himself behind the cloak",
+          "ar": "يحتمي بعباءته"
+        },
+        {
+          "en": "Cut down Gambit in Thebes",
+          "ar": "أسقط غامبيت في طيبة"
+        }
+      ],
+      "origin": {
+        "en": "A boy who idolised Captain America until his world's Cap died and the Kingpin ruined his family. He stole an enchanted cloak from the prison that held him. Now he cannot tell which orders are his and which are Oblivion's.",
+        "ar": "فتى كان كابتن أمريكا مثله الأعلى، حتى مات كابتن عالمه ودمّر الكينغبن عائلته. سرق عباءة مسحورة من السجن الذي كان فيه. ولم يعد يعرف أي الأوامر أوامره وأيها أوامر أوبليفيون."
+      },
+      "titles": [],
+      "placement": {
+        "above": "the-hood"
+      }
+    },
+  ],
+  "luna-snow": [
+    {
+      "slug": "marvel-rivals",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Luna Snow of Marvel Rivals",
+      "nameAr": "لونا سنو في مارفل رايفلز",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/46/Seol_Hee_%28Earth-TRN1444%29_from_Marvel_Rivals_002.png/revision/latest?cb=20260217100533",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Held back a tsunami with her ice",
+          "ar": "صدّت موجة تسونامي بجليدها"
+        },
+        {
+          "en": "Healed the sea beast that caused it",
+          "ar": "شفت وحش البحر الذي تسبب بها"
+        },
+        {
+          "en": "Ice that heals friends and hurts enemies",
+          "ar": "جليد يشفي الأصدقاء ويؤذي الأعداء"
+        },
+        {
+          "en": "Keeps the peace between nations",
+          "ar": "تحفظ السلام بين الدول"
+        },
+        {
+          "en": "Sings through the fight",
+          "ar": "تغني وسط القتال"
+        }
+      ],
+      "origin": {
+        "en": "In the game she is a star and a peacemaker. A wounded creature from Atlantis sent a tsunami at her summer concert. She froze the wave, healed the creature, and stopped a war between Korea and the sea.",
+        "ar": "في اللعبة هي نجمة وصانعة سلام. أطلق مخلوق جريح من أتلانتس موجة تسونامي نحو حفلها الصيفي. جمّدت الموجة وشفت المخلوق، فأوقفت حربًا بين كوريا والبحر."
+      },
+      "titles": [],
+      "placement": {
+        "above": "luna-snow"
+      }
+    },
+  ],
+  "white-fox": [
+    {
+      "slug": "marvel-rivals",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "White Fox of Marvel Rivals",
+      "nameAr": "وايت فوكس في مارفل رايفلز",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d7/Ami_Han_%28Earth-TRN1444%29_from_Marvel_Rivals_001.png/revision/latest?cb=20260317180136",
+      "species": "Kumiho",
+      "powers": [
+        {
+          "en": "Fox marbles that seek out friend or foe",
+          "ar": "كرات ثعلب تلاحق الصديق والعدو"
+        },
+        {
+          "en": "Spirit tails that charm her enemies",
+          "ar": "ذيول روحية تسحر أعداءها"
+        },
+        {
+          "en": "Teleports to an ally through walls",
+          "ar": "تنتقل إلى حليفها عبر الجدران"
+        },
+        {
+          "en": "Makes her team untouchable for a moment",
+          "ar": "تجعل فريقها محصّنًا للحظات"
+        },
+        {
+          "en": "Runs Korea's superhuman agency",
+          "ar": "تدير وكالة الخارقين في كوريا"
+        }
+      ],
+      "origin": {
+        "en": "The director of Tiger Division worked with Mayor Fisk until he started arresting heroes, Luna Snow among them. So she slipped into locked-down New York to stop him. She carries a shard of the sword a friend gave up to save her.",
+        "ar": "عملت مديرة «تايغر ديفيجن» مع العمدة فيسك حتى بدأ يعتقل الأبطال، ومنهم لونا سنو. فتسللت إلى نيويورك المغلقة لتوقفه. وتحمل معها شظية من السيف الذي ضحّى به صديق لينقذها."
+      },
+      "titles": [],
+      "placement": {
+        "above": "white-fox"
+      }
+    },
+  ],
+  "rocket": [
+    {
+      "slug": "marvel-rivals",
+      "affiliation": [
+        "Guardians of the Galaxy"
+      ],
+      "category": "hero",
+      "nameEn": "Rocket of Marvel Rivals",
+      "nameAr": "روكيت في مارفل رايفلز",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/08/Rocket_Raccoon_%28Earth-TRN1444%29_from_Marvel_Rivals_001.png/revision/latest?cb=20241207212042",
+      "species": "Uplifted raccoon",
+      "powers": [
+        {
+          "en": "A machine that brings the fallen back",
+          "ar": "آلة تعيد من سقط إلى القتال"
+        },
+        {
+          "en": "Healing orbs from a gun he built",
+          "ar": "كرات شفاء من مسدس صنعه بنفسه"
+        },
+        {
+          "en": "An amplifier that boosts the whole team",
+          "ar": "مضخّم يقوّي الفريق كله"
+        },
+        {
+          "en": "Runs up walls, and jets away",
+          "ar": "يركض على الجدران وينفث مبتعدًا"
+        }
+      ],
+      "origin": {
+        "en": "Star-Lord took a job exploring Klyntar, and Rocket came along for easy money. Then time broke. In the game he keeps everyone else alive, and complains about it.",
+        "ar": "قبل ستار لورد مهمة لاستكشاف كلينتار، ورافقه روكيت طمعًا في مال سهل. ثم تحطّم الزمن. في اللعبة هو من يبقي الجميع أحياء، ولا يكفّ عن التذمر."
+      },
+      "titles": [],
+      "placement": {
+        "above": "rocket"
+      }
+    },
+  ],
+  "mantis": [
+    {
+      "slug": "celestial-madonna",
+      "affiliation": [
+        "Avengers"
+      ],
+      "category": "hero",
+      "nameEn": "Mantis, the Celestial Madonna",
+      "nameAr": "مانتيس الأم السماوية",
+      "image": "/art/mantis-celestial-madonna.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Her spirit crosses space without her body",
+          "ar": "تعبر روحها الفضاء بلا جسدها"
+        },
+        {
+          "en": "Grows a new body from a planet's plants",
+          "ar": "تصنع جسدًا جديدًا من نباتات الكوكب"
+        },
+        {
+          "en": "Trained by the Priests of Pama",
+          "ar": "درّبها كهنة باما"
+        },
+        {
+          "en": "Finds the weak point in anyone",
+          "ar": "تجد نقطة الضعف في أي خصم"
+        },
+        {
+          "en": "Speaks with the Cotati, thinking trees",
+          "ar": "تخاطب الكوتاتي، الأشجار العاقلة"
+        },
+        {
+          "en": "Kang crossed time to take her",
+          "ar": "عبر كانغ الزمن ليأخذها"
+        }
+      ],
+      "origin": {
+        "en": "The Mantis of the 1970s Avengers: a human raised by alien priests in Vietnam, who thought she was nobody special. Kang knew better. She was meant to bear the most important child in the cosmos, and she left Earth to do it.",
+        "ar": "هي مانتيس المنتقمين في السبعينيات: بشرية ربّاها كهنة فضائيون في فيتنام وظنّت أنها امرأة عادية. كان كانغ يعرف الحقيقة. كُتب لها أن تنجب أهم طفل في الكون، فغادرت الأرض لأجل ذلك."
+      },
+      "titles": [],
+      "placement": {
+        "above": "mantis"
+      }
+    },
+  ],
+  "jubilee": [
+    {
+      "slug": "vampire",
+      "affiliation": [
+        "X-Men"
+      ],
+      "category": "hero",
+      "nameEn": "Vampire Jubilee",
+      "nameAr": "جوبيلي مصّاصة الدماء",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/65/Jubilation_Lee_%28Earth-616%29_from_Wolverine_and_Jubilee_Vol_1_1_cover.jpg/revision/latest?cb=20240912074330",
+      "species": "Vampire",
+      "powers": [
+        {
+          "en": "Lifts a motorcycle over her head",
+          "ar": "ترفع دراجة نارية فوق رأسها"
+        },
+        {
+          "en": "Too fast for people to follow",
+          "ar": "أسرع من أن تلاحقها العين"
+        },
+        {
+          "en": "Heals, and does not age",
+          "ar": "تُشفى ولا تشيخ"
+        },
+        {
+          "en": "Turns into mist",
+          "ar": "تتحوّل إلى ضباب"
+        },
+        {
+          "en": "Wolverine's blood keeps her steady",
+          "ar": "دم وولفرين يبقيها متماسكة"
+        }
+      ],
+      "origin": {
+        "en": "She had already lost her fireworks when Dracula's son Xarus turned her to bait a trap for Wolverine. The X-Men were told to kill her. Logan refused. She lived as a vampire for years, raised a son, and was cured by a spark of the Phoenix.",
+        "ar": "كانت قد فقدت ألعابها النارية حين حوّلها زاروس، ابن دراكولا، طُعمًا لوولفرين. قيل للإكس مين أن يقتلوها فرفض لوغان. عاشت سنوات مصّاصة دماء وربّت ابنًا، ثم شفتها شرارة من العنقاء."
+      },
+      "titles": [],
+      "placement": {
+        "below": "werewolf-by-night"
+      }
+    },
+    {
+      "slug": "wondra",
+      "affiliation": [
+        "New Warriors"
+      ],
+      "category": "hero",
+      "nameEn": "Wondra",
+      "nameAr": "ووندرا",
+      "image": "/art/wondra.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "A suit that lifts a freight train",
+          "ar": "بدلة ترفع قطار شحن"
+        },
+        {
+          "en": "Leads the New Warriors in the field",
+          "ar": "تقود المحاربين الجدد في الميدان"
+        },
+        {
+          "en": "Trains the whole team",
+          "ar": "تدرّب الفريق كله"
+        },
+        {
+          "en": "No powers left without the suit",
+          "ar": "لا قوى لها من دون البدلة"
+        }
+      ],
+      "origin": {
+        "en": "M-Day took her powers along with almost every other mutant's. Jubilee answered with borrowed technology, a mask and a new name, and led a team of the depowered against the law that told heroes to register.",
+        "ar": "سلبها يوم إم قواها كما سلب معظم المتحوّلين. ردّت جوبيلي بتقنية مستعارة وقناع واسم جديد، وقادت فريقًا ممن فقدوا قواهم ضد القانون الذي فرض على الأبطال التسجيل."
+      },
+      "titles": [],
+      "placement": {
+        "below": "luke-cage"
+      }
+    },
+    {
+      "slug": "age-of-apocalypse",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Jubilee (Age of Apocalypse)",
+      "nameAr": "جوبيلي (عصر أبوكاليبس)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/aa/Jubilation_Lee_%28Earth-295%29_from_Gambit_and_the_X-Ternals_Vol_1_1_001.jpg/revision/latest?cb=20120406013211",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Charges matter until it explodes",
+          "ar": "تشحن المادة حتى تنفجر"
+        },
+        {
+          "en": "Blew the clothes off Apocalypse's priests",
+          "ar": "فجّرت ثياب كهنة أبوكاليبس وهم يرتدونها"
+        },
+        {
+          "en": "Fireworks with nothing held back",
+          "ar": "ألعاب نارية بلا أي كبح"
+        },
+        {
+          "en": "Held off the Shi'ar Imperial Guard",
+          "ar": "صمدت أمام الحرس الإمبراطوري الشيعار"
+        }
+      ],
+      "origin": {
+        "en": "Where Apocalypse rules America, Jubilee steals from him with Gambit's X-Ternals and gives it to the hungry. Magneto sends them across the galaxy for a piece of the M'Kraan Crystal. She complains the whole way, and holds the line.",
+        "ar": "حيث يحكم أبوكاليبس أمريكا، تسرق جوبيلي منه مع فريق غامبيت، الإكسترنلز، وتعطي الجياع. يرسلهم ماغنيتو عبر المجرة لجلب قطعة من بلورة مكران. تتذمر طوال الطريق، وتصمد."
+      },
+      "titles": [],
+      "placement": {
+        "above": "jubilee"
+      }
+    },
+  ],
+  "cloak": [
+    {
+      "slug": "lightforce",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Cloak of Light",
+      "nameAr": "كلوك النور",
+      "image": "/art/cloak-lightforce.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Light fills him where darkness was",
+          "ar": "يملؤه النور حيث كان الظلام"
+        },
+        {
+          "en": "A white cloak that shines",
+          "ar": "عباءة بيضاء تشع"
+        },
+        {
+          "en": "Took the light to calm Dagger's storm",
+          "ar": "حمل النور ليهدّئ عاصفة داغر"
+        },
+        {
+          "en": "No longer hungry for anyone's life",
+          "ar": "لم يعد جائعًا لحياة أحد"
+        }
+      ],
+      "origin": {
+        "en": "During Spider-Island, Mister Negative tried to escape a prophecy that Dagger would kill him, and flipped her power into darkness. It nearly swallowed everything. Cloak let him flip his too, so they could still balance each other.",
+        "ar": "خلال «جزيرة العنكبوت» حاول مستر نيغاتيف الهرب من نبوءة تقول إن داغر ستقتله، فقلب قوتها إلى ظلام كاد يبتلع كل شيء. تركه كلوك يقلب قوته أيضًا ليبقى كل منهما توازن الآخر."
+      },
+      "titles": [],
+      "placement": {
+        "above": "dagger"
+      }
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Cloak (Ultimate)",
+      "nameAr": "كلوك (ألتيمت)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/83/Tyrone_Johnson_%28Earth-1610%29_from_Ultimate_Comics_Spider-Man_Vol_1_24_002.jpg/revision/latest?cb=20130619205156",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "A living black hole",
+          "ar": "ثقب أسود حي"
+        },
+        {
+          "en": "Swallows whatever touches him",
+          "ar": "يبتلع كل ما يلمسه"
+        },
+        {
+          "en": "Dark matter where his body was",
+          "ar": "مادة مظلمة مكان جسده"
+        },
+        {
+          "en": "Carries Dagger through the dark",
+          "ar": "يعبر بداغر خلال الظلام"
+        }
+      ],
+      "origin": {
+        "en": "Tyrone and Tandy were student council presidents on their way to prom when a truck hit their limo. Roxxon stole them from the hospital, told their families they were dead, and tested dark matter on them. They woke up, and went looking for Roxxon.",
+        "ar": "كان تايرون وتاندي رئيسي مجلسي طلاب في طريقهما إلى حفل التخرج حين صدمت شاحنة سيارتهما. سرقتهما روكسون من المستشفى وأخبرت عائلتيهما أنهما ماتا، وجرّبت عليهما المادة المظلمة. ثم استيقظا وذهبا يبحثان عن روكسون."
+      },
+      "titles": [],
+      "placement": {
+        "above": "cloak"
+      }
+    },
+  ],
+  "dagger": [
+    {
+      "slug": "darkforce",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Dagger of Darkness",
+      "nameAr": "داغر الظلام",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2d/Spider-Island_Cloak_%26_Dagger_Vol_1_2_Textless.jpg/revision/latest?cb=20110912184754",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "A storm of darkness that eats everything",
+          "ar": "عاصفة ظلام تلتهم كل شيء"
+        },
+        {
+          "en": "Pulls people into the Darkforce",
+          "ar": "تسحب الناس إلى بُعد الظلام"
+        },
+        {
+          "en": "Too strong for her to hold alone",
+          "ar": "أقوى من أن تكبحها وحدها"
+        },
+        {
+          "en": "The end of Mister Negative, by prophecy",
+          "ar": "نهاية مستر نيغاتيف كما في النبوءة"
+        }
+      ],
+      "origin": {
+        "en": "A prophecy said Dagger would kill Mister Negative, so during Spider-Island he turned her light inside out. What came out was worse: a darkness that started to swallow the city. Only Cloak, given her light, could reach her.",
+        "ar": "قالت نبوءة إن داغر ستقتل مستر نيغاتيف، فقلب نورها رأسًا على عقب خلال «جزيرة العنكبوت». وكان ما خرج أسوأ: ظلام بدأ يبتلع المدينة. وحده كلوك، بعد أن أخذ نورها، استطاع الوصول إليها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "tempus"
+      }
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Dagger (Ultimate)",
+      "nameAr": "داغر (ألتيمت)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/cd/Tandy_Bowen_%28Earth-1610%29_from_All-New_Ultimates_Vol_1_1_001.jpg/revision/latest?cb=20190810222902",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Shapes solid daggers out of light",
+          "ar": "تصنع خناجر صلبة من النور"
+        },
+        {
+          "en": "A trained gymnast",
+          "ar": "لاعبة جمباز متمرسة"
+        },
+        {
+          "en": "The light that keeps Cloak whole",
+          "ar": "النور الذي يبقي كلوك متماسكًا"
+        },
+        {
+          "en": "Fought beside the All-New Ultimates",
+          "ar": "قاتلت مع فريق الألتيمتس الجديد"
+        }
+      ],
+      "origin": {
+        "en": "Tandy was the rich, sure-of-herself student president at Peter Parker's school. Roxxon's dark matter experiment gave her the light and gave Tyrone the void. She ended up on a street team with Miles Morales's friends.",
+        "ar": "كانت تاندي رئيسة الطلاب الثرية الواثقة في مدرسة بيتر باركر. منحتها تجربة روكسون بالمادة المظلمة النور، ومنحت تايرون الفراغ. وانتهى بها الأمر في فريق شوارع مع أصدقاء مايلز موراليس."
+      },
+      "titles": [],
+      "placement": {
+        "below": "cloak"
+      }
+    },
+  ],
+  "elsa-bloodstone": [
+    {
+      "slug": "nextwave",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Elsa Bloodstone (Nextwave)",
+      "nameAr": "إلسا بلودستون (نيكست ويف)",
+      "image": "/art/elsa-nextwave.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Kills monsters with whatever is nearby",
+          "ar": "تقتل الوحوش بأي شيء قريب"
+        },
+        {
+          "en": "Two guns, a guitar, and no patience",
+          "ar": "مسدسان وغيتار وبلا صبر"
+        },
+        {
+          "en": "Strength from her father's Bloodstone",
+          "ar": "قوة من حجر الدم الذي ورثته عن أبيها"
+        },
+        {
+          "en": "Vampire bites do nothing to her",
+          "ar": "عضّات مصّاصي الدماء لا تؤثر فيها"
+        }
+      ],
+      "origin": {
+        "en": "The Elsa most comic readers know: orange hair, long coat, terrible childhood. Her team learned that the agency paying them was owned by the terrorists they were fighting. So they stole its plans and its ship, and started blowing things up.",
+        "ar": "إلسا التي يعرفها معظم قرّاء القصص: شعر برتقالي ومعطف طويل وطفولة فظيعة. اكتشف فريقها أن الوكالة التي تدفع لهم يملكها الإرهابيون الذين يقاتلونهم. فسرقوا خططها ومركبتها وبدؤوا التفجير."
+      },
+      "titles": [],
+      "placement": {
+        "below": "elsa-bloodstone"
+      }
+    },
+    {
+      "slug": "marvel-rivals",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Elsa Bloodstone of Marvel Rivals",
+      "nameAr": "إلسا بلودستون في مارفل رايفلز",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6a/Elsa_Bloodstone_%28Earth-TRN1446%29_from_Marvel_Rivals_002.png/revision/latest?cb=20260211055949",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "A double-barrel gun for hunting monsters",
+          "ar": "بندقية مزدوجة لصيد الوحوش"
+        },
+        {
+          "en": "Rounds that go straight through",
+          "ar": "طلقات تخترق كل شيء"
+        },
+        {
+          "en": "Traps no one sees until they close",
+          "ar": "فخاخ لا يراها أحد حتى تُطبق"
+        },
+        {
+          "en": "The Bloodgem makes her strong and long-lived",
+          "ar": "يمنحها حجر الدم القوة وطول العمر"
+        },
+        {
+          "en": "Hunts across other realities",
+          "ar": "تصطاد عبر عوالم أخرى"
+        }
+      ],
+      "origin": {
+        "en": "Her own timeline was collapsing under its monsters when the Collector hired her to catch rare ones elsewhere. Then her partner, Deadpool, went rogue, and she was sent to clean up. Her contract says monsters only, and she reads it closely.",
+        "ar": "كان خطها الزمني ينهار تحت وحوشه حين وظّفها الجامع لتصطاد النادر منها في عوالم أخرى. ثم تمرّد شريكها ديدبول، فأُرسلت لإصلاح الفوضى. ينص عقدها على الوحوش فقط، وهي تقرؤه بدقة."
+      },
+      "titles": [],
+      "placement": {
+        "above": "elsa-bloodstone"
+      }
+    },
+  ],
+  "jeff-the-land-shark": [
+    {
+      "slug": "venom",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Venom Jeff",
+      "nameAr": "فينوم جيف",
+      "image": "/art/jeff-venom.jpg",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "A Venom symbiote on four legs",
+          "ar": "سيمبيوت فينوم على أربع أرجل"
+        },
+        {
+          "en": "Took down a pack of zombie symbiotes",
+          "ar": "أسقط قطيعًا من السيمبيوت الزومبي"
+        },
+        {
+          "en": "Struck a deal with it: food for both",
+          "ar": "عقد معه صفقة: طعام للاثنين"
+        },
+        {
+          "en": "Tendrils, and even more teeth",
+          "ar": "أذرع سوداء وأسنان أكثر"
+        }
+      ],
+      "origin": {
+        "en": "A symbiote got onto Jeff when Knull attacked, and hid in his closet afterwards. During Venom War it came back. They fought over the body, then agreed on what mattered, went to Coney Island, and ate everything there.",
+        "ar": "علق سيمبيوت بجيف حين هاجم نول الأرض، ثم اختبأ في خزانته. وعاد خلال «حرب فينوم». تنازعا على الجسد، ثم اتفقا على الأهم، فذهبا إلى كوني آيلاند وأكلا كل ما فيها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "mania"
+      }
+    },
+    {
+      "slug": "marvel-rivals",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Jeff of Marvel Rivals",
+      "nameAr": "جيف في مارفل رايفلز",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2c/Jeffrey_%28Land_Shark%29_%28Earth-TRN1444%29_from_Marvel_Rivals_003.png/revision/latest?cb=20260217100433",
+      "species": "Land shark",
+      "powers": [
+        {
+          "en": "Swallows a whole team, then spits it out",
+          "ar": "يبتلع فريقًا كاملًا ثم يلفظه"
+        },
+        {
+          "en": "Dives into the ground like water",
+          "ar": "يغوص في الأرض كأنها ماء"
+        },
+        {
+          "en": "Bubbles that heal his friends",
+          "ar": "فقاعات تشفي أصدقاءه"
+        },
+        {
+          "en": "Drank Pym Particles, and it worked",
+          "ar": "شرب جسيمات بيم فنجح الأمر"
+        }
+      ],
+      "origin": {
+        "en": "The form most people met him in. The Collector put Jeff on show in his park until time broke and he got out with Mantis. On the way he drank a vial of Pym Particles, which explains how so many people fit inside him.",
+        "ar": "الهيئة التي عرفه بها معظم الناس. عرضه الجامع في متنزهه حتى تحطّم الزمن فهرب مع مانتيس. وفي الطريق شرب قارورة من جسيمات بيم، وهذا يفسّر كيف يتسع لكل هؤلاء."
+      },
+      "titles": [],
+      "placement": {
+        "below": "squirrel-girl"
+      }
+    },
+  ],
+  "peni-parker": [
+    {
+      "slug": "spider-verse",
+      "affiliation": [
+        "Spider-Society"
+      ],
+      "category": "hero",
+      "nameEn": "Peni Parker (Spider-Verse)",
+      "nameAr": "بيني باركر (سبايدر فيرس)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d3/Peni_Parker_%28Earth-14512B%29_from_Spider-Man_Into_The_Spider-Verse_001.jpg/revision/latest?cb=20190717143402",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "A round robot with a spider for a friend",
+          "ar": "روبوت مستدير وصديقها عنكبوت"
+        },
+        {
+          "en": "Rebuilt the key to the collider overnight",
+          "ar": "أعادت صنع مفتاح المصادم في ليلة"
+        },
+        {
+          "en": "The spider lives on without the suit",
+          "ar": "ينجو العنكبوت حتى من دون البدلة"
+        },
+        {
+          "en": "Smiles through all of it",
+          "ar": "تبتسم رغم كل شيء"
+        }
+      ],
+      "origin": {
+        "en": "The Peni of the films comes from New York in the year 3145. She drops into Miles's world with Noir and Spider-Ham, builds what they need to get home, and loses her father's robot in the last fight. The spider crawls out of it.",
+        "ar": "بيني الأفلام من نيويورك عام 3145. تسقط في عالم مايلز مع نوار وسبايدر هام، وتبني ما يحتاجونه للعودة، ثم تخسر روبوت أبيها في القتال الأخير. ويخرج العنكبوت منه حيًّا."
+      },
+      "titles": [
+        "spider-man-into-the-spider-verse",
+        "spider-man-across-the-spider-verse"
+      ],
+      "placement": {
+        "below": "peni-parker"
+      }
+    },
+    {
+      "slug": "marvel-rivals",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Peni Parker of Marvel Rivals",
+      "nameAr": "بيني باركر في مارفل رايفلز",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/66/Peni_Parker_%28Earth-TRN1445%29_from_Marvel_Rivals_001.png/revision/latest?cb=20241207204000",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Lays a nest of robot spiders and mines",
+          "ar": "تنشر عشًا من العناكب الآلية والألغام"
+        },
+        {
+          "en": "Heals while she stands on her web",
+          "ar": "تُشفى وهي واقفة على شبكتها"
+        },
+        {
+          "en": "Has the VEN#m suit as well as SP//dr",
+          "ar": "تملك بدلة VEN#m إلى جانب SP//dr"
+        },
+        {
+          "en": "Danger sense, shared with the mech",
+          "ar": "حاسة خطر تتشاركها مع الآلة"
+        },
+        {
+          "en": "Guards the Web of Life and Destiny",
+          "ar": "تحرس شبكة الحياة والقدر"
+        }
+      ],
+      "origin": {
+        "en": "When time tangled, Peni landed in a Tokyo woven into the Web of Life with the other lost Spiders. She patrols it in her father's machine and breaks any Doombot that gets near the centre.",
+        "ar": "حين تشابك الزمن هبطت بيني في طوكيو منسوجة داخل شبكة الحياة مع بقية العناكب التائهين. تحرسها بآلة أبيها، وتحطّم كل روبوت لدوم يقترب من المركز."
+      },
+      "titles": [],
+      "placement": {
+        "above": "peni-parker"
+      }
+    },
+  ],
+  "devil-dinosaur": [
+    {
+      "slug": "phoenix",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Phoenix Devil Dinosaur",
+      "nameAr": "ديفل ديناصور العنقاء",
+      "image": "/art/devil-dinosaur-phoenix.jpg",
+      "species": "Tyrannosaurus",
+      "powers": [
+        {
+          "en": "A piece of the Phoenix Force",
+          "ar": "قطعة من قوة العنقاء"
+        },
+        {
+          "en": "Breathes cosmic fire",
+          "ar": "ينفث نارًا كونية"
+        },
+        {
+          "en": "Lifts twenty-five tons in his jaws",
+          "ar": "يرفع خمسة وعشرين طنًا بفكيه"
+        },
+        {
+          "en": "Bulletproof hide",
+          "ar": "جلد لا يخترقه الرصاص"
+        }
+      ],
+      "origin": {
+        "en": "The Phoenix wanted a new host and made Earth's fighters compete for it, each with a share of its fire. One of them was a dinosaur. He lost to Shanna the She-Devil and her sabretooth, and the fire left him.",
+        "ar": "أرادت العنقاء مضيفًا جديدًا فجعلت مقاتلي الأرض يتنافسون عليها، ولكل منهم قبس من نارها. كان أحدهم ديناصورًا. خسر أمام شانا ونمرها ذي الأنياب السيفية، فغادرته النار."
+      },
+      "titles": [],
+      "placement": {
+        "below": "abomination"
+      }
+    },
+  ],
   "captain-america-sam-wilson": [
     {
       "slug": "falcon",

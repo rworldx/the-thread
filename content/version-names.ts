@@ -24,6 +24,20 @@ export const VERSION_NAMES: Record<
     only?: Record<string, string[]>;
   }
 > = {
+  angela: { person: ["Aldrif Odinsdottir"], only: { "witch-hunter": [] } },
+  dracula: { person: ["Vlad Dracula"], only: { "blade-trinity": ["Dagon"] } },
+  "the-hood": { person: ["Parker Robbins"] },
+  "luna-snow": { person: ["Seol Hee"] },
+  "white-fox": { person: ["Ami Han"] },
+  rocket: { person: ["Rocket Raccoon"] },
+  mantis: { person: ["Mantis Brandt"] },
+  jubilee: { person: ["Jubilation Lee", "Jubilee"] },
+  cloak: { person: ["Tyrone Johnson"] },
+  dagger: { person: ["Tandy Bowen"] },
+  "elsa-bloodstone": { person: [] },
+  "jeff-the-land-shark": { person: ["Jeff the Land Shark"] },
+  "peni-parker": { person: [] },
+  "devil-dinosaur": { person: ["Devil Dinosaur"] },
   falcon: { person: ["Sam Wilson", "Falcon"] },
   "black-widow": {
     person: ["Natasha Romanoff", "Natalia Romanova", "Black Widow"],
@@ -266,6 +280,9 @@ export const VERSION_MUTANT_CLASS: Record<string, MutantClass | null> = {
   /* Gambit with no limit on his power, so not Gambit's rank, and nobody has
      published his. */
   "gambit/new-sun": null,
+  /* M-Day took her fireworks, and they stayed gone until she was cured. */
+  "jubilee/vampire": null,
+  "jubilee/wondra": null,
 };
 
 /**
@@ -278,6 +295,7 @@ export const VERSION_SYMBIOTE_CLASS: Record<string, SymbioteClass> = {
   "spider-man/symbiote": "lineage",
   "flash-thompson/agent-venom": "lineage",
   "scorpion/venom": "lineage",
+  "jeff-the-land-shark/venom": "lineage",
   "mary-jane-watson/venom": "lineage",
   "harry-osborn/venom": "lineage",
   "deadpool/venompool": "lineage",

@@ -4592,12 +4592,12 @@ const supporting: CharacterDraft[] = [
         ar: "كرات بلازما تنطلق من يديها",
       },
       {
-        en: "A vampire now, with the strength of one",
-        ar: "مصاصة دماء الآن، ولها قوة مصاصي الدماء",
+        en: "Once blew up a ship, matter and all",
+        ar: "فجّرت مرة سفينة كاملة بتفجير مادتها",
       },
       {
-        en: "Heals fast, and moves faster",
-        ar: "تُشفى سريعًا، وتتحرك أسرع",
+        en: "Telepaths slide off her mind",
+        ar: "عقلها ينزلق من قبضة قارئي الأفكار",
       },
       {
         en: "An acrobat, and hard to pin down",
