@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { shownCharacters } from "@/lib/characters";
+import { allCharacters, shownCharacters } from "@/lib/characters";
+import { CHIPS, GROUPS } from "@/lib/character-filters";
+import { VERSIONS } from "@/content/character-versions";
 import type { MutantClass } from "@/content/character-schema";
 
 /**
@@ -83,6 +85,26 @@ const CHILDREN: { id: string; parent: string; match: (c: C) => boolean }[] = [
   { id: "elder-universe", parent: "cosmic", match: aff("Elders of the Universe") },
   { id: "herald", parent: "cosmic", match: aff("Heralds of Galactus") },
 ];
+
+/* The lineups are read from the page's own rules: twenty-five of them, and a copy here
+   would be a second list to keep in step. */
+const LINEUPS = GROUPS.find((g) => g.group === "team")!.chips.filter((c) => c.parent);
+
+describe("a team holds every one of its lineups", () => {
+  const cards = [
+    ...allCharacters.map((c) => ({ ...c, spiderVerse: false })),
+    ...Object.values(VERSIONS).flatMap((l) =>
+      l.flatMap((v) => ("existing" in v ? [] : [{ ...v, spiderVerse: false }])),
+    ),
+  ] as never[];
+  for (const child of LINEUPS)
+    it(`${child.id} is contained by ${child.parent}, and is not empty`, () => {
+      const parent = CHIPS.find((c) => c.id === child.parent)!;
+      const inside = cards.filter(child.match);
+      expect(inside.length).toBeGreaterThan(3);
+      expect(inside.filter((c) => !parent.match(c))).toEqual([]);
+    });
+});
 
 describe("C26 the chip hierarchy", () => {
   const all = shownCharacters as unknown as C[];

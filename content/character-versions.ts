@@ -413,7 +413,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "slug": "films",
       "affiliation": [
         "X-Men",
-        "Brotherhood"
+        "Brotherhood",
+        "X-Men: Fox films",
+        "Brotherhood: Fox films"
       ],
       "category": "antihero",
       "nameEn": "Mystique (First Class films)",
@@ -2576,7 +2578,8 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "spider-verse",
       "affiliation": [
-        "Spider-Society"
+        "Spider-Society",
+        "Spider-Society: Across the Spider-Verse"
       ],
       "category": "hero",
       "nameEn": "Peni Parker (Spider-Verse)",
@@ -3543,7 +3546,8 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "affiliation": [
         "Avengers",
-        "S.H.I.E.L.D."
+        "S.H.I.E.L.D.",
+        "Secret Avengers"
       ],
       "related": [
         {
@@ -3808,7 +3812,8 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "kaine"
       },
       "affiliation": [
-        "Spider-Society"
+        "Spider-Society",
+        "Spider-Society: Across the Spider-Verse"
       ],
       "related": [
         {
@@ -5000,7 +5005,8 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "ronin",
       "affiliation": [
-        "Avengers"
+        "Avengers",
+        "New Avengers"
       ],
       "category": "antihero",
       "nameEn": "Ronin",
@@ -6301,7 +6307,10 @@ const drafts: Record<string, VersionDraft[]> = {
   "human-torch": [
     {
       "slug": "light-brigade",
-      "affiliation": ["Fantastic Four"],
+      "affiliation": [
+        "Fantastic Four",
+        "Fantastic Four: Family"
+      ],
       "nameEn": "Human Torch, Lord of the Annihilation Wave",
       "nameAr": "الشعلة البشرية، سيّد موجة الإبادة",
       "image": "/art/human-torch-light-brigade.jpg",
@@ -6956,7 +6965,12 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "daken"
       },
-      "affiliation": ["X-Men", "X-Factor", "X-Force"],
+      "affiliation": [
+        "X-Men",
+        "X-Factor",
+        "X-Force",
+        "X-Factor: Original team"
+      ],
       "related": [
         {
           "id": "apocalypse",
@@ -7720,7 +7734,8 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "X-Men",
         "Marauders",
-        "Hellfire Club"
+        "Hellfire Club",
+        "Marauders: Kate Pryde's"
       ],
       "related": [
         {
@@ -10185,7 +10200,8 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "peggy-carter"
       },
       "affiliation": [
-        "Avengers"
+        "Avengers",
+        "Avengers Unity Division"
       ],
       "related": [
         {
@@ -11853,7 +11869,9 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "New Warriors",
         "Avengers",
-        "Guardians of the Galaxy"
+        "Guardians of the Galaxy",
+        "Secret Avengers",
+        "Savage Avengers"
       ],
       "category": "hero",
       "nameEn": "Agent Venom",
@@ -12379,7 +12397,10 @@ const drafts: Record<string, VersionDraft[]> = {
   "groot": [
     {
       "slug": "baby-groot",
-      "affiliation": ["Guardians of the Galaxy"],
+      "affiliation": [
+        "Guardians of the Galaxy",
+        "Guardians of the Galaxy: MCU"
+      ],
       "nameEn": "Baby Groot",
       "nameAr": "جروت الصغير",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8f/Groot_%28Earth-199999%29_from_Guardians_of_the_Galaxy_Vol._2_%28film%29_002.png/revision/latest?cb=20170503200256",
@@ -12422,7 +12443,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "teen-groot",
-      "affiliation": ["Guardians of the Galaxy"],
+      "affiliation": [
+        "Guardians of the Galaxy",
+        "Guardians of the Galaxy: MCU"
+      ],
       "nameEn": "Teen Groot",
       "nameAr": "جروت المراهق",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bc/Groot_%28Earth-199999%29_from_Avengers_Infinity_War_poster_024.jpg/revision/latest?cb=20180531234309",
@@ -12464,7 +12488,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "grown-groot",
-      "affiliation": ["Guardians of the Galaxy"],
+      "affiliation": [
+        "Guardians of the Galaxy",
+        "Guardians of the Galaxy: MCU"
+      ],
       "nameEn": "Grown Groot",
       "nameAr": "جروت البالغ",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a2/Groot_II_%28Earth-199999%29_from_Guardians_of_the_Galaxy_Vol._3_%28film%29_001.jpeg/revision/latest?cb=20230425131100",
@@ -12509,7 +12536,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "giant-groot",
-      "affiliation": ["Guardians of the Galaxy"],
+      "affiliation": [
+        "Guardians of the Galaxy",
+        "Guardians of the Galaxy: MCU"
+      ],
       "nameEn": "Giant Groot",
       "nameAr": "جروت العملاق",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/55/Groot_II_%28Earth-199999%29_from_Guardians_of_the_Galaxy_Vol._3_%28film%29_002.jpg/revision/latest?cb=20250617202006",
@@ -14655,7 +14685,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "beyonder-powered",
-      "affiliation": ["Fantastic Four"],
+      "affiliation": [
+        "Fantastic Four",
+        "Fantastic Four: Family"
+      ],
       "nameEn": "Beyonder-Powered Reed",
       "nameAr": "ريد بقوة البيوندرز",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3a/Secret_Wars_Vol_1_9_Textless.jpg/revision/latest?cb=20191224163521",
@@ -17316,7 +17349,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "celestial",
-      "affiliation": ["Guardians of the Galaxy"],
+      "affiliation": [
+        "Guardians of the Galaxy",
+        "Guardians of the Galaxy: MCU"
+      ],
       "nameEn": "Celestial Star-Lord",
       "nameAr": "ستار لورد السماوي",
       "image": "/art/star-lord-celestial.jpg",
@@ -20417,7 +20453,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "captain-america",
-      "affiliation": ["Avengers", "Super-soldiers"],
+      "affiliation": [
+        "Avengers",
+        "Super-soldiers",
+        "New Avengers"
+      ],
       "category": "hero",
       "nameEn": "Captain America (Bucky Barnes)",
       "nameAr": "كابتن أمريكا (باكي بارنز)",

@@ -320,7 +320,10 @@ export async function renderCharacter(
               <div>
                 <dt>{t("characters.affiliation")}</dt>
                 <dd>
+                  {/* "X-Men: Fox films" is a filter's label for one lineup; the
+                      page already names the team. */}
                   {c.affiliation
+                    .filter((a) => !a.includes(": "))
                     .map((a) => t(`characters.affiliation_.${slug(a)}`))
                     .join(ar ? "، " : ", ")}
                 </dd>

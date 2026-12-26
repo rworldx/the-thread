@@ -321,6 +321,9 @@ describe("V. character versions", () => {
     expect(on("illuminati-film")).toEqual([
       "black-bolt", "captain-carter", "captain-marvel-maria", "mister-fantastic", "mordo", "professor-x",
     ]);
+    expect(on("fantastic-four-family")).toEqual([
+      "franklin-richards", "herbie", "human-torch", "invisible-woman", "mister-fantastic", "the-thing", "valeria-richards",
+    ]);
     expect(on("defenders")).toEqual(expect.arrayContaining(["daredevil", "hulk", "silver-surfer"]));
     /* Neither Frank Castle ever served, however often he is drawn with them. */
     expect(on("midnight-sons")).not.toContain("punisher");

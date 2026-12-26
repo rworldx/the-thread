@@ -466,10 +466,26 @@ export const GROUPS: {
         id: "avengers",
         match: (c) => aff("Avengers")(c) || aff("Avengers (MCU)")(c),
       },
+      /* LINEUPS OF A TEAM. The biggest teams unfold the way the Illuminati
+         do: the founders, the films, or the branches that shared the name.
+         Each reads its own label, and every member also carries the team's,
+         so the parent always holds its children. */
+      { id: "avengers-founders", parent: "avengers", match: aff("Avengers: Founders") },
+      { id: "avengers-west-coast", parent: "avengers", match: aff("West Coast Avengers") },
+      { id: "avengers-new", parent: "avengers", match: aff("New Avengers") },
+      { id: "avengers-secret", parent: "avengers", match: aff("Secret Avengers") },
+      { id: "avengers-savage", parent: "avengers", match: aff("Savage Avengers") },
+      { id: "avengers-unity", parent: "avengers", match: aff("Avengers Unity Division") },
       { id: "avengers-mcu", match: aff("Avengers (MCU)") },
       { id: "x-men", match: aff("X-Men") },
+      { id: "x-men-original", parent: "x-men", match: aff("X-Men: Original five") },
+      { id: "x-men-films", parent: "x-men", match: aff("X-Men: Fox films") },
       { id: "guardians", match: aff("Guardians of the Galaxy") },
+      { id: "guardians-films", parent: "guardians", match: aff("Guardians of the Galaxy: MCU") },
+      { id: "guardians-original", parent: "guardians", match: aff("Guardians of the Galaxy: 31st century") },
       { id: "fantastic-four", match: aff("Fantastic Four") },
+      { id: "fantastic-four-family", parent: "fantastic-four", match: aff("Fantastic Four: Family") },
+      { id: "fantastic-four-founders", parent: "fantastic-four", match: aff("Fantastic Four: Founders") },
       /* The six who stood in a circle in 2012. A fixed, closed set — it is
          the only team on this page that can never gain a member, which is
          exactly why people ask for it by name. Kept beside the Avengers
@@ -490,7 +506,9 @@ export const GROUPS: {
         match: aff("Defenders (Netflix)"),
       },
       { id: "sinister-six", match: aff("Sinister Six") },
+      { id: "sinister-six-original", parent: "sinister-six", match: aff("Sinister Six: Original six") },
       { id: "brotherhood", match: aff("Brotherhood") },
+      { id: "brotherhood-films", parent: "brotherhood", match: aff("Brotherhood: Fox films") },
       { id: "thunderbolts", match: aff("Thunderbolts") },
       { id: "team-cap", match: aff("Team Captain America") },
       { id: "team-iron-man", match: aff("Team Iron Man") },
@@ -501,6 +519,7 @@ export const GROUPS: {
          comics roster. The films used four. Thanos and Hela led it, and Thanos's
          daughters served in it, so they are on the list too. */
       { id: "black-order", match: aff("Black Order") },
+      { id: "black-order-generals", parent: "black-order", match: aff("Black Order: Generals") },
       { id: "young-avengers", match: aff("Young Avengers") },
       {
         id: "x-force",
@@ -544,14 +563,24 @@ export const GROUPS: {
       { id: "midnight-sons", match: aff("Midnight Sons") },
       { id: "weapon-x", match: aff("Weapon X") },
       { id: "spider-society", match: aff("Spider-Society") },
+      { id: "spider-society-film", parent: "spider-society", match: aff("Spider-Society: Across the Spider-Verse") },
       { id: "new-mutants", match: aff("New Mutants") },
       { id: "x-factor", match: aff("X-Factor") },
+      { id: "x-factor-original", parent: "x-factor", match: aff("X-Factor: Original team") },
+      { id: "x-factor-government", parent: "x-factor", match: aff("X-Factor: Government team") },
+      { id: "x-factor-investigations", parent: "x-factor", match: aff("X-Factor: Investigations") },
       { id: "generation-x", match: aff("Generation X") },
       { id: "hellfire", match: aff("Hellfire Club") },
       { id: "morlocks", match: aff("Morlocks") },
       { id: "marauders", match: aff("Marauders") },
+      { id: "marauders-sinister", parent: "marauders", match: aff("Marauders: Sinister's") },
+      { id: "marauders-pryde", parent: "marauders", match: aff("Marauders: Kate Pryde's") },
       { id: "acolytes", match: aff("Acolytes") },
       { id: "hellions", match: aff("Hellions") },
+      { id: "hellions-frost", parent: "hellions", match: aff("Hellions: Emma Frost's students") },
+      { id: "hellions-bedlam", parent: "hellions", match: aff("Hellions: King Bedlam's") },
+      { id: "hellions-squad", parent: "hellions", match: aff("Hellions: Xavier Institute") },
+      { id: "hellions-sinister", parent: "hellions", match: aff("Hellions: Sinister's") },
       { id: "inheritors", match: aff("Inheritors") },
       /* Ultimate Spider-Man's team, named in seasons 3 and 4. Sits beside
          Young Avengers because they are the same idea — the next generation,
