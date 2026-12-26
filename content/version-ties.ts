@@ -19,7 +19,6 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "gamora/infinity",
-    "black-panther/infinity-gauntlet",
     "hulk/host-of-the-one-below-all",
   ],
   [
@@ -33,7 +32,10 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "thanos/infinity-war",
+    "black-panther/infinity-gauntlet",
     "scarlet-witch/red-queen",
+    "rachel-summers/phoenix",
+    "cyclops/dark-phoenix",
     "captain-carter/infinity",
   ],
   [
@@ -43,11 +45,6 @@ export const VERSION_TIES: string[][] = [
   [
     "legion/god-mutant",
     "sentry/void-sentry",
-  ],
-  [
-    "rachel-summers/phoenix",
-    "cyclops/dark-phoenix",
-    "wiccan/demiurge",
   ],
   [
     "quentin-quire/phoenix",
@@ -86,7 +83,6 @@ export const VERSION_TIES: string[][] = [
   [
     "adam-warlock/magus",
     "hulk/immortal-hulk",
-    "hulk/infinity-hulk",
     "starbrand/prehistoric",
   ],
   [
@@ -110,6 +106,7 @@ export const VERSION_TIES: string[][] = [
   [
     "magneto/ultimate-magneto",
     "mister-sinister/celestial",
+    "hulk/infinity-hulk",
   ],
   [
     "spider-man/cosmic",

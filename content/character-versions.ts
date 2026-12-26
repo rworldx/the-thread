@@ -103,8 +103,8 @@ const drafts: Record<string, VersionDraft[]> = {
           "ar": "تطير بين النجوم وحدها"
         },
         {
-          "en": "Stood before Galactus, and he backed down",
-          "ar": "وقفت أمام جالاكتوس فتراجع"
+          "en": "Fought Galactus, who chose to spare her",
+          "ar": "قاتلت جالاكتوس، فاختار أن يبقي عليها"
         }
       ],
       "origin": {
@@ -113,7 +113,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "onslaught"
+        "below": "korvac"
       }
     },
     {
@@ -9697,7 +9697,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "phoenix"
+        "below": "korvac"
       },
       "affiliation": [
         "Avengers",
@@ -10800,7 +10800,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "captain-universe"
+        "below": "korvac"
       }
     },
   ],
@@ -12880,7 +12880,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "marvel-zombies-s1"
       ],
       "placement": {
-        "below": "thor"
+        "below": "magneto"
       },
       "affiliation": [],
       "related": [
