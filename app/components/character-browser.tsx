@@ -2,7 +2,7 @@
 
 import { onRadioKeys, tabStop } from "./radio-keys";
 import { UnfoldRow } from "./unfold-row";
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useUrlState } from "@/lib/use-url-state";
 import Link from "next/link";
 import { RETURN_KEY } from "@/app/components/rank-link";
@@ -123,7 +123,13 @@ export function CharacterBrowser({
      list still opens with the versions in it. */
   const listForms = show !== CHAR_DEFAULTS.show;
   const looking = query.trim() !== "";
-  const setChip = (v: string) => set({ chip: v });
+  /* The parent whose children were put away by pressing it again. Not in the
+     URL: it changes what is shown of the filter, not the filter. */
+  const [folded, setFolded] = useState<string | null>(null);
+  const setChip = (v: string) => {
+    setFolded(null);
+    set({ chip: v });
+  };
   const setQuery = (v: string) => set({ q: v });
   const setSort = (v: string) => set({ sort: v });
 
@@ -585,7 +591,10 @@ export function CharacterBrowser({
              * are both active, and the band has to stay open to say so.
              */
             const openParent = CHIPS.find((c) => c.id === chip)?.parent ?? chip;
-            const kids = g.chips.filter((c) => c.parent === openParent);
+            const family = g.chips.filter((c) => c.parent === openParent);
+            /* A second press on the parent puts the panel away and leaves the
+               list as it was; the parent then names a chosen child itself. */
+            const kids = folded === openParent ? [] : family;
             return (
               <div key={g.group} className="chip-band-group">
                 <div className="chip-band">
@@ -669,10 +678,9 @@ export function CharacterBrowser({
                              radios in one group is invalid. A parent whose
                              own band is open keeps the chosen LOOK through
                              data-open, which the CSS styles the same way. */
-                          aria-checked={chip === c.id && kids.length === 0}
+                          aria-checked={openParent === c.id && kids.length === 0}
                           data-open={
-                            openParent === c.id &&
-                            (chip !== c.id || kids.length > 0)
+                            openParent === c.id && kids.length > 0
                               ? "true"
                               : undefined
                           }
@@ -687,9 +695,17 @@ export function CharacterBrowser({
                             ),
                           )}
                           className="chip"
-                          onClick={() => setChip(c.id)}
+                          onClick={() =>
+                            openParent === c.id && family.length > 0
+                              ? setFolded(kids.length > 0 ? c.id : null)
+                              : setChip(c.id)
+                          }
                         >
                           {t(`chip.${c.id}`)}
+                          {openParent === c.id &&
+                            chip !== c.id &&
+                            kids.length === 0 &&
+                            `: ${t(`chip.${chip}`)}`}
                         </button>
                       ))}
                     >

@@ -474,6 +474,8 @@ export function TierMaker({
   const [q, setQ] = useState("");
   /** Group id to the chip that is on in it. Absent means "any". */
   const [active, setActive] = useState<Record<string, string>>({});
+  /** Per filter group: the parent whose children were put away. */
+  const [folded, setFolded] = useState<Record<string, string | undefined>>({});
   const [filtersOpen, setFiltersOpen] = useState(false);
   /**
    * PHONE ONLY: the tray is a one-line strip of pictures until "More" opens
@@ -1844,18 +1846,25 @@ export function TierMaker({
           >
             {filters.map((g) => {
               const on = active[g.id];
-              const set = (id: string | null) =>
+              const set = (id: string | null) => {
+                setFolded((f) => ({ ...f, [g.id]: undefined }));
                 setActive((a) => {
                   const next = { ...a };
                   if (id) next[g.id] = id;
                   else delete next[g.id];
                   return next;
                 });
+              };
               const top = g.chips.filter((c) => !c.parent);
               /* The open family: the chip that is on, or its parent when a
                  child is on, so the child band stays put while you use it. */
               const openParent = g.chips.find((c) => c.id === on)?.parent ?? on;
-              const kids = g.chips.filter((c) => c.parent === openParent);
+              const family = g.chips.filter((c) => c.parent === openParent);
+              /* Pressed again, the parent puts its band away and keeps the
+                 filter, naming a chosen child itself. */
+              const away = family.length > 0 && folded[g.id] === openParent;
+              const kids = away ? [] : family;
+              const child = away ? family.find((c) => c.id === on) : undefined;
               const band = (
                 label: string,
                 options: { id: string | null; label: string }[],
@@ -1884,10 +1893,27 @@ export function TierMaker({
                             g.chips.some((c) => c.parent === o.id)) ||
                           undefined
                         }
+                        data-open={
+                          (key === g.id &&
+                            kids.length > 0 &&
+                            o.id === openParent) ||
+                          undefined
+                        }
                         tabIndex={tabStop(current === o.id, i === 0, true)}
-                        onClick={() => set(o.id)}
+                        onClick={() =>
+                          key === g.id && o.id === openParent && family.length > 0
+                            ? setFolded((f) => ({
+                                ...f,
+                                [g.id]: away ? undefined : openParent,
+                              }))
+                            : set(o.id)
+                        }
                       >
                         {o.label}
+                        {key === g.id &&
+                          child &&
+                          o.id === openParent &&
+                          `: ${child.label}`}
                       </button>
                     ))}
                   </div>

@@ -8300,7 +8300,7 @@ html:has(:target) {
   border-bottom: 1.5px solid currentColor;
   transform: translateY(-0.15em) rotate(45deg);
 }
-.chip[data-kids]:is([data-open="true"], [aria-checked="true"])::after {
+.chip[data-kids][data-open="true"]::after {
   transform: translateY(0.1em) rotate(-135deg);
 }
 
