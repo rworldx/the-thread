@@ -20,10 +20,10 @@ export const VERSION_TIES: string[][] = [
   [
     "gamora/infinity",
     "black-panther/infinity-gauntlet",
+    "hulk/host-of-the-one-below-all",
   ],
   [
     "hercules/chaos-war",
-    "thor/herald-of-thunder",
     "jean-grey/dark-phoenix",
   ],
   [
@@ -70,22 +70,16 @@ export const VERSION_TIES: string[][] = [
     "cyclops/phoenix-five",
     "red-skull/red-onslaught",
     "silver-surfer/black",
-  ],
-  [
     "silver-surfer/annihilation",
     "emma-frost/phoenix-five",
   ],
   [
     "loki/king-loki",
     "cable/messiah",
-  ],
-  [
     "red-skull/cosmic-cube",
     "magik/phoenix-five",
     "colossus/phoenix-five",
     "namor/phoenix-five",
-  ],
-  [
     "captain-america/hydra-supreme",
     "the-hood/infinity-gems",
   ],
@@ -265,6 +259,7 @@ export const VERSION_TIES: string[][] = [
   [
     "daredevil/hand-of-god",
     "clea/disciple",
+    "punisher/fist-of-the-beast",
   ],
   [
     "daredevil/shadowland",
