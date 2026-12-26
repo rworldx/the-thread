@@ -91,8 +91,7 @@ const CHILDREN: { id: string; parent: string; match: (c: C) => boolean }[] = [
 const isTeam = (id: string) =>
   GROUPS.at(-1)!.chips.some((c) => c.id === id);
 const LINEUPS = GROUPS.flatMap((g) => g.chips).filter(
-  /* Spider-Verse reads the films, which the cards below do not carry. */
-  (c) => c.id !== "spider-verse" && c.parent && (isTeam(c.id) || c.parent === "alien" || c.parent === "monster"),
+  (c) => c.parent && (isTeam(c.id) || c.parent === "alien" || c.parent === "monster"),
 );
 
 describe("a team holds every one of its lineups", () => {

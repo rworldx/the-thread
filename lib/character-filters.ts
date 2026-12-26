@@ -133,7 +133,8 @@ const animal = any(
  * mid-page keeps the unfolding near the top rather than below fifty chips.
  */
 type Chip = { id: string; match: Rule; parent?: string };
-const ROWS: { group: string; chips: Chip[] }[] = [
+/** `also` is who a family of teams lists beyond the members of its teams. */
+const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
   {
     group: "role",
     chips: [
@@ -636,8 +637,10 @@ const ROWS: { group: string; chips: Chip[] }[] = [
   },
   {
     group: "team-spider",
+    /* Aunt May is on no team. This was a chip of its own beside the teams,
+       and the family's "All" already said the same thing. */
+    also: (c) => c.spiderVerse,
     chips: [
-      { id: "spider-verse", match: (c) => c.spiderVerse },
       { id: "sinister-six", match: aff("Sinister Six") },
       { id: "sinister-six-original", parent: "sinister-six", match: aff("Sinister Six: Original six") },
       { id: "spider-society", match: aff("Spider-Society") },
@@ -694,6 +697,11 @@ const isFamilyRow = (r: { group: string }) => r.group.startsWith("team-");
 const FAMILIES = ROWS.filter(isFamilyRow);
 const NOT_TEAMS = ROWS.filter((r) => !isFamilyRow(r));
 
+const familyChip = (f: (typeof ROWS)[number]): Chip => ({
+  id: f.group,
+  match: any(...f.chips.map((c) => c.match), ...(f.also ? [f.also] : [])),
+});
+
 /** The characters page: a family of teams is a chip like any other parent,
     and lists everyone on any team inside it. */
 export const GROUPS: typeof ROWS = [
@@ -701,17 +709,25 @@ export const GROUPS: typeof ROWS = [
   {
     group: "team",
     chips: FAMILIES.flatMap((f): Chip[] => [
-      { id: f.group, match: any(...f.chips.map((c) => c.match)) },
+      familyChip(f),
       ...f.chips.map((c) => ({ ...c, parent: c.parent ?? f.group })),
     ]),
   },
 ];
 
 /** The tier list: the same teams in one row and no families, because its row
-    scrolls sideways over the pictures and has no room for a third level. */
+    scrolls sideways over the pictures and has no room for a third level. A
+    family that lists more than its teams keeps its chip, or those people
+    would have no filter there. */
 export const TIER_GROUPS: typeof ROWS = [
   ...NOT_TEAMS,
-  { group: "team", chips: FAMILIES.flatMap((f) => f.chips) },
+  {
+    group: "team",
+    chips: FAMILIES.flatMap((f) => [
+      ...(f.also ? [familyChip(f)] : []),
+      ...f.chips,
+    ]),
+  },
 ];
 
 export const CHIPS = GROUPS.flatMap((g) => g.chips);

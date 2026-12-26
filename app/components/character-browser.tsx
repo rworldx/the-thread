@@ -123,7 +123,10 @@ export function CharacterBrowser({
     [saved, versions],
   );
   /* In the URL, so back restores it. See `lib/use-url-state.ts`. */
-  const [{ show, chip, q: query, sort }, set] = useUrlState(CHAR_DEFAULTS);
+  const [{ show, chip: asked, q: query, sort }, set] =
+    useUrlState(CHAR_DEFAULTS);
+  /* That chip is now the family's own "All"; links to it still work. */
+  const chip = asked === "spider-verse" ? "team-spider" : asked;
   /* Any other value counts as on, so a link saved from the old Versions
      list still opens with the versions in it. */
   const listForms = show !== CHAR_DEFAULTS.show;
