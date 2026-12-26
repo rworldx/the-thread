@@ -7249,8 +7249,30 @@ const ensemble: CharacterDraft[] = [
     universe: ["mcu"],
     species: "Elder of the Universe",
     powers: [
-      { en: "Runs the games", ar: "يدير الألعاب" },
-      { en: "Older than most species", ar: "أقدم من معظم الأنواع الحية" },
+      {
+        en: "The Power Primordial, turned to every use",
+        ar: "القوة البدئية، سخّرها لكل غرض",
+      },
+      {
+        en: "Raises the dead, however badly destroyed",
+        ar: "يحيي الموتى مهما بلغ تلف أجسادهم",
+      },
+      {
+        en: "Reads, controls and rewrites minds",
+        ar: "يقرأ العقول ويتحكم بها ويعيد كتابتها",
+      },
+      {
+        en: "Reshapes matter across a whole world",
+        ar: "يعيد تشكيل المادة على امتداد كوكب كامل",
+      },
+      {
+        en: "Crosses galaxies in an instant",
+        ar: "ينتقل عبر المجرات في لحظة",
+      },
+      {
+        en: "Death banned him, so nothing can kill him",
+        ar: "طرده الموت من عالمه، فلا شيء يقتله",
+      },
     ],
     origin: {
       en: "Another Elder, running a planet as an arena because he found it more entertaining than governing one.",
