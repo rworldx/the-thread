@@ -334,8 +334,26 @@ describe("V. character versions", () => {
     expect(on("avengers").filter((k) => k.startsWith("thor/"))).toEqual([]);
     /* With every version listed, a version on a closed team is still only
        the one that was there. */
-    for (const label of ["Original Six", "Revengers", "Defenders (Netflix)", "Team Iron Man"])
-      expect(forms.filter((e) => e.form!.affiliation.includes(label)).map((e) => e.key), label).toEqual([]);
+    const inTeam = (label: string) =>
+      forms.filter((e) => e.form!.affiliation.includes(label)).map((e) => `${e.base}/${e.key}`);
+    for (const label of ["Original Six", "Revengers", "Team Iron Man"])
+      expect(inTeam(label), label).toEqual([]);
+    expect(inTeam("Defenders (Netflix)")).toEqual(["luke-cage/netflix"]);
+  });
+
+  it("V13 a form has its own rank, unless it is truly equal to its original", () => {
+    const equal: string[] = [];
+    for (const [base, list] of Object.entries(VERSIONS))
+      for (const v of list)
+        if (!("existing" in v) && versionRank(v) === rankOf(base)) equal.push(`${base}/${v.slug}`);
+    /* The same body, powers and gear: a new title, another era of the same
+       man, or the screen character retold. */
+    expect(equal.sort()).toEqual([
+      "blue-marvel/mighty-avengers",
+      "deadpool/king-deadpool",
+      "super-skrull/earths-mightiest-heroes",
+      "vision/what-if",
+    ]);
   });
 
   it("V10 a form is a hero or a villain in its own right", () => {

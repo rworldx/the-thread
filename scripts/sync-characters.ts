@@ -60,6 +60,42 @@ const WIKIS = [
  * host — those URLs expire.
  */
 const IMAGE_OVERRIDES: Record<string, string> = {
+  /* Sharon Carter alone, from Captain America: Sentinel of Liberty #11. */
+  "sharon-carter":
+    "https://static.wikia.nocookie.net/marveldatabase/images/6/6c/Sharon_Carter_%28Earth-616%29_from_Captain_America_Sentinel_of_Liberty_Vol_2_11_001.jpg/revision/latest?cb=20230415234335",
+  /* Valeria as a teenager, from Fantastic Four #26 (2020). */
+  "valeria-richards":
+    "https://static.wikia.nocookie.net/marveldatabase/images/9/96/Valeria_Richards_%28Earth-616%29_from_Fantastic_Four_Vol_6_26_001.jpg/revision/latest?cb=20210414233408",
+  /* The android Torch in flame, from All-New Invaders #8. */
+  "jim-hammond":
+    "https://static.wikia.nocookie.net/marveldatabase/images/d/df/Jim_Hammond_%28Earth-616%29_from_All-New_Invaders_Vol_1_8.png/revision/latest?cb=20140729225201",
+  /* Foggy as the Daredevil series shows him. */
+  "foggy-nelson":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3d/Foggy_Nelson_Infobox.png/revision/latest?cb=20250305135359",
+  /* Ben Urich as the Daredevil series shows him. */
+  "ben-urich":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/28/Ben_Urich_Infobox.jpg/revision/latest?cb=20191010102724",
+  /* Betty as the MCU films show her. */
+  "betty-brant":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b7/Betty_Brant_Infobox.png/revision/latest?cb=20250317053559",
+  /* Lyla as Across the Spider-Verse draws her. */
+  lyla:
+    "https://static.wikia.nocookie.net/marveldatabase/images/b/b8/LYrate_Lifeform_Approximation_%28Earth-928B%29_from_Spider-Man_Across_the_Spider-Verse_001.png/revision/latest?cb=20230808073703",
+  /* Alicia alone, from Fantastic Four #1 (2018). */
+  "alicia-masters":
+    "https://static.wikia.nocookie.net/marveldatabase/images/5/5c/Alicia_Masters_%28Earth-616%29_from_Fantastic_Four_Vol_6_1_001.jpg/revision/latest?cb=20180810005408",
+  /* Shiklah alone, from Deadpool #44 (2015). */
+  shiklah:
+    "https://static.wikia.nocookie.net/marveldatabase/images/0/03/Shiklah_%28Earth-616%29_from_Deadpool_Vol_4_44_001.jpg/revision/latest?cb=20150326002340",
+  /* Karnilla alone, from Queen in Black (2025). */
+  karnilla:
+    "https://static.wikia.nocookie.net/marveldatabase/images/a/a0/Karnilla_%28Earth-616%29_from_Queen_in_Black_Hela_Vol_1_1_001.jpg/revision/latest?cb=20260804213158",
+  /* Bob in his Hydra uniform, from Deadpool #6 (2013). */
+  "bob-agent-of-hydra":
+    "https://static.wikia.nocookie.net/marveldatabase/images/8/86/Bob_Dobalina_%28Earth-616%29_from_Deadpool_Vol_3_6_001.jpg/revision/latest?cb=20261124011558",
+  /* Brielle on a textless cover of Bloodline: Daughter of Blade #1. */
+  bloodline:
+    "https://static.wikia.nocookie.net/marveldatabase/images/2/2f/Bloodline_Daughter_of_Blade_Vol_1_1_616_Comics_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20221225230243",
   /* Angela's Marvel Rivals portrait: her comics armour, and no caption. */
   angela:
     "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Aldrif_Odinsdottir_%28Earth-TRN1444%29_from_Marvel_Rivals_003.png/revision/latest?cb=20260217095150",

@@ -76,6 +76,1532 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  "rachel-summers": [
+    {
+      "slug": "phoenix",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Phoenix (Excalibur)",
+      "nameAr": "العنقاء (إكسكاليبر)",
+      "image": "/art/rachel-phoenix.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "The full Phoenix, on tap for years",
+          "ar": "العنقاء كاملة بين يديها لسنوات"
+        },
+        {
+          "en": "Burned out Necrom, who tried to drink it",
+          "ar": "أحرقت نيكروم حين حاول أن يشرب قوتها"
+        },
+        {
+          "en": "Rearranges matter with a thought",
+          "ar": "تعيد ترتيب المادة بفكرة"
+        },
+        {
+          "en": "Flies between the stars unaided",
+          "ar": "تطير بين النجوم وحدها"
+        },
+        {
+          "en": "Stood before Galactus, and he backed down",
+          "ar": "وقفت أمام جالاكتوس فتراجع"
+        }
+      ],
+      "origin": {
+        "en": "After she fled the Mojoverse, Rachel helped found Excalibur in Britain with the whole Phoenix Force inside her. She feared it and rarely let it loose. When Necrom tried to take it for himself, she gave him all of it, and he burned.",
+        "ar": "بعد فرارها من عالم موجو ساهمت رايتشل في تأسيس إكسكاليبر في بريطانيا وفي داخلها قوة العنقاء كاملة. كانت تخافها ونادرًا ما أطلقتها. وحين أراد نيكروم أن ينتزعها أعطته إياها كلها، فاحترق."
+      },
+      "titles": [],
+      "placement": {
+        "above": "onslaught"
+      }
+    },
+    {
+      "slug": "hound",
+      "affiliation": [],
+      "category": "antivillain",
+      "nameEn": "Hound",
+      "nameAr": "هاوند",
+      "image": "/art/rachel-hound.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Tracks any mutant by the mind",
+          "ar": "تتعقّب أي متحول من خلال عقله"
+        },
+        {
+          "en": "Telepathy, on a master's leash",
+          "ar": "تخاطر ذهني مقيّد بأمر سيدها"
+        },
+        {
+          "en": "Telekinesis she may not use freely",
+          "ar": "تحريك ذهني لا يُسمح لها به إلا بأمر"
+        },
+        {
+          "en": "Turned on the man who trained her",
+          "ar": "انقلبت على الرجل الذي درّبها"
+        }
+      ],
+      "origin": {
+        "en": "In her own future Rachel was caught as a child, drugged and beaten until she obeyed. Ahab marked her face and used her to find mutants in hiding. She felt every one of them die. The marks are still there, though she usually hides them.",
+        "ar": "في مستقبلها هي أُسرت رايتشل طفلة، وخُدّرت وضُربت حتى أطاعت. وسم أهاب وجهها واستخدمها للعثور على المتحولين المختبئين، وشعرت بموت كل واحد منهم. ما زالت العلامات على وجهها، وإن كانت تخفيها عادة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "psylocke"
+      }
+    },
+  ],
+  "amadeus-cho": [
+    {
+      "slug": "brawn",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Brawn",
+      "nameAr": "براون",
+      "image": "/art/amadeus-brawn.jpg",
+      "species": "Gamma mutate",
+      "powers": [
+        {
+          "en": "Hulk strength, turned down to stay in control",
+          "ar": "قوة هالك مخفّفة كي يبقى مسيطرًا"
+        },
+        {
+          "en": "Stays Brawn as long as he likes",
+          "ar": "يبقى براون ما شاء من الوقت"
+        },
+        {
+          "en": "Leads the Agents of Atlas in the field",
+          "ar": "يقود عملاء أطلس في الميدان"
+        },
+        {
+          "en": "Thinks at full speed while he hits",
+          "ar": "يفكر بكامل سرعته وهو يضرب"
+        },
+        {
+          "en": "Built his own armour for the worst days",
+          "ar": "صنع درعًا لأسوأ الأيام"
+        }
+      ],
+      "origin": {
+        "en": "His Hulk had started to win the arguments, so Amadeus gave up part of the strength to be rid of the voice. What was left was smaller, calmer and still green. He took the name Brawn, joined the Champions, then the Agents of Atlas.",
+        "ar": "بدأ الهالك في داخله يفوز بالنقاش، فتخلى أماديوس عن جزء من القوة ليتخلص من الصوت. بقي منه ما هو أصغر وأهدأ، وما زال أخضر. اتخذ اسم براون وانضم إلى الأبطال ثم إلى عملاء أطلس."
+      },
+      "titles": [],
+      "placement": {
+        "below": "the-thing"
+      }
+    },
+    {
+      "slug": "iron-spider",
+      "affiliation": [
+        "S.H.I.E.L.D."
+      ],
+      "category": "hero",
+      "nameEn": "Iron Spider (Ultimate Spider-Man series)",
+      "nameAr": "آيرون سبايدر (مسلسل ألتيميت سبايدر مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0b/Iron_Spider_%28Earth-12041%29_002.png/revision/latest?cb=20141124013200",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Stark's Iron Spider armour, flown by a boy",
+          "ar": "درع العنكبوت الحديدي من ستارك، ويقوده صبي"
+        },
+        {
+          "en": "Robotic spider legs on his back",
+          "ar": "أرجل عنكبوت آلية على ظهره"
+        },
+        {
+          "en": "A genius at thirteen",
+          "ar": "عبقري في الثالثة عشرة"
+        },
+        {
+          "en": "The suit answers him better than it did Peter",
+          "ar": "تستجيب له البدلة أفضل مما استجابت لبيتر"
+        },
+        {
+          "en": "No powers without the armour",
+          "ar": "بلا قوى إن خلع الدرع"
+        }
+      ],
+      "origin": {
+        "en": "In the animated series Amadeus is the new boy at school who does everything better than Peter Parker. The Iron Spider armour responds to him at once, and it annoys Peter that he has earned it. He joins S.H.I.E.L.D.'s young heroes.",
+        "ar": "في المسلسل الكرتوني أماديوس هو التلميذ الجديد الذي يتفوق على بيتر باركر في كل شيء. يستجيب له درع العنكبوت الحديدي فورًا، ويغيظ بيتر أنه يستحقه. ثم ينضم إلى أبطال شيلد الصغار."
+      },
+      "titles": [
+        "ultimate-spider-man"
+      ],
+      "placement": {
+        "below": "ironheart"
+      }
+    },
+  ],
+  "luke-cage": [
+    {
+      "slug": "netflix",
+      "affiliation": [
+        "Defenders (Netflix)"
+      ],
+      "category": "hero",
+      "nameEn": "Luke Cage (Netflix series)",
+      "nameAr": "لوك كيج (مسلسل نتفليكس)",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/10/Luke_Cage.PNG/revision/latest?cb=20231026013234",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Bullets flatten on his skin",
+          "ar": "تتفلطح الرصاصات على جلده"
+        },
+        {
+          "en": "Held an explosion inside his two hands",
+          "ar": "احتوى انفجارًا بين كفيه"
+        },
+        {
+          "en": "Walks through walls, the hard way",
+          "ar": "يعبر الجدران بتحطيمها"
+        },
+        {
+          "en": "A Judas bullet can still hurt him",
+          "ar": "رصاصة يهوذا وحدها ما زالت تؤذيه"
+        },
+        {
+          "en": "Harlem's bulletproof man in a hoodie",
+          "ar": "رجل هارلم المضاد للرصاص بقلنسوته"
+        }
+      ],
+      "origin": {
+        "en": "Carl Lucas was a policeman framed and sent to Seagate, where a doctor's experiment saved him from a beating and left his skin unbreakable. He took a new name and wanted a quiet life in Harlem. Harlem needed something else.",
+        "ar": "كان كارل لوكاس شرطيًا لُفّقت له تهمة وسُجن في سيغيت، وهناك أنقذته تجربة طبيب بعد ضرب مبرح وجعلت جلده لا يُخترق. اتخذ اسمًا جديدًا وأراد حياة هادئة في هارلم، لكن هارلم كانت بحاجة إلى شيء آخر."
+      },
+      "titles": [
+        "jessica-jones-s1",
+        "luke-cage-s1",
+        "the-defenders-s1",
+        "luke-cage-s2"
+      ],
+      "placement": {
+        "below": "luke-cage"
+      }
+    },
+    {
+      "slug": "power-man",
+      "affiliation": [
+        "Defenders"
+      ],
+      "category": "hero",
+      "nameEn": "Power Man",
+      "nameAr": "باور مان",
+      "image": "/art/luke-power-man.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Skin like steel, straight from Seagate",
+          "ar": "جلد كالفولاذ خرج به من سيغيت"
+        },
+        {
+          "en": "Punches through a brick wall",
+          "ar": "يخترق جدارًا من الطوب بقبضته"
+        },
+        {
+          "en": "Fights with Iron Fist at his side",
+          "ar": "يقاتل وإلى جانبه آيرون فيست"
+        },
+        {
+          "en": "Went to Latveria over 200 dollars",
+          "ar": "ذهب إلى لاتفيريا من أجل 200 دولار"
+        },
+        {
+          "en": "Early days: weaker than he became",
+          "ar": "في بداياته، وأضعف مما صار إليه"
+        }
+      ],
+      "origin": {
+        "en": "The first Luke Cage, from 1972. He walked out of prison with steel-hard skin, a yellow shirt and a chain for a belt, and put up a sign: hero for hire. When Doctor Doom would not pay his bill, he crossed an ocean to collect it.",
+        "ar": "لوك كيج الأول من عام 1972. خرج من السجن بجلد كالفولاذ وقميص أصفر وسلسلة بدل الحزام، وعلّق لافتة: بطل للإيجار. وحين رفض الدكتور دووم أن يدفع فاتورته عبر المحيط ليحصّلها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "captain-carter"
+      }
+    },
+  ],
+  "jessica-jones": [
+    {
+      "slug": "jewel",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Jewel",
+      "nameAr": "جول",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c9/Jessica_Jones_%28Earth-616%29_from_Alias_Vol_1_25.jpg/revision/latest?cb=20170209070153",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Flies, though landing is another matter",
+          "ar": "تطير، أما الهبوط فأمر آخر"
+        },
+        {
+          "en": "Lifts more than ten tons",
+          "ar": "ترفع أكثر من عشرة أطنان"
+        },
+        {
+          "en": "Shrugs off blows that stop others",
+          "ar": "تتحمل ضربات توقف غيرها"
+        },
+        {
+          "en": "Jean Grey sealed her mind against the Purple Man",
+          "ar": "حصّنت جين غراي عقلها ضد الرجل البنفسجي"
+        }
+      ],
+      "origin": {
+        "en": "Before the office and the bottle there was a costume. Jessica dyed her hair pink, called herself Jewel and saved people with a smile. Then the Purple Man took her mind for months. She woke up fighting the Avengers, and she never wore it again.",
+        "ar": "قبل المكتب والزجاجة كان هناك زي. صبغت جيسيكا شعرها بالوردي وسمّت نفسها جول وأنقذت الناس بابتسامة. ثم سلبها الرجل البنفسجي إرادتها شهورًا، فأفاقت وهي تقاتل المنتقمين، ولم تلبسه بعدها قط."
+      },
+      "titles": [],
+      "placement": {
+        "above": "korg"
+      }
+    },
+  ],
+  "ms-marvel": [
+    {
+      "slug": "mcu",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Ms. Marvel (MCU)",
+      "nameAr": "مِس مارفل (عالم مارفل السينمائي)",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/22/Ms._Marvel_Infobox.png/revision/latest?cb=20261218050557",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Makes solid light, and runs across it",
+          "ar": "تصنع ضوءًا صلبًا وتركض عليه"
+        },
+        {
+          "en": "Giant fists of light, not of flesh",
+          "ar": "قبضات عملاقة من الضوء لا من اللحم"
+        },
+        {
+          "en": "Shields a crowd with one gesture",
+          "ar": "تحمي حشدًا بحركة واحدة"
+        },
+        {
+          "en": "Her great-grandmother's bangle woke it",
+          "ar": "أيقظه سوار جدتها الكبرى"
+        },
+        {
+          "en": "Swaps places when others use their light",
+          "ar": "تتبادل الأماكن مع من يستخدم قوة الضوء معها"
+        }
+      ],
+      "origin": {
+        "en": "A Captain Marvel fan from Jersey City who puts on a family bangle for a costume contest and starts making solid light. Her body does not stretch here. Her friend Bruno finds a different answer in her genes: a mutation.",
+        "ar": "معجبة بكابتن مارفل من جيرسي سيتي، تضع سوارًا عائليًا في مسابقة أزياء فتبدأ بصنع ضوء صلب. جسدها لا يتمدد هنا. ويجد صديقها برونو في جيناتها تفسيرًا آخر: طفرة."
+      },
+      "titles": [
+        "ms-marvel-s1",
+        "the-marvels"
+      ],
+      "placement": {
+        "below": "nebula"
+      }
+    },
+  ],
+  "mystique": [
+    {
+      "slug": "films",
+      "affiliation": [
+        "X-Men",
+        "Brotherhood"
+      ],
+      "category": "antihero",
+      "nameEn": "Mystique (First Class films)",
+      "nameAr": "ميستيك (أفلام الدرجة الأولى)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8c/Raven_Darkh%C3%B6lme_%28Earth-10005%29_from_Dark_Phoenix_%28film%29_001.jpg/revision/latest?cb=20190607040131",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Becomes anyone she has seen",
+          "ar": "تصير أي شخص رأته"
+        },
+        {
+          "en": "Her blood taught the Sentinels to adapt",
+          "ar": "من دمها تعلّم الحُرّاس التكيّف"
+        },
+        {
+          "en": "Knocks out trained guards in seconds",
+          "ar": "تُسقط حراسًا مدربين في ثوانٍ"
+        },
+        {
+          "en": "Led the young X-Men in the field",
+          "ar": "قادت الإكس مِن الشبان في الميدان"
+        }
+      ],
+      "origin": {
+        "en": "Raven broke into the Xavier house as a hungry child, and Charles made her his sister. She spent the films deciding what she owed him, what she owed Erik, and what she owed her own blue face. One shot she did not fire changed the future.",
+        "ar": "تسللت ريفن طفلة جائعة إلى بيت آل زافيير، فجعلها تشارلز أختًا له. أمضت الأفلام تقرر ما تدين به له، وما تدين به لإريك، وما تدين به لوجهها الأزرق. ورصاصة لم تطلقها غيّرت المستقبل."
+      },
+      "titles": [
+        "x-men-first-class",
+        "x-men-days-of-future-past",
+        "x-men-apocalypse",
+        "x-men-dark-phoenix"
+      ],
+      "placement": {
+        "below": "kitty-pryde"
+      }
+    },
+    {
+      "slug": "age-of-apocalypse",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Mystique (Age of Apocalypse)",
+      "nameAr": "ميستيك (عصر أبوكاليبس)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f4/Raven_Darkh%C3%B6lme_%28Earth-295%29_from_X-Calibre_Vol_1_2_0001.jpg/revision/latest?cb=20180623044205",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Copies a face down to the retina",
+          "ar": "تنسخ الوجه حتى شبكية العين"
+        },
+        {
+          "en": "Smuggles refugees past Apocalypse",
+          "ar": "تهرّب اللاجئين من تحت عين أبوكاليبس"
+        },
+        {
+          "en": "Holds a base in the ice of Antarctica",
+          "ar": "لها قاعدة في جليد القطب الجنوبي"
+        },
+        {
+          "en": "Fights beside her son Nightcrawler",
+          "ar": "تقاتل إلى جانب ابنها نايت كرولر"
+        }
+      ],
+      "origin": {
+        "en": "In Apocalypse's world the last safe place is Avalon, and the last stop before it is Mystique's. She takes people across for whatever they can pay. The story goes that she drowns the poor ones. It is not true, and she never bothers to say so.",
+        "ar": "في عالم أبوكاليبس آخر مكان آمن هو أفالون، وآخر محطة قبله عند ميستيك. تنقل الناس بما يقدرون على دفعه. يُشاع أنها تُغرق الفقراء منهم. ليس ذلك صحيحًا، ولا تكلّف نفسها أن تنفيه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "mystique"
+      }
+    },
+  ],
+  "bishop": [
+    {
+      "slug": "age-of-apocalypse",
+      "affiliation": [
+        "X-Men"
+      ],
+      "category": "hero",
+      "nameEn": "Bishop (Age of Apocalypse)",
+      "nameAr": "بيشوب (عصر أبوكاليبس)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4e/Lucas_Bishop_%28Earth-295%29_from_Amazing_X-Men_Vol_1_1_001.jpg/revision/latest?cb=20191221091305",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Turns any energy into his own blast",
+          "ar": "يحوّل أي طاقة إلى انفجار من صنعه"
+        },
+        {
+          "en": "The only one who remembers the true world",
+          "ar": "الوحيد الذي يتذكر العالم الحقيقي"
+        },
+        {
+          "en": "Twenty years at war without a rest",
+          "ar": "عشرون عامًا من الحرب بلا راحة"
+        },
+        {
+          "en": "Carried the fix back through time",
+          "ar": "حمل الحل عائدًا عبر الزمن"
+        }
+      ],
+      "origin": {
+        "en": "When Legion killed Xavier and broke history, Bishop was already out of his own time, so the change missed him. He wandered for twenty years, half mad, telling people that the world was wrong. Magneto was the one who believed him.",
+        "ar": "حين قتل ليجن زافيير وكسر التاريخ كان بيشوب خارج زمنه أصلًا، فلم يطله التغيير. تاه عشرين عامًا نصف مجنون، يخبر الناس أن العالم خاطئ. وكان ماغنيتو هو من صدّقه."
+      },
+      "titles": [],
+      "placement": {
+        "above": "mister-negative"
+      }
+    },
+    {
+      "slug": "days-of-future-past",
+      "affiliation": [
+        "X-Men"
+      ],
+      "category": "hero",
+      "nameEn": "Bishop (Days of Future Past)",
+      "nameAr": "بيشوب (أيام المستقبل الماضي)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/61/Lucas_Bishop_%28Earth-41578%29_from_X-Men_Days_of_Future_Past_promotional_0001.jpg/revision/latest?cb=20180719043453",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Charges himself from his friends' powers",
+          "ar": "يشحن نفسه من قوى رفاقه"
+        },
+        {
+          "en": "Pours it out through his rifle",
+          "ar": "ويفرغها من بندقيته"
+        },
+        {
+          "en": "Has died in this war many times",
+          "ar": "مات في هذه الحرب مرات كثيرة"
+        },
+        {
+          "en": "Too much energy tears him apart",
+          "ar": "الطاقة الزائدة تمزقه"
+        }
+      ],
+      "origin": {
+        "en": "One of the last mutants in a future the Sentinels have won. Each time they find his group, Kitty Pryde sends his mind back a few days to warn everyone, and that fight never happens. The last fight is the one they cannot undo.",
+        "ar": "من آخر المتحولين في مستقبل انتصر فيه الحُرّاس. كلما عثروا على جماعته أرسلت كيتي برايد وعيه أيامًا إلى الوراء ليحذّر الجميع، فلا تقع تلك المعركة. أما المعركة الأخيرة فلا يمكن محوها."
+      },
+      "titles": [
+        "x-men-days-of-future-past"
+      ],
+      "placement": {
+        "below": "azazel"
+      }
+    },
+  ],
+  "bullseye": [
+    {
+      "slug": "dark-avengers",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Hawkeye of the Dark Avengers",
+      "nameAr": "هوك آي المنتقمين المظلمين",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0c/Dark_Reign_Hawkeye_Vol_1_1_Textless.jpg/revision/latest?cb=20091030195953",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Hawkeye's bow, in a killer's hands",
+          "ar": "قوس هوك آي في يد قاتل"
+        },
+        {
+          "en": "Trick arrows on top of perfect aim",
+          "ar": "أسهم خادعة فوق تصويب لا يخطئ"
+        },
+        {
+          "en": "Killed the Sentry's wife on orders",
+          "ar": "قتل زوجة الحارس (سينتري) بأمر من رئيسه"
+        },
+        {
+          "en": "Smiles for the cameras between murders",
+          "ar": "يبتسم للكاميرات بين جريمة وأخرى"
+        }
+      ],
+      "origin": {
+        "en": "Norman Osborn needed Avengers the public would trust, so he put Bullseye in Hawkeye's costume. He smiled for the cameras and killed whoever he liked once they were off. During the siege of Asgard, Osborn gave him one more secret job.",
+        "ar": "احتاج نورمان أوزبورن إلى منتقمين يثق بهم الناس، فألبس بولزآي زي هوك آي. ابتسم للكاميرات، وقتل من شاء بعد إطفائها. وأثناء حصار أسغارد كلّفه أوزبورن بمهمة سرية أخرى."
+      },
+      "titles": [],
+      "placement": {
+        "above": "echo"
+      }
+    },
+  ],
+  "clea": [
+    {
+      "slug": "disciple",
+      "affiliation": [
+        "Defenders",
+        "Magic"
+      ],
+      "category": "hero",
+      "nameEn": "Clea, Disciple of Doctor Strange",
+      "nameAr": "كليا، تلميذة الدكتور سترينج",
+      "image": "/art/clea-disciple.jpg",
+      "species": "Faltine",
+      "powers": [
+        {
+          "en": "Mystic bolts and shields, still learning",
+          "ar": "صواعق ودروع سحرية، وما زالت تتعلم"
+        },
+        {
+          "en": "Defied Dormammu to save a stranger",
+          "ar": "تحدّت دورمامو لتنقذ غريبًا"
+        },
+        {
+          "en": "Lost her magic on Earth, and earned it back",
+          "ar": "فقدت سحرها على الأرض ثم استعادته"
+        },
+        {
+          "en": "Half Faltine, and does not know its worth",
+          "ar": "نصف فالتينية ولا تعرف قيمة ذلك"
+        }
+      ],
+      "origin": {
+        "en": "She helped Doctor Strange against her uncle Dormammu before she even knew his name, and was banished for it. On Earth her magic faded, so she began again as his student. Years later she would rule the Dark Dimension. Here she is still practising.",
+        "ar": "ساعدت الدكتور سترينج ضد خالها دورمامو قبل أن تعرف اسمه، فنُفيت لأجل ذلك. خبا سحرها على الأرض، فبدأت من جديد تلميذة له. بعد سنوات ستحكم البعد المظلم، أما هنا فما زالت تتمرن."
+      },
+      "titles": [],
+      "placement": {
+        "below": "wong"
+      }
+    },
+  ],
+  "vulcan": [
+    {
+      "slug": "emperor",
+      "affiliation": [
+        "Shi'ar"
+      ],
+      "category": "villain",
+      "nameEn": "Emperor Vulcan",
+      "nameAr": "الإمبراطور فولكان",
+      "image": "/art/vulcan-emperor.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Rules the whole Shi'ar Empire",
+          "ar": "يحكم إمبراطورية الشيعار كلها"
+        },
+        {
+          "en": "Beat Gladiator in single combat",
+          "ar": "هزم غلاديتور في نزال فردي"
+        },
+        {
+          "en": "Fought Black Bolt to the end of a bomb",
+          "ar": "قاتل بلاك بولت حتى انفجار القنبلة"
+        },
+        {
+          "en": "Eats energy and gives it back larger",
+          "ar": "يلتهم الطاقة ويعيدها أكبر"
+        },
+        {
+          "en": "Sends fleets as well as fire",
+          "ar": "يرسل الأساطيل كما يرسل النار"
+        }
+      ],
+      "origin": {
+        "en": "He killed the emperor who had ruined his family, married Deathbird and kept the throne for himself. Then he declared war on the Kree. It ended with him and Black Bolt trading blows beside a bomb that tore a hole in space.",
+        "ar": "قتل الإمبراطور الذي دمّر عائلته، وتزوج ديثبيرد واحتفظ بالعرش لنفسه، ثم أعلن الحرب على الكري. وانتهت الحرب به وببلاك بولت يتبادلان الضربات قرب قنبلة شقّت الفضاء."
+      },
+      "titles": [],
+      "placement": {
+        "below": "black-bolt"
+      }
+    },
+  ],
+  "absorbing-man": [
+    {
+      "slug": "greithoth",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Greithoth, Breaker of Wills",
+      "nameAr": "غرايثوث كاسر الإرادات",
+      "image": "/art/greithoth.jpg",
+      "species": "Mutate",
+      "powers": [
+        {
+          "en": "A hammer from Asgard's god of fear",
+          "ar": "مطرقة من إله الخوف الأسغاردي"
+        },
+        {
+          "en": "Lifts around a hundred tons",
+          "ar": "يرفع نحو مئة طن"
+        },
+        {
+          "en": "Turns into the enchanted metal itself",
+          "ar": "يتحول إلى المعدن المسحور نفسه"
+        },
+        {
+          "en": "Tore through Dubai on his way",
+          "ar": "شق طريقه عبر دبي"
+        },
+        {
+          "en": "Led by the hammer, not by himself",
+          "ar": "المطرقة تقوده لا هو"
+        }
+      ],
+      "origin": {
+        "en": "When the Serpent woke, his hammers fell to Earth and chose their carriers. One chose Carl Creel, who had always wanted to be worth choosing. The rune on it had a name, Greithoth, and for as long as the war lasted, so did he.",
+        "ar": "حين استيقظ الثعبان سقطت مطارقه على الأرض واختارت حامليها. اختارت إحداها كارل كريل، الذي تمنى دائمًا أن يُختار. كان للرمز المنقوش عليها اسم، غرايثوث، وظل الاسم اسمه ما دامت الحرب."
+      },
+      "titles": [],
+      "placement": {
+        "above": "the-ancient-one"
+      }
+    },
+    {
+      "slug": "mcu",
+      "affiliation": [],
+      "category": "antivillain",
+      "nameEn": "Absorbing Man (Agents of S.H.I.E.L.D.)",
+      "nameAr": "أبزوربنغ مان (عملاء شيلد)",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/46/Absorbing_Man_Infobox.png/revision/latest?cb=20200417110655",
+      "species": "Mutate",
+      "powers": [
+        {
+          "en": "Becomes steel, glass or rubber by touch",
+          "ar": "يصير فولاذًا أو زجاجًا أو مطاطًا باللمس"
+        },
+        {
+          "en": "Swings a ball and chain through a car",
+          "ar": "يحطم سيارة بكرة وسلسلة"
+        },
+        {
+          "en": "Hard to hurt once he has changed",
+          "ar": "يصعب إيذاؤه بعد أن يتحول"
+        },
+        {
+          "en": "Changed sides, and joined the army",
+          "ar": "بدّل صفه وانضم إلى الجيش"
+        }
+      ],
+      "origin": {
+        "en": "A boxer with a secret he used in the ring. Hydra found him, broke him and pointed him at S.H.I.E.L.D. The army later gave him a cleaner job beside General Talbot, and he turned out to like being on the right side.",
+        "ar": "ملاكم له سر استخدمه في الحلبة. عثرت عليه هايدرا وحطمته ووجهته نحو شيلد. ثم منحه الجيش عملًا أنظف إلى جانب الجنرال تالبوت، واكتشف أنه يحب الوقوف في الصف الصحيح."
+      },
+      "titles": [],
+      "placement": {
+        "below": "drax"
+      }
+    },
+  ],
+  "quentin-quire": [
+    {
+      "slug": "phoenix",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Quentin Quire, the Phoenix",
+      "nameAr": "كوينتن كواير، العنقاء",
+      "image": "/art/quire-phoenix.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "A piece of the Phoenix, and all his nerve",
+          "ar": "قبس من العنقاء، ومعه كل جرأته"
+        },
+        {
+          "en": "Stood with Thor against the Shi'ar gods",
+          "ar": "وقف مع ثور ضد آلهة الشيعار"
+        },
+        {
+          "en": "Fire that mind and matter both obey",
+          "ar": "نار يطيعها العقل والمادة معًا"
+        },
+        {
+          "en": "Spent the last of it to cure Jubilee",
+          "ar": "أنفق آخرها ليشفي جوبيلي"
+        }
+      ],
+      "origin": {
+        "en": "He had seen himself as the Phoenix in a possible future and always assumed it was owed to him. When Shi'ar gods put Jane Foster's Thor on trial, the Phoenix came and he took it. Later he had one spark left, and he used it to give Jubilee her life back.",
+        "ar": "رأى نفسه عنقاء في مستقبل محتمل، وظن دائمًا أنها حق له. وحين حاكمت آلهة الشيعار جين فوستر، ثور، جاءت العنقاء فأخذها. ثم لم تبقَ معه إلا شرارة، فأعاد بها إلى جوبيلي حياتها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "jean-grey"
+      }
+    },
+  ],
+  "sunfire": [
+    {
+      "slug": "age-of-apocalypse",
+      "affiliation": [
+        "X-Men"
+      ],
+      "category": "hero",
+      "nameEn": "Sunfire (Age of Apocalypse)",
+      "nameAr": "سَنفاير (عصر أبوكاليبس)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2f/Shiro_Yoshida_%28Earth-295%29_from_Uncanny_X-Force_Vol_1_17_0001.jpg/revision/latest?cb=20111109180408",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Always burning; he cannot put it out",
+          "ar": "يحترق دائمًا ولا يستطيع أن يطفئ نفسه"
+        },
+        {
+          "en": "Once went off like a nuclear bomb",
+          "ar": "انفجر مرة كقنبلة نووية"
+        },
+        {
+          "en": "Wiped out most of an army of Infinites",
+          "ar": "أباد معظم جيش من الإنفينيت"
+        },
+        {
+          "en": "Flies as a living flame",
+          "ar": "يطير لهبًا حيًا"
+        }
+      ],
+      "origin": {
+        "en": "Apocalypse burned Japan while Sunfire was away, and he came home to the fires. He attacked alone and exploded, and it saved a few people. What was left could never stop burning. The X-Men took it in and gave it back its name.",
+        "ar": "أحرق أبوكاليبس اليابان وسَنفاير غائب، فعاد إلى وطن مشتعل. هاجم وحده وانفجر، فأنقذ ذلك قلة من الناس. وما بقي منه لم يعد يكف عن الاحتراق. آواه الإكس مِن وأعادوا إليه اسمه."
+      },
+      "titles": [],
+      "placement": {
+        "above": "cyclops"
+      }
+    },
+  ],
+  "blob": [
+    {
+      "slug": "age-of-apocalypse",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Blob (Age of Apocalypse)",
+      "nameAr": "بلوب (عصر أبوكاليبس)",
+      "image": "/art/blob-age-of-apocalypse.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Immovable, and now fast as well",
+          "ar": "لا يُزحزح، وصار سريعًا أيضًا"
+        },
+        {
+          "en": "Knocks a whole team flat with gravity",
+          "ar": "يطرح فريقًا كاملًا بالجاذبية"
+        },
+        {
+          "en": "Only a full blast from Cyclops stopped him",
+          "ar": "لم توقفه إلا ضربة كاملة من سايكلوبس"
+        },
+        {
+          "en": "Eats the people he beats",
+          "ar": "يأكل من يهزمهم"
+        }
+      ],
+      "origin": {
+        "en": "The Dark Beast's experiments made this Blob faster and much crueller. X-Force met him in the ruins of his world, and he followed them home to theirs. It is the version of Fred Dukes that Nightcrawler could not forgive.",
+        "ar": "جعلته تجارب الوحش المظلم أسرع وأقسى بكثير. التقته إكس فورس في أنقاض عالمه، فتبعها إلى عالمها. وهو نسخة فريد ديوكس التي لم يستطع نايت كرولر أن يغفر لها."
+      },
+      "titles": [],
+      "placement": {
+        "above": "warpath"
+      }
+    },
+  ],
+  "morph": [
+    {
+      "slug": "age-of-apocalypse",
+      "affiliation": [
+        "X-Men"
+      ],
+      "category": "hero",
+      "nameEn": "Morph (Age of Apocalypse)",
+      "nameAr": "مورف (عصر أبوكاليبس)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/81/Kevin_Sidney_%28Earth-295%29_from_X-Men_of_Apocalypse_Alpha_Vol_1_1_001.jpg/revision/latest?cb=20251101221244",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Grows as large as a whale",
+          "ar": "يكبر حتى حجم الحوت"
+        },
+        {
+          "en": "The bigger the shape, the stronger he is",
+          "ar": "كلما كبر شكله زادت قوته"
+        },
+        {
+          "en": "Fooled a frightened Blink as Sabretooth",
+          "ar": "تنكّر بهيئة سيبرتوث ليدفع بلينك إلى المساعدة"
+        },
+        {
+          "en": "Jokes in the worst place on Earth",
+          "ar": "يمزح في أسوأ مكان على الأرض"
+        }
+      ],
+      "origin": {
+        "en": "In the regular comics he was the Changeling, who died early. In this ruined world he lived, joined Magneto's X-Men and became the one who could still make them laugh. The 1992 animated series had already brought him back as Morph, and the name stayed.",
+        "ar": "في القصص الأصلية كان اسمه تشينجلينغ ومات مبكرًا. أما في هذا العالم المدمّر فعاش وانضم إلى إكس مِن ماغنيتو، وصار الوحيد القادر على إضحاكهم. وكان مسلسل 1992 الكرتوني قد أعاده باسم مورف، فبقي الاسم."
+      },
+      "titles": [],
+      "placement": {
+        "above": "cassie-lang"
+      }
+    },
+    {
+      "slug": "exiles",
+      "affiliation": [
+        "X-Men",
+        "Avengers"
+      ],
+      "category": "hero",
+      "nameEn": "Morph (Exiles)",
+      "nameAr": "مورف (المنفيون)",
+      "image": "/art/morph-exiles.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Made of unstable molecules, all of him",
+          "ar": "جسده كله من جزيئات غير مستقرة"
+        },
+        {
+          "en": "Punches, blades and wings from one arm",
+          "ar": "قبضات وشفرات وأجنحة من ذراع واحدة"
+        },
+        {
+          "en": "Glides at forty miles an hour",
+          "ar": "ينزلق في الهواء بسرعة 64 كيلومترًا في الساعة"
+        },
+        {
+          "en": "Served with both the X-Men and the Avengers",
+          "ar": "خدم مع الإكس مِن ومع المنتقمين"
+        },
+        {
+          "en": "Hopped worlds to mend broken ones",
+          "ar": "تنقّل بين العوالم ليصلح المكسور منها"
+        }
+      ],
+      "origin": {
+        "en": "Pulled out of his own timeline and told that he could go home once enough other worlds were fixed. Morph went along with the Exiles for longer than anyone. He hid how much he missed his mother behind a very long supply of jokes.",
+        "ar": "اقتُلع من خطه الزمني وقيل له إنه سيعود حين يُصلح ما يكفي من العوالم الأخرى. بقي مورف مع المنفيين أطول من غيره، وأخفى شوقه إلى أمه خلف مخزون لا ينفد من النكات."
+      },
+      "titles": [],
+      "placement": {
+        "above": "mystique"
+      }
+    },
+  ],
+  "madelyne-pryor": [
+    {
+      "slug": "red-queen",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "The Red Queen",
+      "nameAr": "الملكة الحمراء",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/45/Uncanny_X-Men_Vol_1_511_Textless.jpg/revision/latest?cb=20090610021153",
+      "species": "Psychic entity",
+      "powers": [
+        {
+          "en": "A mind with no body to hurt",
+          "ar": "عقل بلا جسد يمكن إيذاؤه"
+        },
+        {
+          "en": "Telepathy on Jean Grey's level",
+          "ar": "تخاطر ذهني بمستوى جين غراي"
+        },
+        {
+          "en": "Leads the Sisterhood of Mutants",
+          "ar": "تقود أخوية المتحولات"
+        },
+        {
+          "en": "Swapped Psylocke's body for the old one",
+          "ar": "بدّلت جسد سايلوك بجسدها القديم"
+        },
+        {
+          "en": "Fades without a body to live in",
+          "ar": "تتلاشى إن لم تجد جسدًا تسكنه"
+        }
+      ],
+      "origin": {
+        "en": "Madelyne came back as a ghost who wanted a body, and only one would hold her: Jean Grey's. She gathered a Sisterhood and robbed the grave. The body she took was not Jean's, because the X-Men had switched the two, and she came apart inside it.",
+        "ar": "عادت مادلين شبحًا يريد جسدًا، ولا جسد يحتملها إلا جسد جين غراي. جمعت أخوية ونبشت القبر. لكن الجسد الذي أخذته لم يكن جسد جين، فقد بدّله الإكس مِن بغيره، فتفككت بداخله."
+      },
+      "titles": [],
+      "placement": {
+        "below": "emma-frost"
+      }
+    },
+  ],
+  "multiple-man": [
+    {
+      "slug": "emperor-prime",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Emperor Prime",
+      "nameAr": "الإمبراطور برايم",
+      "image": "/art/emperor-prime.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Polices a whole country with himself",
+          "ar": "يحرس دولة كاملة بنفسه المكررة"
+        },
+        {
+          "en": "Killed most of its superheroes",
+          "ar": "قتل معظم أبطالها الخارقين"
+        },
+        {
+          "en": "A dupe who makes dupes of his own",
+          "ar": "نسخة تصنع نسخًا منها"
+        },
+        {
+          "en": "Gave his copies other heroes' powers",
+          "ar": "منح نسخه قوى أبطال آخرين"
+        }
+      ],
+      "origin": {
+        "en": "One of Madrox's duplicates carried only the worst of him, and locked itself in a bunker on Muir Island. It outlived the original, found a serum to become the real one, stole a time device, and took a future for itself.",
+        "ar": "حملت إحدى نسخ مادروكس أسوأ ما فيه وحده، فأغلقت على نفسها ملجأ في جزيرة موير. عاشت بعد موت الأصل، ووجدت مصلًا يجعلها هي الأصل، وسرقت جهازًا زمنيًا واستولت على مستقبل كامل."
+      },
+      "titles": [],
+      "placement": {
+        "above": "fantomex"
+      }
+    },
+  ],
+  "kaine": [
+    {
+      "slug": "the-other",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Kaine, the Other",
+      "nameAr": "كين، الآخر",
+      "image": "/art/kaine-the-other.jpg",
+      "species": "Clone",
+      "powers": [
+        {
+          "en": "Died, and hatched again",
+          "ar": "مات ثم خرج من شرنقة"
+        },
+        {
+          "en": "Stronger and faster than before",
+          "ar": "أقوى وأسرع من ذي قبل"
+        },
+        {
+          "en": "Six red eyes and stingers in his arms",
+          "ar": "ست عيون حمراء وإبر في ذراعيه"
+        },
+        {
+          "en": "Speaks to spiders",
+          "ar": "يخاطب العناكب"
+        },
+        {
+          "en": "The monster in him wants to drive",
+          "ar": "الوحش في داخله يريد القيادة"
+        }
+      ],
+      "origin": {
+        "en": "Beaten to death in Houston, Kaine was offered the same bargain that Peter Parker once took. He did not refuse the beast. He came back whole, with the Other awake inside him and very little patience.",
+        "ar": "ضُرب كين حتى الموت في هيوستن، وعُرضت عليه الصفقة نفسها التي عُرضت يومًا على بيتر باركر. لم يرفض الوحش. عاد سليمًا، والآخر مستيقظ في داخله بقليل من الصبر."
+      },
+      "titles": [],
+      "placement": {
+        "above": "morlun"
+      }
+    },
+    {
+      "slug": "clone-saga",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Kaine (The Clone Saga)",
+      "nameAr": "كين (ملحمة النسخ)",
+      "image": "/art/kaine-assassin.jpg",
+      "species": "Clone",
+      "powers": [
+        {
+          "en": "Burns his handprint into faces",
+          "ar": "يحرق بصمة كفه في الوجوه"
+        },
+        {
+          "en": "Stronger than Peter, and falling apart",
+          "ar": "أقوى من بيتر، وجسده يتفكك"
+        },
+        {
+          "en": "Broke Doctor Octopus's neck",
+          "ar": "كسر عنق دكتور أوكتوبوس"
+        },
+        {
+          "en": "Sees flashes of what is coming",
+          "ar": "يرى ومضات مما سيأتي"
+        }
+      ],
+      "origin": {
+        "en": "The Jackal's first clone of Peter Parker that lived, and it did not live well. Scarred and dying slowly, he hunted Ben Reilly for having the face he had lost. He protected Peter from a distance, and framed him for murder too.",
+        "ar": "أول نسخة عاشت من نسخ جاكال لبيتر باركر، ولم تعش بخير. مشوّهًا يموت ببطء، طارد بن رايلي لأنه يملك الوجه الذي فقده. حمى بيتر من بعيد، ووُجّهت إلى بيتر تهمة جرائمه أيضًا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "spider-uk"
+      }
+    },
+  ],
+  "dylan-brock": [
+    {
+      "slug": "codex",
+      "affiliation": [
+        "Symbiotes"
+      ],
+      "category": "villain",
+      "nameEn": "Codex",
+      "nameAr": "كوديكس",
+      "image": "/art/dylan-codex.jpg",
+      "species": "Symbiote",
+      "powers": [
+        {
+          "en": "One mind for a whole nation of symbiotes",
+          "ar": "عقل واحد لأمة من السيمبيوت"
+        },
+        {
+          "en": "Overran the United States",
+          "ar": "اجتاح الولايات المتحدة"
+        },
+        {
+          "en": "Killed a president and an army of heroes",
+          "ar": "قتل رئيسًا وجيشًا من الأبطال"
+        },
+        {
+          "en": "Fire and sound mean nothing to him",
+          "ar": "لا تعنيه النار ولا الصوت"
+        },
+        {
+          "en": "Knull's servant, with Knull's gifts",
+          "ar": "خادم كنول، وله هباته"
+        }
+      ],
+      "origin": {
+        "en": "On another Earth Dylan was a kind boy until Knull spoke to him. He tore off a piece of his own mother's symbiote and grew it into an army. When the Dylan of our world came through a door by accident, he met what he could have been.",
+        "ar": "على أرض أخرى كان ديلان طفلًا طيبًا حتى كلّمه كنول. مزّق قطعة من سيمبيوت أمه وربّاها حتى صارت جيشًا. وحين عبر ديلان عالمنا بابًا بالخطأ قابل ما كان يمكن أن يصير إليه."
+      },
+      "titles": [],
+      "placement": {
+        "above": "black-bolt"
+      }
+    },
+    {
+      "slug": "venom",
+      "affiliation": [
+        "Symbiotes"
+      ],
+      "category": "hero",
+      "nameEn": "Venom (Dylan Brock)",
+      "nameAr": "فينوم (ديلان بروك)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/99/Dylan_Brock_%28Earth-616%29_and_Venom_%28Symbiote%29_%28Earth-616%29_from_Venom_Vol_5_1_001.jpg/revision/latest?cb=20241103003925",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "The Venom suit, bonded to a boy it raised",
+          "ar": "بدلة فينوم ملتحمة بصبي ربّته"
+        },
+        {
+          "en": "Commands other symbiotes while wearing it",
+          "ar": "يأمر غيرها من السيمبيوت وهو يرتديها"
+        },
+        {
+          "en": "Strength past Spider-Man's",
+          "ar": "قوة تفوق قوة سبايدر مان"
+        },
+        {
+          "en": "No spider-sense ever sees it coming",
+          "ar": "لا تستشعره حاسة العنكبوت أبدًا"
+        }
+      ],
+      "origin": {
+        "en": "His father became the King in Black and left for the stars, and Dylan was a teenager alone with Venom. Then his father was gone altogether, and men came for the boy. The suit went where it was needed. They are still learning who is in charge.",
+        "ar": "صار أبوه الملك في السواد ورحل إلى النجوم، وبقي ديلان مراهقًا وحيدًا مع فينوم. ثم غاب أبوه تمامًا وجاء رجال في طلب الصبي، فذهبت البدلة حيث يحتاجها. وما زالا يتعلمان من القائد."
+      },
+      "titles": [],
+      "placement": {
+        "above": "carnage"
+      }
+    },
+  ],
+  "j-jonah-jameson": [
+    {
+      "slug": "raimi",
+      "affiliation": [
+        "Daily Bugle"
+      ],
+      "category": "supporting",
+      "nameEn": "J. Jonah Jameson (Raimi films)",
+      "nameAr": "ج. جونا جيمسون (أفلام رايمي)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e8/John_Jonah_Jameson_%28Earth-96283%29_from_Spider-Man_3_%28film%29_001.png/revision/latest?cb=20190701113104",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Would not give Peter up to the Goblin",
+          "ar": "رفض أن يسلّم بيتر للغوبلن"
+        },
+        {
+          "en": "Fires and rehires a man in one breath",
+          "ar": "يطرد الرجل ويعيده في نفس واحد"
+        },
+        {
+          "en": "Names the villains before anyone else",
+          "ar": "يسمّي الأشرار قبل غيره"
+        },
+        {
+          "en": "Laughs once, and everyone remembers it",
+          "ar": "ضحك مرة، ولم ينسها أحد"
+        }
+      ],
+      "origin": {
+        "en": "J.K. Simmons with a cigar and a flat-top, running the Bugle at twice normal speed. He underpays Peter Parker and calls his hero a menace. With the Green Goblin's hand around his throat he lies to protect the photographer, and never mentions it.",
+        "ar": "جيه كيه سيمونز بسيجار وشعر مسطّح، يدير البيوغل بضعف السرعة الطبيعية. يبخس بيتر باركر أجره ويصف بطله بالخطر. لكنه كذب ليحمي المصوّر ويد الغرين غوبلن حول عنقه، ولم يذكر ذلك قط."
+      },
+      "titles": [
+        "spider-man",
+        "spider-man-2",
+        "spider-man-3"
+      ],
+      "placement": {
+        "below": "j-jonah-jameson"
+      }
+    },
+    {
+      "slug": "mcu",
+      "affiliation": [
+        "Daily Bugle"
+      ],
+      "category": "supporting",
+      "nameEn": "J. Jonah Jameson (TheDailyBugle.net)",
+      "nameAr": "ج. جونا جيمسون (TheDailyBugle.net)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/35/John_Jonah_Jameson_%28Earth-199999%29_from_Spider-Man_Far_From_Home_003.png/revision/latest?cb=20191021052521",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Told the world who Spider-Man is",
+          "ar": "أخبر العالم من يكون سبايدر مان"
+        },
+        {
+          "en": "Shouts at millions from a small studio",
+          "ar": "يصرخ في الملايين من استوديو صغير"
+        },
+        {
+          "en": "Sells supplements between accusations",
+          "ar": "يبيع المكملات بين اتهام وآخر"
+        },
+        {
+          "en": "Turns a city against a boy",
+          "ar": "يقلب مدينة على صبي"
+        }
+      ],
+      "origin": {
+        "en": "The same face and the same grudge, but no newspaper. This Jameson runs a website and a very loud broadcast. He is the one who plays Mysterio's last video, and one minute later Peter Parker has no secret left.",
+        "ar": "الوجه نفسه والحقد نفسه، لكن بلا جريدة. يدير جيمسون هذا موقعًا وبثًا صاخبًا جدًا. وهو من عرض مقطع ميستيريو الأخير، وبعد دقيقة لم يبقَ لبيتر باركر سر."
+      },
+      "titles": [
+        "spider-man-far-from-home",
+        "spider-man-no-way-home"
+      ],
+      "placement": {
+        "below": "michelle-jones"
+      }
+    },
+  ],
+  "the-leader": [
+    {
+      "slug": "comics",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "The Leader of the comics",
+      "nameAr": "الزعيم في القصص المصوّرة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/df/Samuel_Sterns_%28Earth-616%29_from_Incredible_Hulk_Vol_1_342_001.jpg/revision/latest?cb=20200624064328",
+      "species": "Gamma mutate",
+      "powers": [
+        {
+          "en": "Remembers everything he has ever seen",
+          "ar": "يتذكر كل ما رآه في حياته"
+        },
+        {
+          "en": "Armies of plastic Humanoids",
+          "ar": "جيوش من البشر البلاستيكيين"
+        },
+        {
+          "en": "Levelled a town with a gamma bomb",
+          "ar": "سوّى بلدة بالأرض بقنبلة غاما"
+        },
+        {
+          "en": "Reads and bends weaker minds",
+          "ar": "يقرأ العقول الأضعف ويطوّعها"
+        },
+        {
+          "en": "Has out-planned the Hulk for sixty years",
+          "ar": "يخطط ضد هالك منذ ستين عامًا"
+        }
+      ],
+      "origin": {
+        "en": "A janitor moving gamma waste when it exploded. Banner's accident made a body, and his made a mind. He has wanted the world and he has wanted the Hulk, and in Middletown he killed five thousand people just to learn what gamma would make of them.",
+        "ar": "كان عاملًا ينقل نفايات غاما حين انفجرت. صنع حادث بانر جسدًا، وصنع حادثه عقلًا. أراد العالم وأراد هالك، وفي ميدلتاون قتل خمسة آلاف إنسان ليعرف فقط ما تصنعه غاما بهم."
+      },
+      "titles": [],
+      "placement": {
+        "above": "rictor"
+      }
+    },
+    {
+      "slug": "immortal-hulk",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "The Leader (Immortal Hulk)",
+      "nameAr": "الزعيم (هالك الخالد)",
+      "image": "/art/leader-immortal.jpg",
+      "species": "Gamma mutate",
+      "powers": [
+        {
+          "en": "Comes and goes through the Green Door",
+          "ar": "يعبر الباب الأخضر ذهابًا وإيابًا"
+        },
+        {
+          "en": "Wore Rick Jones's body as a disguise",
+          "ar": "تخفّى في جسد ريك جونز"
+        },
+        {
+          "en": "Dragged the Hulk's soul down to hell",
+          "ar": "جرّ روح هالك إلى الجحيم"
+        },
+        {
+          "en": "Carries the One Below All inside him",
+          "ar": "يحمل في داخله الواحد تحت الجميع"
+        },
+        {
+          "en": "Death has stopped applying to him",
+          "ar": "لم يعد الموت يسري عليه"
+        }
+      ],
+      "origin": {
+        "en": "He understood before anyone else what gamma really was: a door, with something waiting under it. He learned to walk through it and used it to take the Hulk apart from the inside. Then the thing below used him in turn.",
+        "ar": "فهم قبل غيره ما هي غاما حقًا: باب، وتحته شيء ينتظر. تعلّم أن يعبره واستخدمه ليفكك هالك من الداخل. ثم جاء دور الشيء الذي في الأسفل، فاستخدمه هو."
+      },
+      "titles": [],
+      "placement": {
+        "above": "hulk"
+      }
+    },
+  ],
+  "quake": [
+    {
+      "slug": "comics",
+      "affiliation": [
+        "S.H.I.E.L.D.",
+        "Secret Warriors",
+        "Avengers"
+      ],
+      "category": "hero",
+      "nameEn": "Quake of the comics",
+      "nameAr": "كويك في القصص المصوّرة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/24/Thanos_Vol_2_6_ResurrXion_Variant_Textless.jpg/revision/latest?cb=20171229160400",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Burst Wolverine's heart from a distance",
+          "ar": "فجّرت قلب وولفرين عن بعد"
+        },
+        {
+          "en": "Aims an earthquake at a single bone",
+          "ar": "توجّه زلزالًا إلى عظمة واحدة"
+        },
+        {
+          "en": "Her mind is shielded against telepaths",
+          "ar": "عقلها محصّن ضد قارئي الأفكار"
+        },
+        {
+          "en": "Nick Fury's best student",
+          "ar": "أفضل تلامذة نيك فيوري"
+        },
+        {
+          "en": "Ran S.H.I.E.L.D. as its director",
+          "ar": "أدارت شيلد مديرةً لها"
+        }
+      ],
+      "origin": {
+        "en": "The daughter of Mister Hyde, raised by strangers and arrested for shoplifting on the day the ground started to shake for her. Fury trained her for wars no one would admit to. She led his Secret Warriors, and later the whole agency.",
+        "ar": "ابنة مستر هايد، ربّاها غرباء، وقُبض عليها بتهمة سرقة متجر يوم بدأت الأرض تهتز لها. درّبها فيوري على حروب لا يعترف بها أحد. قادت محاربيه السريين، ثم الوكالة كلها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "shang-chi"
+      }
+    },
+  ],
+  "enchantress": [
+    {
+      "slug": "ultimate",
+      "affiliation": [
+        "Asgard",
+        "Magic"
+      ],
+      "category": "villain",
+      "nameEn": "Enchantress (Ultimate)",
+      "nameAr": "ألتيميت الساحرة",
+      "image": "/art/enchantress-ultimate.jpg",
+      "species": "Asgardian",
+      "powers": [
+        {
+          "en": "Enchants women as easily as men",
+          "ar": "تسحر النساء بسهولة سحرها للرجال"
+        },
+        {
+          "en": "Turned Valkyrie and Zarda on their team",
+          "ar": "قلبت فالكيري وزاردا على فريقهما"
+        },
+        {
+          "en": "One arrow broke the spell",
+          "ar": "سهم واحد كسر التعويذة"
+        },
+        {
+          "en": "Asgardian, and long-lived",
+          "ar": "أسغاردية مديدة العمر"
+        }
+      ],
+      "origin": {
+        "en": "She thought she and Loki were playing the same game against the New Ultimates. When he told her that Valkyrie was dead, she saw that nobody else had been playing. She warned him that he had gone too far, and left.",
+        "ar": "ظنت أنها ولوكي يلعبان اللعبة نفسها ضد الألتيميتس الجدد. وحين أخبرها أن فالكيري ماتت أدركت أن أحدًا سواه لم يكن يلعب. حذّرته من أنه تمادى، ثم رحلت."
+      },
+      "titles": [],
+      "placement": {
+        "below": "mordo"
+      }
+    },
+  ],
+  "lady-deathstrike": [
+    {
+      "slug": "x2",
+      "affiliation": [
+        "Weapon X"
+      ],
+      "category": "villain",
+      "nameEn": "Lady Deathstrike (X2)",
+      "nameAr": "الليدي ديثسترايك (إكس 2)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4b/Yuriko_Oyama_%28Earth-41578%29_from_X2_%28film%29_005.jpg/revision/latest?cb=20070531175818",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Adamantium nails that slide from her fingers",
+          "ar": "أظافر أدامانتيوم تنزلق من أصابعها"
+        },
+        {
+          "en": "Heals as fast as Wolverine",
+          "ar": "تُشفى بسرعة وولفرين"
+        },
+        {
+          "en": "Faster than he is, and as strong",
+          "ar": "أسرع منه وبمثل قوته"
+        },
+        {
+          "en": "Drugged into obeying Stryker",
+          "ar": "مخدّرة لتطيع سترايكر"
+        }
+      ],
+      "origin": {
+        "en": "William Stryker's silent assistant at Alkali Lake. He did to Yuriko what he had done to Logan, then kept her mind for himself. She and Logan are the only two of their kind, and they meet in the room where both of them were made.",
+        "ar": "مساعدة ويليام سترايكر الصامتة في ألكالي ليك. فعل بيوريكو ما فعله بلوغان، ثم احتفظ بعقلها لنفسه. هي ولوغان الوحيدان من نوعهما، ويلتقيان في الغرفة التي صُنع فيها كلاهما."
+      },
+      "titles": [
+        "x2"
+      ],
+      "placement": {
+        "below": "beast"
+      }
+    },
+  ],
+  "betty-ross": [
+    {
+      "slug": "red-she-hulk",
+      "affiliation": [
+        "Hulks",
+        "Defenders"
+      ],
+      "category": "antihero",
+      "nameEn": "Red She-Hulk",
+      "nameAr": "شي هالك الحمراء",
+      "image": "/art/red-she-hulk.jpg",
+      "species": "Gamma mutate",
+      "powers": [
+        {
+          "en": "Strength in the Hulk's own class",
+          "ar": "قوة من طبقة هالك نفسه"
+        },
+        {
+          "en": "Drains gamma from others by touch",
+          "ar": "تسحب غاما من غيرها باللمس"
+        },
+        {
+          "en": "Beat She-Hulk in their first fight",
+          "ar": "هزمت شي هالك في أول قتال بينهما"
+        },
+        {
+          "en": "Carries a sword that cuts magic",
+          "ar": "تحمل سيفًا يقطع السحر"
+        },
+        {
+          "en": "Red skin, black hair, and no patience",
+          "ar": "جلد أحمر وشعر أسود وصبر معدوم"
+        }
+      ],
+      "origin": {
+        "en": "M.O.D.O.K. and the Leader brought Betty back from death and gave her what they had given her father. She had spent years as the woman waiting for the Hulk to calm down. As the red one, she did not wait for anybody.",
+        "ar": "أعاد مودوك والزعيم بيتي من الموت ومنحاها ما منحاه لأبيها. أمضت سنوات وهي المرأة التي تنتظر أن يهدأ هالك. أما وهي حمراء فلم تنتظر أحدًا."
+      },
+      "titles": [],
+      "placement": {
+        "above": "she-hulk"
+      }
+    },
+    {
+      "slug": "red-harpy",
+      "affiliation": [
+        "Hulks"
+      ],
+      "category": "antihero",
+      "nameEn": "Red Harpy",
+      "nameAr": "الهاربي الحمراء",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/21/Immortal_Hulk_Vol_1_20_Textless.jpg/revision/latest?cb=20190418181418",
+      "species": "Gamma mutate",
+      "powers": [
+        {
+          "en": "Wings that carry her at great speed",
+          "ar": "جناحان يحملانها بسرعة هائلة"
+        },
+        {
+          "en": "Talons that open a gamma hide",
+          "ar": "مخالب تشق جلود الغاما"
+        },
+        {
+          "en": "Ate the Hulk's heart out of his chest",
+          "ar": "انتزعت قلب هالك من صدره وأكلته"
+        },
+        {
+          "en": "Comes back when she is killed",
+          "ar": "تعود كلما قُتلت"
+        },
+        {
+          "en": "Few words, and all of them angry",
+          "ar": "كلامها قليل، وكله غضب"
+        }
+      ],
+      "origin": {
+        "en": "A bullet meant for Bruce killed her at the door of her own house. She came back through the Green Door with wings and a face like a mask, and followed the Hulk to settle something with him. It was a long time before Betty spoke again.",
+        "ar": "قتلتها رصاصة كانت لبروس على باب بيتها. عادت عبر الباب الأخضر بجناحين ووجه كالقناع، ولحقت بهالك لتصفي معه حسابًا. ومضى وقت طويل قبل أن تتكلم بيتي من جديد."
+      },
+      "titles": [],
+      "placement": {
+        "below": "a-bomb"
+      }
+    },
+  ],
+  "abomination": [
+    {
+      "slug": "she-hulk-series",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Emil Blonsky (She-Hulk series)",
+      "nameAr": "إميل بلونسكي (مسلسل شي هالك)",
+      "image": "/art/abomination-retreat.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Changes into the Abomination, and back, at will",
+          "ar": "يتحول إلى أبومينيشن ويعود متى شاء"
+        },
+        {
+          "en": "Kept his own mind in either shape",
+          "ar": "يحتفظ بعقله في الحالتين"
+        },
+        {
+          "en": "Traded punches with Wong in a cage",
+          "ar": "تبادل اللكمات مع وونغ في قفص"
+        },
+        {
+          "en": "Prefers haiku to fighting",
+          "ar": "يفضّل شعر الهايكو على القتال"
+        }
+      ],
+      "origin": {
+        "en": "Ten years in a cell taught Blonsky to meditate, write haiku and control the change. She-Hulk argued for his parole, and he opened a retreat for people who are tired of being super. He is still as strong as the Abomination. He is only less interested in proving it.",
+        "ar": "علّمت عشر سنوات في الزنزانة بلونسكي التأمل وكتابة الهايكو والتحكم بالتحول. دافعت شي هالك عن إطلاق سراحه، ففتح منتجعًا لمن تعبوا من كونهم خارقين. ما زال بقوة أبومينيشن، لكنه لم يعد مهتمًا بإثباتها."
+      },
+      "titles": [
+        "shang-chi-and-the-legend-of-the-ten-rings",
+        "she-hulk-attorney-at-law-s1"
+      ],
+      "placement": {
+        "below": "agatha-harkness"
+      }
+    },
+  ],
   "angela": [
     {
       "slug": "queen-of-hel",
@@ -115,7 +1641,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "the-destroyer"
+        "above": "hela"
       }
     },
     {
@@ -269,7 +1795,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "dracula"
+        "above": "wong"
       }
     },
     {
@@ -464,7 +1990,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "the-hood"
+        "above": "kaecilius"
       }
     },
   ],
@@ -505,7 +2031,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "luna-snow"
+        "above": "magma"
       }
     },
   ],
@@ -546,7 +2072,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "white-fox"
+        "above": "morbius"
       }
     },
   ],
@@ -585,7 +2111,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "rocket"
+        "above": "speed-demon"
       }
     },
   ],
@@ -632,7 +2158,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "mantis"
+        "above": "dazzler"
       }
     },
   ],
@@ -747,7 +2273,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "jubilee"
+        "above": "negasonic"
       }
     },
   ],
@@ -819,7 +2345,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "cloak"
+        "above": "mirage"
       }
     },
   ],
@@ -891,7 +2417,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "cloak"
+        "below": "darwin"
       }
     },
   ],
@@ -967,7 +2493,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "elsa-bloodstone"
+        "above": "black-knight"
       }
     },
   ],
@@ -1120,7 +2646,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "peni-parker"
+        "above": "anya-corazon"
       }
     },
   ],
@@ -1207,7 +2733,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "falcon"
+        "above": "captain-america-sam-wilson"
       },
       "affiliation": [
         "Avengers"
@@ -1262,7 +2788,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "falcon"
+        "below": "falcon-joaquin-torres"
       },
       "affiliation": [],
       "related": [
@@ -1319,7 +2845,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s1"
       ],
       "placement": {
-        "above": "black-widow"
+        "above": "hawkeye"
       },
       "affiliation": [
         "Guardians of the Multiverse"
@@ -1734,7 +3260,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "janet-van-dyne"
+        "above": "white-tiger"
       },
       "affiliation": [],
       "related": [
@@ -1793,7 +3319,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "hank-pym"
+        "below": "janet-van-dyne"
       },
       "affiliation": [
         "Avengers"
@@ -1956,7 +3482,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s1"
       ],
       "placement": {
-        "below": "zuri"
+        "below": "peter-wisdom"
       },
       "affiliation": [],
       "related": [
@@ -2113,7 +3639,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-3"
       ],
       "placement": {
-        "below": "michelle-jones"
+        "below": "mary-jane-watson"
       },
       "affiliation": [],
       "related": [
@@ -2227,7 +3753,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "ezekiel-sims"
+        "above": "ezekiel-sims"
       },
       "affiliation": [],
       "related": [
@@ -2325,7 +3851,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "venom"
+        "above": "venom"
       },
       "affiliation": [],
       "related": [
@@ -2680,7 +4206,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "the-amazing-spider-man-2"
       ],
       "placement": {
-        "below": "green-goblin"
+        "below": "negasonic"
       },
       "affiliation": [
         "Oscorp"
@@ -2894,7 +4420,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "ultimate-spider-man"
       ],
       "placement": {
-        "below": "ironheart"
+        "below": "gamora"
       },
       "affiliation": [
         "New Warriors"
@@ -3440,7 +4966,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "mysterio"
+        "above": "mysterio"
       },
       "affiliation": [
         "Oscorp"
@@ -3501,7 +5027,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "hawkeye-s1"
       ],
       "placement": {
-        "above": "hawkeye"
+        "above": "longshot"
       }
     },
     {
@@ -3535,7 +5061,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "hawkeye"
+        "below": "black-widow"
       },
       "affiliation": [],
       "related": [
@@ -3588,7 +5114,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "longshot"
+        "above": "domino"
       },
       "affiliation": [],
       "related": [
@@ -3722,7 +5248,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "hawkeye"
+        "below": "yelena-belova"
       },
       "affiliation": [],
       "related": [
@@ -3940,7 +5466,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "karolina-dean"
+        "above": "lady-deathstrike"
       },
       "affiliation": [
         "Sinister Six"
@@ -3995,7 +5521,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "green-goblin"
+        "below": "green-goblin"
       },
       "affiliation": [],
       "related": [
@@ -4044,7 +5570,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "green-goblin"
+        "above": "black-tarantula"
       },
       "affiliation": [],
       "related": [
@@ -4097,7 +5623,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "kate-bishop"
+        "above": "crime-master"
       },
       "affiliation": [],
       "related": [
@@ -4150,7 +5676,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "kaine"
+        "above": "mattie-franklin"
       },
       "affiliation": [],
       "related": [
@@ -4366,7 +5892,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "spider-man"
+        "above": "spider-man"
       },
       "affiliation": [
         "Avengers"
@@ -4470,7 +5996,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-into-the-spider-verse"
       ],
       "placement": {
-        "below": "doctor-octopus"
+        "below": "vulture"
       },
       "related": [
         {
@@ -4512,7 +6038,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "doctor-octopus"
+        "below": "alistair-smythe"
       },
       "related": [
         {
@@ -4603,7 +6129,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "doctor-octopus"
+        "above": "wolfe"
       },
       "related": [
         {
@@ -4649,7 +6175,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "doctor-octopus"
+        "below": "hobgoblin"
       },
       "related": [
         {
@@ -4694,7 +6220,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "spider-man"
+        "below": "spider-man-andrew"
       },
       "related": [
         {
@@ -4742,7 +6268,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "fantastic-four-1994"
       ],
       "placement": {
-        "above": "invisible-woman"
+        "above": "living-monolith"
       },
       "affiliation": [],
       "related": [
@@ -5024,7 +6550,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s1"
       ],
       "placement": {
-        "above": "yellowjacket"
+        "above": "janet-van-dyne"
       },
       "affiliation": [],
       "related": [
@@ -5191,7 +6717,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "ant-man"
+        "above": "maximus"
       },
       "affiliation": [
         "Avengers"
@@ -5350,7 +6876,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "nightcrawler"
+        "above": "prodigy"
       },
       "affiliation": [
         "X-Men",
@@ -5411,7 +6937,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "x-men-apocalypse"
       ],
       "placement": {
-        "below": "beast"
+        "above": "sabretooth"
       },
       "affiliation": ["X-Men", "X-Factor", "X-Force"],
       "related": [
@@ -5466,7 +6992,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "the-leader"
+        "above": "adam-x"
       },
       "affiliation": [],
       "related": [
@@ -5953,7 +7479,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "apocalypse"
+        "above": "red-shift"
       },
       "related": [
         {
@@ -6115,7 +7641,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "psylocke"
+        "above": "moondragon"
       },
       "related": [
         {
@@ -6172,7 +7698,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "kitty-pryde"
+        "above": "mystique"
       },
       "affiliation": [
         "X-Men",
@@ -6397,7 +7923,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "mayday-parker"
+        "above": "julia-carpenter"
       },
       "affiliation": [
         "X-Men"
@@ -6516,7 +8042,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "gladiator"
+        "above": "hyperion"
       },
       "affiliation": [
         "Shi'ar"
@@ -6767,7 +8293,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "jane-foster"
+        "above": "jane-foster"
       },
       "affiliation": [],
       "related": [
@@ -6870,7 +8396,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "blue-marvel"
+        "below": "hyperion"
       },
       "affiliation": [
         "Squadron Supreme"
@@ -7230,7 +8756,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "quasar"
+        "above": "blue-marvel"
       },
       "related": [
         {
@@ -7281,7 +8807,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "quasar"
+        "above": "quasar"
       },
       "affiliation": [],
       "related": []
@@ -7516,7 +9042,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "monica-rambeau"
+        "below": "captain-marvel-maria"
       },
       "related": [
         {
@@ -7618,7 +9144,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "howard-the-duck"
       ],
       "placement": {
-        "above": "howard-the-duck"
+        "below": "howard-the-duck"
       },
       "affiliation": [],
       "related": []
@@ -7654,7 +9180,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "maria-hill"
+        "above": "peggy-carter"
       },
       "affiliation": [],
       "related": [
@@ -7746,7 +9272,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "howard-the-duck"
+        "below": "zemo"
       },
       "affiliation": [],
       "related": []
@@ -8008,7 +9534,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "super-skrull"
+        "above": "wonder-man"
       },
       "related": [
         {
@@ -8171,7 +9697,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "korvac"
+        "above": "mistress-love"
       },
       "affiliation": [
         "Avengers",
@@ -8227,7 +9753,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "spider-man-andrew"
+        "below": "mister-negative"
       },
       "affiliation": [
         "Wakandans"
@@ -8282,7 +9808,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "mainframe"
+        "below": "shuri"
       },
       "affiliation": [
         "Wakandans"
@@ -8378,7 +9904,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "shuri"
+        "below": "killmonger"
       },
       "affiliation": [
         "Wakandans"
@@ -8538,7 +10064,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "jessica-jones"
+        "above": "jessica-jones"
       },
       "affiliation": ["Super-soldiers"],
       "related": [
@@ -8595,7 +10121,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "captain-carter"
+        "above": "captain-carter"
       },
       "affiliation": ["Super-soldiers"],
       "related": [
@@ -8686,7 +10212,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "spider-man-andrew"
+        "below": "lady-deathstrike"
       },
       "affiliation": ["Avengers", "Super-soldiers"],
       "related": [
@@ -9186,7 +10712,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "juggernaut"
+        "above": "thaddeus-ross"
       }
     },
   ],
@@ -9319,7 +10845,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "wong"
+        "below": "krakoa"
       }
     },
     {
@@ -9361,7 +10887,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "wong"
+        "below": "heimdall"
       }
     },
     {
@@ -9445,7 +10971,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "deadpool-and-wolverine"
       ],
       "placement": {
-        "below": "kate-bishop"
+        "above": "jeff-the-land-shark"
       },
       "affiliation": [],
       "related": [
@@ -9535,7 +11061,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "deadpool-and-wolverine"
       ],
       "placement": {
-        "below": "kate-bishop"
+        "above": "peggy-carter"
       },
       "affiliation": [
         "Deadpool Corps"
@@ -9590,7 +11116,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "deadpool-2"
       ],
       "placement": {
-        "below": "wolverine"
+        "above": "wolverine"
       }
     },
     {
@@ -10254,7 +11780,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "juggernaut"
+        "below": "the-champion"
       }
     },
   ],
@@ -10475,7 +12001,9 @@ const drafts: Record<string, VersionDraft[]> = {
         "ar": "حطّم نسختان من دكتور دوم الزمن، فأخذت عوالم كاملة يصطدم بعضها ببعض. نصحها أبوها بالتهام ما بقي، لكنها أبقت بضعة خطوط زمنية حيّة، طمعًا في بلوراتها أيضًا، فاستنزفها ذلك حتى لم تعد تقوى على القتال. لذلك تشاهد المعارك وتعلّق عليها."
       },
       "titles": [],
-      "placement": { "above": "mephisto" },
+      "placement": {
+        "below": "shalla-bal"
+      },
       "affiliation": ["Cosmic entities"],
       "related": [{ "id": "galactus", "kind": "ally" }, { "id": "doctor-doom", "kind": "enemy" }]
     },
@@ -10632,7 +12160,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s2"
       ],
       "placement": {
-        "above": "gamora"
+        "above": "proxima-midnight"
       },
       "affiliation": [
         "Guardians of the Multiverse"
@@ -10998,7 +12526,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "guardians-of-the-galaxy-vol-3"
       ],
       "placement": {
-        "above": "groot"
+        "above": "master-mold"
       }
     },
   ],
@@ -11124,7 +12652,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s2"
       ],
       "placement": {
-        "above": "hela"
+        "above": "shalla-bal"
       },
       "affiliation": [
         "Asgard",
@@ -11506,7 +13034,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "iron-fist"
+        "above": "solus"
       }
     },
     {
@@ -11548,7 +13076,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "iron-fist"
+        "above": "daemos"
       }
     },
   ],
@@ -11631,7 +13159,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "iron-man"
+        "above": "the-mandarin"
       }
     },
     {
@@ -11673,7 +13201,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "the-champion"
+        "below": "the-destroyer"
       }
     },
     {
@@ -11711,7 +13239,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "korvac"
+        "above": "korvac"
       },
       "affiliation": [],
       "related": [
@@ -11909,7 +13437,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "ant-man-and-the-wasp-quantumania"
       ],
       "placement": {
-        "below": "howard-stark"
+        "above": "erik-selvig"
       }
     },
     {
@@ -11954,7 +13482,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "x-men-the-animated-series"
       ],
       "placement": {
-        "above": "kang"
+        "above": "doctor-strange"
       }
     },
     {
@@ -12039,7 +13567,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "iron-man"
+        "below": "enchantress"
       }
     },
     {
@@ -12264,7 +13792,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "x-men-evolution"
       ],
       "placement": {
-        "below": "moondragon"
+        "below": "psylocke"
       }
     },
     {
@@ -12365,7 +13893,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "loki"
+        "above": "super-skrull"
       },
       "affiliation": [
         "Asgard",
@@ -12918,7 +14446,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "sentry"
+        "above": "zeus"
       }
     },
   ],
@@ -13000,7 +14528,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "x-men-apocalypse"
       ],
       "placement": {
-        "above": "magneto"
+        "above": "storm"
       }
     },
   ],
@@ -13086,7 +14614,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "miles-morales"
+        "above": "spider-man-2099"
       }
     },
   ],
@@ -13178,7 +14706,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "madelyne-pryor"
+        "above": "apocalypse"
       }
     },
     {
@@ -13220,7 +14748,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "mister-sinister"
+        "above": "ronan"
       }
     },
   ],
@@ -13484,7 +15012,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "mister-sinister"
+        "above": "super-skrull"
       }
     },
     {
@@ -13613,7 +15141,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "polaris"
+        "above": "moondragon"
       }
     },
   ],
@@ -13739,7 +15267,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-beyond-the-spider-verse"
       ],
       "placement": {
-        "above": "prowler"
+        "above": "punisher"
       },
       "related": [
         {
@@ -13872,7 +15400,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-homecoming"
       ],
       "placement": {
-        "below": "prowler"
+        "below": "happy-hogan"
       },
       "related": [
         {
@@ -14055,7 +15583,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "quicksilver"
+        "above": "wendigo"
       }
     },
   ],
@@ -14144,7 +15672,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "avengers-endgame"
       ],
       "placement": {
-        "below": "red-skull"
+        "below": "rocket"
       }
     },
     {
@@ -14312,7 +15840,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "sam-alexander"
+        "above": "captain-marvel"
       }
     },
   ],
@@ -14398,7 +15926,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "doctor-strange-in-the-multiverse-of-madness"
       ],
       "placement": {
-        "above": "scarlet-witch"
+        "above": "legion"
       }
     },
     {
@@ -14548,7 +16076,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "sentry"
+        "above": "zeus"
       }
     },
   ],
@@ -14634,7 +16162,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "rogue"
+        "above": "quake"
       }
     },
   ],
@@ -14712,7 +16240,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "she-hulk"
+        "above": "amadeus-cho"
       }
     },
   ],
@@ -14798,7 +16326,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "odin"
+        "above": "annihilus"
       }
     },
     {
@@ -14926,7 +16454,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "hulk-and-the-agents-of-smash"
       ],
       "placement": {
-        "below": "skaar"
+        "below": "abomination"
       },
       "related": [
         {
@@ -15019,7 +16547,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "skaar"
+        "below": "super-skrull"
       },
       "related": [
         {
@@ -15074,7 +16602,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "secret-invasion-s1"
       ],
       "placement": {
-        "above": "skaar"
+        "above": "sam-alexander"
       },
       "related": [
         {
@@ -15127,7 +16655,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "secret-invasion-s1"
       ],
       "placement": {
-        "above": "skaar"
+        "above": "wonder-man"
       },
       "related": [
         {
@@ -15278,7 +16806,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "avengers-earths-mightiest-heroes"
       ],
       "placement": {
-        "below": "super-skrull"
+        "above": "super-skrull"
       },
       "related": [
         {
@@ -15325,7 +16853,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "super-skrull"
+        "below": "abomination"
       }
     },
   ],
@@ -15432,7 +16960,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-no-way-home"
       ],
       "placement": {
-        "below": "miles-morales"
+        "above": "spider-man-2099"
       }
     },
     {
@@ -15571,7 +17099,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-1994"
       ],
       "placement": {
-        "below": "miles-morales"
+        "above": "miles-morales"
       }
     },
     {
@@ -15653,7 +17181,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "miles-morales"
+        "above": "morlun"
       }
     },
     {
@@ -15797,7 +17325,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-1994"
       ],
       "placement": {
-        "above": "black-cat"
+        "above": "captain-america"
       },
       "related": [
         {
@@ -15855,7 +17383,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-no-way-home"
       ],
       "placement": {
-        "above": "electro"
+        "above": "sandman"
       },
       "related": [
         {
@@ -15991,7 +17519,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "daredevil-born-again-s2"
       ],
       "placement": {
-        "below": "kingpin"
+        "below": "big-wheel"
       },
       "related": [
         {
@@ -16038,7 +17566,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-into-the-spider-verse"
       ],
       "placement": {
-        "above": "kingpin"
+        "above": "arnim-zola"
       },
       "related": [
         {
@@ -16079,7 +17607,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "kingpin"
+        "above": "tombstone"
       },
       "related": [
         {
@@ -16126,7 +17654,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "daredevil-2003"
       ],
       "placement": {
-        "below": "kingpin"
+        "below": "the-owl"
       },
       "related": [
         {
@@ -16257,7 +17785,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "kraven"
+        "above": "blink"
       },
       "related": [
         {
@@ -16348,7 +17876,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "lizard"
+        "below": "kraven"
       },
       "related": [
         {
@@ -16526,7 +18054,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "mysterio"
+        "above": "fantomex"
       },
       "related": [
         {
@@ -16747,7 +18275,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-beyond-the-spider-verse"
       ],
       "placement": {
-        "above": "the-spot"
+        "above": "mister-sinister"
       },
       "related": [
         {
@@ -17000,7 +18528,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "storm"
+        "above": "hercules"
       }
     },
     {
@@ -17215,7 +18743,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "colossus"
+        "above": "colossus"
       },
       "related": [
         {
@@ -17906,7 +19434,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "thor"
+        "above": "sentry"
       },
       "affiliation": [
         "Avengers",
@@ -18024,7 +19552,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "spider-woman"
+        "above": "calypso"
       },
       "related": [
         {
@@ -18216,7 +19744,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "ronan"
+        "above": "agatha-harkness"
       }
     },
     {
@@ -18400,7 +19928,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "ronan"
+        "above": "doctor-voodoo"
       }
     },
   ],
@@ -18538,7 +20066,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s1"
       ],
       "placement": {
-        "below": "vision"
+        "above": "vision"
       }
     },
     {
@@ -18619,7 +20147,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "vision"
+        "below": "namor"
       }
     },
     {
@@ -18658,7 +20186,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "vision"
+        "above": "human-torch"
       },
       "related": [
         {
@@ -18708,7 +20236,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "scarlet-witch"
+        "above": "onslaught"
       }
     },
   ],
@@ -18758,7 +20286,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "the-falcon-and-the-winter-soldier-s1"
       ],
       "placement": {
-        "above": "winter-soldier"
+        "above": "spider-byte"
       }
     },
     {
@@ -18845,7 +20373,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "wolverine"
+        "below": "lady-deadpool"
       }
     },
     {
@@ -18924,7 +20452,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "wolverine"
+        "below": "deadpool"
       },
       "affiliation": [
         "X-Men"
@@ -18984,7 +20512,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "above": "wolverine"
+        "above": "toxin"
       }
     },
     {

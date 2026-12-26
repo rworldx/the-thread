@@ -13787,6 +13787,470 @@ const knowhere: CharacterDraft[] = [
  * does not match this record and would need one of his own.
  */
 const laterHeroes: CharacterDraft[] = [
+  /* TWELVE SIDE CHARACTERS the site lacked. Sharon, Foggy, Ben Urich, Betty
+     Brant, Lyla and Alicia are on screen and carry credits; the other six
+     have none here. */
+  /* The Winter Soldier credits her as "Kate / Agent 13". */
+  {
+    id: "sharon-carter",
+    nameEn: "Sharon Carter",
+    nameAr: "شارون كارتر",
+    aliases: ["Sharon Carter", "Agent 13"],
+    category: "hero",
+    affiliation: ["S.H.I.E.L.D.", "CIA"],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      {
+        en: "Holds her own against trained soldiers",
+        ar: "تصمد أمام جنود مدربين",
+      },
+      { en: "A sharp shot with any weapon", ar: "تصيب هدفها بأي سلاح" },
+      {
+        en: "Years undercover as Captain America's neighbour",
+        ar: "عاشت متخفية سنوات جارةً لكابتن أمريكا",
+      },
+      {
+        en: "Stood up to Hydra inside S.H.I.E.L.D.",
+        ar: "وقفت في وجه هايدرا من داخل شيلد",
+      },
+      {
+        en: "Speaks the language of spies and thieves",
+        ar: "تعرف لغة الجواسيس واللصوص",
+      },
+      {
+        en: "Peggy Carter's niece, and as stubborn",
+        ar: "ابنة أخت بيغي كارتر، وبعنادها",
+      },
+    ],
+    origin: {
+      en: "She grew up on stories of her aunt Peggy and joined S.H.I.E.L.D. to live up to them. As Agent 13 she guarded Captain America without telling him. When the governments of the world wanted the Avengers on a leash, she helped him anyway, and paid for it by going on the run.",
+      ar: "كبرت على حكايات خالتها بيغي، فانضمت إلى شيلد لتكون جديرة بها. وباسم العميلة 13 حرست كابتن أمريكا دون أن تخبره. وحين أرادت حكومات العالم تقييد المنتقمين ساعدته رغم ذلك، وكان الثمن أن تعيش هاربة.",
+    },
+    related: [
+      { id: "peggy-carter", kind: "family" },
+      { id: "captain-america", kind: "ally" },
+      { id: "falcon", kind: "ally" },
+      { id: "winter-soldier", kind: "ally" },
+    ],
+  },
+  {
+    id: "valeria-richards",
+    nameEn: "Valeria Richards",
+    nameAr: "فاليريا ريتشاردز",
+    aliases: ["Valeria Richards", "Valeria von Doom"],
+    category: "hero",
+    affiliation: ["Fantastic Four"],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      {
+        en: "One of the smartest people alive, as a child",
+        ar: "من أذكى الأحياء، وهي طفلة",
+      },
+      {
+        en: "Builds what her father has not thought of",
+        ar: "تصنع ما لم يخطر لأبيها",
+      },
+      { en: "Doctor Doom listens to her", ar: "الدكتور دووم يصغي إليها" },
+      { en: "Sees a plan ten steps ahead", ar: "ترى الخطة قبل عشر خطوات" },
+      {
+        en: "A suit that turns energy into shields",
+        ar: "بدلة تحوّل الطاقة إلى دروع",
+      },
+      { en: "No powers of her own any more", ar: "لم تعد لها قوى خاصة بها" },
+    ],
+    origin: {
+      en: "The daughter of Reed and Susan Richards. Doom saved her life the day she was born, and in return he named her and became her godfather. Her brother can remake reality. She has only her mind, and she corrects her father's equations with it.",
+      ar: "ابنة ريد وسوزان ريتشاردز. أنقذ دووم حياتها يوم ولدت، فكان هو من سمّاها وصار عرّابها. أخوها قادر على إعادة صنع الواقع، أما هي فليس لها إلا عقلها، وبه تصحح معادلات أبيها.",
+    },
+    related: [
+      { id: "mister-fantastic", kind: "family" },
+      { id: "invisible-woman", kind: "family" },
+      { id: "franklin-richards", kind: "family" },
+      { id: "human-torch", kind: "family" },
+      { id: "doctor-doom", kind: "ally" },
+    ],
+  },
+  /* No alias "Human Torch": that credit is Johnny Storm's. */
+  {
+    id: "jim-hammond",
+    nameEn: "Jim Hammond",
+    nameAr: "جيم هاموند",
+    aliases: ["Jim Hammond", "The Original Human Torch"],
+    category: "hero",
+    affiliation: ["Avengers"],
+    universe: ["mcu"],
+    species: "Synthezoid",
+    powers: [
+      { en: "His whole body bursts into flame", ar: "يشتعل جسده كله لهبًا" },
+      { en: "Flies on his own fire", ar: "يطير بناره" },
+      { en: "Throws fire, and shapes it", ar: "يقذف النار ويشكّلها" },
+      {
+        en: "Absorbs flames that others throw",
+        ar: "يمتص اللهب الذي يقذفه غيره",
+      },
+      { en: "An android that does not age", ar: "آلي بشري لا يشيخ" },
+      {
+        en: "Fought through the Second World War",
+        ar: "قاتل طوال الحرب العالمية الثانية",
+      },
+    ],
+    origin: {
+      en: "Professor Phineas Horton built an artificial man in 1939, and the moment air touched him he caught fire. The world was frightened, so he was sealed in concrete. He broke out, learned to control the flame, and fought beside Captain America and Namor. He was the Human Torch decades before Johnny Storm.",
+      ar: "صنع البروفيسور فينياس هورتون إنسانًا اصطناعيًا عام 1939، وما إن لامسه الهواء حتى اشتعل. خاف منه الناس فدُفن في الخرسانة. خرج منها وتعلّم التحكم باللهب، وقاتل إلى جانب كابتن أمريكا ونامور. كان هو الشعلة البشرية قبل جوني ستورم بعقود.",
+    },
+    related: [
+      { id: "captain-america", kind: "ally" },
+      { id: "namor", kind: "ally" },
+      { id: "winter-soldier", kind: "ally" },
+      { id: "vision", kind: "ally" },
+      { id: "human-torch", kind: "ally" },
+    ],
+  },
+  {
+    id: "foggy-nelson",
+    nameEn: "Foggy Nelson",
+    nameAr: "فوغي نيلسون",
+    aliases: ["Foggy Nelson", "Franklin Nelson"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "A better lawyer than he believes", ar: "محامٍ أبرع مما يظن" },
+      {
+        en: "Won over a jury against the Punisher's odds",
+        ar: "دافع عن المعاقب أمام المحكمة",
+      },
+      { en: "Talks a gang out of a fight", ar: "يقنع عصابة بترك القتال" },
+      {
+        en: "Knows Daredevil's secret, and keeps it",
+        ar: "يعرف سر ديرديفل ويحفظه",
+      },
+      {
+        en: "Says no to Matt when no one else will",
+        ar: "يقول لا لمات حين لا يجرؤ غيره",
+      },
+    ],
+    origin: {
+      en: "Matt Murdock's roommate at law school, and then his partner in a firm with no paying clients. He believed for years that his best friend was only blind. Learning the truth nearly ended the friendship. Hell's Kitchen has one hero in a mask, and one in a cheap suit.",
+      ar: "رفيق سكن مات ميردوك في كلية الحقوق، ثم شريكه في مكتب بلا زبائن يدفعون. ظل سنوات يعتقد أن صديقه كفيف وحسب، وحين عرف الحقيقة كادت الصداقة تنتهي. لهيلز كيتشن بطل بقناع، وبطل ببدلة رخيصة.",
+    },
+    related: [
+      { id: "daredevil", kind: "ally" },
+      { id: "kingpin", kind: "enemy" },
+      { id: "punisher", kind: "ally" },
+      { id: "jessica-jones", kind: "ally" },
+    ],
+  },
+  /* The 2003 film credits him as "Urich" alone. */
+  {
+    id: "ben-urich",
+    nameEn: "Ben Urich",
+    nameAr: "بن يوريك",
+    aliases: ["Ben Urich", "Urich", "Benjamin Urich"],
+    category: "supporting",
+    affiliation: ["Daily Bugle"],
+    universe: ["mcu", "legacy"],
+    species: "Human",
+    powers: [
+      {
+        en: "Finds the story others are paid to bury",
+        ar: "يجد القصة التي يُدفع لغيره كي يدفنها",
+      },
+      { en: "Worked out who Daredevil is", ar: "اكتشف هوية ديرديفل" },
+      { en: "Chose not to print it", ar: "واختار ألا ينشرها" },
+      {
+        en: "Took on the Kingpin with a notebook",
+        ar: "واجه كينغ بن بدفتر ملاحظات",
+      },
+      {
+        en: "Sources in every corner of the city",
+        ar: "له مصادر في كل زاوية من المدينة",
+      },
+    ],
+    origin: {
+      en: "A crime reporter who has been at it so long that nothing in New York surprises him. He put the clues together and learned who Daredevil was, then burned the story because the city needed the man more than the headline. The Kingpin has never frightened him enough to stop.",
+      ar: "صحفي جرائم طال عمله حتى لم يعد في نيويورك ما يفاجئه. جمع الخيوط وعرف من يكون ديرديفل، ثم أحرق القصة لأن المدينة تحتاج الرجل أكثر من العنوان. ولم يخفه كينغ بن يومًا بما يكفي ليتوقف.",
+    },
+    related: [
+      { id: "daredevil", kind: "ally" },
+      { id: "kingpin", kind: "enemy" },
+      { id: "j-jonah-jameson", kind: "ally" },
+      { id: "phil-urich", kind: "family" },
+    ],
+  },
+  /* The Sam Raimi films credit her as "Miss Brant". */
+  {
+    id: "betty-brant",
+    nameEn: "Betty Brant",
+    nameAr: "بيتي برانت",
+    aliases: ["Betty Brant", "Miss Brant"],
+    category: "supporting",
+    affiliation: ["Daily Bugle"],
+    universe: ["mcu", "legacy", "animation"],
+    species: "Human",
+    powers: [
+      {
+        en: "Jameson's secretary before Glory Grant",
+        ar: "سكرتيرة جيمسون قبل غلوري غرانت",
+      },
+      {
+        en: "Survives Jameson's temper every day",
+        ar: "تنجو من غضب جيمسون كل يوم",
+      },
+      {
+        en: "Became an investigative reporter herself",
+        ar: "صارت صحفية تحقيقات بنفسها",
+      },
+      {
+        en: "Anchors the school news in the films",
+        ar: "تقدم نشرة أخبار المدرسة في الأفلام",
+      },
+      { en: "Peter Parker's first love", ar: "حب بيتر باركر الأول" },
+    ],
+    origin: {
+      en: "She was Jameson's secretary when Peter Parker brought in his first photographs, and she was the first girl he loved. Crime took her brother, and a marriage to Ned Leeds took years. She came out of it a reporter. In the films she is Peter's classmate, reading the morning news.",
+      ar: "كانت سكرتيرة جيمسون حين جاء بيتر باركر بصوره الأولى، وكانت أول فتاة أحبها. أخذت منها الجريمة أخاها، وأخذ زواجها من نيد ليدز سنوات، وخرجت من ذلك كله صحفية. وفي الأفلام هي زميلة بيتر في المدرسة ومذيعة نشرة الصباح.",
+    },
+    related: [
+      { id: "j-jonah-jameson", kind: "ally" },
+      { id: "spider-man", kind: "ally" },
+      { id: "ned-leeds", kind: "ally" },
+      { id: "robbie-robertson", kind: "ally" },
+    ],
+  },
+  {
+    id: "lyla",
+    nameEn: "Lyla",
+    nameAr: "لايلا",
+    aliases: ["Lyla", "LYLA", "LYrate Lifeform Approximation"],
+    category: "supporting",
+    affiliation: ["Spider-Society"],
+    universe: ["animation"],
+    species: "Artificial intelligence",
+    powers: [
+      {
+        en: "Runs the Spider-Society's headquarters",
+        ar: "تدير مقر جمعية العناكب",
+      },
+      {
+        en: "Tracks anomalies across the multiverse",
+        ar: "تتعقّب الشذوذ في الأكوان المتعددة",
+      },
+      {
+        en: "Appears anywhere as a hologram",
+        ar: "تظهر في أي مكان بصورة مجسّمة",
+      },
+      {
+        en: "Answers before Miguel finishes asking",
+        ar: "تجيب قبل أن ينهي ميغيل سؤاله",
+      },
+      { en: "The only one who teases him", ar: "الوحيدة التي تمازحه" },
+    ],
+    origin: {
+      en: "Miguel O'Hara's holographic assistant, whose name stands for LYrate Lifeform Approximation. In the comics she grew feelings for him, and they broke her. In Across the Spider-Verse she keeps watch over every universe from his wrist, in heart-shaped glasses.",
+      ar: "مساعدة ميغيل أوهارا المجسّمة، واسمها اختصار لعبارة «محاكاة شكل حيّ». في القصص المصورة نمت فيها مشاعر نحوه فأعطبتها. وفي «عبر عالم العنكبوت» تراقب كل الأكوان من معصمه، بنظارة على شكل قلب.",
+    },
+    related: [
+      { id: "spider-man-2099", kind: "ally" },
+      { id: "miles-morales", kind: "enemy" },
+      { id: "spider-woman", kind: "ally" },
+    ],
+  },
+  {
+    id: "alicia-masters",
+    nameEn: "Alicia Masters",
+    nameAr: "أليسيا ماسترز",
+    aliases: ["Alicia Masters"],
+    category: "supporting",
+    affiliation: ["Fantastic Four"],
+    universe: ["legacy", "animation"],
+    species: "Human",
+    powers: [
+      {
+        en: "Sculpts a face she has only touched",
+        ar: "تنحت وجهًا لم تعرفه إلا باللمس",
+      },
+      {
+        en: "Moved the Silver Surfer to spare the Earth",
+        ar: "أقنعت السيلفر سيرفر بالعفو عن الأرض",
+      },
+      { en: "Sees Ben Grimm, not the Thing", ar: "ترى بن غريم لا الشيء" },
+      { en: "Blind, and rarely fooled", ar: "كفيفة، ونادرًا ما تُخدع" },
+      {
+        en: "Calm in rooms that frighten heroes",
+        ar: "هادئة حيث يخاف الأبطال",
+      },
+    ],
+    origin: {
+      en: "A blind sculptor, and the stepdaughter of the Puppet Master, who used her against the Fantastic Four. She touched the Thing's face and found a gentle man there. When the Silver Surfer came to announce the end of the world, she was the one who changed his mind. She and Ben married in the end.",
+      ar: "نحّاتة كفيفة، وربيبة سيد الدمى الذي استغلها ضد الأربعة الرائعين. لمست وجه الشيء فوجدت فيه رجلًا رقيقًا. وحين جاء السيلفر سيرفر يعلن نهاية العالم كانت هي من غيّرت رأيه. وفي النهاية تزوجت بن.",
+    },
+    related: [
+      { id: "the-thing", kind: "family" },
+      { id: "silver-surfer", kind: "ally" },
+      { id: "invisible-woman", kind: "ally" },
+      { id: "mister-fantastic", kind: "ally" },
+    ],
+  },
+  {
+    id: "shiklah",
+    nameEn: "Shiklah",
+    nameAr: "شيكلا",
+    aliases: ["Shiklah"],
+    category: "antivillain",
+    affiliation: ["Magic"],
+    universe: ["mcu"],
+    species: "Demon",
+    powers: [
+      {
+        en: "Beat Blade into the ground in seconds",
+        ar: "طرحت بليد أرضًا في ثوانٍ",
+      },
+      {
+        en: "Turns into a horned, scaled beast",
+        ar: "تتحول إلى وحش بقرون وحراشف",
+      },
+      {
+        en: "Commands every monster under New York",
+        ar: "تأمر كل الوحوش تحت نيويورك",
+      },
+      {
+        en: "Drains life from those she embraces",
+        ar: "تسلب الحياة ممن تعانقهم",
+      },
+      { en: "Bends minds, and heals fast", ar: "تتلاعب بالعقول وتُشفى سريعًا" },
+    ],
+    origin: {
+      en: "The last of the succubi, woken from her coffin so that Dracula could marry her. Deadpool was hired to deliver her and married her himself instead. As Queen of the Monster Metropolis she wanted peace with the city above, until its people hunted hers once too often.",
+      ar: "آخر الشيطانات الفاتنات، أُيقظت من تابوتها ليتزوجها دراكولا. استُؤجر ديدبول ليوصلها إليه فتزوجها هو. وبصفتها ملكة مدينة الوحوش أرادت السلام مع المدينة فوقها، إلى أن طارد أهلُها شعبَها مرة أكثر مما تحتمل.",
+    },
+    related: [
+      { id: "deadpool", kind: "family" },
+      { id: "dracula", kind: "family" },
+      { id: "blade", kind: "enemy" },
+      { id: "werewolf-by-night", kind: "ally" },
+    ],
+  },
+  {
+    id: "karnilla",
+    nameEn: "Karnilla",
+    nameAr: "كارنيلا",
+    aliases: ["Karnilla", "The Norn Queen"],
+    category: "antivillain",
+    affiliation: ["Asgard", "Magic"],
+    universe: ["mcu"],
+    species: "Asgardian",
+    powers: [
+      {
+        en: "No sorceress in Asgard surpasses her magic",
+        ar: "لا ساحرة في أسغارد تفوقها سحرًا",
+      },
+      {
+        en: "Draws power from the Norn Stones",
+        ar: "تستمد القوة من أحجار النورن",
+      },
+      { en: "Sees what the fates have woven", ar: "ترى ما نسجته الأقدار" },
+      { en: "Commands demons and armies", ar: "تأمر الشياطين والجيوش" },
+      {
+        en: "Changes shape, and changes others",
+        ar: "تبدّل شكلها وأشكال غيرها",
+      },
+      {
+        en: "Asgardian strength, and a very long life",
+        ar: "قوة أسغاردية وعمر مديد",
+      },
+    ],
+    origin: {
+      en: "The Norn Queen of Nornheim, who often stood with Loki against Asgard and could have ruled beside him. Her love for Balder the Brave kept pulling her back. After her death she found a place in Hel, and a queen there, Hela, who asked for her hand.",
+      ar: "ملكة النورن في نورنهايم، كثيرًا ما وقفت مع لوكي ضد أسغارد، وكان بوسعها أن تحكم إلى جانبه. لكن حبها لبالدر الشجاع ظل يردّها. وبعد موتها وجدت لنفسها مكانًا في هيل، ووجدت ملكة هناك، هيلا، طلبت يدها.",
+    },
+    related: [
+      { id: "loki", kind: "ally" },
+      { id: "thor", kind: "enemy" },
+      { id: "hela", kind: "family" },
+      { id: "enchantress", kind: "enemy" },
+    ],
+  },
+  {
+    id: "bob-agent-of-hydra",
+    nameEn: "Bob, Agent of Hydra",
+    nameAr: "بوب عميل هايدرا",
+    aliases: ["Bob, Agent of Hydra", "Bob Dobalina"],
+    category: "supporting",
+    affiliation: ["HYDRA"],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      {
+        en: "Hides behind other people very well",
+        ar: "يجيد الاختباء خلف الآخرين",
+      },
+      {
+        en: "Hydra basic training, mostly forgotten",
+        ar: "تدريب هايدرا الأساسي، وقد نسي معظمه",
+      },
+      {
+        en: "Flew a jet without knowing how",
+        ar: "قاد طائرة وهو لا يعرف القيادة",
+      },
+      { en: "Put Deadpool's head back on", ar: "أعاد رأس ديدبول إلى مكانه" },
+      { en: "Hails Hydra whenever he panics", ar: "يهتف لهايدرا كلما ذُعر" },
+    ],
+    origin: {
+      en: "His wife said he could never keep a job, so he joined Hydra. He had also heard about the dental plan, which turned out not to exist. Deadpool kidnapped him during a raid and never quite gave him back, and Bob has been his sidekick, pet and best friend since.",
+      ar: "قالت زوجته إنه لا يثبت في وظيفة، فانضم إلى هايدرا. وكان قد سمع أيضًا عن تأمين الأسنان، ثم تبيّن أنه غير موجود. خطفه ديدبول أثناء غارة ولم يُعده قط، وصار بوب منذ ذلك الحين تابعه ومدلّله وأعز أصدقائه.",
+    },
+    related: [
+      { id: "deadpool", kind: "ally" },
+      { id: "wolverine", kind: "enemy" },
+    ],
+  },
+  {
+    id: "bloodline",
+    nameEn: "Bloodline",
+    nameAr: "بلودلاين",
+    aliases: ["Bloodline", "Brielle Brooks"],
+    category: "hero",
+    affiliation: ["Magic"],
+    universe: ["mcu"],
+    species: "Dhampir",
+    powers: [
+      {
+        en: "Half vampire, like her father Blade",
+        ar: "نصف مصّاصة دماء مثل أبيها بليد",
+      },
+      {
+        en: "Tears off a car door with bare hands",
+        ar: "تخلع باب سيارة بيديها",
+      },
+      {
+        en: "Matches ordinary vampires for strength",
+        ar: "تجاري مصّاصي الدماء العاديين قوة",
+      },
+      {
+        en: "Moves faster than people can follow",
+        ar: "أسرع من أن تلاحقها العين",
+      },
+      { en: "Walks in daylight unharmed", ar: "تمشي في ضوء النهار دون أذى" },
+      {
+        en: "Still learning, and quick at it",
+        ar: "ما زالت تتعلم، وتتعلم بسرعة",
+      },
+    ],
+    origin: {
+      en: "Brielle Brooks grew up in Atlanta knowing nothing about her father. A spell by Doctor Strange hid what she was, and it ended when he died. Then a baseball bat broke in her hands, vampires came for her blood, and Blade came to the door.",
+      ar: "كبرت بريل بروكس في أتلانتا لا تعرف عن أبيها شيئًا. أخفت تعويذة للدكتور سترينج حقيقتها، وزالت حين مات. عندها انكسر مضرب البيسبول في يدها، وجاء مصّاصو الدماء طلبًا لدمها، ووقف بليد عند الباب.",
+    },
+    related: [
+      { id: "blade", kind: "family" },
+      { id: "deacon-frost", kind: "enemy" },
+      { id: "doctor-strange", kind: "ally" },
+      { id: "dracula", kind: "enemy" },
+    ],
+  },
   /* THE FIVE MARVEL RIVALS HEROES THE SITE LACKED: Angela, Dracula, Luna
      Snow, White Fox and the Hood. The game is not a title here, so only the
      two who are also on screen (Dracula, the Hood) carry credits.

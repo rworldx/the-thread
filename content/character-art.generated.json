@@ -3693,5 +3693,65 @@
     "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8b/Death_of_Doctor_Strange_White_Fox_Vol_1_1_Textless.jpg/revision/latest?cb=20230126122344",
     "source": "chosen",
     "matchedAs": "hand-picked"
+  },
+  "sharon-carter": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6c/Sharon_Carter_%28Earth-616%29_from_Captain_America_Sentinel_of_Liberty_Vol_2_11_001.jpg/revision/latest?cb=20230415234335",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "valeria-richards": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/96/Valeria_Richards_%28Earth-616%29_from_Fantastic_Four_Vol_6_26_001.jpg/revision/latest?cb=20210414233408",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "jim-hammond": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/df/Jim_Hammond_%28Earth-616%29_from_All-New_Invaders_Vol_1_8.png/revision/latest?cb=20140729225201",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "foggy-nelson": {
+    "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3d/Foggy_Nelson_Infobox.png/revision/latest?cb=20250305135359",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "ben-urich": {
+    "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/28/Ben_Urich_Infobox.jpg/revision/latest?cb=20191010102724",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "betty-brant": {
+    "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b7/Betty_Brant_Infobox.png/revision/latest?cb=20250317053559",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "lyla": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b8/LYrate_Lifeform_Approximation_%28Earth-928B%29_from_Spider-Man_Across_the_Spider-Verse_001.png/revision/latest?cb=20230808073703",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "alicia-masters": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5c/Alicia_Masters_%28Earth-616%29_from_Fantastic_Four_Vol_6_1_001.jpg/revision/latest?cb=20180810005408",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "shiklah": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/03/Shiklah_%28Earth-616%29_from_Deadpool_Vol_4_44_001.jpg/revision/latest?cb=20150326002340",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "karnilla": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a0/Karnilla_%28Earth-616%29_from_Queen_in_Black_Hela_Vol_1_1_001.jpg/revision/latest?cb=20260804213158",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "bob-agent-of-hydra": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/86/Bob_Dobalina_%28Earth-616%29_from_Deadpool_Vol_3_6_001.jpg/revision/latest?cb=20261124011558",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "bloodline": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2f/Bloodline_Daughter_of_Blade_Vol_1_1_616_Comics_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20221225230243",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
   }
 }

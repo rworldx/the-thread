@@ -248,6 +248,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "loki/agent-of-asgard",
       "deadpool/venompool",
       "black-panther/king-of-the-dead",
+      "bullseye/dark-avengers",
     ],
   ],
   [
@@ -323,6 +324,8 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "vision/ultimate",
       "galactus/lifebringer",
       "captain-marvel/warbird",
+      "bishop/days-of-future-past",
+      "bishop/age-of-apocalypse",
     ],
   ],
   [
@@ -745,6 +748,161 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "dagger/ultimate",
       "dagger/darkforce",
       "cloak/lightforce",
+    ],
+  ],
+  [
+    "ms-marvel",
+    [
+      "ms-marvel/mcu",
+    ],
+  ],
+  [
+    "luke-cage",
+    [
+      "luke-cage/netflix",
+      "luke-cage/power-man",
+    ],
+  ],
+  [
+    "jessica-jones",
+    [
+      "jessica-jones/jewel",
+    ],
+  ],
+  [
+    "mystique",
+    [
+      "mystique/films",
+      "mystique/age-of-apocalypse",
+    ],
+  ],
+  [
+    "j-jonah-jameson",
+    [
+      "j-jonah-jameson/raimi",
+      "j-jonah-jameson/mcu",
+    ],
+  ],
+  [
+    "betty-ross",
+    [
+      "betty-ross/red-she-hulk",
+      "betty-ross/red-harpy",
+    ],
+  ],
+  [
+    "abomination",
+    [
+      "abomination/she-hulk-series",
+    ],
+  ],
+  [
+    "quake",
+    [
+      "quake/comics",
+    ],
+  ],
+  [
+    "the-leader",
+    [
+      "the-leader/comics",
+      "the-leader/immortal-hulk",
+    ],
+  ],
+  [
+    "lady-deathstrike",
+    [
+      "lady-deathstrike/x2",
+    ],
+  ],
+  [
+    "rachel-summers",
+    [
+      "rachel-summers/phoenix",
+      "rachel-summers/hound",
+    ],
+  ],
+  [
+    "amadeus-cho",
+    [
+      "amadeus-cho/brawn",
+      "amadeus-cho/iron-spider",
+    ],
+  ],
+  [
+    "kaine",
+    [
+      "kaine/clone-saga",
+      "kaine/the-other",
+    ],
+  ],
+  [
+    "morph",
+    [
+      "morph/age-of-apocalypse",
+      "morph/exiles",
+    ],
+  ],
+  [
+    "dylan-brock",
+    [
+      "dylan-brock/venom",
+      "dylan-brock/codex",
+    ],
+  ],
+  [
+    "enchantress",
+    [
+      "enchantress/ultimate",
+    ],
+  ],
+  [
+    "vulcan",
+    [
+      "vulcan/emperor",
+    ],
+  ],
+  [
+    "absorbing-man",
+    [
+      "absorbing-man/greithoth",
+      "absorbing-man/mcu",
+    ],
+  ],
+  [
+    "sunfire",
+    [
+      "sunfire/age-of-apocalypse",
+    ],
+  ],
+  [
+    "blob",
+    [
+      "blob/age-of-apocalypse",
+    ],
+  ],
+  [
+    "quentin-quire",
+    [
+      "quentin-quire/phoenix",
+    ],
+  ],
+  [
+    "madelyne-pryor",
+    [
+      "madelyne-pryor/red-queen",
+    ],
+  ],
+  [
+    "clea",
+    [
+      "clea/disciple",
+    ],
+  ],
+  [
+    "multiple-man",
+    [
+      "multiple-man/emperor-prime",
     ],
   ],
 ];
