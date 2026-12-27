@@ -335,6 +335,7 @@ export const POWER_ORDER: string[] = [
   "sunspot",
   "bastion",
   "modok",
+  "modam",
   "stepford-cuckoos",
   "gabriel-ashlocke",
   "synch",

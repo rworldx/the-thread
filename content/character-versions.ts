@@ -1276,6 +1276,228 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
   ],
+  "modok": [
+    {
+      "slug": "quantumania",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "MODOK (Quantumania)",
+      "nameAr": "مودوك (كوانتومانيا)",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c6/MODOK_%28Darren_Cross%29_Infobox.jpg/revision/latest?cb=20231026032837",
+      "species": "Cyborg",
+      "powers": [
+        {
+          "en": "Flies in an armoured hover chair",
+          "ar": "يطير على كرسي مدرّع"
+        },
+        {
+          "en": "Lasers and rockets fold out of it",
+          "ar": "تخرج منه أشعة ليزر وصواريخ"
+        },
+        {
+          "en": "Buzzsaw arms made of energy",
+          "ar": "أذرع بمناشير من الطاقة"
+        },
+        {
+          "en": "Fires a beam from his forehead",
+          "ar": "يطلق شعاعًا من جبينه"
+        },
+        {
+          "en": "No telepathy: the chair is the weapon",
+          "ar": "لا يقرأ العقول، فسلاحه هو الكرسي"
+        }
+      ],
+      "origin": {
+        "en": "Not George Tarleton. Kang found a man broken by the Quantum Realm, his head swollen and his body shrunk, and built a flying weapon around him. Now he hunts for Kang, and he has an old score to settle with Scott Lang.",
+        "ar": "ليس جورج تارلتون. وجد كانغ رجلًا شوّهه عالم الكم، تضخّم رأسه وانكمش جسده، فبنى حوله سلاحًا طائرًا. صار يصطاد لحساب كانغ، وله مع سكوت لانغ ثأر قديم."
+      },
+      "titles": [
+        "ant-man-and-the-wasp-quantumania"
+      ],
+      "placement": {
+        "below": "cassie-lang"
+      },
+      "related": [
+        {
+          "id": "kang",
+          "kind": "ally"
+        },
+        {
+          "id": "ant-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "cassie-lang",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "animated-series",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "MODOK (2021 series)",
+      "nameAr": "مودوك (مسلسل 2021)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/90/George_Tarleton_%28Earth-1226%29_from_Marvel%27s_M.O.D.O.K._Season_1_1_001.png/revision/latest?cb=20210525135220",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Blasts people with his mind",
+          "ar": "يقذف خصومه بطاقة عقله"
+        },
+        {
+          "en": "A computer for a brain",
+          "ar": "دماغه حاسوب"
+        },
+        {
+          "en": "Builds robots, portals and mind-swappers",
+          "ar": "يصنع روبوتات وبوابات وأجهزة تبديل العقول"
+        },
+        {
+          "en": "Flies in a hover chair",
+          "ar": "يطير على كرسي معلّق"
+        },
+        {
+          "en": "Helpless once he is out of it",
+          "ar": "عاجز متى فارق كرسيه"
+        }
+      ],
+      "origin": {
+        "en": "He runs A.I.M., and he has run it into bankruptcy. A tech company buys him out, his wife wants a divorce, and he still means to rule the world by the weekend. This one was born with the head.",
+        "ar": "يدير منظمة A.I.M. وقد أوصلها إلى الإفلاس. تشتريها منه شركة تقنية، وتطلب زوجته الطلاق، وهو ما زال ينوي حكم العالم قبل نهاية الأسبوع. وقد وُلد هذا برأسه الضخم."
+      },
+      "titles": [
+        "modok-s1"
+      ],
+      "placement": {
+        "below": "ivan-vanko"
+      },
+      "related": [
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "superior",
+      "affiliation": [
+        "Avengers",
+        "Secret Avengers",
+        "S.H.I.E.L.D."
+      ],
+      "category": "villain",
+      "nameEn": "MODOK Superior",
+      "nameAr": "مودوك المتفوّق",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/29/X-Men_Vol_6_22_Trading_Card_Variant_Textless.jpg/revision/latest?cb=20241207205418",
+      "species": "Clone",
+      "powers": [
+        {
+          "en": "Every mental power the first one had",
+          "ar": "كل قدرات الأول الذهنية"
+        },
+        {
+          "en": "Moves things with his mind",
+          "ar": "يحرّك الأشياء بعقله"
+        },
+        {
+          "en": "Works out the odds until he all but sees ahead",
+          "ar": "يحسب الاحتمالات حتى يكاد يرى ما سيقع"
+        },
+        {
+          "en": "Built with few nerves, so pain barely lands",
+          "ar": "جسد قليل الأعصاب لا يكاد يشعر بالألم"
+        },
+        {
+          "en": "Builds robots and a giant battle suit",
+          "ar": "يصنع الروبوتات وبدلة قتال عملاقة"
+        }
+      ],
+      "origin": {
+        "en": "A copy of MODOK's brain, hidden away and grown a new body after the first one fell (Hulk #29, 2008 series). He has none of George Tarleton's regrets. He once joined S.H.I.E.L.D. to destroy it, and fell for Maria Hill instead.",
+        "ar": "نسخة من دماغ مودوك أُخفيت ثم مُنحت جسدًا جديدًا بعد سقوط الأول (Hulk، العدد 29، سلسلة 2008). لا يحمل شيئًا من ندم جورج تارلتون. انضم مرة إلى شيلد ليدمّرها، فوقع في حب ماريا هيل."
+      },
+      "titles": [],
+      "placement": {
+        "above": "bastion"
+      },
+      "related": [
+        {
+          "id": "maria-hill",
+          "kind": "ally"
+        },
+        {
+          "id": "phil-coulson",
+          "kind": "ally"
+        },
+        {
+          "id": "gwenpool",
+          "kind": "enemy"
+        },
+        {
+          "id": "hulk",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "brodok",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "BRODOK",
+      "nameAr": "برودوك",
+      "image": "/art/modok-brodok.jpg",
+      "species": "Cyborg",
+      "powers": [
+        {
+          "en": "Designed Overwhelmingly for Kissing",
+          "ar": "صُمم للتقبيل قبل كل شيء"
+        },
+        {
+          "en": "A muscular body he built for himself",
+          "ar": "جسد مفتول العضلات صنعه لنفسه"
+        },
+        {
+          "en": "Turns people into giant monsters",
+          "ar": "يحوّل الناس إلى وحوش عملاقة"
+        },
+        {
+          "en": "Brainwashes those he changes",
+          "ar": "يغسل أدمغة من يحوّلهم"
+        },
+        {
+          "en": "MODOK Superior's genius underneath",
+          "ar": "وراءه عبقرية مودوك المتفوّق"
+        }
+      ],
+      "origin": {
+        "en": "MODOK Superior wanted to be loved, so he built a handsome body and moved to Los Angeles. The city turned him down. He turned the women who said no into giants and set them on it, until Kate Bishop's West Coast Avengers saw through the hair (West Coast Avengers, 2018).",
+        "ar": "أراد مودوك المتفوّق أن يُحَب، فصنع جسدًا وسيمًا وانتقل إلى لوس أنجلوس، فصدّته المدينة. حوّل النساء اللواتي رفضنه إلى عملاقات وأطلقهن عليها، إلى أن كشفه منتقمو الساحل الغربي بقيادة كيت بيشوب (West Coast Avengers، 2018)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "ghost"
+      },
+      "related": [
+        {
+          "id": "kate-bishop",
+          "kind": "enemy"
+        },
+        {
+          "id": "gwenpool",
+          "kind": "enemy"
+        },
+        {
+          "id": "america-chavez",
+          "kind": "enemy"
+        },
+        {
+          "id": "quentin-quire",
+          "kind": "enemy"
+        }
+      ]
+    }
+  ],
   "the-leader": [
     {
       "slug": "comics",

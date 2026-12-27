@@ -48,8 +48,9 @@ describe("C. the character corpus", () => {
        751: twelve side characters, from Sharon Carter to Bloodline.
        752: Karen Page.
        784: thirty-two more, from Claire Temple to Graviton.
-       802: the casts of Mutant X, Hit-Monkey and Item 47. */
-    expect(authored).toHaveLength(802);
+       802: the casts of Mutant X, Hit-Monkey and Item 47.
+       803: MODAM. */
+    expect(authored).toHaveLength(803);
   });
 
   /**
@@ -252,7 +253,8 @@ describe("C. the character corpus", () => {
     // 259: Bob, Agent of Hydra is Deadpool's Bob, and the Technarch Warlock is
     // the X-Men cartoon's. Both had been given to somebody else.
     // 257: Jemiah and Nezarr make stars in Eternals, uncredited.
-    expect(offScreen).toHaveLength(257);
+    // 258: MODAM, comics only.
+    expect(offScreen).toHaveLength(258);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);

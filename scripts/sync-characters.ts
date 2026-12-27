@@ -1837,6 +1837,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2d/Mobius_M._Mobius.png/revision/latest?cb=20231020213732",
   modok:
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/463-modok.jpg",
+  modam: "/art/modam.jpg",
   "mole-man":
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/32/Mole_Man_Infobox.png/revision/latest?cb=20250717183400",
   "molly-hernandez":

@@ -45,6 +45,12 @@ export const VERSION_NAMES: Record<
   kaine: { person: ["Kaine Parker"] },
   "dylan-brock": { person: ["Dylan Brock"] },
   "j-jonah-jameson": { person: [] },
+  modok: {
+    person: ["George Tarleton", "MODOK"],
+    /* Someone else wears the name in Quantumania, and who is the film's to
+       tell. The other two are the clone, who never was Tarleton. */
+    only: { quantumania: [], superior: ["BRODOK"], brodok: ["MODOK Superior"] },
+  },
   "the-leader": { person: ["Samuel Sterns"] },
   quake: { person: ["Daisy Johnson"] },
   enchantress: { person: ["Amora"] },

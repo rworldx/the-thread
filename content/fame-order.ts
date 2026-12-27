@@ -104,7 +104,7 @@ export const FAME_ORDER: string[] = [
   "sleeper", "scorn", "wendigo", "namora", "namorita", "attuma", "karnak",
   "gorgon", "maximus", "triton", "moondragon", "phyla-vell", "gladiator", "lilandra",
   "firelord", "terrax", "korvac", "ka-zar", "zabu", "songbird",
-  "silver-samurai", "tchaka", "davos", "nobu", "hit-monkey", "lady-bullseye", "muse", "madame-masque", "jasper-sitwell", "count-nefaria",
+  "silver-samurai", "tchaka", "davos", "nobu", "hit-monkey", "lady-bullseye", "muse", "madame-masque", "modam", "jasper-sitwell", "count-nefaria",
   "the-owl", "mister-hyde", "speed-demon", "fred-big-hero-6", "honey-lemon",
   "gogo-tomago", "wasabi", "tadashi-hamada", "edith", "karen", "miss-minutes",
   "ouroboros", "christine-palmer", "sharon-davis", "ana-helstrom", "kaecilius",

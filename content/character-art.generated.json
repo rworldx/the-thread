@@ -2149,6 +2149,11 @@
     "source": "chosen",
     "matchedAs": "hand-picked"
   },
+  "modam": {
+    "image": "/art/modam.jpg",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
   "modok": {
     "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/463-modok.jpg",
     "source": "chosen",

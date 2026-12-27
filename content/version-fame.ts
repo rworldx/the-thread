@@ -228,6 +228,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "modok",
     [
+      "modok/quantumania",
       "spider-man/six-arms",
       "spider-man/man-spider",
       "apocalypse/age-of-apocalypse",
@@ -807,6 +808,9 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "the-leader",
     [
+      "modok/animated-series",
+      "modok/superior",
+      "modok/brodok",
       "the-leader/comics",
       "the-leader/immortal-hulk",
     ],

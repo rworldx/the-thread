@@ -5319,7 +5319,7 @@ const supporting: CharacterDraft[] = [
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
     alsoIn: ["iron-man-armored-adventures", "marvel-future-avengers"],
     category: "villain",
-    affiliation: ["Avengers", "Secret Avengers"],
+    affiliation: [],
     universe: ["mcu", "animation"],
     species: "Human mutate",
     powers: [
@@ -5353,6 +5353,35 @@ const supporting: CharacterDraft[] = [
       ar: "تقني أُعيد تشكيله سلاحًا معظمه رأس، على يد منظمة أرادت آلة تفكّر، فصنعت واحدة تمقت ذلك.",
     },
     related: [{ id: "ant-man", kind: "enemy" }],
+  },
+  /* A person of her own, not a form of MODOK: A.I.M. rebuilt her the same way. */
+  {
+    id: "modam",
+    nameEn: "MODAM",
+    nameAr: "مودام",
+    aliases: ["MODAM", "M.O.D.A.M.", "Marcella Antonov"],
+    category: "villain",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human mutate",
+    powers: [
+      { en: "Designed for Aggressive Maneuvers", ar: "صُممت للمناورات الهجومية" },
+      { en: "Moves heavy things with her mind", ar: "تحرّك الأشياء الثقيلة بعقلها" },
+      { en: "Mental bolts and waves of heat", ar: "قذائف ذهنية وموجات من الحرارة" },
+      { en: "Force fields around her chair", ar: "حقول قوة تحيط بكرسيها" },
+      { en: "Controls several minds at once", ar: "تسيطر على عدة عقول معًا" },
+      { en: "Genius, but only limited telepathy", ar: "عبقرية، لكن تخاطرها محدود" },
+    ],
+    origin: {
+      en: "A scientist whose own research A.I.M. used on her after wrecking her car. They wiped her memory and sent her out as a weapon, and Hank Pym once took her for his dead first wife.",
+      ar: "عالمة دبّرت لها منظمة A.I.M. حادث سيارة ثم طبّقت عليها أبحاثها هي. محوا ذاكرتها وأطلقوها سلاحًا، وظنّها هانك بيم يومًا زوجته الأولى الراحلة.",
+    },
+    related: [
+      { id: "modok", kind: "ally" },
+      { id: "hank-pym", kind: "enemy" },
+      { id: "quasar", kind: "enemy" },
+      { id: "captain-america", kind: "enemy" },
+    ],
   },
   {
     id: "yellowjacket",

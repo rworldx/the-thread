@@ -354,6 +354,7 @@ export const VERSION_TIES: string[][] = [
     "janet-van-dyne/ultimate-universe",
   ],
   [
+    "modok/quantumania",
     "wasp/nadia",
     "janet-van-dyne/ultimate",
   ],
