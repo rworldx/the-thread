@@ -45,6 +45,15 @@ export const VERSION_NAMES: Record<
   kaine: { person: ["Kaine Parker"] },
   "dylan-brock": { person: ["Dylan Brock"] },
   "j-jonah-jameson": { person: [] },
+  havok: { person: ["Alex Summers", "Havok"], only: { evolution: ["Alex Masters"] } },
+  "man-thing": { person: ["Ted Sallis", "Man-Thing"] },
+  "werewolf-by-night": {
+    person: ["Jack Russell", "Werewolf by Night"],
+    also: { comics: ["Jacob Russoff"] },
+    only: { "jake-gomez": [] },
+  },
+  "sam-alexander": { person: ["Sam Alexander", "Nova"] },
+  speed: { person: ["Tommy Shepherd", "Speed"], only: { wandavision: ["Speed"] } },
   modok: {
     person: ["George Tarleton", "MODOK"],
     /* Someone else wears the name in Quantumania, and who is the film's to

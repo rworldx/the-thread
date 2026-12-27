@@ -1276,6 +1276,761 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
   ],
+  "havok": [
+    {
+      "slug": "films",
+      "affiliation": [
+        "X-Men",
+        "X-Men: Fox films"
+      ],
+      "nameEn": "Havok (X-Men films)",
+      "nameAr": "هافوك (أفلام إكس مِن)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b9/Alexander_Summers_%28Earth-10005%29_from_Xmen_Apocalypse_001.png/revision/latest?cb=20160520032047",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Throws rings of burning energy",
+          "ar": "يطلق حلقات من طاقة حارقة"
+        },
+        {
+          "en": "They cut a metal statue in half",
+          "ar": "شطرت تمثالًا معدنيًا"
+        },
+        {
+          "en": "Has to spin his body to let them go",
+          "ar": "يدور بجسده كي يطلقها"
+        },
+        {
+          "en": "A suit by Hank turns them into one beam",
+          "ar": "بذلة صنعها هانك تجمعها في شعاع واحد"
+        },
+        {
+          "en": "Hard to aim without it",
+          "ar": "يصعب عليه التصويب من دونها"
+        }
+      ],
+      "origin": {
+        "en": "Charles and Erik found him in a prison cell in 1962, the only inmate who liked solitary: nobody gets hurt there. He joins their first team, serves as a soldier after it, and here he is Scott's older brother.",
+        "ar": "عثر عليه تشارلز وإيريك في زنزانة عام 1962، وكان السجين الوحيد الذي يحب الحبس الانفرادي، فهناك لا يؤذي أحدًا. انضم إلى فريقهما الأول، ثم خدم جنديًا، وهو هنا الأخ الأكبر لسكوت."
+      },
+      "titles": [
+        "x-men-first-class",
+        "x-men-days-of-future-past",
+        "x-men-apocalypse"
+      ],
+      "placement": {
+        "below": "chamber"
+      },
+      "related": [
+        {
+          "id": "cyclops",
+          "kind": "ally"
+        },
+        {
+          "id": "professor-x",
+          "kind": "ally"
+        },
+        {
+          "id": "beast",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "age-of-apocalypse",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Havok (Age of Apocalypse)",
+      "nameAr": "هافوك (عصر أبوكاليبس)",
+      "image": "/art/havok-age-of-apocalypse.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Plasma blasts from his hands",
+          "ar": "قذائف بلازما من يديه"
+        },
+        {
+          "en": "A Prelate of the Elite Mutant Force",
+          "ar": "قائد في قوة النخبة من المتحوّلين"
+        },
+        {
+          "en": "Runs Sinister's breeding pens",
+          "ar": "يحرس حظائر سينيستر"
+        },
+        {
+          "en": "Immune to his brother's blasts",
+          "ar": "محصّن من أشعة أخيه"
+        },
+        {
+          "en": "Jealousy makes him careless",
+          "ar": "تجعله الغيرة متهوّرًا"
+        }
+      ],
+      "origin": {
+        "en": "Mister Sinister raised both Summers boys and only ever praised Scott. In Apocalypse's America Alex hunts his own people for a living, and wants one thing more than rank: to see his brother fall (Factor-X, 1995).",
+        "ar": "ربّى مستر سينيستر الأخوين سامرز، ولم يمدح يومًا إلا سكوت. في أمريكا أبوكاليبس يطارد أليكس أبناء جنسه، ويريد شيئًا واحدًا أكثر من الرتبة: أن يرى أخاه يسقط (Factor-X، 1995)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "sunfire"
+      },
+      "related": [
+        {
+          "id": "mister-sinister",
+          "kind": "ally"
+        },
+        {
+          "id": "apocalypse",
+          "kind": "ally"
+        },
+        {
+          "id": "cyclops",
+          "kind": "enemy"
+        },
+        {
+          "id": "beast",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "nameEn": "Ultimate Havok",
+      "nameAr": "ألتيميت هافوك",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/93/Ultimate_Comics_X-Men_Vol_1_12_Textless.jpg/revision/latest?cb=20120221194323",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Drinks in starlight, X-rays and gamma",
+          "ar": "يمتص ضوء النجوم والأشعة السينية وغاما"
+        },
+        {
+          "en": "Plasma waves that melt what they touch",
+          "ar": "موجات بلازما تذيب ما تلمسه"
+        },
+        {
+          "en": "Bursts that shatter by moving the air",
+          "ar": "دفعات تحطّم الأشياء بضغط الهواء"
+        },
+        {
+          "en": "Rides a blast into the sky",
+          "ar": "يندفع في السماء بقوة انفجاره"
+        },
+        {
+          "en": "Immune to Cyclops, and he to him",
+          "ar": "لا تؤذيه أشعة سايكلوبس ولا تؤذيها طاقته"
+        }
+      ],
+      "origin": {
+        "en": "Field leader of Emma Frost's Academy of Tomorrow, Polaris's boyfriend, and at odds with his brother about nearly everything. After Ultimatum he is locked in an institution, where Scott is the only one who visits, and Scott is dead.",
+        "ar": "القائد الميداني لأكاديمية الغد التي أسستها إيما فروست، وحبيب بولاريس، وعلى خلاف مع أخيه في كل شيء تقريبًا. بعد ألتيميتم حُبس في مصحّة لا يزوره فيها إلا سكوت، وسكوت ميت."
+      },
+      "titles": [],
+      "placement": {
+        "below": "the-mandarin"
+      },
+      "related": [
+        {
+          "id": "cyclops",
+          "kind": "ally"
+        },
+        {
+          "id": "polaris",
+          "kind": "ally"
+        },
+        {
+          "id": "emma-frost",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "evolution",
+      "affiliation": [
+        "X-Men"
+      ],
+      "nameEn": "Havok (X-Men: Evolution)",
+      "nameAr": "هافوك (إكس مِن: التطوّر)",
+      "image": "/art/havok-evolution.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Red force blasts from his hands",
+          "ar": "قذائف حمراء من يديه"
+        },
+        {
+          "en": "They hurt him every time",
+          "ar": "تؤلمه في كل مرة"
+        },
+        {
+          "en": "Goes off when he only means to point",
+          "ar": "تنطلق أحيانًا وهو يشير بإصبعه"
+        },
+        {
+          "en": "A gem once gave him full control",
+          "ar": "منحته جوهرة يومًا سيطرة كاملة"
+        },
+        {
+          "en": "A very good surfer",
+          "ar": "راكب أمواج بارع"
+        }
+      ],
+      "origin": {
+        "en": "Alex Masters grew up in Hawaii thinking his brother had died in the plane crash. The X-Men bring Scott to him, and then ask him to join. He would rather surf, but he comes when it counts.",
+        "ar": "نشأ أليكس ماسترز في هاواي وهو يظن أن أخاه مات في سقوط الطائرة. يعيد إليه فريق إكس مِن سكوت، ثم يدعونه إلى الانضمام. يفضّل ركوب الأمواج، لكنه يأتي حين يحتاجون إليه."
+      },
+      "titles": [
+        "x-men-evolution"
+      ],
+      "placement": {
+        "below": "siryn"
+      },
+      "related": [
+        {
+          "id": "cyclops",
+          "kind": "ally"
+        },
+        {
+          "id": "magneto",
+          "kind": "enemy"
+        }
+      ]
+    }
+  ],
+  "man-thing": [
+    {
+      "slug": "ted",
+      "affiliation": [],
+      "nameEn": "Man-Thing (Werewolf by Night special)",
+      "nameAr": "الكائن المستنقعي (المستذئب)",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/bc/Man-Thing.png/revision/latest?cb=20261129201942",
+      "species": "Plant elemental",
+      "powers": [
+        {
+          "en": "Whoever fears him burns at his touch",
+          "ar": "يحترق بلمسته من يخافه"
+        },
+        {
+          "en": "Throws a grown hunter aside",
+          "ar": "يقذف صيادًا بالغًا جانبًا"
+        },
+        {
+          "en": "Knows who his friends are",
+          "ar": "يعرف أصدقاءه"
+        },
+        {
+          "en": "Speaks, though few understand him",
+          "ar": "يتكلم، وقليل من يفهمه"
+        },
+        {
+          "en": "Answers to Ted, not to monster",
+          "ar": "يستجيب لاسم تيد لا لكلمة وحش"
+        }
+      ],
+      "origin": {
+        "en": "His friends call him Ted. Bloodstone Manor turns him loose in its garden as the prey of a hunt, and one of the hunters has come to get him out. He understands every word, and he remembers a kindness.",
+        "ar": "يناديه أصدقاؤه تيد. أطلقه قصر بلودستون في حديقته فريسةً لصيد، وكان بين الصيادين من جاء ليخرجه. يفهم كل كلمة، ولا ينسى المعروف."
+      },
+      "titles": [
+        "werewolf-by-night"
+      ],
+      "placement": {
+        "below": "flux"
+      },
+      "related": [
+        {
+          "id": "werewolf-by-night",
+          "kind": "ally"
+        },
+        {
+          "id": "elsa-bloodstone",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "film-2005",
+      "affiliation": [],
+      "nameEn": "Man-Thing (2005 film)",
+      "nameAr": "مان ثينغ (فيلم 2005)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2e/Theodore_Sallis_%28Earth-58460%29_from_Man-Thing_%28film%29_0013.jpg/revision/latest?cb=20211228080818",
+      "species": "Plant elemental",
+      "powers": [
+        {
+          "en": "Grows from man-sized to enormous",
+          "ar": "يكبر من حجم إنسان إلى حجم هائل"
+        },
+        {
+          "en": "Kills with roots and vines",
+          "ar": "يقتل بالجذور والأغصان"
+        },
+        {
+          "en": "Bullet holes close with fresh growth",
+          "ar": "يسدّ النبات ثقوب الرصاص في جسده"
+        },
+        {
+          "en": "Fire does not stop him",
+          "ar": "لا توقفه النار"
+        },
+        {
+          "en": "Only wakes when the swamp is threatened",
+          "ar": "لا يستيقظ إلا إذا هُدّد المستنقع"
+        }
+      ],
+      "origin": {
+        "en": "Here Ted Sallis is no chemist but a Seminole elder, killed for refusing to sell sacred land to an oil man. The swamp takes him in, and sends something back to deal with everyone who drills.",
+        "ar": "ليس تيد ساليس هنا كيميائيًا، بل شيخ من شعب السيمينول قُتل لأنه رفض بيع أرض مقدسة لرجل نفط. احتضنه المستنقع، ثم أعاد شيئًا يحاسب كل من يحفر فيه."
+      },
+      "titles": [
+        "man-thing"
+      ],
+      "placement": {
+        "below": "attuma"
+      },
+      "related": []
+    }
+  ],
+  "werewolf-by-night": [
+    {
+      "slug": "comics",
+      "affiliation": [
+        "Midnight Sons"
+      ],
+      "nameEn": "Jack Russell of the comics",
+      "nameAr": "جاك راسل في القصص المصوّرة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ac/Legion_of_Monsters_Werewolf_by_Night_Vol_1_1_Textless.jpg/revision/latest?cb=20131223232443",
+      "species": "Werewolf",
+      "powers": [
+        {
+          "en": "Changes at will, and keeps his mind",
+          "ar": "يتحوّل متى شاء ويبقى عقله حاضرًا"
+        },
+        {
+          "en": "A full moon still takes over",
+          "ar": "لكن اكتمال القمر يغلبه"
+        },
+        {
+          "en": "Lifts a ton at his strongest",
+          "ar": "يرفع طنًا في ذروة قوته"
+        },
+        {
+          "en": "Sees body heat in the dark",
+          "ar": "يرى حرارة الأجساد في الظلام"
+        },
+        {
+          "en": "Hears a heartbeat thirty feet away",
+          "ar": "يسمع نبضة قلب على بعد تسعة أمتار"
+        },
+        {
+          "en": "Silver is what kills him",
+          "ar": "لا تقتله إلا الفضة"
+        }
+      ],
+      "origin": {
+        "en": "The Russoffs were cursed in 1795, and Jacob Russoff's turn came on his eighteenth birthday. He spent years running from it, met Moon Knight while he ran, and has since learned to change on his own terms (Marvel Spotlight #2, 1972).",
+        "ar": "حلّت اللعنة بآل روسوف عام 1795، وجاء دور جاكوب روسوف يوم بلغ الثامنة عشرة. أمضى سنوات هاربًا منها، والتقى مون نايت وهو يهرب، ثم تعلّم أن يتحوّل بشروطه (Marvel Spotlight، العدد 2، 1972)."
+      },
+      "titles": [],
+      "placement": {
+        "above": "moon-knight"
+      },
+      "related": [
+        {
+          "id": "moon-knight",
+          "kind": "ally"
+        },
+        {
+          "id": "man-thing",
+          "kind": "ally"
+        },
+        {
+          "id": "morbius",
+          "kind": "ally"
+        },
+        {
+          "id": "dracula",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "jake-gomez",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Werewolf by Night (Jake Gomez)",
+      "nameAr": "ذئب الليل (جيك غوميز)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/39/Jake_Gomez_%28Earth-616%29_from_Werewolf_By_Night_Vol_3_1_001.jpg/revision/latest?cb=20201127151912",
+      "species": "Werewolf",
+      "powers": [
+        {
+          "en": "Strong, fast and hard to hurt",
+          "ar": "قوي وسريع ويصعب إيذاؤه"
+        },
+        {
+          "en": "Claws, fangs and quick healing",
+          "ar": "مخالب وأنياب وشفاء سريع"
+        },
+        {
+          "en": "Turns by emotion, not by the moon",
+          "ar": "تحوّله المشاعر لا القمر"
+        },
+        {
+          "en": "A playlist keeps the wolf calm",
+          "ar": "قائمة أغانٍ تهدّئ الذئب"
+        },
+        {
+          "en": "Still learning to steer it",
+          "ar": "ما زال يتعلم السيطرة عليه"
+        }
+      ],
+      "origin": {
+        "en": "Another person with the same name. A Hopi teenager in Arizona, Jake inherited the change from his father at thirteen, and goes out at night to find the people a drug company has been taking from the reservation (Werewolf by Night, 2020).",
+        "ar": "شخص آخر يحمل الاسم نفسه. جيك فتى من شعب الهوبي في أريزونا، ورث التحوّل عن أبيه في الثالثة عشرة، ويخرج ليلًا بحثًا عمّن تخطفهم شركة أدوية من المحمية (Werewolf by Night، 2020)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "black-knight"
+      },
+      "related": []
+    },
+    {
+      "slug": "ultimate-spider-man",
+      "affiliation": [
+        "S.H.I.E.L.D."
+      ],
+      "category": "hero",
+      "nameEn": "Werewolf by Night (Howling Commandos)",
+      "nameAr": "ذئب الليل (الكوماندوز العاوون)",
+      "image": "/art/werewolf-ultimate.jpg",
+      "species": "Werewolf",
+      "powers": [
+        {
+          "en": "Leads S.H.I.E.L.D.'s team of monsters",
+          "ar": "يقود فريق الوحوش في شيلد"
+        },
+        {
+          "en": "Stays a wolf, and stays himself",
+          "ar": "يبقى ذئبًا ويبقى عقله معه"
+        },
+        {
+          "en": "Superhuman strength and claws",
+          "ar": "قوة خارقة ومخالب"
+        },
+        {
+          "en": "Tracks by scent",
+          "ar": "يتعقّب بالرائحة"
+        },
+        {
+          "en": "Has not forgiven Blade for leaving",
+          "ar": "لم يغفر لبليد رحيله عن الفريق"
+        }
+      ],
+      "origin": {
+        "en": "In the cartoons he is Nick Fury's field leader for the jobs that need monsters: Frankenstein's Monster, a living mummy, Man-Thing and him, called in when Dracula is too much for Spider-Man's team.",
+        "ar": "في مسلسلات الكرتون هو القائد الميداني لدى نيك فيوري في المهام التي تحتاج إلى وحوش: وحش فرانكنشتاين ومومياء حية والكائن المستنقعي وهو. ويُستدعون حين يعجز فريق سبايدر مان أمام دراكولا."
+      },
+      "titles": [
+        "ultimate-spider-man",
+        "hulk-and-the-agents-of-smash"
+      ],
+      "placement": {
+        "below": "silver-samurai"
+      },
+      "related": [
+        {
+          "id": "nick-fury",
+          "kind": "ally"
+        },
+        {
+          "id": "blade",
+          "kind": "ally"
+        },
+        {
+          "id": "man-thing",
+          "kind": "ally"
+        },
+        {
+          "id": "dracula",
+          "kind": "enemy"
+        }
+      ]
+    }
+  ],
+  "sam-alexander": [
+    {
+      "slug": "ultimate-spider-man",
+      "affiliation": [
+        "Nova Corps",
+        "Spider-Man's Team",
+        "S.H.I.E.L.D."
+      ],
+      "nameEn": "Nova (Ultimate Spider-Man series)",
+      "nameAr": "نوفا (مسلسل ألتيميت سبايدر مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/74/Samuel_Alexander_%28Earth-12041%29_from_Ultimate_Spider-Man_%28animated_series%29_Season_3_13.png/revision/latest?cb=20251120045800",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Flies, and rarely stops talking",
+          "ar": "يطير، ونادرًا ما يصمت"
+        },
+        {
+          "en": "Fires pulses of Nova energy",
+          "ar": "يطلق نبضات من طاقة نوفا"
+        },
+        {
+          "en": "The helmet makes him hard to hurt",
+          "ar": "تجعله الخوذة صعب الإيذاء"
+        },
+        {
+          "en": "Lifts things with his energy",
+          "ar": "يرفع الأشياء بطاقته"
+        },
+        {
+          "en": "Does not know his own limits",
+          "ar": "لا يعرف حدود قوته"
+        }
+      ],
+      "origin": {
+        "en": "One of the teenagers S.H.I.E.L.D. trains beside Spider-Man, and the one who starts the arguments. He calls him Web-Head, gets called Bucket-Head back, and is his friend long before he will admit it.",
+        "ar": "واحد من المراهقين الذين تدرّبهم شيلد مع سبايدر مان، وهو من يبدأ الجدال. يسخر منه فيردّ عليه بلقب «رأس الدلو»، وهو صديقه قبل أن يعترف بذلك بزمن طويل."
+      },
+      "titles": [
+        "ultimate-spider-man"
+      ],
+      "placement": {
+        "below": "sasquatch"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "nick-fury",
+          "kind": "ally"
+        },
+        {
+          "id": "iron-fist",
+          "kind": "ally"
+        },
+        {
+          "id": "luke-cage",
+          "kind": "ally"
+        },
+        {
+          "id": "white-tiger",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "nova-prime",
+      "affiliation": [
+        "Nova Corps"
+      ],
+      "nameEn": "Nova Prime (Old Man Quill)",
+      "nameAr": "نوفا برايم (العجوز كويل)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f3/Samuel_Alexander_%28Earth-21923%29_from_Old_Man_Quill_Vol_1_5_001.png/revision/latest?cb=20190519040402",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Leads the whole Nova Corps",
+          "ar": "يقود فيلق نوفا بأكمله"
+        },
+        {
+          "en": "Stores up force, then lets it all go",
+          "ar": "يختزن الطاقة ثم يطلقها دفعة واحدة"
+        },
+        {
+          "en": "Super strength and durability",
+          "ar": "قوة وصلابة خارقتان"
+        },
+        {
+          "en": "Flies through open space",
+          "ar": "يطير في الفضاء المفتوح"
+        },
+        {
+          "en": "Decades of war behind him",
+          "ar": "خلفه عقود من الحروب"
+        }
+      ],
+      "origin": {
+        "en": "The schoolboy grown old in the job. Sam commands the Corps from New Xandar in a future where they are the last wall the galaxy has, and the Universal Church of Truth has come to knock it down (Old Man Quill, 2019).",
+        "ar": "التلميذ وقد شاب في الخدمة. يقود سام الفيلق من زاندار الجديدة في مستقبل صار فيه الفيلق آخر سور للمجرة، وقد جاءت كنيسة الحقيقة الكونية لتهدمه (Old Man Quill، 2019)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "graviton"
+      },
+      "related": [
+        {
+          "id": "star-lord",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "kid-spectrum",
+      "affiliation": [],
+      "nameEn": "Kid Spectrum (Heroes Reborn)",
+      "nameAr": "كيد سبيكترم (ولادة الأبطال)",
+      "image": "/art/kid-spectrum.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "A small share of the Power Prism",
+          "ar": "نصيب صغير من موشور القوة"
+        },
+        {
+          "en": "Flies",
+          "ar": "يطير"
+        },
+        {
+          "en": "Blasts of coloured light",
+          "ar": "قذائف من ضوء ملوّن"
+        },
+        {
+          "en": "Needs no air or food in space",
+          "ar": "لا يحتاج إلى هواء ولا طعام في الفضاء"
+        },
+        {
+          "en": "Sidekick to Doctor Spectrum",
+          "ar": "مساعد دكتور سبيكترم"
+        }
+      ],
+      "origin": {
+        "en": "In a world where the Avengers never formed, Sam never found the helmet. He grabbed his hero's fallen Power Prism in a museum fight instead, and it answered him. He flies with Miles Morales and Kamala Khan (Heroes Reborn, 2021).",
+        "ar": "في عالم لم يجتمع فيه المنتقمون، لم يجد سام الخوذة قط. أمسك بدلًا منها بموشور قوة سقط من بطله أثناء قتال في متحف، فاستجاب له. ويطير مع مايلز موراليس وكامالا خان (Heroes Reborn، 2021)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "wendigo"
+      },
+      "related": [
+        {
+          "id": "miles-morales",
+          "kind": "ally"
+        },
+        {
+          "id": "ms-marvel",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
+  "speed": [
+    {
+      "slug": "wandavision",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Tommy Maximoff (WandaVision)",
+      "nameAr": "تومي ماكسيموف (واندافيجن)",
+      "image": "/art/tommy-wandavision.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Runs around the block in under a second",
+          "ar": "يدور حول الحي في أقل من ثانية"
+        },
+        {
+          "en": "Took the guns from a line of soldiers",
+          "ar": "نزع أسلحة صف من الجنود"
+        },
+        {
+          "en": "Skips years of growing up",
+          "ar": "يقفز فوق سنوات من عمره"
+        },
+        {
+          "en": "Ten years old, a few days after birth",
+          "ar": "في العاشرة بعد أيام من مولده"
+        },
+        {
+          "en": "Cannot leave Westview",
+          "ar": "لا يستطيع مغادرة ويستفيو"
+        }
+      ],
+      "origin": {
+        "en": "Wanda and Vision's son, born in the town she made and never quite apart from it. He ages when he feels like it, turns out fast on Halloween, and shares a room with Billy.",
+        "ar": "ابن واندا وفيجن، وُلد في البلدة التي صنعتها ولا ينفصل عنها. يكبر حين يحلو له، وتظهر سرعته ليلة الهالوين، ويتقاسم غرفته مع بيلي."
+      },
+      "titles": [
+        "wandavision-s1"
+      ],
+      "placement": {
+        "below": "magma"
+      },
+      "related": [
+        {
+          "id": "wiccan",
+          "kind": "ally"
+        },
+        {
+          "id": "scarlet-witch",
+          "kind": "ally"
+        },
+        {
+          "id": "vision",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "quicksilver",
+      "affiliation": [
+        "Avengers"
+      ],
+      "category": "antihero",
+      "nameEn": "Quicksilver (future Avengers)",
+      "nameAr": "كويك سيلفر (منتقمو المستقبل)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6d/Thomas_Shepherd_%28Earth-11051%29_from_Avengers_The_Children%27s_Crusade_-_Young_Avengers_Vol_1_1_0001.jpg/revision/latest?cb=20110504003407",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Superhuman speed, fully grown into",
+          "ar": "سرعة خارقة بلغت تمامها"
+        },
+        {
+          "en": "Reflexes to match",
+          "ar": "ردود فعل بالسرعة نفسها"
+        },
+        {
+          "en": "Carries his uncle's name",
+          "ar": "يحمل اسم خاله"
+        },
+        {
+          "en": "An Avenger, no longer a Young one",
+          "ar": "منتقم، ولم يعد من الصغار"
+        },
+        {
+          "en": "Fights on Kang's side",
+          "ar": "يقاتل في صف كانغ"
+        }
+      ],
+      "origin": {
+        "en": "One way the Young Avengers grow up. After trying to save the Scarlet Witch they went to war with the Avengers and fled into time. Tommy took his uncle's name, and stops Iron Lad from killing Kang (The Children's Crusade: Young Avengers, 2011).",
+        "ar": "هكذا قد يكبر المنتقمون الصغار. حاولوا إنقاذ الساحرة القرمزية فدخلوا حربًا مع المنتقمين وفرّوا عبر الزمن. أخذ تومي اسم خاله، ويمنع آيرون لاد من قتل كانغ (The Children's Crusade: Young Avengers، 2011)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "northstar"
+      },
+      "related": [
+        {
+          "id": "kang",
+          "kind": "ally"
+        },
+        {
+          "id": "hulkling",
+          "kind": "ally"
+        },
+        {
+          "id": "cassie-lang",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
   "modok": [
     {
       "slug": "quantumania",
@@ -16081,6 +16836,51 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "sam-alexander"
       }
+    },
+    {
+      "slug": "zombie",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Zombie Nova",
+      "nameAr": "نوفا الزومبي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a9/Richard_Rider_%28Earth-2149%29_from_Marvel_Zombies_Vol_1_2_0001.jpg/revision/latest?cb=20191205050152",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Keeps his flight and his strength",
+          "ar": "احتفظ بطيرانه وقوته"
+        },
+        {
+          "en": "Feels no pain",
+          "ar": "لا يشعر بالألم"
+        },
+        {
+          "en": "His bite passes the hunger on",
+          "ar": "عضّته تنقل الجوع"
+        },
+        {
+          "en": "Rots, and does not heal",
+          "ar": "يتعفن ولا يشفى"
+        },
+        {
+          "en": "The hunger does the thinking",
+          "ar": "الجوع هو من يفكر"
+        }
+      ],
+      "origin": {
+        "en": "Nova saw Spider-Man turn before almost anyone and got away. He fought beside Thor and joined Nick Fury's last stand, until Ms. Marvel bit him. Later he flew at the Silver Surfer with the rest of the horde (Marvel Zombies, 2005).",
+        "ar": "رأى نوفا سبايدر مان بعد إصابته قبل غيره تقريبًا ونجا. قاتل إلى جانب ثور وانضم إلى آخر مقاومة قادها نيك فيوري، إلى أن عضّته مِس مارفل. ثم هاجم سيلفر سيرفر مع بقية القطيع (Marvel Zombies، 2005)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "ronan"
+      },
+      "related": [
+        {
+          "id": "silver-surfer",
+          "kind": "enemy"
+        }
+      ]
     },
   ],
   "rogue": [
