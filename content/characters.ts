@@ -17435,6 +17435,8 @@ const smallScreen: CharacterDraft[] = [
     nameEn: "Sunspot",
     nameAr: "صنسبوت",
     aliases: ["Sunspot", "Roberto da Costa", "Bobby da Costa"],
+    /* In the first season too, though only his mother is credited there. */
+    alsoIn: ["x-men-97"],
     category: "hero",
     affiliation: ["New Mutants", "Avengers", "X-Force", "X-Men", "Hellfire Club", "New Mutants: 2020 film", "New Mutants: Founders"],
     universe: ["fox"],

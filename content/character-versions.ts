@@ -1958,7 +1958,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "wandavision-s1"
       ],
       "placement": {
-        "below": "magma"
+        "below": "velocidad"
       },
       "related": [
         {
@@ -2027,6 +2027,902 @@ const drafts: Record<string, VersionDraft[]> = {
         {
           "id": "cassie-lang",
           "kind": "ally"
+        }
+      ]
+    }
+  ],
+  "black-knight": [
+    {
+      "slug": "proctor",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Proctor",
+      "nameAr": "بروكتور",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ec/Dane_Whitman_%28Earth-374%29_from_Avengers_Assemble_Vol_1_1_0001.jpg/revision/latest?cb=20161029190957",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "An Eternal's bond remade his body",
+          "ar": "غيّرت رابطة مع أبدية جسده"
+        },
+        {
+          "en": "Lifts about ten tons",
+          "ar": "يرفع نحو عشرة أطنان"
+        },
+        {
+          "en": "Reads minds and unbalances them",
+          "ar": "يقرأ العقول ويفقدها اتزانها"
+        },
+        {
+          "en": "Beams from his eyes",
+          "ar": "أشعة من عينيه"
+        },
+        {
+          "en": "Teleports, and reshapes matter",
+          "ar": "ينتقل آنيًا ويحوّل المادة"
+        },
+        {
+          "en": "Gave in to the Ebony Blade's curse",
+          "ar": "استسلم للعنة نصل الأبنوس"
+        }
+      ],
+      "origin": {
+        "en": "A Dane Whitman whose Sersi grew tired of him. The bond between them and the curse of his sword made him something close to an Eternal, and he now crosses from world to world killing every Sersi he finds (Avengers #344, 1992).",
+        "ar": "دين ويتمان آخر ملّت منه سيرسي في عالمه. جعلته الرابطة بينهما ولعنة سيفه قريبًا من الأبديين، وهو يعبر من عالم إلى عالم ليقتل كل سيرسي يجدها (Avengers، العدد 344، 1992)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "sersi"
+      },
+      "related": [
+        {
+          "id": "sersi",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Ultimate Black Knight",
+      "nameAr": "ألتيميت الفارس الأسود",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d7/Dane_Whitman_%28Earth-1610%29_from_Ultimate_Comics_Ultimates_Vol_1_24_001.jpg/revision/latest?cb=20130307201659",
+      "species": "Cyborg",
+      "powers": [
+        {
+          "en": "A machine body with a man inside",
+          "ar": "جسد آلي بداخله إنسان"
+        },
+        {
+          "en": "Energy blade that cut Iron Man's armour",
+          "ar": "نصل طاقة شقّ درع آيرون مان"
+        },
+        {
+          "en": "Beams from his hands",
+          "ar": "أشعة من يديه"
+        },
+        {
+          "en": "Needs no air: fought on the Moon",
+          "ar": "لا يحتاج إلى هواء: قاتل على القمر"
+        },
+        {
+          "en": "Too unstable to be sent out",
+          "ar": "أخطر من أن يُرسل في مهمة"
+        }
+      ],
+      "origin": {
+        "en": "A Marine who saved his squad in Baghdad and lost the use of his body. Nick Fury rebuilt him for a secret West Coast team, thought better of it, and left him in a tube until California let him out.",
+        "ar": "جندي من مشاة البحرية أنقذ فرقته في بغداد وفقد القدرة على تحريك جسده. أعاد نيك فيوري بناءه لفريق سري في الساحل الغربي، ثم تراجع وتركه في أنبوب إلى أن أخرجته كاليفورنيا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "mainframe"
+      },
+      "related": [
+        {
+          "id": "nick-fury",
+          "kind": "enemy"
+        },
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "thor",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "sir-percy",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Sir Percy of Scandia",
+      "nameAr": "السير بيرسي من سكانديا",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/14/Percival_of_Scandia_%28Earth-616%29_from_Mystic_Arcana_Black_Knight_Vol_1_1_001.jpg/revision/latest?cb=20260107151222",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "The first to carry the Ebony Blade",
+          "ar": "أول من حمل نصل الأبنوس"
+        },
+        {
+          "en": "The finest sword in Camelot",
+          "ar": "أبرع سيّاف في كاميلوت"
+        },
+        {
+          "en": "Armour that no common weapon can pierce",
+          "ar": "درع لا يخترقه سلاح عادي"
+        },
+        {
+          "en": "While he holds the blade, he comes back",
+          "ar": "ما دام النصل في يده يعود من الموت"
+        },
+        {
+          "en": "Plays the coward so nobody suspects",
+          "ar": "يتظاهر بالجبن كي لا يشك فيه أحد"
+        }
+      ],
+      "origin": {
+        "en": "King Arthur's court knew Percy as a fop with a lute. Merlin knew him as the Black Knight, and gave him a sword cut from a fallen star to keep Mordred off the throne. Every Black Knight since is of his blood (Black Knight #1, 1955).",
+        "ar": "عرفه بلاط الملك آرثر متأنقًا يعزف العود. أما ميرلين فعرفه فارسًا أسود، وأعطاه سيفًا من نجم ساقط ليحمي العرش من موردريد. وكل فارس أسود بعده من دمه (Black Knight، العدد 1، 1955)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "white-tiger"
+      },
+      "related": []
+    },
+    {
+      "slug": "jacks-chopra",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Black Knight (Jacks Chopra)",
+      "nameAr": "الفارس الأسود (جاكس تشوبرا)",
+      "image": "/art/black-knight-jacks.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Shares the Ebony Blade with Dane",
+          "ar": "تتقاسم نصل الأبنوس مع دين"
+        },
+        {
+          "en": "The blade brought her back once",
+          "ar": "أعادها النصل من الموت مرة"
+        },
+        {
+          "en": "Magic breaks on its edge",
+          "ar": "ينكسر السحر على حدّه"
+        },
+        {
+          "en": "Can wake a power in others for an hour",
+          "ar": "توقظ في غيرها قوة تدوم ساعة"
+        },
+        {
+          "en": "Knows the legends better than he does",
+          "ar": "تعرف الأساطير أكثر منه"
+        }
+      ],
+      "origin": {
+        "en": "A scholar who came to Dane's castle to argue that Camelot never existed, and cut her hand on the proof. The sword is too much for one person, so the two of them take turns (Curse of the Ebony Blade, 2021).",
+        "ar": "باحثة جاءت إلى قلعة دين لتثبت أن كاميلوت لم توجد قط، فجرحت يدها بالدليل. السيف أثقل من أن يحمله شخص واحد، لذلك يتناوبان عليه (Curse of the Ebony Blade، 2021)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "davos"
+      },
+      "related": [
+        {
+          "id": "elsa-bloodstone",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "nathan-garrett",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Black Knight (Nathan Garrett)",
+      "nameAr": "الفارس الأسود (نيثان غاريت)",
+      "image": "/art/black-knight-garrett.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "A lance that melts steel at fifty feet",
+          "ar": "رمح يذيب الفولاذ من خمسة عشر مترًا"
+        },
+        {
+          "en": "It fires force blasts, bolts and cables",
+          "ar": "يطلق قذائف وصواعق وأسلاكًا"
+        },
+        {
+          "en": "Rides a winged horse he bred himself",
+          "ar": "يمتطي حصانًا مجنحًا هندسه بنفسه"
+        },
+        {
+          "en": "Chainmail that stops a .45",
+          "ar": "زرد يوقف الرصاص"
+        },
+        {
+          "en": "The Ebony Blade refused him",
+          "ar": "رفضه نصل الأبنوس"
+        }
+      ],
+      "origin": {
+        "en": "Dane's uncle, and the reason Dane wears the name. Unable to draw the family sword, the professor built his own weapons and joined Baron Zemo's Masters of Evil. Dying, he asked his nephew to do better (Tales to Astonish #52, 1964).",
+        "ar": "خال دين، وهو سبب حمله هذا الاسم. عجز الأستاذ عن سلّ سيف العائلة، فصنع أسلحته بنفسه وانضم إلى أسياد الشر بقيادة البارون زيمو. وعند موته طلب من ابن أخته أن يكون أفضل منه (Tales to Astonish، العدد 52، 1964)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "phil-urich"
+      },
+      "related": [
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "eternals",
+      "affiliation": [],
+      "category": "supporting",
+      "nameEn": "Dane Whitman (Eternals)",
+      "nameAr": "دين ويتمان (الأبديون)",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2e/Black_Knight_Character_Poster.jpg/revision/latest?cb=20231021144043",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "No powers, and no sword in his hand yet",
+          "ar": "لا قوى له، ولا سيف في يده بعد"
+        },
+        {
+          "en": "Teaches at the Natural History Museum",
+          "ar": "يدرّس في متحف التاريخ الطبيعي"
+        },
+        {
+          "en": "Comes from a family with a long history",
+          "ar": "من عائلة لها تاريخ طويل"
+        },
+        {
+          "en": "Asks why nobody stopped Thanos",
+          "ar": "يسأل لماذا لم يوقف أحد ثانوس"
+        }
+      ],
+      "origin": {
+        "en": "A London museum teacher who thinks his girlfriend might be a wizard. She is seven thousand years old, and he takes it well. His own family has been hiding something too.",
+        "ar": "معلم في متحف بلندن يظن أن حبيبته قد تكون ساحرة. عمرها سبعة آلاف عام، ويتقبل الأمر بهدوء. وعائلته هي الأخرى تخفي شيئًا."
+      },
+      "titles": [
+        "eternals"
+      ],
+      "placement": {
+        "below": "erik-selvig"
+      },
+      "related": [
+        {
+          "id": "sersi",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
+  "sunspot": [
+    {
+      "slug": "reignfire",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Reignfire",
+      "nameAr": "رينفاير",
+      "image": "/art/reignfire.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "All of Sunspot's strength and fire",
+          "ar": "كل قوة صنسبوت وناره"
+        },
+        {
+          "en": "Lifts fifty tons",
+          "ar": "يرفع خمسين طنًا"
+        },
+        {
+          "en": "Can take over Roberto from far away",
+          "ar": "يسيطر على روبرتو من بعيد"
+        },
+        {
+          "en": "Drains the heat out of a body",
+          "ar": "يسحب الحرارة من الأجساد"
+        },
+        {
+          "en": "Melts bullets before they land",
+          "ar": "يذيب الرصاص قبل أن يصيبه"
+        }
+      ],
+      "origin": {
+        "en": "A laboratory culture that was given Roberto's cells and grew into a copy of him, with his memories and none of his doubts. He took over the Mutant Liberation Front, and for a while X-Force believed he was Roberto (X-Force #26, 1993).",
+        "ar": "عيّنة مختبر حُقنت بخلايا روبرتو فنمت نسخة منه، بذكرياته ومن دون شكوكه. تولى قيادة جبهة تحرير المتحوّلين، وظن فريق إكس فورس زمنًا أنه روبرتو نفسه (X-Force، العدد 26، 1993)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "ebony-maw"
+      },
+      "related": [
+        {
+          "id": "cable",
+          "kind": "enemy"
+        },
+        {
+          "id": "cannonball",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "age-of-apocalypse",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Sunspot (Age of Apocalypse)",
+      "nameAr": "صنسبوت (عصر أبوكاليبس)",
+      "image": "/art/sunspot-age-of-apocalypse.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Absorbs energy and turns it to strength",
+          "ar": "يمتص الطاقة ويحوّلها إلى قوة"
+        },
+        {
+          "en": "Drank from the M'Kraan Crystal itself",
+          "ar": "امتص من بلورة مكران نفسها"
+        },
+        {
+          "en": "Held off the Shi'ar's warriors",
+          "ar": "صدّ محاربي الشيعار"
+        },
+        {
+          "en": "No limit to what he takes in",
+          "ar": "لا حدّ لما يمتصه"
+        },
+        {
+          "en": "His body has one",
+          "ar": "أما جسده فله حدّ"
+        }
+      ],
+      "origin": {
+        "en": "One of Gambit's thieves, sent across the galaxy to steal a piece of the crystal that holds reality together. Somebody had to keep an army back while the others worked (Gambit and the X-Ternals, 1995).",
+        "ar": "أحد لصوص غامبيت، أُرسل عبر المجرة ليسرق قطعة من البلورة التي تمسك الواقع. وكان لا بد من شخص يصدّ جيشًا بينما يعمل الآخرون (Gambit and the X-Ternals، 1995)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "stepford-cuckoos"
+      },
+      "related": [
+        {
+          "id": "gambit",
+          "kind": "ally"
+        },
+        {
+          "id": "jubilee",
+          "kind": "ally"
+        },
+        {
+          "id": "apocalypse",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "x-men-97",
+      "affiliation": [
+        "X-Men"
+      ],
+      "category": "hero",
+      "nameEn": "Sunspot (X-Men '97)",
+      "nameAr": "صنسبوت (إكس مِن '97)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/af/Roberto_Da_Costa_from_X-Men_%2797_001.jpg/revision/latest?cb=20260911153620",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Stores sunlight and burns it as strength",
+          "ar": "يخزّن ضوء الشمس ويحرقه قوة"
+        },
+        {
+          "en": "Throws orbs of white-hot plasma",
+          "ar": "يقذف كرات من بلازما بيضاء متوهجة"
+        },
+        {
+          "en": "Flies, but steers badly",
+          "ar": "يطير، لكنه لا يحسن التوجيه"
+        },
+        {
+          "en": "Can light one hand or his whole body",
+          "ar": "يشعل يده وحدها أو جسده كله"
+        },
+        {
+          "en": "Heir to a fortune",
+          "ar": "وريث ثروة"
+        }
+      ],
+      "origin": {
+        "en": "The first person the X-Men rescue in the new series, and the least grateful. Rich, funny and terrified that his mother will find out what he is, he slowly becomes Jubilee's reason to stay.",
+        "ar": "أول من ينقذه فريق إكس مِن في المسلسل الجديد، وأقلهم امتنانًا. ثري وظريف ويخشى أن تعرف أمه حقيقته، ويصير شيئًا فشيئًا سبب بقاء جوبيلي."
+      },
+      "titles": [
+        "x-men-97",
+        "x-men-97-s2",
+        "x-men-97-s3"
+      ],
+      "placement": {
+        "below": "magma"
+      },
+      "related": [
+        {
+          "id": "jubilee",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Ultimate Sunspot",
+      "nameAr": "ألتيميت صنسبوت",
+      "image": "/art/sunspot-ultimate.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Plasma blasts from both hands",
+          "ar": "قذائف بلازما من كلتا يديه"
+        },
+        {
+          "en": "Flies on the heat he gives off",
+          "ar": "يطير على الحرارة التي يطلقها"
+        },
+        {
+          "en": "Blasts that hit like a fist",
+          "ar": "دفعات تضرب كقبضة"
+        },
+        {
+          "en": "Runs on sunlight",
+          "ar": "يستمد طاقته من ضوء الشمس"
+        },
+        {
+          "en": "Not known for super strength here",
+          "ar": "لم تُعرف له هنا قوة خارقة"
+        }
+      ],
+      "origin": {
+        "en": "A vigilante from Harlem who looked at the X-Men's mansion and saw people hiding from the mutants who could not afford one. He later joins Emma Frost's Academy of Tomorrow.",
+        "ar": "مقاتل شوارع من هارلم نظر إلى قصر إكس مِن فرأى أناسًا يختبئون عن متحوّلين لا يملكون مثله. ثم ينضم إلى أكاديمية الغد التي أسستها إيما فروست."
+      },
+      "titles": [],
+      "placement": {
+        "below": "rictor"
+      },
+      "related": [
+        {
+          "id": "emma-frost",
+          "kind": "ally"
+        },
+        {
+          "id": "magneto",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "days-of-future-past",
+      "affiliation": [
+        "X-Men",
+        "X-Men: Fox films"
+      ],
+      "category": "hero",
+      "nameEn": "Sunspot (Days of Future Past)",
+      "nameAr": "صنسبوت (أيام المستقبل الماضي)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/76/Roberto_DaCosta_%28Earth-41578%29_from_X-Men_Days_of_Future_Past_%28film%29_0001.jpg/revision/latest?cb=20180719165653",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Covers his whole body in fire",
+          "ar": "يكسو جسده كله بالنار"
+        },
+        {
+          "en": "Throws it in long blasts",
+          "ar": "يطلقها دفعات طويلة"
+        },
+        {
+          "en": "Flies while burning",
+          "ar": "يطير وهو مشتعل"
+        },
+        {
+          "en": "Charges Bishop's gun with his heat",
+          "ar": "يشحن سلاح بيشوب بحرارته"
+        },
+        {
+          "en": "Fights Sentinels that learn his power",
+          "ar": "يقاتل سنتينلز تتعلم قوته"
+        }
+      ],
+      "origin": {
+        "en": "One of the last free mutants in a ruined 2023. His job is to buy time: every minute he keeps the Sentinels busy, Kitty can send somebody's mind further back.",
+        "ar": "أحد آخر المتحوّلين الأحرار في عام 2023 مدمّر. مهمته كسب الوقت: ففي كل دقيقة يشغل فيها السنتينلز تستطيع كيتي أن ترسل عقلًا إلى الماضي."
+      },
+      "titles": [
+        "x-men-days-of-future-past"
+      ],
+      "placement": {
+        "below": "karma"
+      },
+      "related": [
+        {
+          "id": "bishop",
+          "kind": "ally"
+        },
+        {
+          "id": "blink",
+          "kind": "ally"
+        },
+        {
+          "id": "kitty-pryde",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "the-new-mutants",
+      "affiliation": [
+        "New Mutants",
+        "New Mutants: 2020 film"
+      ],
+      "category": "hero",
+      "nameEn": "Roberto da Costa (The New Mutants)",
+      "nameAr": "روبرتو دا كوستا (المتحولون الجدد)",
+      "image": "/art/sunspot-new-mutants.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Burns with the heat of the sun",
+          "ar": "يحترق بحرارة الشمس"
+        },
+        {
+          "en": "Stronger and tougher while he burns",
+          "ar": "يزداد قوة وصلابة وهو مشتعل"
+        },
+        {
+          "en": "Projects the fire outward",
+          "ar": "يطلق النار إلى الخارج"
+        },
+        {
+          "en": "It comes when he lets somebody close",
+          "ar": "تظهر حين يقترب منه أحد"
+        },
+        {
+          "en": "Tells the others he has no control",
+          "ar": "يقول للآخرين إنه لا يسيطر عليها"
+        }
+      ],
+      "origin": {
+        "en": "A rich boy from Brazil who burned the girl he loved, and jokes so that nobody asks. He is locked in a hospital with four others who have each done something they will not talk about.",
+        "ar": "فتى ثري من البرازيل أحرق الفتاة التي أحبها، ويمزح كي لا يسأله أحد. وهو محبوس في مستشفى مع أربعة آخرين فعل كل منهم شيئًا لا يتحدث عنه."
+      },
+      "titles": [
+        "the-new-mutants"
+      ],
+      "placement": {
+        "below": "cannonball"
+      },
+      "related": [
+        {
+          "id": "magik",
+          "kind": "ally"
+        },
+        {
+          "id": "cannonball",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "evolution",
+      "affiliation": [
+        "New Mutants",
+        "X-Men"
+      ],
+      "category": "hero",
+      "nameEn": "Sunspot (X-Men: Evolution)",
+      "nameAr": "صنسبوت (إكس مِن: التطوّر)",
+      "image": "/art/sunspot-evolution.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Turns sunlight into strength",
+          "ar": "يحوّل ضوء الشمس إلى قوة"
+        },
+        {
+          "en": "Flies",
+          "ar": "يطير"
+        },
+        {
+          "en": "Goes black with fire around the edges",
+          "ar": "يسودّ وتحيط به النار"
+        },
+        {
+          "en": "No good without the sun",
+          "ar": "لا نفع له من دون الشمس"
+        },
+        {
+          "en": "Overdoes every assignment",
+          "ar": "يبالغ في كل مهمة"
+        }
+      ],
+      "origin": {
+        "en": "One of the younger class at Xavier's mansion, and the only one who signs up for extra credit. He goes on field trips with Beast and tries harder than anyone asked him to.",
+        "ar": "من الصف الأصغر في قصر إكزافيير، والوحيد الذي يسجّل لنيل درجات إضافية. يخرج في رحلات مع بيست ويجتهد أكثر مما طُلب منه."
+      },
+      "titles": [
+        "x-men-evolution"
+      ],
+      "placement": {
+        "below": "rockslide"
+      },
+      "related": [
+        {
+          "id": "beast",
+          "kind": "ally"
+        },
+        {
+          "id": "wolfsbane",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
+  "spider-man-2099": [
+    {
+      "slug": "comics",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Miguel O'Hara of the comics",
+      "nameAr": "ميغيل أوهارا في القصص المصوّرة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/86/Spider-Man_2099_Vol_2_3_Textless.jpg/revision/latest?cb=20140617165308",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Lifts about ten tons",
+          "ar": "يرفع نحو عشرة أطنان"
+        },
+        {
+          "en": "Eyes so quick that a blur stands still",
+          "ar": "عينان سريعتان يثبت أمامهما كل خاطف"
+        },
+        {
+          "en": "Talons that open cinder block",
+          "ar": "مخالب تشقّ الطوب"
+        },
+        {
+          "en": "Fangs with a paralysing venom",
+          "ar": "أنياب بسمّ يشلّ"
+        },
+        {
+          "en": "Webbing from his own forearms",
+          "ar": "شباك من ساعديه نفسيهما"
+        },
+        {
+          "en": "No spider-sense: he has to look",
+          "ar": "بلا حاسة عنكبوت: عليه أن ينظر"
+        }
+      ],
+      "origin": {
+        "en": "Alchemax drugged its best geneticist so that he could not quit. He tried to write the addiction out of his body, and a jealous colleague changed the settings. He has been bringing the company down ever since (Spider-Man 2099 #1, 1992).",
+        "ar": "خدّرت شركة ألكيماكس أبرع علماء الوراثة لديها كي لا يستقيل. حاول أن يمحو الإدمان من جسده، فغيّر زميل حاسد الإعدادات. ومنذ ذلك الحين وهو يسعى إلى إسقاط الشركة (Spider-Man 2099، العدد 1، 1992)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "fat-cobra"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "shattered-dimensions",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Spider-Man 2099 (Shattered Dimensions)",
+      "nameAr": "سبايدر مان 2099 (شاترد دايمنشنز)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/cc/Miguel_O%27Hara_%28Earth-68926%29_from_Spider-Man_Shattered_Dimensions_006.jpg/revision/latest?cb=20190615132804",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Lifts about thirty tons in the games",
+          "ar": "يرفع نحو ثلاثين طنًا في الألعاب"
+        },
+        {
+          "en": "Slows the world to a crawl and moves",
+          "ar": "يبطئ العالم من حوله ويتحرك"
+        },
+        {
+          "en": "Leaves a decoy where he was standing",
+          "ar": "يترك خلفه طيفًا يخدع خصمه"
+        },
+        {
+          "en": "A spider-sense lent by Madame Web",
+          "ar": "حاسة عنكبوت منحته إياها مدام ويب"
+        },
+        {
+          "en": "Free-falls between towers for fun",
+          "ar": "يهوي بين الأبراج مستمتعًا"
+        }
+      ],
+      "origin": {
+        "en": "One of four Spider-Men Madame Web calls on when a tablet breaks and its pieces scatter across worlds. In Edge of Time he sees Peter Parker's death coming, a century too late, and tries to stop it anyway (2010 and 2011).",
+        "ar": "واحد من أربعة سبايدر مان تستدعيهم مدام ويب حين ينكسر لوح وتتناثر قطعه بين العوالم. وفي Edge of Time يرى موت بيتر باركر قادمًا، متأخرًا قرنًا كاملًا، ويحاول منعه رغم ذلك (2010 و2011)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "spider-man-2099"
+      },
+      "related": [
+        {
+          "id": "madame-web",
+          "kind": "ally"
+        },
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "poison",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Poison",
+      "nameAr": "بويزن",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/17/Miguel_O%27Hara_%28Earth-32214%29_and_Poison_%28Symbiote%29_%28Earth-32214%29_from_Spider-Man_Unlimited_%28video_game%29_001.jpg/revision/latest?cb=20250911092444",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "All of Miguel's strength and speed",
+          "ar": "كل قوة ميغيل وسرعته"
+        },
+        {
+          "en": "A symbiote over it, changing its shape",
+          "ar": "فوقها سيمبيوت يبدّل شكله"
+        },
+        {
+          "en": "Senses danger before it lands",
+          "ar": "يستشعر الخطر قبل وقوعه"
+        },
+        {
+          "en": "Wants revenge for his brother Venom",
+          "ar": "يريد الثأر لأخيه فينوم"
+        },
+        {
+          "en": "Loud sound tears him apart",
+          "ar": "يمزّقه الصوت العالي"
+        }
+      ],
+      "origin": {
+        "en": "The youngest son of a symbiote shogun, and Miguel is what he wears. With Carnage he breaks into the Parkers' house and takes their daughter. Peter wins, and lets him live (Spider-Man Unlimited, the 2014 game).",
+        "ar": "الابن الأصغر لشوغن من السيمبيوت، وميغيل هو الجسد الذي يرتديه. يقتحم مع كارنج منزل آل باركر ويخطف ابنتهم. ينتصر بيتر ويتركه حيًا (لعبة Spider-Man Unlimited، 2014)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "riot"
+      },
+      "related": [
+        {
+          "id": "carnage",
+          "kind": "ally"
+        },
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate-spider-man",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Spider-Man 2099 (Ultimate Spider-Man series)",
+      "nameAr": "سبايدر مان 2099 (مسلسل ألتيميت سبايدر مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/32/Miguel_O%27Hara_%28Earth-15321%29_from_Ultimate_Spider-Man_%28animated_series%29_Season_3_9_001.png/revision/latest?cb=20170109020029",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Strength, speed and reflexes of a spider",
+          "ar": "قوة العنكبوت وسرعته وردود فعله"
+        },
+        {
+          "en": "Has a spider-sense here",
+          "ar": "له هنا حاسة عنكبوت"
+        },
+        {
+          "en": "Organic webbing",
+          "ar": "شباك عضوية"
+        },
+        {
+          "en": "Glides between the towers of 2099",
+          "ar": "ينزلق بين أبراج 2099"
+        },
+        {
+          "en": "About to give the whole thing up",
+          "ar": "على وشك أن يترك كل هذا"
+        }
+      ],
+      "origin": {
+        "en": "He made himself a Spider-Man to copy a legend, and found there is always another crook. Then the legend, a teenager who will not stop talking, falls into his century chasing the Green Goblin.",
+        "ar": "جعل نفسه سبايدر مان ليقلّد أسطورة، فاكتشف أن المجرمين لا ينتهون. ثم تسقط الأسطورة نفسها في قرنه، مراهقًا لا يكفّ عن الكلام ويطارد غرين غوبلن."
+      },
+      "titles": [
+        "ultimate-spider-man"
+      ],
+      "placement": {
+        "below": "spider-rex"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "timestorm",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Spider-Man 2099 (Timestorm)",
+      "nameAr": "سبايدر مان 2099 (عاصفة الزمن)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0f/Miguel_O%27Hara_%28Earth-96099%29_from_Timestorm_2009_2099_Vol_1_3_001.jpg/revision/latest?cb=20110304060425",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "A teenager on his first night out",
+          "ar": "مراهق في ليلته الأولى"
+        },
+        {
+          "en": "Spider strength, talons and webbing",
+          "ar": "قوة عنكبوت ومخالب وشباك"
+        },
+        {
+          "en": "A spider-sense, unlike the original",
+          "ar": "له حاسة عنكبوت بخلاف الأصل"
+        },
+        {
+          "en": "Does not heal the way the original does",
+          "ar": "لا يشفى كما يشفى الأصل"
+        },
+        {
+          "en": "Still finding out what he can do",
+          "ar": "ما زال يكتشف قدراته"
+        }
+      ],
+      "origin": {
+        "en": "A storm in time rewrites 2099, and Miguel gets his powers at school instead of in a laboratory. His first job as Spider-Man is to pull the first one out of the Scorpion's claws (Timestorm 2009–2099, 2009).",
+        "ar": "تعيد عاصفة زمنية كتابة عام 2099، فينال ميغيل قدراته وهو في المدرسة لا في المختبر. وأول مهمة له أن ينتزع سبايدر مان الأول من مخالب سكوربيون (Timestorm 2009–2099، 2009)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "spider-punk"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "scorpion",
+          "kind": "enemy"
         }
       ]
     }

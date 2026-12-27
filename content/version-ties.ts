@@ -478,4 +478,8 @@ export const VERSION_TIES: string[][] = [
     "gwen-stacy/original",
     "mary-jane-watson/kirsten-dunst",
   ],
+  [
+    "spider-man-2099/shattered-dimensions",
+    "spider-man/six-arms",
+  ],
 ];

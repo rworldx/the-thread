@@ -45,6 +45,17 @@ export const VERSION_NAMES: Record<
   kaine: { person: ["Kaine Parker"] },
   "dylan-brock": { person: ["Dylan Brock"] },
   "j-jonah-jameson": { person: [] },
+  "black-knight": {
+    person: ["Dane Whitman", "Black Knight"],
+    only: {
+      "sir-percy": ["Percival of Scandia", "Black Knight"],
+      "jacks-chopra": ["Jackie Chopra"],
+      "nathan-garrett": [],
+      eternals: [],
+    },
+  },
+  sunspot: { person: ["Roberto da Costa", "Sunspot"], only: { reignfire: [] } },
+  "spider-man-2099": { person: ["Miguel O'Hara", "Spider-Man 2099"] },
   havok: { person: ["Alex Summers", "Havok"], only: { evolution: ["Alex Masters"] } },
   "man-thing": { person: ["Ted Sallis", "Man-Thing"] },
   "werewolf-by-night": {
