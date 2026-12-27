@@ -251,7 +251,8 @@ describe("C. the character corpus", () => {
     // for them, gave thirteen characters their first title.
     // 259: Bob, Agent of Hydra is Deadpool's Bob, and the Technarch Warlock is
     // the X-Men cartoon's. Both had been given to somebody else.
-    expect(offScreen).toHaveLength(259);
+    // 257: Jemiah and Nezarr make stars in Eternals, uncredited.
+    expect(offScreen).toHaveLength(257);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);

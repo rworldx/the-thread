@@ -7943,15 +7943,16 @@ const abstracts: CharacterDraft[] = [
     nameEn: "The Watchers",
     nameAr: "المُراقبون",
     aliases: ["The Watchers"],
-    /* GUARDIANS VOL 2, AND NOT WHAT IF. No cast list carries a race, so both
-       of this record's appearances have to be stated by hand -- and only one
-       of them is real. What If is UATU'S: he narrates it and is credited in
-       all three seasons as "The Watcher (voice)", and the rest of his kind
-       are never on screen in it. What the race is in is the asteroid, where a
-       circle of them sits listening to a man tell stories. That line used to
-       live on Uatu's record as a stand-in, because this one did not exist
-       yet; it lives here now, and he keeps What If. */
-    alsoIn: ["guardians-of-the-galaxy-vol-2"],
+    /* GUARDIANS VOL 2, AND WHAT IF SEASON 3 ONLY. No cast list carries a race,
+       so both of this record's appearances have to be stated by hand. The
+       first two seasons of What If are UATU'S: he narrates and is credited as
+       "The Watcher (voice)", and none of his kind is on screen with him. The
+       third puts him on trial before three of them, credited by title and not
+       as Watchers: the Eminence, the Executioner and the Incarnate. In the
+       Guardians film it is the asteroid, where a circle of them sits listening
+       to a man tell stories. That line used to live on Uatu's record as a
+       stand-in, because this one did not exist yet; it lives here now. */
+    alsoIn: ["guardians-of-the-galaxy-vol-2", "what-if-s3"],
     category: "supporting",
     affiliation: ["Cosmic entities"],
     universe: ["animation"],
@@ -8102,7 +8103,11 @@ const abstracts: CharacterDraft[] = [
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
-    alsoIn: ["the-super-hero-squad-show"],
+    /* The villain at the end of the 2016 Doctor Strange, and TMDB credits
+       nobody for him there. Benedict Cumberbatch played him by motion capture, with his voice
+       blended into another actor's, and is credited as Strange alone. Scott
+       Derrickson confirmed it to Empire. */
+    alsoIn: ["the-super-hero-squad-show", "doctor-strange"],
     category: "villain",
     affiliation: ["Magic", "Gods", "Cosmic entities"],
     universe: ["mcu", "legacy"],
@@ -8206,7 +8211,10 @@ const celestials: CharacterDraft[] = [
       ar: "السماوي المزروع في باطن الأرض. الكوكب بيضته، وكل ما يحيا عليه هو ما يحتاجه ليفقس، وقد أُرسل الأزليون كي لا يقطع ذلك شيء.",
     },
     /* The Celestial emerging from the ocean is the whole ending. No actor, so no credit. */
-    alsoIn: ["eternals"],
+    /* Brave New World is fought over his body: Celestial Island is what Sersi
+       left standing in the Indian Ocean, and the adamantium is mined from it.
+       Dead, but him, which a statue or a mural of a cosmic being is not. */
+    alsoIn: ["eternals", "captain-america-brave-new-world"],
     related: [
       { id: "arishem", kind: "family" },
       { id: "sersi", kind: "enemy" },
@@ -8311,6 +8319,10 @@ const celestials: CharacterDraft[] = [
       en: "The Celestial who takes what the Gatherer collects and works out what it could become. Every verdict passed on a world begins as one of his findings.",
       ar: "السماوي الذي يتسلّم ما يجمعه جامينون الجامع ويستنتج ما يمكن أن يصير إليه. كل حكم يصدر على عالم يبدأ نتيجةً من نتائجه.",
     },
+    /* Making stars in the vision Arishem shows Sersi. Entirely CGI and never
+       named aloud, so there is no credit: the MCU wiki, going by his look,
+       and Screen Rant both name him. */
+    alsoIn: ["eternals"],
     related: [{ id: "arishem", kind: "family" }],
   },
   {
@@ -8345,6 +8357,10 @@ const celestials: CharacterDraft[] = [
       en: "The Celestial who turns the analysis into a number. Whether a planet is worth keeping is, at the end of the process, an arithmetic question, and he is the one who answers it.",
       ar: "السماوي الذي يحوّل التحليل إلى رقم. فاستحقاق كوكب للبقاء يصبح في نهاية المطاف مسألة حساب، وهو من يتولى الإجابة عنها.",
     },
+    /* Making stars in the vision Arishem shows Sersi. Entirely CGI and never
+       named aloud, so there is no credit: the MCU wiki, going by his look,
+       and Screen Rant both name him. */
+    alsoIn: ["eternals"],
     related: [{ id: "arishem", kind: "family" }],
   },
   {
