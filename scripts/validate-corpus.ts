@@ -12,6 +12,7 @@
 import { titles, syncSummary } from "../content/build";
 import { titles as authored } from "../content/titles";
 import { validateAuthoring, validateCorpus } from "../lib/validate";
+import { idleExclusions } from "../lib/characters";
 import { essentialsOrder, pathTo, releaseOrder, topoSort } from "../lib/graph";
 
 // Authored-layer rules run against titles.ts, not the merge: by the time nodes
@@ -43,6 +44,15 @@ console.log(`  release order   ${release.length}`);
 console.log(`  topological     ${topo.length}`);
 console.log(`  essentials      ${spine.length}  (${spine[0]?.id} → ${spine.at(-1)?.id})`);
 console.log(`  editor's notes  ${titles.filter((t) => t.editorNote).length}`);
+
+/* A warning, never a failure: see `idleExclusions`. On GitHub the `::warning`
+   form puts it on the run's own page, where a line in a log would be lost. */
+for (const { id, titleId } of idleExclusions) {
+  const message =
+    `${id} is kept out of ${titleId}, but no credit there matches it any more. ` +
+    `Harmless, and it still guards against the credit coming back.`;
+  console.log(process.env.GITHUB_ACTIONS ? `::warning::${message}` : `  idle notIn      ${message}`);
+}
 
 /**
  * Editorial cost of every detour, printed on every CI run.

@@ -54,10 +54,10 @@ describe("C. the character corpus", () => {
 
   /**
    * C27b The sync refreshes the cast every night, and an unreleased title's
-   * credits come and go. Losing the one Nomad is kept off must not stop it;
-   * losing one on a title that is out still must.
+   * credits come and go. Losing the one Nomad is kept off is not news; losing
+   * one on a title that is out is, and `npm run validate` says so.
    */
-  it("C27b an exclusion only goes stale once its title is out", () => {
+  it("C27b an exclusion is only reported idle once its title is out", () => {
     const rules = new Map([["nomad", new Set(["upcoming", "released"])]]);
     const out = (id: string) => id === "released";
     expect(staleExclusions(rules, new Set(), out)).toEqual([
@@ -83,7 +83,7 @@ describe("C. the character corpus", () => {
 
   /**
    * C27 An exclusion is a claim that a specific credit is somebody else, and
-   * the build throws if one stops matching. This covers the other half: that
+   * `npm run validate` warns if one stops matching. This covers the other half: that
    * it names a real title, and that the appearance it removes is really gone.
    */
   it("C27 every notIn names a real title and actually removes it", () => {

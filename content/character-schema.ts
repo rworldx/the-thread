@@ -362,10 +362,11 @@ export const CharacterSource = z.object({
    * five true ones.
    *
    * So this names the titles where the word is a different person. It is the
-   * narrowest possible statement — one character, one title — and it CANNOT
-   * rot: an entry that stops matching throws at build time rather than quietly
-   * doing nothing, the same rule the poster-wall swaps run under. A title that
-   * is not out yet is the one exception, because its credits still change.
+   * narrowest possible statement — one character, one title — and it
+   * cannot rot in silence: `npm run validate` warns about an entry that stops
+   * matching. It does not fail, because the usual reason is that TMDB took the
+   * wrong credit out, and that must not stop the daily sync. A title that is
+   * not out yet is not reported, because its credits still change.
    *
    * It is not a way to prune appearances that are merely surprising. If a
    * credit really is the character, it stays.

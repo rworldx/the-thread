@@ -171,6 +171,9 @@ export function staleExclusions(
   );
 }
 
+/** What `staleExclusions` found in this data. Reported by `npm run validate`. */
+export const idleExclusions: { id: string; titleId: string }[] = [];
+
 const aliasIndex = new Map<string, string[]>();
 for (const c of parsed) {
   for (const alias of [c.nameEn, ...c.aliases]) {
@@ -291,19 +294,17 @@ function build(): Character[] {
   }
 
   /**
-   * AN EXCLUSION THAT NO LONGER EXCLUDES ANYTHING IS A LIE ABOUT THE DATA —
-   * either the credit was re-typed on TMDB, the alias changed, or somebody
-   * pruned an appearance that was real all along. Throwing here is the same
-   * rule the poster-wall swaps run under, and for the same reason: a silent
-   * no-op is how hand-tuning rots.
+   * AN EXCLUSION THAT EXCLUDES NOTHING IS WORTH A LOOK, NOT A STOP.
+   *
+   * This threw, so that hand-tuning could not rot in silence. But the usual
+   * cause is good news: TMDB listed the TVA in Endgame, somebody there took
+   * them out on 25 December, and the daily sync died because the data had been
+   * CORRECTED. No page is wrong when this happens, since a credit that is not
+   * there puts nobody anywhere, and the exclusion still guards against the
+   * credit coming back. So it is said out loud by `npm run validate`, which
+   * both the sync and CI run, and the sync carries on.
    */
-  const [stale] = staleExclusions(excluded, fired, isOut);
-  if (stale) {
-    throw new Error(
-      `${stale.id} excludes ${stale.titleId}, but nothing there matches it any more. ` +
-        `Re-check the credit — the exclusion is either stale or was wrong.`,
-    );
-  }
+  idleExclusions.push(...staleExclusions(excluded, fired, isOut));
 
   /**
    * RELATIONS ARE SYMMETRIC, AND ONLY ONE SIDE IS TYPED.
