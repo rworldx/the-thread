@@ -8346,7 +8346,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "karnak"
+        "below": "medusa"
       },
       "affiliation": [
         "Avengers"
@@ -8456,7 +8456,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s1"
       ],
       "placement": {
-        "below": "triton"
+        "below": "karnak"
       },
       "affiliation": [],
       "related": [
@@ -11409,7 +11409,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "triton"
+        "below": "karnak"
       }
     },
     {
