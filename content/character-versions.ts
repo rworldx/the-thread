@@ -76,6 +76,51 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  "isaiah-bradley": [
+    {
+      "slug": "mcu",
+      "affiliation": [
+        "Super-soldiers"
+      ],
+      "nameEn": "Isaiah Bradley (MCU)",
+      "nameAr": "إيزايا برادلي (عالم مارفل السينمائي)",
+      "image": "/art/isaiah-bradley-mcu.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Tore off half the Winter Soldier's metal arm",
+          "ar": "انتزع نصف ذراع جندي الشتاء المعدنية"
+        },
+        {
+          "en": "Can still throw a tin into a wall",
+          "ar": "ما زال يغرس علبة معدنية في الجدار برمية"
+        },
+        {
+          "en": "Sends a punching bag flying",
+          "ar": "يطيّر كيس الملاكمة بلكمة"
+        },
+        {
+          "en": "Looks decades younger than he is",
+          "ar": "يبدو أصغر من عمره بعقود"
+        },
+        {
+          "en": "Old now, and out of the fight",
+          "ar": "تقدّم في السن واعتزل القتال"
+        }
+      ],
+      "origin": {
+        "en": "The Isaiah of the films fought in Korea, where he was sent after the Winter Soldier. Later he broke his friends out of a prison camp against orders and was jailed for thirty years while the Army studied his blood. A nurse helped him fake his death, and he lives quietly in Baltimore with his grandson.",
+        "ar": "قاتل إيزايا في الأفلام في كوريا، وأُرسل هناك خلف جندي الشتاء. ثم خالف الأوامر وحرّر رفاقه من معسكر أسر، فسُجن ثلاثين عامًا والجيش يدرس دمه. ساعدته ممرضة على تزييف موته، ويعيش اليوم بهدوء في بالتيمور مع حفيده."
+      },
+      "titles": [
+        "the-falcon-and-the-winter-soldier-s1",
+        "captain-america-brave-new-world"
+      ],
+      "placement": {
+        "below": "yon-rogg"
+      }
+    }
+  ],
   "ikaris": [
     {
       "slug": "comics",
@@ -13455,6 +13500,10 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "rachel-summers"
       }
+    },
+    {
+      "slug": "isaiah-bradley",
+      "existing": "isaiah-bradley"
     },
     {
       "slug": "john-walker",

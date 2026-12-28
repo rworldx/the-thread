@@ -148,7 +148,12 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["blink", ["speed/wandavision"]],
   ["liz-allan", ["winter-soldier/captain-america"]],
   ["corvus-glaive", ["hulk/grey-hulk", "abomination/she-hulk-series"]],
-  ["doombots", ["spider-man/zombie", "lady-deathstrike/x2"]],
+  [
+    "doombots",
+    [
+      "spider-man/zombie", "isaiah-bradley/mcu", "lady-deathstrike/x2",
+    ],
+  ],
   ["lilia-calderu", ["black-cat/animated-1994"]],
   [
     "misty-knight",

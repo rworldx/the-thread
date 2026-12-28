@@ -6085,6 +6085,36 @@ const supporting: CharacterDraft[] = [
    * himself rather than as Patriot.
    */
   {
+    id: "isaiah-bradley",
+    /* The name alone, not "Captain America": that alias would hand him
+       Steve's films. The credits read "Isaiah Bradley". */
+    nameEn: "Captain America (Isaiah Bradley)",
+    nameAr: "كابتن أمريكا (إيزايا برادلي)",
+    aliases: ["Isaiah Bradley"],
+    category: "hero",
+    affiliation: ["Super-soldiers"],
+    universe: ["mcu"],
+    species: "Enhanced human",
+    powers: [
+      { en: "A super-soldier serum, tested by force", ar: "مصل جندي خارق جُرّب عليه قسرًا" },
+      { en: "Lifts half a ton", ar: "يرفع نصف طن" },
+      { en: "Runs forty miles an hour", ar: "يركض بسرعة 64 كيلومترًا في الساعة" },
+      { en: "Bones and muscle hard to break", ar: "عظام وعضلات يصعب كسرها" },
+      { en: "Fought with a shield of his own", ar: "قاتل بدرع خاص به" },
+      { en: "Ages slowly, and heals fast", ar: "يشيخ ببطء ويشفى بسرعة" },
+    ],
+    origin: {
+      en: "One of three hundred Black soldiers the Army used to rebuild the lost serum. Nearly all of them died. Isaiah took a Captain America uniform on a mission nobody expected him to survive, finished it and came home, and was locked away for wearing it.",
+      ar: "واحد من ثلاثمئة جندي أسود جرّب عليهم الجيش المصل ليعيد صنعه بعد ضياعه. مات معظمهم. ارتدى إيزايا زي كابتن أمريكا في مهمة لم يتوقع أحد أن ينجو منها، فأتمّها وعاد إلى وطنه، فسُجن لأنه ارتداه.",
+    },
+    related: [
+      { id: "eli-bradley", kind: "family" },
+      { id: "captain-america-sam-wilson", kind: "ally" },
+      { id: "captain-america", kind: "ally" },
+      { id: "winter-soldier", kind: "enemy" },
+    ],
+  },
+  {
     id: "eli-bradley",
     nameEn: "Eli Bradley",
     nameAr: "إيلاي برادلي",
@@ -6121,7 +6151,10 @@ const supporting: CharacterDraft[] = [
       en: "The grandson of the man the army made before Steve Rogers and then buried for thirty years. He grows up ordinary because nobody was allowed to tell him otherwise.",
       ar: "حفيد الرجل الذي صنعه الجيش قبل ستيف روجرز ثم طمره ثلاثين عامًا. نشأ فتىً عاديًا لأن أحدًا لم يكن مسموحًا له أن يخبره بغير ذلك.",
     },
-    related: [{ id: "falcon", kind: "ally" }],
+    related: [
+      { id: "isaiah-bradley", kind: "family" },
+      { id: "falcon", kind: "ally" },
+    ],
   },
 
   {

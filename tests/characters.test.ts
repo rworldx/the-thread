@@ -56,8 +56,9 @@ describe("C. the character corpus", () => {
        860: Cynthia von Doom.
        908: forty-eight relatives of the best-known characters.
        909: the Doombots.
-       911: the Haazareth Three and Boris. */
-    expect(authored).toHaveLength(911);
+       911: the Haazareth Three and Boris.
+       912: Isaiah Bradley. */
+    expect(authored).toHaveLength(912);
   });
 
   /**

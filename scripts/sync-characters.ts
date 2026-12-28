@@ -1881,6 +1881,8 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/237-electro.jpg",
   elektra:
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/238-elektra.jpg",
+  /* In uniform, from Marvel War of Heroes. */
+  "isaiah-bradley": "/art/isaiah-bradley.jpg",
   "eli-bradley":
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/fd/Eli_Bradley_Headshot.png/revision/latest?cb=20210423141633",
   "elsa-bloodstone":

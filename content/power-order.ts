@@ -585,6 +585,7 @@ export const POWER_ORDER: string[] = [
   "nomad",
   "sun-spider",
   "winter-soldier",
+  "isaiah-bradley",
   "red-guardian",
   /* Enhanced fighters, avatars and armour. */
   "black-panther",
