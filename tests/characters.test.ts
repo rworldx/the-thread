@@ -51,8 +51,9 @@ describe("C. the character corpus", () => {
        802: the casts of Mutant X, Hit-Monkey and Item 47.
        803: MODAM.
        845: forty-two famous names nobody had asked for, Mar-Vell to Moira.
-       846: Torunn. */
-    expect(authored).toHaveLength(846);
+       846: Torunn.
+       859: thirteen magic users, Lilia Calderu to Margali Szardos. */
+    expect(authored).toHaveLength(859);
   });
 
   /**
@@ -259,7 +260,9 @@ describe("C. the character corpus", () => {
     // 258: MODAM, comics only.
     // 265: Genis-Vell, the Serpent, Zarathos, Tyrant, Black Swan, Speedball
     // and Nighthawk, the same.
-    expect(offScreen).toHaveLength(265);
+    // 272: Belasco, Satannish, Lilith, Doctor Druid, Black Talon, Topaz and
+    // Talisman, who are comics-only. The Grandmaster's guard is another Topaz.
+    expect(offScreen).toHaveLength(272);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);

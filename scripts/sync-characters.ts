@@ -60,6 +60,32 @@ const WIKIS = [
  * host — those URLs expire.
  */
 const IMAGE_OVERRIDES: Record<string, string> = {
+  "lilia-calderu":
+    "/art/lilia-calderu.jpg",
+  "jennifer-kale":
+    "/art/jennifer-kale.jpg",
+  "alice-wu-gulliver":
+    "/art/alice-wu-gulliver.jpg",
+  "hamir":
+    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a0/Hamir_Infobox.png/revision/latest?cb=20260301194646",
+  "rintrah":
+    "/art/rintrah.jpg",
+  "belasco":
+    "/art/belasco.jpg",
+  "satannish":
+    "/art/satannish.jpg",
+  "lilith":
+    "https://static.wikia.nocookie.net/marveldatabase/images/1/15/Werewolf_by_Night_Red_Band_Vol_1_7_Textless.jpg/revision/latest?cb=20250406152015",
+  "doctor-druid":
+    "/art/doctor-druid.jpg",
+  "black-talon":
+    "/art/black-talon.jpg",
+  "topaz":
+    "/art/topaz.jpg",
+  "talisman":
+    "https://static.wikia.nocookie.net/marveldatabase/images/5/54/Elizabeth_Twoyoungmen_%28Earth-616%29_from_Alpha_Flight_Vol_1_37_001.jpg/revision/latest?cb=20260109213833",
+  "margali-szardos":
+    "https://static.wikia.nocookie.net/marveldatabase/images/d/d0/Legion_of_X_Vol_1_9_Edge_Variant_Textless.jpg/revision/latest?cb=20240424212300",
   torunn:
     "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Torunn_Thorsd%C3%B3ttir_%28Earth-555326%29_from_Next_Avengers_Heroes_of_Tomorrow_002.jpg/revision/latest?cb=20240519201904",
   "mar-vell":

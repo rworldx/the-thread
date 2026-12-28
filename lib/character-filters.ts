@@ -77,6 +77,7 @@ const alien = any(
     "Kronan",
     "Kylosian",
     "Lem",
+    "R'Vaalian",
     "Luphomoid",
     "Mephitisoid",
     "Mojoworlder",
@@ -351,6 +352,11 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
         parent: "magician",
         match: (c) => c.magicSchools.includes("chaos"),
       },
+      {
+        id: "magic-witchcraft",
+        parent: "magician",
+        match: (c) => c.magicSchools.includes("witchcraft"),
+      },
       /**
        * DARK IS AN UMBRELLA, AND IT HAS TO BE.
        *
@@ -377,29 +383,24 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
           ),
       },
       {
-        id: "magic-dark-dimension",
-        parent: "magician",
-        match: (c) => c.magicSchools.includes("dark-dimension"),
-      },
-      {
         id: "magic-infernal",
         parent: "magician",
         match: (c) => c.magicSchools.includes("infernal"),
       },
       {
-        id: "magic-witchcraft",
+        id: "magic-dark-dimension",
         parent: "magician",
-        match: (c) => c.magicSchools.includes("witchcraft"),
-      },
-      {
-        id: "magic-necromancy",
-        parent: "magician",
-        match: (c) => c.magicSchools.includes("necromancy"),
+        match: (c) => c.magicSchools.includes("dark-dimension"),
       },
       {
         id: "magic-blood",
         parent: "magician",
         match: (c) => c.magicSchools.includes("blood"),
+      },
+      {
+        id: "magic-necromancy",
+        parent: "magician",
+        match: (c) => c.magicSchools.includes("necromancy"),
       },
       {
         id: "magic-voodoo",

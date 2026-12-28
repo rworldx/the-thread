@@ -1059,6 +1059,7 @@ const TIERS: Tier[] = [
         "Mojoworlder",
         "Pluvian",
         "Lem",
+        "R'Vaalian",
         "Djinn-blooded",
       )(c),
   },
