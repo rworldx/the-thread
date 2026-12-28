@@ -3174,6 +3174,7 @@ const fantasticFour: CharacterDraft[] = [
       { id: "cynthia-von-doom", kind: "family" },
       { id: "kristoff-vernard", kind: "family" },
       { id: "valeria-von-doom", kind: "family" },
+      { id: "doombots", kind: "ally" },
     ],
   },
   /**
@@ -34727,6 +34728,48 @@ const missingNames: CharacterDraft[] = [
     },
     related: [
       { id: "doctor-doom", kind: "family" },
+    ],
+  },
+  /* One record for all of them, as the Sentinels have. Kept apart from Doom's
+     own record: they are machines that think they are him. */
+  {
+    id: "doombots",
+    nameEn: "Doombots",
+    nameAr: "روبوتات دووم",
+    aliases: ["Doombot", "Doombots"],
+    /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
+    alsoIn: [
+      "spider-man-1981",
+      "fantastic-four-1994",
+      "the-incredible-hulk-1996",
+      "fantastic-four-worlds-greatest-heroes",
+      "the-super-hero-squad-show",
+      "iron-man-armored-adventures",
+      "avengers-earths-mightiest-heroes",
+      "ultimate-spider-man",
+      "hulk-and-the-agents-of-smash",
+    ],
+    category: "villain",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Machine",
+    powers: [
+      { en: "Fire energy blasts from their gauntlets", ar: "تطلق دفقات طاقة من قفازاتها" },
+      { en: "Armoured like Doom himself", ar: "مدرّعة مثل دووم نفسه" },
+      { en: "Fly on jet packs", ar: "تطير بحقائب نفاثة" },
+      { en: "A surviving head can rebuild the body", ar: "رأس واحد ناجٍ يعيد بناء الجسد كله" },
+      { en: "Hard to fool with illusions or mind tricks", ar: "يصعب خداعها بالأوهام أو بالتلاعب العقلي" },
+      { en: "Blow themselves up rather than be captured", ar: "تفجّر نفسها كي لا تقع في الأسر" },
+    ],
+    origin: {
+      en: "Robot doubles of Doctor Doom, sent wherever he cannot be or would rather not risk himself. Each one believes that it is the real Doom until he, or another Doombot, walks into the room. Heroes who think they have beaten him have often only beaten one of these.",
+      ar: "نسخ آلية من دكتور دووم يرسلها حيث لا يستطيع الحضور أو لا يريد المخاطرة بنفسه. كل واحدة منها تظن أنها دووم الحقيقي إلى أن يدخل هو أو نسخة أخرى إلى المكان. وكثيرًا ما ظن الأبطال أنهم هزموه ولم يهزموا إلا واحدة منها.",
+    },
+    related: [
+      { id: "doctor-doom", kind: "ally" },
+      { id: "kristoff-vernard", kind: "ally" },
+      { id: "mister-fantastic", kind: "enemy" },
+      { id: "the-thing", kind: "enemy" },
     ],
   },
 ];

@@ -422,6 +422,7 @@ export const POWER_ORDER: string[] = [
   "obadiah-stane",
   "titanium-man",
   "kristoff-vernard",
+  "doombots",
   "mainframe",
   "cannonball",
   "rhino",

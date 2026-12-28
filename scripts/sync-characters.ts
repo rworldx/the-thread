@@ -184,6 +184,9 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marveldatabase/images/4/44/Deadpool_Vol_9_8_Deadpool_Virgin_Variant.jpg/revision/latest?cb=20241117002534",
   "valeria-von-doom":
     "/art/valeria-von-doom.jpg",
+  /* A Doombot with its robot body showing, from Avengers: Ultron Forever #1. */
+  doombots:
+    "https://static.wikia.nocookie.net/marveldatabase/images/3/38/Doombot_%28Avenger%29_%28Earth-14831%29_from_Avengers_Ultron_Forever_Vol_1_1_001.jpg/revision/latest?cb=20160115202859",
   torunn:
     "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Torunn_Thorsd%C3%B3ttir_%28Earth-555326%29_from_Next_Avengers_Heroes_of_Tomorrow_002.jpg/revision/latest?cb=20240519201904",
   "mar-vell":

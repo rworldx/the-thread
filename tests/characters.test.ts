@@ -54,8 +54,9 @@ describe("C. the character corpus", () => {
        846: Torunn.
        859: thirteen magic users, Lilia Calderu to Margali Szardos.
        860: Cynthia von Doom.
-       908: forty-eight relatives of the best-known characters. */
-    expect(authored).toHaveLength(908);
+       908: forty-eight relatives of the best-known characters.
+       909: the Doombots. */
+    expect(authored).toHaveLength(909);
   });
 
   /**

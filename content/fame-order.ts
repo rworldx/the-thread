@@ -93,7 +93,7 @@ export const FAME_ORDER: string[] = [
   /* Series regulars and deeper comics. */
   "alistair-smythe", "jackal", "beetle", "boomerang", "silvermane",
   "the-destroyer", "supreme-intelligence", "arnim-zola", "viper",
-  "bolivar-trask", "sentinels", "master-mold", "callisto", "thunderbird",
+  "bolivar-trask", "sentinels", "doombots", "master-mold", "callisto", "thunderbird",
   "longshot", "morph", "madelyne-pryor", "quentin-quire", "exodus", "azazel",
   "proteus", "warlock-technarch", "lockheed", "pixie", "armor",
   "stepford-cuckoos", "cypher", "karma", "mirage", "magma", "boom-boom",
