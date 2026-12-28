@@ -126,6 +126,11 @@ export const SURPRISES: Record<string, Surprise[]> = {
     { character: "odin", actor: "Anthony Hopkins" },
     // Steve, called Nomad at the end. His Steve Rogers credit stays in the cast.
     { character: "nomad", actor: "Chris Evans", extra: true },
+    /* The post-credits scene: a Red Hulk riding a red tyrannosaur across
+       Battleworld. Nobody is credited for either, and the film does not say
+       whether this Hulk is Ross. Nerdist and MovieWeb, 18 December 2026. */
+    { character: "thaddeus-ross", actor: "" },
+    { character: "devil-dinosaur", actor: "" },
   ],
   /* Secret Wars is not out, so this waits: TMDB already credits Chris Evans
      as "Nomad", and the Nomad record matches no credit, so nothing shows it
