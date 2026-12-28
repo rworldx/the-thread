@@ -137,7 +137,12 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["ouroboros", ["the-mandarin/comics"]],
   ["volstagg", ["howard-the-duck/film-1986"]],
   ["robbie-reyes", ["kingpin/daredevil-2003"]],
-  ["silver-sable", ["moon-knight/jake-lockley", "falcon/comics"]],
+  [
+    "silver-sable",
+    [
+      "moon-knight/jake-lockley", "falcon/comics", "starfox/mcu",
+    ],
+  ],
   ["dazzler", ["loki/president-loki"]],
   ["vanessa-fisk", ["flash-thompson/agent-venom"]],
   ["moon-girl", ["hank-pym/giant-man"]],

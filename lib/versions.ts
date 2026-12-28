@@ -35,10 +35,10 @@ const isNew = (v: AnyVersion): v is NewVersion => !("existing" in v);
  * screen only as the cameo Multiverse of Madness hides behind the spoiler
  * switch; a version page, a switcher pill or a search row naming him would
  * give it away. So a version whose every title is one of its person's
- * surprises is left out everywhere.
+ * surprises is left out everywhere, unless it says `showDespiteSurprise`.
  */
 function onlySurprise(baseId: string, v: NewVersion): boolean {
-  if (v.titles.length === 0) return false;
+  if (v.titles.length === 0 || v.showDespiteSurprise) return false;
   const base = characterOf(baseId);
   return v.titles.every(
     (t) =>

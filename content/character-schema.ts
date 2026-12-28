@@ -110,6 +110,12 @@ export const RelationKind = z.enum([
    * is exactly the confusion this is meant to clear up.
    */
   "host",
+  /**
+   * LOVE INTEREST: every couple, married, former or one-sided. Thanos kills
+   * to impress Death, and she was filed as his enemy; Pepper was filed as
+   * Tony's family. `family` is for blood and adoption.
+   */
+  "love",
 ]);
 
 /**

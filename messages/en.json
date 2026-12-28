@@ -384,7 +384,8 @@
       "family": "Family",
       "variant": "Variants",
       "team": "Team",
-      "host": "Host"
+      "host": "Host",
+      "love": "Love interest"
     },
     "inThisTitle": "Characters in this title",
     "backToAll": "All characters",

@@ -70,7 +70,7 @@ const avengers: CharacterDraft[] = [
     },
     related: [
       { id: "war-machine", kind: "ally" },
-      { id: "pepper-potts", kind: "family" },
+      { id: "pepper-potts", kind: "love" },
       { id: "spider-man", kind: "ally" },
       { id: "captain-america", kind: "ally" },
       { id: "thanos", kind: "enemy" },
@@ -250,7 +250,7 @@ const avengers: CharacterDraft[] = [
     },
     related: [
       { id: "thor", kind: "ally" },
-      { id: "black-widow", kind: "ally" },
+      { id: "black-widow", kind: "love" },
       { id: "abomination", kind: "enemy" },
       { id: "lyra", kind: "family" },
     ],
@@ -287,8 +287,9 @@ const avengers: CharacterDraft[] = [
       ar: "خُطفت طفلةً ودرّبها برنامج يحوّل الفتيات إلى أدوات، ثم انشقّت وكرّست بقية حياتها لسداد ذلك الدين. وهي في أغلب الغرف التي تدخلها الأقل حظًا من القوى الخارقة.",
     },
     related: [
+      { id: "daredevil", kind: "love" },
       { id: "hawkeye", kind: "ally" },
-      { id: "winter-soldier", kind: "enemy" },
+      { id: "winter-soldier", kind: "love" },
       { id: "nick-fury", kind: "ally" },
       { id: "melina", kind: "family" },
     ],
@@ -329,8 +330,8 @@ const avengers: CharacterDraft[] = [
     related: [
       { id: "black-widow", kind: "ally" },
       { id: "kate-bishop", kind: "ally" },
-      { id: "mockingbird", kind: "family" },
-      { id: "laura-barton", kind: "family" },
+      { id: "mockingbird", kind: "love" },
+      { id: "laura-barton", kind: "love" },
       { id: "barney-barton", kind: "family" },
     ],
   },
@@ -361,7 +362,8 @@ const avengers: CharacterDraft[] = [
       ar: "واحدة من توأمين من سوكوفيا تطوّعا للتجارب بعد أن سقطت في شقتهما قذيفة تحمل اسمًا مألوفًا، ولم تنفجر. تخرج من التجربة قادرة على ليّ ما يعتقد الآخرون أنه حقيقي.",
     },
     related: [
-      { id: "vision", kind: "family" },
+      { id: "wonder-man", kind: "love" },
+      { id: "vision", kind: "love" },
       { id: "quicksilver", kind: "family" },
       { id: "magneto", kind: "family" },
       { id: "agatha-harkness", kind: "enemy" },
@@ -406,7 +408,7 @@ const avengers: CharacterDraft[] = [
       ar: "جسد صُنع ليحتضن ذكاءً اصطناعيًا، ونفخ فيه الحياةَ شيءٌ أقدم منهما بكثير. يستيقظ وهو قادر منذ اللحظة الأولى على رفع مطرقة لا يكاد يرفعها أحد.",
     },
     related: [
-      { id: "scarlet-witch", kind: "family" },
+      { id: "scarlet-witch", kind: "love" },
       { id: "ultron", kind: "enemy" },
       { id: "iron-man", kind: "family" },
     ],
@@ -697,7 +699,7 @@ const avengers: CharacterDraft[] = [
       ar: "لص خرج للتو من السجن ويحاول أن يرى ابنته، فيسلّمه مخترع البدلة بدلته لأن البديل أسوأ.",
     },
     related: [
-      { id: "wasp", kind: "ally" },
+      { id: "wasp", kind: "love" },
       { id: "kang", kind: "enemy" },
       { id: "jimmy-woo", kind: "ally" },
     ],
@@ -745,7 +747,7 @@ const avengers: CharacterDraft[] = [
       en: "The daughter of the two people who built the technology, better trained than anyone who has used it, and made to wait her turn for years.",
       ar: "ابنة الشخصين اللذين ابتكرا هذه التقنية، وأمهر من استخدمها تدريبًا، ومع ذلك أُجبرت على انتظار دورها سنوات.",
     },
-    related: [{ id: "ant-man", kind: "ally" }],
+    related: [{ id: "ant-man", kind: "love" }],
   },
   {
     id: "doctor-strange",
@@ -789,6 +791,7 @@ const avengers: CharacterDraft[] = [
       ar: "جرّاح لامع لا يُطاق يفقد القدرة على استعمال يديه، فينفق كل ما يملك بحثًا عن علاج… فيجد مدرسة بدلًا منه.",
     },
     related: [
+      { id: "christine-palmer", kind: "love" },
       { id: "wong", kind: "ally" },
       { id: "scarlet-witch", kind: "ally" },
       { id: "spider-man", kind: "ally" },
@@ -840,6 +843,7 @@ const avengers: CharacterDraft[] = [
       ar: "وريث بلد أمضى قرونًا يتظاهر بالفقر، يعتلي العرش أبكر مما خطط له أحد، وعليه أن يقرر ما يدين به هذا البلد للعالم.",
     },
     related: [
+      { id: "storm", kind: "love" },
       { id: "shuri", kind: "family" },
       { id: "killmonger", kind: "enemy" },
       { id: "ulysses-klaue", kind: "enemy" },
@@ -889,6 +893,7 @@ const avengers: CharacterDraft[] = [
       ar: "طيّارة اختبار يطالها انفجار محرّك كانت تحاول حمايته. تستيقظ في مكان آخر تمامًا، وفي جعبتها رواية كتبها غيرها عن حقيقتها.",
     },
     related: [
+      { id: "war-machine", kind: "love" },
       { id: "nick-fury", kind: "ally" },
       { id: "ms-marvel", kind: "ally" },
     ],
@@ -1040,7 +1045,7 @@ const avengers: CharacterDraft[] = [
       en: "The assistant who became the chief executive, and the one person willing to tell a billionaire he is wrong to his face.",
       ar: "المساعدة التي صارت رئيسة تنفيذية، والوحيدة المستعدة لأن تقول لملياردير في وجهه إنه مخطئ.",
     },
-    related: [{ id: "iron-man", kind: "family" }],
+    related: [{ id: "iron-man", kind: "love" }],
   },
   {
     id: "shuri",
@@ -1133,6 +1138,7 @@ const avengers: CharacterDraft[] = [
       ar: "التوأم الآخر. صنعه استوديوهان في الوقت نفسه بموجب حقوق مختلفة، لذا يوجد منه اثنان، وليسا الشخص نفسه.",
     },
     related: [
+      { id: "crystal", kind: "love" },
       { id: "scarlet-witch", kind: "family" },
       { id: "magneto", kind: "family" },
       { id: "natalya-maximoff", kind: "family" },
@@ -1342,7 +1348,8 @@ const guardians: CharacterDraft[] = [
       ar: "انتُزع من الأرض صبيًا في الليلة التي ماتت فيها أمه، وربّاه من أُرسلوا لأخذه، فلم يبقَ له منها سوى شريط بموسيقاها، ولم يتعلّم من الأدب إلا القليل.",
     },
     related: [
-      { id: "gamora", kind: "ally" },
+      { id: "kitty-pryde", kind: "love" },
+      { id: "gamora", kind: "love" },
       { id: "rocket", kind: "ally" },
       { id: "meredith-quill", kind: "family" },
       { id: "j-son", kind: "family" },
@@ -1385,9 +1392,11 @@ const guardians: CharacterDraft[] = [
       ar: "خطفها الرجل الذي أباد نصف كوكبها، فربّاها ابنةً له وسلاحًا في يده. ومنذ أن وعت على الدنيا وهي تخطط للإفلات من قبضته.",
     },
     related: [
+      { id: "richard-rider", kind: "love" },
+      { id: "adam-warlock", kind: "love" },
       { id: "nebula", kind: "family" },
       { id: "thanos", kind: "family" },
-      { id: "star-lord", kind: "ally" },
+      { id: "star-lord", kind: "love" },
     ],
   },
   {
@@ -1583,7 +1592,7 @@ const xmen: CharacterDraft[] = [
       { id: "professor-x", kind: "ally" },
       { id: "sabretooth", kind: "enemy" },
       { id: "deadpool", kind: "ally" },
-      { id: "jean-grey", kind: "ally" },
+      { id: "jean-grey", kind: "love" },
       { id: "daken", kind: "family" },
       { id: "honey-badger", kind: "family" },
     ],
@@ -1638,7 +1647,7 @@ const xmen: CharacterDraft[] = [
       { id: "magneto", kind: "ally" },
       { id: "wolverine", kind: "ally" },
       { id: "jean-grey", kind: "ally" },
-      { id: "lilandra", kind: "family" },
+      { id: "lilandra", kind: "love" },
     ],
   },
   {
@@ -1709,7 +1718,7 @@ const xmen: CharacterDraft[] = [
       { id: "quicksilver", kind: "family" },
       { id: "scarlet-witch", kind: "family" },
       { id: "polaris", kind: "family" },
-      { id: "magda", kind: "family" },
+      { id: "magda", kind: "love" },
     ],
   },
   {
@@ -1754,8 +1763,8 @@ const xmen: CharacterDraft[] = [
     },
     related: [
       { id: "phoenix", kind: "host" },
-      { id: "cyclops", kind: "family" },
-      { id: "wolverine", kind: "ally" },
+      { id: "cyclops", kind: "love" },
+      { id: "wolverine", kind: "love" },
       { id: "professor-x", kind: "ally" },
     ],
   },
@@ -1848,7 +1857,7 @@ const xmen: CharacterDraft[] = [
       en: "A boy whose eyes stopped being safe to open, who has worn a visor since and leads the team on the field because someone has to and he is the one who will.",
       ar: "فتى لم يعد فتح عينيه آمنًا، فارتدى منذ ذلك الحين قناعًا واقيًا، ويقود الفريق في الميدان لأن أحدًا لا بد أن يفعل، وهو من يتصدّى لذلك.",
     },
-    related: [{ id: "jean-grey", kind: "family" }],
+    related: [{ id: "emma-frost", kind: "love" }, { id: "jean-grey", kind: "love" }],
   },
   {
     id: "mystique",
@@ -2067,7 +2076,7 @@ const xmen: CharacterDraft[] = [
       en: "One of the first students, usually written as the funny one, and on Marvel's published Omega list. He can freeze moisture out of the air faster than anyone can move through it.",
       ar: "من أوائل طلاب المدرسة، وعادةً ما يُكتب بوصفه الظريف بينهم، واسمه في قائمة أوميغا التي نشرتها مارفل. يجمّد رطوبة الهواء أسرع مما يستطيع أي أحد أن يتحرك عبره.",
     },
-    related: [{ id: "rogue", kind: "ally" }],
+    related: [{ id: "rogue", kind: "love" }],
   },
   {
     id: "deadpool",
@@ -2105,9 +2114,10 @@ const xmen: CharacterDraft[] = [
       ar: "مرتزق مصاب بمرض عضال، يوقّع على برنامج يعده بالشفاء فيمنحه شيئًا آخر. لا يموت، ويعرف أنه في فيلم، ولا هذا ولا ذاك يجعل العمل معه أسهل.",
     },
     related: [
+      { id: "death", kind: "love" },
       { id: "wolverine", kind: "ally" },
       { id: "colossus", kind: "ally" },
-      { id: "vanessa-carlysle", kind: "family" },
+      { id: "vanessa-carlysle", kind: "love" },
       { id: "blind-al", kind: "ally" },
       { id: "dopinder", kind: "ally" },
       { id: "ellie-camacho", kind: "family" },
@@ -2286,7 +2296,7 @@ const spiderVerse: CharacterDraft[] = [
         kind: "variant",
         variantOrigin: "alternate-universe",
       },
-      { id: "gwen-stacy", kind: "ally" },
+      { id: "gwen-stacy", kind: "love" },
       { id: "jefferson-davis", kind: "family" },
       { id: "rio-morales", kind: "family" },
     ],
@@ -2331,7 +2341,7 @@ const spiderVerse: CharacterDraft[] = [
       ar: "المرأة العنكبوت في كونها، في مدينة يطاردها فيها نقيب الشرطة، وهو أبوها.",
     },
     related: [
-      { id: "miles-morales", kind: "ally" },
+      { id: "miles-morales", kind: "love" },
       { id: "spider-man", kind: "variant" },
     ],
   },
@@ -2582,7 +2592,7 @@ const spiderVerse: CharacterDraft[] = [
     },
     related: [
       { id: "venom", kind: "enemy" },
-      { id: "shriek", kind: "family" },
+      { id: "shriek", kind: "love" },
     ],
   },
   {
@@ -2619,6 +2629,7 @@ const spiderVerse: CharacterDraft[] = [
       ar: "ابن عائلة إجرامية روسية ذهب إلى أفريقيا ليصطاد، فعاد مؤمنًا بأنه آخر المفترسين الحقيقيين.",
     },
     related: [
+      { id: "calypso", kind: "love" },
       { id: "spider-man", kind: "enemy" },
       { id: "ana-kravinoff", kind: "family" },
     ],
@@ -2694,10 +2705,10 @@ const defenders: CharacterDraft[] = [
     },
     related: [
       { id: "kingpin", kind: "enemy" },
-      { id: "elektra", kind: "family" },
+      { id: "elektra", kind: "love" },
       { id: "punisher", kind: "ally" },
-      { id: "karen-page", kind: "ally" },
-      { id: "claire-temple", kind: "ally" },
+      { id: "karen-page", kind: "love" },
+      { id: "claire-temple", kind: "love" },
       { id: "stick", kind: "ally" },
       { id: "typhoid-mary", kind: "enemy" },
       { id: "jack-murdock", kind: "family" },
@@ -2727,7 +2738,7 @@ const defenders: CharacterDraft[] = [
       ar: "محققة خاصة تكفي قوتها لإيقاف سيارة، وتفضّل أن يتركها الجميع وشأنها. ما أصابها أصاب عقلها، والمسلسل صادق في تناوله.",
     },
     related: [
-      { id: "luke-cage", kind: "ally" },
+      { id: "luke-cage", kind: "love" },
       { id: "trish-walker", kind: "family" },
       { id: "danielle-cage", kind: "family" },
     ],
@@ -2774,8 +2785,8 @@ const defenders: CharacterDraft[] = [
       ar: "رجل أُدين بجريمة لم يرتكبها، خرج من تجربة في السجن بجلد لا يخترقه شيء، ومضى إلى هارلم ليُترك وشأنه.",
     },
     related: [
-      { id: "jessica-jones", kind: "ally" },
-      { id: "claire-temple", kind: "ally" },
+      { id: "jessica-jones", kind: "love" },
+      { id: "claire-temple", kind: "love" },
       { id: "misty-knight", kind: "ally" },
       { id: "danielle-cage", kind: "family" },
     ],
@@ -2810,7 +2821,7 @@ const defenders: CharacterDraft[] = [
     },
     related: [
       { id: "luke-cage", kind: "ally" },
-      { id: "colleen-wing", kind: "ally" },
+      { id: "colleen-wing", kind: "love" },
     ],
   },
   {
@@ -2836,7 +2847,7 @@ const defenders: CharacterDraft[] = [
     related: [
       { id: "daredevil", kind: "ally" },
       { id: "jigsaw", kind: "enemy" },
-      { id: "maria-castle", kind: "family" },
+      { id: "maria-castle", kind: "love" },
     ],
   },
   {
@@ -2881,7 +2892,7 @@ const defenders: CharacterDraft[] = [
       ar: "طالبة قانون وابنة دبلوماسي، درّبها أناس عثروا عليها قبل أي أحد آخر، ومن الصعب جدًا إبقاؤها في صف واحد من أي شيء.",
     },
     related: [
-      { id: "daredevil", kind: "family" },
+      { id: "daredevil", kind: "love" },
       { id: "stick", kind: "ally" },
     ],
   },
@@ -2919,8 +2930,8 @@ const defenders: CharacterDraft[] = [
     related: [
       { id: "daredevil", kind: "enemy" },
       { id: "echo", kind: "family" },
-      { id: "typhoid-mary", kind: "family" },
-      { id: "vanessa-fisk", kind: "family" },
+      { id: "typhoid-mary", kind: "love" },
+      { id: "vanessa-fisk", kind: "love" },
     ],
   },
   {
@@ -3000,7 +3011,7 @@ const fantasticFour: CharacterDraft[] = [
       ar: "العالِم الذي اصطحب ثلاثة ممن يحبهم إلى الفضاء على متن مركبة بناها، فأعادهم وقد تغيّروا.",
     },
     related: [
-      { id: "invisible-woman", kind: "family" },
+      { id: "invisible-woman", kind: "love" },
       { id: "doctor-doom", kind: "enemy" },
       { id: "herbie", kind: "ally" },
     ],
@@ -3042,7 +3053,7 @@ const fantasticFour: CharacterDraft[] = [
       ar: "هي من يحفظ تماسك الفريق، وأقوى الأربعة بفارق كبير متى توقف أحد ليقيس ذلك فعلًا.",
     },
     related: [
-      { id: "mister-fantastic", kind: "family" },
+      { id: "mister-fantastic", kind: "love" },
       { id: "human-torch", kind: "family" },
       { id: "franklin-storm", kind: "family" },
     ],
@@ -3083,6 +3094,7 @@ const fantasticFour: CharacterDraft[] = [
       ar: "أصغر الأربعة، استمتع بما حدث له أكثر من الآخرين، ولم يتظاهر يومًا بغير ذلك.",
     },
     related: [
+      { id: "crystal", kind: "love" },
       { id: "invisible-woman", kind: "family" },
       { id: "franklin-storm", kind: "family" },
     ],
@@ -3249,7 +3261,7 @@ const fantasticFour: CharacterDraft[] = [
     },
     related: [
       { id: "galactus", kind: "enemy" },
-      { id: "shalla-bal", kind: "family" },
+      { id: "shalla-bal", kind: "love" },
     ],
   },
   {
@@ -3292,7 +3304,7 @@ const fantasticFour: CharacterDraft[] = [
     },
     related: [
       { id: "galactus", kind: "enemy" },
-      { id: "silver-surfer", kind: "family" },
+      { id: "silver-surfer", kind: "love" },
     ],
   },
 ];
@@ -3340,6 +3352,7 @@ const villains: CharacterDraft[] = [
       ar: "آخر من بقي من عالم نفد فيه كل شيء، توصّل إلى استنتاج واحد عن السبب، وأمضى حياته يطبّقه على كل عالم يصادفه.",
     },
     related: [
+      { id: "death", kind: "love" },
       { id: "gamora", kind: "family" },
       { id: "nebula", kind: "family" },
       { id: "iron-man", kind: "enemy" },
@@ -3683,7 +3696,7 @@ const villains: CharacterDraft[] = [
       { id: "spider-man-andrew", kind: "family" },
       { id: "aunt-may", kind: "family" },
       { id: "ben-parker", kind: "family" },
-      { id: "mary-parker", kind: "family" },
+      { id: "mary-parker", kind: "love" },
       { id: "teresa-parker", kind: "family" },
     ],
   },
@@ -4370,7 +4383,7 @@ const supporting: CharacterDraft[] = [
       en: "A thief from New Orleans who can turn anything he holds into a bomb, and who has never once been on a side for longer than it suited him.",
       ar: "لصّ من نيو أورلينز يحوّل كل ما يمسكه إلى قنبلة، ولم يلتزم بصفّ يومًا أكثر مما تقتضيه مصلحته.",
     },
-    related: [{ id: "wolverine", kind: "ally" }],
+    related: [{ id: "rogue", kind: "love" }, { id: "wolverine", kind: "ally" }],
   },
   {
     id: "bullseye",
@@ -4456,7 +4469,7 @@ const supporting: CharacterDraft[] = [
       ar: "محاربة من أسغارد انتزعت مكانها في قاعة لم تشأ أن تمنحها إياه، فصقلها ذلك وبقيت المقاتلة الأمهر.",
     },
     related: [
-      { id: "thor", kind: "ally" },
+      { id: "thor", kind: "love" },
       { id: "volstagg", kind: "ally" },
       { id: "fandral", kind: "ally" },
       { id: "hogun", kind: "ally" },
@@ -4494,7 +4507,7 @@ const supporting: CharacterDraft[] = [
       en: "The king of a hidden people, whose voice is a weapon he has never been able to put down, so he does not use it at all.",
       ar: "ملك شعب متوارٍ عن الأنظار، صوته سلاح لا يملك أن يكفّه، فاختار ألّا يستعمله أبدًا.",
     },
-    related: [{ id: "medusa", kind: "family" }],
+    related: [{ id: "medusa", kind: "love" }],
   },
   {
     id: "medusa",
@@ -4522,7 +4535,7 @@ const supporting: CharacterDraft[] = [
       ar: "الملكة التي تتكلم باسم ملك لا يقدر على الكلام، وشعرها أقوى من أيدي معظم الناس.",
     },
     related: [
-      { id: "black-bolt", kind: "family" },
+      { id: "black-bolt", kind: "love" },
       { id: "crystal", kind: "family" },
     ],
   },
@@ -4655,7 +4668,7 @@ const supporting: CharacterDraft[] = [
       en: "Cyclops's brother, with the same problem in a different direction: energy he absorbs constantly and has to put somewhere.",
       ar: "أخو سايكلوبس، يحمل المشكلة نفسها في الاتجاه المعاكس: طاقة يمتصها بلا انقطاع، ولا بد أن يفرغها في مكان ما.",
     },
-    related: [{ id: "cyclops", kind: "family" }],
+    related: [{ id: "polaris", kind: "love" }, { id: "cyclops", kind: "family" }],
   },
   {
     id: "pyro",
@@ -4774,6 +4787,7 @@ const supporting: CharacterDraft[] = [
       ar: "متدرّبة في فريق إكس مِن تملك قدرة هائلة، ولا تكترث كثيرًا لما يصرخ بشأنه الكبار.",
     },
     related: [
+      { id: "yukio", kind: "love" },
       { id: "deadpool", kind: "ally" },
       { id: "colossus", kind: "ally" },
     ],
@@ -4860,7 +4874,7 @@ const supporting: CharacterDraft[] = [
       { id: "professor-x", kind: "enemy" },
       { id: "magneto", kind: "enemy" },
       { id: "stryfe", kind: "enemy" },
-      { id: "genesis", kind: "family" },
+      { id: "genesis", kind: "love" },
     ],
   },
   {
@@ -5163,7 +5177,7 @@ const supporting: CharacterDraft[] = [
     },
     related: [
       { id: "hulk", kind: "family" },
-      { id: "daredevil", kind: "ally" },
+      { id: "daredevil", kind: "love" },
       { id: "lyra", kind: "family" },
     ],
   },
@@ -5202,7 +5216,7 @@ const supporting: CharacterDraft[] = [
       en: "The ruler of a nation that has been hidden under the sea for centuries, and who considers the surface a recurring problem.",
       ar: "حاكم أمة ظلت مختبئة تحت البحر قرونًا، ويرى في أهل اليابسة مشكلة لا تكفّ عن التكرار.",
     },
-    related: [{ id: "black-panther", kind: "enemy" }],
+    related: [{ id: "invisible-woman", kind: "love" }, { id: "black-panther", kind: "enemy" }],
   },
   {
     id: "cable",
@@ -5340,6 +5354,7 @@ const supporting: CharacterDraft[] = [
       ar: "فتاة صُنعت في مختبر من جينات شخص آخر، ونشأت لتكون سلاحًا، فبرعت في الشيء الوحيد الذي علّموها إياه.",
     },
     related: [
+      { id: "synch", kind: "love" },
       { id: "wolverine", kind: "family" },
       { id: "daken", kind: "family" },
       { id: "honey-badger", kind: "family" },
@@ -5377,7 +5392,7 @@ const supporting: CharacterDraft[] = [
     },
     related: [
       { id: "star-lord", kind: "family" },
-      { id: "meredith-quill", kind: "family" },
+      { id: "meredith-quill", kind: "love" },
     ],
   },
   {
@@ -5617,7 +5632,7 @@ const supporting: CharacterDraft[] = [
       en: "She opens doorways between places, which in a war of attrition is the difference between a last stand and a retreat.",
       ar: "تفتح أبوابًا بين الأماكن، وفي حرب الاستنزاف يصنع هذا الفرق بين الصمود الأخير والانسحاب.",
     },
-    related: [{ id: "professor-x", kind: "ally" }],
+    related: [{ id: "thunderbird", kind: "love" }, { id: "professor-x", kind: "ally" }],
   },
   {
     id: "azazel",
@@ -5660,7 +5675,7 @@ const supporting: CharacterDraft[] = [
       ar: "ينتقل آنيًا ويعمل لمن يدفع، وغالبًا ما يقف في الجانب الخطأ من الغرف التي يظهر فيها.",
     },
     related: [
-      { id: "mystique", kind: "ally" },
+      { id: "mystique", kind: "love" },
       { id: "nightcrawler", kind: "family" },
     ],
   },
@@ -6581,6 +6596,7 @@ const ensemble: CharacterDraft[] = [
       ar: "قائدة الحرس الملكي في واكاندا، تدين بالولاء للعرش لا لمن يجلس عليه، وهو موقف أصعب مما يبدو.",
     },
     related: [
+      { id: "wkabi", kind: "love" },
       { id: "black-panther", kind: "ally" },
       { id: "shuri", kind: "ally" },
     ],
@@ -6653,7 +6669,7 @@ const ensemble: CharacterDraft[] = [
     related: [
       { id: "thor", kind: "family" },
       { id: "loki", kind: "family" },
-      { id: "odin", kind: "family" },
+      { id: "odin", kind: "love" },
     ],
   },
   {
@@ -6786,7 +6802,7 @@ const ensemble: CharacterDraft[] = [
     },
     related: [
       { id: "captain-carter", kind: "variant" },
-      { id: "captain-america", kind: "family" },
+      { id: "captain-america", kind: "love" },
       { id: "nick-fury", kind: "ally" },
     ],
   },
@@ -6825,7 +6841,7 @@ const ensemble: CharacterDraft[] = [
       en: "The astrophysicist who found a man falling out of the sky in New Mexico and was the only person in the desert treating it as data.",
       ar: "عالمة الفيزياء الفلكية التي وجدت رجلًا يهوي من السماء في نيو مكسيكو، وكانت الوحيدة في تلك الصحراء التي تعاملت معه بوصفه بيانات.",
     },
-    related: [{ id: "thor", kind: "family" }],
+    related: [{ id: "thor", kind: "love" }],
   },
   {
     id: "aunt-may",
@@ -6846,7 +6862,7 @@ const ensemble: CharacterDraft[] = [
       en: "The aunt who raised him, and the person every version of this story eventually has to be honest with.",
       ar: "العمّة التي ربّته، والشخص الذي تضطر كل نسخة من هذه الحكاية إلى مصارحته في النهاية.",
     },
-    related: [{ id: "spider-man", kind: "family" }],
+    related: [{ id: "happy-hogan", kind: "love" }, { id: "spider-man", kind: "family" }],
   },
   {
     id: "miek",
@@ -6994,6 +7010,7 @@ const ensemble: CharacterDraft[] = [
       ar: "الملكة الأم في واكاندا، دفنت من أهلها أكثر مما يحق لعرش أن يطلبه من إنسان، ومع ذلك أبقت البلاد صامدة.",
     },
     related: [
+      { id: "tchaka", kind: "love" },
       { id: "black-panther", kind: "family" },
       { id: "shuri", kind: "family" },
     ],
@@ -7090,7 +7107,7 @@ const ensemble: CharacterDraft[] = [
       ar: "أول من حملت اسم واسب، ضاعت ثلاثين عامًا فيما دون أصغر مقياس موجود، وهي الوحيدة الحية التي تعرف ما يوجد هناك.",
     },
     related: [
-      { id: "hank-pym", kind: "family" },
+      { id: "hank-pym", kind: "love" },
       { id: "wasp", kind: "family" },
     ],
   },
@@ -7431,7 +7448,7 @@ const ensemble: CharacterDraft[] = [
     },
     related: [
       { id: "thanos", kind: "family" },
-      { id: "corvus-glaive", kind: "family" },
+      { id: "corvus-glaive", kind: "love" },
     ],
   },
   {
@@ -7462,7 +7479,7 @@ const ensemble: CharacterDraft[] = [
     },
     related: [
       { id: "thanos", kind: "family" },
-      { id: "proxima-midnight", kind: "family" },
+      { id: "proxima-midnight", kind: "love" },
     ],
   },
   {
@@ -7669,7 +7686,7 @@ const ensemble: CharacterDraft[] = [
       { id: "iron-man", kind: "family" },
       { id: "captain-america", kind: "ally" },
       { id: "peggy-carter", kind: "ally" },
-      { id: "maria-stark", kind: "family" },
+      { id: "maria-stark", kind: "love" },
     ],
   },
   {
@@ -7915,7 +7932,7 @@ const abstracts: CharacterDraft[] = [
       ar: "نهاية الأشياء وقد اتخذت هيئة. يتودّد إليها ثانوس، والقصص المصورة واضحة في أن الودّ من طرف واحد، وهذا يُظهر نصف أفعاله في ضوء جديد: رجل يحاول أن يلفت انتباه أحدهم.",
     },
     related: [
-      { id: "thanos", kind: "enemy" },
+      { id: "thanos", kind: "love" },
       { id: "eternity", kind: "enemy" },
     ],
   },
@@ -8900,7 +8917,7 @@ const eternals: CharacterDraft[] = [
       ar: "أقوى العشرة وأشدّهم إيمانًا بالمهمة. وحين تنكشف حقيقتها لا يتخلى عن إيمانه، وفي ذلك تكمن مأساته كلها.",
     },
     related: [
-      { id: "sersi", kind: "family" },
+      { id: "sersi", kind: "love" },
       { id: "arishem", kind: "ally" },
       { id: "sprite", kind: "ally" },
     ],
@@ -8948,7 +8965,7 @@ const eternals: CharacterDraft[] = [
       ar: "الأزلية التي أحبّت البشر أكثر من غيرها وعاشت بينهم أطول، ولهذا يقع القرار في النهاية عليها لا على أقواهم.",
     },
     related: [
-      { id: "ikaris", kind: "family" },
+      { id: "ikaris", kind: "love" },
       { id: "tiamut", kind: "enemy" },
     ],
   },
@@ -9175,7 +9192,7 @@ const eternals: CharacterDraft[] = [
       en: "The fastest of them, and the first deaf superhero to lead a scene in a Marvel film: the speed and the silence are shot as one idea rather than two.",
       ar: "أسرعهم، وأول بطلة خارقة صمّاء تتصدّر مشهدًا في فيلم لمارفل، إذ تُصوَّر السرعة والصمت فكرةً واحدة لا فكرتين.",
     },
-    related: [{ id: "druig", kind: "ally" }],
+    related: [{ id: "druig", kind: "love" }],
   },
   {
     id: "druig",
@@ -9210,7 +9227,7 @@ const eternals: CharacterDraft[] = [
       en: "Able to end any human conflict instantly and forbidden to, for thousands of years, by a rule he did not agree to. He walks away and builds a village where he does it anyway.",
       ar: "قادر على إنهاء أي صراع بشري في لحظة، لكنه مُنع من ذلك آلاف السنين بقاعدة لم يرضَ بها. فينسحب ويبني قرية يفعل فيها ذلك على أي حال.",
     },
-    related: [{ id: "makkari", kind: "ally" }],
+    related: [{ id: "makkari", kind: "love" }],
   },
   {
     id: "gilgamesh",
@@ -9592,7 +9609,7 @@ const thunderbolts: CharacterDraft[] = [
     related: [
       { id: "yelena-belova", kind: "family" },
       { id: "black-widow", kind: "family" },
-      { id: "melina", kind: "family" },
+      { id: "melina", kind: "love" },
     ],
   },
   {
@@ -9807,7 +9824,7 @@ const hulks: CharacterDraft[] = [
       ar: "عالمة وابنة الجنرال، وهي ما يدفع بروس بانر إلى مواصلة محاولة عكس ما أصابه. والوحيدة في الفيلم الأول التي تعامل هالك مريضًا لا هدفًا.",
     },
     related: [
-      { id: "hulk", kind: "family" },
+      { id: "hulk", kind: "love" },
       { id: "thaddeus-ross", kind: "family" },
     ],
   },
@@ -9901,6 +9918,7 @@ const moreMutants: CharacterDraft[] = [
       ar: "أحد الإكس مِن الخمسة الأوائل، وُلد في الثراء ووُلد بجناحين أمضى مراهقته يربطهما تحت قميصه. وفي نسخ لاحقة يحلّ محلهما جناحان من معدن.",
     },
     related: [
+      { id: "psylocke", kind: "love" },
       { id: "cyclops", kind: "ally" },
       { id: "apocalypse", kind: "enemy" },
     ],
@@ -10671,7 +10689,7 @@ const moreSpider: CharacterDraft[] = [
       en: "A thief who steals because she is extremely good at it, and whose power is a probability field that makes things go wrong for whoever she is fighting rather than right for her.",
       ar: "لصّة تسرق لأنها بارعة جدًا في ذلك، وقدرتها حقل احتمالات يجلب سوء الحظ لمن تقاتله، لا حسن الحظ لها.",
     },
-    related: [{ id: "spider-man", kind: "ally" }],
+    related: [{ id: "spider-man", kind: "love" }],
   },
   {
     id: "prowler",
@@ -11098,7 +11116,7 @@ const others: CharacterDraft[] = [
       en: "A teenager from Queens handed the power of a dying alien officer at random. When the Corps is later wiped out he is the last one left holding all of it, which is a very different job.",
       ar: "مراهق من كوينز وقع عليه الاختيار عشوائيًا ليرث قوة ضابط فضائي يحتضر. وحين يُباد الفيلق لاحقًا يبقى وحده حاملًا القوة كلها، وتلك مهمة مختلفة تمامًا.",
     },
-    related: [{ id: "sam-alexander", kind: "variant" }],
+    related: [{ id: "namorita", kind: "love" }, { id: "sam-alexander", kind: "variant" }],
   },
   {
     id: "sam-alexander",
@@ -11317,7 +11335,7 @@ const others: CharacterDraft[] = [
       { id: "scarlet-witch", kind: "family" },
       { id: "speed", kind: "family" },
       { id: "agatha-harkness", kind: "enemy" },
-      { id: "hulkling", kind: "family" },
+      { id: "hulkling", kind: "love" },
     ],
   },
   {
@@ -11782,8 +11800,8 @@ const others: CharacterDraft[] = [
     related: [
       { id: "green-goblin", kind: "family" },
       { id: "spider-man", kind: "ally" },
-      { id: "mary-jane-watson", kind: "ally" },
-      { id: "liz-allan", kind: "family" },
+      { id: "mary-jane-watson", kind: "love" },
+      { id: "liz-allan", kind: "love" },
       { id: "normie-osborn", kind: "family" },
     ],
   },
@@ -11871,8 +11889,8 @@ const others: CharacterDraft[] = [
       ar: "الفتاة التي تسكن في الجهة المقابلة من الشارع، محور حياة بيتر باركر منذ ستين عامًا، وكُتبت في أغلبها كشيء يحدث له لا كشخص تحدث له الأشياء.",
     },
     related: [
-      { id: "spider-man", kind: "family" },
-      { id: "harry-osborn", kind: "ally" },
+      { id: "spider-man", kind: "love" },
+      { id: "harry-osborn", kind: "love" },
     ],
   },
   {
@@ -11907,7 +11925,7 @@ const others: CharacterDraft[] = [
       ar: "ليست ماري جين، والفيلم يقولها صراحة: شخص مختلف بالحرفين الأولين نفسيهما، تقرأ بيتر باركر جيدًا قبل أن يخبرها بأي شيء بوقت طويل، ولا يبهرها معظم ما تكتشفه.",
     },
     related: [
-      { id: "spider-man", kind: "family" },
+      { id: "spider-man", kind: "love" },
       { id: "ned-leeds", kind: "ally" },
     ],
   },
@@ -11932,7 +11950,7 @@ const others: CharacterDraft[] = [
     },
     related: [
       { id: "spider-man", kind: "family" },
-      { id: "aunt-may", kind: "family" },
+      { id: "aunt-may", kind: "love" },
     ],
   },
   {
@@ -12142,7 +12160,7 @@ const others: CharacterDraft[] = [
         kind: "variant",
         variantOrigin: "alternate-universe",
       },
-      { id: "captain-america", kind: "ally" },
+      { id: "captain-america", kind: "love" },
     ],
   },
   {
@@ -13086,7 +13104,7 @@ const others: CharacterDraft[] = [
       ar: "مؤرّخ في متحف يكتشف ما تحفظه عائلته في صندوق، فيمدّ يده إليه في آخر ثلاثين ثانية من فيلم لا يعود ليشرح. النصل الأبنوسي ملعون، واللعنة هي الشخصية كلها.",
     },
     related: [
-      { id: "sersi", kind: "ally" },
+      { id: "sersi", kind: "love" },
       { id: "blade", kind: "ally" },
     ],
   },
@@ -13755,7 +13773,7 @@ const whiteVision: CharacterDraft[] = [
       ar: "أراد ألترون من يحادثه ويقدر على الردّ عليه، فنسخ عقل امرأة في جسد صنعه وسمّاها عروسه. أخذت العقل ورفضت الصفقة، وأمضت بقية وجودها في الجهة المقابلة من كل معركة يشعلها.",
     },
     related: [
-      { id: "ultron", kind: "enemy" },
+      { id: "ultron", kind: "love" },
       {
         id: "janet-van-dyne",
         kind: "variant",
@@ -14460,7 +14478,7 @@ const knowhere: CharacterDraft[] = [
       en: "An otter rebuilt with metal hands in the same cage Rocket was, who is the reason he knows what a friend is and the reason he has spent his life not saying so.",
       ar: "قضاعة أُعيد صنعها بيدين معدنيتين في القفص نفسه الذي حُبس فيه روكيت، وبفضلها عرف معنى الصديق، وبسببها أمضى حياته صامتًا عن ذلك.",
     },
-    related: [{ id: "rocket", kind: "family" }],
+    related: [{ id: "rocket", kind: "love" }],
   },
   {
     id: "teefs",
@@ -14563,8 +14581,8 @@ const laterHeroes: CharacterDraft[] = [
       ar: "ممرضة ليلية في هيلز كيتشن، انتشلت رجلًا مقنّعًا ينزف من حاوية قمامة وأنقذت حياته. ومن بعده توالى الآخرون. تعرف من أبطال نيويورك أكثر مما يعرف أي أحد، وتتمنى لو يتعلمون تفادي الضربات.",
     },
     related: [
-      { id: "daredevil", kind: "ally" },
-      { id: "luke-cage", kind: "ally" },
+      { id: "daredevil", kind: "love" },
+      { id: "luke-cage", kind: "love" },
       { id: "jessica-jones", kind: "ally" },
       { id: "iron-fist", kind: "ally" },
       { id: "misty-knight", kind: "ally" },
@@ -14608,7 +14626,7 @@ const laterHeroes: CharacterDraft[] = [
     related: [
       { id: "luke-cage", kind: "ally" },
       { id: "colleen-wing", kind: "ally" },
-      { id: "iron-fist", kind: "ally" },
+      { id: "iron-fist", kind: "love" },
       { id: "claire-temple", kind: "ally" },
     ],
   },
@@ -14648,7 +14666,7 @@ const laterHeroes: CharacterDraft[] = [
       ar: "تدير دوجو صغيرًا في الحي الصيني وبالكاد تدفع إيجاره. ثم يدخل عليها رجل حافٍ يقول إنه داني راند العائد من الموت. معها سيف ومبدأ، وماضٍ عليها أن تواجهه.",
     },
     related: [
-      { id: "iron-fist", kind: "ally" },
+      { id: "iron-fist", kind: "love" },
       { id: "misty-knight", kind: "ally" },
       { id: "claire-temple", kind: "ally" },
       { id: "davos", kind: "enemy" },
@@ -14684,7 +14702,7 @@ const laterHeroes: CharacterDraft[] = [
     related: [
       { id: "jessica-jones", kind: "family" },
       { id: "kilgrave", kind: "enemy" },
-      { id: "daimon-helstrom", kind: "family" },
+      { id: "daimon-helstrom", kind: "love" },
     ],
   },
   /* Terence Stamp in Elektra, Scott Glenn in the Netflix series: one man, both credited as Stick. */
@@ -14913,7 +14931,7 @@ const laterHeroes: CharacterDraft[] = [
       { id: "hunter-b-15", kind: "ally" },
       { id: "loki", kind: "enemy" },
       { id: "sylvie", kind: "enemy" },
-      { id: "kang", kind: "ally" },
+      { id: "kang", kind: "love" },
     ],
   },
   {
@@ -15146,7 +15164,7 @@ const laterHeroes: CharacterDraft[] = [
     related: [
       { id: "hela", kind: "ally" },
       { id: "thor", kind: "enemy" },
-      { id: "enchantress", kind: "ally" },
+      { id: "enchantress", kind: "love" },
       { id: "heimdall", kind: "enemy" },
     ],
   },
@@ -15178,7 +15196,7 @@ const laterHeroes: CharacterDraft[] = [
       ar: "التقت ويد ويلسون في حانة تعجّ بالمرتزقة، وفازت عليه في جدال عن أسوأ طفولة. هي السبب وراء معظم ما يفعله، حتى ما لا ينبغي له أن يفعله.",
     },
     related: [
-      { id: "deadpool", kind: "family" },
+      { id: "deadpool", kind: "love" },
       { id: "ajax", kind: "enemy" },
       { id: "blind-al", kind: "ally" },
     ],
@@ -15373,7 +15391,7 @@ const laterHeroes: CharacterDraft[] = [
       ar: "عالمة أحياء جنّدتها شيلد لإعادة صنع مصل الجندي الخارق، فتبيّن أنها جاسوسة أبرع. تزوجت هوك آي وساعدته على تأسيس منتقمي الساحل الغربي، ولم تحتج يومًا إلى أن ينقذها.",
     },
     related: [
-      { id: "hawkeye", kind: "family" },
+      { id: "hawkeye", kind: "love" },
       { id: "phil-coulson", kind: "ally" },
       { id: "quake", kind: "ally" },
       { id: "nick-fury", kind: "ally" },
@@ -15417,7 +15435,7 @@ const laterHeroes: CharacterDraft[] = [
       ar: "ظنّ تيدي ألتمان أنه متحوّل يغيّر شكله، فانضم إلى المنتقمين الشباب. والحقيقة أنه ابن بطل من الكري وأميرة من السكرول، ووريث إمبراطوريتين تكره إحداهما الأخرى. وهو زوج ويكان.",
     },
     related: [
-      { id: "wiccan", kind: "family" },
+      { id: "wiccan", kind: "love" },
       { id: "speed", kind: "ally" },
       { id: "super-skrull", kind: "ally" },
       { id: "kate-bishop", kind: "ally" },
@@ -15501,7 +15519,7 @@ const laterHeroes: CharacterDraft[] = [
       { id: "rachel-summers", kind: "ally" },
       { id: "mad-jim-jaspers", kind: "enemy" },
       { id: "black-knight", kind: "ally" },
-      { id: "meggan", kind: "family" },
+      { id: "meggan", kind: "love" },
     ],
   },
   {
@@ -15619,7 +15637,7 @@ const laterHeroes: CharacterDraft[] = [
       ar: "أميرة تمرّدت حين حاول أخوها المجنون دكين استخدام بلورة مكران، وأطلقت نداء عبر المجرة. فأجابها عقل تشارلز زافيير. صارت إمبراطورة الشيعار، وحب حياته.",
     },
     related: [
-      { id: "professor-x", kind: "family" },
+      { id: "professor-x", kind: "love" },
       { id: "gladiator", kind: "ally" },
       { id: "vulcan", kind: "enemy" },
       { id: "cyclops", kind: "ally" },
@@ -15706,7 +15724,7 @@ const laterHeroes: CharacterDraft[] = [
     },
     related: [
       { id: "daredevil", kind: "enemy" },
-      { id: "kingpin", kind: "family" },
+      { id: "kingpin", kind: "love" },
       { id: "elektra", kind: "enemy" },
       { id: "iron-fist", kind: "enemy" },
       { id: "deadpool", kind: "ally" },
@@ -15829,7 +15847,7 @@ const laterHeroes: CharacterDraft[] = [
       ar: "وجدت في حسابات شركتها ما لم يكن لها أن تراه، فأفاقت متهمة بجريمة قتل لم ترتكبها. تولى مات مردوك وفوغي نيلسون قضيتها، فبقيت تدير مكتبهما. وكشف لها العمل ما تبرع فيه: معرفة ما يريد الأقوياء إخفاءه. فصارت صحفية.",
     },
     related: [
-      { id: "daredevil", kind: "ally" },
+      { id: "daredevil", kind: "love" },
       { id: "foggy-nelson", kind: "ally" },
       { id: "punisher", kind: "ally" },
       { id: "ben-urich", kind: "ally" },
@@ -15878,7 +15896,7 @@ const laterHeroes: CharacterDraft[] = [
     },
     related: [
       { id: "peggy-carter", kind: "family" },
-      { id: "captain-america", kind: "ally" },
+      { id: "captain-america", kind: "love" },
       { id: "falcon", kind: "ally" },
       { id: "winter-soldier", kind: "ally" },
     ],
@@ -16069,7 +16087,7 @@ const laterHeroes: CharacterDraft[] = [
     related: [
       { id: "j-jonah-jameson", kind: "ally" },
       { id: "spider-man", kind: "ally" },
-      { id: "ned-leeds", kind: "ally" },
+      { id: "ned-leeds", kind: "love" },
       { id: "robbie-robertson", kind: "ally" },
     ],
   },
@@ -16143,7 +16161,7 @@ const laterHeroes: CharacterDraft[] = [
       ar: "نحّاتة كفيفة، وربيبة سيد الدمى الذي استغلها ضد الأربعة الرائعين. لمست وجه الشيء فوجدت فيه رجلًا رقيقًا. وحين جاء السيلفر سيرفر يعلن نهاية العالم كانت هي من غيّرت رأيه. وفي النهاية تزوجت بن.",
     },
     related: [
-      { id: "the-thing", kind: "family" },
+      { id: "the-thing", kind: "love" },
       { id: "silver-surfer", kind: "ally" },
       { id: "invisible-woman", kind: "ally" },
       { id: "mister-fantastic", kind: "ally" },
@@ -16183,7 +16201,7 @@ const laterHeroes: CharacterDraft[] = [
       ar: "آخر الشيطانات الفاتنات، أُيقظت من تابوتها ليتزوجها دراكولا. استُؤجر ديدبول ليوصلها إليه فتزوجها هو. وبصفتها ملكة مدينة الوحوش أرادت السلام مع المدينة فوقها، إلى أن طارد أهلُها شعبَها مرة أكثر مما تحتمل.",
     },
     related: [
-      { id: "deadpool", kind: "family" },
+      { id: "deadpool", kind: "love" },
       { id: "dracula", kind: "family" },
       { id: "blade", kind: "enemy" },
       { id: "werewolf-by-night", kind: "ally" },
@@ -16451,6 +16469,7 @@ const laterHeroes: CharacterDraft[] = [
       ar: "لص صغير تبدّل حظه ليلة ارتدى عباءة حمراء. في مسلسل «آيرون هارت» يقود باركر روبنز عصابة في شيكاغو ويوظّف ريري ويليامز لتصنع لها المعدات. وفي القصص المصوّرة جاءت قوة العباءة من دورمامو الذي أراد جسده مضيفًا. والثمن واحد في الحالتين: كلما طال ارتداؤه لها، قلّ ما يبقى منه.",
     },
     related: [
+      { id: "madame-masque", kind: "love" },
       { id: "ironheart", kind: "enemy" },
       { id: "dormammu", kind: "ally" },
       { id: "doctor-voodoo", kind: "enemy" },
@@ -16628,6 +16647,7 @@ const laterHeroes: CharacterDraft[] = [
       ar: "قتل ثانوس والديها على طريق صحراوي، فربّاها رهبان على تيتان. عادت إلى الأرض واثقة أنها فوق الجميع. سيطرت مرة على عقول كوكب كامل لتفرض عليه السلام، وقتلت والدها دراكس حين اعترض. ثم جاء حرّاس المجرة، وزوجتها فيلا-فيل.",
     },
     related: [
+      { id: "phyla-vell", kind: "love" },
       { id: "drax", kind: "family" },
       { id: "thanos", kind: "enemy" },
       { id: "adam-warlock", kind: "ally" },
@@ -16962,7 +16982,7 @@ const smallScreen: CharacterDraft[] = [
       en: "A boy who watched his brother shot by a policeman and could do nothing, and who wakes with a darkness inside him that goes wherever he needs to be and takes him with it.",
       ar: "فتى رأى شرطيًا يطلق النار على أخيه ولم يقدر على فعل شيء، ثم استيقظ وفي داخله ظلام يذهب به حيثما احتاج أن يكون.",
     },
-    related: [{ id: "dagger", kind: "ally" }],
+    related: [{ id: "dagger", kind: "love" }],
   },
   {
     id: "dagger",
@@ -17003,7 +17023,7 @@ const smallScreen: CharacterDraft[] = [
       en: "A girl whose father died the same night that boy's brother did, in the same accident, and who has been stealing her way through the city since. The light in her hands shows people what they hope for.",
       ar: "فتاة مات أبوها في الليلة نفسها التي مات فيها أخو ذلك الفتى، وفي الحادث نفسه، وهي منذ ذلك الحين تشقّ طريقها في المدينة بالسرقة. والضوء في يديها يُري الناس ما يأملونه.",
     },
-    related: [{ id: "cloak", kind: "ally" }],
+    related: [{ id: "cloak", kind: "love" }],
   },
   {
     id: "mayhem",
@@ -17093,7 +17113,7 @@ const smallScreen: CharacterDraft[] = [
       en: "The daughter of two people who turn out to be worse than she suspected, holding a staff that grants any spell she can name and refuses to grant the same one twice.",
       ar: "ابنة والدين يتبيّن أنهما أسوأ مما ظنّت، تحمل عصا تحقق أي تعويذة تستطيع تسميتها، لكنها ترفض تحقيق التعويذة نفسها مرتين.",
     },
-    related: [{ id: "karolina-dean", kind: "family" }],
+    related: [{ id: "karolina-dean", kind: "love" }],
   },
   {
     id: "karolina-dean",
@@ -17134,7 +17154,7 @@ const smallScreen: CharacterDraft[] = [
       en: "Raised in a church her mother runs, wearing a bracelet she was told never to remove. Taking it off is how she learns what she is and where her parents actually came from.",
       ar: "نشأت في كنيسة تديرها أمها، وفي معصمها سوار قيل لها ألّا تنزعه أبدًا. وحين تنزعه تعرف حقيقتها، ومن أين جاء والداها فعلًا.",
     },
-    related: [{ id: "nico-minoru", kind: "family" }],
+    related: [{ id: "nico-minoru", kind: "love" }],
   },
   {
     id: "gert-yorkes",
@@ -17175,7 +17195,7 @@ const smallScreen: CharacterDraft[] = [
       en: "The one who names the problem out loud while everyone else is still deciding whether to. Her parents built her a genetically engineered dinosaur that answers to her feelings.",
       ar: "هي من تسمّي المشكلة بصوت عالٍ بينما لا يزال الآخرون يتردّدون في ذلك. صنع لها والداها ديناصورًا معدّلًا وراثيًا يستجيب لمشاعرها.",
     },
-    related: [{ id: "chase-stein", kind: "ally" }],
+    related: [{ id: "chase-stein", kind: "love" }],
   },
   {
     id: "chase-stein",
@@ -17218,7 +17238,7 @@ const smallScreen: CharacterDraft[] = [
       en: "The athlete everyone reads as the stupid one, including his father, who built the flame gauntlets Chase steals and then works out how to improve.",
       ar: "الرياضي الذي يراه الجميع الأغبى بينهم، ومنهم أبوه، صانع قفازات اللهب التي يسرقها تشيس ثم يكتشف كيف يطوّرها.",
     },
-    related: [{ id: "gert-yorkes", kind: "ally" }],
+    related: [{ id: "gert-yorkes", kind: "love" }],
   },
   {
     id: "molly-hernandez",
@@ -17304,7 +17324,7 @@ const smallScreen: CharacterDraft[] = [
       en: "The one who calls them back together after two years apart, and the one whose reasons for doing it take the longest to come out.",
       ar: "هو من يدعوهم إلى الاجتماع من جديد بعد عامين من الفرقة، وهو أيضًا من تتأخر دوافعه في الظهور أكثر من الجميع.",
     },
-    related: [{ id: "nico-minoru", kind: "ally" }],
+    related: [{ id: "nico-minoru", kind: "love" }],
   },
   {
     id: "daimon-helstrom",
@@ -17653,7 +17673,7 @@ const foxTv: CharacterDraft[] = [
       en: "A mutant who worked for a cartel because nobody legitimate would take him, and who leaves it to help a network moving mutant families out of the country.",
       ar: "متحوّل عمل لدى كارتل لأن أي جهة شرعية لم تقبل به، ثم تركه ليساعد شبكة تُخرج عائلات المتحوّلين من البلاد.",
     },
-    related: [{ id: "polaris", kind: "family" }],
+    related: [{ id: "polaris", kind: "love" }],
   },
   {
     id: "thunderbird",
@@ -17855,7 +17875,7 @@ const foxTv: CharacterDraft[] = [
       en: "A mutant who takes over the body of anyone who touches her and therefore lets nobody, in love with a man who can enter anybody's mind.",
       ar: "متحوّلة تستولي على جسد كل من يلمسها، فلا تسمح لأحد بلمسها، وتحب رجلًا يستطيع دخول أي عقل.",
     },
-    related: [{ id: "legion", kind: "ally" }],
+    related: [{ id: "legion", kind: "love" }],
   },
 ];
 
@@ -19213,7 +19233,7 @@ const livePeters: CharacterDraft[] = [
       /* HIS Gwen, and only his. Two films, and the second one ends with her.
          For every other Spider-Man the record means Spider-Gwen, who is a
          variant — which is why this cannot live on the base character. */
-      { id: "gwen-stacy", kind: "family" },
+      { id: "gwen-stacy", kind: "love" },
     ],
     performerOf: { character: "spider-man", actor: "Andrew Garfield" },
   },
@@ -20264,7 +20284,7 @@ const namedMutants: CharacterDraft[] = [
       en: "A Cheyenne engineer whose mutation is not a weapon but an understanding, since he looks at a machine and knows what it should be. Most of the X-Men's equipment exists because he made it.",
       ar: "مهندس من الشايان، طفرته ليست سلاحًا بل فهم: ينظر إلى الآلة فيعرف ما ينبغي أن تكون عليه. ومعظم عتاد إكس مِن موجود لأنه صنعه.",
     },
-    related: [{ id: "storm", kind: "ally" }],
+    related: [{ id: "storm", kind: "love" }],
   },
   {
     id: "sage",
@@ -20603,7 +20623,7 @@ const namedMutants: CharacterDraft[] = [
       ar: "نسخة مستنسخة من جين غراي نُمّيت لتكون وعاءً، تزوّجت سايكلوبس وأنجبت ابنه قبل أن تعرف حقيقتها. وكل ما فعلته بعد ذلك ردّ على أنها صُنعت بديلةً لغيرها.",
     },
     related: [
-      { id: "cyclops", kind: "family" },
+      { id: "cyclops", kind: "love" },
       { id: "jean-grey", kind: "variant", variantOrigin: "clone" },
     ],
   },
@@ -20703,7 +20723,7 @@ const inheritors: CharacterDraft[] = [
       en: "Bitten by the same spider that bit Peter Parker, then shut in a bunker for over a decade to hide her scent from things that hunt spiders. She came out with the powers and none of the practice.",
       ar: "لدغها العنكبوت نفسه الذي لدغ بيتر باركر، ثم حُبست في مخبأ أكثر من عقد لتخفي رائحتها عمّن يصطادون العناكب. فخرجت بالقدرات كاملة، ودون أي تدريب.",
     },
-    related: [{ id: "spider-man", kind: "ally" }],
+    related: [{ id: "spider-man", kind: "love" }],
   },
   {
     id: "kaine",
@@ -22243,7 +22263,7 @@ const mystics: CharacterDraft[] = [
       ar: "ساحرة من البعد المظلم، وابنة أخت دورمامو نفسه، تحكم البعد من بعده. وتأتي لتخبر دكتور سترينج أن الأكوان المتعددة التي كسرها صارت مشكلته، وعليه إصلاحها.",
     },
     related: [
-      { id: "doctor-strange", kind: "ally" },
+      { id: "doctor-strange", kind: "love" },
       { id: "dormammu", kind: "family" },
       { id: "umar", kind: "family" },
     ],
@@ -23138,7 +23158,7 @@ const mutantsB: CharacterDraft[] = [
       en: "A runaway who makes glowing spheres that explode when she decides they should, and who has left more teams than most people join. The recklessness is a habit she keeps meaning to break.",
       ar: "فتاة هاربة تصنع كرات متوهجة تنفجر متى أرادت، وقد غادرت من الفرق أكثر مما ينضم إليه معظم الناس. أما تهوّرها فعادة لا تنفكّ تنوي الإقلاع عنها.",
     },
-    related: [{ id: "cannonball", kind: "ally" }],
+    related: [{ id: "cannonball", kind: "love" }],
   },
   {
     id: "caliban",
@@ -23261,7 +23281,7 @@ const mutantsB: CharacterDraft[] = [
       en: "A young mutant whose power detonated the first time it woke and took his jaw and chest with it. He has no mouth, so he talks telepathically, and he is far more articulate than most people expect.",
       ar: "متحوّل يافع انفجرت قوته أول ما استيقظت، فذهبت بفكّه وصدره. ولأنه بلا فم يتكلم بالتخاطر، وهو أفصح بكثير مما يتوقعه أغلب الناس.",
     },
-    related: [{ id: "emma-frost", kind: "ally" }],
+    related: [{ id: "husk", kind: "love" }, { id: "emma-frost", kind: "ally" }],
   },
   {
     id: "darwin",
@@ -23471,6 +23491,7 @@ const mutantsB: CharacterDraft[] = [
       ar: "ابنة سكوت سمرز وجين غراي في مستقبلٍ دُمّر، عادت إلى حاضرٍ يبدو فيه أبواها أصغر مما تحفظه ذاكرتها عنهما.",
     },
     related: [
+      { id: "psylocke", kind: "love" },
       { id: "jean-grey", kind: "family" },
       { id: "cyclops", kind: "family" },
     ],
@@ -23693,7 +23714,7 @@ const mutantsC: CharacterDraft[] = [
       en: "A weapon grown in a laboratory who escaped and reinvented himself as a gentleman thief, complete with an accent he chose. His power is making you look at the wrong thing.",
       ar: "سلاح نُمّي في مختبر، فرّ منه وأعاد ابتكار نفسه لصًّا أنيقًا، ومعه لكنة اختارها بنفسه. وقدرته أن يجعلك تنظر إلى المكان الخطأ.",
     },
-    related: [{ id: "wolverine", kind: "ally" }],
+    related: [{ id: "psylocke", kind: "love" }, { id: "wolverine", kind: "ally" }],
   },
   {
     id: "hellion",
@@ -23864,7 +23885,7 @@ const mutantsC: CharacterDraft[] = [
       en: "A mutant who absorbs the skills of anyone near him, lost the power, and found he had kept everything he had ever learned. He also remembers every version of himself the resurrections made.",
       ar: "متحوّل يمتص مهارات كل من حوله، فقد قدرته ليكتشف أنه احتفظ بكل ما تعلّمه يومًا. ويتذكر أيضًا كل نسخة من نفسه أنتجتها مرات إحيائه.",
     },
-    related: [{ id: "professor-x", kind: "ally" }],
+    related: [{ id: "speed", kind: "love" }, { id: "professor-x", kind: "ally" }],
   },
   {
     id: "rictor",
@@ -23906,7 +23927,7 @@ const mutantsC: CharacterDraft[] = [
       en: "A mutant who generates seismic waves, who lost his power on M-Day and spent the years without it discovering he was still the same person underneath.",
       ar: "متحوّل يولّد موجات زلزالية، فقد قوته في يوم إم، وقضى سنوات بدونها ليكتشف أنه بقي في أعماقه الشخص نفسه.",
     },
-    related: [{ id: "cannonball", kind: "ally" }],
+    related: [{ id: "shatterstar", kind: "love" }, { id: "cannonball", kind: "ally" }],
   },
   {
     id: "sauron",
@@ -24576,7 +24597,7 @@ const mutantsD: CharacterDraft[] = [
       en: "A Japanese assassin whose body Betsy Braddock lived in for years, and who eventually got it back and took up the Psylocke name herself rather than surrender it.",
       ar: "قاتلة يابانية عاشت بيتسي برادوك في جسدها سنين، حتى استعادته في النهاية، واتخذت اسم سايلوك لنفسها بدل أن تتنازل عنه.",
     },
-    related: [{ id: "psylocke", kind: "variant" }],
+    related: [{ id: "scalphunter", kind: "love" }, { id: "psylocke", kind: "variant" }],
   },
 ];
 
@@ -24648,7 +24669,7 @@ const mutantsE: CharacterDraft[] = [
     },
     related: [
       { id: "storm", kind: "ally" },
-      { id: "colossus", kind: "ally" },
+      { id: "colossus", kind: "love" },
       { id: "lockheed", kind: "ally" },
     ],
   },
@@ -24692,7 +24713,7 @@ const mutantsE: CharacterDraft[] = [
       ar: "متمرّد استُولد في بُعد للترفيه ليكون نجمًا تلفزيونيًا، ولا يحالفه الحظ إلا إذا صفت نيّته. وهو ليس متحوّلًا، وهذا ما تشير إليه القائمة ويثبته هذا السجل.",
     },
     related: [
-      { id: "dazzler", kind: "ally" },
+      { id: "dazzler", kind: "love" },
       { id: "mojo", kind: "enemy" },
     ],
   },
@@ -26269,7 +26290,7 @@ const powerList: CharacterDraft[] = [
       en: "A Canadian physicist who tried to reproduce the Hulk's transformation on himself and instead bound a mythical creature's strength to his body.",
       ar: "فيزيائي كندي حاول أن يعيد على نفسه تحوّل هالك، فإذا به يربط بجسده قوة مخلوق أسطوري.",
     },
-    related: [{ id: "hulk", kind: "ally" }],
+    related: [{ id: "aurora", kind: "love" }, { id: "hulk", kind: "ally" }],
   },
   {
     id: "cosmic-ghost-rider",
@@ -27574,7 +27595,7 @@ const minorRogues: CharacterDraft[] = [
       ar: "امرأة تنقل وعيها إلى جسد مثالي صنعه لها دكتور أوكتوبوس الذي تحبه، فتغدو فيه أقوى بكثير مما يتوقعه أحد.",
     },
     related: [
-      { id: "doctor-octopus", kind: "ally" },
+      { id: "doctor-octopus", kind: "love" },
       { id: "spider-man", kind: "enemy" },
     ],
   },
@@ -28399,7 +28420,7 @@ const mutantsH: CharacterDraft[] = [
       en: "An intergalactic rock star who can only teleport light-years at a time, which makes her useless for crossing a room and unmatched for crossing a galaxy.",
       ar: "نجمة روك تجوب المجرات، لكنها لا تنتقل آنيًا إلا لمسافات بالسنين الضوئية، فلا تنفعها قدرتها في عبور غرفة ولا يضاهيها أحد في عبور مجرة.",
     },
-    related: [{ id: "cannonball", kind: "ally" }],
+    related: [{ id: "cannonball", kind: "love" }],
   },
   {
     id: "living-monolith",
@@ -29112,7 +29133,7 @@ const mutantsI: CharacterDraft[] = [
       en: "A student who emits pheromones that change how people feel about her, and who can never be certain whether anyone likes her or has simply been near her.",
       ar: "طالبة تفرز فيرومونات تغيّر مشاعر الناس تجاهها، فلا تعرف أبدًا إن كان أحدهم يحبها حقًا أم أنه كان قريبًا منها فحسب.",
     },
-    related: [{ id: "elixir", kind: "ally" }],
+    related: [{ id: "elixir", kind: "love" }],
   },
   {
     id: "wind-dancer",
@@ -29153,7 +29174,7 @@ const mutantsI: CharacterDraft[] = [
       en: "A Venezuelan student who controls air currents and was elected squad leader by her classmates, which is a rarer distinction at that school than any power.",
       ar: "طالبة فنزويلية تتحكم بتيارات الهواء، انتخبها زملاؤها قائدة لفرقتهم، وهذا في تلك المدرسة شرف أندر من أي قوة.",
     },
-    related: [{ id: "prodigy", kind: "ally" }],
+    related: [{ id: "prodigy", kind: "love" }],
   },
   {
     id: "whiz-kid",
@@ -31023,7 +31044,7 @@ const wakanda: CharacterDraft[] = [
       ar: "جاسوسة واكاندية تعمل خارج البلاد، وتعود مصرّة على أن أمة بهذا الثراء لا يحق لها أن تختبئ، وهي الحجة التي تنتهي الأفلام إلى الأخذ بها.",
     },
     related: [
-      { id: "black-panther", kind: "ally" },
+      { id: "black-panther", kind: "love" },
       { id: "shuri", kind: "ally" },
     ],
   },
@@ -31815,7 +31836,7 @@ const squadVillains: CharacterDraft[] = [
     },
     related: [
       { id: "thor", kind: "enemy" },
-      { id: "skurge", kind: "ally" },
+      { id: "skurge", kind: "love" },
       { id: "magni", kind: "family" },
     ],
   },
@@ -32423,7 +32444,7 @@ const missingNames: CharacterDraft[] = [
       ar: "أخت الملك آرثر غير الشقيقة وأفضل تلاميذ ميرلين. تحاول الاستيلاء على بريطانيا منذ القرن السادس، ونالت العالم كله ذات مرة، وكان المنتقمون فرسانها.",
     },
     related: [
-      { id: "doctor-doom", kind: "ally" },
+      { id: "doctor-doom", kind: "love" },
       { id: "black-knight", kind: "enemy" },
       { id: "scarlet-witch", kind: "enemy" },
     ],
@@ -32500,7 +32521,7 @@ const missingNames: CharacterDraft[] = [
     },
     related: [
       { id: "she-hulk", kind: "enemy" },
-      { id: "absorbing-man", kind: "ally" },
+      { id: "absorbing-man", kind: "love" },
       { id: "doctor-doom", kind: "ally" },
     ],
   },
@@ -32755,7 +32776,7 @@ const missingNames: CharacterDraft[] = [
       ar: "كانت غرير غرانت «القطة» أولًا، ببدلة تمنحها القوة. ثم أنقذ شعب القطط حياتها بالسحر، وكان الثمن أن تصير واحدة منهم.",
     },
     related: [
-      { id: "hank-pym", kind: "ally" },
+      { id: "hank-pym", kind: "love" },
       { id: "mockingbird", kind: "ally" },
       { id: "the-hood", kind: "enemy" },
     ],
@@ -32782,7 +32803,7 @@ const missingNames: CharacterDraft[] = [
     },
     related: [
       { id: "lilandra", kind: "family" },
-      { id: "vulcan", kind: "ally" },
+      { id: "vulcan", kind: "love" },
       { id: "professor-x", kind: "enemy" },
     ],
   },
@@ -32809,7 +32830,7 @@ const missingNames: CharacterDraft[] = [
     related: [
       { id: "j-jonah-jameson", kind: "family" },
       { id: "spider-man", kind: "enemy" },
-      { id: "she-hulk", kind: "ally" },
+      { id: "she-hulk", kind: "love" },
     ],
   },
   {
@@ -33068,7 +33089,7 @@ const missingNames: CharacterDraft[] = [
     related: [
       { id: "hawkeye", kind: "ally" },
       { id: "kate-bishop", kind: "ally" },
-      { id: "mantis", kind: "ally" },
+      { id: "mantis", kind: "love" },
     ],
   },
   {
@@ -33096,7 +33117,7 @@ const missingNames: CharacterDraft[] = [
     related: [
       { id: "cyclops", kind: "family" },
       { id: "havok", kind: "family" },
-      { id: "hepzibah", kind: "ally" },
+      { id: "hepzibah", kind: "love" },
     ],
   },
   {
@@ -33172,7 +33193,7 @@ const missingNames: CharacterDraft[] = [
       ar: "زوجة ميستيك، والشخص الوحيد الذي تصغي إليه. فقدت بصرها صغيرة وهي تدوّن المستقبل، وقضت قرنًا تفك معنى ما كتبت.",
     },
     related: [
-      { id: "mystique", kind: "family" },
+      { id: "mystique", kind: "love" },
       { id: "rogue", kind: "family" },
       { id: "moira-mactaggert", kind: "enemy" },
     ],
@@ -33198,9 +33219,9 @@ const missingNames: CharacterDraft[] = [
       ar: "أقدم أصدقاء تشارلز إكزافييه، وساعدته على تأسيس المدرسة. في القصص المصوّرة هي عالمة وراثة اسكتلندية، وفي الأفلام هي عميلة الاستخبارات التي تلتقيه أولًا.",
     },
     related: [
-      { id: "professor-x", kind: "ally" },
+      { id: "professor-x", kind: "love" },
       { id: "proteus", kind: "family" },
-      { id: "banshee", kind: "ally" },
+      { id: "banshee", kind: "love" },
     ],
   },
   /* The magic users the schools were missing. Topaz is not the Grandmaster's
@@ -33502,7 +33523,7 @@ const missingNames: CharacterDraft[] = [
       ar: "يتيمة ربّاها ساحر كان يستخدمها لإلقاء تعاويذه. أُرسلت لتتحكم في المستذئب جاك راسل فاختارت أن تساعده.",
     },
     related: [
-      { id: "werewolf-by-night", kind: "ally" },
+      { id: "werewolf-by-night", kind: "love" },
       { id: "dracula", kind: "enemy" },
     ],
   },
@@ -33609,7 +33630,7 @@ const missingNames: CharacterDraft[] = [
       ar: "كانت تبيع لوحة حين دخل ويلسون فيسك ووقف يحدّق فيها. عرفت حقيقة ما يفعله وتزوجته رغم ذلك، وهي الشيء الوحيد الذي يخشى خسارته.",
     },
     related: [
-      { id: "kingpin", kind: "family" },
+      { id: "kingpin", kind: "love" },
       { id: "daredevil", kind: "enemy" },
     ],
   },
@@ -33635,7 +33656,7 @@ const missingNames: CharacterDraft[] = [
     related: [
       { id: "black-widow", kind: "family" },
       { id: "yelena-belova", kind: "family" },
-      { id: "red-guardian", kind: "family" },
+      { id: "red-guardian", kind: "love" },
     ],
   },
   {
@@ -33658,6 +33679,7 @@ const missingNames: CharacterDraft[] = [
       ar: "والد مايلز موراليس، شرطي لا يثق بسبايدر مان ولا يعرف من وراء القناع. نشأ هو وأخوه آرون معًا واختار كل منهما حياة عكس الآخر.",
     },
     related: [
+      { id: "rio-morales", kind: "love" },
       { id: "miles-morales", kind: "family" },
       { id: "prowler", kind: "family" },
     ],
@@ -33707,7 +33729,7 @@ const missingNames: CharacterDraft[] = [
       ar: "زوجة هوك آي، وسرّه المحفوظ سنوات طويلة. لم يعلم المنتقمون بوجودها إلا يوم لم يبق لهم مكان آخر يلجؤون إليه.",
     },
     related: [
-      { id: "hawkeye", kind: "family" },
+      { id: "hawkeye", kind: "love" },
       { id: "black-widow", kind: "ally" },
     ],
   },
@@ -33732,7 +33754,7 @@ const missingNames: CharacterDraft[] = [
     },
     related: [
       { id: "star-lord", kind: "family" },
-      { id: "ego", kind: "family" },
+      { id: "ego", kind: "love" },
     ],
   },
   {
@@ -33756,7 +33778,7 @@ const missingNames: CharacterDraft[] = [
     },
     related: [
       { id: "iron-man", kind: "family" },
-      { id: "howard-stark", kind: "family" },
+      { id: "howard-stark", kind: "love" },
     ],
   },
   {
@@ -33849,6 +33871,7 @@ const missingNames: CharacterDraft[] = [
       ar: "والد كامالا خان، رجل دافئ لديه نكتة سيئة لكل مناسبة. هو من يخبرها بمعنى اسمها في الليلة التي كانت أحوج ما تكون إليه.",
     },
     related: [
+      { id: "muneeba-khan", kind: "love" },
       { id: "ms-marvel", kind: "family" },
     ],
   },
@@ -33946,7 +33969,7 @@ const missingNames: CharacterDraft[] = [
       ar: "المرأة التي أحبها ماغنيتو قبل أن يحمل ذلك الاسم. هربا معًا من أوشفيتز ورُزقا بابنة، وما فعله ليلة فقداها أبعد ماغدا عنه إلى الأبد.",
     },
     related: [
-      { id: "magneto", kind: "family" },
+      { id: "magneto", kind: "love" },
     ],
   },
   {
@@ -33969,8 +33992,8 @@ const missingNames: CharacterDraft[] = [
       ar: "الفتاة المحبوبة في صف بيتر باركر التي تبيّن أنها صديقة وفية. تزوجت هاري أوزبورن، وهي اليوم تدير شركة والده وتحاول إبعاد الغوبلن عن ابنها.",
     },
     related: [
-      { id: "harry-osborn", kind: "family" },
-      { id: "spider-man", kind: "ally" },
+      { id: "harry-osborn", kind: "love" },
+      { id: "spider-man", kind: "love" },
       { id: "green-goblin", kind: "enemy" },
     ],
   },
@@ -33993,7 +34016,7 @@ const missingNames: CharacterDraft[] = [
       ar: "زوجة فرانك كاسل وأم طفليه. كل ما يفعله المعاقب يبدأ من ذلك العصر الذي فقدهم فيه في الحديقة.",
     },
     related: [
-      { id: "punisher", kind: "family" },
+      { id: "punisher", kind: "love" },
     ],
   },
   {
@@ -34136,7 +34159,7 @@ const missingNames: CharacterDraft[] = [
       ar: "حب حياة كليتوس كاسادي. حُبست بسبب صوتها، وحين حررها كارنيج جمعا عائلة من الوحوش وسمّيا نفسيهما أمها وأباها.",
     },
     related: [
-      { id: "carnage", kind: "family" },
+      { id: "carnage", kind: "love" },
       { id: "venom", kind: "enemy" },
       { id: "spider-man", kind: "enemy" },
     ],
@@ -34161,7 +34184,7 @@ const missingNames: CharacterDraft[] = [
     },
     related: [
       { id: "spider-man", kind: "family" },
-      { id: "richard-parker", kind: "family" },
+      { id: "richard-parker", kind: "love" },
     ],
   },
   {
@@ -34213,7 +34236,7 @@ const missingNames: CharacterDraft[] = [
     related: [
       { id: "thor", kind: "family" },
       { id: "odin", kind: "family" },
-      { id: "karnilla", kind: "ally" },
+      { id: "karnilla", kind: "love" },
       { id: "loki", kind: "enemy" },
     ],
   },
@@ -34265,7 +34288,7 @@ const missingNames: CharacterDraft[] = [
     },
     related: [
       { id: "red-skull", kind: "family" },
-      { id: "crossbones", kind: "ally" },
+      { id: "crossbones", kind: "love" },
       { id: "captain-america", kind: "enemy" },
     ],
   },
@@ -34292,7 +34315,7 @@ const missingNames: CharacterDraft[] = [
     related: [
       { id: "thanos", kind: "family" },
       { id: "starfox", kind: "family" },
-      { id: "sui-san", kind: "family" },
+      { id: "sui-san", kind: "love" },
       { id: "kronos", kind: "family" },
     ],
   },
@@ -34418,7 +34441,7 @@ const missingNames: CharacterDraft[] = [
       ar: "زوجة أبوكاليبس وأم الفرسان الأربعة الأوائل. بقيت لتصدّ جيشًا من الشياطين بينما حفظ هو بقية المتحولين، وطالت الحرب أكثر من التاريخ نفسه.",
     },
     related: [
-      { id: "apocalypse", kind: "family" },
+      { id: "apocalypse", kind: "love" },
       { id: "storm", kind: "enemy" },
     ],
   },
@@ -34520,7 +34543,7 @@ const missingNames: CharacterDraft[] = [
     },
     related: [
       { id: "star-lord", kind: "family" },
-      { id: "meredith-quill", kind: "family" },
+      { id: "meredith-quill", kind: "love" },
     ],
   },
   {
@@ -34669,7 +34692,7 @@ const missingNames: CharacterDraft[] = [
       ar: "زوجة كابتن بريطانيا، متحوّلة الشكل بدماء الجنيات، أمضت طفولتها تصير ما يخافه الناس. وهي أقوى بكثير مما تظن.",
     },
     related: [
-      { id: "captain-britain", kind: "family" },
+      { id: "captain-britain", kind: "love" },
       { id: "psylocke", kind: "family" },
       { id: "nightcrawler", kind: "ally" },
     ],

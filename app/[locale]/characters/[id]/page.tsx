@@ -78,6 +78,7 @@ async function baseMetadata({ params }: Params) {
 const KIND_ORDER: RelationKind[] = [
   "variant",
   "host",
+  "love",
   "ally",
   "enemy",
   "family",

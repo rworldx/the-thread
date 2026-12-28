@@ -190,6 +190,12 @@ describe("V. character versions", () => {
     expect(revealedInForm("hulk", v).map((r) => r.titleId)).toContain("iron-man-3");
   });
 
+  it("V5d Starfox's film form is shown, and its title stays behind the switch", () => {
+    const v = versionOf("starfox", "mcu")!;
+    expect(asVersion(characterOf("starfox")!, v).appearances).toEqual([]);
+    expect(revealedInForm("starfox", v).map((r) => r.titleId)).toEqual(["eternals"]);
+  });
+
   it("V6 a form seen only as a hidden cameo is not shown", () => {
     const shown = new Set(versionParams().map((v) => `${v.id}/${v.version}`));
     for (const [base, list] of Object.entries(VERSIONS))
@@ -316,9 +322,9 @@ describe("V. character versions", () => {
   it("V12 a team lists the version that was on it, and no other", () => {
     const ids = new Set(allCharacters.map((c) => c.id));
     const forms = versionEntries([...ids]).filter((e) => e.form);
+    const faces = versionFaces("en");
     const on = (chip: string) => {
       const rule = CHIPS.find((x) => x.id === chip)!.match;
-      const faces = versionFaces("en");
       const matches = (id: string) => {
         const c = characterOf(id)!;
         return rule({ ...c, spiderVerse: false } as never);

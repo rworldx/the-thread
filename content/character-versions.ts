@@ -48,6 +48,9 @@ const NewVersion = z
     origin: Bilingual,
     /** Title ids where this form is on screen. Empty: never on screen. */
     titles: z.array(z.string()).default([]),
+    /** Shown even though its only title is one of its person's surprises. The
+        title itself still waits behind the spoiler switch on its page. */
+    showDespiteSurprise: z.literal(true).optional(),
     /** Where it sits in the power ranking: directly above or below someone. */
     placement: Placement,
     /** THE TEAMS THIS FORM WAS ON, itself. Always written, empty for none: a
@@ -57,7 +60,7 @@ const NewVersion = z
     /** For a mantle, whose versions are different people (Starbrand): this
         bearer's own connections. Left out, they are the base's. */
     related: z
-      .array(z.object({ id: z.string(), kind: z.enum(["ally", "enemy"]) }).strict())
+      .array(z.object({ id: z.string(), kind: z.enum(["ally", "enemy", "love"]) }).strict())
       .optional(),
   })
   .strict();
@@ -77,6 +80,45 @@ export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
   "starfox": [
+    {
+      "slug": "mcu",
+      "affiliation": [
+        "Eternals"
+      ],
+      "nameEn": "Starfox (MCU)",
+      "nameAr": "ستارفوكس (عالم مارفل السينمائي)",
+      "image": "/art/starfox-mcu.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "An Eternal, and does not age",
+          "ar": "أزلي لا يشيخ"
+        },
+        {
+          "en": "Crosses space in a blink",
+          "ar": "يعبر الفضاء في لمح البصر"
+        },
+        {
+          "en": "Charm that opens most doors",
+          "ar": "سحر شخصي يفتح له معظم الأبواب"
+        },
+        {
+          "en": "A prince of Titan, and Thanos's brother",
+          "ar": "أمير من تيتان وأخو ثانوس"
+        }
+      ],
+      "origin": {
+        "en": "The Starfox of the films, played by Harry Styles. He was sent to Titan as an Eternal and raised in its royal house, which made Thanos his brother. He turned his back on the Celestial who made him, left home and took to the stars.",
+        "ar": "ستارفوكس الأفلام، ويؤدّيه هاري ستايلز. أُرسل إلى تيتان بوصفه أزليًّا ونشأ في بيتها الملكي، فصار ثانوس أخاه. ثم أدار ظهره للسماوي الذي صنعه، وترك موطنه وانطلق بين النجوم."
+      },
+      "titles": [
+        "eternals"
+      ],
+      "showDespiteSurprise": true,
+      "placement": {
+        "below": "supergiant"
+      }
+    },
     {
       "slug": "what-if",
       "affiliation": [],
@@ -2248,7 +2290,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "polaris",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "emma-frost",
@@ -3114,7 +3156,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "sersi",
-          "kind": "ally"
+          "kind": "love"
         }
       ]
     }
@@ -6354,7 +6396,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "captain-america",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "blob",
@@ -6462,7 +6504,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "hank-pym",
-          "kind": "ally"
+          "kind": "love"
         }
       ]
     },
@@ -6839,11 +6881,11 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "spider-man-tobey",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "harry-osborn",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "green-goblin",
@@ -6904,7 +6946,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "spider-man",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "modok",
@@ -6957,7 +6999,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "spider-man",
-          "kind": "ally"
+          "kind": "love"
         }
       ]
     },
@@ -7005,7 +7047,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "spider-man",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "venom",
@@ -7099,7 +7141,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "spider-man",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "iron-man",
@@ -7148,7 +7190,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "spider-man",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "miles-morales",
@@ -7203,7 +7245,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "spider-man",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "carnage",
@@ -7248,7 +7290,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "spider-man",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "mister-fantastic",
@@ -7307,7 +7349,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "mary-jane-watson",
-          "kind": "ally"
+          "kind": "love"
         }
       ]
     },
@@ -7773,7 +7815,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "spider-man",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "mary-jane-watson",
@@ -7833,7 +7875,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "spider-man-andrew",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "george-stacy",
@@ -9571,7 +9613,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "mister-fantastic",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "the-maker",
@@ -9847,7 +9889,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "janet-van-dyne",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "ultron",
@@ -9904,7 +9946,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "janet-van-dyne",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "ultron",
@@ -10126,7 +10168,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "janet-van-dyne",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "jocasta",
@@ -10355,7 +10397,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "psylocke",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "cyclops",
@@ -11140,7 +11182,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "rachel-summers",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "rogue",
@@ -11296,7 +11338,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "star-lord",
-          "kind": "ally"
+          "kind": "love"
         }
       ]
     },
@@ -11393,7 +11435,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "thor",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "valkyrie",
@@ -13342,7 +13384,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "storm",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "killmonger",
@@ -13863,7 +13905,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "captain-carter",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "winter-soldier",
@@ -18647,7 +18689,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "rogue",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "quicksilver",
@@ -22438,7 +22480,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "spider-man",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "morbius",
@@ -22858,7 +22900,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "calypso",
-          "kind": "ally"
+          "kind": "love"
         }
       ]
     },
@@ -23693,7 +23735,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "black-panther",
-          "kind": "ally"
+          "kind": "love"
         }
       ]
     },
@@ -23841,7 +23883,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "black-panther",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "shadow-king",
@@ -24035,7 +24077,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "black-panther",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "khonshu",
@@ -24136,7 +24178,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "beast",
-          "kind": "ally"
+          "kind": "love"
         }
       ]
     },
@@ -24563,7 +24605,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "death",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "cosmic-ghost-rider",
@@ -24878,7 +24920,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "id": "jane-foster",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "ultron",
@@ -26332,7 +26374,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [
         {
           "id": "jean-grey",
-          "kind": "ally"
+          "kind": "love"
         },
         {
           "id": "cyclops",
