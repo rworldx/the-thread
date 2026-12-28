@@ -176,6 +176,26 @@ describe("C. the character corpus", () => {
     }
   });
 
+  it("C4b a pair is the same thing on both pages, and two things only when both are true", () => {
+    // Black Panther's page called Killmonger an enemy while Killmonger's called
+    // him family. He is both, so both pages say both.
+    const kinds = new Map(
+      allCharacters.map((c) => {
+        const m = new Map<string, string[]>();
+        for (const r of c.related) m.set(r.id, [...(m.get(r.id) ?? []), r.kind].sort());
+        return [c.id, m] as const;
+      }),
+    );
+    const doubles = new Set(["enemy+family", "enemy+love", "enemy+host", "family+host"]);
+    for (const [a, m] of kinds)
+      for (const [b, ks] of m) {
+        if (ks.length > 1) expect(doubles, `${a} → ${b}`).toContain(ks.join("+"));
+        const back = kinds.get(b)!.get(a);
+        if (back) expect(back, `${b} → ${a}`).toEqual(ks);
+      }
+    expect(kinds.get("killmonger")!.get("black-panther")).toEqual(["enemy", "family"]);
+  });
+
   it("C5 no character relates to itself", () => {
     for (const c of allCharacters) {
       expect(

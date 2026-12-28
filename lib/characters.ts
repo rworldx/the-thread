@@ -7,6 +7,13 @@ import { SURPRISES } from "@/content/surprises";
 import { releaseOrder } from "@/lib/graph";
 import artRaw from "@/content/character-art.generated.json";
 
+/** Every kind each person is related by; a pair can hold two. */
+function kindsById(related: readonly Relation[]): Map<string, Relation["kind"][]> {
+  const out = new Map<string, Relation["kind"][]>();
+  for (const r of related) out.set(r.id, [...(out.get(r.id) ?? []), r.kind]);
+  return out;
+}
+
 /**
  * CHARACTER ART, not actor photographs.
  *
@@ -320,14 +327,16 @@ function build(): Character[] {
    * because every kind here is mutual — a variant of me is one I am a variant
    * of, and the same holds for family, ally, enemy, team and host.
    *
-   * An authored edge always wins, so a hand-written kind is never overwritten
-   * by an inferred one.
+   * A PAIR MAY BE TWO THINGS. Killmonger is Black Panther's cousin and his
+   * enemy, and the Venom symbiote's first host was Spider-Man. One kind a pair
+   * meant his page said "enemy" and Killmonger's said "family", so a pair
+   * holds a list of kinds and both pages show all of them.
    */
-  const mirrored = new Map<string, Map<string, Relation["kind"]>>();
+  const mirrored = new Map<string, Map<string, Relation["kind"][]>>();
   for (const c of parsed) {
-    for (const r of c.related) {
-      if (!mirrored.has(r.id)) mirrored.set(r.id, new Map());
-      mirrored.get(r.id)!.set(c.id, r.kind);
+    for (const [id, kinds] of kindsById(c.related)) {
+      if (!mirrored.has(id)) mirrored.set(id, new Map());
+      mirrored.get(id)!.set(c.id, kinds);
     }
   }
 
@@ -466,10 +475,9 @@ function build(): Character[] {
     const { character } = c.performerOf!;
     /* The base character's own edges: authored, plus the mirrored ones. */
     const base = parsed.find((x) => x.id === character);
-    const edges = new Map<string, Relation["kind"]>();
-    for (const r of base?.related ?? []) edges.set(r.id, r.kind);
-    for (const [id, kind] of mirrored.get(character) ?? new Map()) {
-      if (!edges.has(id)) edges.set(id, kind);
+    const edges = kindsById(base?.related ?? []);
+    for (const [id, kinds] of mirrored.get(character) ?? []) {
+      if (!edges.has(id)) edges.set(id, kinds);
     }
 
     const siblings = performances.filter(
@@ -480,6 +488,7 @@ function build(): Character[] {
     );
 
     const derived = [...edges]
+      .flatMap(([id, kinds]) => kinds.map((kind) => [id, kind] as const))
       .filter(([id, kind]) => {
         if (id === c.id || !met.has(id)) return false;
         if (soloCast.get(c.id)?.has(id)) return true;
@@ -517,12 +526,10 @@ function build(): Character[] {
      * of them being allies, which is true because of a film rather than
      * because of a credit.
      */
-    const authoredHere = new Map(c.related.map((r) => [r.id, r.kind]));
+    const authoredHere = new Set(c.related.map((r) => r.id));
     performerRelations.set(c.id, [
-      ...derived.map((r) => ({ id: r.id, kind: authoredHere.get(r.id) ?? r.kind })),
-      ...[...authoredHere]
-        .filter(([id]) => !derived.some((r) => r.id === id) && id !== c.id)
-        .map(([id, kind]) => ({ id, kind })),
+      ...derived.filter((r) => !authoredHere.has(r.id)),
+      ...c.related.filter((r) => r.id !== c.id),
     ]);
   }
 
@@ -538,18 +545,18 @@ function build(): Character[] {
    * an edge from A to B is an edge from B to A, whoever computed it.
    */
   for (const [id, rels] of performerRelations) {
-    for (const r of rels) {
-      if (!mirrored.has(r.id)) mirrored.set(r.id, new Map());
-      if (!mirrored.get(r.id)!.has(id)) mirrored.get(r.id)!.set(id, r.kind);
+    for (const [other, kinds] of kindsById(rels)) {
+      if (!mirrored.has(other)) mirrored.set(other, new Map());
+      if (!mirrored.get(other)!.has(id)) mirrored.get(other)!.set(id, kinds);
     }
   }
 
   return parsed.map((c) => {
     const own = portrayals.get(c.id) ?? [];
     const authored = new Set(c.related.map((r) => r.id));
-    const inferred = [...(mirrored.get(c.id) ?? new Map())]
+    const inferred = [...(mirrored.get(c.id) ?? [])]
       .filter(([id]) => !authored.has(id) && id !== c.id)
-      .map(([id, kind]) => ({ id, kind }));
+      .flatMap(([id, kinds]) => kinds.map((kind) => ({ id, kind })));
     return {
       ...c,
       related: c.performerOf

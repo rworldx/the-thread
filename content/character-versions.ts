@@ -109,10 +109,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "The Starfox of the films, played by Harry Styles. He was sent to Titan as an Eternal and raised in its royal house, which made Thanos his brother. He turned his back on the Celestial who made him, left home and took to the stars.",
         "ar": "ستارفوكس الأفلام، ويؤدّيه هاري ستايلز. أُرسل إلى تيتان بوصفه أزليًّا ونشأ في بيتها الملكي، فصار ثانوس أخاه. ثم أدار ظهره للسماوي الذي صنعه، وترك موطنه وانطلق بين النجوم."
       },
-      "related": [
-        {"id": "thanos", "kind": "family"},
-        {"id": "arishem", "kind": "enemy"}
-      ],
+      "related": [{"id": "thanos", "kind": "family"},{"id": "arishem", "kind": "enemy"},{"id": "mentor", "kind": "family"}],
       "titles": [
         "eternals"
       ],
@@ -276,11 +273,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "The Isaiah of the films fought in Korea, where he was sent after the Winter Soldier. Later he broke his friends out of a prison camp against orders and was jailed for thirty years while the Army studied his blood. A nurse helped him fake his death, and he lives quietly in Baltimore with his grandson.",
         "ar": "قاتل إيزايا في الأفلام في كوريا، وأُرسل هناك خلف جندي الشتاء. ثم خالف الأوامر وحرّر رفاقه من معسكر أسر، فسُجن ثلاثين عامًا والجيش يدرس دمه. ساعدته ممرضة على تزييف موته، ويعيش اليوم بهدوء في بالتيمور مع حفيده."
       },
-      "related": [
-        {"id": "eli-bradley", "kind": "family"},
-        {"id": "captain-america-sam-wilson", "kind": "ally"},
-        {"id": "winter-soldier", "kind": "enemy"}
-      ],
+      "related": [{"id": "eli-bradley", "kind": "family"},{"id": "captain-america-sam-wilson", "kind": "ally"},{"id": "winter-soldier", "kind": "ally"}],
       "titles": [
         "the-falcon-and-the-winter-soldier-s1",
         "captain-america-brave-new-world"
@@ -1912,13 +1905,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Apocalypse burned Japan while Sunfire was away, and he came home to the fires. He attacked alone and exploded, and it saved a few people. What was left could never stop burning. The X-Men took it in and gave it back its name.",
         "ar": "أحرق أبوكاليبس اليابان وسَنفاير غائب، فعاد إلى وطن مشتعل. هاجم وحده وانفجر، فأنقذ ذلك قلة من الناس. وما بقي منه لم يعد يكف عن الاحتراق. آواه الإكس مِن وأعادوا إليه اسمه."
       },
-      "related": [
-        {"id": "magneto", "kind": "ally"},
-        {"id": "blink", "kind": "ally"},
-        {"id": "sabretooth", "kind": "ally"},
-        {"id": "morph", "kind": "ally"},
-        {"id": "apocalypse", "kind": "enemy"}
-      ],
+      "related": [{"id": "magneto", "kind": "ally"},{"id": "blink", "kind": "ally"},{"id": "sabretooth", "kind": "ally"},{"id": "morph", "kind": "ally"},{"id": "apocalypse", "kind": "enemy"},{"id": "silver-samurai", "kind": "family"}],
       "titles": [],
       "placement": {
         "above": "cyclops"
@@ -2321,12 +2308,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "His father became the King in Black and left for the stars, and Dylan was a teenager alone with Venom. Then his father was gone altogether, and men came for the boy. The suit went where it was needed. They are still learning who is in charge.",
         "ar": "صار أبوه الملك في السواد ورحل إلى النجوم، وبقي ديلان مراهقًا وحيدًا مع فينوم. ثم غاب أبوه تمامًا وجاء رجال في طلب الصبي، فذهبت البدلة حيث يحتاجها. وما زالا يتعلمان من القائد."
       },
-      "related": [
-        {"id": "venom", "kind": "family"},
-        {"id": "normie-osborn", "kind": "ally"},
-        {"id": "spider-man", "kind": "ally"},
-        {"id": "carnage", "kind": "enemy"}
-      ],
+      "related": [{"id": "venom", "kind": "family"},{"id": "venom", "kind": "host"},{"id": "normie-osborn", "kind": "ally"},{"id": "spider-man", "kind": "ally"},{"id": "carnage", "kind": "enemy"}],
       "titles": [],
       "placement": {
         "above": "carnage"
@@ -2472,20 +2454,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "chamber"
       },
-      "related": [
-        {
-          "id": "cyclops",
-          "kind": "family"
-        },
-        {
-          "id": "professor-x",
-          "kind": "ally"
-        },
-        {
-          "id": "beast",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "cyclops", "kind": "family"},{"id": "professor-x", "kind": "ally"},{"id": "beast", "kind": "ally"},{"id": "corsair", "kind": "family"}]
     },
     {
       "slug": "age-of-apocalypse",
@@ -2525,24 +2494,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "sunfire"
       },
-      "related": [
-        {
-          "id": "mister-sinister",
-          "kind": "ally"
-        },
-        {
-          "id": "apocalypse",
-          "kind": "ally"
-        },
-        {
-          "id": "cyclops",
-          "kind": "enemy"
-        },
-        {
-          "id": "beast",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "mister-sinister", "kind": "family"},{"id": "apocalypse", "kind": "ally"},{"id": "cyclops", "kind": "enemy"},{"id": "cyclops", "kind": "family"},{"id": "beast", "kind": "ally"},{"id": "corsair", "kind": "family"}]
     },
     {
       "slug": "ultimate",
@@ -2637,16 +2589,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "siryn"
       },
-      "related": [
-        {
-          "id": "cyclops",
-          "kind": "family"
-        },
-        {
-          "id": "magneto",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "cyclops", "kind": "family"},{"id": "magneto", "kind": "enemy"},{"id": "corsair", "kind": "family"}]
     }
   ],
   "man-thing": [
@@ -6618,24 +6561,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "karolina-dean"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "iron-man",
-          "kind": "enemy"
-        },
-        {
-          "id": "hawkeye",
-          "kind": "enemy"
-        },
-        {
-          "id": "thor",
-          "kind": "enemy"
-        },
-        {
-          "id": "captain-america",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "iron-man", "kind": "enemy"},{"id": "hawkeye", "kind": "enemy"},{"id": "thor", "kind": "enemy"},{"id": "captain-america", "kind": "enemy"},{"id": "red-guardian", "kind": "love"}]
     },
     {
       "slug": "venom",
@@ -6931,20 +6857,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Kind: Zombie"
       ],
-      "related": [
-        {
-          "id": "black-panther",
-          "kind": "ally"
-        },
-        {
-          "id": "forge",
-          "kind": "ally"
-        },
-        {
-          "id": "hank-pym",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "black-panther", "kind": "ally"},{"id": "forge", "kind": "ally"},{"id": "hank-pym", "kind": "enemy"},{"id": "hank-pym", "kind": "love"}]
     },
     {
       "slug": "ultimate-universe",
@@ -7041,16 +6954,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Avengers"
       ],
-      "related": [
-        {
-          "id": "janet-van-dyne",
-          "kind": "family"
-        },
-        {
-          "id": "ms-marvel",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "janet-van-dyne", "kind": "family"},{"id": "ms-marvel", "kind": "ally"},{"id": "hank-pym", "kind": "family"}]
     },
     {
       "slug": "zombie",
@@ -7143,20 +7047,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "wasp"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "cassie-lang",
-          "kind": "enemy"
-        },
-        {
-          "id": "ant-man",
-          "kind": "enemy"
-        },
-        {
-          "id": "hawkeye",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "cassie-lang", "kind": "enemy"},{"id": "ant-man", "kind": "enemy"},{"id": "hawkeye", "kind": "enemy"},{"id": "hank-pym", "kind": "family"},{"id": "janet-van-dyne", "kind": "family"}]
     },
   ],
   "ant-man": [
@@ -7825,20 +7716,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "hobgoblin"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "enemy"
-        },
-        {
-          "id": "green-goblin",
-          "kind": "enemy"
-        },
-        {
-          "id": "mary-jane-watson",
-          "kind": "love"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "enemy"},{"id": "green-goblin", "kind": "enemy"},{"id": "mary-jane-watson", "kind": "love"},{"id": "normie-osborn", "kind": "family"},{"id": "liz-allan", "kind": "love"}]
     },
     {
       "slug": "venom",
@@ -7878,20 +7756,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "venom"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "enemy"
-        },
-        {
-          "id": "miles-morales",
-          "kind": "enemy"
-        },
-        {
-          "id": "kraven",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "enemy"},{"id": "miles-morales", "kind": "enemy"},{"id": "kraven", "kind": "enemy"},{"id": "green-goblin", "kind": "family"}]
     },
     {
       "slug": "dane-dehaan",
@@ -7935,24 +7800,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Oscorp"
       ],
-      "related": [
-        {
-          "id": "spider-man-andrew",
-          "kind": "enemy"
-        },
-        {
-          "id": "gwen-stacy",
-          "kind": "enemy"
-        },
-        {
-          "id": "electro",
-          "kind": "ally"
-        },
-        {
-          "id": "gustav-fiers",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "spider-man-andrew", "kind": "enemy"},{"id": "gwen-stacy", "kind": "enemy"},{"id": "electro", "kind": "ally"},{"id": "gustav-fiers", "kind": "ally"},{"id": "green-goblin", "kind": "family"}]
     },
     {
       "slug": "ultimate-universe",
@@ -7994,24 +7842,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Oscorp"
       ],
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "ally"
-        },
-        {
-          "id": "kingpin",
-          "kind": "enemy"
-        },
-        {
-          "id": "kraven",
-          "kind": "enemy"
-        },
-        {
-          "id": "the-maker",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "ally"},{"id": "kingpin", "kind": "enemy"},{"id": "kraven", "kind": "enemy"},{"id": "the-maker", "kind": "enemy"},{"id": "green-goblin", "kind": "family"},{"id": "gwen-stacy", "kind": "love"}]
     },
     {
       "slug": "hobgoblin",
@@ -8051,20 +7882,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "mister-hyde"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "enemy"
-        },
-        {
-          "id": "green-goblin",
-          "kind": "enemy"
-        },
-        {
-          "id": "nick-fury",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "enemy"},{"id": "green-goblin", "kind": "enemy"},{"id": "green-goblin", "kind": "family"},{"id": "nick-fury", "kind": "enemy"}]
     },
     {
       "slug": "american-son",
@@ -8150,16 +7968,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "New Warriors",
         "S.H.I.E.L.D."
       ],
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "ally"
-        },
-        {
-          "id": "green-goblin",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "ally"},{"id": "green-goblin", "kind": "enemy"},{"id": "green-goblin", "kind": "family"}]
     },
     {
       "slug": "earth-65",
@@ -8195,12 +8004,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "harry-osborn"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "gwen-stacy",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "gwen-stacy", "kind": "enemy"},{"id": "green-goblin", "kind": "family"}]
     }
   ],
   "gwen-stacy": [
@@ -8420,24 +8224,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "sleeper"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "venom",
-          "kind": "enemy"
-        },
-        {
-          "id": "carnage",
-          "kind": "enemy"
-        },
-        {
-          "id": "spider-man",
-          "kind": "ally"
-        },
-        {
-          "id": "aunt-may",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "venom", "kind": "enemy"},{"id": "carnage", "kind": "enemy"},{"id": "spider-man", "kind": "ally"},{"id": "aunt-may", "kind": "family"}]
     },
     {
       "slug": "thorgwen",
@@ -8698,20 +8485,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "Sinister Six",
         "Magic"
       ],
-      "related": [
-        {
-          "id": "kraven",
-          "kind": "enemy"
-        },
-        {
-          "id": "kingpin",
-          "kind": "enemy"
-        },
-        {
-          "id": "the-maker",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "kraven", "kind": "enemy"},{"id": "kingpin", "kind": "enemy"},{"id": "the-maker", "kind": "enemy"},{"id": "harry-osborn", "kind": "love"},{"id": "george-stacy", "kind": "family"}]
     },
   ],
   "hawkeye": [
@@ -8852,20 +8626,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "bullseye"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "black-widow",
-          "kind": "enemy"
-        },
-        {
-          "id": "captain-america",
-          "kind": "ally"
-        },
-        {
-          "id": "nick-fury",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "black-widow", "kind": "enemy"},{"id": "captain-america", "kind": "ally"},{"id": "nick-fury", "kind": "ally"},{"id": "laura-barton", "kind": "love"}]
     },
     {
       "slug": "what-if",
@@ -9197,28 +8958,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Symbiotes"
       ],
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "enemy"
-        },
-        {
-          "id": "human-torch",
-          "kind": "enemy"
-        },
-        {
-          "id": "silk",
-          "kind": "enemy"
-        },
-        {
-          "id": "flash-thompson",
-          "kind": "enemy"
-        },
-        {
-          "id": "carnage",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "enemy"},{"id": "human-torch", "kind": "enemy"},{"id": "silk", "kind": "enemy"},{"id": "flash-thompson", "kind": "enemy"},{"id": "carnage", "kind": "host"}]
     },
     {
       "slug": "ultimate",
@@ -9260,24 +9000,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Sinister Six"
       ],
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "enemy"
-        },
-        {
-          "id": "miles-morales",
-          "kind": "enemy"
-        },
-        {
-          "id": "nick-fury",
-          "kind": "enemy"
-        },
-        {
-          "id": "human-torch",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "enemy"},{"id": "miles-morales", "kind": "enemy"},{"id": "nick-fury", "kind": "enemy"},{"id": "human-torch", "kind": "enemy"},{"id": "harry-osborn", "kind": "family"}]
     },
     {
       "slug": "gold-goblin",
@@ -9523,24 +9246,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "hybrid"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "enemy"
-        },
-        {
-          "id": "miles-morales",
-          "kind": "enemy"
-        },
-        {
-          "id": "spider-man-noir",
-          "kind": "enemy"
-        },
-        {
-          "id": "spider-ham",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "enemy"},{"id": "miles-morales", "kind": "enemy"},{"id": "spider-man-noir", "kind": "enemy"},{"id": "spider-ham", "kind": "enemy"},{"id": "harry-osborn", "kind": "family"}]
     },
     {
       "slug": "super-adaptoid",
@@ -9629,20 +9335,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "kaine"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "harry-osborn",
-          "kind": "enemy"
-        },
-        {
-          "id": "spider-punk",
-          "kind": "ally"
-        },
-        {
-          "id": "doctor-octopus",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "harry-osborn", "kind": "enemy"},{"id": "harry-osborn", "kind": "family"},{"id": "spider-punk", "kind": "ally"},{"id": "doctor-octopus", "kind": "enemy"}]
     },
   ],
   "doctor-octopus": [
@@ -10115,16 +9808,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "selene"
       },
-      "related": [
-        {
-          "id": "mister-fantastic",
-          "kind": "love"
-        },
-        {
-          "id": "the-maker",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "mister-fantastic", "kind": "love"},{"id": "the-maker", "kind": "enemy"},{"id": "franklin-storm", "kind": "family"},{"id": "human-torch", "kind": "family"},{"id": "the-thing", "kind": "love"}]
     }
   ],
   "human-torch": [
@@ -10230,16 +9914,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "amadeus-cho"
       },
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "ally"
-        },
-        {
-          "id": "iceman",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "ally"},{"id": "iceman", "kind": "ally"},{"id": "franklin-storm", "kind": "family"},{"id": "invisible-woman", "kind": "family"}]
     }
   ],
   "the-thing": [
@@ -10334,16 +10009,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "bi-beast"
       },
-      "related": [
-        {
-          "id": "mister-fantastic",
-          "kind": "ally"
-        },
-        {
-          "id": "hulk",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "mister-fantastic", "kind": "ally"},{"id": "hulk", "kind": "enemy"},{"id": "invisible-woman", "kind": "love"}]
     }
   ],
   "hank-pym": [
@@ -10499,28 +10165,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "karnak"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "nick-fury",
-          "kind": "enemy"
-        },
-        {
-          "id": "loki",
-          "kind": "enemy"
-        },
-        {
-          "id": "iron-man",
-          "kind": "enemy"
-        },
-        {
-          "id": "thor",
-          "kind": "enemy"
-        },
-        {
-          "id": "hulk",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "nick-fury", "kind": "enemy"},{"id": "loki", "kind": "enemy"},{"id": "iron-man", "kind": "enemy"},{"id": "thor", "kind": "enemy"},{"id": "hulk", "kind": "enemy"},{"id": "janet-van-dyne", "kind": "love"},{"id": "wasp", "kind": "family"}]
     },
     {
       "slug": "zombie",
@@ -10562,24 +10207,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Kind: Zombie"
       ],
-      "related": [
-        {
-          "id": "black-panther",
-          "kind": "enemy"
-        },
-        {
-          "id": "janet-van-dyne",
-          "kind": "enemy"
-        },
-        {
-          "id": "galactus",
-          "kind": "enemy"
-        },
-        {
-          "id": "iron-man",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "black-panther", "kind": "enemy"},{"id": "janet-van-dyne", "kind": "enemy"},{"id": "janet-van-dyne", "kind": "love"},{"id": "galactus", "kind": "enemy"},{"id": "iron-man", "kind": "ally"}]
     },
     {
       "slug": "ultimate",
@@ -10619,20 +10247,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "hank-pym"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "captain-america",
-          "kind": "enemy"
-        },
-        {
-          "id": "blob",
-          "kind": "enemy"
-        },
-        {
-          "id": "ultron",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "captain-america", "kind": "enemy"},{"id": "blob", "kind": "enemy"},{"id": "ultron", "kind": "enemy"},{"id": "janet-van-dyne", "kind": "love"}]
     },
     {
       "slug": "wasp",
@@ -12072,24 +11687,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "X-Men"
       ],
-      "related": [
-        {
-          "id": "blink",
-          "kind": "ally"
-        },
-        {
-          "id": "apocalypse",
-          "kind": "enemy"
-        },
-        {
-          "id": "magneto",
-          "kind": "ally"
-        },
-        {
-          "id": "rogue",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "blink", "kind": "family"},{"id": "apocalypse", "kind": "enemy"},{"id": "magneto", "kind": "ally"},{"id": "rogue", "kind": "ally"}]
     },
   ],
   "echo": [
@@ -13005,24 +12603,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "maria-hill"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "captain-marvel",
-          "kind": "ally"
-        },
-        {
-          "id": "monica-rambeau",
-          "kind": "ally"
-        },
-        {
-          "id": "nick-fury",
-          "kind": "ally"
-        },
-        {
-          "id": "talos",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "captain-marvel", "kind": "ally"},{"id": "monica-rambeau", "kind": "family"},{"id": "nick-fury", "kind": "ally"},{"id": "talos", "kind": "ally"}]
     },
   ],
   /* MONICA: the base is the films' Monica, who has no codename there. Pulsar
@@ -13664,11 +13245,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Maximus swapped places with him using an image inducer, so it was Black Bolt who was shipped to the deep-space prison built for his brother, where the Jailer strips every inmate's power.",
         "ar": "بدّل ماكسيموس مكانه معه بجهاز يغيّر الهيئة، فكان بلاك بولت من نُقل إلى سجن الفضاء السحيق المعدّ لأخيه، حيث يجرّد السجّان كل نزيل من قوته."
       },
-      "related": [
-        {"id": "maximus", "kind": "family"},
-        {"id": "lockjaw", "kind": "family"},
-        {"id": "absorbing-man", "kind": "ally"}
-      ],
+      "related": [{"id": "maximus", "kind": "family"},{"id": "lockjaw", "kind": "ally"},{"id": "absorbing-man", "kind": "ally"}],
       "titles": [],
       "placement": {
         "below": "karnak"
@@ -13787,20 +13364,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "Wakandans",
         "Guardians of the Multiverse"
       ],
-      "related": [
-        {
-          "id": "iron-man",
-          "kind": "enemy"
-        },
-        {
-          "id": "shuri",
-          "kind": "enemy"
-        },
-        {
-          "id": "ultron",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "iron-man", "kind": "enemy"},{"id": "shuri", "kind": "enemy"},{"id": "shuri", "kind": "family"},{"id": "ultron", "kind": "enemy"},{"id": "njobu", "kind": "family"}]
     },
     {
       "slug": "king-of-the-dead",
@@ -13943,24 +13507,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Wakandans"
       ],
-      "related": [
-        {
-          "id": "storm",
-          "kind": "love"
-        },
-        {
-          "id": "killmonger",
-          "kind": "ally"
-        },
-        {
-          "id": "shuri",
-          "kind": "family"
-        },
-        {
-          "id": "khonshu",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "storm", "kind": "love"},{"id": "killmonger", "kind": "ally"},{"id": "shuri", "kind": "family"},{"id": "khonshu", "kind": "enemy"},{"id": "okoye", "kind": "love"},{"id": "tchaka", "kind": "family"}]
     },
     {
       "slug": "ultimate",
@@ -13998,16 +13545,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Wakandans"
       ],
-      "related": [
-        {
-          "id": "captain-america",
-          "kind": "ally"
-        },
-        {
-          "id": "nick-fury",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "captain-america", "kind": "ally"},{"id": "nick-fury", "kind": "enemy"},{"id": "tchaka", "kind": "family"}]
     },
     {
       "slug": "star-panther",
@@ -14278,24 +13816,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "jessica-jones"
       },
       "affiliation": ["Super-soldiers"],
-      "related": [
-        {
-          "id": "hulk",
-          "kind": "enemy"
-        },
-        {
-          "id": "thor",
-          "kind": "ally"
-        },
-        {
-          "id": "iron-man",
-          "kind": "ally"
-        },
-        {
-          "id": "red-skull",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "hulk", "kind": "enemy"},{"id": "thor", "kind": "ally"},{"id": "iron-man", "kind": "ally"},{"id": "red-skull", "kind": "enemy"},{"id": "red-skull", "kind": "family"},{"id": "sarah-rogers", "kind": "family"}]
     },
     {
       "slug": "zombie",
@@ -14481,24 +14002,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "ironheart"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "captain-carter",
-          "kind": "love"
-        },
-        {
-          "id": "winter-soldier",
-          "kind": "family"
-        },
-        {
-          "id": "howard-stark",
-          "kind": "ally"
-        },
-        {
-          "id": "red-skull",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "captain-carter", "kind": "love"},{"id": "winter-soldier", "kind": "ally"},{"id": "howard-stark", "kind": "ally"},{"id": "red-skull", "kind": "enemy"},{"id": "peggy-carter", "kind": "love"}]
     },
     {
       "slug": "skrull",
@@ -15966,12 +15470,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "epoch"
       },
-      "related": [
-        {
-          "id": "spider-man-2099",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "spider-man-2099", "kind": "ally"},{"id": "cynthia-von-doom", "kind": "family"}]
     },
     {
       "slug": "ultimate",
@@ -16054,12 +15553,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Strange could not let Christine's death stand. He fed on creature after creature for the power to undo it, and his universe collapsed around him.",
         "ar": "لم يحتمل سترينج موت كريستين، فراح يلتهم كائنًا بعد كائن ليملك قوة تمحو ما حدث، حتى انهار كونه من حوله."
       },
-      "related": [
-        {"id": "christine-palmer", "kind": "love"},
-        {"id": "wong", "kind": "ally"},
-        {"id": "the-watcher", "kind": "enemy"},
-        {"id": "infinity-ultron", "kind": "enemy"}
-      ],
+      "related": [{"id": "christine-palmer", "kind": "love"},{"id": "wong", "kind": "ally"},{"id": "the-watcher", "kind": "ally"},{"id": "infinity-ultron", "kind": "enemy"}],
       "titles": [
         "what-if-s1",
         "what-if-s2"
@@ -16102,10 +15596,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "In his world, Strange read the Darkhold to find a life where he was happy. Using it set off an incursion that destroyed his universe.",
         "ar": "في عالمه قرأ سترينج الداركهولد بحثًا عن حياة يكون فيها سعيدًا، فأطلق استعماله اصطدامًا بين كونين دمّر كونه."
       },
-      "related": [
-        {"id": "doctor-strange", "kind": "variant"},
-        {"id": "christine-palmer", "kind": "love"}
-      ],
+      "related": [{"id": "doctor-strange", "kind": "variant"},{"id": "doctor-strange", "kind": "enemy"},{"id": "christine-palmer", "kind": "love"}],
       "titles": [
         "doctor-strange-in-the-multiverse-of-madness"
       ],
@@ -17763,10 +17254,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "After the villains won, this Banner took California from the Abomination and named it Hulkland. Nobody is sure what turned him, though extra radiation is the usual guess. He raised a family of bullies with his cousin, and Logan was one of the people who owed him rent.",
         "ar": "بعد انتصار الأشرار انتزع بانر هذا كاليفورنيا من أبومينيشن وسمّاها أرض هالك. لا أحد يعرف يقينًا ما الذي غيّره، وأكثر الظن أنه إشعاع زائد. أنشأ مع ابنة عمه عائلة من المتنمّرين، وكان لوغان ممن يدينون له بالإيجار."
       },
-      "related": [
-        {"id": "wolverine", "kind": "enemy"},
-        {"id": "abomination", "kind": "enemy"}
-      ],
+      "related": [{"id": "wolverine", "kind": "enemy"},{"id": "abomination", "kind": "enemy"},{"id": "she-hulk", "kind": "family"}],
       "titles": [],
       "placement": {
         "below": "beta-ray-bill"
@@ -19158,11 +18646,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "The Loki of a future where he gave up on changing, he travelled back in time to steer his younger self toward becoming him.",
         "ar": "لوكي من مستقبل يئس فيه من التغيّر، عاد عبر الزمن ليدفع نسخته الأصغر نحو أن تصير هو."
       },
-      "related": [
-        {"id": "kid-loki", "kind": "variant"},
-        {"id": "thor", "kind": "family"},
-        {"id": "gorr", "kind": "enemy"}
-      ],
+      "related": [{"id": "kid-loki", "kind": "variant"},{"id": "thor", "kind": "family"},{"id": "gorr", "kind": "enemy"},{"id": "odin", "kind": "family"},{"id": "frigga", "kind": "family"}],
       "titles": [],
       "placement": {
         "below": "rachel-summers"
@@ -19431,24 +18915,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "Magic",
         "Loki variants"
       ],
-      "related": [
-        {
-          "id": "thor",
-          "kind": "enemy"
-        },
-        {
-          "id": "odin",
-          "kind": "enemy"
-        },
-        {
-          "id": "captain-america",
-          "kind": "enemy"
-        },
-        {
-          "id": "scarlet-witch",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "thor", "kind": "enemy"},{"id": "thor", "kind": "family"},{"id": "odin", "kind": "enemy"},{"id": "odin", "kind": "family"},{"id": "captain-america", "kind": "enemy"},{"id": "scarlet-witch", "kind": "enemy"}]
     },
     {
       "slug": "earth-x",
@@ -19895,10 +19362,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Before Miles arrived from the Ultimate universe, the main world already had a Miles Morales: a grown man who did time with Wilson Fisk and saved his life. As Ultimatum he runs crime in Brooklyn, and has no patience for the boy who shares his name.",
         "ar": "قبل أن يصل مايلز من عالم ألتيميت، كان في العالم الأصلي مايلز موراليس آخر: رجل بالغ سُجن مع ويلسون فيسك وأنقذ حياته. وباسم ألتيميتوم يدير الجريمة في بروكلين، ولا يطيق الفتى الذي يحمل اسمه."
       },
-      "related": [
-        {"id": "miles-morales", "kind": "variant"},
-        {"id": "kingpin", "kind": "ally"}
-      ],
+      "related": [{"id": "miles-morales", "kind": "variant"},{"id": "kingpin", "kind": "ally"},{"id": "rio-morales", "kind": "family"},{"id": "jefferson-davis", "kind": "family"},{"id": "prowler", "kind": "family"}],
       "titles": [],
       "placement": {
         "below": "hank-pym"
@@ -20793,12 +20257,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "punisher"
       },
-      "related": [
-        {
-          "id": "miles-morales",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "miles-morales", "kind": "enemy"},{"id": "rio-morales", "kind": "family"},{"id": "jefferson-davis", "kind": "family"}]
     },
     {
       "slug": "hobie-brown",
@@ -20926,12 +20385,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "happy-hogan"
       },
-      "related": [
-        {
-          "id": "spider-man-tom",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "spider-man-tom", "kind": "ally"},{"id": "miles-morales", "kind": "family"}]
     },
   ],
   "punisher": [
@@ -22157,15 +21611,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "In Westview Wanda learned she was the Scarlet Witch of prophecy and took the Darkhold from Agatha. Reading it, she went looking for her sons across the multiverse and left a lot of bodies behind.",
         "ar": "في ويستفيو عرفت واندا أنها الساحرة القرمزية التي تحدّثت عنها النبوءة، وأخذت الداركهولد من أغاثا. ومع قراءته راحت تبحث عن ولديها عبر الأكوان المتعددة، وتركت خلفها جثثًا كثيرة."
       },
-      "related": [
-        {"id": "vision", "kind": "love"},
-        {"id": "wiccan", "kind": "family"},
-        {"id": "speed", "kind": "family"},
-        {"id": "agatha-harkness", "kind": "enemy"},
-        {"id": "doctor-strange", "kind": "enemy"},
-        {"id": "america-chavez", "kind": "enemy"},
-        {"id": "wong", "kind": "enemy"}
-      ],
+      "related": [{"id": "vision", "kind": "love"},{"id": "wiccan", "kind": "family"},{"id": "speed", "kind": "family"},{"id": "agatha-harkness", "kind": "enemy"},{"id": "doctor-strange", "kind": "enemy"},{"id": "america-chavez", "kind": "enemy"},{"id": "wong", "kind": "enemy"},{"id": "quicksilver", "kind": "family"}],
       "titles": [
         "wandavision-s1",
         "doctor-strange-in-the-multiverse-of-madness"
@@ -23135,16 +22581,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "sam-alexander"
       },
-      "related": [
-        {
-          "id": "talos",
-          "kind": "ally"
-        },
-        {
-          "id": "nick-fury",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "talos", "kind": "family"},{"id": "nick-fury", "kind": "ally"}]
     },
     {
       "slug": "gravik",
@@ -23611,20 +23048,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Kind: Zombie"
       ],
-      "related": [
-        {
-          "id": "galactus",
-          "kind": "enemy"
-        },
-        {
-          "id": "mary-jane-watson",
-          "kind": "enemy"
-        },
-        {
-          "id": "luke-cage",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "galactus", "kind": "enemy"},{"id": "mary-jane-watson", "kind": "love"},{"id": "luke-cage", "kind": "ally"},{"id": "aunt-may", "kind": "family"}]
     },
     {
       "slug": "six-arms",
@@ -23914,16 +23338,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "beetle"
       },
-      "related": [
-        {
-          "id": "boomerang",
-          "kind": "ally"
-        },
-        {
-          "id": "spider-man",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "boomerang", "kind": "ally"},{"id": "spider-man", "kind": "enemy"},{"id": "tombstone", "kind": "family"},{"id": "randy-robertson", "kind": "love"}]
     },
   ],
   "black-cat": [
@@ -23963,20 +23378,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "ezekiel-sims"
       },
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "love"
-        },
-        {
-          "id": "morbius",
-          "kind": "ally"
-        },
-        {
-          "id": "kingpin",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "love"},{"id": "morbius", "kind": "ally"},{"id": "kingpin", "kind": "enemy"},{"id": "jack-o-lantern", "kind": "love"}]
     },
   ],
   "electro": [
@@ -24108,12 +23510,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "hobgoblin"
       },
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "enemy"},{"id": "betty-brant", "kind": "love"}]
     },
   ],
   "kingpin": [
@@ -24158,16 +23555,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "callisto"
       },
-      "related": [
-        {
-          "id": "daredevil",
-          "kind": "enemy"
-        },
-        {
-          "id": "echo",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "daredevil", "kind": "enemy"},{"id": "echo", "kind": "enemy"},{"id": "vanessa-fisk", "kind": "love"}]
     },
     {
       "slug": "spider-verse",
@@ -24205,12 +23593,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "yelena-belova"
       },
-      "related": [
-        {
-          "id": "miles-morales",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "miles-morales", "kind": "enemy"},{"id": "vanessa-fisk", "kind": "love"},{"id": "the-rose", "kind": "family"}]
     },
     {
       "slug": "mayor-fisk",
@@ -24338,12 +23721,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "misty-knight"
       },
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "enemy"},{"id": "vanessa-fisk", "kind": "love"}]
     },
   ],
   "kraven": [
@@ -24424,20 +23802,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "fantomex"
       },
-      "related": [
-        {
-          "id": "spider-man",
-          "kind": "enemy"
-        },
-        {
-          "id": "miles-morales",
-          "kind": "enemy"
-        },
-        {
-          "id": "venom",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "spider-man", "kind": "enemy"},{"id": "miles-morales", "kind": "enemy"},{"id": "venom", "kind": "enemy"},{"id": "chameleon", "kind": "family"}]
     },
   ],
   "lizard": [
@@ -24515,12 +23880,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "karolina-dean"
       },
-      "related": [
-        {
-          "id": "gwen-stacy",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "gwen-stacy", "kind": "enemy"},{"id": "aunt-may", "kind": "family"},{"id": "ben-parker", "kind": "family"}]
     },
   ],
   "mister-negative": [
@@ -26034,18 +25394,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "After years of collecting the Infinity Stones world by world, Thanos set all six into one gauntlet and used it on the whole universe.",
         "ar": "بعد سنوات جمع فيها أحجار اللانهاية عالمًا بعد عالم، رصّع ثانوس الستة في قفاز واحد واستعمله على الكون كله."
       },
-      "related": [
-        {"id": "gamora", "kind": "family"},
-        {"id": "nebula", "kind": "family"},
-        {"id": "ebony-maw", "kind": "ally"},
-        {"id": "iron-man", "kind": "enemy"},
-        {"id": "thor", "kind": "enemy"},
-        {"id": "doctor-strange", "kind": "enemy"},
-        {"id": "captain-america", "kind": "enemy"},
-        {"id": "star-lord", "kind": "enemy"},
-        {"id": "vision", "kind": "enemy"},
-        {"id": "scarlet-witch", "kind": "enemy"}
-      ],
+      "related": [{"id": "gamora", "kind": "family"},{"id": "nebula", "kind": "family"},{"id": "ebony-maw", "kind": "family"},{"id": "iron-man", "kind": "enemy"},{"id": "thor", "kind": "enemy"},{"id": "doctor-strange", "kind": "enemy"},{"id": "captain-america", "kind": "enemy"},{"id": "star-lord", "kind": "enemy"},{"id": "vision", "kind": "enemy"},{"id": "scarlet-witch", "kind": "enemy"},{"id": "cull-obsidian", "kind": "family"},{"id": "proxima-midnight", "kind": "family"},{"id": "corvus-glaive", "kind": "family"}],
       "titles": [
         "avengers-infinity-war"
       ],
@@ -26342,24 +25691,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "Asgard",
         "Gods"
       ],
-      "related": [
-        {
-          "id": "loki",
-          "kind": "enemy"
-        },
-        {
-          "id": "hulk",
-          "kind": "enemy"
-        },
-        {
-          "id": "iron-man",
-          "kind": "ally"
-        },
-        {
-          "id": "captain-america",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "loki", "kind": "enemy"},{"id": "hulk", "kind": "enemy"},{"id": "iron-man", "kind": "ally"},{"id": "captain-america", "kind": "ally"},{"id": "odin", "kind": "family"}]
     },
     {
       "slug": "herald-of-thunder",
@@ -26465,24 +25797,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "Gods",
         "Guardians of the Multiverse"
       ],
-      "related": [
-        {
-          "id": "captain-marvel",
-          "kind": "enemy"
-        },
-        {
-          "id": "jane-foster",
-          "kind": "love"
-        },
-        {
-          "id": "ultron",
-          "kind": "enemy"
-        },
-        {
-          "id": "loki",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "captain-marvel", "kind": "ally"},{"id": "jane-foster", "kind": "love"},{"id": "ultron", "kind": "enemy"},{"id": "loki", "kind": "ally"},{"id": "odin", "kind": "family"},{"id": "frigga", "kind": "family"}]
     },
     {
       "slug": "ragnarok",
@@ -27517,13 +26832,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "After Vision's death, Wanda's grief built him again out of her own magic inside the Hex around Westview, a husband with no memory of dying.",
         "ar": "بعد موت فيجن، أعاد حزنُ واندا بناءه من سحرها داخل الحاجز المحيط بويستفيو، زوجًا لا يتذكر أنه مات."
       },
-      "related": [
-        {"id": "scarlet-witch", "kind": "love"},
-        {"id": "wiccan", "kind": "family"},
-        {"id": "speed", "kind": "family"},
-        {"id": "darcy-lewis", "kind": "ally"},
-        {"id": "agatha-harkness", "kind": "enemy"}
-      ],
+      "related": [{"id": "scarlet-witch", "kind": "love"},{"id": "wiccan", "kind": "family"},{"id": "speed", "kind": "family"},{"id": "darcy-lewis", "kind": "ally"},{"id": "agatha-harkness", "kind": "enemy"},{"id": "ultron", "kind": "family"}],
       "titles": [
         "wandavision-s1"
       ],
@@ -27564,11 +26873,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "When the zombie plague spread, Vision could not be infected, but Wanda was. He could not cure her and would not kill her, so he kept her locked away and lured survivors in to feed her.",
         "ar": "حين انتشر وباء الزومبي لم يكن فيجن قابلًا للعدوى، لكن واندا أُصيبت. لم يستطع شفاءها ولم يرضَ بقتلها، فحبسها واستدرج الناجين ليطعمها."
       },
-      "related": [
-        {"id": "scarlet-witch", "kind": "love"},
-        {"id": "wasp", "kind": "enemy"},
-        {"id": "black-panther", "kind": "enemy"}
-      ],
+      "related": [{"id": "scarlet-witch", "kind": "love"},{"id": "wasp", "kind": "enemy"},{"id": "black-panther", "kind": "enemy"},{"id": "ultron", "kind": "family"}],
       "titles": [
         "what-if-s1"
       ],
