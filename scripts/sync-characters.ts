@@ -1473,8 +1473,8 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marveldatabase/images/e/ec/Aegis_%28Proemial_God%29_%28Earth-616%29_from_Annihilation_Silver_Surfer_Vol_1_3_0001.jpg/revision/latest?cb=20200703210320",
   antiphon:
     "https://static.wikia.nocookie.net/marveldatabase/images/7/7c/Antiphon_%28Earth-616%29_from_Annihilation_Heralds_of_Galactus_Vol_1_2_0001.jpg/revision/latest?cb=20191202045739",
-  "first-firmament":
-    "https://static.wikia.nocookie.net/marveldatabase/images/3/32/First_Cosmos_from_Ultimates_2_Vol_2_6_001.jpg/revision/latest?cb=20211206015406",
+  /* The Firmament itself, cropped from Ultimates 2 #6 (2017). */
+  "first-firmament": "/art/first-firmament.jpg",
   "the-beyonders":
     "https://static.wikia.nocookie.net/marveldatabase/images/7/75/Beyonders_from_New_Avengers_Vol_3_29_001.jpg/revision/latest?cb=20150128180552",
   "mistress-love":

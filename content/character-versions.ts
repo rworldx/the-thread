@@ -19052,8 +19052,8 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ],
       "origin": {
-        "en": "Grieving, and blamed for breaking the Avengers apart, Wanda rewrote the world into one where mutants ruled and everyone had what they wanted. When it fell apart she said three words, and almost every mutant on Earth lost their powers.",
-        "ar": "حين أثقلها الحزن ولامها الجميع على تمزيق المنتقمين، أعادت واندا كتابة العالم ليحكمه المتحولون وينال فيه كل واحد ما يريد. وحين انهار كل شيء قالت ثلاث كلمات، ففقد معظم متحولي الأرض قواهم."
+        "en": "Grieving, and blamed for breaking the Avengers apart, Wanda rewrote the world into one where mutants ruled and everyone had what they wanted. She did it with the Life Force, a power Doctor Doom had helped her reach. When it fell apart she said three words, and almost every mutant on Earth lost their powers.",
+        "ar": "حين أثقلها الحزن ولامها الجميع على تمزيق المنتقمين، أعادت واندا كتابة العالم ليحكمه المتحولون وينال فيه كل واحد ما يريد. فعلت ذلك بقوة الحياة التي ساعدها دكتور دووم على بلوغها. وحين انهار كل شيء قالت ثلاث كلمات، ففقد معظم متحولي الأرض قواهم."
       },
       "titles": [],
       "placement": {
