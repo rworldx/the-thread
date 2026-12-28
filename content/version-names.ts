@@ -63,6 +63,8 @@ export const VERSION_NAMES: Record<
   "mordo": { person: ["Karl Mordo", "Baron Mordo"] },
   "valkyrie": { person: ["Valkyrie"] },
   "nate-grey": { person: ["X-Man"] },
+  /* Billed by whose child she is, never by name. */
+  love: { person: ["Gorr's Daughter"] },
   havok: { person: ["Alex Summers", "Havok"], only: { evolution: ["Alex Masters"] } },
   "man-thing": { person: ["Ted Sallis", "Man-Thing"] },
   "werewolf-by-night": {

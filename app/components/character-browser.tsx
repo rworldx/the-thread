@@ -346,23 +346,6 @@ export function CharacterBrowser({
     );
   }, [index, versionNames]);
 
-  /**
-   * EVERY CARD'S PLACE IN THE WHOLE STRONGEST LIST, with the reader's picks
-   * in it. A name search shows this number, so it is the same one the full
-   * list gives: two forms that share a slot read 3 and 4, not 3 and 3.
-   */
-  const places = useMemo(() => {
-    const chosen = (c: CharacterCard) => versions[c.id]?.[choices[c.id] ?? ""];
-    const taken = new Set(index.flatMap((c) => chosen(c)?.record ?? []));
-    const at = (c: CharacterCard) => chosen(c)?.sortRank ?? c.power;
-    return new Map(
-      index
-        .filter((c) => !taken.has(c.id) && (listForms || !c.versionOnly))
-        .sort((a, b) => at(a) - at(b))
-        .map((c, i) => [c.id, i + 1]),
-    );
-  }, [index, versions, choices, listForms]);
-
   const shown = useMemo(() => {
     /* `CHIPS` is built by flatMap, so its element type is no longer a tuple
        and `CHIPS[0]` is `T | undefined`. The fallback is "no filter", which is
@@ -806,7 +789,8 @@ export function CharacterBrowser({
                    * not a category — type "Storm" and the list is one row long,
                    * and telling her she is 1st of 1 says nothing at all. There
                    * the only useful number is where she stands in the whole
-                   * corpus.
+                   * corpus. That is the rank on her own page, which counts characters
+                   * and not versions, so the card and the page never disagree.
                    *
                    * `.tile-index` is the badge the numbered posters use, down to
                    * the corner it sits in.
@@ -815,7 +799,7 @@ export function CharacterBrowser({
                     <span className="tile-index tabular">
                       {query.trim() === ""
                         ? i + 1
-                        : (places.get(c.id) ?? c.rank)}
+                        : (face?.rank ?? c.rank)}
                     </span>
                   )}
                   {face ? (

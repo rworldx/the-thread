@@ -281,7 +281,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marveldatabase/images/2/2f/Bloodline_Daughter_of_Blade_Vol_1_1_616_Comics_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20221225230243",
   /* Angela's Marvel Rivals portrait: her comics armour, and no caption. */
   angela:
-    "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Aldrif_Odinsdottir_%28Earth-TRN1444%29_from_Marvel_Rivals_003.png/revision/latest?cb=20260217095150",
+    "https://static.wikia.nocookie.net/marveldatabase/images/b/ba/Doctor_Strange_Vol_8_1_Fanyang_Virgin_Variant.jpg/revision/latest?cb=20251213181545",
   /* Dracula in his modern armour, from Dracula: Blood Hunt #2 (2024). */
   dracula:
     "https://static.wikia.nocookie.net/marveldatabase/images/0/04/Vlad_Dracula_%28Earth-616%29_from_Dracula_Blood_Hunt_Vol_1_2_001.jpg/revision/latest?cb=20260107160228",

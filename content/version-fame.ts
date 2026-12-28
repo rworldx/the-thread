@@ -853,6 +853,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "the-thing/ultimate",
       "human-torch/ultimate",
       "invisible-woman/ultimate",
+      "love/mortal",
       "havok/evolution",
       "black-knight/nathan-garrett",
       "black-knight/sir-percy",

@@ -3383,6 +3383,47 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     }
   ],
+  "love": [
+    {
+      "slug": "mortal",
+      "affiliation": [],
+      "category": "supporting",
+      "nameEn": "Love, before Eternity",
+      "nameAr": "لَف قبل الأزَل",
+      "image": "/art/love-mortal.jpg",
+      "species": "Alien",
+      "powers": [
+        {
+          "en": "No powers: she is a child, and hungry",
+          "ar": "بلا قوى: طفلة جائعة"
+        },
+        {
+          "en": "Faith in a god who is not listening",
+          "ar": "إيمان بإله لا يصغي"
+        },
+        {
+          "en": "The one thing her father has left",
+          "ar": "كل ما بقي لأبيها"
+        }
+      ],
+      "origin": {
+        "en": "A girl crossing a desert in her father's arms, praying to a god with a garden full of fruit. What happens to her there is the reason for everything Gorr does next.",
+        "ar": "فتاة تعبر صحراء بين ذراعي أبيها، ويصليان لإله يملك بستانًا مليئًا بالثمار. وما يحدث لها هناك هو سبب كل ما يفعله غور بعد ذلك."
+      },
+      "titles": [
+        "thor-love-and-thunder"
+      ],
+      "placement": {
+        "below": "morgan-stark"
+      },
+      "related": [
+        {
+          "id": "gorr",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
   "modok": [
     {
       "slug": "quantumania",

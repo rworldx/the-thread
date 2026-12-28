@@ -34,4 +34,18 @@ test.describe("the Strongest badge", () => {
     expect(nums).not.toEqual(nums.map((_, i) => i + 1));
     expect(Math.min(...nums)).toBeGreaterThan(1);
   });
+
+  test("a searched card and its page give the same rank, versions on", async ({ page }) => {
+    await page.goto("/en/characters?show=all&sort=power&q=thanos");
+    const cards = page.locator(".char-grid .char-tile");
+    await expect(cards.first()).toBeVisible();
+    const seen = await cards.evaluateAll((els) =>
+      els.map((a) => [a.getAttribute("href")!, a.querySelector(".tile-index")!.textContent!.trim()]),
+    );
+    expect(seen.length).toBeGreaterThan(3);
+    for (const [href, n] of seen) {
+      await page.goto(href!);
+      await expect(page.locator("main")).toContainText(`#${n} of `);
+    }
+  });
 });
