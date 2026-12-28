@@ -332,6 +332,7 @@ export const POWER_ORDER: string[] = [
   "valkyrie",
   "heimdall",
   "sif",
+  "torunn",
   "classic-loki",
   "wong",
   "krakoa",

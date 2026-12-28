@@ -60,6 +60,8 @@ const WIKIS = [
  * host — those URLs expire.
  */
 const IMAGE_OVERRIDES: Record<string, string> = {
+  torunn:
+    "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Torunn_Thorsd%C3%B3ttir_%28Earth-555326%29_from_Next_Avengers_Heroes_of_Tomorrow_002.jpg/revision/latest?cb=20240519201904",
   "mar-vell":
     "https://static.wikia.nocookie.net/marveldatabase/images/8/80/Secret_Avengers_Vol_1_27_Textless.jpg/revision/latest?cb=20120314011719",
   "genis-vell":

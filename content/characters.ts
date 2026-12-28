@@ -31935,6 +31935,34 @@ const bigHero6: CharacterDraft[] = [
  */
 /** The famous and the strong that nobody had asked for yet. */
 const missingNames: CharacterDraft[] = [
+  /* Not a form of Love: another daughter of Thor's, in another future. */
+  {
+    id: "torunn",
+    nameEn: "Torunn",
+    nameAr: "تورون",
+    aliases: ["Torunn", "Torunn Thorsdóttir"],
+    category: "hero",
+    affiliation: ["Asgard"],
+    universe: ["animation"],
+    species: "Asgardian",
+    powers: [
+      { en: "Asgardian strength, and she is still growing", ar: "قوة أسغاردية، وهي ما زالت تكبر" },
+      { en: "A greatsword nobody else swings", ar: "سيف عظيم لا يلوّح به غيرها" },
+      { en: "Lightning, called down through the blade", ar: "برق تستدعيه عبر نصل السيف" },
+      { en: "Flies", ar: "تطير" },
+      { en: "Blows that dent robots barely mark her", ar: "ضربات تحطم الآليين لا تكاد تؤثر فيها" },
+      { en: "Proud, and slow to admit she can be hurt", ar: "معتدّة بنفسها ولا تعترف بأنها قد تتأذى" },
+    ],
+    origin: {
+      en: "Thor's daughter, left on Earth and raised in hiding by Tony Stark after Ultron won. She grew up beside the other Avengers' children on stories of their parents, and talks to a father who never answers.",
+      ar: "ابنة ثور، تُركت على الأرض وربّاها توني ستارك في الخفاء بعد انتصار ألترون. كبرت مع أبناء المنتقمين الآخرين على حكايات آبائهم، وتحادث أبًا لا يجيبها أبدًا.",
+    },
+    related: [
+      { id: "thor", kind: "family" },
+      { id: "iron-man", kind: "ally" },
+      { id: "ultron", kind: "enemy" },
+    ],
+  },
   {
     id: "mar-vell",
     nameEn: "Mar-Vell",

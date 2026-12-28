@@ -116,7 +116,7 @@ export const FAME_ORDER: string[] = [
   "the-owl", "mister-hyde", "speed-demon", "fred-big-hero-6", "honey-lemon",
   "gogo-tomago", "wasabi", "tadashi-hamada", "edith", "karen", "miss-minutes",
   "ouroboros", "christine-palmer", "sharon-davis", "ana-helstrom", "kaecilius",
-  "egghead", "love", "lylla", "teefs", "floor", "morgan-stark",
+  "egghead", "love", "torunn", "lylla", "teefs", "floor", "morgan-stark",
   "harley-keener", "martinex", "stakar-ogord", "eitri", "eson", "yon-rogg",
   "dar-benn", "captain-marvel-maria", "alioth", "chthon", "shuma-gorath",
   "cyttorak", "cosmic-cube", "the-watchers", "the-beyonders",

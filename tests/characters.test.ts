@@ -50,8 +50,9 @@ describe("C. the character corpus", () => {
        784: thirty-two more, from Claire Temple to Graviton.
        802: the casts of Mutant X, Hit-Monkey and Item 47.
        803: MODAM.
-       845: forty-two famous names nobody had asked for, Mar-Vell to Moira. */
-    expect(authored).toHaveLength(845);
+       845: forty-two famous names nobody had asked for, Mar-Vell to Moira.
+       846: Torunn. */
+    expect(authored).toHaveLength(846);
   });
 
   /**
