@@ -77,7 +77,7 @@ const CHILDREN: { id: string; parent: string; match: (c: C) => boolean }[] = [
     parent: "magician",
     match: (c: C) =>
       (c.magicSchools ?? []).some((k) =>
-        ["dark-dimension", "infernal", "darkhold", "necromancy", "blood"].includes(k),
+        ["dark-dimension", "infernal", "darkhold", "dark", "necromancy", "blood"].includes(k),
       ),
   },
   { id: "abstract", parent: "cosmic", match: is("Abstract entity", "Abstract Entity") },

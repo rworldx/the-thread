@@ -204,6 +204,12 @@ export const MagicSchool = z.enum([
    * dark about him.
    */
   "darkhold",
+  /**
+   * DARK, with no more exact tradition: Malekith bends a symbiote with dark
+   * magic, and Strange has black magic he seldom touches. Like the Darkhold
+   * it has no filter of its own and only feeds the Dark one.
+   */
+  "dark",
 ]);
 
 export const SymbioteClass = z.enum([

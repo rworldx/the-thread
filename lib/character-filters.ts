@@ -377,6 +377,7 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
               "dark-dimension",
               "infernal",
               "darkhold",
+              "dark",
               "necromancy",
               "blood",
             ].includes(k),
@@ -393,14 +394,19 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
         match: (c) => c.magicSchools.includes("dark-dimension"),
       },
       {
+        id: "magic-necromancy",
+        parent: "magician",
+        match: (c) => c.magicSchools.includes("necromancy"),
+      },
+      {
         id: "magic-blood",
         parent: "magician",
         match: (c) => c.magicSchools.includes("blood"),
       },
       {
-        id: "magic-necromancy",
+        id: "magic-green",
         parent: "magician",
-        match: (c) => c.magicSchools.includes("necromancy"),
+        match: (c) => c.magicSchools.includes("green"),
       },
       {
         id: "magic-voodoo",
@@ -411,11 +417,6 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
         id: "magic-elder",
         parent: "magician",
         match: (c) => c.magicSchools.includes("elder"),
-      },
-      {
-        id: "magic-green",
-        parent: "magician",
-        match: (c) => c.magicSchools.includes("green"),
       },
       { id: "hulks", match: aff("Hulks") },
       /* ALIENS, by name of species and not by "from space": Asgardians,

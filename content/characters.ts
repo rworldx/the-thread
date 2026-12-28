@@ -748,7 +748,7 @@ const avengers: CharacterDraft[] = [
     affiliation: ["Masters of the Mystic Arts", "Midnight Sons", "Magic", "Illuminati", "Defenders", "Avengers", "New Avengers", "Savage Avengers"],
     universe: ["mcu"],
     species: "Human",
-    magicSchools: ["eldritch"],
+    magicSchools: ["eldritch", "dark"],
     powers: [
       /* TWENTY-FOUR OF THE THIRTY-TWO in the fifth dossier still had
          four bullets or fewer, including the Sorcerer Supreme himself. All of
@@ -6491,7 +6491,7 @@ const ensemble: CharacterDraft[] = [
     affiliation: ["Masters of the Mystic Arts", "Magic"],
     universe: ["mcu"],
     species: "Human",
-    magicSchools: ["eldritch"],
+    magicSchools: ["eldritch", "dark-dimension"],
     powers: [
       {
         en: "Nearly every form of magic there is",
@@ -7791,7 +7791,7 @@ const abstracts: CharacterDraft[] = [
     affiliation: ["Cosmic entities"],
     universe: ["legacy"],
     species: "Abstract entity",
-    magicSchools: ["necromancy"],
+    magicSchools: ["necromancy", "green", "witchcraft"],
     powers: [
       { en: "Embodies all ending", ar: "تجسّد كل نهاية" },
       { en: "Near-omnipotent, near-omniscient", ar: "شبه كلية القدرة والعلم" },
@@ -10702,7 +10702,7 @@ const others: CharacterDraft[] = [
     affiliation: [],
     universe: ["mcu"],
     species: "Dark elf",
-    magicSchools: ["asgardian"],
+    magicSchools: ["asgardian", "dark"],
     powers: [
       {
         en: "Commands the Dark Elves",
@@ -18063,7 +18063,7 @@ const antagonists: CharacterDraft[] = [
     affiliation: ["Magic"],
     universe: ["mcu"],
     species: "Human",
-    magicSchools: ["eldritch"],
+    magicSchools: ["eldritch", "dark-dimension"],
     powers: [
       {
         en: "Mirror-dimension combat",
@@ -22082,7 +22082,7 @@ const mystics: CharacterDraft[] = [
     /* NOT eldritch. She is born of the Dark Dimension and rules it after
        Dormammu; the purple she throws is his energy, not Kamar-Taj's. She
        learns Earth sorcery later, but the magic she IS comes from there. */
-    magicSchools: ["dark-dimension"],
+    magicSchools: ["dark-dimension", "eldritch"],
     powers: [
       {
         en: "Generates her own magic, as a Faltine",
@@ -32691,7 +32691,7 @@ const missingNames: CharacterDraft[] = [
     affiliation: [],
     universe: ["animation"],
     species: "Human mutate",
-    magicSchools: ["necromancy"],
+    magicSchools: ["necromancy", "voodoo"],
     powers: [
       { en: "A scythe in place of his right hand", ar: "منجل مكان يده اليمنى" },
       { en: "Raises the dead to fight for him", ar: "يحيي الموتى ليقاتلوا من أجله" },
@@ -33385,6 +33385,7 @@ const missingNames: CharacterDraft[] = [
     affiliation: ["Magic", "Alpha Flight"],
     universe: ["fox"],
     species: "Human",
+    magicSchools: ["green"],
     powers: [
       { en: "Draws on the magic of the Earth itself", ar: "تستمد السحر من الأرض نفسها" },
       { en: "Casts almost any spell with her circlet", ar: "تلقي أي تعويذة تقريبًا بفضل تاجها" },

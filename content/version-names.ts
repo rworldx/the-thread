@@ -364,6 +364,8 @@ export const VERSION_MAGIC_SCHOOLS: Record<string, MagicSchool[]> = {
   "iron-fist/ghost-fist": ["necromancy"],
   /* Took Strange's magic for Khonshu. */
   "moon-knight/age-of-khonshu": ["eldritch"],
+  /* Dormammu's servant, and a dabbler in raising the dead. */
+  "mordo/comics": ["eldritch", "dark-dimension", "necromancy"],
   "scarlet-witch/darkhold": ["chaos", "witchcraft", "darkhold"],
   "super-skrull/illuminati-powers": ["eldritch"],
   "the-hood/ghost-rider": ["dark-dimension", "infernal"],
