@@ -15854,7 +15854,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "storm"
+        "below": "iceman"
       },
       "related": [
         {
@@ -22043,7 +22043,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "iceman"
+        "below": "zarathos"
       }
     },
     {
@@ -22087,7 +22087,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "x-men-97-s2"
       ],
       "placement": {
-        "below": "magneto"
+        "below": "iceman"
       },
       "related": [
         {
@@ -22238,7 +22238,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "x-men-apocalypse"
       ],
       "placement": {
-        "below": "polaris"
+        "below": "magik"
       },
       "related": [
         {

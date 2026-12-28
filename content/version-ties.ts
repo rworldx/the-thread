@@ -41,9 +41,9 @@ export const VERSION_TIES: string[][] = [
     "sentry/void-sentry",
   ],
   [
+    "wolverine/old-man-phoenix",
     "echo/phoenix",
     "quentin-quire/phoenix",
-    "wolverine/old-man-phoenix",
   ],
   [
     "thor/king-thor",
@@ -92,7 +92,8 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "magneto/age-of-apocalypse",
-    "storm/marvel-rivals",
+    "iceman/age-of-apocalypse",
+    "storm/animated",
   ],
   [
     "storm/ultimate",
@@ -115,7 +116,6 @@ export const VERSION_TIES: string[][] = [
   [
     "magneto/ultimate-magneto",
     "mister-sinister/celestial",
-    "storm/animated",
   ],
   [
     "thor/ultimate",
@@ -480,10 +480,6 @@ export const VERSION_TIES: string[][] = [
     "thanos/king-thanos",
     "sentry/the-void",
     "loki/ultimate",
-  ],
-  [
-    "iceman/age-of-apocalypse",
-    "storm/bloodstorm",
   ],
   [
     "super-skrull/ultimate",
