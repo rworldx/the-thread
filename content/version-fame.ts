@@ -25,8 +25,6 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     "nico-minoru",
     [
       "rogue/brotherhood",
-      "hulk/old-man-logan",
-      "hulk/ultimate",
       "punisher/kills-the-marvel-universe",
       "wolverine/enemy-of-the-state",
       "angel/dark-angel",
@@ -48,6 +46,26 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     ],
   ],
   ["the-beyonders", ["the-beyonder/child-unit", "the-beyonder/inhuman", "the-beyonder/grown"]],
+  /* PEOPLE WITH A CARD OF THEIR OWN keep their own place in the Most known
+     list; a place written here is for the menu alone. */
+  [
+    "star-lord",
+    [
+      "spider-man/spider-man-tobey",
+      "spider-man/spider-man-tom",
+      "spider-man/spider-man-andrew",
+    ],
+  ],
+  [
+    "jean-grey",
+    [
+      "captain-america/captain-america-sam-wilson",
+      "captain-america/captain-carter",
+      "captain-america/john-walker",
+      "loki/sylvie",
+      "hawkeye/kate-bishop",
+    ],
+  ],
   /* Seen by everyone who saw the biggest films. */
   [
     "scarlet-witch",
@@ -59,6 +77,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     "hawkeye",
     [
       "hulk/bruce-banner",
+      "venom/films",
       "spider-man/symbiote",
     ],
   ],
@@ -75,6 +94,8 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     [
       "spider-man/iron-spider",
       "spider-man/spider-man-noir",
+      "spider-man/spider-ham",
+      "spider-man/ben-reilly",
       "hulk/professor-hulk",
       "wolverine/old-man-logan",
     ],
@@ -105,6 +126,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "loki/god-of-stories",
       "vision/white-vision",
       "venom/anti-venom",
+      "venom/spider-man-3",
       "flash-thompson/agent-venom",
     ],
   ],
@@ -150,6 +172,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     [
       "deadpool/nicepool",
       "deadpool/dogpool",
+      "deadpool/lady-deadpool",
       "green-goblin/iron-patriot",
       "loki/classic-loki",
       "thor/king-thor",
@@ -179,6 +202,8 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "moon-knight",
     [
+      "moon-knight/marc-spector",
+      "moon-knight/steven-grant",
       "moon-knight/mr-knight",
       "moon-knight/jake-lockley",
     ],
@@ -200,8 +225,6 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "pepper-potts",
     [
-      "moon-knight/marc-spector",
-      "moon-knight/steven-grant",
       "thaddeus-ross/human",
       "sentry/bob",
       "pepper-potts/rescue",
@@ -260,6 +283,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "thor/ultimate",
       "thor/ragnarok",
       "thor/party-prince",
+      "thor/throg",
       "black-panther/killmonger-what-if",
       "black-widow/what-if",
       "gamora/what-if",
@@ -275,6 +299,8 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "spider-man/six-arms",
       "spider-man/man-spider",
       "apocalypse/age-of-apocalypse",
+      "hulk/old-man-logan",
+      "hulk/ultimate",
       "hulk/host-of-the-one-below-all",
       "thanos/heart-of-the-universe",
       "captain-marvel/binary-form",
@@ -866,13 +892,11 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     [
       "modok/animated-series",
       "spider-man-2099/comics",
-      "venom/films",
       "quicksilver/fox-films",
       "x-23/logan",
       "ghost-rider/films",
       "thanos/king-thanos",
       "carnage/let-there-be-carnage",
-      "venom/spider-man-3",
       "x-23/wolverine",
       "quicksilver/age-of-ultron",
       "taskmaster/comics",

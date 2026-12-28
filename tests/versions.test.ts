@@ -2,7 +2,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { VERSIONS } from "@/content/character-versions";
-import { allCharacters, characterOf } from "@/lib/characters";
+import { allCharacters, characterOf, shownCharacters } from "@/lib/characters";
 import { CHIPS, teamShowsVersion } from "@/lib/character-filters";
 import { titles } from "@/content/build";
 import {
@@ -11,6 +11,7 @@ import {
   SHOWN_VERSIONS,
   asVersion,
   RANKED_COUNT,
+  revealedInForm,
   rankOf,
   switcherFor,
   versionOf,
@@ -157,6 +158,36 @@ describe("V. character versions", () => {
       expect(s[0]!.href).toBe(`/en/characters/${id}`);
       expect(s.filter((x) => x.current)).toHaveLength(1);
     }
+  });
+
+  it("V5b the menu lists the forms from the best known to the least", () => {
+    const order = new Map(shownCharacters.map((c, i) => [c.id, i]));
+    const written = new Map(
+      VERSION_FAME.flatMap(([after, list]) =>
+        list.map((k, i) => [k, order.get(after)! + (i + 1) / (list.length + 1)] as const),
+      ),
+    );
+    for (const base of Object.keys(SHOWN_VERSIONS)) {
+      const places = switcherFor("en", base)!
+        .slice(1)
+        .flatMap((i) => written.get(`${base}/${i.key}`) ?? []);
+      expect(places, base).toEqual([...places].sort((a, b) => a - b));
+    }
+    /* Named, so an order that is wrong in both places still fails. */
+    const menu = (id: string) => switcherFor("en", id)!.map((i) => i.key);
+    expect(menu("hulk").slice(0, 2)).toEqual(["", "bruce-banner"]);
+    const jean = menu("jean-grey");
+    expect(jean.indexOf("dark-phoenix")).toBeLessThan(jean.indexOf("white-phoenix"));
+    const spidey = menu("spider-man");
+    expect(spidey.indexOf("symbiote")).toBeLessThan(spidey.indexOf("cosmic"));
+    expect(spidey[1]).toBe("spider-man-tobey");
+    expect(menu("venom")[1]).toBe("films");
+  });
+
+  it("V5c a form's page hides its surprises and offers them behind the switch", () => {
+    const v = versionOf("hulk", "bruce-banner")!;
+    expect(asVersion(characterOf("hulk")!, v).appearances).not.toContain("iron-man-3");
+    expect(revealedInForm("hulk", v).map((r) => r.titleId)).toContain("iron-man-3");
   });
 
   it("V6 a form seen only as a hidden cameo is not shown", () => {

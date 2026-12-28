@@ -15811,7 +15811,6 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [
         "avengers-endgame",
-        "shang-chi-and-the-legend-of-the-ten-rings",
         "she-hulk-attorney-at-law-s1"
       ],
       "placement": {
@@ -16078,7 +16077,10 @@ const drafts: Record<string, VersionDraft[]> = {
         "the-avengers",
         "avengers-age-of-ultron",
         "thor-ragnarok",
-        "avengers-infinity-war"
+        "avengers-infinity-war",
+        "iron-man-3",
+        "captain-marvel",
+        "shang-chi-and-the-legend-of-the-ten-rings"
       ],
       "placement": {
         "below": "howard-stark"

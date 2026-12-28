@@ -13,7 +13,7 @@ import {
 } from "@/content/version-names";
 import { VERSION_TIES } from "@/content/version-ties";
 import { VERSION_ONLY } from "@/content/version-only";
-import { allCharacters, characterOf } from "@/lib/characters";
+import { allCharacters, characterOf, revealedAppearancesOf, shownCharacters } from "@/lib/characters";
 import { titles as allTitles } from "@/content/build";
 
 /** Every title id, in the order the corpus releases them. */
@@ -210,6 +210,21 @@ export function asVersion(base: Character, v: NewVersion): Character {
   };
 }
 
+/**
+ * THE SURPRISES OF ONE FORM: its own titles that `asVersion` leaves out,
+ * because this person is a surprise there. Bruce Banner after the credits of
+ * Iron Man 3 is Bruce, not the Hulk, so his page has a switch of its own.
+ */
+export function revealedInForm(
+  baseId: string,
+  v: NewVersion,
+): { titleId: string; actor: string }[] {
+  const base = characterOf(baseId);
+  return revealedAppearancesOf(baseId).filter(
+    (r) => v.titles.includes(r.titleId) && !base?.appearances.includes(r.titleId),
+  );
+}
+
 export interface SwitcherItem {
   /** Where it sorts in the Strongest order; see versionSortRank. */
   sortRank: number;
@@ -261,7 +276,11 @@ export function switcherFor(
       current: id === baseId && !slug,
     },
   ];
-  for (const v of SHOWN_VERSIONS[baseId]!) {
+  /* The character first, then the forms from the best known to the least. */
+  const byFame = [...SHOWN_VERSIONS[baseId]!].sort(
+    (a, b) => menuFame(baseId, a) - menuFame(baseId, b),
+  );
+  for (const v of byFame) {
     if (isNew(v)) {
       items.push({
         key: v.slug,
@@ -381,6 +400,28 @@ function versionFame(order: Map<string, number>, key: string): number {
   throw new Error(`"${key}" has no place in content/version-fame.ts`);
 }
 
+/** `shownCharacters` is in the Most known order; `allCharacters` is not. */
+const FAME_ORDER = new Map(shownCharacters.map((c, i) => [c.id, i]));
+
+/** The same for any form. A person with a card of their own keeps their own
+    place. */
+function formFame(order: Map<string, number>, baseId: string, v: AnyVersion): number {
+  if (isNew(v)) return versionFame(order, `${baseId}/${v.slug}`);
+  return VERSION_ONLY.has(v.existing)
+    ? versionFame(order, `/${v.existing}`)
+    : order.get(v.existing)!;
+}
+
+const WRITTEN = new Set(VERSION_FAME.flatMap(([, list]) => list));
+
+/** Where a form stands in its character's menu. A person with a card of their
+    own may be better known as this form than as a card: Tobey Maguire's
+    Spider-Man, Sylvie. */
+function menuFame(baseId: string, v: AnyVersion): number {
+  const key = `${baseId}/${isNew(v) ? v.slug : v.existing}`;
+  return WRITTEN.has(key) ? versionFame(FAME_ORDER, key) : formFame(FAME_ORDER, baseId, v);
+}
+
 /**
  * EVERY FORM ONCE, for the characters page with versions shown: by base in the
  * order given, then in menu order. A record
@@ -401,18 +442,14 @@ export function versionEntries(baseOrder: string[]): VersionEntry[] {
         if (seen.has(v.existing) || links(v.existing, baseId) || !characterOf(v.existing))
           return [];
         seen.add(v.existing);
-        /* A person with a card of their own keeps their own place. */
-        const fame = VERSION_ONLY.has(v.existing)
-          ? versionFame(order, `/${v.existing}`)
-          : order.get(v.existing)!;
-        return [{ base: baseId, key: v.existing, fame }];
+        return [{ base: baseId, key: v.existing, fame: formFame(order, baseId, v) }];
       }
       const c = asVersion(base, v);
       return [
         {
           base: baseId,
           key: v.slug,
-          fame: versionFame(order, `${baseId}/${v.slug}`),
+          fame: formFame(order, baseId, v),
           form: {
             affiliation: c.affiliation,
             species: c.species,

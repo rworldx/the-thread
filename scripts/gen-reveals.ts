@@ -18,6 +18,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { titles, byId, posterOf, isOut } from "../content/build";
 import { allCharacters, characterOf, revealedAppearancesOf, revealsIn } from "../lib/characters";
+import { revealedInForm, versionOf, versionParams } from "../lib/versions";
 
 export interface Reveal {
   /** Character page id, or null when the corpus has no record yet. */
@@ -66,9 +67,8 @@ for (const t of titles) {
   if (list.length) out[t.id] = list;
 }
 
-const characters: Record<string, RevealedAppearance[]> = {};
-for (const c of allCharacters) {
-  const list = revealedAppearancesOf(c.id).flatMap(({ titleId, actor }) => {
+const appearancesFor = (found: { titleId: string; actor: string }[]): RevealedAppearance[] =>
+  found.flatMap(({ titleId, actor }) => {
     const t = byId.get(titleId);
     if (!t) return [];
     const p = posterOf(titleId);
@@ -83,7 +83,17 @@ for (const c of allCharacters) {
       },
     ];
   });
+
+const characters: Record<string, RevealedAppearance[]> = {};
+for (const c of allCharacters) {
+  const list = appearancesFor(revealedAppearancesOf(c.id));
   if (list.length) characters[c.id] = list;
+}
+/* A version's own, under "base/version". */
+for (const { id, version } of versionParams()) {
+  const v = versionOf(id, version);
+  const list = v ? appearancesFor(revealedInForm(id, v)) : [];
+  if (list.length) characters[`${id}/${version}`] = list;
 }
 
 const names: Record<string, string[]> = {};

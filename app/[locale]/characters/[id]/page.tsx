@@ -31,6 +31,7 @@ import {
   switcherFor,
   versionOf,
   versionRank,
+  revealedInForm,
   RANKED_COUNT,
   rankOf,
 } from "@/lib/versions";
@@ -120,6 +121,7 @@ export async function renderCharacter(
   if (versionSlug && !version) notFound();
   const c = version ? asVersion(base, version) : base;
   const rank = version ? versionRank(version) : rankOf(c.id);
+  const surprises = version ? revealedInForm(base.id, version) : revealedAppearancesOf(c.id);
   const switcher = switcherFor(locale, id, versionSlug, menuBase);
   const anchor = version
     ? characterOf(
@@ -481,7 +483,7 @@ export async function renderCharacter(
                 ever a surprise, and the true reason would spoil it. */}
               {version
                 ? t("characters.notInThisForm")
-                : revealedAppearancesOf(c.id).length > 0
+                : surprises.length > 0
                 ? t("characters.notAnnounced")
                 : t("characters.notOnScreen", { n: titles.length })}
             </p>
@@ -546,9 +548,9 @@ export async function renderCharacter(
             </ol>
           </Collapsible>
           {/* Only the fact that there are some reaches the HTML. */}
-          {!version && revealedAppearancesOf(c.id).length > 0 && (
+          {surprises.length > 0 && (
             <Reveals
-              id={c.id}
+              id={version ? `${base.id}/${version.slug}` : c.id}
               locale={locale}
               variant="titles"
               labels={{
