@@ -310,6 +310,7 @@ describe("V. character versions", () => {
       "gamora/what-if",
       "infinity-ultron",
       "star-lord-tchalla",
+      "storm/what-if",
       "thor/party-prince",
     ]);
     expect(on("original-six")).toEqual([

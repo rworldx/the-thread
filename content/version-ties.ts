@@ -87,7 +87,24 @@ export const VERSION_TIES: string[][] = [
     "starbrand/ken-connell",
   ],
   [
+    "storm/eternal",
+    "doctor-strange/strange-supreme",
+  ],
+  [
+    "magneto/age-of-apocalypse",
+    "storm/marvel-rivals",
+  ],
+  [
+    "the-hood/ghost-rider",
+    "storm/ultimate-universe",
+  ],
+  [
+    "storm/ultimate",
+    "vision/what-if",
+  ],
+  [
     "beta-ray-bill/twilight",
+    "storm/what-if",
     "starbrand/brandy-selby",
   ],
   [
@@ -102,6 +119,7 @@ export const VERSION_TIES: string[][] = [
   [
     "magneto/ultimate-magneto",
     "mister-sinister/celestial",
+    "storm/animated",
   ],
   [
     "thor/ultimate",

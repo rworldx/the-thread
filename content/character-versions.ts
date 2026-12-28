@@ -12463,7 +12463,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "firelord"
       },
-      "affiliation": [],
+      "affiliation": ["Wakandans"],
       "related": [
         {
           "id": "killmonger",
@@ -21761,6 +21761,542 @@ const drafts: Record<string, VersionDraft[]> = {
     },
   ],
   "storm": [
+    {
+      "slug": "eternal",
+      "affiliation": [
+        "X-Men"
+      ],
+      "nameEn": "Eternal Storm",
+      "nameAr": "ستورم الأزلية",
+      "image": "/art/storm-eternal.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Eternity itself acts through her",
+          "ar": "الأزَل نفسه يتصرّف من خلالها"
+        },
+        {
+          "en": "Fought Hadad, the first god of storms",
+          "ar": "قاتلت حداد، أول آلهة العواصف"
+        },
+        {
+          "en": "Used the power of Abraxas against him",
+          "ar": "استخدمت قوة أبراكساس ضده"
+        },
+        {
+          "en": "Trapped a demon inside her own soul",
+          "ar": "حبست شيطانًا داخل روحها"
+        },
+        {
+          "en": "Eternity can take control away from her",
+          "ar": "قد ينتزع منها الأزَل زمام السيطرة"
+        }
+      ],
+      "origin": {
+        "en": "Eternity chose Storm as its champion against Oblivion and gave her a body that could hold it. She is a goddess of storms in her own right by then, and spends as much strength on keeping her own will as on any enemy.",
+        "ar": "اختار الأزَل ستورم بطلةً له في وجه العدم، ومنحها جسدًا يقدر على احتوائه. كانت قد صارت إلهة للعواصف بذاتها، وهي تبذل في الحفاظ على إرادتها قدر ما تبذله في مواجهة أي عدو."
+      },
+      "titles": [],
+      "placement": {
+        "above": "korvac"
+      },
+      "related": [
+        {
+          "id": "eternity",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "hadari-yao",
+      "affiliation": [
+        "Wakandans",
+        "Gods"
+      ],
+      "nameEn": "Storm, the Hadari Yao",
+      "nameAr": "ستورم، هداري ياو",
+      "image": "/art/storm-hadari-yao.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Fed by the faith of a whole nation",
+          "ar": "تستمد قوتها من إيمان أمة بأكملها"
+        },
+        {
+          "en": "Destroyed the Adversary, a god",
+          "ar": "قضت على الخصم، وهو إله"
+        },
+        {
+          "en": "Banishes demons from Wakanda's skies",
+          "ar": "تطرد الشياطين من سماء واكاندا"
+        },
+        {
+          "en": "All her command of the weather, and more",
+          "ar": "سيطرتها على الطقس كاملة، وأكثر"
+        },
+        {
+          "en": "Strong only while Wakanda believes in her",
+          "ar": "قوتها باقية ما دامت واكاندا تؤمن بها"
+        }
+      ],
+      "origin": {
+        "en": "Wakanda's gods had gone silent when Storm flew over the country again. People looked up and began to pray to her as the Hadari Yao, the walker of clouds, and their belief made her far more than a mutant.",
+        "ar": "كانت آلهة واكاندا قد صمتت حين حلّقت ستورم فوق البلاد من جديد. رفع الناس أبصارهم وراحوا يصلّون لها باسم هداري ياو، السائرة بين الغيوم، فجعلها إيمانهم أكثر بكثير من مجرد متحولة."
+      },
+      "titles": [],
+      "placement": {
+        "above": "the-destroyer"
+      },
+      "related": [
+        {
+          "id": "black-panther",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "what-if",
+      "affiliation": [
+        "Guardians of the Multiverse",
+        "Gods"
+      ],
+      "nameEn": "Storm with Mjolnir (What If...?)",
+      "nameAr": "ستورم حاملة ميولنير (ماذا لو...؟)",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/64/Storm_-_What_If_Infobox.PNG/revision/latest?cb=20241228142357",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Mjolnir answers her call",
+          "ar": "ميولنير يلبّي نداءها"
+        },
+        {
+          "en": "Her own storms, focused through the hammer",
+          "ar": "عواصفها هي، مركّزة عبر المطرقة"
+        },
+        {
+          "en": "Lightning that calls her armour onto her",
+          "ar": "برق يستدعي درعها عليها"
+        },
+        {
+          "en": "Went up against the Watchers themselves",
+          "ar": "وقفت في وجه المراقبين أنفسهم"
+        },
+        {
+          "en": "Goddess of Thunder in her universe",
+          "ar": "إلهة الرعد في عالمها"
+        }
+      ],
+      "origin": {
+        "en": "In her universe the hammer found Storm worthy and made her the Goddess of Thunder. She joined Captain Carter, Kahhori and Byrdie to cross the multiverse and save the Watcher.",
+        "ar": "في عالمها رأت المطرقة أن ستورم جديرة بها، فصارت إلهة الرعد. انضمت إلى كابتن كارتر وكاهوري وبيردي ليعبرن الأكوان وينقذن المراقب."
+      },
+      "titles": [
+        "what-if-s3"
+      ],
+      "placement": {
+        "below": "hela"
+      },
+      "related": [
+        {
+          "id": "captain-carter",
+          "kind": "ally"
+        },
+        {
+          "id": "the-watcher",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "regent-of-arakko",
+      "affiliation": [
+        "X-Men"
+      ],
+      "nameEn": "Storm, Regent of Arakko",
+      "nameAr": "ستورم، وصية أراكو",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b4/Ororo_Munroe_%28Earth-616%29_from_S.W.O.R.D_Vol_2_9_001.jpg/revision/latest?cb=20211029135641",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Omega power, at the height of her skill",
+          "ar": "قوة أوميغا في ذروة إتقانها"
+        },
+        {
+          "en": "Beat Vulcan in single combat",
+          "ar": "هزمت فولكان في نزال منفرد"
+        },
+        {
+          "en": "Won her seat in Arakko by a duel",
+          "ar": "نالت مقعدها في أراكو بنزال"
+        },
+        {
+          "en": "Works with a planet's whole atmosphere",
+          "ar": "تتحكم بغلاف كوكب كامل"
+        },
+        {
+          "en": "Speaks for the Sun's worlds to the galaxy",
+          "ar": "تتحدث باسم عوالم الشمس أمام المجرّة"
+        }
+      ],
+      "origin": {
+        "en": "When mutants made Mars livable and renamed it Arakko, its warriors would follow only strength. Storm won her place by duel, ruled as regent, and spoke for the whole solar system in the Galactic Council.",
+        "ar": "حين جعل المتحولون المريخ صالحًا للحياة وسمّوه أراكو، لم يكن محاربوه يتبعون إلا القوة. نالت ستورم مكانها بالنزال، وحكمت وصيةً عليه، وتحدثت باسم المجموعة الشمسية كلها في مجلس المجرّة."
+      },
+      "titles": [],
+      "placement": {
+        "above": "gorr"
+      },
+      "related": [
+        {
+          "id": "vulcan",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "queen-of-wakanda",
+      "affiliation": [
+        "Wakandans",
+        "X-Men",
+        "Fantastic Four",
+        "Avengers"
+      ],
+      "nameEn": "Storm, Queen of Wakanda",
+      "nameAr": "ستورم، ملكة واكاندا",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/93/X-Men_Worlds_Apart_Vol_1_2_Textless.jpg/revision/latest?cb=20120203230904",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Her weather, with a throne behind it",
+          "ar": "قوى الطقس ومن خلفها عرش"
+        },
+        {
+          "en": "Accepted by the Panther God",
+          "ar": "نالت قبول الإله النمر"
+        },
+        {
+          "en": "Carried Bast in her mind to win a war",
+          "ar": "حملت باست في عقلها لتكسب حربًا"
+        },
+        {
+          "en": "Diplomatic immunity in any country",
+          "ar": "حصانة دبلوماسية في كل بلد"
+        },
+        {
+          "en": "Torn between a crown and the X-Men",
+          "ar": "ممزّقة بين التاج والإكس مِن"
+        }
+      ],
+      "origin": {
+        "en": "Storm married T'Challa and ruled Wakanda beside him. They stood in for Reed and Sue in the Fantastic Four, and each time the X-Men needed her she had to choose which people came first.",
+        "ar": "تزوجت ستورم تشالا وحكمت واكاندا إلى جانبه. حلّا محل ريد وسو في الأربعة الرائعون، وكلما احتاج إليها الإكس مِن كان عليها أن تختار أي الشعبين أولًا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "professor-x"
+      },
+      "related": [
+        {
+          "id": "black-panther",
+          "kind": "ally"
+        },
+        {
+          "id": "shadow-king",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "marvel-rivals",
+      "affiliation": [
+        "X-Men"
+      ],
+      "nameEn": "Storm of Marvel Rivals",
+      "nameAr": "ستورم في مارفل رايفلز",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3f/Ororo_Munroe_%28Earth-TRN1444%29_from_Marvel_Rivals_005.png/revision/latest?cb=20260217101233",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Winds that speed her allies or guard them",
+          "ar": "رياح تسرّع حلفاءها أو تحميهم"
+        },
+        {
+          "en": "Wind blades that pass through a line",
+          "ar": "شفرات ريح تخترق صفًا كاملًا"
+        },
+        {
+          "en": "Lightning around her whole team",
+          "ar": "برق يحيط بفريقها كله"
+        },
+        {
+          "en": "Turns into a hurricane that pulls foes in",
+          "ar": "تتحول إلى إعصار يسحب الأعداء"
+        },
+        {
+          "en": "Steered two islands through a time storm",
+          "ar": "قادت جزيرتين عبر عاصفة زمنية"
+        }
+      ],
+      "origin": {
+        "en": "When time broke, the living islands of Krakoa and Arakko began to crush into each other. Storm guided both through the tempest and landed them decades in the future.",
+        "ar": "حين انكسر الزمن بدأت الجزيرتان الحيّتان كراكوا وأراكو تنسحقان إحداهما في الأخرى. قادتهما ستورم معًا وسط العاصفة حتى استقرتا في المستقبل بعد عقود."
+      },
+      "titles": [],
+      "placement": {
+        "below": "iceman"
+      }
+    },
+    {
+      "slug": "animated",
+      "affiliation": [
+        "X-Men"
+      ],
+      "nameEn": "Storm (X-Men: The Animated Series)",
+      "nameAr": "ستورم (الرسوم المتحركة)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/66/Ororo_Munroe_%28Earth-92131%29_from_X-Men_%2797_Season_1_001.jpg/revision/latest?cb=20240222043915",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Calls down storms by speaking to them",
+          "ar": "تستدعي العواصف بمخاطبتها"
+        },
+        {
+          "en": "Lightning, frost, fog and gales",
+          "ar": "برق وصقيع وضباب ورياح عاتية"
+        },
+        {
+          "en": "Flies on the wind",
+          "ar": "تطير على الريح"
+        },
+        {
+          "en": "The Sentinels rate her an omega threat",
+          "ar": "يصنّفها الحُرّاس تهديدًا من مستوى أوميغا"
+        },
+        {
+          "en": "Cannot bear closed spaces",
+          "ar": "لا تحتمل الأماكن المغلقة"
+        }
+      ],
+      "origin": {
+        "en": "The Storm a generation grew up with, who announces every wind and lightning bolt as if the sky were listening. She lost her parents in a collapsed building and still cannot stand to be shut in.",
+        "ar": "ستورم التي نشأ عليها جيل كامل، تنادي كل ريح وكل صاعقة كأن السماء تصغي إليها. فقدت والديها تحت مبنى منهار، وما زالت لا تحتمل أن تُحبس."
+      },
+      "titles": [
+        "x-men-the-animated-series",
+        "x-men-97",
+        "x-men-97-s2"
+      ],
+      "placement": {
+        "below": "magneto"
+      },
+      "related": [
+        {
+          "id": "shadow-king",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "age-of-apocalypse",
+      "affiliation": [
+        "X-Men"
+      ],
+      "nameEn": "Storm (Age of Apocalypse)",
+      "nameAr": "ستورم (عصر أبوكاليبس)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d8/Ororo_Munroe_%28Earth-295%29_from_Age_of_Apocalypse_The_Chosen_Vol_1_1_0001.jpg/revision/latest?cb=20071227161137",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "The same weather, turned to war",
+          "ar": "الطقس نفسه، مسخّرًا للحرب"
+        },
+        {
+          "en": "Blacked out an empire while a prisoner",
+          "ar": "أظلمت إمبراطورية وهي أسيرة"
+        },
+        {
+          "en": "Fought off the Shadow King's mind",
+          "ar": "صدّت عقل ملك الظل"
+        },
+        {
+          "en": "Picks any lock, and any pocket",
+          "ar": "تفتح أي قفل وتنشل أي جيب"
+        },
+        {
+          "en": "Once the Windrider, with her own nation",
+          "ar": "كانت راكبة الرياح، ولها أمّتها"
+        }
+      ],
+      "origin": {
+        "en": "She had carved out a safe country in Africa until Apocalypse broke it and gave her to his scientists. She got out, joined Magneto's X-Men, and kept the name they gave her so she would not forget.",
+        "ar": "كانت قد صنعت بلدًا آمنًا في أفريقيا حتى حطّمه أبوكاليبس وسلّمها لعلمائه. هربت وانضمت إلى إكس مِن ماغنيتو، واحتفظت بالاسم الذي أطلقوه عليها كي لا تنسى."
+      },
+      "titles": [],
+      "placement": {
+        "below": "cassandra-nova"
+      },
+      "related": [
+        {
+          "id": "quicksilver",
+          "kind": "ally"
+        },
+        {
+          "id": "apocalypse",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate-universe",
+      "affiliation": [
+        "Wakandans"
+      ],
+      "nameEn": "Storm of the Ultimate Universe",
+      "nameAr": "ستورم الكون الألتيميت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d4/Ororo_Munroe_%28Earth-6160%29_from_Ultimate_Black_Panther_Vol_1_2_001.jpg/revision/latest?cb=20240313142147",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Wind, lightning and hurricanes",
+          "ar": "ريح وبرق وأعاصير"
+        },
+        {
+          "en": "A guerrilla fighter for years",
+          "ar": "مقاتلة في حرب عصابات منذ سنوات"
+        },
+        {
+          "en": "Fought the armies of Khonshu and Ra",
+          "ar": "قاتلت جيوش خونشو ورع"
+        },
+        {
+          "en": "Her lightning wakes a strange metal",
+          "ar": "برقها يوقظ معدنًا غريبًا"
+        },
+        {
+          "en": "Bows to no king, T'Challa included",
+          "ar": "لا تنحني لملك، ولا حتى لتشالا"
+        }
+      ],
+      "origin": {
+        "en": "Here she is the Wind-Rider, a rebel who fights beside Killmonger. They came to Wakanda to help T'Challa hold off Khonshu and Ra, and she has never been comfortable in his palace.",
+        "ar": "هنا هي راكبة الرياح، متمردة تقاتل إلى جانب كيلمونجر. جاءا إلى واكاندا لمساعدة تشالا على صدّ خونشو ورع، ولم ترتح يومًا في قصره."
+      },
+      "titles": [],
+      "placement": {
+        "below": "ghost-rider"
+      },
+      "related": [
+        {
+          "id": "killmonger",
+          "kind": "ally"
+        },
+        {
+          "id": "black-panther",
+          "kind": "ally"
+        },
+        {
+          "id": "khonshu",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "horseman-of-apocalypse",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Storm, Horseman of Apocalypse",
+      "nameAr": "ستورم، فارسة أبوكاليبس",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4f/Ororo_Munroe_%28Earth-10005%29_from_X_Men_Apocalypse_Promo_001.jpg/revision/latest?cb=20160520040059",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Weather powers Apocalypse made stronger",
+          "ar": "قوى طقس زادها أبوكاليبس قوة"
+        },
+        {
+          "en": "Lightning thrown from both hands",
+          "ar": "برق تقذفه بكلتا يديها"
+        },
+        {
+          "en": "Flies on the wind",
+          "ar": "تطير على الريح"
+        },
+        {
+          "en": "A Cairo pickpocket's quick hands",
+          "ar": "خفة يد نشّالة من القاهرة"
+        },
+        {
+          "en": "Young, and new to all of it",
+          "ar": "صغيرة، وكل هذا جديد عليها"
+        }
+      ],
+      "origin": {
+        "en": "A teenage thief in 1983 Cairo who keeps a picture of Mystique on her wall. Apocalypse found her first, turned her hair white and made her the first of his four.",
+        "ar": "لصّة مراهقة في القاهرة عام 1983 تعلّق صورة ميستيك على جدارها. عثر عليها أبوكاليبس أولًا، فابيضّ شعرها وصارت أولى فرسانه الأربعة."
+      },
+      "titles": [
+        "x-men-apocalypse"
+      ],
+      "placement": {
+        "below": "polaris"
+      },
+      "related": [
+        {
+          "id": "apocalypse",
+          "kind": "ally"
+        },
+        {
+          "id": "mystique",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [
+        "X-Men"
+      ],
+      "nameEn": "Ultimate Storm",
+      "nameAr": "ألتيميت ستورم",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f1/Ultimate_X-Men_Vol_1_26_Textless.jpg/revision/latest?cb=20051101184344",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Weather on command, with less control",
+          "ar": "طقس بأمرها، وبسيطرة أقل"
+        },
+        {
+          "en": "Bends hurricane winds into a shield",
+          "ar": "تحوّل رياح الأعاصير إلى درع"
+        },
+        {
+          "en": "Lightning and fog to cover an escape",
+          "ar": "برق وضباب يغطيان هروبها"
+        },
+        {
+          "en": "Hot-wires any car",
+          "ar": "تشغّل أي سيارة بلا مفتاح"
+        },
+        {
+          "en": "Led the mutants held in Camp Angel",
+          "ar": "قادت المتحولين المحتجزين في كامب أنجل"
+        }
+      ],
+      "origin": {
+        "en": "A Moroccan-born teenager who was stealing cars in Texas when Jean Grey came to fetch her. She loved Beast, grew harder with every loss, and led the other prisoners when mutants were put in camps.",
+        "ar": "مراهقة مغربية المولد كانت تسرق السيارات في تكساس حين جاءت جين غراي لتأخذها. أحبّت بيست، وازدادت صلابة مع كل خسارة، وقادت السجناء حين وُضع المتحولون في معسكرات."
+      },
+      "titles": [],
+      "placement": {
+        "below": "human-torch"
+      },
+      "related": [
+        {
+          "id": "beast",
+          "kind": "ally"
+        }
+      ]
+    },
     {
       "slug": "goddess-of-thunder",
       "affiliation": ["X-Men", "Gods"],
