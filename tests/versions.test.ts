@@ -196,6 +196,14 @@ describe("V. character versions", () => {
     expect(revealedInForm("starfox", v).map((r) => r.titleId)).toEqual(["eternals"]);
   });
 
+  it("V5e a form shows its own connections, and Death is who Thanos courts", () => {
+    const knave = asVersion(characterOf("starfox")!, versionOf("starfox", "knave-of-hearts")!);
+    expect(knave.related).toContainEqual({ id: "morgan-le-fay", kind: "enemy" });
+    expect(knave.related.map((r) => r.id)).not.toContain("thanos");
+    for (const [a, b] of [["thanos", "death"], ["death", "thanos"], ["gambit", "rogue"], ["rogue", "gambit"]] as const)
+      expect(characterOf(a)!.related).toContainEqual({ id: b, kind: "love" });
+  });
+
   it("V6 a form seen only as a hidden cameo is not shown", () => {
     const shown = new Set(versionParams().map((v) => `${v.id}/${v.version}`));
     for (const [base, list] of Object.entries(VERSIONS))

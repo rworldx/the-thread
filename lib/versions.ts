@@ -170,9 +170,8 @@ function versionMutantClass(base: Character, v: NewVersion) {
 /**
  * THE PAGE AS THAT FORM: the base record with the version's own art, name,
  * abilities, origin and species, and only the titles this form is on screen
- * in. Its teams are its own. Connections stay the base's, as it is the same
- * person, unless the version names its own: a mantle's other bearers are
- * other people.
+ * in. Its teams are its own. Its connections are its own too:
+ * Zombie Starfox never met the people Starfox knows.
  */
 export function asVersion(base: Character, v: NewVersion): Character {
   /* The form's own titles, in release order. A title the base is not
@@ -196,7 +195,7 @@ export function asVersion(base: Character, v: NewVersion): Character {
     category: v.category ?? base.category,
     species: v.species,
     affiliation: v.affiliation,
-    related: v.related ?? base.related,
+    related: v.related,
     mutantClass: versionMutantClass(base, v),
     symbioteClass: VERSION_SYMBIOTE_CLASS[`${base.id}/${v.slug}`] ?? null,
     magicSchools:

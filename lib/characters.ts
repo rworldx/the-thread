@@ -686,8 +686,6 @@ export const shownCharacters: Character[] = [...allCharacters].sort((a, b) => {
   return a.nameEn.localeCompare(b.nameEn);
 });
 
-let secretTitles: Map<string, Set<string>> | null = null;
-
 /**
  * HOW MANY TITLES THEY ARE IN, SURPRISES COUNTED. The number a reader sees.
  *
@@ -697,14 +695,7 @@ let secretTitles: Map<string, Set<string>> | null = null;
  * still the open list, and still what every page prints.
  */
 export function screenCountOf(c: Character): number {
-  if (!secretTitles) {
-    secretTitles = new Map();
-    for (const t of titles)
-      for (const { character: r } of revealsIn(t.id))
-        for (const id of [r?.id, r?.performerOf?.character])
-          if (id) secretTitles.set(id, (secretTitles.get(id) ?? new Set()).add(t.id));
-  }
-  return new Set([...c.appearances, ...(secretTitles.get(c.id) ?? [])]).size;
+  return new Set([...c.appearances, ...revealedAppearancesOf(c.id).map((r) => r.titleId)]).size;
 }
 
 /** Has this character ever been credited in anything the corpus holds? */
@@ -839,16 +830,22 @@ export function revealsIn(
  * Andrew's No Way Home.
  */
 export function revealedAppearancesOf(characterId: string): { titleId: string; actor: string }[] {
-  const out: { titleId: string; actor: string }[] = [];
-  for (const t of titles) {
-    for (const r of revealsIn(t.id)) {
-      const c = r.character;
-      if (!c) continue;
-      if (c.id === characterId || c.performerOf?.character === characterId) {
-        if (!out.some((x) => x.titleId === t.id)) out.push({ titleId: t.id, actor: r.credit.actor });
+  return (revealedIndex ??= indexReveals()).get(characterId) ?? [];
+}
+
+/** Built once: every version asks, and each scan reads every cast list. */
+let revealedIndex: Map<string, { titleId: string; actor: string }[]> | null = null;
+
+function indexReveals() {
+  const out = new Map<string, { titleId: string; actor: string }[]>();
+  for (const t of titles)
+    for (const { character: c, credit } of revealsIn(t.id))
+      for (const id of new Set([c?.id, c?.performerOf?.character])) {
+        if (!id) continue;
+        const list = out.get(id) ?? [];
+        if (!list.some((x) => x.titleId === t.id)) list.push({ titleId: t.id, actor: credit.actor });
+        out.set(id, list);
       }
-    }
-  }
   return out;
 }
 

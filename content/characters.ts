@@ -5083,7 +5083,7 @@ const supporting: CharacterDraft[] = [
       ar: "زوجة مارك سبكتور، وأبرع منه في عمله: لصّة وعالمة آثار كانت تطارد قاتل أبيها قبل أن تلتقي بأي إله. تعرض عليها تاويرت عهد الأفاتار في خضم معركة، فتقبله دون الجدال الذي احتاج هو إليه ست حلقات.",
     },
     related: [
-      { id: "moon-knight", kind: "family" },
+      { id: "moon-knight", kind: "love" },
       { id: "khonshu", kind: "ally" },
     ],
   },
