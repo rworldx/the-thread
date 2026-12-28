@@ -29,6 +29,7 @@ export const VERSION_NAMES: Record<
   }
 > = {
   "isaiah-bradley": { person: ["Isaiah Bradley"] },
+  starfox: { person: ["Eros", "Starfox"] },
   ikaris: { person: ["Ikaris"], also: { comics: ["Ike Harris"] } },
   sersi: { person: ["Sersi"], also: { comics: ["Circe", "Sylvia Sersi"] } },
   thena: { person: ["Thena"], also: { comics: ["Doctor Thena Eliot"] } },

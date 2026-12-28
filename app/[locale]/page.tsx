@@ -15,7 +15,7 @@ import { HomeSearch } from "@/app/components/home-search";
 import { Mosaic, type MosaicTile } from "@/app/components/mosaic";
 import { Thread, ThreadPanel, PanelTitle } from "@/app/components/thread";
 import { ArrowIcon } from "@/app/components/icons";
-import { shownCharacters } from "@/lib/characters";
+import { screenCountOf, shownCharacters } from "@/lib/characters";
 import { formatRuntimeIntl } from "@/lib/runtime";
 import { uiMessages } from "@/lib/ui-messages";
 import { isReleased } from "@/lib/saga";
@@ -219,7 +219,7 @@ export default async function Home({
   const faces = [...shownCharacters]
     .filter((c) => c.creditedActor === null)
     .filter((c) => c.category !== "supporting" || c.affiliation.length > 0)
-    .sort((a, b) => b.appearances.length - a.appearances.length)
+    .sort((a, b) => screenCountOf(b) - screenCountOf(a))
     .slice(0, 12);
 
   const recapIndex: SearchItem[] = spine.map((x) => ({
@@ -491,7 +491,7 @@ export default async function Home({
                     {locale === "ar" ? c.nameAr : c.nameEn}
                   </span>
                   <span className="char-tile-meta tabular">
-                    {c.appearances.length}
+                    {screenCountOf(c)}
                   </span>
                 </span>
               </Link>

@@ -686,6 +686,27 @@ export const shownCharacters: Character[] = [...allCharacters].sort((a, b) => {
   return a.nameEn.localeCompare(b.nameEn);
 });
 
+let secretTitles: Map<string, Set<string>> | null = null;
+
+/**
+ * HOW MANY TITLES THEY ARE IN, SURPRISES COUNTED. The number a reader sees.
+ *
+ * Starfox read 0 because his one film keeps him a secret, and 0 is wrong. The
+ * number says nothing about WHICH title, so counting a surprise gives nothing
+ * away; the title itself stays behind the spoiler switch. `appearances` is
+ * still the open list, and still what every page prints.
+ */
+export function screenCountOf(c: Character): number {
+  if (!secretTitles) {
+    secretTitles = new Map();
+    for (const t of titles)
+      for (const { character: r } of revealsIn(t.id))
+        for (const id of [r?.id, r?.performerOf?.character])
+          if (id) secretTitles.set(id, (secretTitles.get(id) ?? new Set()).add(t.id));
+  }
+  return new Set([...c.appearances, ...(secretTitles.get(c.id) ?? [])]).size;
+}
+
 /** Has this character ever been credited in anything the corpus holds? */
 export function isOnScreen(c: Character): boolean {
   return c.appearances.length > 0;

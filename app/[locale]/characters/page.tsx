@@ -1,6 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { localeParams } from "@/lib/locales";
-import { shownCharacters, characterOf } from "@/lib/characters";
+import { shownCharacters, characterOf, screenCountOf } from "@/lib/characters";
 import { powerRankOf, powerTierOf } from "@/lib/power";
 import { CharacterBrowser } from "@/app/components/character-browser";
 import { RANKED_COUNT, rankOf, versionEntries, versionFaces } from "@/lib/versions";
@@ -84,7 +84,7 @@ export default async function CharactersPage({
      */
     baseImage: c.performerOf ? (characterOf(c.performerOf.character)?.image ?? null) : null,
     universe: c.universe,
-    appearances: c.appearances.length,
+    appearances: screenCountOf(c),
     /**
      * WHO PLAYED THEM, because that is how people ask.
      *

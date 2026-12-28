@@ -76,6 +76,112 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  "starfox": [
+    {
+      "slug": "what-if",
+      "affiliation": [],
+      "nameEn": "Eros (What If...? – An Immersive Story)",
+      "nameAr": "إيروس (ماذا لو...؟: قصة تفاعلية)",
+      "image": "/art/starfox-what-if.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Talks before he fights",
+          "ar": "يتكلم قبل أن يقاتل"
+        },
+        {
+          "en": "Can calm almost anyone, not his brother",
+          "ar": "يهدّئ الجميع تقريبًا إلا أخاه"
+        },
+        {
+          "en": "An Eternal's strength and long life",
+          "ar": "قوة الأزليين وعمرهم الطويل"
+        },
+        {
+          "en": "Flight",
+          "ar": "الطيران"
+        }
+      ],
+      "origin": {
+        "en": "In this world Thanos is put on trial for trying to steal the Reality Stone, and Eros stands up to speak for him. He tells the court his brother is sorry. Then Thanos breaks his chains and takes the Stone, and Eros runs.",
+        "ar": "في هذا العالم يُحاكم ثانوس لمحاولته سرقة حجر الواقع، فيقف إيروس مدافعًا عنه. يقول للمحكمة إن أخاه نادم. ثم يحطّم ثانوس قيوده ويستولي على الحجر، فيهرب إيروس."
+      },
+      "titles": [],
+      "placement": {
+        "below": "frigga"
+      }
+    },
+    {
+      "slug": "zombie",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Zombie Starfox",
+      "nameAr": "ستارفوكس الزومبي",
+      "image": "/art/starfox-zombie.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "An Eternal's strength, and endless hunger",
+          "ar": "قوة الأزليين وجوع لا ينتهي"
+        },
+        {
+          "en": "Does not tire or feel pain",
+          "ar": "لا يتعب ولا يشعر بالألم"
+        },
+        {
+          "en": "Hunts from the air",
+          "ar": "يصطاد من الجو"
+        },
+        {
+          "en": "His bite spreads the plague",
+          "ar": "عضته تنشر الوباء"
+        }
+      ],
+      "origin": {
+        "en": "The Avengers sent out their call and Starfox answered it. The team waiting at the mansion was already dead and hungry. They turned him at the door, and he went out into New York with them to eat.",
+        "ar": "أطلق المنتقمون نداءهم فلبّاه ستارفوكس. لكن الفريق الذي انتظره في القصر كان قد مات وصار جائعًا. حوّلوه عند الباب، فخرج معهم إلى نيويورك ليأكل."
+      },
+      "titles": [],
+      "placement": {
+        "below": "cyclops"
+      }
+    },
+    {
+      "slug": "knave-of-hearts",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "The Knave of Hearts",
+      "nameAr": "فارس القلوب",
+      "image": "/art/starfox-knave-of-hearts.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Strength and flight behind plate armour",
+          "ar": "قوة وطيران خلف درع حديدي"
+        },
+        {
+          "en": "Wins hearts with a glance",
+          "ar": "يكسب القلوب بنظرة"
+        },
+        {
+          "en": "Sworn to Morgan le Fay by a spell",
+          "ar": "مسحور ليقسم الولاء لمورغان لو فاي"
+        },
+        {
+          "en": "Does not know he was ever an Avenger",
+          "ar": "لا يعلم أنه كان من المنتقمين"
+        }
+      ],
+      "origin": {
+        "en": "Morgan le Fay rewrote the world as a kingdom of her own and made the Avengers her royal guard. Starfox became a knight of the Queen's Vengeance and remembered no other life, until the Scarlet Witch broke the spell.",
+        "ar": "أعادت مورغان لو فاي كتابة العالم ليصير مملكة لها، وجعلت المنتقمين حرسها الملكي. صار ستارفوكس فارسًا في انتقام الملكة ولم يتذكر حياة غيرها، إلى أن كسرت الساحرة القرمزية التعويذة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "havok"
+      }
+    }
+  ],
   "isaiah-bradley": [
     {
       "slug": "mcu",

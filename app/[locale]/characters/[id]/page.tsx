@@ -6,6 +6,7 @@ import {
   allCharacters,
   characterOf,
   revealedAppearancesOf,
+  screenCountOf,
 } from "@/lib/characters";
 import { Reveals, RevealedNames } from "@/app/components/reveals";
 import { titles, posterOf } from "@/content/build";
@@ -122,6 +123,7 @@ export async function renderCharacter(
   const c = version ? asVersion(base, version) : base;
   const rank = version ? versionRank(version) : rankOf(c.id);
   const surprises = version ? revealedInForm(base.id, version) : revealedAppearancesOf(c.id);
+  const screenCount = version ? c.appearances.length + surprises.length : screenCountOf(c);
   const switcher = switcherFor(locale, id, versionSlug, menuBase);
   const anchor = version
     ? characterOf(
@@ -487,9 +489,11 @@ export async function renderCharacter(
                 ? t("characters.notAnnounced")
                 : t("characters.notOnScreen", { n: titles.length })}
             </p>
-          ) : (
+          ) : null}
+          {/* Surprises are in the number and never named; see screenCountOf. */}
+          {screenCount > 0 && (
             <p className="char-count tabular">
-              {t("characters.appearanceCount", { n: c.appearances.length })}
+              {t("characters.appearanceCount", { n: screenCount })}
             </p>
           )}
           {/* An ORDERED list, because release order is the information. Two

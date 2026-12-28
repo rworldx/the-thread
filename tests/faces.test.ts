@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { shownCharacters } from "@/lib/characters";
+import { screenCountOf, shownCharacters } from "@/lib/characters";
 
 /**
  * Must mirror the `faces` rail in app/[locale]/page.tsx. Twelve portraits are
@@ -9,7 +9,7 @@ import { shownCharacters } from "@/lib/characters";
 const faces = [...shownCharacters]
   .filter((c) => c.creditedActor === null)
   .filter((c) => c.category !== "supporting" || c.affiliation.length > 0)
-  .sort((a, b) => b.appearances.length - a.appearances.length)
+  .sort((a, b) => screenCountOf(b) - screenCountOf(a))
   .slice(0, 12);
 
 describe("F23 the homepage faces rail", () => {
@@ -34,7 +34,7 @@ describe("F23 the homepage faces rail", () => {
   });
 
   it("still ranks by appearance count", () => {
-    const counts = faces.map((c) => c.appearances.length);
+    const counts = faces.map(screenCountOf);
     expect([...counts].sort((a, b) => b - a)).toEqual(counts);
   });
 

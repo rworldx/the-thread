@@ -52,7 +52,7 @@ export const SURPRISES: Record<string, Surprise[]> = {
     { character: "hulk", actor: "Mark Ruffalo" },
   ],
   eternals: [
-    { character: "eros", actor: "Harry Styles" },
+    { character: "starfox", actor: "Harry Styles" },
     { character: "pip-the-troll", actor: "Patton Oswalt" },
     { character: "blade", actor: "Mahershala Ali" },
   ],

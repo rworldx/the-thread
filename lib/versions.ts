@@ -450,7 +450,7 @@ export function versionEntries(baseOrder: string[]): VersionEntry[] {
             universe: c.universe,
             actors: [...new Set(c.portrayals.map((p) => p.actor))],
             spiderVerse: c.universe.includes("sony"),
-            appearances: c.appearances.length,
+            appearances: c.appearances.length + revealedInForm(baseId, v).length,
           },
         },
       ];

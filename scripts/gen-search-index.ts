@@ -15,7 +15,7 @@ import { VERSION_NAMES } from "../content/version-names";
 import { writeFile } from "node:fs/promises";
 import { titles, posterOf, isAbsolutePoster, ratingsOf } from "../content/build";
 import { pathTo } from "../lib/graph";
-import { shownCharacters } from "../lib/characters";
+import { screenCountOf, shownCharacters } from "../lib/characters";
 import type { SearchItem } from "../lib/search";
 
 /**
@@ -100,7 +100,7 @@ const characterRows: SearchItem[] = shownCharacters.map((c) => ({
   kind: "character" as const,
   image: c.image,
   aliases: [...(c.aliases ?? []), ...arabicNames(c.id)],
-  pathLength: c.appearances.length,
+  pathLength: screenCountOf(c),
   minutes: null,
 }));
 

@@ -5,6 +5,7 @@ import {
   characterOf,
   charactersIn,
   revealsIn,
+  screenCountOf,
   shownCharacters,
   staleExclusions,
 } from "@/lib/characters";
@@ -16,6 +17,7 @@ import {
   powerRankOf,
 } from "@/lib/power";
 import { FAME_ORDER } from "@/content/fame-order";
+import { SURPRISES } from "@/content/surprises";
 import { POWER_ORDER } from "@/content/power-order";
 import artRaw from "@/content/character-art.generated.json";
 import { visibleLength } from "@/content/schema";
@@ -274,6 +276,22 @@ describe("C. the character corpus", () => {
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);
+  });
+
+  it("C7b every surprise names a character that exists", () => {
+    const ids = new Set(authored.map((c) => c.id));
+    const dead = Object.values(SURPRISES)
+      .flat()
+      .filter((s) => !ids.has(s.character));
+    expect(dead).toEqual([]);
+  });
+
+  it("C7c the count includes a surprise, and the open list does not", () => {
+    const starfox = characterOf("starfox")!;
+    expect(starfox.appearances).toEqual([]);
+    expect(screenCountOf(starfox)).toBe(1);
+    for (const c of allCharacters)
+      expect(screenCountOf(c), c.id).toBeGreaterThanOrEqual(c.appearances.length);
   });
 
   it("C7b surprise cards show the same name and picture as the character's page", () => {

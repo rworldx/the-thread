@@ -348,7 +348,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     [
       "hulk/host-of-the-one-below-all", "storm/ultimate", "hank-pym/zombie",
       "harry-osborn/ultimate-universe", "wolverine/enemy-of-the-state",
-      "druig/prime-eternal", "jessica-jones/jewel",
+      "druig/prime-eternal", "starfox/what-if", "jessica-jones/jewel",
     ],
   ],
   ["raza", ["invisible-woman/malice"]],
@@ -411,7 +411,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     "lauren-strucker",
     [
       "kang/scarlet-centurion", "ghost-rider/king-of-hell", "ajak/celestia",
-      "black-panther/zombie",
+      "starfox/zombie", "black-panther/zombie",
     ],
   ],
   ["vanisher", ["ultron/next-avengers"]],
@@ -582,7 +582,12 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["genesis", ["mary-jane-watson/spider-woman"]],
   ["eye-boy", ["daredevil/god-without-fear", "phyla-vell/martyr"]],
   ["great-web", ["thor/destroyer", "lizard/earth-65"]],
-  ["black-tarantula", ["gamora/infinity", "storm/bloodstorm"]],
+  [
+    "black-tarantula",
+    [
+      "starfox/knave-of-hearts", "gamora/infinity", "storm/bloodstorm",
+    ],
+  ],
   ["adam-x", ["falcon/ultimate", "blade/blade-knight"]],
   ["stacy-x", ["wiccan/demiurge"]],
   ["talisman", ["storm/hadari-yao"]],
