@@ -2072,8 +2072,8 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   muse: "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/16/Muse_Infobox.png/revision/latest?cb=20251024023930",
   mysterio:
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/479-mysterio.jpg",
-  mystique:
-    "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/480-mystique.jpg",
+  /* Mystique among the stained glass, from Uncanny X-Men #15. */
+  mystique: "/art/mystique.jpg",
   namor:
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/481-namor.jpg",
   nebula:
@@ -2142,8 +2142,8 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marveldatabase/images/8/83/Shingen_Harada_II_%28Earth-616%29_from_All-New_X-Men_Vol_1_13_001.jpg/revision/latest?cb=20190925001754",
   "silver-surfer":
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/598-silver-surfer.jpg",
-  skaar:
-    "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/605-skaar.jpg",
+  /* Skaar with his axe, from the Legendary: World War Hulk cards. */
+  skaar: "/art/skaar.jpg",
   "spider-man":
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/620-spider-man.jpg",
   "stakar-ogord":

@@ -26,6 +26,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ],
   ["gambit", ["doctor-octopus/spider-man-2"]],
   ["nightcrawler", ["spider-man/iron-spider"]],
+  ["ben-parker", ["jane-foster/human"]],
   ["beast", ["gwen-stacy/emma-stone", "jean-grey/dark-phoenix"]],
   ["spider-man-2099", ["jean-grey/phoenix"]],
   ["mantis", ["mystique/films"]],
@@ -176,6 +177,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ],
   ["multiple-man", ["kingpin/mayor-fisk", "mary-jane-watson/scream"]],
   ["titania", ["luke-cage/power-man"]],
+  ["nimrod", ["skaar/she-hulk-series"]],
   [
     "shriek",
     [
@@ -208,7 +210,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["deathlok", ["the-leader/comics"]],
   ["hyperion", ["captain-america/cap-wolf", "storm/what-if"]],
   ["muneeba-khan", ["captain-america/ultimate", "groot/giant-groot"]],
-  ["darwin", ["iron-man/superior-iron-man"]],
+  ["darwin", ["sersi/comics", "iron-man/superior-iron-man"]],
   ["njobu", ["galacta/marvel-rivals"]],
   ["cannonball", ["she-hulk/savage"]],
   [
@@ -218,6 +220,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "spider-man-2099/ultimate-spider-man", "venom/ultimate",
     ],
   ],
+  ["dreykov", ["ikaris/comics"]],
   ["shatterstar", ["deadpool/headpool"]],
   ["hulkling", ["sam-alexander/ultimate-spider-man"]],
   ["shadow-king", ["monica-rambeau/spectrum", "super-skrull/gravik"]],
@@ -227,7 +230,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "ka-zar",
     [
-      "magik/darkchylde", "prowler/hobie-brown",
+      "magik/darkchylde", "prowler/hobie-brown", "ikaris/marvel-zombies",
       "wolverine/age-of-apocalypse",
     ],
   ],
@@ -243,7 +246,12 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["man-wolf", ["magneto/horseman-of-apocalypse"]],
   ["northstar", ["monica-rambeau/captain-marvel"]],
   ["the-one-below-all", ["doctor-doom/sorcerer-supreme"]],
-  ["jim-hammond", ["captain-america/nomad", "red-skull/cosmic-cube"]],
+  [
+    "jim-hammond",
+    [
+      "kingo/what-if", "captain-america/nomad", "red-skull/cosmic-cube",
+    ],
+  ],
   ["songbird", ["spider-man/spider-carnage", "ulysses-klaue/klaw"]],
   ["ezekiel-sims", ["wasp/zombie", "captain-america/hydra-stomper"]],
   ["madame-masque", ["doctor-doom/2099"]],
@@ -258,8 +266,8 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["mary-parker", ["jeff-the-land-shark/venom"]],
   ["jack-murdock", ["loki/boastful-loki"]],
   ["karnak", ["captain-marvel-maria/binary"]],
-  ["moondragon", ["mary-jane-watson/ultimate"]],
-  ["anya-corazon", ["werewolf-by-night/comics"]],
+  ["moondragon", ["gilgamesh/comics", "mary-jane-watson/ultimate"]],
+  ["anya-corazon", ["thena/comics", "werewolf-by-night/comics"]],
   [
     "tigra",
     [
@@ -271,8 +279,8 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "screwball",
     [
-      "thor/rune-king", "deadpool/evil-deadpool", "cyclops/phoenix-five",
-      "ant-man/head-in-a-jar",
+      "thor/rune-king", "deadpool/evil-deadpool", "makkari/comics",
+      "cyclops/phoenix-five", "ant-man/head-in-a-jar",
     ],
   ],
   ["heinrich-zemo", ["adam-warlock/infinity-gauntlet"]],
@@ -312,7 +320,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ],
   ["moonstone", ["dylan-brock/venom"]],
   ["deathbird", ["skaar/son-of-sakaar"]],
-  ["graviton", ["storm/horseman-of-apocalypse"]],
+  ["graviton", ["makkari/reborn", "storm/horseman-of-apocalypse"]],
   ["captain-universe", ["loki/king-loki", "gambit/death"]],
   ["arclight", ["gwen-stacy/gwenom", "hawkeye/ultimate"]],
   [
@@ -322,7 +330,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     ],
   ],
   ["terrax", ["human-torch/ultimate"]],
-  ["wizard", ["doctor-doom/ultimate"]],
+  ["wizard", ["ajak/comics", "doctor-doom/ultimate"]],
   ["agamotto", ["carnage/dark-carnage"]],
   [
     "zeitgeist",
@@ -335,7 +343,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     [
       "hulk/host-of-the-one-below-all", "storm/ultimate", "hank-pym/zombie",
       "harry-osborn/ultimate-universe", "wolverine/enemy-of-the-state",
-      "jessica-jones/jewel",
+      "druig/prime-eternal", "jessica-jones/jewel",
     ],
   ],
   ["raza", ["invisible-woman/malice"]],
@@ -350,7 +358,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "normie-osborn",
     [
-      "nebula/infinity-gauntlet", "spider-woman/veranke",
+      "kingo/comics", "nebula/infinity-gauntlet", "spider-woman/veranke",
       "mysterio/old-man-logan",
     ],
   ],
@@ -367,7 +375,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     "glory-grant",
     [
       "amadeus-cho/iron-spider", "doctor-octopus/superior-octopus",
-      "hyperion/supreme-power",
+      "sprite/comics", "hyperion/supreme-power",
     ],
   ],
   [
@@ -388,8 +396,8 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "glob-herman",
     [
-      "punisher/franken-castle", "green-goblin/noir", "thor/zombie",
-      "kaine/clone-saga",
+      "phastos/comics", "punisher/franken-castle", "green-goblin/noir",
+      "thor/zombie", "kaine/clone-saga",
     ],
   ],
   ["agony", ["colossus/juggernaut"]],
@@ -397,7 +405,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "lauren-strucker",
     [
-      "kang/scarlet-centurion", "ghost-rider/king-of-hell",
+      "kang/scarlet-centurion", "ghost-rider/king-of-hell", "ajak/celestia",
       "black-panther/zombie",
     ],
   ],

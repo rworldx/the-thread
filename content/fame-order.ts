@@ -9,7 +9,7 @@
  * HOW IT WAS SET, 28 December 2026. Only the first 110 or so used to be placed
  * by hand; the rest followed appearance count and then name, which put the
  * Sentinels 898th and Honey Lemon 1047th once versions were listed too. So
- * all 1,448 characters and versions were scored from 0 to 1000 by eight AI
+ * all 1,448 characters and versions of the time were scored from 0 to 1000 by eight AI
  * reviewers against fixed anchors, each entry twice, without the reviewers
  * seeing the old order. The two scores of a pair agreed closely (rank
  * correlation 0.98). This is their mean, read through and corrected by hand.
@@ -21,18 +21,19 @@
  * Marvel Rivals. About thirty names moved, where two of these agreed or where
  * one was far off. Hashtags undercount supporting people such as Pepper Potts
  * and Aunt May, so those were left. Instagram, TikTok, X and Reddit could not
- * be counted. It is still a judgement: move a name on better evidence.
+ * be counted. A name known for generations stands above one film's take on
+ * it: Deadpool and Venom above each film Spider-Man. It is still a judgement: move a name on better evidence.
  *
  * Forms are in content/version-fame.ts, on the same scale. Anyone missing
  * here follows at the end, by appearances and then name.
  */
 export const FAME_ORDER: string[] = [
   "spider-man", "iron-man", "captain-america", "thor", "hulk", "wolverine",
-  "spider-man-tom", "spider-man-tobey", "thanos", "deadpool",
-  "black-panther", "black-widow", "venom", "loki", "doctor-strange",
-  "miles-morales", "groot", "spider-man-andrew", "nick-fury", "magneto",
-  "scarlet-witch", "professor-x", "doctor-doom", "green-goblin", "star-lord",
-  "stan-lee", "hawkeye", "winter-soldier", "gwen-stacy", "captain-marvel",
+  "deadpool", "venom", "spider-man-tobey", "spider-man-tom", "thanos",
+  "black-panther", "black-widow", "loki", "doctor-strange", "miles-morales",
+  "groot", "spider-man-andrew", "nick-fury", "magneto", "scarlet-witch",
+  "professor-x", "doctor-doom", "green-goblin", "star-lord", "stan-lee",
+  "hawkeye", "winter-soldier", "gwen-stacy", "captain-marvel",
   "doctor-octopus", "ant-man", "daredevil", "the-thing", "gamora", "baymax",
   "mister-fantastic", "punisher", "mary-jane-watson", "blade", "rocket",
   "vision", "mystique", "pepper-potts", "ghost-rider", "human-torch",

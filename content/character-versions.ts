@@ -76,6 +76,631 @@ export type ExistingVersion = z.infer<typeof ExistingVersion>;
 export type AnyVersion = z.infer<typeof Version>;
 
 const drafts: Record<string, VersionDraft[]> = {
+  "ikaris": [
+    {
+      "slug": "comics",
+      "affiliation": [
+        "Eternals"
+      ],
+      "category": "hero",
+      "nameEn": "Ikaris of the comics",
+      "nameAr": "إيكاريس في القصص المصوّرة",
+      "image": "/art/ikaris-comics.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Second only to Zuras among Earth's Eternals",
+          "ar": "لا يفوقه من أزليي الأرض سوى زوراس"
+        },
+        {
+          "en": "Lifts forty tons",
+          "ar": "يرفع أربعين طنًا"
+        },
+        {
+          "en": "Cosmic beams from his eyes",
+          "ar": "أشعة كونية من عينيه"
+        },
+        {
+          "en": "His blows have hurt Thanos and Apocalypse",
+          "ar": "آلمت ضرباته ثانوس وأبوكاليبس"
+        },
+        {
+          "en": "Flies faster than sound",
+          "ar": "يطير أسرع من الصوت"
+        },
+        {
+          "en": "Dies, and is brought back",
+          "ar": "يموت ثم يُعاد إلى الحياة"
+        }
+      ],
+      "origin": {
+        "en": "Virako's son, raised by his uncle Valkin. He took the name of a mortal son he lost, a boy who flew too high on wings his father had made him. In modern times he came back among people as Ike Harris, and later led the Eternals as their Prime.",
+        "ar": "ابن فيراكو، ربّاه عمه فالكين. حمل اسم ابنه الفاني الذي فقده، صبي حلّق أعلى مما ينبغي بجناحين صنعهما له أبوه. عاد في العصر الحديث ليعيش بين البشر باسم آيك هاريس، ثم قاد الأزليين بصفته الأزلي الأول."
+      },
+      "titles": [],
+      "placement": {
+        "below": "fin-fang-foom"
+      }
+    },
+    {
+      "slug": "marvel-zombies",
+      "affiliation": [
+        "Eternals"
+      ],
+      "category": "hero",
+      "nameEn": "Ikaris (Marvel Zombies)",
+      "nameAr": "إيكاريس (الزومبي)",
+      "image": "/art/ikaris-marvel-zombies.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Held a zombie Captain Marvel to a draw",
+          "ar": "قاتل كابتن مارفل الزومبي فلم يغلبه أحدهما"
+        },
+        {
+          "en": "Fought on for years without rest",
+          "ar": "ظل يقاتل سنوات بلا راحة"
+        },
+        {
+          "en": "Half his body torn open, still standing",
+          "ar": "نصف جسده ممزّق وما زال واقفًا"
+        },
+        {
+          "en": "Cosmic beams from his eyes",
+          "ar": "أشعة كونية من عينيه"
+        },
+        {
+          "en": "Flight, and an Eternal's strength",
+          "ar": "الطيران وقوة الأزليين"
+        }
+      ],
+      "origin": {
+        "en": "When the dead rose, Ikaris met an infected Captain Marvel in the sky and neither could finish the other. They were still fighting years later. The ground beneath them burned to nothing, and survivors call it the Valley of the Broken Gods.",
+        "ar": "حين نهض الموتى واجه إيكاريس كابتن مارفل المصابة في السماء، فلم يستطع أحدهما القضاء على الآخر. وبعد سنوات كانا لا يزالان يتقاتلان. احترقت الأرض تحتهما حتى لم يبق منها شيء، وصار الناجون يسمّونها وادي الآلهة المحطّمة."
+      },
+      "titles": [
+        "marvel-zombies-s1"
+      ],
+      "placement": {
+        "below": "captain-marvel"
+      }
+    }
+  ],
+  "sersi": [
+    {
+      "slug": "comics",
+      "affiliation": [
+        "Eternals",
+        "Avengers"
+      ],
+      "nameEn": "Sersi of the comics",
+      "nameAr": "سيرسي في القصص المصوّرة",
+      "image": "/art/sersi-comics.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Turns almost anything into something else",
+          "ar": "تحوّل أي شيء أو أي شخص تقريبًا إلى شيء آخر"
+        },
+        {
+          "en": "The Dreaming Celestial made her stronger",
+          "ar": "زادها السماوي الحالم قوة"
+        },
+        {
+          "en": "Rebuilt her own arm from nothing",
+          "ar": "أعادت بناء ذراعها من العدم"
+        },
+        {
+          "en": "Illusions that fool all five senses",
+          "ar": "أوهام تخدع الحواس الخمس"
+        },
+        {
+          "en": "Reads minds and moves things with hers",
+          "ar": "تقرأ العقول وتحرّك الأشياء بعقلها"
+        },
+        {
+          "en": "Lifts twenty-five tons",
+          "ar": "ترفع خمسة وعشرين طنًا"
+        }
+      ],
+      "origin": {
+        "en": "The Circe of the old Greek stories, and the Eternal who loves a party more than a mission. She joined the Avengers after Gilgamesh was hurt. An enemy worked on her mind from another world until her own team feared her, and she left Earth with the Black Knight.",
+        "ar": "هي سيرسي الأساطير الإغريقية، والأزلية التي تفضّل الحفلات على المهمات. انضمت إلى المنتقمين بعد إصابة جلجامش. ثم عبث عدو من عالم آخر بعقلها حتى خافها رفاقها، فغادرت الأرض مع الفارس الأسود."
+      },
+      "titles": [],
+      "placement": {
+        "below": "mikhail-rasputin"
+      }
+    }
+  ],
+  "thena": [
+    {
+      "slug": "comics",
+      "affiliation": [
+        "Eternals"
+      ],
+      "nameEn": "Thena of the comics",
+      "nameAr": "ثينا في القصص المصوّرة",
+      "image": "/art/thena-comics.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Makes weapons out of cosmic energy",
+          "ar": "تصنع الأسلحة من الطاقة الكونية"
+        },
+        {
+          "en": "Her blades can pierce Gilgamesh",
+          "ar": "نصالها تخترق جلد جلجامش"
+        },
+        {
+          "en": "Set Ikaris on fire",
+          "ar": "أضرمت النار في إيكاريس"
+        },
+        {
+          "en": "Fought for thirty-six hours without tiring",
+          "ar": "قاتلت ستًا وثلاثين ساعة بلا تعب"
+        },
+        {
+          "en": "Lifts twenty-five tons",
+          "ar": "ترفع خمسة وعشرين طنًا"
+        },
+        {
+          "en": "Has led the Eternals as their Prime",
+          "ar": "قادت الأزليين بصفتها الأزلية الأولى"
+        }
+      ],
+      "origin": {
+        "en": "The daughter of Zuras, mistaken by the Greeks for Athena. She loved Kro, the warlord of the Deviants her people were made to fight, and had twins with him. When Zuras died she took his place as leader.",
+        "ar": "ابنة زوراس، وقد ظنّها الإغريق أثينا. أحبّت كرو، قائد المنحرفين الذين خُلق قومها لمحاربتهم، وأنجبت منه توأمين. وحين مات زوراس تولّت القيادة مكانه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "balder"
+      }
+    }
+  ],
+  "gilgamesh": [
+    {
+      "slug": "comics",
+      "affiliation": [
+        "Eternals",
+        "Avengers"
+      ],
+      "nameEn": "Gilgamesh of the comics",
+      "nameAr": "جلجامش في القصص المصوّرة",
+      "image": "/art/gilgamesh-comics.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Lifts about a hundred tons",
+          "ar": "يرفع نحو مئة طن"
+        },
+        {
+          "en": "Hurt even Zuras with his fists",
+          "ar": "آلم حتى زوراس بقبضتيه"
+        },
+        {
+          "en": "Ikaris cannot damage him",
+          "ar": "لا يستطيع إيكاريس إيذاءه"
+        },
+        {
+          "en": "Broke Druig's spine",
+          "ar": "كسر العمود الفقري لدرويغ"
+        },
+        {
+          "en": "Fights for days before he tires",
+          "ar": "يقاتل أيامًا قبل أن يتعب"
+        },
+        {
+          "en": "Cosmic energy, and flight",
+          "ar": "طاقة كونية، وطيران"
+        }
+      ],
+      "origin": {
+        "en": "People took him for Hercules and Samson, and he liked helping them too much. Zuras shut him away for it, and for centuries he was only the Forgotten One. Set free at last, he took back the name Gilgamesh and joined the Avengers.",
+        "ar": "ظنّه الناس هرقل وشمشون، وكان يحب مساعدتهم أكثر مما ينبغي. فحبسه زوراس لذلك، وظل قرونًا لا يُعرف إلا بالمنسيّ. وحين أُطلق سراحه أخيرًا استعاد اسم جلجامش وانضم إلى المنتقمين."
+      },
+      "titles": [],
+      "placement": {
+        "below": "lilith"
+      }
+    }
+  ],
+  "makkari": [
+    {
+      "slug": "comics",
+      "affiliation": [
+        "Eternals"
+      ],
+      "nameEn": "Makkari of the comics",
+      "nameAr": "مكّاري في القصص المصوّرة",
+      "image": "/art/makkari-comics.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "The fastest of the Eternals",
+          "ar": "أسرع الأزليين"
+        },
+        {
+          "en": "Lifts fifty tons",
+          "ar": "يرفع خمسين طنًا"
+        },
+        {
+          "en": "Runs across water and up walls",
+          "ar": "يركض فوق الماء وصعودًا على الجدران"
+        },
+        {
+          "en": "Makes a cyclone by running in circles",
+          "ar": "يصنع إعصارًا بالركض في دوائر"
+        },
+        {
+          "en": "Spoke for the Dreaming Celestial",
+          "ar": "تحدّث باسم السماوي الحالم"
+        },
+        {
+          "en": "Flies as well, when he bothers",
+          "ar": "يطير أيضًا حين يكلّف نفسه ذلك"
+        }
+      ],
+      "origin": {
+        "en": "For most of his history Makkari was a man. The ancients called him Mercury, and in the 1940s he fought as the masked Hurricane. When the Dreaming Celestial woke, it chose him as its prophet, and its voice nearly wore him away.",
+        "ar": "كان مكّاري رجلًا في معظم تاريخه. سمّاه القدماء ميركوري، وفي أربعينيات القرن العشرين قاتل متنكّرًا باسم هوريكين. وحين استيقظ السماوي الحالم اختاره نبيًا له، وكاد صوته أن يفنيه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "throg"
+      }
+    },
+    {
+      "slug": "reborn",
+      "affiliation": [
+        "Eternals"
+      ],
+      "nameEn": "Makkari Reborn",
+      "nameAr": "مكّاري بعد البعث",
+      "image": "/art/makkari-reborn.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "The fastest of the Eternals",
+          "ar": "أسرع الأزليين"
+        },
+        {
+          "en": "Lifts fifty tons",
+          "ar": "ترفع خمسين طنًا"
+        },
+        {
+          "en": "Runs across water and up walls",
+          "ar": "تركض فوق الماء وصعودًا على الجدران"
+        },
+        {
+          "en": "Helped raise a new Celestial",
+          "ar": "ساعدت على إحياء سماوي جديد"
+        },
+        {
+          "en": "Gave up speech, hearing and telepathy",
+          "ar": "فقدت النطق والسمع والتخاطر"
+        },
+        {
+          "en": "Dies, and is brought back",
+          "ar": "تموت ثم تُعاد إلى الحياة"
+        }
+      ],
+      "origin": {
+        "en": "After every Eternal died and was remade, Makkari came back as a woman. The Celestial she had spoken for was dead, and she spent everything she had trying to reach it. It cost her speech, her hearing and her telepathy, and nothing answered.",
+        "ar": "بعد أن مات الأزليون جميعًا وأُعيد خلقهم عادت مكّاري امرأة. كان السماوي الذي تحدّثت باسمه قد مات، فبذلت كل ما لديها لتصل إليه. كلّفها ذلك نطقها وسمعها وقدرتها على التخاطر، ولم يجبها شيء."
+      },
+      "titles": [],
+      "placement": {
+        "below": "makkari"
+      }
+    }
+  ],
+  "ajak": [
+    {
+      "slug": "comics",
+      "affiliation": [
+        "Eternals"
+      ],
+      "nameEn": "Ajak of the comics",
+      "nameAr": "آجاك في القصص المصوّرة",
+      "image": "/art/ajak-comics.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Speaks to the Celestials",
+          "ar": "يكلّم السماويين"
+        },
+        {
+          "en": "An eye blast that stunned Thor",
+          "ar": "شعاع من عينيه دوّخ ثور"
+        },
+        {
+          "en": "Took a blow from Mjolnir and lived",
+          "ar": "تلقّى ضربة من ميولنير ونجا"
+        },
+        {
+          "en": "Reads minds, and can take one over",
+          "ar": "يقرأ العقول ويستطيع السيطرة عليها"
+        },
+        {
+          "en": "Rearranges matter, a little at a time",
+          "ar": "يعيد ترتيب المادة بمقادير صغيرة"
+        },
+        {
+          "en": "Lifts twenty-five tons",
+          "ar": "يرفع خمسة وعشرين طنًا"
+        }
+      ],
+      "origin": {
+        "en": "The Incas and the Aztecs took him for a god because he stood between them and the giants from the sky. Ajak was a man then, asleep for a thousand years in a ruined city, waiting for the Celestials to come back so he could greet them.",
+        "ar": "ظنّه الإنكا والأزتك إلهًا لأنه وقف بينهم وبين العمالقة القادمين من السماء. كان آجاك رجلًا آنذاك، نام ألف عام في مدينة خربة ينتظر عودة السماويين ليستقبلهم."
+      },
+      "titles": [],
+      "placement": {
+        "below": "moonstone"
+      }
+    },
+    {
+      "slug": "celestia",
+      "affiliation": [
+        "Eternals"
+      ],
+      "nameEn": "Ajak Celestia",
+      "nameAr": "آجاك سيليستيا",
+      "image": "/art/ajak-celestia.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "The full power of a Celestial",
+          "ar": "قوة سماوي كاملة"
+        },
+        {
+          "en": "The Progenitor gave it to her as it died",
+          "ar": "منحها إياها السلف وهو يموت"
+        },
+        {
+          "en": "Stands in judgment over the Earth",
+          "ar": "تقف قاضية على الأرض"
+        },
+        {
+          "en": "Commands matter and cosmic energy",
+          "ar": "تتحكم في المادة والطاقة الكونية"
+        },
+        {
+          "en": "Cannot die by any ordinary means",
+          "ar": "لا تموت بأي وسيلة عادية"
+        }
+      ],
+      "origin": {
+        "en": "Ajak wanted a god again, so she helped build one, and it sentenced the whole Earth to die. She turned against it and made it see that it was wrong. It undid the damage, ended itself and left its power to her.",
+        "ar": "أرادت آجاك إلهًا من جديد، فساعدت على صنع واحد، فحكم على الأرض كلها بالموت. انقلبت عليه وجعلته يدرك خطأه. فأصلح ما أفسده، ثم أنهى نفسه وترك لها قوته."
+      },
+      "titles": [],
+      "placement": {
+        "below": "devron"
+      }
+    }
+  ],
+  "druig": [
+    {
+      "slug": "prime-eternal",
+      "affiliation": [
+        "Eternals"
+      ],
+      "category": "villain",
+      "nameEn": "Druig, Prime Eternal",
+      "nameAr": "درويغ، الأزلي الأول",
+      "image": "/art/druig-prime-eternal.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Rules every Eternal",
+          "ar": "يحكم الأزليين جميعًا"
+        },
+        {
+          "en": "Finds a fear and makes it real to you",
+          "ar": "يعثر على خوفك ويجعلك تراه حقيقة"
+        },
+        {
+          "en": "Takes over a body by thought",
+          "ar": "يسيطر على الأجساد بفكرة"
+        },
+        {
+          "en": "Fire that burns other Eternals",
+          "ar": "نار تحرق حتى الأزليين"
+        },
+        {
+          "en": "Moves people and things with his mind",
+          "ar": "يحرّك الناس والأشياء بعقله"
+        },
+        {
+          "en": "Lifts twenty-five tons",
+          "ar": "يرفع خمسة وعشرين طنًا"
+        }
+      ],
+      "origin": {
+        "en": "The Lord of Flames and Nightmares, once a KGB torturer and then the ruler of Vorozheika. He made a deal with Thanos, betrayed him, and was voted leader as his reward. Then he took the Eternals to war with the mutants of Krakoa.",
+        "ar": "سيد النيران والكوابيس، كان جلادًا في الاستخبارات السوفيتية ثم حاكمًا لفوروجيكا. عقد صفقة مع ثانوس ثم خانه، فاختير قائدًا مكافأةً له. بعدها قاد الأزليين إلى حرب مع متحولي كراكوا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "moondragon"
+      }
+    }
+  ],
+  "phastos": [
+    {
+      "slug": "comics",
+      "affiliation": [
+        "Eternals"
+      ],
+      "nameEn": "Phastos of the comics",
+      "nameAr": "فاستوس في القصص المصوّرة",
+      "image": "/art/phastos-comics.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Builds anything the Eternals need",
+          "ar": "يصنع كل ما يحتاجه الأزليون"
+        },
+        {
+          "en": "A hammer that fires cosmic energy",
+          "ar": "مطرقة تطلق طاقة كونية"
+        },
+        {
+          "en": "Beams that turn solid things to vapour",
+          "ar": "أشعة تحوّل الأجسام الصلبة إلى بخار"
+        },
+        {
+          "en": "Found a way to hold Thanos to his orders",
+          "ar": "وجد طريقة تُخضع ثانوس لأوامره"
+        },
+        {
+          "en": "Lifts twenty-five tons, and flies",
+          "ar": "يرفع خمسة وعشرين طنًا ويطير"
+        }
+      ],
+      "origin": {
+        "en": "The Greeks knew him as Hephaestus. He hates violence and forges weapons anyway. When he learned that each Eternal brought back to life costs a human one, he broke the machine that does it, and used Thanos to keep it broken.",
+        "ar": "عرفه الإغريق باسم هيفايستوس. يكره العنف ومع ذلك يصنع الأسلحة. وحين علم أن كل أزلي يعود إلى الحياة يكلّف إنسانًا حياته، عطّل الآلة التي تفعل ذلك، واستعان بثانوس كي تبقى معطّلة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "gwenpool"
+      }
+    }
+  ],
+  "kingo": [
+    {
+      "slug": "what-if",
+      "affiliation": [
+        "Eternals"
+      ],
+      "nameEn": "Kingo (What If...?)",
+      "nameAr": "كينغو (ماذا لو...؟)",
+      "image": "/art/kingo-what-if.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Leads the Eternals as their Prime",
+          "ar": "يقود الأزليين بصفته الأزلي الأول"
+        },
+        {
+          "en": "Cosmic energy fired from his hands",
+          "ar": "طاقة كونية يطلقها من يديه"
+        },
+        {
+          "en": "Duelled a power-hungry Agatha",
+          "ar": "نازل أغاثا المتعطشة للقوة"
+        },
+        {
+          "en": "Dances as well as he fights",
+          "ar": "يرقص ببراعة كما يقاتل"
+        },
+        {
+          "en": "Near-immortal",
+          "ar": "شبه خالد"
+        }
+      ],
+      "origin": {
+        "en": "In a Hollywood where Agatha Harkness is a star, Kingo is made leader of the Eternals and sent to stop her. So he takes a part in her film. They fight through a musical number, and he tries to win her over with what he loves about movies.",
+        "ar": "في هوليوود أغاثا هاركنس فيها نجمة، يُعيَّن كينغو قائدًا للأزليين ويُرسل لإيقافها. فيقبل دورًا في فيلمها. يتقاتلان وسط استعراض غنائي، ويحاول أن يكسبها بما يحبه في السينما."
+      },
+      "titles": [
+        "what-if-s3"
+      ],
+      "placement": {
+        "below": "xorn"
+      }
+    },
+    {
+      "slug": "comics",
+      "affiliation": [
+        "Eternals"
+      ],
+      "nameEn": "Kingo Sunen",
+      "nameAr": "كينغو سونين",
+      "image": "/art/kingo-comics.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "A master samurai swordsman",
+          "ar": "ساموراي بارع في السيف"
+        },
+        {
+          "en": "Catches arrows in flight",
+          "ar": "يلتقط السهام في الهواء"
+        },
+        {
+          "en": "Leaves his Eternal powers unused in a fight",
+          "ar": "لا يستخدم قدراته الأزلية في القتال"
+        },
+        {
+          "en": "Shapes matter into fine machines",
+          "ar": "يصوغ المادة آلات دقيقة"
+        },
+        {
+          "en": "Teleports, and does not age",
+          "ar": "ينتقل آنيًا ولا يشيخ"
+        }
+      ],
+      "origin": {
+        "en": "The Kingo of the comics learned the sword in old Japan and never gave it up. He could throw cosmic fire and will not, because a samurai wins with a blade. Today he is one of Japan's great film stars, and does his own fights.",
+        "ar": "تعلّم كينغو القصص المصوّرة فن السيف في اليابان القديمة ولم يتركه قط. يستطيع إطلاق النار الكونية لكنه يأبى، فالساموراي ينتصر بنصله. وهو اليوم من كبار نجوم السينما في اليابان، ويؤدي معاركه بنفسه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "sui-san"
+      }
+    }
+  ],
+  "sprite": [
+    {
+      "slug": "comics",
+      "affiliation": [
+        "Eternals"
+      ],
+      "nameEn": "Sprite of the comics",
+      "nameAr": "سبرايت في القصص المصوّرة",
+      "image": "/art/sprite-comics.jpg",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Illusions no sense can tell from real",
+          "ar": "أوهام لا تميّزها أي حاسة عن الحقيقة"
+        },
+        {
+          "en": "Erased the memory of every Eternal",
+          "ar": "محا ذاكرة الأزليين جميعًا"
+        },
+        {
+          "en": "Transmutes matter almost as well as Sersi",
+          "ar": "يحوّل المادة بمهارة تقارب مهارة سيرسي"
+        },
+        {
+          "en": "Flies at the speed of sound",
+          "ar": "يطير بسرعة الصوت"
+        },
+        {
+          "en": "Lifts five tons",
+          "ar": "يرفع خمسة أطنان"
+        },
+        {
+          "en": "Forever eleven years old",
+          "ar": "عمره أحد عشر عامًا إلى الأبد"
+        }
+      ],
+      "origin": {
+        "en": "The boy behind Puck and Peter Pan, stuck at eleven for a million years. He stole a sleeping Celestial's power and made all the Eternals forget themselves, so that he could finally grow up. For a while he was even a child star on television.",
+        "ar": "الصبي الذي استُوحي منه باك وبيتر بان، ظل في الحادية عشرة مليون عام. سرق قوة سماوي نائم وأنسى الأزليين جميعًا أنفسهم كي يكبر أخيرًا. وصار مدة من الزمن نجمًا صغيرًا على التلفاز."
+      },
+      "titles": [],
+      "placement": {
+        "below": "mentor"
+      }
+    }
+  ],
   "rachel-summers": [
     {
       "slug": "phoenix",
@@ -10527,6 +11152,54 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "jane-foster": [
     {
+      "slug": "human",
+      "affiliation": [],
+      "category": "supporting",
+      "nameEn": "Dr. Jane Foster",
+      "nameAr": "الدكتورة جين فوستر",
+      "image": "/art/jane-foster-human.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "No powers: a scientist, and only that",
+          "ar": "بلا قوى: عالمة لا أكثر"
+        },
+        {
+          "en": "One of the best astrophysicists alive",
+          "ar": "من أبرع علماء الفيزياء الفلكية"
+        },
+        {
+          "en": "Worked out the Bifrost from the ground",
+          "ar": "فهمت البيفروست وهي على الأرض"
+        },
+        {
+          "en": "Builds her own instruments",
+          "ar": "تصنع أجهزتها بنفسها"
+        },
+        {
+          "en": "Carried the Aether, and survived it",
+          "ar": "حملت الأثير في جسدها ونجت"
+        },
+        {
+          "en": "Drives straight into the storm",
+          "ar": "تقود سيارتها إلى قلب العاصفة"
+        }
+      ],
+      "origin": {
+        "en": "The astrophysicist before the hammer. Jane was chasing strange storms in the New Mexico desert when Thor fell out of one and she hit him with her van. She was the first to prove that the bridge between worlds was real, and she did it with equipment she had built herself.",
+        "ar": "عالمة الفيزياء الفلكية قبل أن تحمل المطرقة. كانت جين تطارد عواصف غريبة في صحراء نيو مكسيكو حين سقط ثور من إحداها فصدمته بشاحنتها. وهي أول من أثبت أن الجسر بين العوالم حقيقي، وفعلت ذلك بأجهزة صنعتها بيديها."
+      },
+      "titles": [
+        "thor",
+        "thor-the-dark-world",
+        "thor-love-and-thunder",
+        "avengers-endgame"
+      ],
+      "placement": {
+        "below": "christine-palmer"
+      }
+    },
+    {
       "slug": "valkyrie",
       "nameEn": "Valkyrie (Jane Foster)",
       "nameAr": "فالكيري (جين فوستر)",
@@ -20562,6 +21235,49 @@ const drafts: Record<string, VersionDraft[]> = {
     },
   ],
   "skaar": [
+    {
+      "slug": "she-hulk-series",
+      "affiliation": [
+        "Hulks"
+      ],
+      "category": "supporting",
+      "nameEn": "Skaar (She-Hulk series)",
+      "nameAr": "سكار (مسلسل شي هالك)",
+      "image": "/art/skaar-she-hulk-series.jpg",
+      "species": "Gamma mutate",
+      "powers": [
+        {
+          "en": "Green, and built like his father",
+          "ar": "أخضر، وببنية أبيه"
+        },
+        {
+          "en": "Superhuman strength, never yet shown",
+          "ar": "قوة خارقة لم تظهر بعد"
+        },
+        {
+          "en": "Tough skin, and wounds that close",
+          "ar": "جلد صلب وجروح تلتئم"
+        },
+        {
+          "en": "Gamma cannot hurt him",
+          "ar": "لا تؤذيه أشعة غاما"
+        },
+        {
+          "en": "Grew up fast: time runs oddly on Sakaar",
+          "ar": "كبر سريعًا، فالزمن في ساكار غريب"
+        }
+      ],
+      "origin": {
+        "en": "Bruce brings him to a family barbecue in Los Angeles and introduces him as his son. Skaar was born on Sakaar, where time runs differently, so he is nearly grown already. He nods, and that is all anyone has seen of him.",
+        "ar": "يصطحبه بروس إلى حفل شواء عائلي في لوس أنجلوس ويقدّمه لهم: هذا ابني سكار. وُلد في ساكار حيث يمر الزمن على نحو مختلف، ولذلك يكاد يكون شابًا. يومئ برأسه، وهذا كل ما رأيناه منه."
+      },
+      "titles": [
+        "she-hulk-attorney-at-law-s1"
+      ],
+      "placement": {
+        "below": "ulik"
+      }
+    },
     {
       "slug": "son-of-sakaar",
       "affiliation": ["Hulks"],

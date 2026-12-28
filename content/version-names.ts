@@ -28,6 +28,25 @@ export const VERSION_NAMES: Record<
     only?: Record<string, string[]>;
   }
 > = {
+  ikaris: { person: ["Ikaris"], also: { comics: ["Ike Harris"] } },
+  sersi: { person: ["Sersi"], also: { comics: ["Circe", "Sylvia Sersi"] } },
+  thena: { person: ["Thena"], also: { comics: ["Doctor Thena Eliot"] } },
+  gilgamesh: {
+    person: ["Gilgamesh"],
+    also: { comics: ["The Forgotten One", "Hero"] },
+  },
+  makkari: {
+    person: ["Makkari"],
+    also: { comics: ["Mercury", "Hurricane", "Mark Curry"] },
+  },
+  ajak: { person: ["Ajak"], also: { comics: ["Tecumotzin"] } },
+  druig: { person: ["Druig"], also: { "prime-eternal": ["Ivan Druig"] } },
+  phastos: {
+    person: ["Phastos"],
+    also: { comics: ["Hephaestus", "Phillip Stoss"] },
+  },
+  kingo: { person: ["Kingo"] },
+  sprite: { person: ["Sprite"], also: { comics: ["Puck", "Colin"] } },
   "rachel-summers": { person: ["Rachel Summers", "Rachel Grey"] },
   "molecule-man": { person: ["Owen Reece"] },
   "cosmic-cube": { person: [], also: { tesseract: ["Cosmic Cube"] } },
@@ -206,7 +225,7 @@ export const VERSION_NAMES: Record<
   carnage: { person: ["Cletus Kasady"] },
   psylocke: { person: ["Betsy Braddock", "Elizabeth Braddock", "Psylocke"] },
   "kitty-pryde": { person: ["Kitty Pryde", "Shadowcat", "Katherine Pryde"] },
-  "jane-foster": { person: ["Mighty Thor"] },
+  "jane-foster": { person: ["Mighty Thor"], only: { human: ["Jane Foster"] } },
   hercules: { person: ["Heracles"] },
   sabretooth: { person: ["Victor Creed"] },
   echo: { person: ["Maya Lopez"] },

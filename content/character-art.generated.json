@@ -1760,7 +1760,7 @@
     "matchedAs": "hand-picked"
   },
   "mystique": {
-    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/480-mystique.jpg",
+    "image": "/art/mystique.jpg",
     "source": "chosen",
     "matchedAs": "hand-picked"
   },
@@ -2680,7 +2680,7 @@
     "matchedAs": "hand-picked"
   },
   "skaar": {
-    "image": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/605-skaar.jpg",
+    "image": "/art/skaar.jpg",
     "source": "chosen",
     "matchedAs": "hand-picked"
   },
