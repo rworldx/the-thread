@@ -197,6 +197,13 @@ export const MagicSchool = z.enum([
   "voodoo",
   "elder",
   "green",
+  /**
+   * DARKHOLD: magic out of Chthon's own book. It has no filter of its own; it
+   * is what puts Chthon, Agatha and the Wanda who read it under Dark, now that
+   * witchcraft alone no longer does. Wiccan is a witch and there is nothing
+   * dark about him.
+   */
+  "darkhold",
 ]);
 
 export const SymbioteClass = z.enum([

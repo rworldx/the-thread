@@ -1,4 +1,8 @@
-import type { MutantClass, SymbioteClass } from "@/content/character-schema";
+import type {
+  MagicSchool,
+  MutantClass,
+  SymbioteClass,
+} from "@/content/character-schema";
 
 /**
  * WHAT EACH VERSION IS ALSO CALLED, for the "Also known as" row.
@@ -344,6 +348,26 @@ export const VERSION_MUTANT_CLASS: Record<string, MutantClass | null> = {
   /* M-Day took her fireworks, and they stayed gone until she was cured. */
   "jubilee/vampire": null,
   "jubilee/wondra": null,
+};
+
+/**
+ * THE MAGIC A VERSION USES, where it is not the character's own. Every other
+ * version keeps its base's schools.
+ */
+export const VERSION_MAGIC_SCHOOLS: Record<string, MagicSchool[]> = {
+  "angela/queen-of-hel": ["necromancy"],
+  "black-panther/king-of-the-dead": ["necromancy"],
+  "black-widow/claire-voyant": ["infernal"],
+  /* The first vampire, a sorcerer before and after. */
+  "blade/varnae": ["blood", "darkhold"],
+  "doctor-strange/sinister-strange": ["eldritch", "darkhold"],
+  "iron-fist/ghost-fist": ["necromancy"],
+  /* Took Strange's magic for Khonshu. */
+  "moon-knight/age-of-khonshu": ["eldritch"],
+  "scarlet-witch/darkhold": ["chaos", "witchcraft", "darkhold"],
+  "super-skrull/illuminati-powers": ["eldritch"],
+  "the-hood/ghost-rider": ["dark-dimension", "infernal"],
+  "thor/rune-king": ["asgardian"],
 };
 
 /**

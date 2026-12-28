@@ -6,6 +6,7 @@ import {
 } from "@/content/character-versions";
 import { VERSION_FAME } from "@/content/version-fame";
 import {
+  VERSION_MAGIC_SCHOOLS,
   VERSION_MUTANT_CLASS,
   VERSION_NAMES,
   VERSION_SYMBIOTE_CLASS,
@@ -198,6 +199,8 @@ export function asVersion(base: Character, v: NewVersion): Character {
     related: v.related ?? base.related,
     mutantClass: versionMutantClass(base, v),
     symbioteClass: VERSION_SYMBIOTE_CLASS[`${base.id}/${v.slug}`] ?? null,
+    magicSchools:
+      VERSION_MAGIC_SCHOOLS[`${base.id}/${v.slug}`] ?? base.magicSchools,
     powers: v.powers,
     origin: v.origin,
     image: v.image,

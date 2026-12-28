@@ -340,7 +340,7 @@ const avengers: CharacterDraft[] = [
     affiliation: ["Avengers (MCU)", "Team Captain America", "Magic", "Brotherhood", "West Coast Avengers", "Avengers Unity Division"],
     universe: ["mcu"],
     species: "Enhanced human",
-    magicSchools: ["chaos"],
+    magicSchools: ["chaos", "witchcraft"],
     powers: [
       { en: "Chaos magic", ar: "سحر الفوضى" },
       { en: "Telekinesis", ar: "تحريك الأشياء بالعقل" },
@@ -3863,7 +3863,7 @@ const villains: CharacterDraft[] = [
     affiliation: ["Asgard", "Gods", "Black Order"],
     universe: ["mcu"],
     species: "Asgardian",
-    magicSchools: ["asgardian"],
+    magicSchools: ["asgardian", "necromancy"],
     powers: [
       {
         en: "Goddess of death, and it is not a title",
@@ -3943,7 +3943,7 @@ const villains: CharacterDraft[] = [
        does not, then trying to take it. She is a centuries-old witch
        practising traditional dark witchcraft, which is a different craft
        rather than a lesser amount of the same one. */
-    magicSchools: ["witchcraft"],
+    magicSchools: ["witchcraft", "darkhold"],
     powers: [
       {
         en: "Centuries of spells, all memorised",
@@ -4129,6 +4129,7 @@ const legacyCharacters: CharacterDraft[] = [
     affiliation: ["Midnight Sons", "Avengers", "Defenders", "Savage Avengers"],
     universe: ["legacy"],
     species: "Human host",
+    magicSchools: ["infernal"],
     powers: [
       {
         en: "Hellfire that burns the soul, not the body",
@@ -4234,6 +4235,7 @@ const supporting: CharacterDraft[] = [
     affiliation: ["Asgard", "Gods"],
     universe: ["mcu"],
     species: "Asgardian",
+    magicSchools: ["asgardian"],
     powers: [
       {
         en: "The Odinforce: reality bends to it",
@@ -7789,6 +7791,7 @@ const abstracts: CharacterDraft[] = [
     affiliation: ["Cosmic entities"],
     universe: ["legacy"],
     species: "Abstract entity",
+    magicSchools: ["necromancy"],
     powers: [
       { en: "Embodies all ending", ar: "تجسّد كل نهاية" },
       { en: "Near-omnipotent, near-omniscient", ar: "شبه كلية القدرة والعلم" },
@@ -10699,6 +10702,7 @@ const others: CharacterDraft[] = [
     affiliation: [],
     universe: ["mcu"],
     species: "Dark elf",
+    magicSchools: ["asgardian"],
     powers: [
       {
         en: "Commands the Dark Elves",
@@ -11115,7 +11119,7 @@ const others: CharacterDraft[] = [
     /* The X-Men cartoon's Warlock is the Technarch. */
     notIn: ["x-men-the-animated-series"],
     category: "antihero",
-    affiliation: ["Guardians of the Galaxy", "Guardians of the Galaxy: MCU"],
+    affiliation: ["Guardians of the Galaxy", "Guardians of the Galaxy: MCU", "Magic"],
     universe: ["mcu", "legacy"],
     species: "Artificial being",
     powers: [
@@ -11168,7 +11172,7 @@ const others: CharacterDraft[] = [
     affiliation: ["Young Avengers", "Magic", "Avengers"],
     universe: ["mcu"],
     species: "Witch",
-    magicSchools: ["chaos"],
+    magicSchools: ["chaos", "witchcraft"],
     powers: [
       /* ALL TWELVE YOUNG AVENGERS WERE THIN, several on two bullets, and the
          dossier calls this one the clear heavyweight of the generation. */
@@ -11551,7 +11555,7 @@ const others: CharacterDraft[] = [
     affiliation: ["Midnight Sons", "Masters of the Mystic Arts", "Magic", "Avengers", "Savage Avengers", "Avengers Unity Division"],
     universe: ["mcu", "legacy"],
     species: "Human",
-    magicSchools: ["voodoo"],
+    magicSchools: ["voodoo", "eldritch"],
     powers: [
       {
         en: "The greatest houngan there has been",
@@ -15139,6 +15143,7 @@ const laterHeroes: CharacterDraft[] = [
     affiliation: ["Avengers", "Midnight Sons"],
     universe: ["mcu", "marvel-tv"],
     species: "Human host",
+    magicSchools: ["infernal"],
     powers: [
       {
         en: "Took on Thor and Captain Marvel hand to hand",
@@ -15183,6 +15188,7 @@ const laterHeroes: CharacterDraft[] = [
     affiliation: ["Midnight Sons"],
     universe: ["mcu"],
     species: "Human host",
+    magicSchools: ["infernal"],
     powers: [
       {
         en: "A Penance Stare that returns every pain",
@@ -15506,7 +15512,7 @@ const laterHeroes: CharacterDraft[] = [
     nameAr: "موجو",
     aliases: ["Mojo"],
     category: "villain",
-    affiliation: [],
+    affiliation: ["Magic"],
     universe: ["fox", "mcu", "animation"],
     species: "Mojoworlder",
     powers: [
@@ -16032,6 +16038,7 @@ const laterHeroes: CharacterDraft[] = [
     affiliation: ["Magic"],
     universe: ["mcu"],
     species: "Demon",
+    magicSchools: ["infernal"],
     powers: [
       {
         en: "Beat Blade into the ground in seconds",
@@ -16071,6 +16078,7 @@ const laterHeroes: CharacterDraft[] = [
     affiliation: ["Asgard", "Magic"],
     universe: ["mcu"],
     species: "Asgardian",
+    magicSchools: ["asgardian"],
     powers: [
       {
         en: "No sorceress in Asgard surpasses her magic",
@@ -16144,7 +16152,7 @@ const laterHeroes: CharacterDraft[] = [
     nameAr: "بلودلاين",
     aliases: ["Bloodline", "Brielle Brooks"],
     category: "hero",
-    affiliation: ["Magic"],
+    affiliation: [],
     universe: ["mcu"],
     species: "Dhampir",
     powers: [
@@ -16748,8 +16756,8 @@ const laterHeroes: CharacterDraft[] = [
     affiliation: ["Magic", "Spider-Man's Team", "Avengers"],
     universe: ["animation"],
     species: "Human",
-    /* A mystical object or rite, not equipment. */
-    magicSchools: ["eldritch"],
+    /* NO SCHOOL. The amulet is magic, so she is a magic user, but it comes from
+       K'un-Lun and not from the sorcery Strange and Wong study. */
     powers: [
       {
         en: "The Jade Tiger amulet",
@@ -16933,7 +16941,7 @@ const smallScreen: CharacterDraft[] = [
     species: "Witch",
     /* The Staff of One is blood magic, paid for in her own blood and never
        repeating a spell. Closer to Agatha's witchcraft than to Wanda's. */
-    magicSchools: ["blood"],
+    magicSchools: ["blood", "witchcraft"],
     powers: [
       {
         en: "The Staff of One",
@@ -17313,6 +17321,7 @@ const smallScreen: CharacterDraft[] = [
     affiliation: ["X-Men", "New Mutants", "Avengers", "Midnight Sons", "Hellions", "Savage Avengers", "Hellions: Emma Frost's students", "New Mutants: 2020 film"],
     universe: ["fox"],
     species: "Mutant",
+    magicSchools: ["infernal"],
     powers: [
       {
         en: "Stepping discs across space and time",
@@ -18800,7 +18809,7 @@ const antagonists: CharacterDraft[] = [
     affiliation: ["Magic"],
     universe: ["legacy"],
     species: "Vampire",
-    magicSchools: ["infernal"],
+    magicSchools: ["blood"],
     powers: [
       {
         en: "A vampire's strength, ten times a man's",
@@ -19223,7 +19232,7 @@ const cosmicBeings: CharacterDraft[] = [
     affiliation: ["Magic", "Gods", "Cosmic entities"],
     universe: ["animation"],
     species: "Elder God",
-    magicSchools: ["chaos", "elder"],
+    magicSchools: ["chaos", "elder", "darkhold"],
     powers: [
       {
         en: "Near-omnipotent in his own domain",
@@ -19262,7 +19271,7 @@ const cosmicBeings: CharacterDraft[] = [
     affiliation: ["Magic", "Cosmic entities"],
     universe: ["animation"],
     species: "Demon",
-    magicSchools: ["dark-dimension"],
+    magicSchools: ["infernal"],
     powers: [
       {
         en: "Rules the Dream Dimension absolutely",
@@ -20091,7 +20100,7 @@ const namedMutants: CharacterDraft[] = [
     nameAr: "فورج",
     aliases: ["Forge"],
     category: "hero",
-    affiliation: ["X-Men", "X-Force", "X-Factor", "X-Factor: Government team"],
+    affiliation: ["X-Men", "X-Force", "X-Factor", "X-Factor: Government team", "Magic"],
     universe: ["fox"],
     species: "Mutant",
     /**
@@ -20442,6 +20451,7 @@ const namedMutants: CharacterDraft[] = [
     affiliation: ["Hellfire Club"],
     universe: ["fox"],
     species: "Clone",
+    magicSchools: ["infernal"],
     powers: [
       {
         en: "Jean Grey's telepathy and telekinesis",
@@ -23653,6 +23663,7 @@ const mutantsC: CharacterDraft[] = [
     affiliation: ["X-Men"],
     universe: ["fox"],
     species: "Mutant",
+    magicSchools: ["infernal"],
     powers: [
       {
         en: "Iridescent wings, and she is agile on them",
@@ -23735,6 +23746,7 @@ const mutantsC: CharacterDraft[] = [
     affiliation: ["X-Factor", "X-Force", "New Mutants", "X-Factor: Investigations"],
     universe: ["fox"],
     species: "Mutant",
+    magicSchools: ["green"],
     powers: [
       {
         en: "Generates seismic waves at will",
@@ -26140,6 +26152,7 @@ const powerList: CharacterDraft[] = [
     universe: ["mcu"],
     /* NOT plain Human. Frank Castle carrying the Power Cosmic and the Spirit of Vengeance at once. */
     species: "Enhanced human",
+    magicSchools: ["infernal"],
     powers: [
       /* Three bullets, two of which were biography. He is a Spirit of
          Vengeance who took the Power Cosmic — Ghost Rider and Silver Surfer in
@@ -26404,7 +26417,7 @@ const spiderVariants: CharacterDraft[] = [
     nameAr: "سبينستريس",
     aliases: ["Spinstress"],
     category: "hero",
-    affiliation: ["Spider-Society"],
+    affiliation: ["Spider-Society", "Magic"],
     universe: ["sony"],
     species: "Mutate",
     powers: [
@@ -30643,6 +30656,7 @@ const collectives: CharacterDraft[] = [
     affiliation: ["Cosmic entities"],
     universe: ["mcu"],
     species: "Cosmic Being",
+    magicSchools: ["eldritch", "elder"],
     powers: [
       { en: "Three gods acting as one", ar: "ثلاثة آلهة تعمل ككيان واحد" },
       { en: "The source of all white magic", ar: "منبع السحر الأبيض كله" },
@@ -32161,6 +32175,7 @@ const missingNames: CharacterDraft[] = [
     affiliation: [],
     universe: ["mcu"],
     species: "Demon",
+    magicSchools: ["infernal"],
     powers: [
       { en: "Hellfire that burns the soul", ar: "نار جحيم تحرق الروح" },
       { en: "Raw power close to Mephisto's own", ar: "قوة خام تقارب قوة مفيستو نفسه" },
@@ -32264,6 +32279,7 @@ const missingNames: CharacterDraft[] = [
     affiliation: ["Magic"],
     universe: ["marvel-tv", "animation"],
     species: "Human hybrid",
+    magicSchools: ["witchcraft", "necromancy", "darkhold"],
     powers: [
       { en: "Among the greatest sorcerers Earth has had", ar: "من أعظم سحرة الأرض في تاريخها" },
       { en: "Rewrote the world into her own kingdom", ar: "أعادت كتابة العالم ليصير مملكتها" },
@@ -32675,6 +32691,7 @@ const missingNames: CharacterDraft[] = [
     affiliation: [],
     universe: ["animation"],
     species: "Human mutate",
+    magicSchools: ["necromancy"],
     powers: [
       { en: "A scythe in place of his right hand", ar: "منجل مكان يده اليمنى" },
       { en: "Raises the dead to fight for him", ar: "يحيي الموتى ليقاتلوا من أجله" },

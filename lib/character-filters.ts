@@ -355,7 +355,7 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
        * DARK IS AN UMBRELLA, AND IT HAS TO BE.
        *
        * The corpus splits it four ways because Dormammu's Dark Dimension,
-       * Mephisto's hell, Agatha's coven witchcraft and Selene's life-draining
+       * Mephisto's hell, Chthon's Darkhold and Selene's life-draining
        * are genuinely different practices. But every fan calls all of them
        * dark magic, and after the split there was no way left to ask the
        * question people actually ask. So the umbrella stays and the precise
@@ -370,7 +370,7 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
             [
               "dark-dimension",
               "infernal",
-              "witchcraft",
+              "darkhold",
               "necromancy",
               "blood",
             ].includes(k),

@@ -7355,7 +7355,8 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "affiliation": [
         "Oscorp",
-        "Sinister Six"
+        "Sinister Six",
+        "Magic"
       ],
       "related": [
         {
@@ -11888,7 +11889,9 @@ const drafts: Record<string, VersionDraft[]> = {
   "adam-warlock": [
     {
       "slug": "magus",
-      "affiliation": [],
+      "affiliation": [
+        "Magic"
+      ],
       "category": "villain",
       "nameEn": "Magus",
       "nameAr": "الماغوس",
