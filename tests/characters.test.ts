@@ -53,8 +53,9 @@ describe("C. the character corpus", () => {
        845: forty-two famous names nobody had asked for, Mar-Vell to Moira.
        846: Torunn.
        859: thirteen magic users, Lilia Calderu to Margali Szardos.
-       860: Cynthia von Doom. */
-    expect(authored).toHaveLength(860);
+       860: Cynthia von Doom.
+       908: forty-eight relatives of the best-known characters. */
+    expect(authored).toHaveLength(908);
   });
 
   /**
@@ -264,7 +265,9 @@ describe("C. the character corpus", () => {
     // 272: Belasco, Satannish, Lilith, Doctor Druid, Black Talon, Topaz and
     // Talisman, who are comics-only. The Grandmaster's guard is another Topaz.
     // 273: Cynthia von Doom, whom no film or series credits.
-    expect(offScreen).toHaveLength(273);
+    // 295: twenty-one comics relatives, and Valeria von Doom, whose one credit
+    // is held back as a surprise.
+    expect(offScreen).toHaveLength(295);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);
@@ -375,6 +378,7 @@ describe("C. the character corpus", () => {
       "exodus",
       "forge",
       "franklin-richards",
+      "genesis",
       "hope-summers",
       "iceman",
       "jamie-braddock",

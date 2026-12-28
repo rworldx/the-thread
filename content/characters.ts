@@ -74,6 +74,7 @@ const avengers: CharacterDraft[] = [
       { id: "spider-man", kind: "ally" },
       { id: "captain-america", kind: "ally" },
       { id: "thanos", kind: "enemy" },
+      { id: "maria-stark", kind: "family" },
     ],
   },
   {
@@ -118,6 +119,7 @@ const avengers: CharacterDraft[] = [
       { id: "captain-america-sam-wilson", kind: "ally" },
       { id: "iron-man", kind: "ally" },
       { id: "red-skull", kind: "enemy" },
+      { id: "sarah-rogers", kind: "family" },
     ],
   },
   {
@@ -202,6 +204,9 @@ const avengers: CharacterDraft[] = [
       { id: "volstagg", kind: "ally" },
       { id: "fandral", kind: "ally" },
       { id: "hogun", kind: "ally" },
+      { id: "bor", kind: "family" },
+      { id: "balder", kind: "family" },
+      { id: "magni", kind: "family" },
     ],
   },
   {
@@ -247,6 +252,7 @@ const avengers: CharacterDraft[] = [
       { id: "thor", kind: "ally" },
       { id: "black-widow", kind: "ally" },
       { id: "abomination", kind: "enemy" },
+      { id: "lyra", kind: "family" },
     ],
   },
   {
@@ -284,6 +290,7 @@ const avengers: CharacterDraft[] = [
       { id: "hawkeye", kind: "ally" },
       { id: "winter-soldier", kind: "enemy" },
       { id: "nick-fury", kind: "ally" },
+      { id: "melina", kind: "family" },
     ],
   },
   {
@@ -323,6 +330,8 @@ const avengers: CharacterDraft[] = [
       { id: "black-widow", kind: "ally" },
       { id: "kate-bishop", kind: "ally" },
       { id: "mockingbird", kind: "family" },
+      { id: "laura-barton", kind: "family" },
+      { id: "barney-barton", kind: "family" },
     ],
   },
   {
@@ -357,6 +366,7 @@ const avengers: CharacterDraft[] = [
       { id: "magneto", kind: "family" },
       { id: "agatha-harkness", kind: "enemy" },
       { id: "doctor-strange", kind: "ally" },
+      { id: "natalya-maximoff", kind: "family" },
     ],
   },
   {
@@ -462,6 +472,7 @@ const avengers: CharacterDraft[] = [
       { id: "captain-america", kind: "ally" },
       { id: "winter-soldier", kind: "ally" },
       { id: "falcon-joaquin-torres", kind: "ally" },
+      { id: "sarah-wilson", kind: "family" },
     ],
   },
   {
@@ -832,6 +843,7 @@ const avengers: CharacterDraft[] = [
       { id: "shuri", kind: "family" },
       { id: "killmonger", kind: "enemy" },
       { id: "ulysses-klaue", kind: "enemy" },
+      { id: "azari", kind: "family" },
     ],
   },
   {
@@ -951,6 +963,7 @@ const avengers: CharacterDraft[] = [
     related: [
       { id: "thor", kind: "family" },
       { id: "sylvie", kind: "variant" },
+      { id: "laufey", kind: "family" },
     ],
   },
   {
@@ -1122,6 +1135,7 @@ const avengers: CharacterDraft[] = [
     related: [
       { id: "scarlet-witch", kind: "family" },
       { id: "magneto", kind: "family" },
+      { id: "natalya-maximoff", kind: "family" },
     ],
   },
   {
@@ -1166,7 +1180,11 @@ const avengers: CharacterDraft[] = [
       en: "A teenager in New Jersey who writes fan fiction about the Avengers, finds a bangle in her grandmother's things, and discovers her family has a longer story than she was told.",
       ar: "مراهقة من نيوجيرسي تكتب قصصًا من خيال المعجبين عن المنتقمين، تعثر على سوار بين أغراض جدتها، فتكتشف أن لعائلتها حكاية أطول مما رُوي لها.",
     },
-    related: [{ id: "captain-marvel", kind: "ally" }],
+    related: [
+      { id: "captain-marvel", kind: "ally" },
+      { id: "muneeba-khan", kind: "family" },
+      { id: "yusuf-khan", kind: "family" },
+    ],
   },
   {
     id: "kate-bishop",
@@ -1205,7 +1223,10 @@ const avengers: CharacterDraft[] = [
       en: "A young archer who watched the Battle of New York from a window as a child and decided what she was going to be, then spent years getting good enough to say it out loud.",
       ar: "رامية شابة شاهدت معركة نيويورك من نافذة وهي طفلة، فحسمت ما ستكونه، ثم أمضت سنوات تصقل مهارتها حتى تجرؤ على قوله بصوت عالٍ.",
     },
-    related: [{ id: "hawkeye", kind: "ally" }],
+    related: [
+      { id: "hawkeye", kind: "ally" },
+      { id: "eleanor-bishop", kind: "family" },
+    ],
   },
   {
     id: "wong",
@@ -1323,6 +1344,8 @@ const guardians: CharacterDraft[] = [
     related: [
       { id: "gamora", kind: "ally" },
       { id: "rocket", kind: "ally" },
+      { id: "meredith-quill", kind: "family" },
+      { id: "j-son", kind: "family" },
     ],
   },
   {
@@ -1562,6 +1585,7 @@ const xmen: CharacterDraft[] = [
       { id: "deadpool", kind: "ally" },
       { id: "jean-grey", kind: "ally" },
       { id: "daken", kind: "family" },
+      { id: "honey-badger", kind: "family" },
     ],
   },
   {
@@ -1682,14 +1706,10 @@ const xmen: CharacterDraft[] = [
     related: [
       { id: "professor-x", kind: "ally" },
       { id: "mystique", kind: "ally" },
-      /**
-       * BOTH twins, and Polaris. Quicksilver was recorded and Wanda was not,
-       * which is one relationship written from one side only — exactly the
-       * asymmetry a typed edge is supposed to prevent.
-       */
       { id: "quicksilver", kind: "family" },
       { id: "scarlet-witch", kind: "family" },
       { id: "polaris", kind: "family" },
+      { id: "magda", kind: "family" },
     ],
   },
   {
@@ -1781,7 +1801,10 @@ const xmen: CharacterDraft[] = [
       en: "Orphaned in Cairo and worshipped as a goddess in Kenya before she was old enough to argue about it. She can change the weather over a continent, is on Marvel's published Omega list, and was for six years the queen of Wakanda.",
       ar: "تيتّمت في القاهرة، وعُبدت في كينيا إلهةً قبل أن تبلغ سنًّا تسمح لها بالاعتراض. تستطيع تغيير الطقس فوق قارة بأكملها، واسمها في قائمة أوميغا التي نشرتها مارفل، وكانت ملكة واكاندا ست سنوات.",
     },
-    related: [{ id: "professor-x", kind: "ally" }],
+    related: [
+      { id: "professor-x", kind: "ally" },
+      { id: "azari", kind: "family" },
+    ],
   },
   {
     id: "cyclops",
@@ -2087,6 +2110,7 @@ const xmen: CharacterDraft[] = [
       { id: "vanessa-carlysle", kind: "family" },
       { id: "blind-al", kind: "ally" },
       { id: "dopinder", kind: "ally" },
+      { id: "ellie-camacho", kind: "family" },
     ],
   },
   {
@@ -2131,7 +2155,10 @@ const xmen: CharacterDraft[] = [
       en: "A Russian farm boy who turns into steel, and one of the very few people in these films who has never once wanted to hurt anybody.",
       ar: "فتى ريفي روسي يتحوّل إلى فولاذ، وواحد من قلة نادرة في هذه الأفلام لم يرغب يومًا في إيذاء أحد.",
     },
-    related: [{ id: "deadpool", kind: "ally" }],
+    related: [
+      { id: "deadpool", kind: "ally" },
+      { id: "mikhail-rasputin", kind: "family" },
+    ],
   },
   {
     id: "sabretooth",
@@ -2214,23 +2241,17 @@ const spiderVerse: CharacterDraft[] = [
       ar: "مراهق لدغه عنكبوت ما كان ينبغي أن يكون في تلك الغرفة، فيتعلّم بأقسى طريقة ممكنة ثمن الوقوف مكتوف اليدين. أدّى دوره ثلاثة ممثلين، وكلهم بيتر باركر.",
     },
     related: [
-      /* Brand New Day puts them in the same film. Authored on the base, so
-         the crossover rule hands it to Tom's Peter — whose solo film it is —
-         and to neither of the other two, who are not in it. */
       { id: "punisher", kind: "ally" },
       { id: "green-goblin", kind: "enemy" },
       { id: "doctor-octopus", kind: "enemy" },
       { id: "iron-man", kind: "ally" },
       { id: "miles-morales", kind: "variant" },
-      /* VARIANT at the top level, because one record carries both Gwen Stacy
-         and Spider-Gwen, and Spider-Gwen genuinely is an alternate Spider. The
-         exception is Andrew's Peter, where she is the woman he loses — and
-         that is written on HIS record, where it is true, rather than here,
-         where it would be wrong for the other two. */
       { id: "gwen-stacy", kind: "variant" },
       { id: "thanos", kind: "enemy" },
       { id: "tombstone", kind: "enemy" },
       { id: "venom", kind: "enemy" },
+      { id: "mary-parker", kind: "family" },
+      { id: "teresa-parker", kind: "family" },
     ],
   },
   {
@@ -2266,6 +2287,8 @@ const spiderVerse: CharacterDraft[] = [
         variantOrigin: "alternate-universe",
       },
       { id: "gwen-stacy", kind: "ally" },
+      { id: "jefferson-davis", kind: "family" },
+      { id: "rio-morales", kind: "family" },
     ],
   },
   {
@@ -2374,7 +2397,10 @@ const spiderVerse: CharacterDraft[] = [
       en: "An industrialist who tested his own company's serum on himself rather than lose the contract, and did not come back alone.",
       ar: "رجل صناعة جرّب مصل شركته على نفسه كي لا يخسر العقد، فلم يعد وحده.",
     },
-    related: [{ id: "spider-man", kind: "enemy" }],
+    related: [
+      { id: "spider-man", kind: "enemy" },
+      { id: "normie-osborn", kind: "family" },
+    ],
   },
   {
     id: "doctor-octopus",
@@ -2554,7 +2580,10 @@ const spiderVerse: CharacterDraft[] = [
       en: "A killer on death row who got hold of a second symbiote, one with none of the reservations the first one had.",
       ar: "قاتل ينتظر الإعدام وقع في يده سيمبيوت ثانٍ، لا يحمل أيًّا من تحفّظات الأول.",
     },
-    related: [{ id: "venom", kind: "enemy" }],
+    related: [
+      { id: "venom", kind: "enemy" },
+      { id: "shriek", kind: "family" },
+    ],
   },
   {
     id: "kraven",
@@ -2589,7 +2618,10 @@ const spiderVerse: CharacterDraft[] = [
       en: "The son of a Russian crime family who went to Africa to hunt and came back believing he was the last real predator left.",
       ar: "ابن عائلة إجرامية روسية ذهب إلى أفريقيا ليصطاد، فعاد مؤمنًا بأنه آخر المفترسين الحقيقيين.",
     },
-    related: [{ id: "spider-man", kind: "enemy" }],
+    related: [
+      { id: "spider-man", kind: "enemy" },
+      { id: "ana-kravinoff", kind: "family" },
+    ],
   },
   {
     id: "morbius",
@@ -2668,6 +2700,7 @@ const defenders: CharacterDraft[] = [
       { id: "claire-temple", kind: "ally" },
       { id: "stick", kind: "ally" },
       { id: "typhoid-mary", kind: "enemy" },
+      { id: "jack-murdock", kind: "family" },
     ],
   },
   {
@@ -2696,6 +2729,7 @@ const defenders: CharacterDraft[] = [
     related: [
       { id: "luke-cage", kind: "ally" },
       { id: "trish-walker", kind: "family" },
+      { id: "danielle-cage", kind: "family" },
     ],
   },
   {
@@ -2743,6 +2777,7 @@ const defenders: CharacterDraft[] = [
       { id: "jessica-jones", kind: "ally" },
       { id: "claire-temple", kind: "ally" },
       { id: "misty-knight", kind: "ally" },
+      { id: "danielle-cage", kind: "family" },
     ],
   },
   {
@@ -2801,6 +2836,7 @@ const defenders: CharacterDraft[] = [
     related: [
       { id: "daredevil", kind: "ally" },
       { id: "jigsaw", kind: "enemy" },
+      { id: "maria-castle", kind: "family" },
     ],
   },
   {
@@ -2884,6 +2920,7 @@ const defenders: CharacterDraft[] = [
       { id: "daredevil", kind: "enemy" },
       { id: "echo", kind: "family" },
       { id: "typhoid-mary", kind: "family" },
+      { id: "vanessa-fisk", kind: "family" },
     ],
   },
   {
@@ -2925,7 +2962,10 @@ const defenders: CharacterDraft[] = [
       en: "A deaf Choctaw woman who can reproduce any physical movement she has seen once, raised by the man who runs New York's crime and going home to get away from him.",
       ar: "امرأة صمّاء من شعب التشوكتو، تستطيع تكرار أي حركة جسدية تراها مرة واحدة. ربّاها الرجل الذي يدير عالم الجريمة في نيويورك، وها هي تعود إلى ديارها هربًا منه.",
     },
-    related: [{ id: "kingpin", kind: "family" }],
+    related: [
+      { id: "kingpin", kind: "family" },
+      { id: "william-lopez", kind: "family" },
+    ],
   },
 ];
 
@@ -3004,6 +3044,7 @@ const fantasticFour: CharacterDraft[] = [
     related: [
       { id: "mister-fantastic", kind: "family" },
       { id: "human-torch", kind: "family" },
+      { id: "franklin-storm", kind: "family" },
     ],
   },
   {
@@ -3041,7 +3082,10 @@ const fantasticFour: CharacterDraft[] = [
       en: "The youngest of the four, who enjoyed what happened to him more than the others did and never pretended otherwise.",
       ar: "أصغر الأربعة، استمتع بما حدث له أكثر من الآخرين، ولم يتظاهر يومًا بغير ذلك.",
     },
-    related: [{ id: "invisible-woman", kind: "family" }],
+    related: [
+      { id: "invisible-woman", kind: "family" },
+      { id: "franklin-storm", kind: "family" },
+    ],
   },
   {
     id: "the-thing",
@@ -3128,6 +3172,8 @@ const fantasticFour: CharacterDraft[] = [
     related: [
       { id: "mister-fantastic", kind: "enemy" },
       { id: "cynthia-von-doom", kind: "family" },
+      { id: "kristoff-vernard", kind: "family" },
+      { id: "valeria-von-doom", kind: "family" },
     ],
   },
   /**
@@ -3294,6 +3340,8 @@ const villains: CharacterDraft[] = [
       { id: "gamora", kind: "family" },
       { id: "nebula", kind: "family" },
       { id: "iron-man", kind: "enemy" },
+      { id: "mentor", kind: "family" },
+      { id: "sui-san", kind: "family" },
     ],
   },
   {
@@ -3632,6 +3680,8 @@ const villains: CharacterDraft[] = [
       { id: "spider-man-andrew", kind: "family" },
       { id: "aunt-may", kind: "family" },
       { id: "ben-parker", kind: "family" },
+      { id: "mary-parker", kind: "family" },
+      { id: "teresa-parker", kind: "family" },
     ],
   },
   {
@@ -3855,7 +3905,10 @@ const villains: CharacterDraft[] = [
        carries him in neither top-billed cast. He is the reason the Soul
        Stone has a price. */
     alsoIn: ["avengers-infinity-war", "avengers-endgame", "the-super-hero-squad-show", "spider-man-amazing-friends", "marvel-future-avengers"],
-    related: [{ id: "captain-america", kind: "enemy" }],
+    related: [
+      { id: "captain-america", kind: "enemy" },
+      { id: "sin", kind: "family" },
+    ],
   },
   {
     id: "hela",
@@ -4270,6 +4323,8 @@ const supporting: CharacterDraft[] = [
       { id: "thor", kind: "family" },
       { id: "loki", kind: "family" },
       { id: "hela", kind: "family" },
+      { id: "bor", kind: "family" },
+      { id: "balder", kind: "family" },
     ],
   },
   {
@@ -4802,6 +4857,7 @@ const supporting: CharacterDraft[] = [
       { id: "professor-x", kind: "enemy" },
       { id: "magneto", kind: "enemy" },
       { id: "stryfe", kind: "enemy" },
+      { id: "genesis", kind: "family" },
     ],
   },
   {
@@ -5105,6 +5161,7 @@ const supporting: CharacterDraft[] = [
     related: [
       { id: "hulk", kind: "family" },
       { id: "daredevil", kind: "ally" },
+      { id: "lyra", kind: "family" },
     ],
   },
   {
@@ -5282,6 +5339,7 @@ const supporting: CharacterDraft[] = [
     related: [
       { id: "wolverine", kind: "family" },
       { id: "daken", kind: "family" },
+      { id: "honey-badger", kind: "family" },
     ],
   },
   {
@@ -5314,7 +5372,10 @@ const supporting: CharacterDraft[] = [
       en: "A being old enough to have grown a planet around himself, who has spent a very long time looking for company on his own terms.",
       ar: "كائن بلغ من القِدم أن أنبت كوكبًا حول نفسه، وأمضى دهرًا طويلًا يبحث عن رفقة بشروطه هو.",
     },
-    related: [{ id: "star-lord", kind: "family" }],
+    related: [
+      { id: "star-lord", kind: "family" },
+      { id: "meredith-quill", kind: "family" },
+    ],
   },
   {
     id: "modok",
@@ -5508,7 +5569,10 @@ const supporting: CharacterDraft[] = [
       en: "An Irish former agent whose scream can shatter concrete, recruited out of a facility that was studying him.",
       ar: "عميل إيرلندي سابق تحطم صرخته الخرسانة، جُنّد من منشأة كانت تُخضعه للدراسة.",
     },
-    related: [{ id: "professor-x", kind: "ally" }],
+    related: [
+      { id: "professor-x", kind: "ally" },
+      { id: "black-tom", kind: "family" },
+    ],
   },
   {
     id: "blink",
@@ -7569,6 +7633,7 @@ const ensemble: CharacterDraft[] = [
       { id: "iron-man", kind: "family" },
       { id: "captain-america", kind: "ally" },
       { id: "peggy-carter", kind: "ally" },
+      { id: "maria-stark", kind: "family" },
     ],
   },
   {
@@ -9444,6 +9509,7 @@ const thunderbolts: CharacterDraft[] = [
       { id: "black-widow", kind: "family" },
       { id: "red-guardian", kind: "family" },
       { id: "kate-bishop", kind: "ally" },
+      { id: "melina", kind: "family" },
     ],
   },
   {
@@ -9490,6 +9556,7 @@ const thunderbolts: CharacterDraft[] = [
     related: [
       { id: "yelena-belova", kind: "family" },
       { id: "black-widow", kind: "family" },
+      { id: "melina", kind: "family" },
     ],
   },
   {
@@ -9661,6 +9728,7 @@ const hulks: CharacterDraft[] = [
     related: [
       { id: "hulk", kind: "family" },
       { id: "she-hulk", kind: "family" },
+      { id: "lyra", kind: "family" },
     ],
   },
   {
@@ -10608,7 +10676,10 @@ const moreSpider: CharacterDraft[] = [
       en: "Miles Morales's uncle, the person he is closest to, and a career criminal in a purple suit. Every version of the story turns on Miles finding out those are the same man.",
       ar: "عمّ مايلز موراليس وأقرب الناس إليه، ومجرم محترف في بذلة بنفسجية. وكل نسخة من الحكاية تدور حول اكتشاف مايلز أنهما رجل واحد.",
     },
-    related: [{ id: "miles-morales", kind: "family" }],
+    related: [
+      { id: "miles-morales", kind: "family" },
+      { id: "jefferson-davis", kind: "family" },
+    ],
   },
   {
     id: "tombstone",
@@ -10919,6 +10990,7 @@ const others: CharacterDraft[] = [
       { id: "hercules", kind: "family" },
       { id: "thor", kind: "enemy" },
       { id: "ares", kind: "family" },
+      { id: "phobos", kind: "family" },
     ],
   },
   {
@@ -11675,6 +11747,8 @@ const others: CharacterDraft[] = [
       { id: "green-goblin", kind: "family" },
       { id: "spider-man", kind: "ally" },
       { id: "mary-jane-watson", kind: "ally" },
+      { id: "liz-allan", kind: "family" },
+      { id: "normie-osborn", kind: "family" },
     ],
   },
   {
@@ -11892,6 +11966,8 @@ const others: CharacterDraft[] = [
     related: [
       { id: "thanos", kind: "family" },
       { id: "eternity", kind: "ally" },
+      { id: "mentor", kind: "family" },
+      { id: "sui-san", kind: "family" },
     ],
   },
   {
@@ -14054,6 +14130,7 @@ const laterAdditions: CharacterDraft[] = [
       { id: "iron-man", kind: "enemy" },
       { id: "winter-soldier", kind: "enemy" },
       { id: "falcon", kind: "enemy" },
+      { id: "heinrich-zemo", kind: "family" },
     ],
   },
 ];
@@ -15180,6 +15257,7 @@ const laterHeroes: CharacterDraft[] = [
       { id: "quake", kind: "ally" },
       { id: "phil-coulson", kind: "ally" },
       { id: "captain-marvel", kind: "ally" },
+      { id: "gabe-reyes", kind: "family" },
     ],
   },
   {
@@ -15343,6 +15421,7 @@ const laterHeroes: CharacterDraft[] = [
       { id: "sentry", kind: "enemy" },
       { id: "iron-man", kind: "ally" },
       { id: "green-goblin", kind: "ally" },
+      { id: "phobos", kind: "family" },
     ],
   },
   /* Named in full because Betsy holds the title now, and her form is /psylocke/captain-britain. */
@@ -15386,6 +15465,7 @@ const laterHeroes: CharacterDraft[] = [
       { id: "rachel-summers", kind: "ally" },
       { id: "mad-jim-jaspers", kind: "enemy" },
       { id: "black-knight", kind: "ally" },
+      { id: "meggan", kind: "family" },
     ],
   },
   {
@@ -15425,6 +15505,7 @@ const laterHeroes: CharacterDraft[] = [
       { id: "sabretooth", kind: "enemy" },
       { id: "winter-soldier", kind: "enemy" },
       { id: "green-goblin", kind: "ally" },
+      { id: "honey-badger", kind: "family" },
     ],
   },
   {
@@ -15770,7 +15851,7 @@ const laterHeroes: CharacterDraft[] = [
     id: "valeria-richards",
     nameEn: "Valeria Richards",
     nameAr: "فاليريا ريتشاردز",
-    aliases: ["Valeria Richards", "Valeria von Doom"],
+    aliases: ["Valeria Richards"],
     category: "hero",
     affiliation: ["Fantastic Four", "Fantastic Four: Family"],
     universe: ["mcu"],
@@ -16285,6 +16366,7 @@ const laterHeroes: CharacterDraft[] = [
       { id: "blade", kind: "enemy" },
       { id: "doctor-strange", kind: "enemy" },
       { id: "storm", kind: "enemy" },
+      { id: "lilith-drake", kind: "family" },
     ],
   },
   /* THE HOOD. The series and the comics give the cloak different makers, and
@@ -17358,6 +17440,7 @@ const smallScreen: CharacterDraft[] = [
     related: [
       { id: "colossus", kind: "family" },
       { id: "mirage", kind: "ally" },
+      { id: "mikhail-rasputin", kind: "family" },
     ],
   },
   {
@@ -20013,6 +20096,7 @@ const namedMutants: CharacterDraft[] = [
       { id: "professor-x", kind: "ally" },
       { id: "wolverine", kind: "ally" },
       { id: "captain-britain", kind: "family" },
+      { id: "meggan", kind: "family" },
     ],
   },
   {
@@ -20314,7 +20398,10 @@ const namedMutants: CharacterDraft[] = [
       en: "Banshee's daughter, with the same sonic scream and the same trouble deciding whether to be a hero because of him or in spite of him. She can fly on the sound she makes.",
       ar: "ابنة بانشي، ورثت عنه الصرخة الصوتية نفسها، وورثت معها حيرة لا تنتهي: أتكون بطلة بسببه أم رغمًا عنه؟ وتطير محمولة على الصوت الذي تطلقه.",
     },
-    related: [{ id: "banshee", kind: "family" }],
+    related: [
+      { id: "banshee", kind: "family" },
+      { id: "black-tom", kind: "family" },
+    ],
   },
   {
     id: "sunfire",
@@ -21949,7 +22036,10 @@ const abstractsBatch: CharacterDraft[] = [
       en: "An Eternal of Titan whose body was destroyed in an experiment and who reassembled as a being of pure energy with a hold over time. Thanos and Starfox are his grandsons.",
       ar: "أزليّ من تايتان دُمّر جسده في تجربة، فأعاد تجميع نفسه كيانًا من طاقة خالصة يملك سلطانًا على الزمن. وثانوس وستارفوكس حفيداه.",
     },
-    related: [{ id: "thanos", kind: "family" }],
+    related: [
+      { id: "thanos", kind: "family" },
+      { id: "mentor", kind: "family" },
+    ],
   },
   {
     id: "nemesis",
@@ -31690,6 +31780,7 @@ const squadVillains: CharacterDraft[] = [
     related: [
       { id: "thor", kind: "enemy" },
       { id: "skurge", kind: "ally" },
+      { id: "magni", kind: "family" },
     ],
   },
 ];
@@ -33271,8 +33362,8 @@ const missingNames: CharacterDraft[] = [
   },
   {
     id: "lilith",
-    nameEn: "Lilith",
-    nameAr: "ليليث",
+    nameEn: "Lilith (Mother of Demons)",
+    nameAr: "ليليث (أم الشياطين)",
     aliases: ["Lilith, Mother of All Demons"],
     category: "villain",
     affiliation: ["Magic"],
@@ -33459,6 +33550,1183 @@ const missingNames: CharacterDraft[] = [
       { id: "doctor-doom", kind: "family" },
       { id: "mephisto", kind: "enemy" },
       { id: "doctor-strange", kind: "ally" },
+    ],
+  },
+  /* The families of the best-known characters. */
+  {
+    id: "vanessa-fisk",
+    nameEn: "Vanessa Fisk",
+    nameAr: "فانيسا فيسك",
+    aliases: ["Vanessa Fisk", "Vanessa Marianna"],
+    category: "antivillain",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Runs an art gallery, and reads people", ar: "تدير معرضًا فنيًا وتجيد قراءة الناس" },
+      { en: "Knows who Wilson Fisk is, and stays", ar: "تعرف من هو ويلسون فيسك وتبقى معه" },
+      { en: "Gives the order when he cannot", ar: "تصدر الأمر حين يعجز هو عن إصداره" },
+      { en: "The one person the Kingpin listens to", ar: "الوحيدة التي يصغي إليها كينغ بن" },
+    ],
+    origin: {
+      en: "She was selling a painting when Wilson Fisk walked in and stared at it. She learned exactly what he does and married him anyway, and she is the only thing he is afraid to lose.",
+      ar: "كانت تبيع لوحة حين دخل ويلسون فيسك ووقف يحدّق فيها. عرفت حقيقة ما يفعله وتزوجته رغم ذلك، وهي الشيء الوحيد الذي يخشى خسارته.",
+    },
+    related: [
+      { id: "kingpin", kind: "family" },
+      { id: "daredevil", kind: "enemy" },
+    ],
+  },
+  {
+    id: "melina",
+    nameEn: "Melina Vostokoff",
+    nameAr: "ميلينا فوستوكوف",
+    aliases: ["Melina", "Melina Vostokoff"],
+    category: "antihero",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Went through the Red Room four times", ar: "مرّت بالغرفة الحمراء أربع مرات" },
+      { en: "A scientist who studies the mind", ar: "عالمة تدرس العقل" },
+      { en: "Fights and shoots like any Black Widow", ar: "تقاتل وترمي كأي أرملة سوداء" },
+      { en: "Trains pigs to obey a tablet", ar: "تدرّب خنازير تطيع جهازًا لوحيًا" },
+    ],
+    origin: {
+      en: "A Black Widow who spent three years in Ohio playing mother to two little girls, one of them Natasha. It was an assignment. None of the four of them ever quite got over it.",
+      ar: "أرملة سوداء قضت ثلاث سنوات في أوهايو تؤدي دور الأم لطفلتين، إحداهما ناتاشا. كانت مهمة، لكن أحدًا من الأربعة لم يتجاوزها تمامًا.",
+    },
+    related: [
+      { id: "black-widow", kind: "family" },
+      { id: "yelena-belova", kind: "family" },
+      { id: "red-guardian", kind: "family" },
+    ],
+  },
+  {
+    id: "jefferson-davis",
+    nameEn: "Jefferson Davis",
+    nameAr: "جيفرسون ديفيس",
+    aliases: ["Jefferson Davis", "Jeff Morales", "Jefferson Morales"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "A police officer in Brooklyn", ar: "شرطي في بروكلين" },
+      { en: "Trained with a gun and with his hands", ar: "مدرّب على السلاح وعلى القتال باليدين" },
+      { en: "Left crime behind when he was young", ar: "ترك الجريمة وراءه وهو شاب" },
+      { en: "Says \"I love you\" over the patrol speaker", ar: "يقول «أحبك» عبر مكبّر سيارة الدورية" },
+    ],
+    origin: {
+      en: "Miles Morales's father, a policeman who does not trust Spider-Man and has no idea who is under the mask. He and his brother Aaron grew up the same way and chose opposite lives.",
+      ar: "والد مايلز موراليس، شرطي لا يثق بسبايدر مان ولا يعرف من وراء القناع. نشأ هو وأخوه آرون معًا واختار كل منهما حياة عكس الآخر.",
+    },
+    related: [
+      { id: "miles-morales", kind: "family" },
+      { id: "prowler", kind: "family" },
+    ],
+  },
+  {
+    id: "rio-morales",
+    nameEn: "Rio Morales",
+    nameAr: "ريو موراليس",
+    aliases: ["Rio Morales"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "A nurse who keeps her head", ar: "ممرضة لا تفقد هدوءها" },
+      { en: "Knows when her son is lying", ar: "تعرف متى يكذب ابنها" },
+      { en: "Raises him in two languages", ar: "تربّيه بلغتين" },
+      { en: "Lets him go, and tells him to come home", ar: "تتركه يمضي وتوصيه أن يعود" },
+    ],
+    origin: {
+      en: "Miles Morales's mother, a Puerto Rican nurse in Brooklyn. Miles got her surname, and she can tell that he is hiding something long before he is ready to say it.",
+      ar: "والدة مايلز موراليس، ممرضة بورتوريكية في بروكلين. أخذ مايلز لقب عائلتها، وهي تدرك أنه يخفي شيئًا قبل أن يستعد لقوله بوقت طويل.",
+    },
+    related: [
+      { id: "miles-morales", kind: "family" },
+    ],
+  },
+  {
+    id: "laura-barton",
+    nameEn: "Laura Barton",
+    nameAr: "لورا بارتون",
+    aliases: ["Laura Barton"],
+    /* On screen but in no TMDB credit. */
+    alsoIn: ["avengers-endgame"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Keeps a home the Avengers can hide in", ar: "تحفظ بيتًا يختبئ فيه المنتقمون" },
+      { en: "Speaks German, and asks good questions", ar: "تتحدث الألمانية وتجيد طرح الأسئلة" },
+      { en: "Raises three children on a farm", ar: "تربّي ثلاثة أطفال في مزرعة" },
+      { en: "Knows when Clint needs to be out there", ar: "تعرف متى يجب أن يكون كلينت هناك" },
+    ],
+    origin: {
+      en: "Hawkeye's wife, and for years his best-kept secret. The Avengers learned that she existed on the day they had nowhere else to go.",
+      ar: "زوجة هوك آي، وسرّه المحفوظ سنوات طويلة. لم يعلم المنتقمون بوجودها إلا يوم لم يبق لهم مكان آخر يلجؤون إليه.",
+    },
+    related: [
+      { id: "hawkeye", kind: "family" },
+      { id: "black-widow", kind: "ally" },
+    ],
+  },
+  {
+    id: "meredith-quill",
+    nameEn: "Meredith Quill",
+    nameAr: "ميريديث كويل",
+    aliases: ["Meredith Quill"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Made the tape her son still plays", ar: "سجّلت الشريط الذي ما زال ابنها يشغّله" },
+      { en: "Told him his father was an angel", ar: "أخبرته أن والده ملاك" },
+      { en: "Raised him alone in Missouri", ar: "ربّته وحدها في ميزوري" },
+      { en: "Called him her little Star-Lord", ar: "كانت تناديه ستار لورد الصغير" },
+    ],
+    origin: {
+      en: "Star-Lord's mother. She fell for a stranger from the stars, and she left her son a tape of her favourite songs and the name he goes by.",
+      ar: "والدة ستار لورد. أحبت غريبًا قادمًا من النجوم، وتركت لابنها شريطًا بأغانيها المفضلة والاسم الذي يُعرف به.",
+    },
+    related: [
+      { id: "star-lord", kind: "family" },
+      { id: "ego", kind: "family" },
+    ],
+  },
+  {
+    id: "maria-stark",
+    nameEn: "Maria Stark",
+    nameAr: "ماريا ستارك",
+    aliases: ["Maria Stark"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Plays the piano", ar: "تعزف على البيانو" },
+      { en: "Keeps peace between her husband and her son", ar: "تُصلح بين زوجها وابنها" },
+      { en: "A charity foundation carries her name", ar: "مؤسسة خيرية تحمل اسمها" },
+      { en: "The last kind word Tony had at home", ar: "آخر كلمة طيبة سمعها توني في بيته" },
+    ],
+    origin: {
+      en: "Tony Stark's mother. He was rude to his father the last time he saw them both, and he built a machine years later just to say goodbye to her properly.",
+      ar: "والدة توني ستارك. كان فظًا مع والده آخر مرة رآهما فيها، وبعد سنوات بنى آلة لا لشيء إلا ليودّعها كما يجب.",
+    },
+    related: [
+      { id: "iron-man", kind: "family" },
+      { id: "howard-stark", kind: "family" },
+    ],
+  },
+  {
+    id: "sarah-wilson",
+    nameEn: "Sarah Wilson",
+    nameAr: "سارة ويلسون",
+    aliases: ["Sarah Wilson"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Runs the family's seafood business", ar: "تدير تجارة العائلة في المأكولات البحرية" },
+      { en: "Feeds half the neighbourhood", ar: "تُطعم نصف الحي" },
+      { en: "Raises two boys on her own", ar: "تربّي ولدين وحدها" },
+      { en: "Tells Captain America when he is wrong", ar: "تقول لكابتن أمريكا متى يخطئ" },
+    ],
+    origin: {
+      en: "Sam Wilson's sister, who kept the boat and the business afloat in Louisiana while he was off being the Falcon. She was not sure the country deserved him with that shield.",
+      ar: "شقيقة سام ويلسون، أبقت القارب والعمل قائمين في لويزيانا بينما كان هو الصقر. ولم تكن واثقة أن البلاد تستحقه وهو يحمل ذلك الدرع.",
+    },
+    related: [
+      { id: "falcon", kind: "family" },
+    ],
+  },
+  {
+    id: "jack-murdock",
+    nameEn: "Jack Murdock",
+    nameAr: "جاك مردوك",
+    aliases: ["Jack Murdock"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "A boxer who can take any punch", ar: "ملاكم يتحمّل أي لكمة" },
+      { en: "Gets up again, every time", ar: "ينهض من جديد في كل مرة" },
+      { en: "Fixed fights to pay the rent", ar: "باع نزالات ليدفع الإيجار" },
+      { en: "Made his son study instead of fight", ar: "جعل ابنه يدرس بدل أن يقاتل" },
+    ],
+    origin: {
+      en: "\"Battlin' Jack\" was a boxer in Hell's Kitchen who raised a blind son alone. He was paid to lose one last fight. He won it, so that Matt could hear the crowd cheer for him.",
+      ar: "«جاك المقاتل» ملاكم من هيلز كيتشن ربّى وحده ابنًا كفيفًا. دُفع له ليخسر نزالًا أخيرًا، ففاز به كي يسمع مات الجمهور يهتف لوالده.",
+    },
+    related: [
+      { id: "daredevil", kind: "family" },
+    ],
+  },
+  {
+    id: "muneeba-khan",
+    nameEn: "Muneeba Khan",
+    nameAr: "منيبة خان",
+    aliases: ["Muneeba Khan", "Muneeba"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Sews a costume better than any lab", ar: "تخيط زيًّا أفضل من أي مختبر" },
+      { en: "Can silence a room with one look", ar: "تُسكت غرفة كاملة بنظرة" },
+      { en: "Faces down Nick Fury for her daughter", ar: "تواجه نيك فيوري من أجل ابنتها" },
+      { en: "Left Karachi and built a new life", ar: "تركت كراتشي وبنت حياة جديدة" },
+    ],
+    origin: {
+      en: "Kamala Khan's mother. She spent years trying to keep her daughter's head out of the clouds, and then sewed her the costume to fly in.",
+      ar: "والدة كامالا خان. أمضت سنوات تحاول إبقاء رأس ابنتها بعيدًا عن الغيوم، ثم خاطت لها الزي الذي ستحلّق به.",
+    },
+    related: [
+      { id: "ms-marvel", kind: "family" },
+      { id: "captain-marvel", kind: "ally" },
+    ],
+  },
+  {
+    id: "yusuf-khan",
+    nameEn: "Yusuf Khan",
+    nameAr: "يوسف خان",
+    aliases: ["Yusuf Khan", "Yusuf"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Gives the right advice at the right time", ar: "يقدّم النصيحة الصحيحة في وقتها" },
+      { en: "Works long hours for his family", ar: "يعمل ساعات طويلة من أجل عائلته" },
+      { en: "Wears a Hulk suit with no shame at all", ar: "يرتدي زي هالك بلا أي حرج" },
+      { en: "Gave Kamala her name's meaning", ar: "علّم كامالا معنى اسمها" },
+    ],
+    origin: {
+      en: "Kamala Khan's father, a warm man with a bad joke for every occasion. He is the one who tells her what her name means, on the night she needs it most.",
+      ar: "والد كامالا خان، رجل دافئ لديه نكتة سيئة لكل مناسبة. هو من يخبرها بمعنى اسمها في الليلة التي كانت أحوج ما تكون إليه.",
+    },
+    related: [
+      { id: "ms-marvel", kind: "family" },
+    ],
+  },
+  {
+    id: "laufey",
+    nameEn: "Laufey",
+    nameAr: "لوفي",
+    aliases: ["Laufey", "King Laufey"],
+    category: "villain",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Frost Giant",
+    powers: [
+      { en: "King of the Frost Giants of Jotunheim", ar: "ملك عمالقة الصقيع في يوتنهايم" },
+      { en: "Freezes whatever he touches", ar: "يجمّد كل ما يلمسه" },
+      { en: "Shapes ice into blades", ar: "يشكّل من الجليد نصالًا" },
+      { en: "Carried a weapon that could freeze a world", ar: "حمل سلاحًا يجمّد عالمًا بأكمله" },
+      { en: "Took Odin's eye in battle", ar: "انتزع عين أودين في المعركة" },
+    ],
+    origin: {
+      en: "He led the Frost Giants to Earth, and Odin stopped him there and took the source of his power. He has sat in the ruins of Jotunheim ever since, waiting for a door to open.",
+      ar: "قاد عمالقة الصقيع إلى الأرض فأوقفه أودين هناك وأخذ مصدر قوته. ومنذ ذلك الحين يجلس بين أطلال يوتنهايم منتظرًا أن يُفتح له باب.",
+    },
+    related: [
+      { id: "loki", kind: "family" },
+      { id: "odin", kind: "enemy" },
+      { id: "thor", kind: "enemy" },
+    ],
+  },
+  {
+    id: "bor",
+    nameEn: "Bor",
+    nameAr: "بور",
+    aliases: ["Bor"],
+    category: "antihero",
+    affiliation: ["Asgard", "Gods"],
+    universe: ["mcu"],
+    species: "Asgardian",
+    powers: [
+      { en: "King of Asgard before Odin", ar: "ملك أسغارد قبل أودين" },
+      { en: "Beat the Dark Elves five thousand years ago", ar: "هزم الجان المظلمين قبل خمسة آلاف عام" },
+      { en: "Hid the Aether where nobody would look", ar: "أخفى الأيثر حيث لن يبحث أحد" },
+      { en: "Strong enough to trade blows with Thor", ar: "قوي بما يكفي ليبادل ثور الضربات" },
+      { en: "Hates magic, and trusts only war", ar: "يكره السحر ولا يثق إلا بالحرب" },
+    ],
+    origin: {
+      en: "Odin's father and Thor's grandfather. He buried the Aether so deep that it stayed lost for five thousand years. In the comics he came back once, out of his mind, and it took everything Thor had to stop him.",
+      ar: "والد أودين وجد ثور. دفن الأيثر عميقًا حتى ظل مفقودًا خمسة آلاف عام. وفي القصص المصوّرة عاد مرة وقد فقد عقله، واحتاج ثور إلى كل قوته ليوقفه.",
+    },
+    related: [
+      { id: "odin", kind: "family" },
+      { id: "thor", kind: "family" },
+      { id: "malekith", kind: "enemy" },
+    ],
+  },
+  {
+    id: "franklin-storm",
+    nameEn: "Franklin Storm",
+    nameAr: "فرانكلين ستورم",
+    aliases: ["Franklin Storm", "Dr. Franklin Storm"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["fox"],
+    species: "Human",
+    powers: [
+      { en: "One of the best surgeons in the country", ar: "من أمهر الجراحين في البلاد" },
+      { en: "Runs the Baxter Foundation in one film", ar: "يدير مؤسسة باكستر في أحد الأفلام" },
+      { en: "Threw himself on a bomb for his children", ar: "ألقى بنفسه على قنبلة ليحمي أبناءه" },
+    ],
+    origin: {
+      en: "The father of Sue and Johnny Storm. In the comics he was a gifted surgeon who lost his way after his wife died, and found it again in his last minute. In the 2015 film he is the scientist who brings the team together.",
+      ar: "والد سو وجوني ستورم. في القصص المصوّرة جرّاح موهوب ضلّ طريقه بعد موت زوجته ووجده في دقيقته الأخيرة. وفي فيلم 2015 هو العالم الذي يجمع الفريق.",
+    },
+    related: [
+      { id: "invisible-woman", kind: "family" },
+      { id: "human-torch", kind: "family" },
+    ],
+  },
+  {
+    id: "magda",
+    nameEn: "Magda",
+    nameAr: "ماغدا",
+    aliases: ["Magda", "Magda Eisenhardt"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["fox"],
+    species: "Human",
+    powers: [
+      { en: "Survived the camps", ar: "نجت من المعسكرات" },
+      { en: "Walked out of Auschwitz beside Magneto", ar: "خرجت من أوشفيتز إلى جانب ماغنيتو" },
+      { en: "Fled the moment she saw what he could do", ar: "هربت لحظة رأت ما يقدر عليه" },
+    ],
+    origin: {
+      en: "The woman Magneto loved before he had that name. They escaped Auschwitz together and had a daughter, and what he did on the night they lost her drove Magda away for good.",
+      ar: "المرأة التي أحبها ماغنيتو قبل أن يحمل ذلك الاسم. هربا معًا من أوشفيتز ورُزقا بابنة، وما فعله ليلة فقداها أبعد ماغدا عنه إلى الأبد.",
+    },
+    related: [
+      { id: "magneto", kind: "family" },
+    ],
+  },
+  {
+    id: "liz-allan",
+    nameEn: "Liz Allan",
+    nameAr: "ليز آلان",
+    aliases: ["Liz Allan", "Liz Allen", "Elizabeth Allan"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "Runs the company Norman Osborn left behind", ar: "تدير الشركة التي خلّفها نورمان أوزبورن" },
+      { en: "Went to school with Peter Parker", ar: "زميلة بيتر باركر في المدرسة" },
+      { en: "Protects her son from his own family", ar: "تحمي ابنها من عائلته نفسها" },
+      { en: "Once wore a symbiote called Misery", ar: "ارتدت مرة سيمبيوت يُدعى ميزري" },
+    ],
+    origin: {
+      en: "The popular girl in Peter Parker's class who turned out to be a good friend. She married Harry Osborn, and now she runs his father's company and tries to keep the goblins away from her son.",
+      ar: "الفتاة المحبوبة في صف بيتر باركر التي تبيّن أنها صديقة وفية. تزوجت هاري أوزبورن، وهي اليوم تدير شركة والده وتحاول إبعاد الغوبلن عن ابنها.",
+    },
+    related: [
+      { id: "harry-osborn", kind: "family" },
+      { id: "spider-man", kind: "ally" },
+      { id: "green-goblin", kind: "enemy" },
+    ],
+  },
+  {
+    id: "maria-castle",
+    nameEn: "Maria Castle",
+    nameAr: "ماريا كاسل",
+    aliases: ["Maria Castle"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Asked Frank to play a different song", ar: "طلبت من فرانك أن يعزف أغنية أخرى" },
+      { en: "Held the family together through his tours", ar: "حافظت على العائلة أثناء غيابه في الحرب" },
+      { en: "The voice he still hears in the morning", ar: "الصوت الذي ما زال يسمعه كل صباح" },
+    ],
+    origin: {
+      en: "Frank Castle's wife, and the mother of his two children. Everything the Punisher does starts with the afternoon he lost them in the park.",
+      ar: "زوجة فرانك كاسل وأم طفليه. كل ما يفعله المعاقب يبدأ من ذلك العصر الذي فقدهم فيه في الحديقة.",
+    },
+    related: [
+      { id: "punisher", kind: "family" },
+    ],
+  },
+  {
+    id: "black-tom",
+    nameEn: "Black Tom Cassidy",
+    nameAr: "بلاك توم كاسيدي",
+    aliases: ["Black Tom", "Black Tom Cassidy", "Tom Cassidy"],
+    category: "villain",
+    affiliation: [],
+    universe: ["fox"],
+    species: "Mutant",
+    powers: [
+      { en: "Fires blasts through anything wooden", ar: "يطلق دفقات طاقة عبر أي شيء خشبي" },
+      { en: "Commands plants, and can become one", ar: "يتحكم في النباتات ويمكنه أن يصير واحدة منها" },
+      { en: "Never without his shillelagh", ar: "لا تفارقه عصاه الإيرلندية" },
+      { en: "Juggernaut's best friend and partner", ar: "أقرب أصدقاء جاغرنوت وشريكه" },
+      { en: "Immune to his cousin's sonic scream", ar: "محصّن ضد صرخة ابن عمه الصوتية" },
+    ],
+    origin: {
+      en: "Banshee's cousin, who gambled away the family castle and then lost the woman they both loved to him. He raised Banshee's daughter in secret, and the only person he has never betrayed is Juggernaut.",
+      ar: "ابن عم بانشي، خسر قلعة العائلة في القمار ثم خسر أمامه المرأة التي أحبها كلاهما. ربّى ابنة بانشي سرًا، والشخص الوحيد الذي لم يخنه يومًا هو جاغرنوت.",
+    },
+    related: [
+      { id: "banshee", kind: "family" },
+      { id: "siryn", kind: "family" },
+      { id: "juggernaut", kind: "ally" },
+    ],
+  },
+  {
+    id: "eleanor-bishop",
+    nameEn: "Eleanor Bishop",
+    nameAr: "إليانور بيشوب",
+    aliases: ["Eleanor Bishop"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Runs a private security company", ar: "تدير شركة أمن خاصة" },
+      { en: "Paid for every lesson Kate ever took", ar: "دفعت ثمن كل درس تلقّته كيت" },
+      { en: "Can talk her way out of most rooms", ar: "تخرج بالكلام من معظم المآزق" },
+      { en: "Would do anything to keep Kate safe", ar: "تفعل أي شيء لتبقى كيت آمنة" },
+    ],
+    origin: {
+      en: "Kate Bishop's mother, who rebuilt their life from nothing after the Battle of New York. She would like her daughter to stop jumping off things with a bow.",
+      ar: "والدة كيت بيشوب، أعادت بناء حياتهما من الصفر بعد معركة نيويورك. وتتمنى لو تكفّ ابنتها عن القفز من الأماكن العالية ومعها قوس.",
+    },
+    related: [
+      { id: "kate-bishop", kind: "family" },
+    ],
+  },
+  {
+    id: "gabe-reyes",
+    nameEn: "Gabe Reyes",
+    nameAr: "غيب رييس",
+    aliases: ["Gabe Reyes", "Gabriel Reyes"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["marvel-tv"],
+    species: "Human",
+    powers: [
+      { en: "The reason Ghost Rider holds back", ar: "السبب الذي يجعل غوست رايدر يتمالك نفسه" },
+      { en: "The best student in his class", ar: "أفضل طالب في صفه" },
+      { en: "Sees through his brother's stories", ar: "يكشف حكايات أخيه المختلقة" },
+    ],
+    origin: {
+      en: "Robbie Reyes's younger brother, who uses a wheelchair. Robbie works, lies and drives a haunted car so that Gabe can have an ordinary life, and Gabe would rather have the truth.",
+      ar: "الأخ الأصغر لروبي رييس، يستخدم كرسيًا متحركًا. يعمل روبي ويكذب ويقود سيارة مسكونة كي يعيش غيب حياة عادية، وغيب يفضّل أن يعرف الحقيقة.",
+    },
+    related: [
+      { id: "robbie-reyes", kind: "family" },
+    ],
+  },
+  {
+    id: "william-lopez",
+    nameEn: "William Lopez",
+    nameAr: "ويليام لوبيز",
+    aliases: ["William Lopez"],
+    category: "villain",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Led the Tracksuit Mafia", ar: "قاد مافيا البدلات الرياضية" },
+      { en: "Taught Maya to fight by watching", ar: "علّم مايا أن تقاتل بالمراقبة" },
+      { en: "Told her stories of dragons, in sign", ar: "روى لها حكايات التنانين بلغة الإشارة" },
+    ],
+    origin: {
+      en: "Echo's father, who ran a crew for the Kingpin and loved his daughter more than any of it. She has spent her life looking for whoever took him from her.",
+      ar: "والد إيكو، أدار عصابة لحساب كينغ بن وأحب ابنته أكثر من كل ذلك. وقد أمضت حياتها تبحث عمّن أخذه منها.",
+    },
+    related: [
+      { id: "echo", kind: "family" },
+      { id: "kingpin", kind: "ally" },
+    ],
+  },
+  {
+    id: "heinrich-zemo",
+    nameEn: "Heinrich Zemo",
+    nameAr: "هاينريش زيمو",
+    aliases: ["Heinrich Zemo", "Baron Heinrich Zemo"],
+    category: "villain",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "Invented an adhesive nothing can break", ar: "اخترع لاصقًا لا يكسره شيء" },
+      { en: "One of the finest minds of the Nazi war", ar: "من ألمع عقول الحرب النازية" },
+      { en: "A trained swordsman and marksman", ar: "مبارز ورامٍ مدرّب" },
+      { en: "Cannot take his own mask off", ar: "لا يستطيع نزع قناعه" },
+    ],
+    origin: {
+      en: "The first Baron Zemo to face Captain America. Cap's shield burst a vat of his own glue over his face, and the hood has been stuck there ever since. His son Helmut inherited the title and the grudge.",
+      ar: "أول بارون زيمو واجه كابتن أمريكا. حطّم درع كاب خزانًا من لاصقه فوق وجهه، فالتصق القناع به إلى الأبد. وورث ابنه هيلموت اللقب والثأر معًا.",
+    },
+    related: [
+      { id: "zemo", kind: "family" },
+      { id: "captain-america", kind: "enemy" },
+      { id: "winter-soldier", kind: "enemy" },
+    ],
+  },
+  {
+    id: "shriek",
+    nameEn: "Shriek",
+    nameAr: "شريك",
+    aliases: ["Shriek", "Frances Barrison", "Frances Louise Barrison"],
+    category: "villain",
+    affiliation: [],
+    universe: ["sony"],
+    species: "Mutant",
+    powers: [
+      { en: "Screams hard enough to break walls", ar: "تصرخ بقوة تهدم الجدران" },
+      { en: "Brings out the worst in a whole city", ar: "تُخرج أسوأ ما في مدينة كاملة" },
+      { en: "Flies on her own sound", ar: "تطير على موجات صوتها" },
+      { en: "Shapes sound into solid blasts", ar: "تحوّل الصوت إلى ضربات صلبة" },
+      { en: "Her voice hurts symbiotes, his included", ar: "صوتها يؤذي السيمبيوت، ومنهم سيمبيوت كارنيج" },
+    ],
+    origin: {
+      en: "The love of Cletus Kasady's life. She was locked away for her voice, and when Carnage broke her out the two of them gathered a family of monsters and called themselves its mother and father.",
+      ar: "حب حياة كليتوس كاسادي. حُبست بسبب صوتها، وحين حررها كارنيج جمعا عائلة من الوحوش وسمّيا نفسيهما أمها وأباها.",
+    },
+    related: [
+      { id: "carnage", kind: "family" },
+      { id: "venom", kind: "enemy" },
+      { id: "spider-man", kind: "enemy" },
+    ],
+  },
+  {
+    id: "mary-parker",
+    nameEn: "Mary Parker",
+    nameAr: "ماري باركر",
+    aliases: ["Mary Parker"],
+    category: "supporting",
+    affiliation: ["CIA"],
+    universe: ["sony", "animation"],
+    species: "Human",
+    powers: [
+      { en: "Worked as a spy with her husband", ar: "عملت جاسوسة مع زوجها" },
+      { en: "Speaks several languages", ar: "تتحدث عدة لغات" },
+      { en: "Left her son with the people she trusted", ar: "تركت ابنها عند من تثق بهم" },
+    ],
+    origin: {
+      en: "Peter Parker's mother. She and Richard went on one last assignment and left the boy with May and Ben for a few days, and that turned into the rest of his childhood.",
+      ar: "والدة بيتر باركر. ذهبت مع ريتشارد في مهمة أخيرة وتركا الصبي عند ماي وبن بضعة أيام، فصارت تلك الأيام بقية طفولته.",
+    },
+    related: [
+      { id: "spider-man", kind: "family" },
+      { id: "richard-parker", kind: "family" },
+    ],
+  },
+  {
+    id: "azari",
+    nameEn: "Azari",
+    nameAr: "أزاري",
+    aliases: ["Azari"],
+    category: "hero",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Mutant",
+    powers: [
+      { en: "His father's speed and claws", ar: "سرعة والده ومخالبه" },
+      { en: "His mother's lightning", ar: "وبرق والدته" },
+      { en: "Sees and hears like a panther", ar: "يرى ويسمع كالنمر" },
+      { en: "Thinks before the others jump", ar: "يفكر قبل أن يقفز الآخرون" },
+    ],
+    origin: {
+      en: "The son of the Black Panther and Storm. Tony Stark raised him in hiding with the other children of the Avengers, and he is the careful one who usually ends up following them anyway.",
+      ar: "ابن بلاك بانثر وستورم. ربّاه توني ستارك في مخبأ مع بقية أبناء المنتقمين، وهو الحذِر بينهم الذي ينتهي به الأمر لاحقًا بهم.",
+    },
+    related: [
+      { id: "black-panther", kind: "family" },
+      { id: "storm", kind: "family" },
+      { id: "torunn", kind: "ally" },
+      { id: "ultron", kind: "enemy" },
+    ],
+  },
+  {
+    id: "balder",
+    nameEn: "Balder the Brave",
+    nameAr: "بالدر الشجاع",
+    aliases: ["Balder", "Balder the Brave"],
+    category: "hero",
+    affiliation: ["Asgard", "Gods"],
+    universe: ["animation"],
+    species: "Asgardian",
+    powers: [
+      { en: "No weapon can hurt him but mistletoe", ar: "لا يؤذيه سلاح إلا الهدال" },
+      { en: "Lifts fifty tons", ar: "يرفع خمسين طنًا" },
+      { en: "Can cut a bullet out of the air", ar: "يصدّ رصاصة بسيفه في الهواء" },
+      { en: "Shines with the light of a god", ar: "يشعّ بنور إله" },
+      { en: "Has ruled Asgard in Thor's place", ar: "حكم أسغارد مكان ثور" },
+    ],
+    origin: {
+      en: "Thor's half-brother and closest friend, and the one god everybody in Asgard likes. It was foretold that his death would begin Ragnarok, so Odin and Frigga made sure that almost nothing could kill him.",
+      ar: "أخو ثور غير الشقيق وأقرب أصدقائه، والإله الذي يحبه كل من في أسغارد. قالت النبوءة إن موته سيبدأ راغناروك، فحرص أودين وفريغا على ألا يقتله شيء تقريبًا.",
+    },
+    related: [
+      { id: "thor", kind: "family" },
+      { id: "odin", kind: "family" },
+      { id: "karnilla", kind: "ally" },
+      { id: "loki", kind: "enemy" },
+    ],
+  },
+  {
+    id: "normie-osborn",
+    nameEn: "Normie Osborn",
+    nameAr: "نورمي أوزبورن",
+    aliases: ["Normie Osborn", "Norman Harold Osborn"],
+    category: "antihero",
+    affiliation: ["Symbiotes"],
+    universe: ["animation"],
+    species: "Symbiote",
+    symbioteClass: "lineage",
+    powers: [
+      { en: "Red Goblin, with a symbiote named Rascal", ar: "الغوبلن الأحمر بسيمبيوت اسمه راسكال" },
+      { en: "Throws bombs grown from living matter", ar: "يرمي قنابل تنمو من مادة حية" },
+      { en: "Climbs, glides and heals", ar: "يتسلق وينزلق في الهواء ويتعافى" },
+      { en: "Still a schoolboy underneath", ar: "ما زال تلميذًا تحت كل ذلك" },
+    ],
+    origin: {
+      en: "Harry Osborn's son and Norman's grandson. The boy grew up hearing what the name Osborn does to people, and then a piece of Carnage chose him.",
+      ar: "ابن هاري أوزبورن وحفيد نورمان. نشأ الصبي يسمع ما يفعله اسم أوزبورن بالناس، ثم اختارته قطعة من كارنيج.",
+    },
+    related: [
+      { id: "harry-osborn", kind: "family" },
+      { id: "green-goblin", kind: "family" },
+      { id: "liz-allan", kind: "family" },
+      { id: "dylan-brock", kind: "ally" },
+    ],
+  },
+  {
+    id: "sin",
+    nameEn: "Sin",
+    nameAr: "سين",
+    aliases: ["Sinthea Shmidt"],
+    category: "villain",
+    affiliation: ["HYDRA"],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "Trained from birth to be her father's heir", ar: "دُرّبت منذ ولادتها لترث والدها" },
+      { en: "Shoots, fights and enjoys both", ar: "ترمي وتقاتل وتستمتع بالأمرين" },
+      { en: "Lifted the hammer of the Serpent's general", ar: "رفعت مطرقة قائدة جيش الأفعى" },
+      { en: "Has led HYDRA in her father's place", ar: "قادت هايدرا مكان والدها" },
+    ],
+    origin: {
+      en: "The Red Skull's daughter. He wanted a son and nearly killed her for it, then raised her to hate everything he hated. She became worse than he had asked for.",
+      ar: "ابنة الجمجمة الحمراء. أراد ابنًا وكاد يقتلها لأنها بنت، ثم ربّاها على كره كل ما يكرهه. فصارت أسوأ مما طلب.",
+    },
+    related: [
+      { id: "red-skull", kind: "family" },
+      { id: "crossbones", kind: "ally" },
+      { id: "captain-america", kind: "enemy" },
+    ],
+  },
+  {
+    id: "mentor",
+    nameEn: "Mentor (A'Lars)",
+    nameAr: "مينتور (ألارس)",
+    aliases: ["A'Lars"],
+    category: "supporting",
+    affiliation: ["Titans", "Eternals"],
+    universe: ["legacy"],
+    species: "Eternal",
+    powers: [
+      { en: "Rebuilt a dead moon into a paradise", ar: "أعاد بناء قمر ميت حتى صار جنة" },
+      { en: "Lives almost forever", ar: "يعيش إلى الأبد تقريبًا" },
+      { en: "One of the greatest scientists alive", ar: "من أعظم العلماء الأحياء" },
+      { en: "Fires cosmic energy", ar: "يطلق طاقة كونية" },
+      { en: "Grows back what he loses", ar: "ينمو له ما يفقده من جسده" },
+    ],
+    origin: {
+      en: "Thanos's father, the Eternal who left Earth so that his people would not go to war over who should rule. He brought life back to Titan, and his own son destroyed it.",
+      ar: "والد ثانوس، الأبدي الذي غادر الأرض كي لا يتقاتل قومه على الحكم. أعاد الحياة إلى تايتان، فدمّرها ابنه.",
+    },
+    related: [
+      { id: "thanos", kind: "family" },
+      { id: "starfox", kind: "family" },
+      { id: "sui-san", kind: "family" },
+      { id: "kronos", kind: "family" },
+    ],
+  },
+  {
+    id: "sui-san",
+    nameEn: "Sui-San",
+    nameAr: "سوي-سان",
+    aliases: ["Sui-San"],
+    category: "supporting",
+    affiliation: ["Titans", "Eternals"],
+    universe: ["legacy"],
+    species: "Eternal",
+    powers: [
+      { en: "Lives almost forever, like all her people", ar: "تعيش إلى الأبد تقريبًا ككل قومها" },
+      { en: "A soldier in the first Eternal war", ar: "جندية في أولى حروب الأبديين" },
+      { en: "Saw what Thanos was at first sight", ar: "أدركت حقيقة ثانوس من أول نظرة" },
+    ],
+    origin: {
+      en: "Thanos's mother. She looked at her newborn son, saw death looking back, and tried to kill him. Nobody believed her until it was too late.",
+      ar: "والدة ثانوس. نظرت إلى مولودها فرأت الموت ينظر إليها وحاولت قتله. ولم يصدّقها أحد حتى فات الأوان.",
+    },
+    related: [
+      { id: "thanos", kind: "family" },
+      { id: "starfox", kind: "family" },
+    ],
+  },
+  {
+    id: "mikhail-rasputin",
+    nameEn: "Mikhail Rasputin",
+    nameAr: "ميخائيل راسبوتين",
+    aliases: ["Mikhail Rasputin"],
+    category: "villain",
+    affiliation: [],
+    universe: ["fox"],
+    species: "Mutant",
+    mutantClass: "alpha",
+    powers: [
+      { en: "Bends space, and tears holes in it", ar: "يثني الفضاء ويمزّق فيه ثغرات" },
+      { en: "Reshapes matter, people included", ar: "يعيد تشكيل المادة، والبشر منها" },
+      { en: "Teleports himself and whole crowds", ar: "ينقل نفسه وحشودًا كاملة آنيًا" },
+      { en: "Travels between dimensions", ar: "يتنقل بين الأبعاد" },
+      { en: "Heals his own wounds by rewriting them", ar: "يشفي جراحه بإعادة كتابتها" },
+    ],
+    origin: {
+      en: "Colossus and Magik's older brother, a cosmonaut whom the Soviet Union declared dead. He had opened a door to another dimension, and he came back from it powerful and badly broken.",
+      ar: "الأخ الأكبر لكولوسوس وماجيك، رائد فضاء أعلن الاتحاد السوفييتي موته. كان قد فتح بابًا إلى بُعد آخر، وعاد منه قويًا ومحطّمًا.",
+    },
+    related: [
+      { id: "colossus", kind: "family" },
+      { id: "magik", kind: "family" },
+    ],
+  },
+  {
+    id: "honey-badger",
+    nameEn: "Honey Badger (Gabby Kinney)",
+    nameAr: "هوني بادجر (غابي كيني)",
+    aliases: ["Gabby Kinney", "Honey Badger", "Gabrielle Kinney"],
+    category: "hero",
+    affiliation: ["X-Men"],
+    universe: ["fox"],
+    species: "Clone",
+    powers: [
+      { en: "Heals from almost anything", ar: "تتعافى من أي شيء تقريبًا" },
+      { en: "One claw in each hand", ar: "مخلب واحد في كل يد" },
+      { en: "Feels no pain at all", ar: "لا تشعر بالألم إطلاقًا" },
+      { en: "Keeps a real wolverine as a pet", ar: "تربّي حيوان شرِه حقيقيًا أليفًا" },
+    ],
+    origin: {
+      en: "The youngest of Laura Kinney's clones, made to be a bodyguard nobody would miss. Laura took her home as a sister, and Gabby became the cheerful one in the Wolverine family.",
+      ar: "أصغر نسخ لورا كيني، صُنعت لتكون حارسة لا يفتقدها أحد. أخذتها لورا إلى بيتها أختًا لها، فصارت غابي المرحة في عائلة وولفرين.",
+    },
+    related: [
+      { id: "x-23", kind: "family" },
+      { id: "wolverine", kind: "family" },
+      { id: "daken", kind: "family" },
+    ],
+  },
+  {
+    id: "magni",
+    nameEn: "Magni",
+    nameAr: "ماغني",
+    aliases: ["Magni", "Magni Thorson"],
+    category: "hero",
+    affiliation: ["Asgard", "Gods"],
+    universe: ["legacy"],
+    species: "Asgardian",
+    powers: [
+      { en: "Asgard's god of strength", ar: "إله القوة في أسغارد" },
+      { en: "Lifts a hundred tons and far more", ar: "يرفع مئة طن وأكثر بكثير" },
+      { en: "Lifted Mjolnir by strength alone", ar: "رفع ميولنير بقوته وحدها" },
+      { en: "Wields his father's hammer and storms", ar: "يحمل مطرقة والده وعواصفه" },
+      { en: "Heals quickly and lives for ages", ar: "يتعافى سريعًا ويعيش دهورًا" },
+    ],
+    origin: {
+      en: "The son of Thor and the Enchantress, from a future in which Thor rules the Earth. He grew up as its prince, and he was the first to tell his father that it had gone wrong.",
+      ar: "ابن ثور والساحرة، من مستقبل يحكم فيه ثور الأرض. نشأ أميرًا لها، وكان أول من قال لوالده إن الأمر ساء.",
+    },
+    related: [
+      { id: "thor", kind: "family" },
+      { id: "enchantress", kind: "family" },
+      { id: "loki", kind: "enemy" },
+    ],
+  },
+  {
+    id: "genesis",
+    nameEn: "Genesis",
+    nameAr: "جينيسيس",
+    aliases: ["Genesis of Arakko"],
+    category: "villain",
+    affiliation: [],
+    universe: ["fox"],
+    species: "Mutant",
+    mutantClass: "omega",
+    powers: [
+      { en: "Commands every plant and fungus near her", ar: "تأمر كل نبات وفطر حولها" },
+      { en: "An Omega-level mutant", ar: "متحولة من مستوى أوميغا" },
+      { en: "Has fought a war for thousands of years", ar: "خاضت حربًا آلاف السنين" },
+      { en: "Defeated the bearer of Annihilation's helm", ar: "هزمت حامل خوذة أنيهيليشن" },
+      { en: "Judged fitter to lead than Apocalypse", ar: "عُدّت أجدر بالقيادة من أبوكاليبس" },
+    ],
+    origin: {
+      en: "Apocalypse's wife, and the mother of the first four Horsemen. She stayed behind to hold the line against an army of demons while he kept the rest of mutantkind safe, and the war lasted longer than history.",
+      ar: "زوجة أبوكاليبس وأم الفرسان الأربعة الأوائل. بقيت لتصدّ جيشًا من الشياطين بينما حفظ هو بقية المتحولين، وطالت الحرب أكثر من التاريخ نفسه.",
+    },
+    related: [
+      { id: "apocalypse", kind: "family" },
+      { id: "storm", kind: "enemy" },
+    ],
+  },
+  {
+    id: "lyra",
+    nameEn: "Lyra",
+    nameAr: "ليرا",
+    aliases: ["Lyra"],
+    category: "hero",
+    affiliation: ["Hulks"],
+    universe: ["legacy"],
+    species: "Gamma mutate",
+    powers: [
+      { en: "Lifts up to a hundred tons when calm", ar: "ترفع حتى مئة طن وهي هادئة" },
+      { en: "Grows weaker as she gets angrier", ar: "تضعف كلما غضبت" },
+      { en: "Leaps a thousand feet", ar: "تقفز ألف قدم" },
+      { en: "Raised as a warrior among women", ar: "نشأت محاربة بين النساء" },
+      { en: "Fights with skill no Hulk ever needed", ar: "تقاتل بمهارة لم يحتجها هالك قط" },
+    ],
+    origin: {
+      en: "The daughter of the Hulk and Thundra, born in a future where men and women are at war. She is strongest at peace, which makes her the opposite of her father.",
+      ar: "ابنة هالك وثندرا، وُلدت في مستقبل يتحارب فيه الرجال والنساء. تبلغ ذروة قوتها حين تهدأ، وهي في ذلك عكس والدها.",
+    },
+    related: [
+      { id: "hulk", kind: "family" },
+      { id: "she-hulk", kind: "family" },
+      { id: "skaar", kind: "family" },
+    ],
+  },
+  {
+    id: "danielle-cage",
+    nameEn: "Danielle Cage",
+    nameAr: "دانييل كيج",
+    aliases: ["Danielle Cage"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["defenders"],
+    species: "Human",
+    powers: [
+      { en: "Has two super-strong parents", ar: "والداها خارقا القوة" },
+      { en: "Will carry the shield, in one future", ar: "ستحمل الدرع في أحد المستقبلات" },
+      { en: "Had Squirrel Girl for a babysitter", ar: "كانت فتاة السنجاب جليستها" },
+    ],
+    origin: {
+      en: "The daughter of Luke Cage and Jessica Jones, named after Luke's best friend Danny Rand. She is still a little girl. In one possible future she grows up to be Captain America.",
+      ar: "ابنة لوك كيج وجيسيكا جونز، سُمّيت على اسم داني راند أقرب أصدقاء لوك. ما زالت طفلة صغيرة، وفي أحد المستقبلات الممكنة تكبر لتصير كابتن أمريكا.",
+    },
+    related: [
+      { id: "luke-cage", kind: "family" },
+      { id: "jessica-jones", kind: "family" },
+      { id: "squirrel-girl", kind: "ally" },
+      { id: "iron-fist", kind: "ally" },
+    ],
+  },
+  {
+    id: "lilith-drake",
+    nameEn: "Lilith (Dracula's Daughter)",
+    nameAr: "ليليث (ابنة دراكولا)",
+    aliases: ["Lilith Drake"],
+    category: "antihero",
+    affiliation: ["Kind: Vampire"],
+    universe: ["legacy"],
+    species: "Vampire",
+    magicSchools: ["blood"],
+    powers: [
+      { en: "Walks in the sun without burning", ar: "تمشي تحت الشمس ولا تحترق" },
+      { en: "Crosses and garlic mean nothing to her", ar: "لا تؤثر فيها الصلبان ولا الثوم" },
+      { en: "Becomes a bat or mist", ar: "تتحول إلى خفاش أو ضباب" },
+      { en: "Commands the weather, wolves and bats", ar: "تأمر الطقس والذئاب والخفافيش" },
+      { en: "Returns to life while Dracula lives", ar: "تعود إلى الحياة ما دام دراكولا حيًا" },
+    ],
+    origin: {
+      en: "Dracula threw out his first wife and their baby. A woman whose son he had killed turned that baby into a vampire with none of his weaknesses, for one purpose: to destroy him.",
+      ar: "طرد دراكولا زوجته الأولى وطفلتهما. فحوّلت امرأة قتل ابنها تلك الطفلة إلى مصاصة دماء بلا أي من نقاط ضعفه، لغاية واحدة هي القضاء عليه.",
+    },
+    related: [
+      { id: "dracula", kind: "family" },
+      { id: "blade", kind: "ally" },
+    ],
+  },
+  {
+    id: "j-son",
+    nameEn: "J'son of Spartax",
+    nameAr: "جيسون إمبراطور سبارتاكس",
+    aliases: ["J'son", "J-Son"],
+    category: "villain",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Alien",
+    powers: [
+      { en: "Ruled the Spartax empire", ar: "حكم إمبراطورية سبارتاكس" },
+      { en: "Commands fleets, and spends them freely", ar: "يأمر الأساطيل ويضحّي بها بلا تردد" },
+      { en: "Became a crime lord called Mister Knife", ar: "صار زعيم جريمة يُدعى السيد نايف" },
+      { en: "Lies as easily as he breathes", ar: "يكذب كما يتنفس" },
+    ],
+    origin: {
+      en: "Star-Lord's father in the comics, an emperor who crashed on Earth and fell in love with Meredith Quill. He wanted his son as an heir, never as a son.",
+      ar: "والد ستار لورد في القصص المصوّرة، إمبراطور تحطمت سفينته على الأرض فأحب ميريديث كويل. أراد ابنه وريثًا، لا ابنًا.",
+    },
+    related: [
+      { id: "star-lord", kind: "family" },
+      { id: "meredith-quill", kind: "family" },
+    ],
+  },
+  {
+    id: "barney-barton",
+    nameEn: "Barney Barton",
+    nameAr: "بارني بارتون",
+    aliases: ["Barney Barton", "Charles Bernard Barton"],
+    category: "antihero",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "As good with a bow as his brother, nearly", ar: "يكاد يضاهي أخاه في الرماية" },
+      { en: "Trained by the Army and the FBI", ar: "درّبه الجيش ومكتب التحقيقات" },
+      { en: "Throws a blade as well as he shoots", ar: "يرمي النصال كما يرمي السهام" },
+      { en: "Taught Clint how to hit back", ar: "علّم كلينت كيف يرد الضربة" },
+    ],
+    origin: {
+      en: "Hawkeye's older brother. They ran away to the circus together and came out on opposite sides. He has been a crook, an FBI agent, the villain Trickshot and, when it counted, a brother.",
+      ar: "الأخ الأكبر لهوك آي. هربا معًا إلى السيرك وخرجا منه على طرفين متقابلين. كان محتالًا وعميلًا فيدراليًا والشرير تريك شوت، وحين لزم الأمر كان أخًا.",
+    },
+    related: [
+      { id: "hawkeye", kind: "family" },
+    ],
+  },
+  {
+    id: "natalya-maximoff",
+    nameEn: "Natalya Maximoff",
+    nameAr: "ناتاليا ماكسيموف",
+    aliases: ["Natalya Maximoff"],
+    category: "hero",
+    affiliation: ["Magic"],
+    universe: ["mcu"],
+    species: "Witch",
+    magicSchools: ["witchcraft"],
+    powers: [
+      { en: "The Scarlet Witch before Wanda", ar: "كانت الساحرة القرمزية قبل واندا" },
+      { en: "Throws hexes and raises shields", ar: "تلقي اللعنات وترفع الدروع" },
+      { en: "Calls on powers beyond this world", ar: "تستعين بقوى من خارج هذا العالم" },
+      { en: "Carried a title her family passed down", ar: "حملت لقبًا توارثته عائلتها" },
+    ],
+    origin: {
+      en: "Wanda and Pietro's mother in the comics, and the Scarlet Witch of her own time. She died trying to take her children back, and Wanda met her for the first time on the Witches' Road.",
+      ar: "والدة واندا وبيترو في القصص المصوّرة، والساحرة القرمزية في زمنها. ماتت وهي تحاول استعادة طفليها، والتقتها واندا أول مرة على طريق الساحرات.",
+    },
+    related: [
+      { id: "scarlet-witch", kind: "family" },
+      { id: "quicksilver", kind: "family" },
+      { id: "high-evolutionary", kind: "enemy" },
+    ],
+  },
+  {
+    id: "kristoff-vernard",
+    nameEn: "Kristoff Vernard",
+    nameAr: "كريستوف فيرنارد",
+    aliases: ["Kristoff Vernard"],
+    category: "antihero",
+    affiliation: ["Magic"],
+    universe: ["fox"],
+    species: "Human",
+    powers: [
+      { en: "Wears armour built like Doom's", ar: "يرتدي درعًا على غرار درع دووم" },
+      { en: "A genius in science and in magic", ar: "عبقري في العلم والسحر" },
+      { en: "Once believed that he was Doctor Doom", ar: "ظن يومًا أنه دكتور دووم نفسه" },
+      { en: "Next in line for Latveria's throne", ar: "التالي على عرش لاتفيريا" },
+    ],
+    origin: {
+      en: "A Latverian orphan whom Doctor Doom took in and raised as his heir. When Doom was thought dead, his robots put Doom's memories into the boy, and for a while there were two.",
+      ar: "يتيم من لاتفيريا آواه دكتور دووم وربّاه وريثًا له. وحين ظُن أن دووم مات، زرعت آلاته ذاكرته في الصبي، فصار هناك اثنان لبعض الوقت.",
+    },
+    related: [
+      { id: "doctor-doom", kind: "family" },
+      { id: "mister-fantastic", kind: "ally" },
+    ],
+  },
+  {
+    id: "teresa-parker",
+    nameEn: "Teresa Parker",
+    nameAr: "تيريزا باركر",
+    aliases: ["Teresa Parker", "Teresa Durand"],
+    category: "hero",
+    affiliation: ["S.H.I.E.L.D.", "CIA"],
+    universe: ["sony"],
+    species: "Human",
+    powers: [
+      { en: "A spy recruited by Nick Fury himself", ar: "جاسوسة جنّدها نيك فيوري بنفسه" },
+      { en: "Flies a harness between tall buildings", ar: "تطير بجهاز بين المباني العالية" },
+      { en: "Shoots and fights like a professional", ar: "ترمي وتقاتل باحتراف" },
+      { en: "Figured out who Spider-Man is", ar: "كشفت هوية سبايدر مان" },
+    ],
+    origin: {
+      en: "She turned up in Peter Parker's life with proof that she is the sister he never knew about. The proof has been questioned since. Peter decided that he did not need it.",
+      ar: "ظهرت في حياة بيتر باركر ومعها دليل على أنها أخته التي لم يعلم بها. شُكّك في الدليل لاحقًا، لكن بيتر قرر أنه لا يحتاج إليه.",
+    },
+    related: [
+      { id: "spider-man", kind: "family" },
+      { id: "mary-parker", kind: "family" },
+      { id: "richard-parker", kind: "family" },
+      { id: "nick-fury", kind: "ally" },
+    ],
+  },
+  {
+    id: "phobos",
+    nameEn: "Phobos",
+    nameAr: "فوبوس",
+    aliases: ["Phobos", "Alexander Aaron"],
+    category: "hero",
+    affiliation: ["Secret Warriors", "Gods"],
+    universe: ["legacy"],
+    species: "Olympian",
+    powers: [
+      { en: "God of fear, at ten years old", ar: "إله الخوف وعمره عشر سنوات" },
+      { en: "Shows you what you fear with one look", ar: "يريك ما تخافه بنظرة واحدة" },
+      { en: "Dreams pieces of the future", ar: "يحلم بلمحات من المستقبل" },
+      { en: "A swordsman far beyond his years", ar: "مبارز يفوق سنّه بكثير" },
+    ],
+    origin: {
+      en: "Ares's son, raised as an ordinary boy called Alex until his powers showed. Nick Fury put him on a team with grown soldiers, and he was the one the soldiers were nervous around.",
+      ar: "ابن آريس، نشأ صبيًا عاديًا اسمه أليكس حتى ظهرت قواه. ضمّه نيك فيوري إلى فريق من الجنود البالغين، وكان هو من يتوترون في حضوره.",
+    },
+    related: [
+      { id: "ares", kind: "family" },
+      { id: "zeus", kind: "family" },
+      { id: "quake", kind: "ally" },
+      { id: "nick-fury", kind: "ally" },
+    ],
+  },
+  {
+    id: "meggan",
+    nameEn: "Meggan",
+    nameAr: "ميغان",
+    aliases: ["Meggan Puceanu", "Meggan Braddock"],
+    category: "hero",
+    affiliation: [],
+    universe: ["fox"],
+    species: "Mutant",
+    powers: [
+      { en: "Draws strength from the Earth around her", ar: "تستمد القوة من الأرض حولها" },
+      { en: "Commands fire, water, wind and stone", ar: "تأمر النار والماء والريح والحجر" },
+      { en: "Changes shape without meaning to", ar: "يتغير شكلها دون أن تقصد" },
+      { en: "Feels what every living thing feels", ar: "تشعر بما يشعر به كل كائن حي" },
+      { en: "Flies", ar: "تطير" },
+    ],
+    origin: {
+      en: "Captain Britain's wife, a shapeshifter with faerie blood who spent her childhood becoming whatever people were afraid of. She is far more powerful than she believes.",
+      ar: "زوجة كابتن بريطانيا، متحوّلة الشكل بدماء الجنيات، أمضت طفولتها تصير ما يخافه الناس. وهي أقوى بكثير مما تظن.",
+    },
+    related: [
+      { id: "captain-britain", kind: "family" },
+      { id: "psylocke", kind: "family" },
+      { id: "nightcrawler", kind: "ally" },
+    ],
+  },
+  {
+    id: "ana-kravinoff",
+    nameEn: "Ana Kravinoff",
+    nameAr: "آنا كرافينوف",
+    aliases: ["Ana Kravinoff", "Anastasia Kravinoff"],
+    category: "villain",
+    affiliation: [],
+    universe: ["sony"],
+    species: "Human mutate",
+    powers: [
+      { en: "Hunts by scent, like her father", ar: "تصطاد بحاسة الشم كوالدها" },
+      { en: "Drinks the same potions he did", ar: "تشرب الجرعات نفسها التي شربها" },
+      { en: "Fast and strong enough to fight spiders", ar: "سريعة وقوية بما يكفي لمقاتلة العناكب" },
+      { en: "Never leaves a hunt unfinished", ar: "لا تترك صيدًا قبل أن تنهيه" },
+    ],
+    origin: {
+      en: "Kraven the Hunter's daughter. She was twelve when she set out to finish the hunt that had ended him, and she had the wrong man in the trap before Spider-Man found her.",
+      ar: "ابنة كرايفن الصياد. كانت في الثانية عشرة حين خرجت لتكمل الصيد الذي انتهى به، وأوقعت الرجل الخطأ في الفخ قبل أن يعثر عليها سبايدر مان.",
+    },
+    related: [
+      { id: "kraven", kind: "family" },
+      { id: "spider-man", kind: "enemy" },
+    ],
+  },
+  {
+    id: "sarah-rogers",
+    nameEn: "Sarah Rogers",
+    nameAr: "سارة روجرز",
+    aliases: ["Sarah Rogers"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "A nurse who worked where others would not", ar: "ممرضة عملت حيث رفض غيرها" },
+      { en: "Always stood back up", ar: "كانت تنهض دائمًا من جديد" },
+      { en: "Raised a boy who never ran from a fight", ar: "ربّت صبيًا لم يهرب من شجار قط" },
+    ],
+    origin: {
+      en: "Steve Rogers's mother, an Irish immigrant who raised a sick boy alone in New York. He learned to keep getting up from watching her do it.",
+      ar: "والدة ستيف روجرز، مهاجرة إيرلندية ربّت وحدها صبيًا عليلًا في نيويورك. تعلّم منها أن ينهض كل مرة لأنه رآها تفعل ذلك.",
+    },
+    related: [
+      { id: "captain-america", kind: "family" },
+    ],
+  },
+  {
+    id: "ellie-camacho",
+    nameEn: "Ellie Camacho",
+    nameAr: "إيلي كاماتشو",
+    aliases: ["Ellie Camacho", "Eleanor Camacho"],
+    category: "hero",
+    affiliation: [],
+    universe: ["fox"],
+    species: "Mutant",
+    powers: [
+      { en: "Heals even better than her father", ar: "تتعافى أفضل من والدها" },
+      { en: "No scars, and no cancer", ar: "بلا ندوب ولا سرطان" },
+      { en: "Learns fast, because her brain heals too", ar: "تتعلم بسرعة لأن دماغها يتجدد أيضًا" },
+      { en: "Carries his swords in one future", ar: "تحمل سيفيه في أحد المستقبلات" },
+    ],
+    origin: {
+      en: "Deadpool's daughter. He could not believe that somebody so lovely was his, and he has kept her far from his life ever since, which is the kindest thing he knows how to do.",
+      ar: "ابنة ديدبول. لم يصدّق أن طفلة بهذا الجمال ابنته، وأبعدها عن حياته منذ ذلك الحين، وهو ألطف ما يعرف كيف يفعله.",
+    },
+    related: [
+      { id: "deadpool", kind: "family" },
+    ],
+  },
+  {
+    id: "valeria-von-doom",
+    nameEn: "Valeria von Doom",
+    nameAr: "فاليريا فون دووم",
+    aliases: ["Valeria von Doom", "Valeria von Frazen"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["mcu"],
+    species: "Human",
+    powers: [
+      { en: "Loved Victor before there was a Doom", ar: "أحبت فيكتور قبل أن يكون هناك دووم" },
+      { en: "Tells him the truth when nobody else will", ar: "تقول له الحقيقة حين لا يجرؤ غيرها" },
+      { en: "The one name that still reaches him", ar: "الاسم الوحيد الذي ما زال يؤثر فيه" },
+    ],
+    origin: {
+      en: "The love of Victor von Doom's life. In the comics she grew up beside him in Latveria and would not follow him into what he became. In another reality she married him.",
+      ar: "حب حياة فيكتور فون دووم. في القصص المصوّرة نشأت إلى جانبه في لاتفيريا ورفضت أن تتبعه إلى ما صار إليه. وفي واقع آخر تزوجته.",
+    },
+    related: [
+      { id: "doctor-doom", kind: "family" },
     ],
   },
 ];
