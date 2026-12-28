@@ -180,7 +180,7 @@ describe("V. character versions", () => {
     expect(jean.indexOf("dark-phoenix")).toBeLessThan(jean.indexOf("white-phoenix"));
     const spidey = menu("spider-man");
     expect(spidey.indexOf("symbiote")).toBeLessThan(spidey.indexOf("cosmic"));
-    expect(spidey[1]).toBe("spider-man-tobey");
+    expect(spidey[1]).toBe("spider-man-tom");
     expect(menu("venom")[1]).toBe("films");
   });
 

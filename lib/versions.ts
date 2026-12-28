@@ -278,7 +278,7 @@ export function switcherFor(
   ];
   /* The character first, then the forms from the best known to the least. */
   const byFame = [...SHOWN_VERSIONS[baseId]!].sort(
-    (a, b) => menuFame(baseId, a) - menuFame(baseId, b),
+    (a, b) => formFame(FAME_ORDER, baseId, a) - formFame(FAME_ORDER, baseId, b),
   );
   for (const v of byFame) {
     if (isNew(v)) {
@@ -410,16 +410,6 @@ function formFame(order: Map<string, number>, baseId: string, v: AnyVersion): nu
   return VERSION_ONLY.has(v.existing)
     ? versionFame(order, `/${v.existing}`)
     : order.get(v.existing)!;
-}
-
-const WRITTEN = new Set(VERSION_FAME.flatMap(([, list]) => list));
-
-/** Where a form stands in its character's menu. A person with a card of their
-    own may be better known as this form than as a card: Tobey Maguire's
-    Spider-Man, Sylvie. */
-function menuFame(baseId: string, v: AnyVersion): number {
-  const key = `${baseId}/${isNew(v) ? v.slug : v.existing}`;
-  return WRITTEN.has(key) ? versionFame(FAME_ORDER, key) : formFame(FAME_ORDER, baseId, v);
 }
 
 /**
