@@ -28,6 +28,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { generateTintStylesheet } from "./gen-tints";
 import { titles } from "../content/titles";
+import { castCut } from "../lib/cast-cut";
 import { namesKnownCharacter } from "../lib/characters";
 import type { TitleSource } from "../content/schema";
 
@@ -547,6 +548,11 @@ async function fetchSpecials(
   };
 }
 
+/** The last sync's answer, read before this one replaces it. */
+const STORED: Record<string, SyncedFields | undefined> = JSON.parse(
+  await readFile(new URL("../content/tmdb.generated.json", import.meta.url), "utf8"),
+);
+
 async function fetchOne(t: TitleSource): Promise<SyncedFields> {
   const resolved = await resolveId(t);
   const blank: SyncedFields = {
@@ -862,23 +868,17 @@ async function fetchOne(t: TitleSource): Promise<SyncedFields> {
     (c) => c.character && !GENERIC.test(c.character),
   );
   const ranked = eligible.sort((a, b) => a.order - b.order);
-  const top = ranked.slice(0, kind === "tv" ? 100 : 40);
-  const kept = new Set(top);
-  /* THE CUT IS FOR EXTRAS, not for characters. A big ensemble bills its
-     cast past the limit: Endgame has 108 credits and Gwyneth Paltrow is the
-     50th, so Pepper Potts was missing from the film she fights in. A credit
-     that names a character the corpus knows is kept wherever it is billed. */
-  for (const c of ranked)
-    if (ALWAYS_KEEP.has(c.name) || (kind === "movie" && namesKnownCharacter(c.character)))
-      kept.add(c);
-
-  const cast: CastCredit[] = ranked
-    .filter((c) => kept.has(c))
-    .map((c) => ({
-      actor: c.name,
-      actorPhoto: c.profile_path ?? null,
-      character: c.character,
-    }));
+  /* What is cut, and what is kept past the cut and why: lib/cast-cut.ts. */
+  const cast: CastCredit[] = castCut(ranked, {
+    kind,
+    always: ALWAYS_KEEP,
+    knows: namesKnownCharacter,
+    stored: STORED[t.id]?.cast ?? [],
+  }).map((c) => ({
+    actor: c.name,
+    actorPhoto: c.profile_path ?? null,
+    character: c.character,
+  }));
 
   let runtimeMin: number | null = null;
   let releaseDate = t.releaseDate;

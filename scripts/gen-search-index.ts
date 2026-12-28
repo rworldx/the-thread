@@ -12,7 +12,7 @@
 
 import { SHOWN_VERSIONS as VERSIONS, versionNames } from "../lib/versions";
 import { VERSION_NAMES } from "../content/version-names";
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { titles, posterOf, isAbsolutePoster, ratingsOf } from "../content/build";
 import { pathTo } from "../lib/graph";
 import { screenCountOf, shownCharacters } from "../lib/characters";
@@ -141,8 +141,30 @@ const versionRows: SearchItem[] = Object.entries(VERSIONS).flatMap(([baseId, lis
 
 const index: SearchItem[] = [...titleRows, ...characterRows, ...versionRows];
 
+/**
+ * WHO CAME ON SCREEN, AND WHO LEFT IT, since the index was last written.
+ *
+ * A test counts the characters with no title, and a count cannot say who moved.
+ * The sync of 28 December stopped on "expected 295, got 296", and the name was
+ * in data that was thrown away with the run. `pathLength` is a character's
+ * title count, so the old index and the new one already know. On GitHub it goes
+ * on the run's own page.
+ */
+const OUT = new URL("../content/search-index.json", import.meta.url);
+const before = new Map(
+  (JSON.parse(await readFile(OUT, "utf8")) as SearchItem[])
+    .filter((r) => r.kind === "character")
+    .map((r) => [r.id, r.pathLength]),
+);
+for (const r of characterRows) {
+  const had = before.get(r.id);
+  if (had === undefined || (had === 0) === (r.pathLength === 0)) continue;
+  const message = `${r.id} ${had === 0 ? "gained a first title" : "lost every title"} (${had} to ${r.pathLength})`;
+  console.log(process.env.GITHUB_ACTIONS ? `::warning::${message}` : `  ${message}`);
+}
+
 await writeFile(
-  new URL("../content/search-index.json", import.meta.url),
+  OUT,
   JSON.stringify(index) + "\n",
 );
 
