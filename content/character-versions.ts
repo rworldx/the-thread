@@ -16271,12 +16271,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Billions of years in the future, King Loki raised Gorr out of the All-Black to use him, and Gorr took the sword back, calling himself not a god but a force of nature.",
         "ar": "بعد مليارات السنين أحيا الملك لوكي غور من داخل السواد المطلق ليستخدمه، فاستردّ غور السيف وأعلن أنه لم يعد إلهًا بل قوة من قوى الطبيعة."
       },
-      "related": [
-        {"id": "thor", "kind": "enemy"},
-        {"id": "loki", "kind": "enemy"},
-        {"id": "galactus", "kind": "enemy"},
-        {"id": "ego", "kind": "enemy"}
-      ],
+      "related": [{"id": "thor", "kind": "enemy"}, {"id": "loki", "kind": "enemy"}, {"id": "ego", "kind": "enemy"}],
       "titles": [],
       "placement": {
         "below": "nate-grey"
@@ -21213,14 +21208,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "In New Avengers: Illuminati, Charles Xavier looks into the Beyonder's mind and decides that he is one of Black Bolt's own people, a mutant Inhuman whose power had no limit he could find. Black Bolt told him to leave, and he did. A later writer called this one a construct.",
         "ar": "في «المنتقمون الجدد: المستنيرون» ينظر تشارلز إكزافييه في عقل البِيونْدر ويستنتج أنه من رعايا بلاك بولت، إنهيومان متحوّل لم يجد لقوته حدًا. أمره بلاك بولت بالرحيل فرحل. وقال كاتب لاحق إن هذا لم يكن سوى نسخة مصنوعة."
       },
-      "related": [
-        {"id": "professor-x", "kind": "enemy"},
-        {"id": "black-bolt", "kind": "enemy"},
-        {"id": "mister-fantastic", "kind": "enemy"},
-        {"id": "doctor-strange", "kind": "enemy"},
-        {"id": "namor", "kind": "enemy"},
-        {"id": "iron-man", "kind": "enemy"}
-      ],
+      "related": [{"id": "professor-x", "kind": "enemy"}, {"id": "black-bolt", "kind": "enemy"}, {"id": "mister-fantastic", "kind": "enemy"}, {"id": "doctor-strange", "kind": "enemy"}, {"id": "namor", "kind": "enemy"}],
       "titles": [],
       "placement": { "below": "onslaught" }
     }

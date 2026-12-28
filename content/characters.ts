@@ -30566,10 +30566,15 @@ const cosmicTop: CharacterDraft[] = [
       { en: "Holds every grief there is", ar: "تحمل كل حزن في الوجود" },
     ],
     origin: {
-      en: "A cosmic being who carries the sorrow of everything that has ever suffered, and who shields what she pities rather than avenging it.",
-      ar: "كائنة كونية تحمل حزن كل من تألّم يومًا، وتحمي ما تشفق عليه بدلًا من أن تنتقم له.",
+      en: "One of the Proemial Gods who shaped the young universe, charged with culling whatever strayed from the plan. She joined their civil war, and Galactus defeated her and locked her in the Kyln.",
+      ar: "واحدة من الآلهة الأوّلية التي رعت الكون في بداياته، ومهمتها محو كل ما يخرج عن النظام. انضمت إلى حربهم الأهلية، فهزمها جالاكتوس وسجنها في الكيلن.",
     },
-    related: [{ id: "eternity", kind: "ally" }],
+    related: [
+      { id: "galactus", kind: "enemy" },
+      { id: "silver-surfer", kind: "enemy" },
+      { id: "tenebrous", kind: "family" },
+      { id: "antiphon", kind: "family" },
+    ],
   },
   {
     id: "antiphon",
@@ -30603,10 +30608,13 @@ const cosmicTop: CharacterDraft[] = [
       { en: "Died imprisoned in the Kyln", ar: "مات سجينًا في الكيلن" },
     ],
     origin: {
-      en: "A cosmic overseer who acts on the Living Tribunal's behalf in matters too small for it and too large for anybody else, and who is almost never seen doing it.",
-      ar: "مشرف كوني ينوب عن المحكمة الحيّة في أمور أصغر من أن تشغلها وأكبر من أن يتولاها غيره، ولا يكاد أحد يراه وهو يؤدي عمله.",
+      en: "One of the first Proemial Gods, made to watch over the balance of the young universe and forbidden to act. When his kin went to war, he was the only one who stayed out of it.",
+      ar: "من أوائل الآلهة الأوّلية، خُلق ليراقب توازن الكون في بداياته ومُنع من التدخل. وحين اندلعت الحرب بين إخوته كان الوحيد الذي لم يشارك فيها.",
     },
-    related: [{ id: "the-living-tribunal", kind: "ally" }],
+    related: [
+      { id: "aegis-cosmic", kind: "family" },
+      { id: "tenebrous", kind: "family" },
+    ],
   },
   {
     id: "the-fulcrum",
@@ -35299,6 +35307,7 @@ const powersSeries: CharacterDraft[] = [
     related: [
       { id: "deena-pilgrim", kind: "ally" },
       { id: "retro-girl", kind: "ally" },
+      { id: "wolfe", kind: "mentor" },
       { id: "wolfe", kind: "enemy" },
     ],
   },
@@ -35366,6 +35375,7 @@ const powersSeries: CharacterDraft[] = [
       ar: "أخطر خارق قُبض عليه، محتجز في زنزانة شديدة الحراسة بُنيت له وحده. وضعه ووكر وريترو غيرل هناك، ولم ينسَ ذلك.",
     },
     related: [
+      { id: "christian-walker", kind: "student" },
       { id: "christian-walker", kind: "enemy" },
       { id: "retro-girl", kind: "enemy" },
     ],
@@ -35389,6 +35399,8 @@ const powersSeries: CharacterDraft[] = [
       ar: "خارق رافق ووكر وريترو غيرل يومًا ثم سلك الطريق الآخر. يبيع القوة اليوم لكل من يدفع، ويراقب ووكر من الظل.",
     },
     related: [
+      { id: "wolfe", kind: "mentor" },
+      { id: "wolfe", kind: "enemy" },
       { id: "christian-walker", kind: "enemy" },
       { id: "calista", kind: "ally" },
     ],
