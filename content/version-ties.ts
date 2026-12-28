@@ -483,10 +483,6 @@ export const VERSION_TIES: string[][] = [
     "human-torch/ultimate",
   ],
   [
-    "carnage/let-there-be-carnage",
-    "electro/francine-frye",
-  ],
-  [
     "gwen-stacy/gwenom",
     "spider-man/symbiote",
     "scorpion/venom",
@@ -502,11 +498,14 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "wolverine/weapon-x",
-    "x-23/wolverine",
     "sabretooth/age-of-apocalypse",
   ],
   [
     "venom/spider-man-3",
     "spider-man/man-spider",
+  ],
+  [
+    "deadpool/king-deadpool",
+    "x-23/wolverine",
   ],
 ];

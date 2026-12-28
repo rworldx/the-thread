@@ -2964,7 +2964,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "wolverine"
+        "below": "sabretooth"
       },
       "related": [
         {
@@ -10164,7 +10164,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "venom-let-there-be-carnage"
       ],
       "placement": {
-        "below": "electro"
+        "below": "carnage"
       },
       "related": [
         {
