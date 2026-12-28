@@ -2809,7 +2809,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "The youngest son of a symbiote shogun, and Miguel is what he wears. With Carnage he breaks into the Parkers' house and takes their daughter. Peter wins, and lets him live (Spider-Man Unlimited, the 2014 game).",
-        "ar": "الابن الأصغر لشوغن من السيمبيوت، وميغيل هو الجسد الذي يرتديه. يقتحم مع كارنج منزل آل باركر ويخطف ابنتهم. ينتصر بيتر ويتركه حيًا (لعبة Spider-Man Unlimited، 2014)."
+        "ar": "الابن الأصغر لشوغن من السيمبيوت، وميغيل هو الجسد الذي يرتديه. يقتحم مع كارنيج منزل آل باركر ويخطف ابنتهم. ينتصر بيتر ويتركه حيًا (لعبة Spider-Man Unlimited، 2014)."
       },
       "titles": [],
       "placement": {
@@ -2923,6 +2923,462 @@ const drafts: Record<string, VersionDraft[]> = {
         {
           "id": "scorpion",
           "kind": "enemy"
+        }
+      ]
+    }
+  ],
+  "x-23": [
+    {
+      "slug": "wolverine",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Laura Kinney, the Wolverine",
+      "nameAr": "لورا كيني، وولفرين",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f1/Laura_Kinney_%28Earth-616%29_from_X-Men_Vol_6_19_Sliney_Variant.jpg/revision/latest?cb=20230216163651",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Heals from almost anything, in moments",
+          "ar": "تشفى من كل شيء تقريبًا في لحظات"
+        },
+        {
+          "en": "Two claws in each hand, one in each foot",
+          "ar": "مخلبان في كل يد ومخلب في كل قدم"
+        },
+        {
+          "en": "The claws are coated in adamantium",
+          "ar": "المخالب مغلفة بالأدمانتيوم"
+        },
+        {
+          "en": "Trained from birth to kill, and stopped",
+          "ar": "دُرّبت منذ ولادتها على القتل ثم توقفت"
+        },
+        {
+          "en": "Lighter and faster than Logan",
+          "ar": "أخف وأسرع من لوغان"
+        }
+      ],
+      "origin": {
+        "en": "With Logan gone she puts on his colours and takes the name. She finds her own clones, treats them as sisters, and sets out to be the Wolverine who does not kill (All-New Wolverine #1, 2015).",
+        "ar": "بعد غياب لوغان ترتدي ألوانه وتحمل اسمه. تعثر على مستنسخاتها فتعاملهن كأخوات، وتقرر أن تكون وولفرين التي لا تقتل (All-New Wolverine، العدد 1، 2015)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "wolverine"
+      },
+      "related": [
+        {
+          "id": "wolverine",
+          "kind": "ally"
+        },
+        {
+          "id": "angel",
+          "kind": "ally"
+        },
+        {
+          "id": "jean-grey",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "logan",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Laura (Logan)",
+      "nameAr": "لورا (لوغان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ac/Laura_%28Earth-17315%29_from_Deadpool_%26_Wolverine_002.jpg/revision/latest?cb=20240825101307",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Heals from bullets in seconds",
+          "ar": "تشفى من الرصاص في ثوانٍ"
+        },
+        {
+          "en": "Two claws in each hand, one in each foot",
+          "ar": "مخلبان في كل يد ومخلب في كل قدم"
+        },
+        {
+          "en": "Eleven years old, and beats soldiers",
+          "ar": "في الحادية عشرة وتهزم الجنود"
+        },
+        {
+          "en": "Rage, and very few words",
+          "ar": "غضب عارم وكلمات قليلة"
+        },
+        {
+          "en": "Only the claws are metal, not her bones",
+          "ar": "المخالب وحدها معدنية لا عظامها"
+        }
+      ],
+      "origin": {
+        "en": "A girl grown in a laboratory in Mexico City from Logan's blood. A nurse gets her out, and an old man who wants nothing to do with her drives her north.",
+        "ar": "فتاة نُمّيت في مختبر بمدينة مكسيكو من دم لوغان. تهرّبها ممرضة، ويقودها شمالًا رجل مسنّ لا يريد أي صلة بها."
+      },
+      "titles": [
+        "logan"
+      ],
+      "placement": {
+        "below": "feral"
+      },
+      "related": [
+        {
+          "id": "wolverine",
+          "kind": "ally"
+        },
+        {
+          "id": "professor-x",
+          "kind": "ally"
+        },
+        {
+          "id": "caliban",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
+  "the-mandarin": [
+    {
+      "slug": "comics",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "The Mandarin of the comics",
+      "nameAr": "الماندرين في القصص المصوّرة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bb/Mandarin_%28Earth-616%29_from_Iron_Man_Vol_7_18_Helmet_Variant_cover_001.jpg/revision/latest?cb=20261205224156",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Ten rings, each with a power of its own",
+          "ar": "عشرة خواتم لكل منها قوة مختلفة"
+        },
+        {
+          "en": "Ice, fire, lightning and black light",
+          "ar": "جليد ونار وبرق وضوء أسود"
+        },
+        {
+          "en": "One ring takes matter apart",
+          "ar": "خاتم منها يفكك المادة"
+        },
+        {
+          "en": "One bends minds, one moves the air",
+          "ar": "خاتم يطوّع العقول وآخر يحرك الهواء"
+        },
+        {
+          "en": "Splits steel with his bare hand",
+          "ar": "يشقّ الفولاذ بيده العارية"
+        },
+        {
+          "en": "A scientist as good as his enemy",
+          "ar": "عالم لا يقل عن عدوه"
+        }
+      ],
+      "origin": {
+        "en": "He spent his fortune learning to fight and rule, then found a dead starship in a valley and ten rings in its engine. He has been Iron Man's great enemy since 1964.",
+        "ar": "أنفق ثروته ليتعلم القتال والحكم، ثم عثر في وادٍ على سفينة فضائية ميتة وفي محركها عشرة خواتم. وهو العدو الأكبر لآيرون مان منذ عام 1964."
+      },
+      "titles": [
+        "iron-man-1994"
+      ],
+      "placement": {
+        "below": "sprite"
+      },
+      "related": [
+        {
+          "id": "iron-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "fin-fang-foom",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
+  "taskmaster": [
+    {
+      "slug": "comics",
+      "affiliation": [],
+      "category": "antivillain",
+      "nameEn": "Tony Masters, Taskmaster",
+      "nameAr": "توني ماسترز، تاسك ماستر",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/Anthony_Masters_%28Earth-616%29_from_Daredevil_Vol_8_23_001.jpg/revision/latest?cb=20260805185041",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Copies any move he sees, once",
+          "ar": "ينسخ أي حركة يراها من مرة واحدة"
+        },
+        {
+          "en": "Cap's shield, Hawkeye's aim, Panther's feet",
+          "ar": "درع كاب ورماية هوك آي وخفة بلاك بانثر"
+        },
+        {
+          "en": "Fast-forward film makes him faster",
+          "ar": "مشاهدة فيلم مسرّع تزيده سرعة"
+        },
+        {
+          "en": "Runs schools for henchmen",
+          "ar": "يدير مدارس لتدريب الأتباع"
+        },
+        {
+          "en": "Every new skill pushes out a memory",
+          "ar": "كل مهارة جديدة تطرد ذكرى"
+        }
+      ],
+      "origin": {
+        "en": "He could have been a hero and looked at what it paid. He trains other people's henchmen instead, and has forgotten that he had a wife (Avengers #195, 1980).",
+        "ar": "كان يمكنه أن يكون بطلًا، ثم نظر إلى الأجر. فصار يدرّب أتباع الآخرين، ونسي أن له زوجة (Avengers، العدد 195، 1980)."
+      },
+      "titles": [
+        "ultimate-spider-man"
+      ],
+      "placement": {
+        "below": "captain-america-sam-wilson"
+      },
+      "related": [
+        {
+          "id": "captain-america",
+          "kind": "enemy"
+        },
+        {
+          "id": "deadpool",
+          "kind": "ally"
+        },
+        {
+          "id": "ant-man",
+          "kind": "enemy"
+        }
+      ]
+    }
+  ],
+  "ulysses-klaue": [
+    {
+      "slug": "klaw",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Klaw, Master of Sound",
+      "nameAr": "كلاو، سيد الصوت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/10/Ulysses_Klaw_%28Earth-616%29_from_Superior_Carnage_Vol_1_1_001.jpg/revision/latest?cb=20130718233151",
+      "species": "Energy being",
+      "powers": [
+        {
+          "en": "His body is made of solid sound",
+          "ar": "جسده مصنوع من صوت صلب"
+        },
+        {
+          "en": "Cut him apart, and he joins up again",
+          "ar": "إن قُطّع عاد والتحم"
+        },
+        {
+          "en": "Blasts that shatter stone and bone",
+          "ar": "موجات تحطم الحجر والعظم"
+        },
+        {
+          "en": "Makes creatures out of noise",
+          "ar": "يصنع مخلوقات من الضجيج"
+        },
+        {
+          "en": "Lifts tons, and cannot be bled",
+          "ar": "يرفع أطنانًا ولا ينزف"
+        },
+        {
+          "en": "Vibranium drinks him up",
+          "ar": "الفايبرانيوم يمتصّه"
+        }
+      ],
+      "origin": {
+        "en": "He killed T'Chaka for vibranium and lost a hand to a boy with his own weapon. Then he stepped into his sound converter, and came out as the sound (Fantastic Four #56, 1966).",
+        "ar": "قتل تشاكا طمعًا في الفايبرانيوم، وفقد يده على يد صبي بسلاحه هو. ثم دخل محوّل الصوت الذي صنعه، وخرج وقد صار صوتًا (Fantastic Four، العدد 56، 1966)."
+      },
+      "titles": [
+        "fantastic-four-1994",
+        "fantastic-four-worlds-greatest-heroes",
+        "avengers-earths-mightiest-heroes"
+      ],
+      "placement": {
+        "below": "living-laser"
+      },
+      "related": [
+        {
+          "id": "black-panther",
+          "kind": "enemy"
+        },
+        {
+          "id": "tchaka",
+          "kind": "enemy"
+        },
+        {
+          "id": "mister-fantastic",
+          "kind": "enemy"
+        }
+      ]
+    }
+  ],
+  "mordo": [
+    {
+      "slug": "comics",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Baron Mordo of the comics",
+      "nameAr": "البارون موردو في القصص المصوّرة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/44/Secret_Empire_Vol_1_7_Villain_Variant_Textless.jpg/revision/latest?cb=20170418160718",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Black magic, and few do it better",
+          "ar": "سحر أسود لا يجيده مثله إلا قلة"
+        },
+        {
+          "en": "Borrows power from Dormammu",
+          "ar": "يستعير القوة من دورمامو"
+        },
+        {
+          "en": "Leaves his body and fights as a spirit",
+          "ar": "يغادر جسده ويقاتل روحًا"
+        },
+        {
+          "en": "Hypnotises across an ocean",
+          "ar": "ينوّم ضحيته عبر المحيط"
+        },
+        {
+          "en": "Calls demons he cannot always send back",
+          "ar": "يستدعي شياطين لا يقدر دائمًا على صرفها"
+        }
+      ],
+      "origin": {
+        "en": "The Ancient One's first pupil, a Transylvanian nobleman who planned to murder him. The Ancient One knew, and kept him close. Stephen Strange found out and stayed to stop it.",
+        "ar": "أول تلاميذ القديم، نبيل من ترانسلفانيا خطط لقتله. كان القديم يعلم وأبقاه قريبًا منه. واكتشف ستيفن سترينج الأمر فبقي ليمنعه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "daimon-helstrom"
+      },
+      "related": [
+        {
+          "id": "doctor-strange",
+          "kind": "enemy"
+        },
+        {
+          "id": "the-ancient-one",
+          "kind": "enemy"
+        },
+        {
+          "id": "dormammu",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
+  "valkyrie": [
+    {
+      "slug": "brunnhilde",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Brunnhilde of the comics",
+      "nameAr": "برونهيلده في القصص المصوّرة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bc/Brunnhilde_%28Earth-616%29_from_Asgardians_of_the_Galaxy_Vol_1_8_cover_001.jpg/revision/latest?cb=20200201034107",
+      "species": "Asgardian",
+      "powers": [
+        {
+          "en": "Lifts about forty-five tons",
+          "ar": "ترفع نحو خمسة وأربعين طنًا"
+        },
+        {
+          "en": "Dragonfang, carved from a dragon's tooth",
+          "ar": "سيف «ناب التنين» المنحوت من نابه"
+        },
+        {
+          "en": "Knows when someone is about to die",
+          "ar": "تعرف متى يقترب موت أحدهم"
+        },
+        {
+          "en": "Carries the dead to Valhalla",
+          "ar": "تحمل الموتى إلى فالهالا"
+        },
+        {
+          "en": "Rides Aragorn, a winged horse",
+          "ar": "تمتطي الحصان المجنح أراغورن"
+        },
+        {
+          "en": "Three thousand years of war",
+          "ar": "ثلاثة آلاف عام من الحرب"
+        }
+      ],
+      "origin": {
+        "en": "Odin's first choice to lead the Valkyrior. The Enchantress stole her body for centuries, and she came back in someone else's to join the Defenders.",
+        "ar": "أول من اختارها أودين لقيادة الفالكيري. سرقت الساحرة جسدها قرونًا، ثم عادت في جسد امرأة أخرى لتنضم إلى المدافعين."
+      },
+      "titles": [],
+      "placement": {
+        "below": "thena"
+      },
+      "related": [
+        {
+          "id": "enchantress",
+          "kind": "enemy"
+        },
+        {
+          "id": "thor",
+          "kind": "ally"
+        },
+        {
+          "id": "nighthawk",
+          "kind": "ally"
+        }
+      ]
+    }
+  ],
+  "nate-grey": [
+    {
+      "slug": "age-of-x-man",
+      "affiliation": [],
+      "category": "antivillain",
+      "nameEn": "Nate Grey (Age of X-Man)",
+      "nameAr": "نيت غراي (عصر إكس مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/57/Age_of_X-Man_Alpha_Vol_1_1_Portacio_Variant_Textless.jpg/revision/latest?cb=20191112010223",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Rebuilt the world the way he wanted it",
+          "ar": "أعاد بناء العالم كما أراده"
+        },
+        {
+          "en": "Rewrote every mutant's memories",
+          "ar": "أعاد كتابة ذكريات كل المتحولين"
+        },
+        {
+          "en": "Beat the assembled X-Men by thinking",
+          "ar": "هزم الإكس مِن مجتمعين بفكره"
+        },
+        {
+          "en": "Holds a Life Seed inside him",
+          "ar": "يحمل في داخله بذرة حياة"
+        },
+        {
+          "en": "It is killing him as he uses it",
+          "ar": "وهي تقتله كلما استخدمها"
+        }
+      ],
+      "origin": {
+        "en": "He comes back certain that love and family are what mutants die of. So he makes a world without either, where everyone is safe and nobody can remember what is missing (2019).",
+        "ar": "يعود واثقًا بأن الحب والعائلة هما ما يموت المتحولون بسببه. فيصنع عالمًا بلا هذا ولا ذاك، الجميع فيه آمنون ولا يتذكر أحد ما ينقصه (2019)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "onslaught"
+      },
+      "related": [
+        {
+          "id": "jean-grey",
+          "kind": "enemy"
+        },
+        {
+          "id": "legion",
+          "kind": "enemy"
+        },
+        {
+          "id": "magneto",
+          "kind": "ally"
         }
       ]
     }
@@ -8184,6 +8640,55 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Ultimate Invisible Woman",
+      "nameAr": "ألتيميت المرأة الخفية",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/1d/Ultimate_Fantastic_Four_Vol_1_9_Textless.jpg/revision/latest?cb=20070407174743",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "A field that held at ground zero",
+          "ar": "حقل صمد في مركز انفجار نووي"
+        },
+        {
+          "en": "Bends every kind of light around her",
+          "ar": "تثني كل أنواع الضوء من حولها"
+        },
+        {
+          "en": "Flies on platforms nobody can see",
+          "ar": "تطير على منصات لا يراها أحد"
+        },
+        {
+          "en": "Crushes things inside a closing sphere",
+          "ar": "تسحق الأشياء داخل كرة تنغلق"
+        },
+        {
+          "en": "Four doctorates before she was twenty",
+          "ar": "أربع شهادات دكتوراه قبل العشرين"
+        }
+      ],
+      "origin": {
+        "en": "The scientist of the family. While Reed worked on the machine she was working out what it had done to them, and she is the one who had to end it with him.",
+        "ar": "عالمة العائلة. بينما انشغل ريد بالآلة كانت هي تكتشف ما فعلته بهم، وهي من اضطرت إلى إنهاء ما بينهما."
+      },
+      "titles": [],
+      "placement": {
+        "below": "selene"
+      },
+      "related": [
+        {
+          "id": "mister-fantastic",
+          "kind": "ally"
+        },
+        {
+          "id": "the-maker",
+          "kind": "enemy"
+        }
+      ]
+    }
   ],
   "human-torch": [
     {
@@ -8250,6 +8755,55 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Ultimate Human Torch",
+      "nameAr": "ألتيميت الشعلة البشرية",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/87/Ultimate_Comics_X-Men_Vol_1_2_Textless.jpg/revision/latest?cb=20110725231241",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Runs on nuclear fusion inside his cells",
+          "ar": "يعمل باندماج نووي داخل خلاياه"
+        },
+        {
+          "en": "Flies, burns and throws fire",
+          "ar": "يطير ويشتعل ويقذف النار"
+        },
+        {
+          "en": "Clear plates on his skin stop him burning",
+          "ar": "صفائح شفافة على جلده تمنع احتراقه"
+        },
+        {
+          "en": "Sleeps for days to grow new ones",
+          "ar": "ينام أيامًا لينمو غيرها"
+        },
+        {
+          "en": "Burns himself up if he does not eat",
+          "ar": "يحرق نفسه إن لم يأكل"
+        }
+      ],
+      "origin": {
+        "en": "The version with a biology lesson attached. He wakes up on fire in a Paris hotel, a teenager, and works out what he can do before anyone can explain it.",
+        "ar": "النسخة التي تأتي معها حصة أحياء. مراهق يستيقظ مشتعلًا في فندق بباريس، ويكتشف ما يستطيعه قبل أن يشرحه له أحد."
+      },
+      "titles": [],
+      "placement": {
+        "below": "amadeus-cho"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "ally"
+        },
+        {
+          "id": "iceman",
+          "kind": "ally"
+        }
+      ]
+    }
   ],
   "the-thing": [
     {
@@ -8305,6 +8859,55 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Ultimate Thing",
+      "nameAr": "ألتيميت ثينغ",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f8/Benjamin_Grimm_%28Earth-1610%29_from_Ultimate_Doom_Vol_1_4_001.jpg/revision/latest?cb=20110325025340",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Lifts most of a hundred tons",
+          "ar": "يرفع ما يقارب مئة طن"
+        },
+        {
+          "en": "Rock that shells do not chip",
+          "ar": "صخر لا تخدشه القذائف"
+        },
+        {
+          "en": "Later sheds it for a body of violet light",
+          "ar": "ثم يتخلى عنه لجسد من ضوء بنفسجي"
+        },
+        {
+          "en": "Walks through force fields in that form",
+          "ar": "يعبر حقول القوة بتلك الهيئة"
+        },
+        {
+          "en": "Changes between the two at will",
+          "ar": "يتنقل بين الهيئتين كما يشاء"
+        }
+      ],
+      "origin": {
+        "en": "Reed's friend from school, who used to keep the bullies away. He came to watch the experiment and stood in the wrong place. Years later the rock cracked, and something else was under it.",
+        "ar": "صديق ريد من أيام المدرسة، وكان يبعد عنه المتنمرين. جاء ليشاهد التجربة ووقف في المكان الخطأ. وبعد سنوات تشقق الصخر وظهر تحته شيء آخر."
+      },
+      "titles": [],
+      "placement": {
+        "below": "bi-beast"
+      },
+      "related": [
+        {
+          "id": "mister-fantastic",
+          "kind": "ally"
+        },
+        {
+          "id": "hulk",
+          "kind": "enemy"
+        }
+      ]
+    }
   ],
   "hank-pym": [
     {
@@ -9523,6 +10126,53 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+    {
+      "slug": "let-there-be-carnage",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Carnage (Let There Be Carnage)",
+      "nameAr": "كارنيج (ليكن هناك كارنيج)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b0/Cletus_Kasady_%28Earth-688B%29_and_Carnage_%28Symbiote%29_%28Earth-688B%29_from_Venom_Let_There_Be_Carnage_003.jpg/revision/latest?cb=20240918171059",
+      "species": "Symbiote",
+      "powers": [
+        {
+          "en": "Larger and stronger than Venom",
+          "ar": "أضخم وأقوى من فينوم"
+        },
+        {
+          "en": "Spins into a storm of blades",
+          "ar": "يدور كإعصار من الشفرات"
+        },
+        {
+          "en": "Fires spears from his own body",
+          "ar": "يطلق رماحًا من جسده"
+        },
+        {
+          "en": "Gets into computers through a tendril",
+          "ar": "يخترق الحواسيب بمجسّ"
+        },
+        {
+          "en": "Sound hurts him, and his bride screams",
+          "ar": "الصوت يؤذيه، وعروسه تصرخ"
+        }
+      ],
+      "origin": {
+        "en": "Cletus Kasady bites the reporter who is interviewing him on death row. A drop of blood is enough, and he walks out of his own execution to find the woman he loved.",
+        "ar": "يعضّ كليتوس كاسادي الصحفي الذي يقابله في جناح الإعدام. تكفي قطرة دم، فيخرج من إعدامه ليبحث عن المرأة التي أحبها."
+      },
+      "titles": [
+        "venom-let-there-be-carnage"
+      ],
+      "placement": {
+        "below": "electro"
+      },
+      "related": [
+        {
+          "id": "venom",
+          "kind": "enemy"
+        }
+      ]
+    }
   ],
   "psylocke": [
     {
@@ -13499,6 +14149,96 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "grandmaster"
       }
     },
+    {
+      "slug": "2099",
+      "affiliation": [],
+      "category": "antivillain",
+      "nameEn": "Doom 2099",
+      "nameAr": "دووم 2099",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b1/Doom_2099_Vol_2_1_Fiumara_Variant_Textless.jpg/revision/latest?cb=20230507163945",
+      "species": "Cyborg",
+      "powers": [
+        {
+          "en": "Nanobots in his blood heal him",
+          "ar": "روبوتات نانوية في دمه تشفيه"
+        },
+        {
+          "en": "Armour a century ahead of the first",
+          "ar": "درع متقدم بقرن على الأول"
+        },
+        {
+          "en": "Swaps his mind into another body",
+          "ar": "ينقل عقله إلى جسد آخر"
+        },
+        {
+          "en": "Sorcery, when he can remember the words",
+          "ar": "سحر، حين يتذكر كلماته"
+        },
+        {
+          "en": "Conquered the United States, and ran it",
+          "ar": "غزا الولايات المتحدة وحكمها"
+        }
+      ],
+      "origin": {
+        "en": "He wakes in 2099 with a scarred face, no army and a stranger on his throne. So he takes Latveria back, and then America, because the companies running it were doing it badly (Doom 2099 #1, 1993).",
+        "ar": "يستيقظ عام 2099 بوجه مشوّه وبلا جيش، وعلى عرشه غريب. فيستعيد لاتفيريا ثم يأخذ أمريكا، لأن الشركات التي تديرها لا تحسن ذلك (Doom 2099، العدد 1، 1993)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "epoch"
+      },
+      "related": [
+        {
+          "id": "spider-man-2099",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Ultimate Doctor Doom",
+      "nameAr": "ألتيميت دكتور دووم",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a1/Victor_Van_Damme_%28Earth-1610%29_from_Miles_Morales_Ultimate_Spider-Man_Vol_1_11_001.jpg/revision/latest?cb=20150313011109",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "A body turned to living metal",
+          "ar": "جسد تحوّل إلى معدن حي"
+        },
+        {
+          "en": "Tore zombies apart with his hands",
+          "ar": "مزّق الزومبي بيديه"
+        },
+        {
+          "en": "Breathes out poison gas",
+          "ar": "ينفث غازًا سامًا"
+        },
+        {
+          "en": "Spikes that fire from his forearms",
+          "ar": "أشواك تنطلق من ساعديه"
+        },
+        {
+          "en": "Magic, learned late and learned well",
+          "ar": "سحر تعلّمه متأخرًا وأتقنه"
+        }
+      ],
+      "origin": {
+        "en": "Victor Van Damme changed one line of Reed's experiment to prove he knew better. The accident that made the Fantastic Four gave him hooves and a metal hide.",
+        "ar": "غيّر فيكتور فان دام سطرًا في تجربة ريد ليثبت أنه الأعلم. والحادث الذي صنع الأربعة الرائعين منحه حوافر وجلدًا من معدن."
+      },
+      "titles": [],
+      "placement": {
+        "below": "ronan"
+      },
+      "related": [
+        {
+          "id": "mister-fantastic",
+          "kind": "enemy"
+        }
+      ]
+    }
   ],
   "doctor-strange": [
     {
@@ -14059,6 +14799,55 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "abraxas"
       }
     },
+    {
+      "slug": "gah-lak-tus",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Gah Lak Tus",
+      "nameAr": "جاه لاك تاس",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/76/Ultimate_Extinction_Vol_1_5_Textless.jpg/revision/latest?cb=20160417183513",
+      "species": "Machine",
+      "powers": [
+        {
+          "en": "A swarm of machines as long as a planet",
+          "ar": "سرب من الآلات بطول كوكب"
+        },
+        {
+          "en": "Drives a world mad before it arrives",
+          "ar": "يصيب عالمًا بالجنون قبل وصوله"
+        },
+        {
+          "en": "Drops a virus that eats flesh",
+          "ar": "يُسقط فيروسًا يأكل اللحم"
+        },
+        {
+          "en": "Drains the heat from a planet's core",
+          "ar": "يستنزف حرارة لب الكوكب"
+        },
+        {
+          "en": "One mind, and it hates living things",
+          "ar": "عقل واحد يكره كل ما هو حي"
+        }
+      ],
+      "origin": {
+        "en": "The Ultimate universe's answer to a man in a helmet. Nobody meets it, because everyone on the planet is dead by then. Its silver heralds come first, to help people give up (Ultimate Extinction, 2006).",
+        "ar": "رد عالم ألتيميت على العملاق ذي الخوذة. لا يلتقيه أحد لأن الجميع يكونون قد ماتوا. تسبقه رسل فضية تساعد الناس على الاستسلام (Ultimate Extinction، 2006)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "alioth"
+      },
+      "related": [
+        {
+          "id": "mister-fantastic",
+          "kind": "enemy"
+        },
+        {
+          "id": "silver-surfer",
+          "kind": "ally"
+        }
+      ]
+    }
   ],
   "gamora": [
     {
@@ -14202,6 +14991,58 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "hela"
       }
     },
+    {
+      "slug": "films",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Ghost Rider (film series)",
+      "nameAr": "غوست رايدر (سلسلة الأفلام)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/dd/Johnathon_Blaze_%28Earth-121347%29_from_Ghost_Rider_%28film%29_Promo_0001.jpg/revision/latest?cb=20110623015252",
+      "species": "Human host",
+      "powers": [
+        {
+          "en": "The Penance Stare: your sins, all at once",
+          "ar": "نظرة التوبة: خطاياك كلها دفعة واحدة"
+        },
+        {
+          "en": "A chain that cuts through demons",
+          "ar": "سلسلة تشقّ الشياطين"
+        },
+        {
+          "en": "Anything he rides catches fire",
+          "ar": "كل ما يركبه يشتعل"
+        },
+        {
+          "en": "Rides up walls and over water",
+          "ar": "يصعد الجدران ويعبر الماء"
+        },
+        {
+          "en": "Heavy weapons can put him down a while",
+          "ar": "الأسلحة الثقيلة توقفه مؤقتًا"
+        }
+      ],
+      "origin": {
+        "en": "A teenage stunt rider signs a contract to cure his father. Years later, famous for crashes that never kill him, he is asked to do the work he signed for.",
+        "ar": "مراهق يؤدي استعراضات الدراجات يوقّع عقدًا ليُشفى أبوه. وبعد سنوات، وقد اشتهر بحوادث لا تقتله، يُطلب منه العمل الذي وقّع عليه."
+      },
+      "titles": [
+        "ghost-rider",
+        "ghost-rider-spirit-of-vengeance"
+      ],
+      "placement": {
+        "below": "blackheart"
+      },
+      "related": [
+        {
+          "id": "mephisto",
+          "kind": "enemy"
+        },
+        {
+          "id": "blackheart",
+          "kind": "enemy"
+        }
+      ]
+    }
   ],
   "gorr": [
     {
@@ -14936,6 +15777,59 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "storm"
       }
     },
+    {
+      "slug": "age-of-apocalypse",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Iceman (Age of Apocalypse)",
+      "nameAr": "آيسمان (عصر أبوكاليبس)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f0/Robert_Drake_%28Earth-295%29_from_Uncanny_X-Force_Vol_1_24_page_--.jpg/revision/latest?cb=20120418161932",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Shatters, and puts himself back together",
+          "ar": "يتحطم ثم يجمع نفسه"
+        },
+        {
+          "en": "Melts into water and comes out miles away",
+          "ar": "يذوب في الماء ويخرج على بعد أميال"
+        },
+        {
+          "en": "Takes passengers with him, and it hurts",
+          "ar": "ينقل غيره معه، وذلك مؤلم"
+        },
+        {
+          "en": "Grows into any shape made of ice",
+          "ar": "يتشكل بأي هيئة من جليد"
+        },
+        {
+          "en": "Heat, or air with no water, stops him",
+          "ar": "توقفه الحرارة والهواء الجاف"
+        }
+      ],
+      "origin": {
+        "en": "The joker of the X-Men, in a world where nothing was funny. He uses his power with no limits at all, and there is less of a person in the ice every year.",
+        "ar": "مهرّج الإكس مِن، في عالم ليس فيه ما يُضحك. يستخدم قوته بلا أي حدود، ويقلّ الإنسان الكامن في الجليد عامًا بعد عام."
+      },
+      "titles": [],
+      "placement": {
+        "below": "storm"
+      },
+      "related": [
+        {
+          "id": "magneto",
+          "kind": "ally"
+        },
+        {
+          "id": "rogue",
+          "kind": "ally"
+        },
+        {
+          "id": "apocalypse",
+          "kind": "enemy"
+        }
+      ]
+    }
   ],
   "iron-fist": [
     {
@@ -16492,6 +17386,59 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "storm"
       }
     },
+    {
+      "slug": "age-of-apocalypse",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Magneto (Age of Apocalypse)",
+      "nameAr": "ماغنيتو (عصر أبوكاليبس)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3b/Erik_Lehnsherr_%28Earth-295%29_from_Astonishing_X-Men_Vol_1_1_001.jpg/revision/latest?cb=20161008014700",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "All of his magnetism, used to protect",
+          "ar": "كل مغناطيسيته مسخّرة للحماية"
+        },
+        {
+          "en": "Tore Apocalypse in half",
+          "ar": "شطر أبوكاليبس نصفين"
+        },
+        {
+          "en": "Force fields over a whole school",
+          "ar": "حقول قوة تحمي مدرسة كاملة"
+        },
+        {
+          "en": "Pulls iron out of the ground",
+          "ar": "يستخرج الحديد من باطن الأرض"
+        },
+        {
+          "en": "Leads people who would die for him",
+          "ar": "يقود من يفدونه بأرواحهم"
+        }
+      ],
+      "origin": {
+        "en": "Charles Xavier died saving him, twenty years too early. So he founded the X-Men himself, married Rogue and named their son Charles.",
+        "ar": "مات تشارلز إكزافييه وهو ينقذه، قبل أوانه بعشرين عامًا. فأسس الإكس مِن بنفسه، وتزوج روغ وسمّيا ابنهما تشارلز."
+      },
+      "titles": [],
+      "placement": {
+        "below": "iceman"
+      },
+      "related": [
+        {
+          "id": "apocalypse",
+          "kind": "enemy"
+        },
+        {
+          "id": "rogue",
+          "kind": "ally"
+        },
+        {
+          "id": "quicksilver",
+          "kind": "ally"
+        }
+      ]
+    }
   ],
   "miles-morales": [
     {
@@ -17555,6 +18502,167 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "thane"
       }
     },
+    {
+      "slug": "fox-films",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Peter Maximoff (X-Men films)",
+      "nameAr": "بيتر ماكسيموف (أفلام إكس مِن)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e1/Peter_Maximoff_%28Earth-10005%29_from_Dark_Phoenix_%28film%29_001.jpg/revision/latest?cb=20190607041249",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "So fast the world stands still for him",
+          "ar": "سريع حتى يتجمد العالم من حوله"
+        },
+        {
+          "en": "Moves bullets aside with a fingertip",
+          "ar": "يزيح الرصاص بطرف إصبعه"
+        },
+        {
+          "en": "Emptied a school while it was exploding",
+          "ar": "أخلى مدرسة وهي تنفجر"
+        },
+        {
+          "en": "Shatters glass by shaking his hands",
+          "ar": "يحطم الزجاج بهزّ يديه"
+        },
+        {
+          "en": "Bored, constantly",
+          "ar": "ضجِر على الدوام"
+        }
+      ],
+      "origin": {
+        "en": "A teenager in his mother's basement, with a wall of stolen snack cakes. The X-Men need someone broken out of the Pentagon, and he does it because it sounds like fun.",
+        "ar": "مراهق في قبو بيت أمه أمام جدار من الحلوى المسروقة. يحتاج الإكس مِن إلى تهريب شخص من البنتاغون، فيفعلها لأنها تبدو مسلية."
+      },
+      "titles": [
+        "x-men-days-of-future-past",
+        "x-men-apocalypse",
+        "x-men-dark-phoenix"
+      ],
+      "placement": {
+        "below": "gabriel-ashlocke"
+      },
+      "related": [
+        {
+          "id": "magneto",
+          "kind": "ally"
+        },
+        {
+          "id": "professor-x",
+          "kind": "ally"
+        },
+        {
+          "id": "wolverine",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "age-of-ultron",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Pietro Maximoff (Age of Ultron)",
+      "nameAr": "بيترو ماكسيموف (عصر ألترون)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/18/Avengers_Age_of_Ultron_poster_010_Textless.jpg/revision/latest?cb=20150325212635",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "A blur that knocks soldiers down",
+          "ar": "طيف خاطف يطيح بالجنود"
+        },
+        {
+          "en": "Reads a fight faster than it happens",
+          "ar": "يقرأ القتال أسرع من وقوعه"
+        },
+        {
+          "en": "Carries people out of a line of fire",
+          "ar": "ينتشل الناس من مرمى النار"
+        },
+        {
+          "en": "Runs himself breathless",
+          "ar": "يركض حتى تنقطع أنفاسه"
+        },
+        {
+          "en": "Can be hit, if he does not see it",
+          "ar": "يمكن إصابته إن لم ينتبه"
+        }
+      ],
+      "origin": {
+        "en": "One of two orphans of Sokovia who let HYDRA experiment on them, because the shell that killed their parents had Tony Stark's name on it.",
+        "ar": "أحد يتيمين من سوكوفيا سمحا لهايدرا بإجراء التجارب عليهما، لأن القذيفة التي قتلت والديهما كانت تحمل اسم توني ستارك."
+      },
+      "titles": [
+        "avengers-age-of-ultron"
+      ],
+      "placement": {
+        "below": "speed"
+      },
+      "related": [
+        {
+          "id": "scarlet-witch",
+          "kind": "ally"
+        },
+        {
+          "id": "hawkeye",
+          "kind": "ally"
+        },
+        {
+          "id": "ultron",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Ultimate Quicksilver",
+      "nameAr": "ألتيميت كويك سيلفر",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8e/Pietro_Lensherr_%28Earth-1610%29_from_Marvel_War_of_Heroes_008.jpg/revision/latest?cb=20180411055712",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Runs at ten times the speed of sound",
+          "ar": "يركض بعشرة أضعاف سرعة الصوت"
+        },
+        {
+          "en": "Crosses America in minutes",
+          "ar": "يعبر أمريكا في دقائق"
+        },
+        {
+          "en": "The longer he runs, the faster he gets",
+          "ar": "كلما طال ركضه زادت سرعته"
+        },
+        {
+          "en": "A body that friction does not burn",
+          "ar": "جسد لا يحرقه الاحتكاك"
+        },
+        {
+          "en": "Cold, vain and very clever",
+          "ar": "بارد ومغرور وشديد الذكاء"
+        }
+      ],
+      "origin": {
+        "en": "Magneto's son and the one who gave him up to the government. He joined the Ultimates and spent years waiting for his father to notice him.",
+        "ar": "ابن ماغنيتو ومن سلّمه إلى الحكومة. انضم إلى الألتيميتس وقضى سنوات ينتظر أن يلتفت إليه أبوه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "synch"
+      },
+      "related": [
+        {
+          "id": "scarlet-witch",
+          "kind": "ally"
+        },
+        {
+          "id": "magneto",
+          "kind": "enemy"
+        }
+      ]
+    }
   ],
   "red-skull": [
     {
@@ -20994,6 +22102,59 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "the-living-tribunal"
       }
     },
+    {
+      "slug": "king-thanos",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "King Thanos",
+      "nameAr": "الملك ثانوس",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3f/Thanos_%28Earth-TRN666%29_from_Thanos_Vol_2_13_001.jpg/revision/latest?cb=20180304103504",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "Won, and killed nearly everything there is",
+          "ar": "انتصر وقتل كل شيء تقريبًا"
+        },
+        {
+          "en": "Beheaded Galactus",
+          "ar": "قطع رأس جالاكتوس"
+        },
+        {
+          "en": "Stronger than Thanos ever was when young",
+          "ar": "أقوى مما كان ثانوس في شبابه يومًا"
+        },
+        {
+          "en": "Keeps the Hulk on a chain",
+          "ar": "يحتفظ بهالك مقيّدًا بسلسلة"
+        },
+        {
+          "en": "Sends a rider back through time for himself",
+          "ar": "يرسل فارسًا عبر الزمن ليجلب ذاته"
+        }
+      ],
+      "origin": {
+        "en": "The end of time, one throne and one old man. He has given Death everyone, and she still has not come. So he sends for his younger self to finish it (Thanos #13, 2017).",
+        "ar": "نهاية الزمن، وعرش واحد وشيخ واحد. أهدى الموت الجميع ولم تأتِ إليه بعد. فيستدعي نفسه الأصغر سنًا ليُنهي الأمر (Thanos، العدد 13، 2017)."
+      },
+      "titles": [],
+      "placement": {
+        "below": "jamie-braddock"
+      },
+      "related": [
+        {
+          "id": "death",
+          "kind": "ally"
+        },
+        {
+          "id": "cosmic-ghost-rider",
+          "kind": "ally"
+        },
+        {
+          "id": "silver-surfer",
+          "kind": "enemy"
+        }
+      ]
+    }
   ],
   "thor": [
     {
@@ -22103,6 +23264,167 @@ const drafts: Record<string, VersionDraft[]> = {
       "slug": "anti-venom",
       "existing": "anti-venom"
     },
+    {
+      "slug": "films",
+      "affiliation": [],
+      "category": "antihero",
+      "nameEn": "Venom (2018 film series)",
+      "nameAr": "فينوم (سلسلة أفلام 2018)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/31/Edward_Brock_%28Earth-688B%29_and_Venom_%28Symbiote%29_%28Earth-688B%29_from_Venom_Let_There_Be_Carnage_001.jpg/revision/latest?cb=20240902021403",
+      "species": "Symbiote",
+      "powers": [
+        {
+          "en": "Throws cars, and climbs skyscrapers",
+          "ar": "يقذف السيارات ويتسلق ناطحات السحاب"
+        },
+        {
+          "en": "Heals Eddie from wounds that should kill",
+          "ar": "يشفي إيدي من جراح قاتلة"
+        },
+        {
+          "en": "Tendrils, shields and an axe on demand",
+          "ar": "مجسات ودروع وفأس متى شاء"
+        },
+        {
+          "en": "Talks to Eddie all day, and argues",
+          "ar": "يحادث إيدي طوال اليوم ويجادله"
+        },
+        {
+          "en": "Loud sound and fire pull them apart",
+          "ar": "الصوت العالي والنار يفصلانهما"
+        },
+        {
+          "en": "Lives on chocolate, when not on heads",
+          "ar": "يعيش على الشوكولاتة حين لا يأكل الرؤوس"
+        }
+      ],
+      "origin": {
+        "en": "A reporter who breaks into a laboratory in San Francisco and leaves with somebody else inside him. There was never a Spider-Man here: the two of them are the hero and the problem.",
+        "ar": "صحفي يتسلل إلى مختبر في سان فرانسيسكو ويخرج وفي داخله شخص آخر. لا وجود لسبايدر مان هنا: هما معًا البطل والمشكلة."
+      },
+      "titles": [
+        "venom",
+        "venom-let-there-be-carnage",
+        "venom-the-last-dance"
+      ],
+      "placement": {
+        "below": "venom"
+      },
+      "related": [
+        {
+          "id": "carnage",
+          "kind": "enemy"
+        },
+        {
+          "id": "riot",
+          "kind": "enemy"
+        },
+        {
+          "id": "toxin",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Ultimate Venom",
+      "nameAr": "ألتيميت فينوم",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/41/Ultimate_Spider-Man_Vol_1_128_Textless.jpg/revision/latest?cb=20130112040042",
+      "species": "Symbiote",
+      "powers": [
+        {
+          "en": "Lifts at least twenty-five tons",
+          "ar": "يرفع خمسة وعشرين طنًا على الأقل"
+        },
+        {
+          "en": "Stronger than Spider-Man, and slower",
+          "ar": "أقوى من سبايدر مان وأبطأ منه"
+        },
+        {
+          "en": "Tentacles and spikes, but no webs",
+          "ar": "مجسات وأشواك ولكن بلا شباك"
+        },
+        {
+          "en": "Heals by feeding on people",
+          "ar": "يشفى بالتغذي على الناس"
+        },
+        {
+          "en": "Electricity burns the suit away",
+          "ar": "الكهرباء تحرق البدلة"
+        }
+      ],
+      "origin": {
+        "en": "Not an alien. Peter's father and Eddie's father built the suit together to cure cancer, and it eats whoever wears it. The two boys grew up as friends.",
+        "ar": "ليس كائنًا فضائيًا. صنع والد بيتر ووالد إيدي البدلة معًا لعلاج السرطان، وهي تلتهم من يرتديها. وكان الصبيان صديقين منذ الطفولة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "hybrid"
+      },
+      "related": [
+        {
+          "id": "spider-man",
+          "kind": "enemy"
+        },
+        {
+          "id": "carnage",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
+      "slug": "spider-man-3",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Venom (Spider-Man 3)",
+      "nameAr": "فينوم (سبايدر مان 3)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bb/Edward_Brock_Jr._%28Earth-96283%29_and_Venom_%28Symbiote%29_%28Earth-96283%29_from_Spider-Man_3_%28film%29_promotional_art_textless_001.jpg/revision/latest?cb=20250803053922",
+      "species": "Symbiote",
+      "powers": [
+        {
+          "en": "Everything Spider-Man can do, and angrier",
+          "ar": "كل ما يستطيعه سبايدر مان مع غضب أكبر"
+        },
+        {
+          "en": "Webs of its own",
+          "ar": "له شباكه الخاصة"
+        },
+        {
+          "en": "Does not set off the spider-sense",
+          "ar": "لا تنتبه له حاسة العنكبوت"
+        },
+        {
+          "en": "Peels back to show Eddie's face",
+          "ar": "ينحسر ليكشف وجه إيدي"
+        },
+        {
+          "en": "Ringing metal drives it off him",
+          "ar": "رنين المعدن يطرده عنه"
+        }
+      ],
+      "origin": {
+        "en": "Peter tears the black suit off in a church bell tower. Below him is a photographer he has just had fired, praying for him to die.",
+        "ar": "ينزع بيتر البدلة السوداء في برج أجراس كنيسة. وتحته مصوّر تسبّب بيتر في طرده للتو، يصلي كي يموت."
+      },
+      "titles": [
+        "spider-man-3"
+      ],
+      "placement": {
+        "below": "ben-reilly"
+      },
+      "related": [
+        {
+          "id": "spider-man-tobey",
+          "kind": "enemy"
+        },
+        {
+          "id": "sandman",
+          "kind": "ally"
+        }
+      ]
+    }
   ],
   "vision": [
     {

@@ -50,10 +50,6 @@ export const VERSION_TIES: string[][] = [
     "gorr/necroverse",
   ],
   [
-    "sentry/the-void",
-    "loki/ultimate",
-  ],
-  [
     "gorr/god-butcher",
     "doctor-doom/sorcerer-supreme",
     "hela/queen-in-black",
@@ -146,7 +142,6 @@ export const VERSION_TIES: string[][] = [
     "ultron/age-of-ultron",
   ],
   [
-    "quasar/avril-kincaid",
     "hyperion/squadron-supreme-of-america",
     "gladiator/brood",
     "ultron/ultron-phalanx",
@@ -292,22 +287,6 @@ export const VERSION_TIES: string[][] = [
     "harry-osborn/venom",
   ],
   [
-    "gwen-stacy/gwenom",
-    "spider-man/symbiote",
-    "scorpion/venom",
-    "mary-jane-watson/venom",
-    "flash-thompson/agent-venom",
-    "deadpool/venompool",
-  ],
-  [
-    "deadpool/weapon-xi",
-    "green-goblin/spider-goblin",
-  ],
-  [
-    "wolverine/weapon-x",
-    "sabretooth/age-of-apocalypse",
-  ],
-  [
     "wolverine/old-man-logan",
     "deadpool/zenpool",
   ],
@@ -424,10 +403,6 @@ export const VERSION_TIES: string[][] = [
     "white-fox/marvel-rivals",
   ],
   [
-    "morbius/morbius-film",
-    "elsa-bloodstone/marvel-rivals",
-  ],
-  [
     "morph/age-of-apocalypse",
     "janet-van-dyne/zombie",
   ],
@@ -481,5 +456,57 @@ export const VERSION_TIES: string[][] = [
   [
     "spider-man-2099/shattered-dimensions",
     "spider-man/six-arms",
+  ],
+  [
+    "nate-grey/age-of-x-man",
+    "scarlet-witch/darkhold",
+  ],
+  [
+    "thanos/king-thanos",
+    "sentry/the-void",
+    "loki/ultimate",
+  ],
+  [
+    "iceman/age-of-apocalypse",
+    "storm/bloodstorm",
+  ],
+  [
+    "super-skrull/ultimate",
+    "invisible-woman/ultimate",
+  ],
+  [
+    "doctor-doom/ultimate",
+    "richard-rider/zombie",
+  ],
+  [
+    "betty-ross/red-she-hulk",
+    "human-torch/ultimate",
+  ],
+  [
+    "carnage/let-there-be-carnage",
+    "electro/francine-frye",
+  ],
+  [
+    "gwen-stacy/gwenom",
+    "spider-man/symbiote",
+    "scorpion/venom",
+    "venom/films",
+    "mary-jane-watson/venom",
+    "flash-thompson/agent-venom",
+    "deadpool/venompool",
+  ],
+  [
+    "venom/ultimate",
+    "deadpool/weapon-xi",
+    "green-goblin/spider-goblin",
+  ],
+  [
+    "wolverine/weapon-x",
+    "x-23/wolverine",
+    "sabretooth/age-of-apocalypse",
+  ],
+  [
+    "venom/spider-man-3",
+    "spider-man/man-spider",
   ],
 ];

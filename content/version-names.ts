@@ -56,6 +56,13 @@ export const VERSION_NAMES: Record<
   },
   sunspot: { person: ["Roberto da Costa", "Sunspot"], only: { reignfire: [] } },
   "spider-man-2099": { person: ["Miguel O'Hara", "Spider-Man 2099"] },
+  "x-23": { person: ["Laura Kinney", "X-23"] },
+  "the-mandarin": { person: [] },
+  "taskmaster": { person: ["Taskmaster"] },
+  "ulysses-klaue": { person: ["Ulysses Klaw"] },
+  "mordo": { person: ["Karl Mordo", "Baron Mordo"] },
+  "valkyrie": { person: ["Valkyrie"] },
+  "nate-grey": { person: ["X-Man"] },
   havok: { person: ["Alex Summers", "Havok"], only: { evolution: ["Alex Masters"] } },
   "man-thing": { person: ["Ted Sallis", "Man-Thing"] },
   "werewolf-by-night": {
@@ -343,6 +350,12 @@ export const VERSION_MUTANT_CLASS: Record<string, MutantClass | null> = {
  * symbiote, Symbiote Spider-Man wears Venom.
  */
 export const VERSION_SYMBIOTE_CLASS: Record<string, SymbioteClass> = {
+  /* The films' own Venom, and the one that fell to Earth beside Peter Parker. */
+  "venom/films": "lineage",
+  "venom/spider-man-3": "lineage",
+  "carnage/let-there-be-carnage": "lineage",
+  /* Grown in a laboratory by two fathers, not born. */
+  "venom/ultimate": "anomaly",
   /* Venom itself, on another host. */
   "spider-man/symbiote": "lineage",
   "flash-thompson/agent-venom": "lineage",
