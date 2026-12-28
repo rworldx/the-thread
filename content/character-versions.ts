@@ -19017,6 +19017,74 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
   ],
+  /* The three things later writers said he had been all along, and what he grew
+     into. The base record is the being of 1984, above every abstract. */
+  "the-beyonder": [
+    {
+      "slug": "child-unit",
+      "affiliation": ["Cosmic entities"],
+      "nameEn": "Child Beyonder",
+      "nameAr": "البِيونْدر الطفل",
+      "image": "/art/beyonder-child.jpg",
+      "species": "Cosmic Being",
+      "powers": [
+        { "en": "One unborn child of the Beyonders' race", "ar": "طفل لم يكتمل نموه من جنس ما وراء" },
+        { "en": "Still made a planet and erased a galaxy", "ar": "ومع ذلك صنع كوكبًا ومحا مجرة" },
+        { "en": "Took Death out of existence for a while", "ar": "أزال الموت من الوجود لبعض الوقت" },
+        { "en": "His energy became a universe of its own", "ar": "صارت طاقته كونًا قائمًا بذاته" },
+        { "en": "Far weaker than he believed", "ar": "أضعف بكثير مما كان يظن" }
+      ],
+      "origin": {
+        "en": "New Avengers #30 changed what the Beyonder was. His race had put him in a small universe to grow, and the accident that made the Molecule Man broke it open too early. Everything he did to Earth was a damaged child finding out that other people exist.",
+        "ar": "غيّر العدد 30 من «المنتقمون الجدد» حقيقة البِيونْدر. وضعه جنسه في كون صغير لينمو فيه، لكن الحادث الذي صنع رجل الجزيئات شقّ ذلك الكون قبل أوانه. وكل ما فعله بالأرض كان طفلًا متضررًا يكتشف أن في الوجود غيره."
+      },
+      "titles": [],
+      "placement": { "below": "death" }
+    },
+    {
+      "slug": "grown",
+      "affiliation": ["Cosmic entities"],
+      "nameEn": "The Grown Beyonder",
+      "nameAr": "البِيونْدر البالغ",
+      "image": "/art/beyonder-grown.jpg",
+      "species": "Cosmic Being",
+      "powers": [
+        { "en": "A full Beyonder, above the abstracts", "ar": "بِيونْدر مكتمل يعلو على الكيانات المجرّدة" },
+        { "en": "Lives outside the multiverse", "ar": "يعيش خارج الأكوان المتعددة" },
+        { "en": "Turned four other Beyonders into crystal", "ar": "حوّل أربعة من بني جنسه إلى بلورات" },
+        { "en": "Tore his way out of the House of Ideas", "ar": "شقّ طريقه إلى خارج بيت الأفكار" },
+        { "en": "Would still lose to the pure Phoenix", "ar": "وما زال يخسر أمام العنقاء في أنقى صورها" }
+      ],
+      "origin": {
+        "en": "Being a Cosmic Cube, then a woman called Kosmos, then a mortal, repaired what had gone wrong with him. In Defenders: Beyond he is an adult among his own kind, a little broken still, and quite sure that he is The Beyonder and not just another one.",
+        "ar": "صار مكعبًا كونيًا ثم امرأة اسمها كوزموس ثم كائنًا فانيًا، فأصلح ذلك ما فسد فيه. وفي «المدافعون: ما وراء» هو بالغ بين بني جنسه، ما زال فيه شيء مكسور، وواثق تمامًا أنه البِيونْدر لا مجرد واحد منهم."
+      },
+      "titles": [],
+      "placement": { "below": "first-firmament" }
+    },
+    { "slug": "kosmos", "existing": "kosmos" },
+    {
+      "slug": "inhuman",
+      "affiliation": [],
+      "nameEn": "Inhuman Beyonder",
+      "nameAr": "البِيونْدر الإنهيومان",
+      "image": "/art/beyonder-inhuman.jpg",
+      "species": "Inhuman",
+      "powers": [
+        { "en": "A mutant who also went through the Mists", "ar": "متحوّل مرّ أيضًا بضباب التيريجين" },
+        { "en": "Warps reality around himself", "ar": "يلوي الواقع من حوله" },
+        { "en": "Built a whole Manhattan on an asteroid", "ar": "بنى مانهاتن كاملة على كويكب" },
+        { "en": "Fills it with people who are not real", "ar": "ويملؤها بأناس غير حقيقيين" },
+        { "en": "Obeys Black Bolt, his king", "ar": "يطيع بلاك بولت لأنه ملكه" }
+      ],
+      "origin": {
+        "en": "In New Avengers: Illuminati, Charles Xavier looks into the Beyonder's mind and decides that he is one of Black Bolt's own people, a mutant Inhuman whose power had no limit he could find. Black Bolt told him to leave, and he did. A later writer called this one a construct.",
+        "ar": "في «المنتقمون الجدد: المستنيرون» ينظر تشارلز إكزافييه في عقل البِيونْدر ويستنتج أنه من رعايا بلاك بولت، إنهيومان متحوّل لم يجد لقوته حدًا. أمره بلاك بولت بالرحيل فرحل. وقال كاتب لاحق إن هذا لم يكن سوى نسخة مصنوعة."
+      },
+      "titles": [],
+      "placement": { "below": "onslaught" }
+    }
+  ],
   "scarlet-witch": [
     {
       "slug": "house-of-m",

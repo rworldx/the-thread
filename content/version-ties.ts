@@ -473,6 +473,7 @@ export const VERSION_TIES: string[][] = [
     "spider-man/six-arms",
   ],
   [
+    "the-beyonder/inhuman",
     "nate-grey/age-of-x-man",
     "scarlet-witch/darkhold",
   ],

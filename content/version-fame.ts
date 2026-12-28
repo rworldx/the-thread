@@ -13,6 +13,7 @@
  * Keys are "base/version". A version with a record of its own uses its id.
  */
 export const VERSION_FAME: [after: string, versions: string[]][] = [
+  ["the-beyonders", ["the-beyonder/child-unit", "the-beyonder/inhuman", "the-beyonder/grown"]],
   /* Seen by everyone who saw the biggest films. */
   [
     "scarlet-witch",

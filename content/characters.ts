@@ -7967,7 +7967,7 @@ const abstracts: CharacterDraft[] = [
     id: "the-beyonder",
     nameEn: "The Beyonder",
     nameAr: "البِيونْدر",
-    aliases: ["The Beyonder", "Beyonder"],
+    aliases: ["The Beyonder", "Beyonder", "Pre-Retcon Beyonder"],
     /* ANTIVILLAIN. Curious rather than cruel: a being from outside who could not understand what it was doing to the people it experimented on. */
     category: "antivillain",
     affiliation: ["Cosmic entities"],
@@ -7991,8 +7991,8 @@ const abstracts: CharacterDraft[] = [
       { en: "Naive about what existence is for", ar: "ساذج في فهم غاية الوجود" },
     ],
     origin: {
-      en: "A being from outside every universe who took an interest in ours, pulled its heroes and villains onto a planet he assembled, and told them to fight. That was Secret Wars, the first one.",
-      ar: "كائن من خارج كل الأكوان استرعى كوننا انتباهه، فجمع أبطاله وأشراره على كوكب ركّبه بنفسه وأمرهم بالقتال. وكانت تلك الحروب السرية الأولى.",
+      en: "A being from outside every universe who took an interest in ours, pulled its heroes and villains onto a planet he assembled, and told them to fight. That was Secret Wars, the first one. This is how he was first written, before later stories made him smaller.",
+      ar: "كائن من خارج كل الأكوان استرعى كوننا انتباهه، فجمع أبطاله وأشراره على كوكب ركّبه بنفسه وأمرهم بالقتال. وكانت تلك الحروب السرية الأولى. هكذا كُتب أول مرة، قبل أن تصغّره القصص اللاحقة.",
     },
     related: [
       { id: "molecule-man", kind: "enemy" },

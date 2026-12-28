@@ -29,6 +29,11 @@ export const VERSION_NAMES: Record<
   }
 > = {
   "rachel-summers": { person: ["Rachel Summers", "Rachel Grey"] },
+  "the-beyonder": {
+    person: ["The Beyonder"],
+    also: { "child-unit": ["Child Unit", "The Broken One"] },
+    only: { grown: ["The Broken One"] },
+  },
   "amadeus-cho": { person: ["Amadeus Cho"] },
   "luke-cage": { person: ["Carl Lucas", "Luke Cage"] },
   "jessica-jones": { person: ["Jessica Jones"] },
