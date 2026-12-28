@@ -187,6 +187,11 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   /* A Doombot with its robot body showing, from Avengers: Ultron Forever #1. */
   doombots:
     "https://static.wikia.nocookie.net/marveldatabase/images/3/38/Doombot_%28Avenger%29_%28Earth-14831%29_from_Avengers_Ultron_Forever_Vol_1_1_001.jpg/revision/latest?cb=20160115202859",
+  /* Emerald, one of the three, from Avengers: Doomsday. */
+  "haazareth-three":
+    "https://static.wikia.nocookie.net/marveldatabase/images/2/23/Haazareth_Emerald_%28Earth-828%29_from_Avengers_Doomsday_001.jpg/revision/latest?cb=20261216194432",
+  /* Boris with his lantern, from Fantastic Four Annual #2 (1964). */
+  boris: "/art/boris.jpg",
   torunn:
     "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Torunn_Thorsd%C3%B3ttir_%28Earth-555326%29_from_Next_Avengers_Heroes_of_Tomorrow_002.jpg/revision/latest?cb=20240519201904",
   "mar-vell":

@@ -145,7 +145,7 @@ export const FAME_ORDER: string[] = [
   "magni", "genesis", "lyra", "danielle-cage", "lilith-drake",
   "j-son", "barney-barton", "natalya-maximoff", "kristoff-vernard", "teresa-parker",
   "phobos", "meggan", "ana-kravinoff", "sarah-rogers", "ellie-camacho",
-  "valeria-von-doom",
+  "valeria-von-doom", "haazareth-three", "boris",
   "arclight", "selene", "belasco", "margali-szardos", "talisman", "lilith",
   "doctor-druid", "satannish", "cynthia-von-doom", "hamir", "topaz", "black-talon", "molten-man", "eli-bradley", "white-tiger", "stardust",
   "swarm", "tarantula", "jack-o-lantern", "yuri-watanabe", "spider-uk",

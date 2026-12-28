@@ -4543,5 +4543,15 @@
     "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/38/Doombot_%28Avenger%29_%28Earth-14831%29_from_Avengers_Ultron_Forever_Vol_1_1_001.jpg/revision/latest?cb=20160115202859",
     "source": "chosen",
     "matchedAs": "hand-picked"
+  },
+  "haazareth-three": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/23/Haazareth_Emerald_%28Earth-828%29_from_Avengers_Doomsday_001.jpg/revision/latest?cb=20261216194432",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "boris": {
+    "image": "/art/boris.jpg",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
   }
 }

@@ -3175,6 +3175,8 @@ const fantasticFour: CharacterDraft[] = [
       { id: "kristoff-vernard", kind: "family" },
       { id: "valeria-von-doom", kind: "family" },
       { id: "doombots", kind: "ally" },
+      { id: "haazareth-three", kind: "ally" },
+      { id: "boris", kind: "ally" },
     ],
   },
   /**
@@ -34728,6 +34730,7 @@ const missingNames: CharacterDraft[] = [
     },
     related: [
       { id: "doctor-doom", kind: "family" },
+      { id: "boris", kind: "family" },
     ],
   },
   /* One record for all of them, as the Sentinels have. Kept apart from Doom's
@@ -34770,6 +34773,65 @@ const missingNames: CharacterDraft[] = [
       { id: "kristoff-vernard", kind: "ally" },
       { id: "mister-fantastic", kind: "enemy" },
       { id: "the-thing", kind: "enemy" },
+    ],
+  },
+  /* One record for the three of them. TMDB credits none of the actors. What
+     each one does in Doomsday is left out: the page is read before the film. */
+  {
+    id: "haazareth-three",
+    nameEn: "The Haazareth Three",
+    nameAr: "ثلاثي هازاريث",
+    aliases: ["Haazareth", "Haazareth Three", "Latverian Witches"],
+    alsoIn: ["avengers-doomsday"],
+    category: "villain",
+    affiliation: ["Magic"],
+    universe: ["mcu"],
+    species: "Demon",
+    magicSchools: ["infernal", "dark"],
+    powers: [
+      { en: "Grant magic in exchange for a sacrifice", ar: "يمنحن السحر مقابل قربان" },
+      { en: "Made Doom a sorcerer to rival the best", ar: "جعلن دووم ساحرًا يضاهي الكبار" },
+      { en: "Cast dark magic together", ar: "يلقين السحر الأسود معًا" },
+      { en: "Move people and objects without touching them", ar: "يحرّكن الناس والأشياء دون لمسها" },
+      { en: "Drag their enemies down to Hell", ar: "يسحبن أعداءهن إلى الجحيم" },
+    ],
+    origin: {
+      en: "Three demons who serve Mephisto and trade power for souls. Doctor Doom gave them the woman he loved, and they gave him magic. In Avengers: Doomsday they are three masked witches of Latveria, Emerald, Amethyst and Heliodor, who do what Doom tells them.",
+      ar: "ثلاثة شياطين في خدمة مفيستو يقايضون القوة بالأرواح. قدّم لهم دكتور دووم المرأة التي أحبها، فمنحوه السحر. وفي «المنتقمون: يوم الحساب» هنّ ثلاث ساحرات مقنّعات من لاتفيريا، إميرالد وأميثيست وهيليودور، ينفّذن ما يأمر به دووم.",
+    },
+    related: [
+      { id: "doctor-doom", kind: "ally" },
+      { id: "mephisto", kind: "ally" },
+      { id: "mister-fantastic", kind: "enemy" },
+      { id: "franklin-richards", kind: "enemy" },
+      { id: "doctor-strange", kind: "enemy" },
+    ],
+  },
+  {
+    id: "boris",
+    nameEn: "Boris",
+    nameAr: "بوريس",
+    aliases: ["Boris Karela"],
+    /* On screen but in no TMDB credit: the Marvel wiki's episode pages list him. */
+    alsoIn: ["spider-man-1981", "spider-man-amazing-friends", "fantastic-four-1994"],
+    category: "supporting",
+    affiliation: [],
+    universe: ["animation"],
+    species: "Human",
+    powers: [
+      { en: "Has served Doom since Doom was a boy", ar: "يخدم دووم منذ كان دووم صبيًا" },
+      { en: "Runs Latveria when Doom is away", ar: "يدير لاتفيريا حين يغيب دووم" },
+      { en: "One of the few who can defy Doom and live", ar: "من القلة الذين يعصون دووم ويبقون أحياء" },
+    ],
+    origin: {
+      en: "An old man of the Zefiro, the Romani clan Victor von Doom was born into. Victor's dying father asked him to look after the boy. He still does, now that the boy wears a mask and rules a country, and he is the closest thing Doom has to a family.",
+      ar: "شيخ من عشيرة الزيفيرو الغجرية التي وُلد فيها فيكتور فون دووم. أوصاه والد فيكتور وهو يحتضر أن يرعى الصبي. وما زال يفعل ذلك بعد أن صار الصبي يرتدي قناعًا ويحكم بلدًا، وهو أقرب ما لدى دووم إلى العائلة.",
+    },
+    related: [
+      { id: "doctor-doom", kind: "ally" },
+      { id: "valeria-von-doom", kind: "family" },
+      { id: "cynthia-von-doom", kind: "ally" },
+      { id: "doombots", kind: "ally" },
     ],
   },
 ];
