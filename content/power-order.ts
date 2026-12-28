@@ -190,6 +190,8 @@ export const POWER_ORDER: string[] = [
   "richard-rider",
   "ultron",
   "nimrod",
+  /* The same magic, taken further: the other Lokis call his the most a Loki can do. */
+  "classic-loki",
   "danny-ketch",
   "loki",
   "morgan-le-fay",
@@ -333,7 +335,6 @@ export const POWER_ORDER: string[] = [
   "heimdall",
   "sif",
   "torunn",
-  "classic-loki",
   "wong",
   "krakoa",
   "mordo",
@@ -344,6 +345,7 @@ export const POWER_ORDER: string[] = [
   /* Strong powers with a limit. */
   "america-chavez",
   "skurge",
+  "president-loki",
   "monet-st-croix",
   "sebastian-shaw",
   "warlock-technarch",
@@ -388,6 +390,7 @@ export const POWER_ORDER: string[] = [
   "volstagg",
   "hogun",
   "fandral",
+  "boastful-loki",
   "the-spot",
   "sandman",
   "hydro-man",
@@ -434,7 +437,6 @@ export const POWER_ORDER: string[] = [
   "verna",
   "bora",
   "brix",
-  "president-loki",
   /* Spiders, by what each has past the baseline. */
   "spider-man-2099",
   "miles-morales",
@@ -476,7 +478,6 @@ export const POWER_ORDER: string[] = [
   "void-knight",
   "kid-loki",
   "demogoblin",
-  "boastful-loki",
   "deacon-frost",
   "nature-girl",
   "calypso",

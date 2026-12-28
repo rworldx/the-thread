@@ -38,7 +38,9 @@ test.describe("the Strongest badge", () => {
   test("a searched card and its page give the same rank, versions on", async ({ page }) => {
     await page.goto("/en/characters?show=all&sort=power&q=thanos");
     const cards = page.locator(".char-grid .char-tile");
-    await expect(cards.first()).toBeVisible();
+    /* The cards are in the page before the address's sort is read; the badges
+       only come with it. */
+    await expect(page.locator(".char-grid .tile-index").first()).toBeVisible();
     const seen = await cards.evaluateAll((els) =>
       els.map((a) => [a.getAttribute("href")!, a.querySelector(".tile-index")!.textContent!.trim()]),
     );

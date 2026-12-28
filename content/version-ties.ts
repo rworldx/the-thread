@@ -297,6 +297,7 @@ export const VERSION_TIES: string[][] = [
     "angel/archangel",
   ],
   [
+    "gamora/what-if",
     "miles-morales/vampire",
     "spider-man/iron-spider",
     "thor/thor-2099",
