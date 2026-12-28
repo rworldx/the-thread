@@ -19,6 +19,7 @@ import { HeadSettings } from "@/app/components/head-settings";
 import { ThreadMark } from "@/app/components/thread-mark";
 import { LocaleSwitch } from "@/app/components/locale-switch";
 import { SettingsDismiss } from "@/app/components/settings-dismiss";
+import { SamePageTop } from "@/app/components/same-page-top";
 import { ProgressIsland, ProgressRestore } from "@/app/components/progress-link";
 
 /**
@@ -156,6 +157,7 @@ export default async function RootLayout({
           </a>
           <OverflowGuard />
           <SettingsDismiss />
+          <SamePageTop />
           <HeadAutoHide />
           <header className="site-head">
             {/* The mark leads the wordmark, and it is `aria-hidden` — the
