@@ -7873,19 +7873,28 @@ body > footer .footer-col a {
 }
 
 
-/* The order switch: two states, side by side, on the same pill vocabulary as
+/* The order switch: three orders, side by side, on the same pill vocabulary as
    the filter chips so it reads as a control rather than as navigation. */
 .char-sort {
   display: flex;
   gap: var(--space-2);
   align-items: stretch;
 }
-/* "A–Z" broke after its dash at 375px. Labels stay on one line, and the four
+/* "A–Z" broke after its dash at 375px. Labels stay on one line, and they
    share the row by their own widths, on a tighter inset so they fit at 360. */
 .char-sort .chip {
   flex: 1 1 auto;
   white-space: nowrap;
   padding-inline: var(--space-2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+}
+.char-sort .chip svg {
+  inline-size: 0.875em;
+  block-size: 0.875em;
+  flex: none;
 }
 .char-sort .chip[aria-checked="true"] {
   background: var(--color-red-fill);

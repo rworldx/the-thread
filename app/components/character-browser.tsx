@@ -4,6 +4,7 @@ import { onRadioKeys, tabStop } from "./radio-keys";
 import { UnfoldRow } from "./unfold-row";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { useUrlState } from "@/lib/use-url-state";
+import { SwapIcon } from "@/app/components/icons";
 import Link from "next/link";
 import { RETURN_KEY } from "@/app/components/rank-link";
 import { useTranslations } from "next-intl";
@@ -99,6 +100,16 @@ const CHAR_DEFAULTS: { show: string; chip: string; q: string; sort: string } = {
   q: "",
   sort: "fame",
 };
+
+/**
+ * THREE ORDERS, EACH WITH TWO ENDS. Pressing an order starts it at the end
+ * people come for; pressing it again turns it round.
+ */
+const SORTS = [
+  ["fame", "least"],
+  ["power", "weak"],
+  ["az", "za"],
+] as const;
 
 /** With the versions listed no card wears a pick: each form is its own card. */
 const NO_PICKS: Record<string, string> = {};
@@ -413,14 +424,16 @@ export function CharacterBrowser({
       }),
     );
     const single = taken.size ? merged.filter((c) => !taken.has(c.id)) : merged;
-    if (sort === "fame") {
-      if (q === "") return single;
+    if (sort === "fame" || sort === "least") {
+      const known = sort === "least" ? [...single].reverse() : single;
+      if (q === "") return known;
       /* A NAME BEFORE A CREDIT. "jeff" also matches everybody Jeff Goldblum
          or Jeff Bridges plays, all of them better known than Jeff the Land
          Shark, who came last of twelve. So the card's own name leads, then
          aliases (Box is Madison Jeffries), then the names of its versions,
          then actors, teams and species,
-         each group still in fame order. Only in this sort: Strongest and A-Z
+         each group still in fame order, or its reverse. Only in this
+         sort: Strongest and A-Z
          are orders the reader picked. */
       const hit = (list: string[]) =>
         list.some((n) => n.includes(q) || n.includes(squash(query)));
@@ -428,17 +441,18 @@ export function CharacterBrowser({
         const n = names.get(c.id)!;
         return hit(n.card) ? 0 : hit(n.other) ? 1 : hit(n.version) ? 2 : 3;
       };
-      return [...single].sort((a, b) => place(a) - place(b));
+      return [...known].sort((a, b) => place(a) - place(b));
     }
     /* STRONGEST FIRST, and the rank is precomputed rather than compared here:
        it is a total order over the whole corpus, so a filtered view stays in
        the same relative order as the unfiltered one. */
     /* A character the reader has turned into one of its forms sorts as that
        form: Immortal Hulk takes Immortal Hulk's place, not the Hulk's. */
-    if (sort === "power") {
+    if (sort === "power" || sort === "weak") {
+      const way = sort === "weak" ? -1 : 1;
       const powerOf = (c: CharacterCard) =>
         versions[c.id]?.[choices[c.id] ?? ""]?.sortRank ?? c.power;
-      return [...single].sort((a, b) => powerOf(a) - powerOf(b));
+      return [...single].sort((a, b) => way * (powerOf(a) - powerOf(b)));
     }
     /**
      * ONE COMPARISON, NEGATED, rather than two sorts kept in step. And
@@ -617,27 +631,37 @@ export function CharacterBrowser({
           />
         </label>
 
-        {/* Two states, so a segmented control rather than a select: both
-            options are visible and switching is one tap, not three. */}
+        {/* A segmented control rather than a select: every order is visible and
+            one tap away. The chosen one says which end is first, carries a
+            mark that it turns round, and turns round when pressed again. */}
         <div
           className="char-sort"
           role="radiogroup"
           aria-label={t("sortLabel")}
           onKeyDown={onRadioKeys}
         >
-          {(["fame", "power", "az", "za"] as const).map((mode) => (
-            <button
-              key={mode}
-              type="button"
-              role="radio"
-              aria-checked={sort === mode}
-              tabIndex={sort === mode ? 0 : -1}
-              className="chip"
-              onClick={() => setSort(mode)}
-            >
-              {t(`sort.${mode}`)}
-            </button>
-          ))}
+          {SORTS.map(([first, last]) => {
+            const on = sort === first || sort === last;
+            const now = sort === last ? last : first;
+            const other = now === first ? last : first;
+            return (
+              <button
+                key={first}
+                type="button"
+                role="radio"
+                aria-checked={on}
+                aria-description={
+                  on ? t("sortFlip", { other: t(`sort.${other}`) }) : undefined
+                }
+                tabIndex={on ? 0 : -1}
+                className="chip"
+                onClick={() => setSort(on ? other : first)}
+              >
+                {t(`sort.${now}`)}
+                {on && <SwapIcon />}
+              </button>
+            );
+          })}
         </div>
 
         {/**
@@ -795,10 +819,14 @@ export function CharacterBrowser({
                    * `.tile-index` is the badge the numbered posters use, down to
                    * the corner it sits in.
                    */}
-                  {sort === "power" && (
+                  {/* Weakest first counts down to 1: the number is always the
+                      place from the top, whichever end the list starts at. */}
+                  {(sort === "power" || sort === "weak") && (
                     <span className="tile-index tabular">
                       {query.trim() === ""
-                        ? i + 1
+                        ? sort === "weak"
+                          ? shown.length - i
+                          : i + 1
                         : (face?.rank ?? c.rank)}
                     </span>
                   )}

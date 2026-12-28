@@ -50,4 +50,30 @@ test.describe("the Strongest badge", () => {
       await expect(page.locator("main")).toContainText(`#${n} of `);
     }
   });
+
+  test("pressing the chosen order again turns it round", async ({ page }) => {
+    await page.goto("/en/characters?chip=x-men", { waitUntil: "networkidle" });
+    const badges = page.locator(".char-grid .tile-index");
+    const names = page.locator(".char-grid .char-tile-name");
+    await page.getByRole("radio", { name: "Strongest" }).click();
+    await expect(badges.first()).toHaveText("1");
+    /* Text content, not inner text: cards off screen are not rendered. */
+    const strong = await names.allTextContents();
+
+    await page.getByRole("radio", { name: "Strongest" }).click();
+    await expect(page.getByRole("radio", { name: "Weakest" })).toBeChecked();
+    expect(page.url()).toContain("sort=weak");
+    expect(await names.allTextContents()).toEqual([...strong].reverse());
+    /* Still each one's place from the top. */
+    await expect(badges.first()).toHaveText(String(strong.length));
+    await expect(badges.last()).toHaveText("1");
+
+    /* Another order starts at its usual end, and turns round too. */
+    await page.getByRole("radio", { name: "Most known" }).click();
+    await expect(badges).toHaveCount(0);
+    const known = await names.allTextContents();
+    await page.getByRole("radio", { name: "Most known" }).click();
+    await expect(page.getByRole("radio", { name: "Least known" })).toBeChecked();
+    expect(await names.allTextContents()).toEqual([...known].reverse());
+  });
 });

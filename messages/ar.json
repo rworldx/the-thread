@@ -649,11 +649,14 @@
     "showVersions": "أظهر النسخ",
     "emptyFilter": "لا شيء هنا بهذا التصنيف.",
     "sortLabel": "الترتيب",
+    "sortFlip": "اضغط مرة أخرى لترتيب: {other}",
     "sort": {
-      "fame": "الأشهر أولًا",
+      "fame": "الأشهر",
       "az": "أ–ي",
       "za": "ي–أ",
-      "power": "الأقوى"
+      "power": "الأقوى",
+      "least": "الأقل شهرة",
+      "weak": "الأضعف"
     },
     "symbioteClass": "أصل السيمبيوت",
     "symbioteClass_": {

@@ -1,5 +1,6 @@
 import { ArrowRight } from "@phosphor-icons/react/dist/ssr/ArrowRight";
 import { ArrowCounterClockwise } from "@phosphor-icons/react/dist/ssr/ArrowCounterClockwise";
+import { ArrowsDownUp } from "@phosphor-icons/react/dist/ssr/ArrowsDownUp";
 import { Check } from "@phosphor-icons/react/dist/ssr/Check";
 import { DownloadSimple } from "@phosphor-icons/react/dist/ssr/DownloadSimple";
 import { LinkSimple } from "@phosphor-icons/react/dist/ssr/LinkSimple";
@@ -55,6 +56,10 @@ export function ResetIcon() {
 }
 export function RemoveIcon() {
   return <X size={SIZE} weight="bold" aria-hidden="true" />;
+}
+/** This order turns round when pressed again. */
+export function SwapIcon() {
+  return <ArrowsDownUp size={SIZE} weight="bold" aria-hidden="true" />;
 }
 export function CheckIcon() {
   return <Check size={SIZE} weight="bold" aria-hidden="true" />;

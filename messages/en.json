@@ -649,11 +649,14 @@
     "showVersions": "Show versions",
     "emptyFilter": "Nothing here with this filter.",
     "sortLabel": "Order",
+    "sortFlip": "Press again for {other}",
     "sort": {
       "fame": "Most known",
       "az": "A–Z",
       "za": "Z–A",
-      "power": "Strongest"
+      "power": "Strongest",
+      "least": "Least known",
+      "weak": "Weakest"
     },
     "symbioteClass": "Symbiote origin",
     "symbioteClass_": {
