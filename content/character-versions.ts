@@ -26493,7 +26493,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "After Vision's death, Wanda's grief built him again out of her own magic inside the Hex around Westview, a husband with no memory of dying.",
         "ar": "بعد موت فيجن، أعاد حزنُ واندا بناءه من سحرها داخل الحاجز المحيط بويستفيو، زوجًا لا يتذكر أنه مات."
       },
-      "related": [{"id": "scarlet-witch", "kind": "love"},{"id": "wiccan", "kind": "family"},{"id": "speed", "kind": "family"},{"id": "darcy-lewis", "kind": "ally"},{"id": "agatha-harkness", "kind": "enemy"},{"id": "ultron", "kind": "creator"},{"id": "ultron", "kind": "enemy"}],
+      "related": [{"id": "scarlet-witch", "kind": "love"}, {"id": "wiccan", "kind": "family"}, {"id": "speed", "kind": "family"}, {"id": "darcy-lewis", "kind": "ally"}, {"id": "agatha-harkness", "kind": "enemy"}, {"id": "ultron", "kind": "creator"}, {"id": "ultron", "kind": "enemy"}, {"id": "iron-man", "kind": "creator"}, {"id": "hulk", "kind": "creator"}, {"id": "thor", "kind": "creator"}],
       "titles": [
         "wandavision-s1"
       ],
@@ -26534,7 +26534,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "When the zombie plague spread, Vision could not be infected, but Wanda was. He could not cure her and would not kill her, so he kept her locked away and lured survivors in to feed her.",
         "ar": "حين انتشر وباء الزومبي لم يكن فيجن قابلًا للعدوى، لكن واندا أُصيبت. لم يستطع شفاءها ولم يرضَ بقتلها، فحبسها واستدرج الناجين ليطعمها."
       },
-      "related": [{"id": "scarlet-witch", "kind": "love"},{"id": "wasp", "kind": "enemy"},{"id": "black-panther", "kind": "enemy"},{"id": "ultron", "kind": "creator"},{"id": "ultron", "kind": "enemy"}],
+      "related": [{"id": "scarlet-witch", "kind": "love"}, {"id": "wasp", "kind": "enemy"}, {"id": "black-panther", "kind": "enemy"}, {"id": "ultron", "kind": "creator"}, {"id": "ultron", "kind": "enemy"}, {"id": "iron-man", "kind": "creator"}, {"id": "hulk", "kind": "creator"}, {"id": "thor", "kind": "creator"}],
       "titles": [
         "what-if-s1"
       ],

@@ -413,6 +413,7 @@ const avengers: CharacterDraft[] = [
       ar: "جسد صُنع ليحتضن ذكاءً اصطناعيًا، ونفخ فيه الحياةَ شيءٌ أقدم منهما بكثير. يستيقظ وهو قادر منذ اللحظة الأولى على رفع مطرقة لا يكاد يرفعها أحد.",
     },
     related: [
+      { id: "thor", kind: "creator" },
       { id: "scarlet-witch", kind: "love" },
       { id: "wonder-man", kind: "family" },
       { id: "wiccan", kind: "family" },
