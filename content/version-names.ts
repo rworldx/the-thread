@@ -265,6 +265,7 @@ export const VERSION_NAMES: Record<
   hela: { person: [] },
   hulk: {
     person: ["Bruce Banner"],
+    only: { "bruce-banner": ["Robert Bruce Banner"] },
     also: { "host-of-the-one-below-all": ["Breaker of Worlds"] },
   },
   iceman: { person: ["Bobby Drake"] },
@@ -286,7 +287,19 @@ export const VERSION_NAMES: Record<
   "miles-morales": { person: ["Miles Morales", "Spider-Man"] },
   "mister-fantastic": { person: ["Reed Richards", "Mister Fantastic"] },
   "mister-sinister": { person: ["Nathaniel Essex"] },
-  "moon-knight": { person: ["Marc Spector", "Steven Grant", "Jake Lockley", "Moon Knight"] },
+  "moon-knight": {
+    person: ["Marc Spector", "Steven Grant", "Jake Lockley", "Moon Knight"],
+    /* Three selves, not three names for one: none answers to another's. */
+    only: {
+      "marc-spector": ["Moon Knight"],
+      "steven-grant": ["Mr. Knight"],
+      "jake-lockley": ["Moon Knight"],
+    },
+  },
+  "thaddeus-ross": {
+    person: ["Thaddeus Ross"],
+    also: { human: ["Thunderbolt Ross", "General Ross"] },
+  },
   namor: { person: ["Namor McKenzie", "Prince Namor"] },
   odin: { person: ["Odin Borson"] },
   "pepper-potts": { person: ["Pepper Potts", "Virginia Potts"] },

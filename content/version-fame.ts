@@ -58,6 +58,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "hawkeye",
     [
+      "hulk/bruce-banner",
       "spider-man/symbiote",
     ],
   ],
@@ -179,6 +180,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     "moon-knight",
     [
       "moon-knight/mr-knight",
+      "moon-knight/jake-lockley",
     ],
   ],
   [
@@ -198,6 +200,10 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   [
     "pepper-potts",
     [
+      "moon-knight/marc-spector",
+      "moon-knight/steven-grant",
+      "thaddeus-ross/human",
+      "sentry/bob",
       "pepper-potts/rescue",
       "vision/westview-vision",
     ],

@@ -16038,6 +16038,52 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "abomination"
       }
     },
+    {
+      "slug": "bruce-banner",
+      "affiliation": [
+        "Avengers (MCU)"
+      ],
+      "nameEn": "Bruce Banner",
+      "nameAr": "بروس بانر",
+      "image": "/art/hulk-bruce-banner.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "One of the world's great gamma scientists",
+          "ar": "من أعظم علماء أشعة غاما في العالم"
+        },
+        {
+          "en": "Seven doctorates, by his own count",
+          "ar": "سبع شهادات دكتوراه كما يقول هو"
+        },
+        {
+          "en": "Builds and repairs what armies cannot",
+          "ar": "يصنع ويصلح ما تعجز عنه الجيوش"
+        },
+        {
+          "en": "Keeps his pulse, and the Hulk, in check",
+          "ar": "يضبط نبضه، ومعه هالك"
+        },
+        {
+          "en": "No strength of his own until he changes",
+          "ar": "لا قوة لديه قبل أن يتحوّل"
+        }
+      ],
+      "origin": {
+        "en": "The quiet half. A gamma accident left him sharing his life with something that wakes when he is angry or hurt, so he learned to live carefully, stay calm and keep moving. On his own he is a man with a brilliant mind and no way to win a fight.",
+        "ar": "النصف الهادئ. تركه حادث غاما يتقاسم حياته مع كائن يصحو كلما غضب أو تأذّى، فتعلّم أن يعيش بحذر ويبقى هادئًا ولا يستقر في مكان. وهو وحده رجل ذو عقل لامع لا يملك ما يكسب به قتالًا."
+      },
+      "titles": [
+        "the-incredible-hulk",
+        "the-avengers",
+        "avengers-age-of-ultron",
+        "thor-ragnarok",
+        "avengers-infinity-war"
+      ],
+      "placement": {
+        "below": "howard-stark"
+      }
+    },
   ],
   "iceman": [
     {
@@ -18124,6 +18170,125 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "grandmaster"
       }
     },
+    {
+      "slug": "marc-spector",
+      "affiliation": [],
+      "nameEn": "Marc Spector",
+      "nameAr": "مارك سبكتر",
+      "image": "/art/moon-knight-marc-spector.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Former Marine and mercenary",
+          "ar": "جندي سابق في مشاة البحرية ومرتزق"
+        },
+        {
+          "en": "Trained boxer and close-quarters fighter",
+          "ar": "ملاكم مدرَّب ومقاتل بارع عن قرب"
+        },
+        {
+          "en": "Expert with guns and blades",
+          "ar": "خبير بالأسلحة النارية والنصال"
+        },
+        {
+          "en": "Flies whatever has wings",
+          "ar": "يقود كل ما له جناحان"
+        },
+        {
+          "en": "Only a man until the suit comes",
+          "ar": "مجرد إنسان إلى أن تأتيه البدلة"
+        }
+      ],
+      "origin": {
+        "en": "The one who made the bargain. Marc was a soldier for hire left dying in the Egyptian desert when Khonshu offered him his life back in exchange for service. Without the suit he is still the most dangerous fighter of the men who share his body.",
+        "ar": "هو من عقد الصفقة. كان مارك جنديًا مأجورًا تُرك يحتضر في الصحراء المصرية حين عرض عليه خونشو حياته مقابل خدمته. وحتى بلا البدلة يبقى أخطر مقاتل بين من يتقاسمون جسده."
+      },
+      "titles": [
+        "moon-knight-s1"
+      ],
+      "placement": {
+        "below": "crossbones"
+      }
+    },
+    {
+      "slug": "jake-lockley",
+      "affiliation": [],
+      "nameEn": "Jake Lockley",
+      "nameAr": "جيك لوكلي",
+      "image": "/art/moon-knight-jake-lockley.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Drives a cab and hears everything",
+          "ar": "يقود سيارة أجرة ويسمع كل شيء"
+        },
+        {
+          "en": "Informants on every street corner",
+          "ar": "له مخبرون في كل زاوية شارع"
+        },
+        {
+          "en": "Fights dirty, and does not hesitate",
+          "ar": "يقاتل بلا قواعد وبلا تردد"
+        },
+        {
+          "en": "Goes where Marc and Steven cannot",
+          "ar": "يذهب حيث لا يستطيع مارك ولا ستيفن"
+        },
+        {
+          "en": "No powers without Khonshu",
+          "ar": "بلا قوى من دون خونشو"
+        }
+      ],
+      "origin": {
+        "en": "In the comics Jake is the cab driver, the self who knows the city from the street up: the diners, the drunks and the gossip that the rich and the police never hear. He is the roughest of the men sharing one body.",
+        "ar": "في القصص المصوّرة جيك هو سائق الأجرة، والشخصية التي تعرف المدينة من شوارعها: المطاعم والسكارى والأحاديث التي لا تصل إلى الأثرياء ولا إلى الشرطة. وهو أخشن الرجال الذين يتقاسمون الجسد الواحد."
+      },
+      "titles": [],
+      "placement": {
+        "below": "jigsaw"
+      }
+    },
+    {
+      "slug": "steven-grant",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Steven Grant",
+      "nameAr": "ستيفن غرانت",
+      "image": "/art/moon-knight-steven-grant.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Knows Egypt's gods and tombs by heart",
+          "ar": "يحفظ آلهة مصر ومقابرها عن ظهر قلب"
+        },
+        {
+          "en": "Reads hieroglyphs",
+          "ar": "يقرأ الهيروغليفية"
+        },
+        {
+          "en": "Solves the riddles Marc would shoot at",
+          "ar": "يحلّ الألغاز التي كان مارك سيطلق عليها النار"
+        },
+        {
+          "en": "In the comics, a millionaire with doors open",
+          "ar": "في القصص المصوّرة مليونير تُفتح له الأبواب"
+        },
+        {
+          "en": "No fighter at all without the suit",
+          "ar": "لا يجيد القتال أبدًا من دون البدلة"
+        }
+      ],
+      "origin": {
+        "en": "On screen he is a gentle museum gift-shop clerk in London who ties himself to the bed at night and cannot say where his hours go. In the comics he is the rich financier Marc uses to move in high society. In both he is the kindest of them.",
+        "ar": "على الشاشة هو موظف لطيف في متجر هدايا بمتحف في لندن، يقيّد نفسه إلى السرير ليلًا ولا يعرف أين تضيع ساعاته. وفي القصص المصوّرة هو الثري الذي يتحرك به مارك في المجتمع الراقي. وفي الحالتين هو أطيبهم."
+      },
+      "titles": [
+        "moon-knight-s1"
+      ],
+      "placement": {
+        "below": "betty-ross"
+      }
+    },
   ],
   "namor": [
     {
@@ -20023,6 +20188,47 @@ const drafts: Record<string, VersionDraft[]> = {
       "titles": [],
       "placement": {
         "below": "gammenon"
+      }
+    },
+    {
+      "slug": "bob",
+      "affiliation": [],
+      "category": "supporting",
+      "nameEn": "Bob Reynolds",
+      "nameAr": "بوب رينولدز",
+      "image": "/art/sentry-bob.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "No powers yet: an ordinary man",
+          "ar": "بلا قوى بعد: رجل عادي"
+        },
+        {
+          "en": "Survives what nobody else survived",
+          "ar": "ينجو مما لم ينجُ منه أحد غيره"
+        },
+        {
+          "en": "Kind to people who are not kind to him",
+          "ar": "لطيف مع من لا يلطفون به"
+        },
+        {
+          "en": "Fights addiction and a deep depression",
+          "ar": "يصارع الإدمان واكتئابًا عميقًا"
+        },
+        {
+          "en": "The Sentry and the Void both start here",
+          "ar": "من هنا يبدأ الحارس والفراغ معًا"
+        }
+      ],
+      "origin": {
+        "en": "The man under the cape. Robert Reynolds was lonely, addicted and looking for a way to matter when the serum found him. On screen Bob wakes up in a vault in hospital clothes, with no idea how he got there and nobody expecting much of him.",
+        "ar": "الرجل الذي تحت العباءة. كان روبرت رينولدز وحيدًا مدمنًا يبحث عن قيمة لحياته حين وصل إليه المصل. وعلى الشاشة يستيقظ بوب داخل قبو بملابس مستشفى، لا يدري كيف وصل إليه، ولا أحد ينتظر منه الكثير."
+      },
+      "titles": [
+        "thunderbolts"
+      ],
+      "placement": {
+        "below": "ned-leeds"
       }
     },
   ],
@@ -25394,7 +25600,52 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "venom"
       }
     },
-  ]
+  ],
+  "thaddeus-ross": [
+    {
+      "slug": "human",
+      "affiliation": [],
+      "nameEn": "Thaddeus Ross",
+      "nameAr": "ثاديوس روس",
+      "image": "/art/thaddeus-ross-human.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "No powers: a soldier, and only that",
+          "ar": "بلا قوى: جندي لا أكثر"
+        },
+        {
+          "en": "Commands the army's hunt for the Hulk",
+          "ar": "يقود مطاردة الجيش لهالك"
+        },
+        {
+          "en": "Decades of military strategy",
+          "ar": "عقود من التخطيط العسكري"
+        },
+        {
+          "en": "Climbs from general to Secretary of State",
+          "ar": "يرتقي من جنرال إلى وزير خارجية"
+        },
+        {
+          "en": "Never lets a grudge go",
+          "ar": "لا يتخلى عن ضغينة أبدًا"
+        }
+      ],
+      "origin": {
+        "en": "The general before the Red Hulk. Bruce Banner loved his daughter Betty, and when Banner became the Hulk, Ross turned the whole army on him. The hunt cost him his daughter's trust long before it cost him anything else.",
+        "ar": "الجنرال قبل أن يصير هالك الأحمر. أحبّ بروس بانر ابنته بيتي، وحين تحوّل بانر إلى هالك وجّه روس الجيش كله نحوه. وقد أفقدته المطاردة ثقة ابنته قبل أن تفقده أي شيء آخر."
+      },
+      "titles": [
+        "the-incredible-hulk",
+        "captain-america-civil-war",
+        "avengers-infinity-war",
+        "black-widow"
+      ],
+      "placement": {
+        "below": "william-stryker"
+      }
+    },
+  ],
 };
 
 export const VERSIONS: Record<string, AnyVersion[]> = Object.fromEntries(
