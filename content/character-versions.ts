@@ -565,6 +565,41 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "azazel"
       }
     },
+    {
+      "slug": "hope-hunter",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Bishop (Hunter of Hope)",
+      "nameAr": "بيشوب (مطارد هوب)",
+      "image": "/art/bishop-hope-hunter.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Absorbs energy and fires it back",
+          "ar": "يمتص الطاقة ثم يطلقها"
+        },
+        {
+          "en": "A robotic arm that travels through time",
+          "ar": "ذراع آلية تسافر عبر الزمن"
+        },
+        {
+          "en": "Hunts one child across the centuries",
+          "ar": "يطارد طفلة واحدة عبر القرون"
+        },
+        {
+          "en": "Never stops, whatever it costs",
+          "ar": "لا يتوقف مهما كان الثمن"
+        }
+      ],
+      "origin": {
+        "en": "Bishop grew up in camps, and believed the first mutant born after M-Day was the one who caused them. So he turned on the X-Men, tried to kill the baby Hope, and chased her and Cable through the future for years.",
+        "ar": "نشأ بيشوب في المعسكرات، واعتقد أن أول متحوّلة تولد بعد يوم إم هي السبب فيها. فانقلب على الإكس مِن، وحاول قتل الرضيعة هوب، وطاردها هي وكايبل في المستقبل سنوات."
+      },
+      "titles": [],
+      "placement": {
+        "below": "kaine"
+      }
+    },
   ],
   "bullseye": [
     {
@@ -7709,6 +7744,43 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+    {
+      "slug": "loki-controlled",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Hawkeye (Under Loki's Control)",
+      "nameAr": "هوك آي (تحت سيطرة لوكي)",
+      "image": "/art/hawkeye-loki.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Never misses, even with his mind taken",
+          "ar": "لا يخطئ هدفه حتى وعقله مسلوب"
+        },
+        {
+          "en": "Knows every weak point S.H.I.E.L.D. has",
+          "ar": "يعرف كل نقاط ضعف شيلد"
+        },
+        {
+          "en": "Brought down a flying carrier with an arrow",
+          "ar": "عطّل حاملة طائرة في الجو بسهم"
+        },
+        {
+          "en": "Does whatever the scepter asks",
+          "ar": "ينفّذ كل ما يأمر به الصولجان"
+        }
+      ],
+      "origin": {
+        "en": "Loki's first act on Earth in The Avengers is to touch his scepter to Clint Barton's chest. For half the film the archer works for him: he recruits the crew, finds what the portal needs, and leads the attack on his own friends.",
+        "ar": "أول ما يفعله لوكي على الأرض في فيلم المنتقمون أن يلمس بصولجانه صدر كلينت بارتون. ويعمل الرامي لحسابه نصف الفيلم: يجنّد الرجال، ويجد ما تحتاجه البوابة، ويقود الهجوم على أصدقائه."
+      },
+      "titles": [
+        "the-avengers"
+      ],
+      "placement": {
+        "below": "mockingbird"
+      }
+    },
   ],
   "green-goblin": [
     {
@@ -9519,6 +9591,45 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+    {
+      "slug": "dark-angel",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Dark Angel",
+      "nameAr": "الملاك المظلم",
+      "image": "/art/angel-dark.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Heir to Apocalypse, chosen by a Death Seed",
+          "ar": "وريث أبوكاليبس، اختارته بذرة الموت"
+        },
+        {
+          "en": "Metal wings that cut through anything near",
+          "ar": "جناحان معدنيان يقطعان كل ما حولهما"
+        },
+        {
+          "en": "Turns others into Horsemen",
+          "ar": "يحوّل غيره إلى فرسان"
+        },
+        {
+          "en": "Wiped out a town and regrew it as new life",
+          "ar": "محا بلدة وأنبت مكانها حياة جديدة"
+        },
+        {
+          "en": "Commands Clan Akkaba",
+          "ar": "يقود عشيرة أكابا"
+        }
+      ],
+      "origin": {
+        "en": "X-Force killed Apocalypse while he was still a child, and the seed he had planted in Warren woke up to replace him. In the Dark Angel Saga he becomes the next Apocalypse, plans to scrub the Earth clean, and wants Psylocke beside him.",
+        "ar": "قتلت إكس فورس أبوكاليبس وهو ما زال طفلًا، فاستيقظت البذرة التي زرعها في وارن لتحلّ محله. وفي ملحمة الملاك المظلم يصبح أبوكاليبس التالي، ويخطط لمحو الحياة عن الأرض، ويريد سايلوك إلى جانبه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "apocalypse"
+      }
+    },
   ],
   "gambit": [
     {
@@ -10272,6 +10383,43 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
+    },
+    {
+      "slug": "lady-mandarin",
+      "affiliation": [
+        "The Hand"
+      ],
+      "category": "villain",
+      "nameEn": "Lady Mandarin",
+      "nameAr": "ليدي ماندرين",
+      "image": "/art/psylocke-lady-mandarin.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Wears the Mandarin's ten rings",
+          "ar": "ترتدي خواتم الماندرين العشرة"
+        },
+        {
+          "en": "Telepathy focused into a psychic blade",
+          "ar": "تخاطر تركّزه في نصل ذهني"
+        },
+        {
+          "en": "Trained as the Hand's assassin",
+          "ar": "درّبتها منظمة اليد على الاغتيال"
+        },
+        {
+          "en": "Holds the underworld of Hong Kong",
+          "ar": "تسيطر على عالم الجريمة في هونغ كونغ"
+        }
+      ],
+      "origin": {
+        "en": "The Hand took a lost Psylocke, erased who she was, and handed her to the Mandarin as his general in Hong Kong. She is sent against Wolverine and Jubilee, and reaching into Wolverine's mind is what gives her own back.",
+        "ar": "أخذت منظمة اليد سايلوك وهي ضائعة، ومحت هويتها، وسلّمتها إلى الماندرين قائدةً له في هونغ كونغ. أُرسلت لمواجهة وولفرين وجوبيلي، ودخولها إلى عقل وولفرين هو ما أعاد إليها عقلها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "kingo"
+      }
     },
   ],
   "kitty-pryde": [
@@ -15357,6 +15505,45 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "master-mold"
       }
     },
+    {
+      "slug": "planet-x",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Groot (Monster from Planet X)",
+      "nameAr": "جروت (وحش الكوكب إكس)",
+      "image": "/art/groot-planet-x.jpg",
+      "species": "Flora colossus",
+      "powers": [
+        {
+          "en": "Commands every tree and piece of wood",
+          "ar": "يأمر كل شجرة وكل قطعة خشب"
+        },
+        {
+          "en": "Eats wood to grow larger",
+          "ar": "يأكل الخشب ليزداد حجمًا"
+        },
+        {
+          "en": "Bullets and fire do nothing to him",
+          "ar": "لا يؤثر فيه الرصاص ولا النار"
+        },
+        {
+          "en": "Speaks in full, boastful sentences",
+          "ar": "يتكلم بجمل كاملة متباهية"
+        },
+        {
+          "en": "Beaten by termites",
+          "ar": "هزمه النمل الأبيض"
+        }
+      ],
+      "origin": {
+        "en": "Groot's first appearance, in 1960, was as a monster. He calls himself the ruler of Planet X, lands beside a small town, and means to carry the whole place home to experiment on. A quiet biologist beats him by breeding termites.",
+        "ar": "كان ظهور جروت الأول عام 1960 وحشًا. يسمّي نفسه حاكم الكوكب إكس، ويهبط قرب بلدة صغيرة، وينوي حملها كلها إلى كوكبه ليجري عليها التجارب. ويهزمه عالم أحياء هادئ حين يربّي النمل الأبيض."
+      },
+      "titles": [],
+      "placement": {
+        "below": "drax"
+      }
+    },
   ],
   "hela": [
     {
@@ -15777,6 +15964,80 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "phoenix"
       }
     },
+    {
+      "slug": "old-man-logan",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Hulk (Old Man Logan)",
+      "nameAr": "هالك (أولد مان لوغان)",
+      "image": "/art/hulk-old-man-logan.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Strength that still grows with rage",
+          "ar": "قوة ما زالت تزداد مع الغضب"
+        },
+        {
+          "en": "Strong even while he looks like Banner",
+          "ar": "قوي حتى وهو في هيئة بانر"
+        },
+        {
+          "en": "Rules California as a landlord",
+          "ar": "يحكم كاليفورنيا ويجبي الإيجار من أهلها"
+        },
+        {
+          "en": "Leads a whole gang of green grandchildren",
+          "ar": "يتزعم عصابة كاملة من أحفاده الخضر"
+        }
+      ],
+      "origin": {
+        "en": "After the villains won, this Banner took California from the Abomination and named it Hulkland. Nobody is sure what turned him, though extra radiation is the usual guess. He raised a family of bullies with his cousin, and Logan was one of the people who owed him rent.",
+        "ar": "بعد انتصار الأشرار انتزع بانر هذا كاليفورنيا من أبومينيشن وسمّاها أرض هالك. لا أحد يعرف يقينًا ما الذي غيّره، وأكثر الظن أنه إشعاع زائد. أنشأ مع ابنة عمه عائلة من المتنمّرين، وكان لوغان ممن يدينون له بالإيجار."
+      },
+      "titles": [],
+      "placement": {
+        "below": "beta-ray-bill"
+      }
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Ultimate Hulk",
+      "nameAr": "ألتيميت هالك",
+      "image": "/art/hulk-ultimate.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Tore Wolverine in half",
+          "ar": "شقّ وولفرين نصفين"
+        },
+        {
+          "en": "Leaps away from a nuclear blast",
+          "ar": "يقفز مبتعدًا عن انفجار نووي"
+        },
+        {
+          "en": "Swam across the Atlantic without rest",
+          "ar": "سبح عبر المحيط الأطلسي بلا راحة"
+        },
+        {
+          "en": "Weaker than the main Hulk, and far crueler",
+          "ar": "أضعف من هالك الأصلي وأقسى منه بكثير"
+        },
+        {
+          "en": "Killed hundreds of people in his rampages",
+          "ar": "قتل المئات في نوبات هياجه"
+        }
+      ],
+      "origin": {
+        "en": "The Ultimate universe's Banner was trying to remake the super-soldier serum and tested it on himself. The Hulk that came out has none of the gentle side: he kills by the hundred, and his own team treats him as a weapon to be locked up between uses.",
+        "ar": "كان بانر في عالم ألتيميت يحاول إعادة صنع مصل الجندي الخارق فجرّبه على نفسه. وخرج منه هالك بلا أي جانب رقيق: يقتل بالمئات، ويعامله فريقه نفسه كسلاح يُحبس بين كل استعمال وآخر."
+      },
+      "titles": [],
+      "placement": {
+        "below": "abomination"
+      }
+    },
   ],
   "iceman": [
     {
@@ -16151,6 +16412,41 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
+    },
+    {
+      "slug": "iron-maniac",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Iron Maniac",
+      "nameAr": "آيرون مانياك",
+      "image": "/art/iron-maniac.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Armor built to look like Doctor Doom's",
+          "ar": "درع صُنع على هيئة درع دكتور دووم"
+        },
+        {
+          "en": "Shuts off the powers of a whole team",
+          "ar": "يعطّل قدرات فريق كامل"
+        },
+        {
+          "en": "Rebuilds a suit out of a robot he broke",
+          "ar": "يعيد بناء درعه من آلي حطّمه"
+        },
+        {
+          "en": "Fought the New Avengers on his own",
+          "ar": "قاتل المنتقمين الجدد وحده"
+        }
+      ],
+      "origin": {
+        "en": "A Tony Stark whose world lost most of its heroes in one war. He came to blame Reed Richards, put on armor modeled on Doom's, and killed the Human Torch who burned his face. Richards sent him to the main universe, where everyone takes him for Doom at first.",
+        "ar": "توني ستارك من عالم خسر معظم أبطاله في حرب واحدة. ألقى اللوم على ريد ريتشاردز، ولبس درعًا يشبه درع دووم، وقتل الشعلة البشرية الذي أحرق وجهه. أرسله ريتشاردز إلى العالم الأصلي، فظنّه الجميع أول الأمر دكتور دووم."
+      },
+      "titles": [],
+      "placement": {
+        "below": "iron-man"
+      }
     },
   ],
   "jean-grey": [
@@ -17569,6 +17865,41 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "spider-man-2099"
       }
     },
+    {
+      "slug": "ultimatum",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Ultimatum",
+      "nameAr": "ألتيميتوم",
+      "image": "/art/miles-ultimatum.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Grows to a giant with Pym Particles",
+          "ar": "يكبر حتى يصير عملاقًا بجسيمات بيم"
+        },
+        {
+          "en": "A gauntlet that fires repulsor blasts",
+          "ar": "قفاز يطلق أشعة دافعة"
+        },
+        {
+          "en": "Carries a heavy shield",
+          "ar": "يحمل درعًا ثقيلًا"
+        },
+        {
+          "en": "One of the Kingpin's oldest friends",
+          "ar": "من أقدم أصدقاء كينغ بن"
+        }
+      ],
+      "origin": {
+        "en": "Before Miles arrived from the Ultimate universe, the main world already had a Miles Morales: a grown man who did time with Wilson Fisk and saved his life. As Ultimatum he runs crime in Brooklyn, and has no patience for the boy who shares his name.",
+        "ar": "قبل أن يصل مايلز من عالم ألتيميت، كان في العالم الأصلي مايلز موراليس آخر: رجل بالغ سُجن مع ويلسون فيسك وأنقذ حياته. وباسم ألتيميتوم يدير الجريمة في بروكلين، ولا يطيق الفتى الذي يحمل اسمه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "hank-pym"
+      }
+    },
   ],
   "mister-fantastic": [
     {
@@ -18501,6 +18832,41 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "wong"
       }
     },
+    {
+      "slug": "kills-the-marvel-universe",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Punisher Kills the Marvel Universe",
+      "nameAr": "المعاقب يقتل عالم مارفل",
+      "image": "/art/punisher-kills.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Kills heroes and villains one after another",
+          "ar": "يقتل الأبطال والأشرار واحدًا تلو الآخر"
+        },
+        {
+          "en": "Plans each death around a weakness",
+          "ar": "يخطط لكل قتل حول نقطة ضعف"
+        },
+        {
+          "en": "Used a nuclear missile on the Moon",
+          "ar": "استخدم صاروخًا نوويًا على القمر"
+        },
+        {
+          "en": "No powers, only weapons and patience",
+          "ar": "بلا قدرات، سلاحه العتاد والصبر"
+        }
+      ],
+      "origin": {
+        "en": "In this 1995 story his family dies in the middle of a fight between the heroes and the Skrulls, not a mob shooting. Frank Castle decides that everyone with powers is to blame, and a rich backer pays him to work through the list.",
+        "ar": "في هذه القصة الصادرة عام 1995 تموت عائلته وسط معركة بين الأبطال والسكرول، لا في إطلاق نار بين العصابات. فيقرر فرانك كاسل أن كل صاحب قدرات مذنب، ويموّله ثري ليُنهي القائمة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "blade"
+      }
+    },
   ],
   "quicksilver": [
     {
@@ -19016,9 +19382,264 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "stryfe"
       }
     },
+    {
+      "slug": "brotherhood",
+      "affiliation": [
+        "Brotherhood"
+      ],
+      "category": "villain",
+      "nameEn": "Rogue (Brotherhood)",
+      "nameAr": "روغ (الأخوية)",
+      "image": "/art/rogue-brotherhood.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Ms. Marvel's strength and flight, for good",
+          "ar": "قوة مِس مارفل وطيرانها إلى الأبد"
+        },
+        {
+          "en": "Takes powers and memories by touch",
+          "ar": "تأخذ القدرات والذكريات باللمس"
+        },
+        {
+          "en": "Dropped Captain America and Thor",
+          "ar": "أسقطت كابتن أمريكا وثور"
+        },
+        {
+          "en": "Cannot control what she takes",
+          "ar": "لا تتحكم فيما تأخذه"
+        }
+      ],
+      "origin": {
+        "en": "This is how readers first met her, in 1981: a villain raised by Mystique and Destiny. She attacks Ms. Marvel, holds on too long, and keeps her powers and her voice. The noise in her head is what later sends her to Xavier for help.",
+        "ar": "هكذا عرفها القراء أول مرة عام 1981: شريرة ربّتها ميستيك وديستني. هاجمت مِس مارفل وأطالت التمسك بها، فبقيت معها قواها وصوتها. والضجيج في رأسها هو ما دفعها لاحقًا إلى طلب المساعدة من إكزافييه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "rogue"
+      }
+    },
   ],
   /* The three things later writers said he had been all along, and what he grew
      into. The base record is the being of 1984, above every abstract. */
+  "phil-coulson": [
+    {
+      "slug": "sarge",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Sarge",
+      "nameAr": "سارج",
+      "image": "/art/coulson-sarge.jpg",
+      "species": "Alien",
+      "powers": [
+        {
+          "en": "Takes wounds that should kill him",
+          "ar": "يتحمل جراحًا كان يجب أن تقتله"
+        },
+        {
+          "en": "Leads a crew that hops between planets",
+          "ar": "يقود طاقمًا يتنقل بين الكواكب"
+        },
+        {
+          "en": "Fights with a sword of his own making",
+          "ar": "يقاتل بسيف من صنعه"
+        },
+        {
+          "en": "Has Coulson's face and none of his kindness",
+          "ar": "له وجه كولسون وليس فيه شيء من طيبته"
+        }
+      ],
+      "origin": {
+        "en": "In the sixth season of Agents of S.H.I.E.L.D. a man walks out of a wall with Phil Coulson's face, a truck full of weapons and no idea who Coulson was. He is hunting something, and he does not care which planets are lost on the way.",
+        "ar": "في الموسم السادس من عملاء شيلد يخرج من الجدار رجل له وجه فيل كولسون، ومعه شاحنة مليئة بالأسلحة، ولا يعرف من كان كولسون. إنه يطارد شيئًا ما، ولا يهمه كم كوكبًا يضيع في الطريق."
+      },
+      "titles": [
+        "agents-of-shield"
+      ],
+      "placement": {
+        "below": "swordsman"
+      }
+    },
+  ],
+  "wonder-man": [
+    {
+      "slug": "masters-of-evil",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Wonder Man (Masters of Evil)",
+      "nameAr": "وندر مان (أسياد الشر)",
+      "image": "/art/wonder-man-masters.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Ionic strength from Baron Zemo's rays",
+          "ar": "قوة أيونية من أشعة البارون زيمو"
+        },
+        {
+          "en": "Traded blows with Thor and Iron Man",
+          "ar": "تبادل الضربات مع ثور والرجل الحديدي"
+        },
+        {
+          "en": "Skin that weapons do not mark",
+          "ar": "جلد لا تترك فيه الأسلحة أثرًا"
+        },
+        {
+          "en": "Will die in days without the antidote",
+          "ar": "سيموت خلال أيام من دون الترياق"
+        }
+      ],
+      "origin": {
+        "en": "Simon Williams first appears in 1964 as a trap. Ruined by Stark's company and out on bail, he lets Baron Zemo give him powers and joins the Avengers to betray them. When the moment comes, he has to decide who he would rather be.",
+        "ar": "ظهر سايمون ويليامز أول مرة عام 1964 فخًّا. أفلس بسبب شركة ستارك وخرج بكفالة، فترك البارون زيمو يمنحه القوة، وانضم إلى المنتقمين ليخونهم. وحين تأتي اللحظة عليه أن يقرر من يريد أن يكون."
+      },
+      "titles": [],
+      "placement": {
+        "below": "the-thing"
+      }
+    },
+  ],
+  "molecule-man": [
+    {
+      "slug": "first-villain",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Molecule Man (First Appearance)",
+      "nameAr": "رجل الجزيئات (الظهور الأول)",
+      "image": "/art/molecule-man-first.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Rearranges anything that is not alive",
+          "ar": "يعيد ترتيب كل ما ليس حيًا"
+        },
+        {
+          "en": "Lifted a building over New York",
+          "ar": "رفع مبنى فوق نيويورك"
+        },
+        {
+          "en": "Needs a wand to focus",
+          "ar": "يحتاج إلى عصا ليركّز قوته"
+        },
+        {
+          "en": "Believes he cannot touch living things",
+          "ar": "يعتقد أنه عاجز عن المساس بالأحياء"
+        }
+      ],
+      "origin": {
+        "en": "In 1963 Owen Reece was a bitter lab worker who could suddenly move matter, and he used it to try to take New York. The limits were all in his own head: a wand he did not need, and a rule that living things were beyond him.",
+        "ar": "كان أوين ريس عام 1963 عامل مختبر ناقمًا صار فجأة قادرًا على تحريك المادة، فحاول أن يستولي بها على نيويورك. وكانت حدوده كلها في رأسه: عصا لا يحتاج إليها، وقاعدة تقول إن الأحياء خارج قدرته."
+      },
+      "titles": [],
+      "placement": {
+        "below": "annihilus"
+      }
+    },
+    {
+      "slug": "kosmos",
+      "existing": "kosmos"
+    },
+  ],
+  "cosmic-cube": [
+    {
+      "slug": "tesseract",
+      "affiliation": [
+        "Cosmic entities"
+      ],
+      "category": "supporting",
+      "nameEn": "The Tesseract",
+      "nameAr": "التيسراكت",
+      "image": "/art/tesseract.jpg",
+      "species": "Artifact",
+      "powers": [
+        {
+          "en": "Holds the Space Stone inside it",
+          "ar": "يحوي حجر الفضاء في داخله"
+        },
+        {
+          "en": "Opens doors to the far side of the universe",
+          "ar": "يفتح أبوابًا إلى أقصى الكون"
+        },
+        {
+          "en": "Powers weapons that turn people to nothing",
+          "ar": "يشغّل أسلحة تحوّل الناس إلى عدم"
+        },
+        {
+          "en": "Burns anyone who is not fit to hold it",
+          "ar": "يحرق من لا يقدر على حمله"
+        }
+      ],
+      "origin": {
+        "en": "The films' version of the Cosmic Cube. It does not grant wishes: it is a case around one Infinity Stone, and it moves things through space. Red Skull builds an army on it, S.H.I.E.L.D. studies it, and Loki uses it to let an invasion in.",
+        "ar": "نسخة الأفلام من المكعب الكوني. لا يحقق الأمنيات، بل هو غلاف حول أحد أحجار اللانهاية، وينقل الأشياء عبر الفضاء. بنى الجمجمة الحمراء عليه جيشًا، ودرسته شيلد، واستعمله لوكي ليُدخل غزوًا إلى الأرض."
+      },
+      "titles": [
+        "captain-america-the-first-avenger",
+        "thor",
+        "the-avengers",
+        "captain-marvel",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "loki-s1",
+        "what-if-s1"
+      ],
+      "placement": {
+        "below": "starbrand"
+      }
+    },
+    {
+      "slug": "kubik",
+      "existing": "kubik"
+    },
+    {
+      "slug": "kosmos",
+      "existing": "kosmos"
+    },
+    {
+      "slug": "shaper-of-worlds",
+      "existing": "shaper-of-worlds"
+    },
+    {
+      "slug": "kobik",
+      "affiliation": [
+        "Cosmic entities"
+      ],
+      "category": "supporting",
+      "nameEn": "Kobik",
+      "nameAr": "كوبِك",
+      "image": "/art/kobik.jpg",
+      "species": "Cosmic Being",
+      "powers": [
+        {
+          "en": "Rewrites people, places and history",
+          "ar": "تعيد كتابة الناس والأماكن والتاريخ"
+        },
+        {
+          "en": "Brings the dead back",
+          "ar": "تعيد الموتى إلى الحياة"
+        },
+        {
+          "en": "Is in two places at once",
+          "ar": "توجد في مكانين معًا"
+        },
+        {
+          "en": "Made of shards from many broken Cubes",
+          "ar": "مكوّنة من شظايا مكعبات كثيرة محطمة"
+        },
+        {
+          "en": "Has the mind of a small child",
+          "ar": "لها عقل طفلة صغيرة"
+        }
+      ],
+      "origin": {
+        "en": "S.H.I.E.L.D. gathered the pieces of several broken Cosmic Cubes, and they woke up as a little girl. She builds a perfect town because she is asked to. One of her pieces had belonged to the Red Skull, and he knew how to talk to a child.",
+        "ar": "جمعت شيلد قطعًا من عدة مكعبات كونية محطمة، فاستيقظت على هيئة طفلة صغيرة. تبني بلدة مثالية لأنهم طلبوا منها ذلك. وكانت إحدى قطعها ملكًا للجمجمة الحمراء، وكان يعرف كيف يخاطب طفلة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "cosmic-cube"
+      }
+    },
+  ],
   "the-beyonder": [
     {
       "slug": "child-unit",
@@ -19566,6 +20187,41 @@ const drafts: Record<string, VersionDraft[]> = {
       "titles": [],
       "placement": {
         "above": "amadeus-cho"
+      }
+    },
+    {
+      "slug": "winter-hulk",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Winter Hulk",
+      "nameAr": "هالك الشتاء",
+      "image": "/art/she-hulk-winter.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Stronger, after heavy doses of radiation",
+          "ar": "أقوى بعد جرعات كبيرة من الإشعاع"
+        },
+        {
+          "en": "Beat the Avengers and the Winter Guard",
+          "ar": "تغلبت على المنتقمين وحرس الشتاء"
+        },
+        {
+          "en": "Red skin and glowing eyes",
+          "ar": "بشرة حمراء وعينان متوهجتان"
+        },
+        {
+          "en": "Built to be a weapon against Atlantis",
+          "ar": "صُنعت لتكون سلاحًا ضد أتلانتس"
+        }
+      ],
+      "origin": {
+        "en": "Russia's Winter Guard put She-Hulk on trial, then in a machine that floods the mind with pain and radiation. The Winter Hulk that comes out is meant to be sent against Namor, and to take the blame for what follows.",
+        "ar": "حاكم حرس الشتاء الروسي شي هالك، ثم وضعها في آلة تغمر العقل بالألم والإشعاع. وخرجت منها هالك الشتاء لتُرسل ضد نيمور وتتحمل ذنب ما يحدث بعد ذلك."
+      },
+      "titles": [],
+      "placement": {
+        "below": "graviton"
       }
     },
   ],
@@ -20520,6 +21176,43 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "old-man-spider",
       "existing": "old-man-spider"
+    },
+    {
+      "slug": "spider-carnage",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Spider-Carnage",
+      "nameAr": "سبايدر كارنيج",
+      "image": "/art/spider-carnage.jpg",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "Spider powers with Carnage on top",
+          "ar": "قدرات العنكبوت يضاف إليها كارنيج"
+        },
+        {
+          "en": "Grows blades and tendrils from the suit",
+          "ar": "ينبت من بدلته شفرات ومجسّات"
+        },
+        {
+          "en": "Builds a machine that can end all realities",
+          "ar": "يبني جهازًا قادرًا على إنهاء كل العوالم"
+        },
+        {
+          "en": "Hates clones enough to destroy everything",
+          "ar": "يكره المستنسخين كرهًا يدفعه إلى تدمير كل شيء"
+        }
+      ],
+      "origin": {
+        "en": "In the world of the 1994 cartoon's last episodes, Peter Parker has lost his uncle, his aunt, and his certainty that he is not the clone. The Carnage symbiote finds him in that state. It takes a whole team of Spider-Men from other worlds to stop what comes next.",
+        "ar": "في عالم الحلقات الأخيرة من مسلسل 1994، فقد بيتر باركر عمّه وعمّته، وفقد يقينه بأنه ليس المستنسخ. وعلى هذه الحال يجده سيمبيوت كارنيج. ويحتاج إيقاف ما يأتي بعد ذلك إلى فريق كامل من سبايدر مان جاؤوا من عوالم أخرى."
+      },
+      "titles": [
+        "spider-man-1994"
+      ],
+      "placement": {
+        "below": "swarm"
+      }
     },
   ],
   "squirrel-girl": [],
@@ -24662,6 +25355,44 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "ally"
         }
       ]
+    },
+    {
+      "slug": "enemy-of-the-state",
+      "affiliation": [
+        "HYDRA",
+        "The Hand"
+      ],
+      "category": "villain",
+      "nameEn": "Wolverine (Enemy of the State)",
+      "nameAr": "وولفرين (عدو الدولة)",
+      "image": "/art/wolverine-enemy-of-the-state.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "All of his skill, with no conscience left",
+          "ar": "كل مهاراته، من دون ضمير يردعه"
+        },
+        {
+          "en": "Healing factor and adamantium claws",
+          "ar": "عامل شفاء ومخالب من الأدمانتيوم"
+        },
+        {
+          "en": "Teleports in and out with HYDRA devices",
+          "ar": "ينتقل آنيًا بأجهزة هايدرا"
+        },
+        {
+          "en": "Attacked the Fantastic Four and the X-Men",
+          "ar": "هاجم الأربعة الرائعين والإكس مِن"
+        }
+      ],
+      "origin": {
+        "en": "A kidnapped child was the bait. The Gorgon killed Wolverine, the Hand brought him back, and HYDRA turned him into its best assassin. He goes after S.H.I.E.L.D., the Fantastic Four, Daredevil and his own school before anyone can pull him back.",
+        "ar": "كان الطُّعم طفلًا مخطوفًا. قتل غورغون وولفرين، وأعادته منظمة اليد إلى الحياة، وجعلت منه هايدرا أفضل قتلتها. هاجم شيلد والأربعة الرائعين وديرديفل ومدرسته نفسها قبل أن يتمكن أحد من استعادته."
+      },
+      "titles": [],
+      "placement": {
+        "below": "venom"
+      }
     },
   ]
 };

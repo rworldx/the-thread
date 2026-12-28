@@ -1517,8 +1517,8 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marveldatabase/images/b/b8/Vishanti_%28Earth-616%29_from_Sorcerer_Supreme_Vol_1_4_001.png/revision/latest?cb=20260318050230",
   "the-preordained":
     "https://static.wikia.nocookie.net/marveldatabase/images/8/8e/Preordained_%28Earth-616%29_from_G.O.D.S._Vol_1_6_001.jpg/revision/latest?cb=20240330220442",
-  "the-aspirants":
-    "https://static.wikia.nocookie.net/marveldatabase/images/8/8b/Aspirants_from_Marvel_Boy_Vol_2_5_001.jpg/revision/latest?cb=20170427040258",
+  /* An Aspirant over a city, cropped from Defenders #12 (2013). */
+  "the-aspirants": "/art/the-aspirants.jpg",
   /* Kosmos, found on the Fictional Battle Omniverse wiki after Marvel
      Database turned out to have only the DIMENSION of that name. */
   kosmos:

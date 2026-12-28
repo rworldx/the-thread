@@ -29,6 +29,10 @@ export const VERSION_NAMES: Record<
   }
 > = {
   "rachel-summers": { person: ["Rachel Summers", "Rachel Grey"] },
+  "molecule-man": { person: ["Owen Reece"] },
+  "cosmic-cube": { person: [], also: { tesseract: ["Cosmic Cube"] } },
+  "phil-coulson": { person: [] },
+  "wonder-man": { person: ["Simon Williams"] },
   "the-beyonder": {
     person: ["The Beyonder"],
     also: { "child-unit": ["Child Unit", "The Broken One"] },
@@ -383,6 +387,7 @@ export const VERSION_MAGIC_SCHOOLS: Record<string, MagicSchool[]> = {
  * symbiote, Symbiote Spider-Man wears Venom.
  */
 export const VERSION_SYMBIOTE_CLASS: Record<string, SymbioteClass> = {
+  "spider-man/spider-carnage": "lineage",
   /* The films' own Venom, and the one that fell to Earth beside Peter Parker. */
   "venom/films": "lineage",
   "venom/spider-man-3": "lineage",

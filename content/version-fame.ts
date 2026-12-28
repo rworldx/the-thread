@@ -13,6 +13,40 @@
  * Keys are "base/version". A version with a record of its own uses its id.
  */
 export const VERSION_FAME: [after: string, versions: string[]][] = [
+  [
+    "nebula",
+    [
+      "cosmic-cube/tesseract",
+      "spider-man/spider-carnage",
+      "hawkeye/loki-controlled",
+    ],
+  ],
+  [
+    "nico-minoru",
+    [
+      "rogue/brotherhood",
+      "hulk/old-man-logan",
+      "hulk/ultimate",
+      "punisher/kills-the-marvel-universe",
+      "wolverine/enemy-of-the-state",
+      "angel/dark-angel",
+      "psylocke/lady-mandarin",
+    ],
+  ],
+  [
+    "doctor-voodoo",
+    [
+      "groot/planet-x",
+      "phil-coulson/sarge",
+      "miles-morales/ultimatum",
+      "bishop/hope-hunter",
+      "cosmic-cube/kobik",
+      "wonder-man/masters-of-evil",
+      "molecule-man/first-villain",
+      "she-hulk/winter-hulk",
+      "iron-man/iron-maniac",
+    ],
+  ],
   ["the-beyonders", ["the-beyonder/child-unit", "the-beyonder/inhuman", "the-beyonder/grown"]],
   /* Seen by everyone who saw the biggest films. */
   [

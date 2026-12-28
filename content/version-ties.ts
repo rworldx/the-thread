@@ -85,6 +85,7 @@ export const VERSION_TIES: string[][] = [
     "angela/queen-of-hel",
     "venom/king-in-black",
     "starbrand/ken-connell",
+    "cosmic-cube/tesseract",
   ],
   [
     "storm/eternal",
@@ -217,6 +218,7 @@ export const VERSION_TIES: string[][] = [
     "super-skrull/illuminati-powers",
     "skaar/agents-of-smash",
     "devil-dinosaur/phoenix",
+    "hulk/ultimate",
   ],
   [
     "the-hood/dormammu",
@@ -255,6 +257,7 @@ export const VERSION_TIES: string[][] = [
   [
     "kang/scarlet-centurion",
     "vision/young-avengers",
+    "iron-man/iron-maniac",
   ],
   [
     "daredevil/god-without-fear",
@@ -323,6 +326,7 @@ export const VERSION_TIES: string[][] = [
   [
     "green-goblin/spider-norman",
     "mary-jane-watson/spinneret",
+    "bishop/hope-hunter",
   ],
   [
     "black-panther/king-of-the-dead",
@@ -342,6 +346,7 @@ export const VERSION_TIES: string[][] = [
   [
     "ant-man/ultimate",
     "hank-pym/ultimate",
+    "miles-morales/ultimatum",
   ],
   [
     "wasp/red-queen",
@@ -502,6 +507,7 @@ export const VERSION_TIES: string[][] = [
     "mary-jane-watson/venom",
     "flash-thompson/agent-venom",
     "deadpool/venompool",
+    "wolverine/enemy-of-the-state",
   ],
   [
     "venom/ultimate",
@@ -519,5 +525,25 @@ export const VERSION_TIES: string[][] = [
   [
     "deadpool/king-deadpool",
     "x-23/wolverine",
+  ],
+  [
+    "amadeus-cho/brawn",
+    "wonder-man/masters-of-evil",
+  ],
+  [
+    "werewolf-by-night/comics",
+    "punisher/kills-the-marvel-universe",
+  ],
+  [
+    "sam-alexander/nova-prime",
+    "she-hulk/winter-hulk",
+  ],
+  [
+    "hyperion/king-hyperion",
+    "hulk/old-man-logan",
+  ],
+  [
+    "spider-man/spider-carnage",
+    "wolverine/horseman-death",
   ],
 ];
