@@ -136,7 +136,7 @@ export const FAME_ORDER: string[] = [
   "andy-strucker", "lauren-strucker", "rhomann-dey", "web-slinger",
   "ezekiel-sims", "mattie-franklin", "jocasta", "monet-st-croix", "synch",
   "arclight", "selene", "belasco", "margali-szardos", "talisman", "lilith",
-  "doctor-druid", "satannish", "hamir", "topaz", "black-talon", "molten-man", "eli-bradley", "white-tiger", "stardust",
+  "doctor-druid", "satannish", "cynthia-von-doom", "hamir", "topaz", "black-talon", "molten-man", "eli-bradley", "white-tiger", "stardust",
   "swarm", "tarantula", "jack-o-lantern", "yuri-watanabe", "spider-uk",
   "vulcan", "xorn", "krakoa", "jamie-braddock", "omega-sentinel", "sage",
   "aurora", "dust", "hellion", "elixir", "prodigy", "surge", "rockslide",

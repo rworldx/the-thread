@@ -3125,7 +3125,10 @@ const fantasticFour: CharacterDraft[] = [
       en: "A monarch, a scientist and a sorcerer, who is convinced the world would be better run by him and has a good deal of evidence.",
       ar: "ملك وعالِم وساحر، مقتنع بأن العالم سيكون أفضل حالًا تحت حكمه، ولديه على ذلك أدلة كثيرة.",
     },
-    related: [{ id: "mister-fantastic", kind: "enemy" }],
+    related: [
+      { id: "mister-fantastic", kind: "enemy" },
+      { id: "cynthia-von-doom", kind: "family" },
+    ],
   },
   /**
    * TWO SURFERS, because the screen has two and they are not the same person.
@@ -33429,6 +33432,33 @@ const missingNames: CharacterDraft[] = [
     related: [
       { id: "nightcrawler", kind: "family" },
       { id: "doctor-strange", kind: "enemy" },
+    ],
+  },
+  {
+    id: "cynthia-von-doom",
+    nameEn: "Cynthia von Doom",
+    nameAr: "سينثيا فون دووم",
+    aliases: ["Cynthia von Doom"],
+    category: "supporting",
+    affiliation: ["Magic"],
+    universe: ["fox"],
+    species: "Human",
+    magicSchools: ["witchcraft", "infernal"],
+    powers: [
+      { en: "Spells learned among her own people", ar: "تعاويذ تعلّمتها بين أهلها" },
+      { en: "Speaks with demons, and summons them", ar: "تخاطب الشياطين وتستدعيها" },
+      { en: "Borrowed great power from Mephisto", ar: "استعارت قوة هائلة من مفيستو" },
+      { en: "Was never told how to control it", ar: "لم يخبرها أحد كيف تتحكم فيها" },
+      { en: "Her son's magic begins with her", ar: "سحر ابنها يبدأ منها" },
+    ],
+    origin: {
+      en: "Doctor Doom's mother, a sorceress in a Romani clan that Latveria's Baron would not leave in peace. She sold her soul to Mephisto for the power to stop him, and it killed the innocent as well. Doom spent years fighting to win her soul back.",
+      ar: "والدة دكتور دووم، ساحرة من عشيرة غجرية لم يتركها بارون لاتفيريا في سلام. باعت روحها لمفيستو مقابل قوة توقفه، فقتلت تلك القوة الأبرياء أيضًا. وأمضى دووم سنوات يقاتل ليستعيد روحها.",
+    },
+    related: [
+      { id: "doctor-doom", kind: "family" },
+      { id: "mephisto", kind: "enemy" },
+      { id: "doctor-strange", kind: "ally" },
     ],
   },
 ];

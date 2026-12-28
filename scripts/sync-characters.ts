@@ -86,6 +86,8 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marveldatabase/images/5/54/Elizabeth_Twoyoungmen_%28Earth-616%29_from_Alpha_Flight_Vol_1_37_001.jpg/revision/latest?cb=20260109213833",
   "margali-szardos":
     "https://static.wikia.nocookie.net/marveldatabase/images/d/d0/Legion_of_X_Vol_1_9_Edge_Variant_Textless.jpg/revision/latest?cb=20240424212300",
+  "cynthia-von-doom":
+    "https://static.wikia.nocookie.net/marveldatabase/images/b/ba/Cynthia_von_Doom_%28Mephisto%27s_Simulacrum%29_%28Earth-616%29_from_Infamous_Iron_Man_Vol_1_10_001.jpg/revision/latest?cb=20170809045259",
   torunn:
     "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Torunn_Thorsd%C3%B3ttir_%28Earth-555326%29_from_Next_Avengers_Heroes_of_Tomorrow_002.jpg/revision/latest?cb=20240519201904",
   "mar-vell":

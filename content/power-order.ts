@@ -493,6 +493,7 @@ export const POWER_ORDER: string[] = [
   "hamir",
   "jennifer-kale",
   "calypso",
+  "cynthia-von-doom",
   "charlotte-witter",
   "mattie-franklin",
   "spider-woman",

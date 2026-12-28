@@ -52,8 +52,9 @@ describe("C. the character corpus", () => {
        803: MODAM.
        845: forty-two famous names nobody had asked for, Mar-Vell to Moira.
        846: Torunn.
-       859: thirteen magic users, Lilia Calderu to Margali Szardos. */
-    expect(authored).toHaveLength(859);
+       859: thirteen magic users, Lilia Calderu to Margali Szardos.
+       860: Cynthia von Doom. */
+    expect(authored).toHaveLength(860);
   });
 
   /**
@@ -262,7 +263,8 @@ describe("C. the character corpus", () => {
     // and Nighthawk, the same.
     // 272: Belasco, Satannish, Lilith, Doctor Druid, Black Talon, Topaz and
     // Talisman, who are comics-only. The Grandmaster's guard is another Topaz.
-    expect(offScreen).toHaveLength(272);
+    // 273: Cynthia von Doom, whom no film or series credits.
+    expect(offScreen).toHaveLength(273);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);
