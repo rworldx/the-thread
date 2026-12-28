@@ -95,10 +95,6 @@ export const VERSION_TIES: string[][] = [
     "storm/marvel-rivals",
   ],
   [
-    "the-hood/ghost-rider",
-    "storm/ultimate-universe",
-  ],
-  [
     "storm/ultimate",
     "vision/what-if",
   ],
