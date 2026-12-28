@@ -186,13 +186,24 @@ describe("C. the character corpus", () => {
         return [c.id, m] as const;
       }),
     );
-    const doubles = new Set(["enemy+family", "enemy+love", "enemy+host", "family+host"]);
+    const turn: Record<string, string> = {
+      mentor: "student", student: "mentor", creator: "creation", creation: "creator",
+    };
+    // Being close already means being on the same side, so one replaces the other.
+    const sides = ["ally", "friend", "team"];
     for (const [a, m] of kinds)
       for (const [b, ks] of m) {
-        if (ks.length > 1) expect(doubles, `${a} → ${b}`).toContain(ks.join("+"));
+        expect(new Set(ks).size, `${a} → ${b} repeats a kind`).toBe(ks.length);
+        expect(ks.filter((k) => sides.includes(k)).length, `${a} → ${b}: ${ks}`).toBeLessThan(2);
+        if (ks.includes("enemy")) expect(ks.some((k) => sides.includes(k)), `${a} → ${b}`).toBe(false);
         const back = kinds.get(b)!.get(a);
-        if (back) expect(back, `${b} → ${a}`).toEqual(ks);
+        if (back) expect(back, `${b} → ${a}`).toEqual(ks.map((k) => turn[k] ?? k).sort());
       }
+    expect(kinds.get("daredevil")!.get("stick")).toEqual(["mentor"]);
+    expect(kinds.get("stick")!.get("daredevil")).toEqual(["student"]);
+    expect(kinds.get("ultron")!.get("hank-pym")).toEqual(["creator", "enemy"]);
+    expect(kinds.get("hank-pym")!.get("ultron")).toEqual(["creation", "enemy"]);
+    expect(kinds.get("captain-america")!.get("winter-soldier")).toEqual(["friend"]);
     expect(kinds.get("killmonger")!.get("black-panther")).toEqual(["enemy", "family"]);
   });
 

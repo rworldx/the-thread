@@ -7,6 +7,15 @@ import { SURPRISES } from "@/content/surprises";
 import { releaseOrder } from "@/lib/graph";
 import artRaw from "@/content/character-art.generated.json";
 
+/** The one-way kinds, seen from the other side. Every other kind is mutual. */
+const INVERSE: Partial<Record<Relation["kind"], Relation["kind"]>> = {
+  mentor: "student",
+  student: "mentor",
+  creator: "creation",
+  creation: "creator",
+};
+const inverse = (kinds: Relation["kind"][]) => kinds.map((k) => INVERSE[k] ?? k);
+
 /** Every kind each person is related by; a pair can hold two. */
 function kindsById(related: readonly Relation[]): Map<string, Relation["kind"][]> {
   const out = new Map<string, Relation["kind"][]>();
@@ -323,9 +332,9 @@ function build(): Character[] {
    *
    * Writing both halves by hand is two sources of truth for one fact, which is
    * the failure this corpus has already been burned by three times. The mirror
-   * is DERIVED instead: an edge from A to B implies the same edge from B to A,
-   * because every kind here is mutual — a variant of me is one I am a variant
-   * of, and the same holds for family, ally, enemy, team and host.
+   * is DERIVED instead: an edge from A to B implies the same edge from B to A.
+   * Most kinds are mutual — a variant of me is one I am a variant of. The
+   * one-way ones turn round: my mentor's page calls me a student.
    *
    * A PAIR MAY BE TWO THINGS. Killmonger is Black Panther's cousin and his
    * enemy, and the Venom symbiote's first host was Spider-Man. One kind a pair
@@ -336,7 +345,7 @@ function build(): Character[] {
   for (const c of parsed) {
     for (const [id, kinds] of kindsById(c.related)) {
       if (!mirrored.has(id)) mirrored.set(id, new Map());
-      mirrored.get(id)!.set(c.id, kinds);
+      mirrored.get(id)!.set(c.id, inverse(kinds));
     }
   }
 
@@ -547,7 +556,7 @@ function build(): Character[] {
   for (const [id, rels] of performerRelations) {
     for (const [other, kinds] of kindsById(rels)) {
       if (!mirrored.has(other)) mirrored.set(other, new Map());
-      if (!mirrored.get(other)!.has(id)) mirrored.get(other)!.set(id, kinds);
+      if (!mirrored.get(other)!.has(id)) mirrored.get(other)!.set(id, inverse(kinds));
     }
   }
 

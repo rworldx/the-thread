@@ -116,6 +116,17 @@ export const RelationKind = z.enum([
    * Tony's family. `family` is for blood and adoption.
    */
   "love",
+  /** FRIEND: personally close. An ally only fights on the same side. */
+  "friend",
+  /**
+   * THE FOUR ONE-WAY KINDS. Each says what the OTHER person is to this one:
+   * on Daredevil, Stick is a `mentor`; on Stick, Daredevil is a `student`.
+   * Write either half, and lib/characters.ts turns it round for the other.
+   */
+  "mentor",
+  "student",
+  "creator",
+  "creation",
 ]);
 
 /**

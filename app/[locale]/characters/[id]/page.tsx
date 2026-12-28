@@ -79,9 +79,14 @@ const KIND_ORDER: RelationKind[] = [
   "variant",
   "host",
   "love",
+  "friend",
   "ally",
   "enemy",
   "family",
+  "mentor",
+  "student",
+  "creator",
+  "creation",
   "team",
 ];
 

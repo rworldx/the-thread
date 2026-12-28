@@ -1211,13 +1211,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Carl Lucas was a policeman framed and sent to Seagate, where a doctor's experiment saved him from a beating and left his skin unbreakable. He took a new name and wanted a quiet life in Harlem. Harlem needed something else.",
         "ar": "كان كارل لوكاس شرطيًا لُفّقت له تهمة وسُجن في سيغيت، وهناك أنقذته تجربة طبيب بعد ضرب مبرح وجعلت جلده لا يُخترق. اتخذ اسمًا جديدًا وأراد حياة هادئة في هارلم، لكن هارلم كانت بحاجة إلى شيء آخر."
       },
-      "related": [
-        {"id": "claire-temple", "kind": "love"},
-        {"id": "jessica-jones", "kind": "love"},
-        {"id": "misty-knight", "kind": "ally"},
-        {"id": "iron-fist", "kind": "ally"},
-        {"id": "daredevil", "kind": "ally"}
-      ],
+      "related": [{"id": "claire-temple", "kind": "love"},{"id": "jessica-jones", "kind": "love"},{"id": "misty-knight", "kind": "friend"},{"id": "iron-fist", "kind": "friend"},{"id": "daredevil", "kind": "ally"}],
       "titles": [
         "jessica-jones-s1",
         "luke-cage-s1",
@@ -1265,12 +1259,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "The first Luke Cage, from 1972. He walked out of prison with steel-hard skin, a yellow shirt and a chain for a belt, and put up a sign: hero for hire. When Doctor Doom would not pay his bill, he crossed an ocean to collect it.",
         "ar": "لوك كيج الأول من عام 1972. خرج من السجن بجلد كالفولاذ وقميص أصفر وسلسلة بدل الحزام، وعلّق لافتة: بطل للإيجار. وحين رفض الدكتور دووم أن يدفع فاتورته عبر المحيط ليحصّلها."
       },
-      "related": [
-        {"id": "claire-temple", "kind": "love"},
-        {"id": "iron-fist", "kind": "ally"},
-        {"id": "misty-knight", "kind": "ally"},
-        {"id": "colleen-wing", "kind": "ally"}
-      ],
+      "related": [{"id": "claire-temple", "kind": "love"},{"id": "iron-fist", "kind": "friend"},{"id": "misty-knight", "kind": "friend"},{"id": "colleen-wing", "kind": "ally"}],
       "titles": [],
       "placement": {
         "below": "jessica-jones"
@@ -1353,15 +1342,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "A Captain Marvel fan from Jersey City who puts on a family bangle for a costume contest and starts making solid light. Her body does not stretch here. Her friend Bruno finds a different answer in her genes: a mutation.",
         "ar": "معجبة بكابتن مارفل من جيرسي سيتي، تضع سوارًا عائليًا في مسابقة أزياء فتبدأ بصنع ضوء صلب. جسدها لا يتمدد هنا. ويجد صديقها برونو في جيناتها تفسيرًا آخر: طفرة."
       },
-      "related": [
-        {"id": "muneeba-khan", "kind": "family"},
-        {"id": "yusuf-khan", "kind": "family"},
-        {"id": "captain-marvel", "kind": "ally"},
-        {"id": "monica-rambeau", "kind": "ally"},
-        {"id": "nick-fury", "kind": "ally"},
-        {"id": "kate-bishop", "kind": "ally"},
-        {"id": "dar-benn", "kind": "enemy"}
-      ],
+      "related": [{"id": "muneeba-khan", "kind": "family"},{"id": "yusuf-khan", "kind": "family"},{"id": "captain-marvel", "kind": "mentor"},{"id": "monica-rambeau", "kind": "ally"},{"id": "nick-fury", "kind": "ally"},{"id": "kate-bishop", "kind": "ally"},{"id": "dar-benn", "kind": "enemy"}],
       "titles": [
         "ms-marvel-s1",
         "the-marvels"
@@ -2218,12 +2199,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "The Jackal's first clone of Peter Parker that lived, and it did not live well. Scarred and dying slowly, he hunted Ben Reilly for having the face he had lost. He protected Peter from a distance, and framed him for murder too.",
         "ar": "أول نسخة عاشت من نسخ جاكال لبيتر باركر، ولم تعش بخير. مشوّهًا يموت ببطء، طارد بن رايلي لأنه يملك الوجه الذي فقده. حمى بيتر من بعيد، ووُجّهت إلى بيتر تهمة جرائمه أيضًا."
       },
-      "related": [
-        {"id": "spider-man", "kind": "variant"},
-        {"id": "jackal", "kind": "family"},
-        {"id": "ben-reilly", "kind": "enemy"},
-        {"id": "doctor-octopus", "kind": "enemy"}
-      ],
+      "related": [{"id": "spider-man", "kind": "variant"},{"id": "jackal", "kind": "creator"},{"id": "ben-reilly", "kind": "enemy"},{"id": "doctor-octopus", "kind": "enemy"}],
       "titles": [],
       "placement": {
         "below": "spider-uk"
@@ -2632,16 +2608,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "flux"
       },
-      "related": [
-        {
-          "id": "werewolf-by-night",
-          "kind": "ally"
-        },
-        {
-          "id": "elsa-bloodstone",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "werewolf-by-night", "kind": "friend"},{"id": "elsa-bloodstone", "kind": "ally"}]
     },
     {
       "slug": "film-2005",
@@ -2729,24 +2696,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "moon-knight"
       },
-      "related": [
-        {
-          "id": "moon-knight",
-          "kind": "ally"
-        },
-        {
-          "id": "man-thing",
-          "kind": "ally"
-        },
-        {
-          "id": "morbius",
-          "kind": "ally"
-        },
-        {
-          "id": "dracula",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "moon-knight", "kind": "ally"},{"id": "man-thing", "kind": "friend"},{"id": "morbius", "kind": "ally"},{"id": "dracula", "kind": "enemy"}]
     },
     {
       "slug": "jake-gomez",
@@ -2831,24 +2781,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "silver-samurai"
       },
-      "related": [
-        {
-          "id": "nick-fury",
-          "kind": "ally"
-        },
-        {
-          "id": "blade",
-          "kind": "ally"
-        },
-        {
-          "id": "man-thing",
-          "kind": "ally"
-        },
-        {
-          "id": "dracula",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "nick-fury", "kind": "ally"},{"id": "blade", "kind": "ally"},{"id": "man-thing", "kind": "friend"},{"id": "dracula", "kind": "enemy"}]
     }
   ],
   "sam-alexander": [
@@ -4060,20 +3993,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "sabretooth"
       },
-      "related": [
-        {
-          "id": "wolverine",
-          "kind": "family"
-        },
-        {
-          "id": "angel",
-          "kind": "ally"
-        },
-        {
-          "id": "jean-grey",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "wolverine", "kind": "mentor"},{"id": "wolverine", "kind": "family"},{"id": "angel", "kind": "ally"},{"id": "jean-grey", "kind": "ally"}]
     },
     {
       "slug": "logan",
@@ -4115,20 +4035,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "feral"
       },
-      "related": [
-        {
-          "id": "wolverine",
-          "kind": "family"
-        },
-        {
-          "id": "professor-x",
-          "kind": "ally"
-        },
-        {
-          "id": "caliban",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "wolverine", "kind": "mentor"},{"id": "wolverine", "kind": "family"},{"id": "professor-x", "kind": "ally"},{"id": "caliban", "kind": "ally"}]
     }
   ],
   "the-mandarin": [
@@ -4406,20 +4313,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "thena"
       },
-      "related": [
-        {
-          "id": "enchantress",
-          "kind": "enemy"
-        },
-        {
-          "id": "thor",
-          "kind": "ally"
-        },
-        {
-          "id": "nighthawk",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "enchantress", "kind": "enemy"},{"id": "thor", "kind": "friend"},{"id": "nighthawk", "kind": "ally"}]
     }
   ],
   "nate-grey": [
@@ -4871,14 +4765,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "The daughter of Mister Hyde, raised by strangers and arrested for shoplifting on the day the ground started to shake for her. Fury trained her for wars no one would admit to. She led his Secret Warriors, and later the whole agency.",
         "ar": "ابنة مستر هايد، ربّاها غرباء، وقُبض عليها بتهمة سرقة متجر يوم بدأت الأرض تهتز لها. درّبها فيوري على حروب لا يعترف بها أحد. قادت محاربيه السريين، ثم الوكالة كلها."
       },
-      "related": [
-        {"id": "mister-hyde", "kind": "family"},
-        {"id": "nick-fury", "kind": "ally"},
-        {"id": "phobos", "kind": "ally"},
-        {"id": "captain-america", "kind": "ally"},
-        {"id": "phil-coulson", "kind": "ally"},
-        {"id": "baron-strucker", "kind": "enemy"}
-      ],
+      "related": [{"id": "mister-hyde", "kind": "family"},{"id": "nick-fury", "kind": "ally"},{"id": "phobos", "kind": "ally"},{"id": "captain-america", "kind": "ally"},{"id": "phil-coulson", "kind": "friend"},{"id": "baron-strucker", "kind": "enemy"}],
       "titles": [],
       "placement": {
         "below": "shang-chi"
@@ -5680,13 +5567,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Star-Lord took a job exploring Klyntar, and Rocket came along for easy money. Then time broke. In the game he keeps everyone else alive, and complains about it.",
         "ar": "قبل ستار لورد مهمة لاستكشاف كلينتار، ورافقه روكيت طمعًا في مال سهل. ثم تحطّم الزمن. في اللعبة هو من يبقي الجميع أحياء، ولا يكفّ عن التذمر."
       },
-      "related": [
-        {"id": "groot", "kind": "family"},
-        {"id": "star-lord", "kind": "ally"},
-        {"id": "mantis", "kind": "ally"},
-        {"id": "adam-warlock", "kind": "ally"},
-        {"id": "knull", "kind": "enemy"}
-      ],
+      "related": [{"id": "groot", "kind": "friend"},{"id": "groot", "kind": "family"},{"id": "star-lord", "kind": "friend"},{"id": "mantis", "kind": "ally"},{"id": "adam-warlock", "kind": "ally"},{"id": "knull", "kind": "enemy"}],
       "titles": [],
       "placement": {
         "below": "jack-o-lantern"
@@ -6399,20 +6280,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Avengers"
       ],
-      "related": [
-        {
-          "id": "captain-america",
-          "kind": "ally"
-        },
-        {
-          "id": "red-skull",
-          "kind": "enemy"
-        },
-        {
-          "id": "black-panther",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "captain-america", "kind": "friend"},{"id": "red-skull", "kind": "enemy"},{"id": "black-panther", "kind": "ally"}]
     },
     {
       "slug": "falcon-joaquin-torres",
@@ -6512,20 +6380,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "Guardians of the Multiverse",
         "Avengers"
       ],
-      "related": [
-        {
-          "id": "hawkeye",
-          "kind": "ally"
-        },
-        {
-          "id": "captain-carter",
-          "kind": "ally"
-        },
-        {
-          "id": "ultron",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "hawkeye", "kind": "friend"},{"id": "captain-carter", "kind": "ally"},{"id": "ultron", "kind": "enemy"}]
     },
     {
       "slug": "ultimate",
@@ -6601,20 +6456,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "sleeper"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "venom",
-          "kind": "ally"
-        },
-        {
-          "id": "hawkeye",
-          "kind": "ally"
-        },
-        {
-          "id": "winter-soldier",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "venom", "kind": "ally"},{"id": "hawkeye", "kind": "friend"},{"id": "winter-soldier", "kind": "ally"}]
     },
     {
       "slug": "worthy",
@@ -7842,7 +7684,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Oscorp"
       ],
-      "related": [{"id": "spider-man", "kind": "ally"},{"id": "kingpin", "kind": "enemy"},{"id": "kraven", "kind": "enemy"},{"id": "the-maker", "kind": "enemy"},{"id": "green-goblin", "kind": "family"},{"id": "gwen-stacy", "kind": "love"}]
+      "related": [{"id": "spider-man", "kind": "friend"},{"id": "kingpin", "kind": "enemy"},{"id": "kraven", "kind": "enemy"},{"id": "the-maker", "kind": "enemy"},{"id": "green-goblin", "kind": "family"},{"id": "gwen-stacy", "kind": "love"}]
     },
     {
       "slug": "hobgoblin",
@@ -7918,16 +7760,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "ironheart"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "green-goblin",
-          "kind": "enemy"
-        },
-        {
-          "id": "spider-man",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "green-goblin", "kind": "enemy"},{"id": "spider-man", "kind": "friend"}]
     },
     {
       "slug": "patrioteer",
@@ -7968,7 +7801,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "New Warriors",
         "S.H.I.E.L.D."
       ],
-      "related": [{"id": "spider-man", "kind": "ally"},{"id": "green-goblin", "kind": "enemy"},{"id": "green-goblin", "kind": "family"}]
+      "related": [{"id": "spider-man", "kind": "friend"},{"id": "green-goblin", "kind": "enemy"},{"id": "green-goblin", "kind": "family"}]
     },
     {
       "slug": "earth-65",
@@ -8526,11 +8359,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "After Thanos's snap took his family, Clint put down the bow, picked up a sword and hunted the criminals who had survived when his children had not. Black Widow found him in Tokyo and brought him back. In the comics he took the same name after returning from the dead.",
         "ar": "بعدما أخذت طرقعة ثانوس عائلته، ترك كلينت القوس وحمل السيف، وراح يطارد المجرمين الذين نجوا بينما لم ينجُ أولاده. وجدته الأرملة السوداء في طوكيو وأعادته. وفي القصص المصورة حمل الاسم نفسه بعد عودته من الموت."
       },
-      "related": [
-        {"id": "laura-barton", "kind": "love"},
-        {"id": "black-widow", "kind": "ally"},
-        {"id": "thanos", "kind": "enemy"}
-      ],
+      "related": [{"id": "laura-barton", "kind": "love"},{"id": "black-widow", "kind": "friend"},{"id": "thanos", "kind": "enemy"}],
       "titles": [
         "avengers-endgame",
         "hawkeye-s1"
@@ -8666,20 +8495,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Avengers"
       ],
-      "related": [
-        {
-          "id": "black-widow",
-          "kind": "ally"
-        },
-        {
-          "id": "ultron",
-          "kind": "enemy"
-        },
-        {
-          "id": "arnim-zola",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "black-widow", "kind": "friend"},{"id": "ultron", "kind": "enemy"},{"id": "arnim-zola", "kind": "ally"}]
     },
     {
       "slug": "goliath",
@@ -10009,7 +9825,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "bi-beast"
       },
-      "related": [{"id": "mister-fantastic", "kind": "ally"},{"id": "hulk", "kind": "enemy"},{"id": "invisible-woman", "kind": "love"}]
+      "related": [{"id": "mister-fantastic", "kind": "friend"},{"id": "hulk", "kind": "enemy"},{"id": "invisible-woman", "kind": "love"}]
     }
   ],
   "hank-pym": [
@@ -11514,14 +11330,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "The astrophysicist before the hammer. Jane was chasing strange storms in the New Mexico desert when Thor fell out of one and she hit him with her van. She was the first to prove that the bridge between worlds was real, and she did it with equipment she had built herself.",
         "ar": "عالمة الفيزياء الفلكية قبل أن تحمل المطرقة. كانت جين تطارد عواصف غريبة في صحراء نيو مكسيكو حين سقط ثور من إحداها فصدمته بشاحنتها. وهي أول من أثبت أن الجسر بين العوالم حقيقي، وفعلت ذلك بأجهزة صنعتها بيديها."
       },
-      "related": [
-        {"id": "thor", "kind": "love"},
-        {"id": "erik-selvig", "kind": "ally"},
-        {"id": "darcy-lewis", "kind": "ally"},
-        {"id": "heimdall", "kind": "ally"},
-        {"id": "loki", "kind": "enemy"},
-        {"id": "malekith", "kind": "enemy"}
-      ],
+      "related": [{"id": "thor", "kind": "love"},{"id": "erik-selvig", "kind": "mentor"},{"id": "erik-selvig", "kind": "friend"},{"id": "darcy-lewis", "kind": "friend"},{"id": "heimdall", "kind": "ally"},{"id": "loki", "kind": "enemy"},{"id": "malekith", "kind": "enemy"}],
       "titles": [
         "thor",
         "thor-the-dark-world",
@@ -13145,12 +12954,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "With Stormbreaker shattered and his power gone, Bill went to the depths of Muspelheim, fought the resurrected Surtur for his sword Twilight and killed him with it.",
         "ar": "بعد أن تحطّمت ستورمبريكر وزالت قوته، نزل بيل إلى أعماق موسبلهايم، وقاتل سورتر العائد إلى الحياة على سيفه الغسق، وقتله به."
       },
-      "related": [
-        {"id": "thor", "kind": "ally"},
-        {"id": "skurge", "kind": "ally"},
-        {"id": "pip-the-troll", "kind": "ally"},
-        {"id": "surtur", "kind": "enemy"}
-      ],
+      "related": [{"id": "thor", "kind": "friend"},{"id": "skurge", "kind": "ally"},{"id": "pip-the-troll", "kind": "ally"},{"id": "surtur", "kind": "enemy"}],
       "titles": [],
       "placement": {
         "below": "hela"
@@ -13907,16 +13711,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "Avengers",
         "Avengers Unity Division"
       ],
-      "related": [
-        {
-          "id": "captain-america-sam-wilson",
-          "kind": "ally"
-        },
-        {
-          "id": "falcon",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "captain-america-sam-wilson", "kind": "ally"},{"id": "falcon", "kind": "friend"}]
     },
     {
       "slug": "cap-wolf",
@@ -14002,7 +13797,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "ironheart"
       },
       "affiliation": [],
-      "related": [{"id": "captain-carter", "kind": "love"},{"id": "winter-soldier", "kind": "ally"},{"id": "howard-stark", "kind": "ally"},{"id": "red-skull", "kind": "enemy"},{"id": "peggy-carter", "kind": "love"}]
+      "related": [{"id": "captain-carter", "kind": "love"},{"id": "winter-soldier", "kind": "friend"},{"id": "howard-stark", "kind": "ally"},{"id": "red-skull", "kind": "enemy"},{"id": "peggy-carter", "kind": "love"}]
     },
     {
       "slug": "skrull",
@@ -14793,12 +14588,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [
         "Kind: Animal"
       ],
-      "related": [
-        {
-          "id": "wolverine",
-          "kind": "ally"
-        }
-      ]
+      "related": [{"id": "wolverine", "kind": "friend"}]
     },
     {
       "slug": "kills-the-marvel-universe",
@@ -14988,16 +14778,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "peter-wisdom"
       },
       "affiliation": [],
-      "related": [
-        {
-          "id": "wolverine",
-          "kind": "ally"
-        },
-        {
-          "id": "cassandra-nova",
-          "kind": "enemy"
-        }
-      ]
+      "related": [{"id": "wolverine", "kind": "friend"},{"id": "cassandra-nova", "kind": "enemy"}]
     },
     {
       "slug": "venompool",
@@ -15553,7 +15334,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Strange could not let Christine's death stand. He fed on creature after creature for the power to undo it, and his universe collapsed around him.",
         "ar": "لم يحتمل سترينج موت كريستين، فراح يلتهم كائنًا بعد كائن ليملك قوة تمحو ما حدث، حتى انهار كونه من حوله."
       },
-      "related": [{"id": "christine-palmer", "kind": "love"},{"id": "wong", "kind": "ally"},{"id": "the-watcher", "kind": "ally"},{"id": "infinity-ultron", "kind": "enemy"}],
+      "related": [{"id": "christine-palmer", "kind": "love"},{"id": "wong", "kind": "friend"},{"id": "the-watcher", "kind": "ally"},{"id": "infinity-ultron", "kind": "enemy"}],
       "titles": [
         "what-if-s1",
         "what-if-s2"
@@ -16539,15 +16320,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "After Groot gave himself to shield his friends, Rocket planted a twig of him in a pot, and it grew into a new, very small Groot.",
         "ar": "بعدما ضحّى جروت بنفسه ليحمي أصدقاءه، زرع روكيت غصنًا منه في أصيص، فنما منه جروت جديد صغير جدًا."
       },
-      "related": [
-        {"id": "rocket", "kind": "family"},
-        {"id": "star-lord", "kind": "ally"},
-        {"id": "gamora", "kind": "ally"},
-        {"id": "drax", "kind": "ally"},
-        {"id": "yondu", "kind": "ally"},
-        {"id": "ego", "kind": "enemy"},
-        {"id": "ayesha", "kind": "enemy"}
-      ],
+      "related": [{"id": "rocket", "kind": "friend"},{"id": "rocket", "kind": "family"},{"id": "star-lord", "kind": "ally"},{"id": "gamora", "kind": "ally"},{"id": "drax", "kind": "ally"},{"id": "yondu", "kind": "ally"},{"id": "ego", "kind": "enemy"},{"id": "ayesha", "kind": "enemy"}],
       "titles": [
         "guardians-of-the-galaxy",
         "guardians-of-the-galaxy-vol-2",
@@ -16594,15 +16367,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "The potted twig, grown into a sulking teenager who would rather play games, until Thor needs a handle for a new axe.",
         "ar": "الغصن الذي كان في الأصيص، وقد صار مراهقًا متجهمًا يفضّل الألعاب على كل شيء، حتى احتاج ثور إلى مقبض لفأسه الجديدة."
       },
-      "related": [
-        {"id": "rocket", "kind": "family"},
-        {"id": "thor", "kind": "ally"},
-        {"id": "star-lord", "kind": "ally"},
-        {"id": "gamora", "kind": "ally"},
-        {"id": "drax", "kind": "ally"},
-        {"id": "mantis", "kind": "ally"},
-        {"id": "thanos", "kind": "enemy"}
-      ],
+      "related": [{"id": "rocket", "kind": "friend"},{"id": "rocket", "kind": "family"},{"id": "thor", "kind": "ally"},{"id": "star-lord", "kind": "ally"},{"id": "gamora", "kind": "ally"},{"id": "drax", "kind": "ally"},{"id": "mantis", "kind": "ally"},{"id": "thanos", "kind": "enemy"}],
       "titles": [
         "guardians-of-the-galaxy-vol-2",
         "avengers-infinity-war",
@@ -16652,15 +16417,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "The twig from the first film, grown all the way back to a full Flora colossus by the third, and fighting for Rocket's life alongside the rest of the Guardians.",
         "ar": "الغصن الذي بدأ في الفيلم الأول، وقد عاد إلى كامل حجمه كواحد من «فلورا كولوسس» في الفيلم الثالث، يقاتل مع بقية الحرّاس لإنقاذ حياة روكيت."
       },
-      "related": [
-        {"id": "rocket", "kind": "family"},
-        {"id": "star-lord", "kind": "ally"},
-        {"id": "nebula", "kind": "ally"},
-        {"id": "drax", "kind": "ally"},
-        {"id": "mantis", "kind": "ally"},
-        {"id": "cosmo", "kind": "ally"},
-        {"id": "high-evolutionary", "kind": "enemy"}
-      ],
+      "related": [{"id": "rocket", "kind": "friend"},{"id": "rocket", "kind": "family"},{"id": "star-lord", "kind": "ally"},{"id": "nebula", "kind": "ally"},{"id": "drax", "kind": "ally"},{"id": "mantis", "kind": "ally"},{"id": "cosmo", "kind": "ally"},{"id": "high-evolutionary", "kind": "enemy"}],
       "titles": [
         "the-guardians-of-the-galaxy-holiday-special",
         "guardians-of-the-galaxy-vol-3"
@@ -16705,13 +16462,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Groot as the last scene of Vol. 3 leaves him: grown to a giant, armoured in bark, the muscle of the new Guardians that Rocket now leads.",
         "ar": "جروت كما يتركه آخر مشهد في الفيلم الثالث: عملاق مدرّع باللحاء، وعضلات فريق الحرّاس الجديد الذي يقوده روكيت الآن."
       },
-      "related": [
-        {"id": "rocket", "kind": "family"},
-        {"id": "cosmo", "kind": "ally"},
-        {"id": "kraglin", "kind": "ally"},
-        {"id": "adam-warlock", "kind": "ally"},
-        {"id": "phyla-vell", "kind": "ally"}
-      ],
+      "related": [{"id": "rocket", "kind": "friend"},{"id": "rocket", "kind": "family"},{"id": "cosmo", "kind": "ally"},{"id": "kraglin", "kind": "ally"},{"id": "adam-warlock", "kind": "ally"},{"id": "phyla-vell", "kind": "ally"}],
       "titles": [
         "guardians-of-the-galaxy-vol-3"
       ],
@@ -17054,14 +16805,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "In the comics Doc Samson merged Banner's warring selves into one; in the films Banner spent eighteen months in a lab making the same peace. Either way the brain and the body finally share one driver.",
         "ar": "في القصص المصوّرة دمج دوك سامسون شخصيات بانر المتصارعة في شخصية واحدة، وفي الأفلام قضى بانر ثمانية عشر شهرًا في المختبر ليبلغ الصلح نفسه. وفي الحالتين صار للعقل والجسد قائد واحد أخيرًا."
       },
-      "related": [
-        {"id": "she-hulk", "kind": "family"},
-        {"id": "thor", "kind": "ally"},
-        {"id": "iron-man", "kind": "ally"},
-        {"id": "rocket", "kind": "ally"},
-        {"id": "captain-america", "kind": "ally"},
-        {"id": "black-widow", "kind": "ally"}
-      ],
+      "related": [{"id": "she-hulk", "kind": "family"},{"id": "thor", "kind": "friend"},{"id": "iron-man", "kind": "ally"},{"id": "rocket", "kind": "ally"},{"id": "captain-america", "kind": "ally"},{"id": "black-widow", "kind": "ally"}],
       "titles": [
         "avengers-endgame",
         "she-hulk-attorney-at-law-s1"
@@ -17342,16 +17086,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "The quiet half. A gamma accident left him sharing his life with something that wakes when he is angry or hurt, so he learned to live carefully, stay calm and keep moving. On his own he is a man with a brilliant mind and no way to win a fight.",
         "ar": "النصف الهادئ. تركه حادث غاما يتقاسم حياته مع كائن يصحو كلما غضب أو تأذّى، فتعلّم أن يعيش بحذر ويبقى هادئًا ولا يستقر في مكان. وهو وحده رجل ذو عقل لامع لا يملك ما يكسب به قتالًا."
       },
-      "related": [
-        {"id": "betty-ross", "kind": "love"},
-        {"id": "black-widow", "kind": "love"},
-        {"id": "she-hulk", "kind": "family"},
-        {"id": "brian-banner", "kind": "family"},
-        {"id": "thor", "kind": "ally"},
-        {"id": "iron-man", "kind": "ally"},
-        {"id": "amadeus-cho", "kind": "ally"},
-        {"id": "thaddeus-ross", "kind": "enemy"}
-      ],
+      "related": [{"id": "betty-ross", "kind": "love"},{"id": "black-widow", "kind": "love"},{"id": "she-hulk", "kind": "family"},{"id": "brian-banner", "kind": "family"},{"id": "thor", "kind": "friend"},{"id": "iron-man", "kind": "ally"},{"id": "amadeus-cho", "kind": "ally"},{"id": "thaddeus-ross", "kind": "enemy"}],
       "titles": [
         "the-incredible-hulk",
         "the-avengers",
@@ -17511,14 +17246,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Danny met Orson Randall, the Iron Fist before him, who died passing his own chi to Danny. With it and the Book of the Iron Fist, Danny reached the peak of his power.",
         "ar": "التقى داني بأورسن راندال، حامل القبضة الحديدية قبله، فمات وهو يمنحه طاقة التشي التي يملكها. وبها وبكتاب القبضة الحديدية بلغ داني ذروة قوته."
       },
-      "related": [
-        {"id": "misty-knight", "kind": "love"},
-        {"id": "fat-cobra", "kind": "ally"},
-        {"id": "bride-of-nine-spiders", "kind": "ally"},
-        {"id": "luke-cage", "kind": "ally"},
-        {"id": "colleen-wing", "kind": "ally"},
-        {"id": "davos", "kind": "enemy"}
-      ],
+      "related": [{"id": "misty-knight", "kind": "love"},{"id": "fat-cobra", "kind": "ally"},{"id": "bride-of-nine-spiders", "kind": "ally"},{"id": "luke-cage", "kind": "friend"},{"id": "colleen-wing", "kind": "ally"},{"id": "davos", "kind": "enemy"}],
       "titles": [],
       "placement": {
         "below": "daken"
@@ -17561,9 +17289,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Killed by the Ch'i-Lin, Danny's soul reached the Egyptian underworld, where Osiris made him his undead avatar. He came back as the Ghost Fist to stop Quan Yaozu, who had murdered the Iron Fists before him.",
         "ar": "قتله الـتشي-لين فبلغت روحه العالم السفلي المصري، وهناك جعله أوزوريس رسوله من الموتى الأحياء. عاد باسم قبضة الشبح ليوقف كوان ياوزو، قاتل حَمَلة القبضة الحديدية قبله."
       },
-      "related": [
-        {"id": "luke-cage", "kind": "ally"}
-      ],
+      "related": [{"id": "luke-cage", "kind": "friend"}],
       "titles": [],
       "placement": {
         "above": "daemos"
@@ -17656,12 +17382,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Beaten nearly to death by Mallen, a man on Extremis, Tony injected himself with Maya Hansen's virus. It rebuilt his body around the armour.",
         "ar": "بعد أن كاد مالِن، المعزَّز بإكستريميس، يقتله ضربًا، حقن توني نفسه بفيروس مايا هانسن، فأعاد بناء جسده حول الدرع."
       },
-      "related": [
-        {"id": "captain-america", "kind": "ally"},
-        {"id": "spider-man", "kind": "ally"},
-        {"id": "nick-fury", "kind": "ally"},
-        {"id": "the-mandarin", "kind": "enemy"}
-      ],
+      "related": [{"id": "captain-america", "kind": "ally"},{"id": "spider-man", "kind": "student"},{"id": "nick-fury", "kind": "ally"},{"id": "the-mandarin", "kind": "enemy"}],
       "titles": [],
       "placement": {
         "above": "the-mandarin"
@@ -17904,13 +17625,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Landing a shuttle through a solar storm should have killed Jean. She called out, the Phoenix Force answered, and she rose from Jamaica Bay as Phoenix.",
         "ar": "كان هبوطها بمركبة عبر عاصفة شمسية سيقتل جين. فنادت، فلبّت قوة العنقاء النداء، ونهضت من خليج جامايكا باسم العنقاء."
       },
-      "related": [
-        {"id": "phoenix", "kind": "host"},
-        {"id": "cyclops", "kind": "love"},
-        {"id": "wolverine", "kind": "love"},
-        {"id": "professor-x", "kind": "ally"},
-        {"id": "storm", "kind": "ally"}
-      ],
+      "related": [{"id": "phoenix", "kind": "host"},{"id": "cyclops", "kind": "love"},{"id": "wolverine", "kind": "love"},{"id": "professor-x", "kind": "mentor"},{"id": "storm", "kind": "ally"}],
       "titles": [
         "x-men-the-animated-series"
       ],
@@ -18585,14 +18300,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "When the Loom at the end of time could not hold the branching timelines, Loki took the threads himself and became the one who keeps them alive.",
         "ar": "حين عجز النول في نهاية الزمن عن احتمال الخطوط المتفرعة، أمسك لوكي بالخيوط بنفسه، وصار هو من يُبقيها حيّة."
       },
-      "related": [
-        {"id": "sylvie", "kind": "variant"},
-        {"id": "thor", "kind": "family"},
-        {"id": "mobius", "kind": "ally"},
-        {"id": "ouroboros", "kind": "ally"},
-        {"id": "hunter-b-15", "kind": "ally"},
-        {"id": "he-who-remains", "kind": "enemy"}
-      ],
+      "related": [{"id": "sylvie", "kind": "variant"},{"id": "thor", "kind": "family"},{"id": "mobius", "kind": "friend"},{"id": "ouroboros", "kind": "ally"},{"id": "hunter-b-15", "kind": "ally"},{"id": "he-who-remains", "kind": "enemy"}],
       "titles": [
         "loki-s2"
       ],
@@ -19017,14 +18725,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Trapped in Limbo during Inferno, Illyana took the demon N'astirh's bargain and gave in to her dark half. The portal she opened let Limbo pour into New York.",
         "ar": "حين حوصرت في ليمبو خلال أحداث الجحيم، قبلت إليانا صفقة الشيطان ناستير واستسلمت لنصفها المظلم. وفتحت بوابةً تدفّق منها ليمبو على نيويورك."
       },
-      "related": [
-        {"id": "colossus", "kind": "family"},
-        {"id": "mirage", "kind": "ally"},
-        {"id": "sunspot", "kind": "ally"},
-        {"id": "cannonball", "kind": "ally"},
-        {"id": "warlock-technarch", "kind": "ally"},
-        {"id": "belasco", "kind": "enemy"}
-      ],
+      "related": [{"id": "colossus", "kind": "family"},{"id": "mirage", "kind": "friend"},{"id": "sunspot", "kind": "ally"},{"id": "cannonball", "kind": "ally"},{"id": "warlock-technarch", "kind": "ally"},{"id": "belasco", "kind": "enemy"}],
       "titles": [],
       "placement": {
         "below": "he-who-remains"
@@ -22937,12 +22638,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Tony Stark built Peter a red-and-gold suit when Peter stood with him over registration. On screen, Tony gave him one in space, before the fight with Thanos.",
         "ar": "صنع توني ستارك لبيتر بدلة حمراء وذهبية حين وقف معه في قضية التسجيل. وعلى الشاشة أعطاه واحدة في الفضاء، قبل القتال مع ثانوس."
       },
-      "related": [
-        {"id": "iron-man", "kind": "ally"},
-        {"id": "doctor-strange", "kind": "ally"},
-        {"id": "captain-america", "kind": "enemy"},
-        {"id": "thanos", "kind": "enemy"}
-      ],
+      "related": [{"id": "iron-man", "kind": "mentor"},{"id": "doctor-strange", "kind": "ally"},{"id": "captain-america", "kind": "enemy"},{"id": "thanos", "kind": "enemy"}],
       "titles": [
         "avengers-infinity-war",
         "avengers-endgame",
@@ -23175,12 +22871,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Morlun beat Peter nearly to death. He accepted the spider inside him, shed his old skin, and came back stronger.",
         "ar": "أوشك مورلون أن يقتل بيتر ضربًا، فتقبّل العنكبوت الذي في داخله، وانسلخ من جلده القديم، وعاد أقوى."
       },
-      "related": [
-        {"id": "mary-jane-watson", "kind": "love"},
-        {"id": "aunt-may", "kind": "family"},
-        {"id": "iron-man", "kind": "ally"},
-        {"id": "morlun", "kind": "enemy"}
-      ],
+      "related": [{"id": "mary-jane-watson", "kind": "love"},{"id": "aunt-may", "kind": "family"},{"id": "iron-man", "kind": "mentor"},{"id": "morlun", "kind": "enemy"}],
       "titles": [],
       "placement": {
         "below": "daken"
@@ -23283,15 +22974,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "On Ego's planet Peter learned his father was a Celestial, and that he alone of Ego's children could draw on the light at its core. He turned it on Ego the moment he learned Ego had killed his mother.",
         "ar": "على كوكب إيغو عرف بيتر أن أباه سماوي، وأنه وحده من بين أبنائه يقدر على استمداد النور الكامن في نواته. ثم وجّهه ضد إيغو في اللحظة التي عرف فيها أنه قتل أمه."
       },
-      "related": [
-        {"id": "ego", "kind": "family"},
-        {"id": "yondu", "kind": "family"},
-        {"id": "gamora", "kind": "love"},
-        {"id": "rocket", "kind": "ally"},
-        {"id": "mantis", "kind": "ally"},
-        {"id": "drax", "kind": "ally"},
-        {"id": "groot", "kind": "ally"}
-      ],
+      "related": [{"id": "ego", "kind": "family"},{"id": "yondu", "kind": "mentor"},{"id": "yondu", "kind": "family"},{"id": "gamora", "kind": "love"},{"id": "rocket", "kind": "friend"},{"id": "mantis", "kind": "ally"},{"id": "drax", "kind": "ally"},{"id": "groot", "kind": "ally"}],
       "titles": [
         "guardians-of-the-galaxy-vol-2"
       ],
@@ -24773,10 +24456,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "When time broke, the living islands of Krakoa and Arakko began to crush into each other. Storm guided both through the tempest and landed them decades in the future.",
         "ar": "حين انكسر الزمن بدأت الجزيرتان الحيّتان كراكوا وأراكو تنسحقان إحداهما في الأخرى. قادتهما ستورم معًا وسط العاصفة حتى استقرتا في المستقبل بعد عقود."
       },
-      "related": [
-        {"id": "krakoa", "kind": "ally"},
-        {"id": "professor-x", "kind": "ally"}
-      ],
+      "related": [{"id": "krakoa", "kind": "ally"},{"id": "professor-x", "kind": "mentor"}],
       "titles": [],
       "placement": {
         "below": "zarathos"
@@ -25111,15 +24791,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "A neutralizer gun built by Forge and fired by a government agent took Storm's powers; she led the X-Men without them, by skill alone, for years of comics.",
         "ar": "سلبها سلاح تحييد صنعه فورج وأطلقه عميل حكومي قواها، فقادت المتحولين من دونها بمهارتها وحدها سنوات في القصص المصورة."
       },
-      "related": [
-        {"id": "forge", "kind": "love"},
-        {"id": "professor-x", "kind": "ally"},
-        {"id": "wolverine", "kind": "ally"},
-        {"id": "rogue", "kind": "ally"},
-        {"id": "kitty-pryde", "kind": "ally"},
-        {"id": "callisto", "kind": "enemy"},
-        {"id": "cyclops", "kind": "enemy"}
-      ],
+      "related": [{"id": "forge", "kind": "love"},{"id": "professor-x", "kind": "mentor"},{"id": "wolverine", "kind": "ally"},{"id": "rogue", "kind": "ally"},{"id": "kitty-pryde", "kind": "ally"},{"id": "callisto", "kind": "enemy"},{"id": "cyclops", "kind": "enemy"}],
       "titles": [
         "x-men-97"
       ],
@@ -25542,12 +25214,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Facing a Ragnarok that kept repeating, Thor hung himself from Yggdrasil, as Odin once had, and went further into the Runes than his father ever did. He came down the Rune King and cut off the gods who had been feeding on Asgard's deaths.",
         "ar": "حين واجه راغناروك يتكرّر بلا نهاية، علّق ثور نفسه على شجرة إغدراسيل كما فعل أودين من قبل، ومضى في علم الرونات أبعد مما مضى أبوه. فنزل ملكًا للرونات، وقطع الطريق على الآلهة التي كانت تقتات على موت أسغارد."
       },
-      "related": [
-        {"id": "loki", "kind": "family"},
-        {"id": "odin", "kind": "family"},
-        {"id": "beta-ray-bill", "kind": "ally"},
-        {"id": "surtur", "kind": "enemy"}
-      ],
+      "related": [{"id": "loki", "kind": "family"},{"id": "odin", "kind": "family"},{"id": "beta-ray-bill", "kind": "friend"},{"id": "surtur", "kind": "enemy"}],
       "titles": [],
       "placement": {
         "above": "ego"
@@ -25634,13 +25301,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "During Original Sin, Nick Fury whispered something to Thor and he could no longer lift Mjolnir. Stripped of the name for a time, he fought on with an axe, an Uru arm and a lot less certainty.",
         "ar": "خلال أحداث «الخطيئة الأولى» همس نيك فيوري بشيء في أذن ثور، فعجز عن رفع ميولنير. وتخلّى عن الاسم حينًا، وواصل القتال بفأس وذراع من الأورو ويقين أقلّ بكثير."
       },
-      "related": [
-        {"id": "odin", "kind": "family"},
-        {"id": "jane-foster", "kind": "love"},
-        {"id": "beta-ray-bill", "kind": "ally"},
-        {"id": "nick-fury", "kind": "enemy"},
-        {"id": "the-collector", "kind": "enemy"}
-      ],
+      "related": [{"id": "odin", "kind": "family"},{"id": "jane-foster", "kind": "love"},{"id": "beta-ray-bill", "kind": "friend"},{"id": "nick-fury", "kind": "enemy"},{"id": "the-collector", "kind": "enemy"}],
       "titles": [],
       "placement": {
         "below": "jane-foster"
@@ -26832,7 +26493,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "After Vision's death, Wanda's grief built him again out of her own magic inside the Hex around Westview, a husband with no memory of dying.",
         "ar": "بعد موت فيجن، أعاد حزنُ واندا بناءه من سحرها داخل الحاجز المحيط بويستفيو، زوجًا لا يتذكر أنه مات."
       },
-      "related": [{"id": "scarlet-witch", "kind": "love"},{"id": "wiccan", "kind": "family"},{"id": "speed", "kind": "family"},{"id": "darcy-lewis", "kind": "ally"},{"id": "agatha-harkness", "kind": "enemy"},{"id": "ultron", "kind": "family"}],
+      "related": [{"id": "scarlet-witch", "kind": "love"},{"id": "wiccan", "kind": "family"},{"id": "speed", "kind": "family"},{"id": "darcy-lewis", "kind": "ally"},{"id": "agatha-harkness", "kind": "enemy"},{"id": "ultron", "kind": "creator"},{"id": "ultron", "kind": "enemy"}],
       "titles": [
         "wandavision-s1"
       ],
@@ -26873,7 +26534,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "When the zombie plague spread, Vision could not be infected, but Wanda was. He could not cure her and would not kill her, so he kept her locked away and lured survivors in to feed her.",
         "ar": "حين انتشر وباء الزومبي لم يكن فيجن قابلًا للعدوى، لكن واندا أُصيبت. لم يستطع شفاءها ولم يرضَ بقتلها، فحبسها واستدرج الناجين ليطعمها."
       },
-      "related": [{"id": "scarlet-witch", "kind": "love"},{"id": "wasp", "kind": "enemy"},{"id": "black-panther", "kind": "enemy"},{"id": "ultron", "kind": "family"}],
+      "related": [{"id": "scarlet-witch", "kind": "love"},{"id": "wasp", "kind": "enemy"},{"id": "black-panther", "kind": "enemy"},{"id": "ultron", "kind": "creator"},{"id": "ultron", "kind": "enemy"}],
       "titles": [
         "what-if-s1"
       ],
@@ -27116,15 +26777,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "Taken in by Wakanda after Civil War, Bucky stayed frozen until Shuri could clear HYDRA's programming out of his head. The children there call him the White Wolf.",
         "ar": "آوته واكاندا بعد الحرب الأهلية، فبقي مجمّدًا حتى استطاعت شوري أن تمحو برمجة هايدرا من رأسه. وأطفال واكاندا يسمّونه الذئب الأبيض."
       },
-      "related": [
-        {"id": "black-panther", "kind": "ally"},
-        {"id": "shuri", "kind": "ally"},
-        {"id": "ayo", "kind": "ally"},
-        {"id": "okoye", "kind": "ally"},
-        {"id": "captain-america", "kind": "ally"},
-        {"id": "falcon", "kind": "ally"},
-        {"id": "zemo", "kind": "enemy"}
-      ],
+      "related": [{"id": "black-panther", "kind": "ally"},{"id": "shuri", "kind": "ally"},{"id": "ayo", "kind": "ally"},{"id": "okoye", "kind": "ally"},{"id": "captain-america", "kind": "friend"},{"id": "falcon", "kind": "ally"},{"id": "zemo", "kind": "enemy"}],
       "titles": [
         "black-panther",
         "avengers-infinity-war",

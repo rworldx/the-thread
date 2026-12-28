@@ -385,7 +385,12 @@
       "variant": "Variants",
       "team": "Team",
       "host": "Host",
-      "love": "Love interest"
+      "love": "Love interest",
+      "friend": "Friends",
+      "mentor": "Mentors",
+      "student": "Students",
+      "creator": "Created by",
+      "creation": "Creations"
     },
     "inThisTitle": "Characters in this title",
     "backToAll": "All characters",

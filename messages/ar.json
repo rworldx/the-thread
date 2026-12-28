@@ -385,7 +385,12 @@
       "variant": "نسخ",
       "team": "فريق",
       "host": "المضيف",
-      "love": "علاقة حب"
+      "love": "علاقة حب",
+      "friend": "أصدقاء",
+      "mentor": "معلّمون",
+      "student": "تلاميذ",
+      "creator": "من صنعه",
+      "creation": "صنائع"
     },
     "inThisTitle": "شخصيات هذا العمل",
     "backToAll": "كل الشخصيات",
