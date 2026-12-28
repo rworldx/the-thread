@@ -273,6 +273,22 @@ describe("C. the character corpus", () => {
     expect(shownCharacters).toHaveLength(allCharacters.length);
   });
 
+  it("C7b surprise cards show the same name and picture as the character's page", () => {
+    const file = JSON.parse(readFileSync("public/reveals.json", "utf8")) as {
+      titles: Record<string, { id: string | null; en: string; ar: string; image: string | null; baseImage: string | null }[]>;
+    };
+    for (const [title, list] of Object.entries(file.titles)) {
+      for (const r of list) {
+        if (!r.id) continue;
+        const c = characterOf(r.id);
+        const base = c?.performerOf ? (characterOf(c.performerOf.character)?.image ?? null) : null;
+        expect([r.en, r.ar, r.image, r.baseImage], `${title}: ${r.id}`).toEqual([
+          c?.nameEn, c?.nameAr, c?.image ?? null, base,
+        ]);
+      }
+    }
+  });
+
   it("C8 appearances are in release order", () => {
     /**
      * MEASURED AGAINST `releaseOrder`, not against a re-sort written here.

@@ -9,10 +9,13 @@
  * A reveal is a credit added after the title came out (`isReveal` in
  * content/build.ts), so this changes whenever the sync does.
  *
+ * It also copies each character's name and picture, so it goes stale when one
+ * of those changes. `npm run build` runs it first for that reason.
+ *
  *   npm run gen:reveals
  */
 
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { titles, byId, posterOf, isOut } from "../content/build";
 import { allCharacters, characterOf, revealedAppearancesOf, revealsIn } from "../lib/characters";
 
@@ -92,7 +95,10 @@ for (const c of allCharacters) {
 }
 
 const file: RevealsFile = { titles: out, characters, names };
-await writeFile(new URL("../public/reveals.json", import.meta.url), JSON.stringify(file) + "\n");
+const target = new URL("../public/reveals.json", import.meta.url);
+const next = JSON.stringify(file) + "\n";
+/* Every build runs this, so an unchanged file is left alone. */
+if ((await readFile(target, "utf8").catch(() => "")) !== next) await writeFile(target, next);
 console.log(
   `  wrote public/reveals.json — ${Object.keys(out).length} titles, ${Object.values(out).flat().length} reveals, ${Object.keys(characters).length} characters, fetched on tap only`,
 );

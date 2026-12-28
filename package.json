@@ -5,7 +5,7 @@
   "type": "module",
   "description": "What to watch before the thing you want to watch.",
   "scripts": {
-    "build": "next build",
+    "build": "tsx scripts/gen-reveals.ts && next build",
     "check:publishable": "tsx scripts/check-publishable.ts",
     "dev": "next dev",
     "gen:context": "tsx scripts/gen-context.ts",
