@@ -4228,12 +4228,16 @@ a:has(.portrait):focus-visible {
 }
 .cast-actor {
   display: block;
+  /* A surname longer than a phone's column (O'Shaughnessey) breaks instead
+     of running into the next actor. */
+  overflow-wrap: break-word;
   font-weight: 600;
   line-height: 1.25;
   margin-block-start: var(--space-2);
 }
 .cast-character {
   display: block;
+  overflow-wrap: break-word;
   font-size: var(--text-sm);
   color: var(--color-ink-soft);
   line-height: 1.3;
@@ -7750,9 +7754,11 @@ body > footer .footer-col a {
 }
 
 /* On a wide screen the director stands at the head of the same row as the
-   cast, under their own label, instead of alone on a row of their own. */
+   cast, under their own label, instead of alone on a row of their own. Only
+   when there is one: with no director or creator credited, the cast itself
+   landed in the narrow first column and its names ran over each other. */
 @media (min-width: 48rem) {
-  .cast-people {
+  .cast-people:has(> .authorship) {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
     column-gap: var(--space-5);
