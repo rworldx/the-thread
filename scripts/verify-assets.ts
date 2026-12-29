@@ -214,8 +214,15 @@ const isLocal = (url: string) => url.startsWith("/");
 const onDisk = (url: string) =>
   existsSync(new URL(`../public${url}`, import.meta.url));
 
+/* The same file by its full address, which `posterUrl` needs. A picture added
+   in this push is not on the live site until the push has been deployed, so
+   asking the live site failed the very run that added it. */
+const OWN = "https://the-thread-marvel.vercel.app";
+const localPath = (url: string) => (url.startsWith(`${OWN}/art/`) ? url.slice(OWN.length) : url);
+
 async function check(t: Target): Promise<number> {
-  if (isLocal(t.url)) return onDisk(t.url) ? 200 : 404;
+  const path = localPath(t.url);
+  if (isLocal(path)) return onDisk(path) ? 200 : 404;
   let status = await once(t);
   for (
     let attempt = 1;
