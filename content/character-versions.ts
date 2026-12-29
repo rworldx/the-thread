@@ -17429,6 +17429,224 @@ const drafts: Record<string, VersionDraft[]> = {
       }
     },
     {
+      "slug": "mark-85",
+      "affiliation": [
+        "Avengers (MCU)"
+      ],
+      "nameEn": "Iron Man (Mark 85)",
+      "nameAr": "الرجل الحديدي (مارك 85)",
+      "image": "/art/iron-man-mark-85.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "The strongest suit he built for the films",
+          "ar": "أقوى درع بناه في الأفلام"
+        },
+        {
+          "en": "Nanotech under solid armour plates",
+          "ar": "تقنية نانوية تحت صفائح صلبة"
+        },
+        {
+          "en": "Trades blows with Thanos",
+          "ar": "يتبادل الضربات مع ثانوس"
+        },
+        {
+          "en": "Takes in lightning and fires it back",
+          "ar": "يمتص البرق ويطلقه من جديد"
+        },
+        {
+          "en": "Shields made of hard light",
+          "ar": "دروع من الضوء الصلب"
+        },
+        {
+          "en": "Lasers in the fingertips",
+          "ar": "أشعة ليزر في أطراف الأصابع"
+        }
+      ],
+      "origin": {
+        "en": "Thanos tore the Mark 50 apart, so Tony spent the next five years building something that could take his punches. He wears it for the Avengers' trip through time.",
+        "ar": "مزّق ثانوس درع مارك 50، فأمضى توني السنوات الخمس التالية في بناء درع يتحمّل ضرباته. يرتديه في رحلة المنتقمين عبر الزمن."
+      },
+      "related": [{"id": "thanos", "kind": "enemy"},{"id": "ebony-maw", "kind": "enemy"},{"id": "pepper-potts", "kind": "love"},{"id": "morgan-stark", "kind": "family"},{"id": "spider-man", "kind": "student"},{"id": "war-machine", "kind": "friend"},{"id": "thor", "kind": "friend"},{"id": "hulk", "kind": "friend"},{"id": "captain-america", "kind": "ally"},{"id": "hawkeye", "kind": "ally"},{"id": "black-widow", "kind": "ally"},{"id": "ant-man", "kind": "ally"},{"id": "nebula", "kind": "ally"},{"id": "rocket", "kind": "ally"}],
+      "titles": [
+        "avengers-endgame"
+      ],
+      "placement": {
+        "below": "laufey"
+      }
+    },
+    {
+      "slug": "mark-50",
+      "affiliation": [
+        "Avengers (MCU)"
+      ],
+      "nameEn": "Iron Man (Mark 50)",
+      "nameAr": "الرجل الحديدي (مارك 50)",
+      "image": "/art/iron-man-mark-50.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "His first suit made of nanotech",
+          "ar": "أول درع له بتقنية نانوية"
+        },
+        {
+          "en": "Grows any weapon he thinks of",
+          "ar": "يشكّل أي سلاح يخطر له"
+        },
+        {
+          "en": "Repairs itself in mid-fight",
+          "ar": "يصلح نفسه وسط القتال"
+        },
+        {
+          "en": "Punches hard enough to stagger Cull Obsidian",
+          "ar": "لكمته تُرنّح كول أوبسيديان"
+        },
+        {
+          "en": "Flies into space",
+          "ar": "يطير إلى الفضاء"
+        },
+        {
+          "en": "Thanos can tear it with his hands",
+          "ar": "يستطيع ثانوس تمزيقه بيديه"
+        }
+      ],
+      "origin": {
+        "en": "The suit lives in a small case on Tony's chest and flows over him in seconds. He wears it when the Black Order lands in New York, and then follows them into space to face Thanos.",
+        "ar": "يسكن الدرع علبة صغيرة على صدر توني وينساب على جسده في ثوانٍ. يرتديه حين يهبط النظام الأسود في نيويورك، ثم يلاحقهم إلى الفضاء ليواجه ثانوس."
+      },
+      "related": [{"id": "thanos", "kind": "enemy"},{"id": "ebony-maw", "kind": "enemy"},{"id": "cull-obsidian", "kind": "enemy"},{"id": "friday", "kind": "creation"},{"id": "pepper-potts", "kind": "love"},{"id": "spider-man", "kind": "student"},{"id": "hulk", "kind": "friend"},{"id": "war-machine", "kind": "friend"},{"id": "doctor-strange", "kind": "ally"},{"id": "star-lord", "kind": "ally"},{"id": "nebula", "kind": "ally"}],
+      "titles": [
+        "avengers-infinity-war",
+        "avengers-endgame"
+      ],
+      "placement": {
+        "below": "phastos"
+      }
+    },
+    {
+      "slug": "mark-1",
+      "affiliation": [],
+      "nameEn": "Iron Man (Mark 1)",
+      "nameAr": "الرجل الحديدي (مارك 1)",
+      "image": "/art/iron-man-mark-1.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Bulletproof plates cut from missile casings",
+          "ar": "صفائح تصدّ الرصاص من أغلفة الصواريخ"
+        },
+        {
+          "en": "Punches through a metal door",
+          "ar": "يحطّم بابًا معدنيًا بلكمة"
+        },
+        {
+          "en": "A flamethrower on each wrist",
+          "ar": "قاذف لهب في كل معصم"
+        },
+        {
+          "en": "One small missile on the arm",
+          "ar": "صاروخ صغير واحد على الذراع"
+        },
+        {
+          "en": "Rockets good for a single jump",
+          "ar": "محركات تكفي لقفزة واحدة"
+        }
+      ],
+      "origin": {
+        "en": "Tony is held in a cave and told to build a missile. With Ho Yinsen's help he builds this instead, out of scrap from his own weapons, and walks out through the men who took him.",
+        "ar": "يُحتجز توني في كهف ويُؤمر ببناء صاروخ. لكنه يبني هذا الدرع بمساعدة هو ينسن من خردة أسلحته، ويخرج به من بين خاطفيه."
+      },
+      "related": [{"id": "raza", "kind": "enemy"},{"id": "obadiah-stane", "kind": "enemy"},{"id": "pepper-potts", "kind": "ally"},{"id": "war-machine", "kind": "friend"}],
+      "titles": [
+        "iron-man"
+      ],
+      "placement": {
+        "below": "triphammer"
+      }
+    },
+    {
+      "slug": "bleeding-edge",
+      "affiliation": [],
+      "nameEn": "Iron Man (Bleeding Edge Armor)",
+      "nameAr": "الرجل الحديدي (درع بليدينغ إيدج)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2f/Invincible_Iron_Man_Vol_2_25_Textless.jpg/revision/latest?cb=20140311005807",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The armour is stored inside his own body",
+          "ar": "الدرع مخزّن داخل جسده"
+        },
+        {
+          "en": "Forms any weapon, or plain clothes",
+          "ar": "يتخذ شكل أي سلاح أو ملابس عادية"
+        },
+        {
+          "en": "Heals itself while it has power",
+          "ar": "يرمّم نفسه ما دامت فيه طاقة"
+        },
+        {
+          "en": "Took blows from a Phoenix-powered Cyclops",
+          "ar": "تحمّل ضربات سايكلوبس بقوة العنقاء"
+        },
+        {
+          "en": "Resists telepaths",
+          "ar": "يقاوم التخاطر"
+        },
+        {
+          "en": "Sees all the way around him",
+          "ar": "يرى كل ما حوله"
+        }
+      ],
+      "origin": {
+        "en": "In the comics Tony rebuilds himself and his armour as one machine. It sits under his skin until he thinks of it, and runs on the reactor in his chest. Reed Richards helped him design it.",
+        "ar": "في القصص المصوّرة يعيد توني بناء نفسه ودرعه كآلة واحدة. يبقى الدرع تحت جلده حتى يستدعيه بفكرة، ويستمد طاقته من المفاعل في صدره. وقد ساعده ريد ريتشاردز في تصميمه."
+      },
+      "related": [{"id": "mister-fantastic", "kind": "ally"},{"id": "captain-america", "kind": "ally"},{"id": "thor", "kind": "friend"},{"id": "war-machine", "kind": "friend"},{"id": "pepper-potts", "kind": "love"},{"id": "cyclops", "kind": "enemy"},{"id": "magneto", "kind": "enemy"},{"id": "the-mandarin", "kind": "enemy"}],
+      "titles": [],
+      "placement": {
+        "below": "ajak"
+      }
+    },
+    {
+      "slug": "thorbuster",
+      "affiliation": [],
+      "nameEn": "Iron Man (Thorbuster Armor)",
+      "nameAr": "الرجل الحديدي (درع ثورباستر)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/eb/Iron_Man_Vol_3_64_Textless.jpg/revision/latest?cb=20170408202829",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Powered by a crystal from Asgard",
+          "ar": "يعمل ببلورة من أسغارد"
+        },
+        {
+          "en": "Stopped Mjolnir in mid-flight",
+          "ar": "أوقف ميولنير في الهواء"
+        },
+        {
+          "en": "Absorbs Asgardian energy",
+          "ar": "يمتص الطاقة الأسغاردية"
+        },
+        {
+          "en": "Repulsors that add force to each punch",
+          "ar": "أشعة دافعة تزيد قوة كل لكمة"
+        },
+        {
+          "en": "Almost nothing but Thor can break it",
+          "ar": "لا يكاد يكسره أحد غير ثور"
+        }
+      ],
+      "origin": {
+        "en": "Thor gave Tony an Asgardian crystal to study as clean energy. When Thor, then holding Odin's power, would not leave a war zone, Tony turned the gift into armour and fought him. Thor broke it.",
+        "ar": "أهدى ثور توني بلورة أسغاردية ليدرسها كمصدر طاقة نظيف. وحين رفض ثور، وهو يحمل قوة أودين يومها، مغادرة منطقة حرب، حوّل توني الهدية إلى درع وقاتله به. لكن ثور حطّمه."
+      },
+      "related": [{"id": "thor", "kind": "enemy"},{"id": "doctor-doom", "kind": "enemy"},{"id": "captain-america", "kind": "ally"}],
+      "titles": [],
+      "placement": {
+        "below": "titania"
+      }
+    },
+    {
       "slug": "superior-iron-man",
       "affiliation": [],
       "category": "villain",
@@ -22865,6 +23083,91 @@ const drafts: Record<string, VersionDraft[]> = {
       "titles": [],
       "placement": {
         "below": "spider-man-andrew"
+      }
+    },
+    {
+      "slug": "night-monkey",
+      "affiliation": [
+        "Avengers (MCU)"
+      ],
+      "nameEn": "Night Monkey",
+      "nameAr": "قرد الليل",
+      "image": "/art/spider-man-night-monkey.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Every spider power, in black",
+          "ar": "كل قدراته العنكبوتية، بالأسود"
+        },
+        {
+          "en": "Hard to see at night",
+          "ar": "تصعب رؤيته ليلًا"
+        },
+        {
+          "en": "Padded suit from S.H.I.E.L.D.",
+          "ar": "بدلة مبطّنة من شيلد"
+        },
+        {
+          "en": "Web-shooters, but no Stark technology",
+          "ar": "قاذفات شباك، بلا تقنية ستارك"
+        },
+        {
+          "en": "Goggles that flip up",
+          "ar": "نظارة تُرفع إلى الأعلى"
+        }
+      ],
+      "origin": {
+        "en": "Peter is on a school trip in Europe and cannot be seen there as Spider-Man, so Nick Fury has a plain black suit made for him. Ned tells everyone the masked man is a European hero called Night Monkey.",
+        "ar": "بيتر في رحلة مدرسية إلى أوروبا ولا يجوز أن يُرى هناك بزي سبايدر مان، فيأمر نيك فيوري بصنع بدلة سوداء بسيطة له. ويقول نيد للجميع إن المقنّع بطل أوروبي اسمه قرد الليل."
+      },
+      "related": [{"id": "ned-leeds", "kind": "friend"},{"id": "michelle-jones", "kind": "love"},{"id": "nick-fury", "kind": "ally"},{"id": "maria-hill", "kind": "ally"},{"id": "aunt-may", "kind": "family"},{"id": "mysterio", "kind": "enemy"},{"id": "molten-man", "kind": "enemy"}],
+      "titles": [
+        "spider-man-far-from-home"
+      ],
+      "placement": {
+        "below": "gwen-stacy"
+      }
+    },
+    {
+      "slug": "homemade-suit",
+      "affiliation": [],
+      "nameEn": "Spider-Man (Homemade Suit)",
+      "nameAr": "سبايدر مان (بدلة منزلية الصنع)",
+      "image": "/art/spider-man-homemade.jpg",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Every spider power, still untrained",
+          "ar": "كل قدراته العنكبوتية، وما زال بلا تدريب"
+        },
+        {
+          "en": "Web-shooters he built himself",
+          "ar": "قاذفات شباك صنعها بنفسه"
+        },
+        {
+          "en": "Goggles that calm his sharp senses",
+          "ar": "نظارة تهدّئ حواسه الحادة"
+        },
+        {
+          "en": "A hoodie: no armour and no gadgets",
+          "ar": "سترة بقلنسوة: لا درع ولا أدوات"
+        },
+        {
+          "en": "Lifts a fallen building off himself",
+          "ar": "يرفع عن نفسه مبنى منهارًا"
+        }
+      ],
+      "origin": {
+        "en": "Peter's first suit is a hoodie, long johns and goggles. Tony Stark swaps it for a better one, then takes that back, and Peter goes after the Vulture in the clothes he started with.",
+        "ar": "بدلة بيتر الأولى سترة بقلنسوة وملابس داخلية طويلة ونظارة. يستبدلها توني ستارك ببدلة أفضل ثم يستردها، فيلاحق بيتر فَلتشر بالملابس التي بدأ بها."
+      },
+      "related": [{"id": "iron-man", "kind": "mentor"},{"id": "vulture", "kind": "enemy"},{"id": "shocker", "kind": "enemy"},{"id": "ned-leeds", "kind": "friend"},{"id": "liz-allan", "kind": "love"},{"id": "aunt-may", "kind": "family"},{"id": "happy-hogan", "kind": "ally"}],
+      "titles": [
+        "captain-america-civil-war",
+        "spider-man-homecoming"
+      ],
+      "placement": {
+        "below": "bishop"
       }
     },
     {

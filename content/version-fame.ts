@@ -41,7 +41,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["juggernaut", ["venom/spider-man-3"]],
   ["sandman", ["mysterio/far-from-home"]],
   ["red-skull", ["storm/animated"]],
-  ["kraven", ["professor-x/logan", "iron-man/hulkbuster"]],
+  ["kraven", ["professor-x/logan", "iron-man/hulkbuster", "iron-man/mark-85", "iron-man/mark-50", "iron-man/mark-1", "spider-man/homemade-suit", "spider-man/night-monkey"]],
   ["ned-leeds", ["captain-america/worthy", "captain-america/old-steve-mcu"]],
   ["morbius", ["cosmic-cube/tesseract", "hulk/professor-hulk"]],
   [
@@ -203,7 +203,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["laufey", ["loki/frost-giant"]],
   ["wkabi", ["storm/mohawk"]],
   ["morgan-le-fay", ["spider-man/ultimate-universe", "spider-man/cosmic"]],
-  ["rhomann-dey", ["iron-man/extremis"]],
+  ["rhomann-dey", ["iron-man/extremis", "iron-man/bleeding-edge"]],
   ["stick", ["elsa-bloodstone/marvel-rivals"]],
   ["hogun", ["man-thing/ted"]],
   ["meredith-quill", ["dracula/blade-trinity"]],
@@ -437,7 +437,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ],
   ["scarecrow", ["amadeus-cho/brawn", "kingpin/ultimate"]],
   ["sage", ["mary-jane-watson/venom", "morph/exiles"]],
-  ["supergiant", ["iron-man/godkiller", "psylocke/captain-britain"]],
+  ["supergiant", ["iron-man/godkiller", "iron-man/thorbuster", "psylocke/captain-britain"]],
   ["barney-barton", ["janet-van-dyne/ultimate"]],
   [
     "the-stranger",
