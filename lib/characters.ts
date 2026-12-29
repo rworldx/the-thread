@@ -881,6 +881,25 @@ export const CHIPS = [
 
 export type ChipId = (typeof CHIPS)[number]["id"];
 
+/** What these actors are credited with in these titles, for a version who is
+    played by somebody else than their character (`playedBy`). */
+export function portrayalsBy(
+  actors: readonly string[],
+  titleIds: readonly string[],
+): Character["portrayals"] {
+  return titleIds.flatMap((titleId) => {
+    const t = titles.find((x) => x.id === titleId)!;
+    return castOf(titleId)
+      .filter((x) => actors.includes(x.actor))
+      .map((x) => ({
+        titleId,
+        actor: x.actor,
+        actorPhoto: x.actorPhoto,
+        voice: isVoice(x.character, t),
+      }));
+  });
+}
+
 /**
  * WHICH CHARACTER A CAST CREDIT PLAYS, among the characters a page shows.
  *

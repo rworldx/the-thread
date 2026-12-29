@@ -51,6 +51,7 @@ import {
   characterIdForCredit,
   characterOf,
 } from "@/lib/characters";
+import { versionsAloneIn } from "@/lib/versions";
 import { Trailers } from "@/app/components/trailers";
 import { Ratings } from "@/app/components/ratings";
 import { Gallery } from "@/app/components/gallery";
@@ -282,6 +283,8 @@ export default async function PathPage({ params }: Params) {
     present.flatMap((c) => (c.performerOf ? [c.performerOf.character] : [])),
   );
   const inThis = present.filter((c) => !replaced.has(c.id));
+  const alone = versionsAloneIn(target.id);
+  const people = inThis.length + alone.length;
 
   const episodes = episodesOf(target.id);
   // Everything `full` adds that `minimum` did not already require.
@@ -392,8 +395,8 @@ export default async function PathPage({ params }: Params) {
     ...(episodes.length > 0
       ? [{ id: "eps-heading", label: t("jump.episodes"), n: episodes.length }]
       : []),
-    ...(inThis.length > 0 || hasReveals
-      ? [{ id: "chars-heading", label: t("jump.characters"), n: inThis.length }]
+    ...(people > 0 || hasReveals
+      ? [{ id: "chars-heading", label: t("jump.characters"), n: people }]
       : []),
     ...(gallery.length > 1
       ? [{ id: "gallery-heading", label: t("jump.posters"), n: gallery.length }]
@@ -999,11 +1002,16 @@ export default async function PathPage({ params }: Params) {
                 })),
                 ...cast.map((c) => {
                   const id = characterIdForCredit(c, inThis);
+                  const version = alone.find((v) => v.actors.includes(c.actor));
                   return {
                     actor: c.actor,
                     character: c.character,
                     photo: c.actorPhoto,
-                    href: id ? `/${locale}/characters/${id}` : null,
+                    href: id
+                      ? `/${locale}/characters/${id}`
+                      : version
+                        ? `/${locale}/characters/${version.base}/${version.slug}`
+                        : null,
                   };
                 }),
               ]}
@@ -1204,7 +1212,7 @@ export default async function PathPage({ params }: Params) {
 
         {/* Characters, linked. The title page and the character page read the
             same relation from two directions, and C16 asserts they agree. */}
-        {(inThis.length > 0 || hasReveals) && (
+        {(people > 0 || hasReveals) && (
           <section className="title-section" aria-labelledby="chars-heading">
             <h2 id="chars-heading">{t("characters.inThisTitle")}</h2>
             {/* Circular, overlapping, and each one lifts clear of the row on
@@ -1238,6 +1246,22 @@ export default async function PathPage({ params }: Params) {
                     )}
                     <span className="face-stack-name">
                       {locale === "ar" ? c.nameAr : c.nameEn}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+              {alone.map((v) => (
+                <li key={`${v.base}/${v.slug}`}>
+                  <Link
+                    className="face-stack-item"
+                    href={`/${locale}/characters/${v.base}/${v.slug}`}
+                  >
+                    <Avatar
+                      src={v.as.image}
+                      name={locale === "ar" ? v.as.nameAr : v.as.nameEn}
+                    />
+                    <span className="face-stack-name">
+                      {locale === "ar" ? v.as.nameAr : v.as.nameEn}
                     </span>
                   </Link>
                 </li>

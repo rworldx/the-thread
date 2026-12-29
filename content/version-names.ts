@@ -65,7 +65,7 @@ export const VERSION_NAMES: Record<
   "ms-marvel": { person: ["Kamala Khan"] },
   mystique: { person: ["Raven Darkhölme"] },
   bishop: { person: ["Lucas Bishop"] },
-  bullseye: { person: ["Lester", "Bullseye"] },
+  bullseye: { person: ["Lester", "Bullseye"], only: { daredevil: ["Bullseye", "Dex"] } },
   clea: { person: [] },
   vulcan: { person: ["Gabriel Summers"] },
   "absorbing-man": { person: ["Carl Creel", "Absorbing Man"] },
@@ -216,7 +216,7 @@ export const VERSION_NAMES: Record<
   angel: { person: ["Warren Worthington III", "Angel"] },
   gambit: { person: ["Remy LeBeau", "Gambit"], also: { "new-sun": ["New Son"] } },
   nebula: { person: [] },
-  blade: { person: ["Eric Brooks"] },
+  blade: { person: ["Eric Brooks"], also: { ronin: ["Blade", "Spider Hero"] } },
   "nick-fury": {
     person: ["Nick Fury", "Nicholas J. Fury"],
     only: { "1602": ["Nick Fury"] },
@@ -230,7 +230,8 @@ export const VERSION_NAMES: Record<
   "jane-foster": { person: ["Mighty Thor"], only: { human: ["Jane Foster"] } },
   hercules: { person: ["Heracles"] },
   sabretooth: { person: ["Victor Creed"] },
-  echo: { person: ["Maya Lopez"] },
+  echo: { person: ["Maya Lopez"], also: { ronin: ["Echo"] } },
+  "red-guardian": { person: ["Alexei Shostakov", "Red Guardian"] },
   gladiator: { person: ["Kallark"] },
   hyperion: {
     person: [],

@@ -3556,6 +3556,24 @@ a:has(.portrait):focus-visible {
     margin-block-start: var(--space-2);
   }
 }
+/* On a tablet the chip follows the other name well into a narrow column, and a
+   panel hung from the chip ran past the page's edge. It hangs from the start
+   of the name line instead, still right under the chip. */
+@media (min-width: 48rem) and (max-width: 79.99rem) {
+  .char-alt-row:has(.version-menu) {
+    position: relative;
+  }
+  .version-menu {
+    position: static;
+  }
+  .version-menu > summary {
+    position: relative;
+  }
+  .version-menu-list {
+    inset-block-start: auto;
+    margin-block-start: var(--space-1);
+  }
+}
 /* THE GROUPS: forms, variants, their forms, other people. Each heading sticks to the top
    of the panel, over its own padding, so a long menu always says which group
    the rows in view belong to. The count sits in the ranks' column. */

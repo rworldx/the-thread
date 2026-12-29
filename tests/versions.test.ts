@@ -22,6 +22,7 @@ import {
   versionGap,
   versionRank,
   versionSortRank,
+  versionsAloneIn,
 } from "@/lib/versions";
 import { powerRankOf } from "@/lib/power";
 import {
@@ -602,10 +603,35 @@ describe("V. character versions", () => {
     /* The same body, powers and gear: a new title, another era of the same
        man, or the screen character retold. */
     expect(equal.sort()).toEqual([
+      "blade/ronin",
       "blue-marvel/mighty-avengers",
       "deadpool/king-deadpool",
+      "echo/ronin",
       "super-skrull/earths-mightiest-heroes",
       "vision/what-if",
+    ]);
+  });
+
+  it("V15 a version who is somebody else has their own actor", () => {
+    const actors = (id: string, slug: string) => [
+      ...new Set(asVersion(characterOf(id)!, versionOf(id, slug)!).portrayals.map((p) => p.actor)),
+    ];
+    expect(actors("super-skrull", "giah")).toEqual(["Emilia Clarke"]);
+    expect(actors("super-skrull", "gravik")).toEqual(["Kingsley Ben-Adir"]);
+    expect(actors("black-panther", "killmonger-what-if")).toEqual(["Michael B. Jordan"]);
+    expect(actors("prowler", "earth-42")).toEqual(["Jharrel Jerome"]);
+    /* A name in `playedBy` that no cast list has would show nobody. */
+    for (const [id, list] of Object.entries(SHOWN_VERSIONS))
+      for (const v of list)
+        if (!("existing" in v))
+          for (const a of v.playedBy ?? []) expect(actors(id, v.slug), `${id}/${v.slug}`).toContain(a);
+    expect(characterOf("super-skrull")!.appearances).not.toContain("secret-invasion-s1");
+    const alone = titles.flatMap((t) =>
+      versionsAloneIn(t.id).map((v) => `${t.id} ${v.base}/${v.slug}`),
+    );
+    expect(alone).toEqual([
+      "secret-invasion-s1 super-skrull/giah",
+      "secret-invasion-s1 super-skrull/gravik",
     ]);
   });
 

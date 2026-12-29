@@ -16,7 +16,13 @@ import {
 import { BORN_FROM, LOOKALIKES, NEVER_HELD, SAME_PERSON, SHARED_NAMES } from "@/content/shared-names";
 import { VERSION_TIES } from "@/content/version-ties";
 import { VERSION_ONLY } from "@/content/version-only";
-import { allCharacters, characterOf, revealedAppearancesOf, shownCharacters } from "@/lib/characters";
+import {
+  allCharacters,
+  characterOf,
+  portrayalsBy,
+  revealedAppearancesOf,
+  shownCharacters,
+} from "@/lib/characters";
 import { titles as allTitles } from "@/content/build";
 
 /** Every title id, in the order the corpus releases them. */
@@ -208,7 +214,9 @@ export function asVersion(base: Character, v: NewVersion): Character {
     image: v.image,
     artSource: "chosen",
     appearances,
-    portrayals: base.portrayals.filter((p) => titles.has(p.titleId)),
+    portrayals: v.playedBy
+      ? portrayalsBy(v.playedBy, appearances)
+      : base.portrayals.filter((p) => titles.has(p.titleId)),
   };
 }
 
@@ -225,6 +233,28 @@ export function revealedInForm(
   return revealedAppearancesOf(baseId).filter(
     (r) => v.titles.includes(r.titleId) && !base?.appearances.includes(r.titleId),
   );
+}
+
+/**
+ * VERSIONS WHO ARE IN A TITLE THEIR CHARACTER IS NOT IN, by their own actor:
+ * G'iah and Gravik in Secret Invasion, where Kl'rt never appears. The title's
+ * page shows them, since no character's card can stand for them there. A form
+ * whose character is in the title too stays out: the cast list must not say
+ * who is under the Prowler's mask.
+ */
+export function versionsAloneIn(
+  titleId: string,
+): { base: string; slug: string; actors: string[]; as: Character }[] {
+  return Object.entries(SHOWN_VERSIONS).flatMap(([base, list]) => {
+    const c = characterOf(base);
+    if (!c || c.appearances.includes(titleId)) return [];
+    return list.flatMap((v) => {
+      if (!isNew(v) || !v.playedBy || !v.titles.includes(titleId)) return [];
+      const as = asVersion(c, v);
+      if (!as.appearances.includes(titleId)) return [];
+      return [{ base, slug: v.slug, actors: v.playedBy, as }];
+    });
+  });
 }
 
 export interface SwitcherItem {

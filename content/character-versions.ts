@@ -88,6 +88,10 @@ const NewVersion = z
     origin: Bilingual,
     /** Title ids where this form is on screen. Empty: never on screen. */
     titles: z.array(z.string()).default([]),
+    /** WHO PLAYS IT, when that is not whoever plays the character: Gravik is
+        in the Super-Skrull's menu and is Kingsley Ben-Adir, not the actor
+        credited as anybody else there. Names as the cast lists them. */
+    playedBy: z.array(z.string().min(1)).min(1).optional(),
     /** Shown even though its only title is one of its person's surprises. The
         title itself still waits behind the spoiler switch on its page. */
     showDespiteSurprise: z.literal(true).optional(),
@@ -1703,6 +1707,41 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "above": "echo"
       }
+    },
+    {
+      "slug": "daredevil",
+      "group": "form",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Daredevil (Benjamin Poindexter)",
+      "nameAr": "ديرديفل (بنجامين بويندكستر)",
+      "image": "/art/bullseye-daredevil.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Never misses, whatever he throws",
+          "ar": "لا يخطئ هدفه مهما رمى"
+        },
+        {
+          "en": "Daredevil's suit and billy clubs",
+          "ar": "بدلة ديرديفل وعصاه"
+        },
+        {
+          "en": "FBI marksman's training",
+          "ar": "تدريب قنّاص في الإف بي آي"
+        },
+        {
+          "en": "Beat the real Daredevil in the suit",
+          "ar": "هزم ديرديفل الحقيقي وهو يرتدي بدلته"
+        }
+      ],
+      "origin": {
+        "en": "An FBI agent who never misses and barely holds himself together. In the third season of Daredevil, Kingpin gave him the red suit and sent him to ruin the hero's name. In the comics, Bullseye once wore it so long that he believed he was Daredevil.",
+        "ar": "عميل في الإف بي آي لا يخطئ هدفه وبالكاد يتماسك. في الموسم الثالث من «ديرديفل» أعطاه كينغ بن البدلة الحمراء وأرسله ليشوّه سمعة البطل. وفي القصص المصوّرة ارتداها بولزآي طويلًا حتى صدّق أنه ديرديفل."
+      },
+      "related": [{"id": "kingpin", "kind": "ally"}, {"id": "daredevil", "kind": "enemy"}, {"id": "karen-page", "kind": "enemy"}],
+      "titles": ["daredevil-s3"],
+      "placement": {"below": "bullseye"}
     },
   ],
   "clea": [
@@ -8552,6 +8591,43 @@ const drafts: Record<string, VersionDraft[]> = {
       "related": [{"id": "kraven", "kind": "enemy"},{"id": "kingpin", "kind": "enemy"},{"id": "the-maker", "kind": "enemy"},{"id": "harry-osborn", "kind": "love"},{"id": "george-stacy", "kind": "family"}]
     },
   ],
+  "red-guardian": [
+    {
+      "slug": "ronin",
+      "group": "form",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Ronin (Alexei Shostakov)",
+      "nameAr": "رونين (أليكسي شوستاكوف)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c2/Alexei_Shostakov_%28Earth-616%29_from_Widowmaker_Vol_1_1_002.jpg/revision/latest?cb=20180713185852",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Leads the Dark Ocean Society",
+          "ar": "يقود جمعية المحيط المظلم"
+        },
+        {
+          "en": "Master of the sword and close combat",
+          "ar": "بارع في السيف والقتال القريب"
+        },
+        {
+          "en": "His troops wear copied Soviet armour",
+          "ar": "جنوده يرتدون دروعًا سوفييتية منسوخة"
+        },
+        {
+          "en": "Spy training from the old KGB",
+          "ar": "تدريب جاسوسي من أيام الكي جي بي"
+        }
+      ],
+      "origin": {
+        "en": "The Black Widow's former husband came back from his years as the Red Guardian under a new mask. As Ronin he led the Dark Ocean Society and set out to hunt down spies, until Black Widow, Hawkeye and Mockingbird stopped him.",
+        "ar": "عاد زوج الأرملة السوداء السابق بقناع جديد بعد سنواته باسم الحارس الأحمر. قاد جمعية المحيط المظلم باسم رونين وانطلق يطارد الجواسيس، حتى أوقفته الأرملة السوداء وهوك آي وموكينغبيرد."
+      },
+      "related": [{"id": "black-widow", "kind": "enemy"}, {"id": "hawkeye", "kind": "enemy"}, {"id": "mockingbird", "kind": "enemy"}],
+      "titles": [],
+      "placement": {"above": "longshot"}
+    },
+  ],
   "hawkeye": [
     {
       "slug": "kate-bishop",
@@ -8566,8 +8642,8 @@ const drafts: Record<string, VersionDraft[]> = {
         "New Avengers"
       ],
       "category": "antihero",
-      "nameEn": "Ronin",
-      "nameAr": "رونين",
+      "nameEn": "Ronin (Clint Barton)",
+      "nameAr": "رونين (كلينت بارتون)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/1e/Clinton_Barton_%28Ronin%29_%28Earth-78149%29_from_Marvel_Strike_Force_001.jpg/revision/latest?cb=20240228103248",
       "species": "Human",
       "powers": [
@@ -8737,8 +8813,8 @@ const drafts: Record<string, VersionDraft[]> = {
       "slug": "goliath",
       "group": "form",
       "affiliation": ["Avengers"],
-      "nameEn": "Goliath",
-      "nameAr": "غولاياث",
+      "nameEn": "Goliath (Clint Barton)",
+      "nameAr": "غولاياث (كلينت بارتون)",
       "image": "/art/hawkeye-goliath.jpg",
       "species": "Human",
       "powers": [
@@ -10990,6 +11066,45 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ]
     },
+    {
+      "slug": "ronin",
+      "group": "form",
+      "affiliation": ["Avengers"],
+      "category": "hero",
+      "nameEn": "Ronin (Eric Brooks)",
+      "nameAr": "رونين (إريك بروكس)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/88/Eric_Brooks_%28Earth-616%29_from_Mighty_Avengers_Vol_2_4.INH_002.png/revision/latest?cb=20140121023841",
+      "species": "Dhampir",
+      "powers": [
+        {
+          "en": "A vampire's strength, speed and healing",
+          "ar": "قوة مصاص الدماء وسرعته والتئام جراحه"
+        },
+        {
+          "en": "Walks in daylight",
+          "ar": "يمشي في ضوء النهار"
+        },
+        {
+          "en": "Master swordsman",
+          "ar": "سيّد في القتال بالسيف"
+        },
+        {
+          "en": "Deep knowledge of magic and monsters",
+          "ar": "معرفة عميقة بالسحر والوحوش"
+        },
+        {
+          "en": "Nobody on the team knew his name",
+          "ar": "لم يعرف أحد في الفريق اسمه"
+        }
+      ],
+      "origin": {
+        "en": "Hunting the Deathwalkers, Blade had to stay hidden. He helped Luke Cage's Mighty Avengers in a cheap costume as Spider Hero, then put on the Ronin suit Hawkeye once wore, until the Deathwalkers found out who he was.",
+        "ar": "كان بليد يطارد سائري الموت واضطر إلى التخفّي. ساعد فريق لوك كيج من المنتقمين بزي رخيص باسم سبايدر هيرو، ثم ارتدى بدلة رونين التي لبسها هوك آي من قبل، إلى أن اكتشف سائرو الموت حقيقته."
+      },
+      "related": [{"id": "monica-rambeau", "kind": "ally"}, {"id": "luke-cage", "kind": "ally"}],
+      "titles": [],
+      "placement": {"above": "blade"}
+    },
   ],
   "nick-fury": [
     {
@@ -11852,6 +11967,41 @@ const drafts: Record<string, VersionDraft[]> = {
           "kind": "enemy"
         }
       ]
+    },
+    {
+      "slug": "ronin",
+      "group": "form",
+      "affiliation": ["Avengers", "New Avengers"],
+      "category": "hero",
+      "nameEn": "Ronin (Maya Lopez)",
+      "nameAr": "رونين (مايا لوبيز)",
+      "image": "/art/echo-ronin.jpg",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Copies any fighting move she sees",
+          "ar": "تقلّد أي حركة قتالية تراها"
+        },
+        {
+          "en": "Fights with two nunchaku and a katana",
+          "ar": "تقاتل بزوج من النانشاكو وسيف كاتانا"
+        },
+        {
+          "en": "Armour that hides who she is",
+          "ar": "درع يخفي هويتها تمامًا"
+        },
+        {
+          "en": "Slipped into the Yashida stronghold",
+          "ar": "تسللت إلى حصن عائلة ياشيدا"
+        }
+      ],
+      "origin": {
+        "en": "Daredevil could not join the New Avengers, so he sent them someone he trusted. Maya hunted the Hand in Japan as Ronin, a masked warrior with no master, and was the first to use the name. She later gave the armour to Clint Barton.",
+        "ar": "لم يستطع ديرديفل الانضمام إلى المنتقمين الجدد، فأرسل إليهم من يثق بها. طاردت مايا منظمة اليد في اليابان باسم رونين، محاربة مقنّعة لا سيّد لها، وكانت أول من حمل الاسم. ثم أهدت الدرع إلى كلينت بارتون."
+      },
+      "related": [{"id": "daredevil", "kind": "ally"}, {"id": "luke-cage", "kind": "ally"}, {"id": "hawkeye", "kind": "ally"}, {"id": "silver-samurai", "kind": "enemy"}],
+      "titles": [],
+      "placement": {"above": "echo"}
     },
   ],
   /* Kallark himself is the base, as Praetor. Kid Gladiator is his son and
@@ -13496,6 +13646,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "what-if-s1",
         "what-if-s2"
       ],
+      "playedBy": ["Michael B. Jordan"],
       "placement": {
         "below": "winter-soldier"
       },
@@ -17811,6 +17962,41 @@ const drafts: Record<string, VersionDraft[]> = {
         "above": "daemos"
       }
     },
+    {
+      "slug": "daredevil",
+      "group": "form",
+      "affiliation": [],
+      "category": "hero",
+      "nameEn": "Daredevil (Danny Rand)",
+      "nameAr": "ديرديفل (داني راند)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c3/Daniel_Rand_%28Earth-616%29_from_New_Avengers_Vol_1_22_0001.jpg/revision/latest?cb=20120201003556",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "Master of K'un-Lun's martial arts",
+          "ar": "بارع في فنون كون لون القتالية"
+        },
+        {
+          "en": "Chi that heals and strengthens him",
+          "ar": "طاقة تشي تشفيه وتقوّيه"
+        },
+        {
+          "en": "Hides the Iron Fist to keep his cover",
+          "ar": "يخفي القبضة الحديدية كي لا ينكشف"
+        },
+        {
+          "en": "Passes for Daredevil on the rooftops",
+          "ar": "يحسبه الجميع ديرديفل فوق الأسطح"
+        }
+      ],
+      "origin": {
+        "en": "With Matt Murdock in prison, accused of being Daredevil, Danny wore the red suit so the city would see Daredevil free and doubt the charge. He kept wearing it into the Civil War, fought on Captain America's side, and was arrested in it.",
+        "ar": "كان مات موردوك في السجن متهمًا بأنه ديرديفل، فارتدى داني البدلة الحمراء كي ترى المدينة ديرديفل حرًا وتشكّ في التهمة. ظل يرتديها في الحرب الأهلية وقاتل في صف كابتن أمريكا، واعتُقل وهو يلبسها."
+      },
+      "related": [{"id": "daredevil", "kind": "friend"}, {"id": "luke-cage", "kind": "friend"}, {"id": "captain-america", "kind": "ally"}, {"id": "iron-man", "kind": "enemy"}],
+      "titles": [],
+      "placement": {"below": "iron-fist"}
+    },
   ],
   "iron-man": [
     {
@@ -20850,6 +21036,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "spider-man-across-the-spider-verse",
         "spider-man-beyond-the-spider-verse"
       ],
+      "playedBy": ["Jharrel Jerome"],
       "placement": {
         "above": "punisher"
       },
@@ -23221,6 +23408,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "titles": [
         "secret-invasion-s1"
       ],
+      "playedBy": ["Emilia Clarke"],
       "placement": {
         "above": "sam-alexander"
       },
@@ -23266,6 +23454,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "titles": [
         "secret-invasion-s1"
       ],
+      "playedBy": ["Kingsley Ben-Adir"],
       "placement": {
         "above": "wonder-man"
       },

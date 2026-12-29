@@ -6059,20 +6059,16 @@ const supporting: CharacterDraft[] = [
     id: "super-skrull",
     nameEn: "Super-Skrull",
     nameAr: "السوبر سكرَل",
-    /**
-     * G'IAH IS THE MCU'S SUPER-SKRULL. Kl'rt is the comics one; the show ends
-     * with G'iah taking the Harvest and carrying the powers of a dozen
-     * Avengers at once, which is the same idea by a different name. She is
-     * credited as "G'iah", so the alias is what derives the appearance —
-     * nothing here is hand-listed.
-     */
-    aliases: ["Super-Skrull", "Kl'rt", "Klrt", "G'iah", "Giah"],
+    /* KL'RT ONLY. G'iah and Gravik carry the same idea in Secret Invasion and
+       are other people: each has a page of their own in this menu, with their
+       own actor (`playedBy`). Her name used to be an alias here. */
+    aliases: ["Super-Skrull", "Kl'rt", "Klrt"],
     /* ANTIVILLAIN. The Skrulls are refugees whose world was eaten. He fights for a people with nowhere to go. */
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
     alsoIn: ["the-super-hero-squad-show"],
     category: "antivillain",
     affiliation: ["Skrull", "Guardians of the Galaxy"],
-    universe: ["mcu"],
+    universe: ["animation"],
     species: "Skrull",
     powers: [
       {

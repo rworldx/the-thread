@@ -233,7 +233,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["dreykov", ["ikaris/comics"]],
   ["shatterstar", ["deadpool/headpool"]],
   ["hulkling", ["sam-alexander/ultimate-spider-man"]],
-  ["shadow-king", ["monica-rambeau/spectrum", "super-skrull/gravik"]],
+  ["shadow-king", ["monica-rambeau/spectrum", "super-skrull/gravik", "bullseye/daredevil"]],
   ["ares", ["venom/king-in-black", "ultron/age-of-ultron"]],
   ["namora", ["iron-fist/immortal-iron-fist"]],
   ["bastion", ["storm/queen-of-wakanda", "modok/animated-series"]],
@@ -593,7 +593,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "starfox/knave-of-hearts", "gamora/infinity", "storm/bloodstorm",
     ],
   ],
-  ["adam-x", ["falcon/ultimate", "blade/blade-knight"]],
+  ["adam-x", ["falcon/ultimate", "blade/blade-knight", "echo/ronin", "iron-fist/daredevil"]],
   ["stacy-x", ["wiccan/demiurge"]],
   ["talisman", ["storm/hadari-yao"]],
   [
@@ -613,7 +613,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
     ],
   ],
   ["floor", ["hank-pym/wasp"]],
-  ["unus", ["black-knight/sir-percy", "wonder-man/masters-of-evil"]],
+  ["unus", ["black-knight/sir-percy", "wonder-man/masters-of-evil", "blade/ronin", "red-guardian/ronin"]],
   [
     "shaper-of-worlds",
     [

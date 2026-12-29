@@ -551,4 +551,8 @@ export const VERSION_TIES: string[][] = [
     "spider-man/spider-carnage",
     "wolverine/horseman-death",
   ],
+  ["bullseye/dark-avengers", "echo/ronin"],
+  ["black-panther/ultimate", "blade/ronin"],
+  ["red-guardian/ronin", "hawkeye/ronin"],
+  ["hawkeye/ultimate", "bullseye/daredevil"],
 ];

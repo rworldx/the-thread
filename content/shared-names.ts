@@ -10,8 +10,9 @@
  * are on his own page too. The first entry a person has in a list is the one
  * shown for them.
  *
- * Only names a reader knows them by. Somebody who wore the suit for an issue
- * or two (Blade as Ronin, Danny Rand as Daredevil) would only look misplaced.
+ * Somebody who wore the name for a while (Blade as Ronin, Danny Rand as
+ * Daredevil) is listed by that version, never by their own card: "Blade" alone
+ * under Ronin says nothing about why he is there.
  *
  * The people already under "Other people" in a character's menu
  * (content/character-versions.ts) are such a list by themselves, and are only
@@ -75,7 +76,8 @@ export const SHARED_NAMES: [name: string, holders: string[]][] = [
   ["Captain Britain", ["captain-britain", "psylocke/captain-britain"]],
   ["Psylocke", ["psylocke", "kwannon"]],
   ["Wolverine", ["wolverine", "x-23/wolverine", "x-23", "daken", "gwen-stacy/wolverine"]],
-  ["Daredevil", ["daredevil", "elektra"]],
+  ["Daredevil", ["daredevil", "elektra", "bullseye/daredevil", "iron-fist/daredevil"]],
+  ["Ronin", ["hawkeye/ronin", "echo/ronin", "red-guardian/ronin", "blade/ronin"]],
   ["Bullseye", ["bullseye", "lady-bullseye"]],
   ["Silver Surfer", ["silver-surfer", "shalla-bal"]],
   ["The Fallen One", ["the-fallen-one", "silver-surfer/fallen-one"]],
