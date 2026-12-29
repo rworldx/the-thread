@@ -42,7 +42,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["sandman", ["mysterio/far-from-home"]],
   ["red-skull", ["storm/animated"]],
   ["kraven", ["professor-x/logan"]],
-  ["ned-leeds", ["captain-america/worthy"]],
+  ["ned-leeds", ["captain-america/worthy", "captain-america/old-steve-mcu"]],
   ["morbius", ["cosmic-cube/tesseract", "hulk/professor-hulk"]],
   [
     "hiro-hamada",
@@ -50,7 +50,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
       "vulture/homecoming", "morbius/morbius-film", "sandman/spider-man-3",
     ],
   ],
-  ["hela", ["electro/amazing-spider-man-2", "vision/westview-vision"]],
+  ["hela", ["electro/amazing-spider-man-2", "vision/westview-vision", "hulk/hulkbuster"]],
   ["rhino", ["ms-marvel/mcu", "x-23/logan"]],
   ["adam-warlock", ["moon-knight/marc-spector"]],
   ["okoye", ["lizard/the-amazing-spider-man"]],

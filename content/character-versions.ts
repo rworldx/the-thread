@@ -13675,6 +13675,47 @@ const drafts: Record<string, VersionDraft[]> = {
       ]
     },
     {
+      "slug": "old-steve-mcu",
+      "affiliation": [
+        "Avengers (MCU)",
+        "Super-soldiers"
+      ],
+      "nameEn": "Old Steve Rogers (MCU)",
+      "nameAr": "ستيف روجرز العجوز (عالم مارفل السينمائي)",
+      "image": "/art/captain-america-old-mcu.jpg",
+      "category": "hero",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The super-soldier serum, slowed by age",
+          "ar": "مصل الجندي الخارق وقد أبطأه العمر"
+        },
+        {
+          "en": "A lifetime of war and command behind him",
+          "ar": "خبرة عمر كامل من الحرب والقيادة"
+        },
+        {
+          "en": "Still knows whom to trust with the shield",
+          "ar": "ما زال يعرف من يستحق الدرع"
+        },
+        {
+          "en": "Retired: his fighting days are over",
+          "ar": "متقاعد، انتهت أيام قتاله"
+        }
+      ],
+      "origin": {
+        "en": "Steve went back in time to return the Infinity Stones, and stayed to live the life he had missed. He came back an old man and handed his shield to Sam Wilson.",
+        "ar": "عاد ستيف بالزمن ليعيد أحجار اللانهاية إلى أماكنها، ثم بقي هناك ليعيش الحياة التي فاتته. ورجع رجلًا عجوزًا وسلّم درعه إلى سام ويلسون."
+      },
+      "related": [{"id": "peggy-carter", "kind": "love"},{"id": "captain-america-sam-wilson", "kind": "friend"},{"id": "falcon", "kind": "friend"},{"id": "winter-soldier", "kind": "friend"},{"id": "hulk", "kind": "ally"}],
+      "titles": [
+        "avengers-endgame"
+      ],
+      "placement": {
+        "below": "pepper-potts"
+      }
+    },
+    {
       "slug": "old-man",
       "nameEn": "Old Man Steve",
       "nameAr": "ستيف العجوز",
@@ -16812,6 +16853,54 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "maestro",
       "existing": "maestro"
+    },
+    {
+      "slug": "hulkbuster",
+      "affiliation": [
+        "Avengers (MCU)"
+      ],
+      "nameEn": "Bruce Banner in the Hulkbuster",
+      "nameAr": "بروس بانر في درع الهالك باستر",
+      "image": "/art/hulk-hulkbuster.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Tony Stark's armour, built to hold the Hulk",
+          "ar": "درع من صنع توني ستارك لكبح هالك"
+        },
+        {
+          "en": "Strength made to match the Hulk's own",
+          "ar": "قوة صُممت لتضاهي قوة هالك"
+        },
+        {
+          "en": "Repulsors that cut through Outriders",
+          "ar": "أشعة دافعة تحصد الأوترايدرز"
+        },
+        {
+          "en": "Flies on thrusters, and leaps like the Hulk",
+          "ar": "يطير بالدافعات ويقفز مثل هالك"
+        },
+        {
+          "en": "Beat Cull Obsidian with one arm torn off",
+          "ar": "هزم كول أوبسيديان بعد أن خسر ذراع الدرع"
+        },
+        {
+          "en": "Banner's own mind at the controls",
+          "ar": "عقل بانر نفسه خلف أجهزة التحكم"
+        }
+      ],
+      "origin": {
+        "en": "When Thanos came for the Mind Stone, the Hulk refused to come out. Banner climbed into the second Hulkbuster, the armour Tony Stark had built to stop him, and fought in it for Wakanda.",
+        "ar": "حين جاء ثانوس طالبًا حجر العقل، رفض هالك أن يظهر، فارتدى بانر الهالك باستر الثاني، وهو الدرع الذي بناه توني ستارك لإيقافه، وقاتل به دفاعًا عن واكاندا."
+      },
+      "related": [{"id": "iron-man", "kind": "friend"},{"id": "thor", "kind": "friend"},{"id": "black-widow", "kind": "love"},{"id": "captain-america", "kind": "ally"},{"id": "war-machine", "kind": "ally"},{"id": "okoye", "kind": "ally"},{"id": "vision", "kind": "ally"},{"id": "cull-obsidian", "kind": "enemy"},{"id": "thanos", "kind": "enemy"}],
+      "titles": [
+        "avengers-infinity-war",
+        "avengers-endgame"
+      ],
+      "placement": {
+        "below": "black-swan"
+      }
     },
     {
       "slug": "grey-hulk",
