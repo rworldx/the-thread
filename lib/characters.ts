@@ -643,9 +643,14 @@ const byId = new Map(allCharacters.map((c) => [c.id, c]));
  * missing from the film she fights in.
  */
 export function namesKnownCharacter(credit: string): boolean {
+  return idsInCredit(credit).length > 0;
+}
+
+/** Everyone a credit string names: one voice actor's credit can be several. */
+export function idsInCredit(credit: string): string[] {
   const segs = segments(credit);
   const segSet = new Set(segs);
-  return segs.some((s) => matchesFor(s).some((id) => creditAllows(id, segSet)));
+  return [...new Set(segs.flatMap((s) => matchesFor(s).filter((id) => creditAllows(id, segSet))))];
 }
 
 export function characterOf(id: string): Character | undefined {

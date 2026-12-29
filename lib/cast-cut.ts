@@ -38,3 +38,39 @@ export function castCut<T extends Credit>(
       (knows(c.character) && (kind === "movie" || had.has(`${c.name}\n${c.character}`))),
   );
 }
+
+/**
+ * A CHARACTER'S ONLY TITLE DOES NOT GO QUIETLY.
+ *
+ * TMDB is edited by hand, and an edit that removes or rewords one credit can
+ * empty a character's page. The corpus tests then stop the whole sync over it,
+ * so a day of prices and pictures waits on one name. When the credit that went
+ * was the only title its character had, the stored one stays and the sync says
+ * so. Somebody then reads it and decides: a `notIn` where TMDB was right, an
+ * alias where the credit was only reworded.
+ *
+ * `only` answers for a credit: whose single title is this? One voice actor's
+ * credit can be two characters', and nobody else is in the answer: their
+ * credits come and go as TMDB says.
+ */
+export function keepOnlyTitle<T extends { actor: string; character: string }>(
+  cast: readonly T[],
+  stored: readonly T[],
+  only: (credit: T) => readonly string[],
+): { cast: T[]; kept: { ids: string[]; credit: T; now: string | null }[] } {
+  const key = (c: T) => `${c.actor}\n${c.character}`;
+  const before = new Set(stored.map(key));
+  const out = [...cast];
+  const kept: { ids: string[]; credit: T; now: string | null }[] = [];
+  for (const credit of stored) {
+    const ids = only(credit).filter((id) => !out.some((c) => only(c).includes(id)));
+    if (ids.length === 0) continue;
+    /* The same actor under new words is the same credit, so it is replaced and
+       not listed twice. A row that was already there is another role. */
+    const i = out.findIndex((c) => c.actor === credit.actor && !before.has(key(c)));
+    kept.push({ ids, credit, now: out[i]?.character ?? null });
+    if (i < 0) out.push(credit);
+    else out[i] = credit;
+  }
+  return { cast: out, kept };
+}

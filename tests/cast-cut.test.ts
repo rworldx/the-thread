@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { castCut } from "@/lib/cast-cut";
+import { castCut, keepOnlyTitle } from "@/lib/cast-cut";
 
 /** `n` extras, then the one the test is about. */
 const billed = (n: number, last: { name: string; character: string }) => [
@@ -37,5 +37,35 @@ describe("CC. the cast cut", () => {
     const stan = { name: "Stan Lee", character: "Security Guard" };
     for (const kind of ["movie", "tv"] as const)
       expect(castCut(billed(100, stan), { ...rules, kind })).toContain(stan);
+  });
+});
+
+describe("CC. a character's only title", () => {
+  const was = { actor: "Jonathan Harris", character: "Miles Warren / The Professor (voice)" };
+  const other = { actor: "Ed Asner", character: "J. Jonah Jameson (voice)" };
+  const only = (c: { character: string }) => (c.character.includes("Miles Warren") ? ["jackal"] : []);
+
+  it("CC5 stays when TMDB drops the credit, and is reported", () => {
+    const r = keepOnlyTitle([other], [other, was], only);
+    expect(r.cast).toEqual([other, was]);
+    expect(r.kept).toEqual([{ ids: ["jackal"], credit: was, now: null }]);
+  });
+
+  it("CC6 replaces the same actor's reworded credit, and says what it says now", () => {
+    const now = { actor: was.actor, character: "The Professor (voice)" };
+    const r = keepOnlyTitle([now, other], [was, other], only);
+    expect(r.cast).toEqual([was, other]);
+    expect(r.kept[0]?.now).toBe("The Professor (voice)");
+  });
+
+  it("CC7 leaves another role by the same actor alone", () => {
+    const role = { actor: was.actor, character: "Narrator (voice)" };
+    expect(keepOnlyTitle([role], [role, was], only).cast).toEqual([role, was]);
+  });
+
+  it("CC8 does nothing while the character is still credited, or has other titles", () => {
+    const recast = { actor: "Somebody New", character: "Miles Warren" };
+    expect(keepOnlyTitle([recast], [was], only)).toEqual({ cast: [recast], kept: [] });
+    expect(keepOnlyTitle([other], [other, was], () => [])).toEqual({ cast: [other], kept: [] });
   });
 });
