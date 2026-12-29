@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useId, useRef } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { Avatar } from "@/app/components/avatar";
 import { chooseVersion } from "@/lib/version-choice";
 
@@ -23,9 +23,17 @@ import { chooseVersion } from "@/lib/version-choice";
  * forms, variants, the variants' own forms, other people. A group with nobody
  * in it is not drawn.
  *
+ * A LONG MENU SHOWS ONE GROUP AT A TIME. Spider-Man has 32 rows, and the last
+ * group began four screens down. Past eight rows the headings become a row of
+ * buttons, and the menu opens on the group that holds the page being read.
+ * Every link is still in the page; the other groups are only hidden.
+ *
  * Closes when you leave it, and when the page changes under it: a native
  * <details> does neither on its own (see settings-dismiss.tsx).
  */
+/** The most rows a menu has before its groups become buttons. */
+const LONG = 8;
+
 export function VersionPicker({
   label,
   count,
@@ -61,6 +69,24 @@ export function VersionPicker({
   const headId = useId();
   const pathname = usePathname();
   const current = items.find((i) => i.current) ?? items[0]!;
+  const shown = groups.filter((g) => items.some((i) => i.group === g.id));
+  const filtered = items.length > LONG && shown.length > 1;
+  /* The choice belongs to the page it was made on: the next page opens on
+     its own group. */
+  const [picked, setPicked] = useState({ on: pathname, group: "" });
+  const open =
+    picked.on === pathname && picked.group ? picked.group : (current.group ?? shown[0]?.id);
+  const listRef = useRef<HTMLUListElement>(null);
+
+  const pick = (group: string) => {
+    setPicked({ on: pathname, group });
+    /* The new group starts at its first row, and the buttons stay where the
+       finger is: back up only as far as where they stick. */
+    const list = listRef.current;
+    const first = list?.firstElementChild;
+    if (list && first instanceof HTMLElement)
+      list.scrollTop = Math.min(list.scrollTop, first.offsetTop + first.offsetHeight);
+  };
 
   useEffect(() => {
     ref.current?.removeAttribute("open");
@@ -124,16 +150,44 @@ export function VersionPicker({
         <span className="version-menu-count">{count}</span>
         <span className="settings-caret" aria-hidden="true" />
       </summary>
-      <ul className="version-menu-list" role="list">
+      <ul
+        ref={listRef}
+        className="version-menu-list"
+        role="list"
+        data-filtered={filtered || undefined}
+      >
         {items.filter((i) => !i.group).map(row)}
-        {groups.map((g) => {
+        {filtered && (
+          <li className="version-menu-filter">
+            {shown.map((g) => (
+              <button
+                key={g.id}
+                type="button"
+                aria-pressed={g.id === open}
+                aria-controls={`${headId}-${g.id}-rows`}
+                onClick={() => pick(g.id)}
+              >
+                <span>{g.name}</span>
+                <span className="version-menu-size tabular">
+                  {items.filter((i) => i.group === g.id).length}
+                </span>
+              </button>
+            ))}
+          </li>
+        )}
+        {shown.map((g) => {
           const own = items.filter((i) => i.group === g.id);
-          if (!own.length) return null;
           return (
-            <li key={g.id} className="version-menu-group">
+            <li
+              key={g.id}
+              id={`${headId}-${g.id}-rows`}
+              className="version-menu-group"
+              hidden={filtered && g.id !== open}
+            >
               {/* Not a heading: the page's outline is the character's, and a
-                  menu does not add to it. The list is named by it instead. */}
-              <div id={`${headId}-${g.id}`} className="version-menu-head">
+                  menu does not add to it. The list is named by it instead,
+                  also when the button above says it and it is not drawn. */}
+              <div id={`${headId}-${g.id}`} className="version-menu-head" hidden={filtered}>
                 <span>{g.name}</span>
                 <span className="version-menu-size tabular">{own.length}</span>
               </div>

@@ -3514,6 +3514,8 @@ a:has(.portrait):focus-visible {
   inset-block-start: calc(100% + var(--space-1));
   inset-inline-start: 0;
   inline-size: min(22rem, calc(100vw - 2 * var(--space-4)));
+  /* The name line it hangs from is set larger, for a title. */
+  font-size: 1rem;
   line-height: 1.4;
   margin: 0;
   padding: var(--space-2);
@@ -3598,6 +3600,62 @@ a:has(.portrait):focus-visible {
   color: var(--color-ink);
   font-size: var(--text-sm);
   font-weight: 600;
+}
+.version-menu-group[hidden],
+.version-menu-head[hidden] {
+  display: none;
+}
+/* THE GROUPS AS BUTTONS, in a long menu. Two columns, so the counts line up
+   and four names fit a 320px phone; they stay on top while the rows scroll. */
+.version-menu-list[data-filtered] {
+  scroll-padding-block-start: 7.5rem;
+}
+.version-menu-filter {
+  position: sticky;
+  inset-block-start: calc(-1 * var(--space-2));
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-1);
+  padding-block: var(--space-2);
+  border-block-end: 1px solid var(--color-hairline);
+  background: var(--color-surface-2);
+}
+.version-menu-filter ~ .version-menu-group {
+  margin-block-start: 0;
+}
+.version-menu-filter button {
+  display: flex;
+  align-items: center;
+  column-gap: var(--space-2);
+  min-block-size: 44px;
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  background: none;
+  color: var(--color-ink-soft);
+  font: inherit;
+  font-size: var(--text-sm);
+  line-height: 1.25;
+  text-align: start;
+  cursor: pointer;
+}
+.version-menu-filter button:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+.version-menu-filter button:hover {
+  color: var(--color-ink);
+  border-color: var(--color-hairline);
+}
+.version-menu-filter button[aria-pressed="true"] {
+  background: var(--color-elevated);
+  border-color: var(--color-ink-faint);
+  color: var(--color-ink);
+  font-weight: 600;
+}
+.version-menu-filter button:focus-visible {
+  outline: 2px solid var(--color-red);
+  outline-offset: -2px;
 }
 .version-menu-size {
   color: var(--color-ink-soft);
