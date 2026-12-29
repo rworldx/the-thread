@@ -16860,7 +16860,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "Avengers (MCU)"
       ],
       "nameEn": "Bruce Banner in the Hulkbuster",
-      "nameAr": "بروس بانر في درع الهالك باستر",
+      "nameAr": "بروس بانر في درع الهالكباستر",
       "image": "/art/hulk-hulkbuster.jpg",
       "species": "Human",
       "powers": [
@@ -16891,7 +16891,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "When Thanos came for the Mind Stone, the Hulk refused to come out. Banner climbed into the second Hulkbuster, the armour Tony Stark had built to stop him, and fought in it for Wakanda.",
-        "ar": "حين جاء ثانوس طالبًا حجر العقل، رفض هالك أن يظهر، فارتدى بانر الهالك باستر الثاني، وهو الدرع الذي بناه توني ستارك لإيقافه، وقاتل به دفاعًا عن واكاندا."
+        "ar": "حين جاء ثانوس طالبًا حجر العقل، رفض هالك أن يظهر، فارتدى بانر الهالكباستر الثاني، وهو الدرع الذي بناه توني ستارك لإيقافه، وقاتل به دفاعًا عن واكاندا."
       },
       "related": [{"id": "iron-man", "kind": "friend"},{"id": "thor", "kind": "friend"},{"id": "black-widow", "kind": "love"},{"id": "captain-america", "kind": "ally"},{"id": "war-machine", "kind": "ally"},{"id": "okoye", "kind": "ally"},{"id": "vision", "kind": "ally"},{"id": "cull-obsidian", "kind": "enemy"},{"id": "thanos", "kind": "enemy"}],
       "titles": [
@@ -17381,6 +17381,53 @@ const drafts: Record<string, VersionDraft[]> = {
     },
   ],
   "iron-man": [
+    {
+      "slug": "hulkbuster",
+      "affiliation": [
+        "Avengers (MCU)"
+      ],
+      "nameEn": "Hulkbuster Iron Man",
+      "nameAr": "الرجل الحديدي في درع الهالكباستر",
+      "image": "/art/iron-man-hulkbuster.jpg",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Strength built to match the Hulk's",
+          "ar": "قوة صُممت لتضاهي قوة هالك"
+        },
+        {
+          "en": "Eleven arc reactors in one suit",
+          "ar": "أحد عشر مفاعل آرك في درع واحد"
+        },
+        {
+          "en": "Repulsors that hold the Hulk back",
+          "ar": "أشعة دافعة تصدّ هالك"
+        },
+        {
+          "en": "Swaps broken parts in mid-fight",
+          "ar": "يستبدل القطع المكسورة وسط القتال"
+        },
+        {
+          "en": "Flies, but slower than his other suits",
+          "ar": "يطير، لكن أبطأ من دروعه الأخرى"
+        },
+        {
+          "en": "Knocked the Hulk out, once he had calmed",
+          "ar": "أفقد هالك وعيه بعد أن هدأ"
+        }
+      ],
+      "origin": {
+        "en": "Tony built this giant suit, with Bruce Banner's help, for one job: stopping the Hulk. In the film he wears it when Wanda's magic sets the Hulk loose on a city, and in the comics he has fought the Hulk in several Hulkbusters.",
+        "ar": "بنى توني هذا الدرع العملاق بمساعدة بروس بانر لغرض واحد هو إيقاف هالك. في الفيلم يرتديه حين يُطلق سحر واندا هالك على مدينة، وفي القصص المصوّرة واجه هالك بأكثر من درع هالكباستر."
+      },
+      "related": [{"id": "hulk", "kind": "enemy"},{"id": "veronica", "kind": "creation"},{"id": "scarlet-witch", "kind": "enemy"},{"id": "ultron", "kind": "creation"},{"id": "ultron", "kind": "enemy"},{"id": "pepper-potts", "kind": "love"},{"id": "war-machine", "kind": "friend"},{"id": "thor", "kind": "friend"},{"id": "captain-america", "kind": "ally"},{"id": "black-widow", "kind": "ally"},{"id": "hawkeye", "kind": "ally"}],
+      "titles": [
+        "avengers-age-of-ultron"
+      ],
+      "placement": {
+        "below": "black-swan"
+      }
+    },
     {
       "slug": "superior-iron-man",
       "affiliation": [],

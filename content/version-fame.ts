@@ -41,7 +41,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["juggernaut", ["venom/spider-man-3"]],
   ["sandman", ["mysterio/far-from-home"]],
   ["red-skull", ["storm/animated"]],
-  ["kraven", ["professor-x/logan"]],
+  ["kraven", ["professor-x/logan", "iron-man/hulkbuster"]],
   ["ned-leeds", ["captain-america/worthy", "captain-america/old-steve-mcu"]],
   ["morbius", ["cosmic-cube/tesseract", "hulk/professor-hulk"]],
   [
