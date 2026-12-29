@@ -43,6 +43,13 @@ const FAMILY: [category: string, id: RegExp][] = [
   ["x-men", /x-men|deadpool|generation-x|marvel-anime-wolverine/],
   ["fantastic-four", /fantastic-four/],
   ["defenders", /^(echo-|daredevil-born-again|the-punisher-one-last-kill)/],
+  /* The studio, until it closed in 2019: it made the Netflix shows, and Legion
+     and The Gifted with Fox. The shows that carry its name again since 2024
+     are made by Marvel Studios. */
+  [
+    "marvel-tv",
+    /^(legion|the-gifted|(daredevil|jessica-jones|luke-cage|iron-fist|the-defenders|the-punisher)-s[0-9])$/,
+  ],
 ];
 
 /**

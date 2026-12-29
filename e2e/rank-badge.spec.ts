@@ -25,10 +25,12 @@ test.describe("the Strongest badge", () => {
     /* "Storm" matches three — Ororo, and the Storm siblings by alias. Their
        badges must be corpus ranks, so they are not the sequence 1, 2, 3 that
        counting the rows would produce. */
-    /* The grid is client-rendered, and `allInnerTexts` does not auto-wait —
+    /* The grid is client-rendered, and `allTextContents` does not auto-wait —
        reading it straight after `goto` returns an empty array. */
     await expect(badges.first()).toBeVisible();
-    const shown = await badges.allInnerTexts();
+    /* Text content, not inner text: a card off screen is not rendered, and its
+       empty text read as 0. */
+    const shown = await badges.allTextContents();
     const nums = shown.map(Number);
     expect(nums.every(Number.isInteger)).toBe(true);
     expect(nums).not.toEqual(nums.map((_, i) => i + 1));

@@ -32,6 +32,10 @@ describe("categories", () => {
     }
     expect(of("what-if-s1")).toEqual(["animated", "mcu"]);
     expect(of("modok-s1")).toEqual(["animated", "marvel-tv"]);
+    expect(of("legion")).toEqual(["x-men", "marvel-tv"]);
+    for (const t of titles.filter((x) => x.universe === "defenders"))
+      expect(categoriesOf(t), t.id).toEqual(["defenders", "marvel-tv"]);
+    expect(of("daredevil-born-again-s1")).not.toContain("marvel-tv");
     expect(of("your-friendly-neighborhood-spider-man")).toEqual(["animated", "mcu", "spider-verse"]);
   });
 
@@ -56,12 +60,12 @@ describe("categories", () => {
   });
 
   it("a universe page and its button hold what /projects offers under the name", () => {
-    for (const c of ["spider-verse", "x-men", "fantastic-four", "defenders"] as const) {
+    for (const c of ["spider-verse", "x-men", "fantastic-four", "defenders", "marvel-tv"] as const) {
       const page = [...membersOf(c), ...moreOf(c).flatMap((g) => g.list)].map((t) => t.id);
       const projects = titles.filter((t) => categoriesOf(t).includes(c)).map((t) => t.id);
       expect(page.sort(), c).toEqual(projects.sort());
     }
-    for (const c of ["mcu", "marvel-tv", "legacy"] as const) expect(moreOf(c), c).toEqual([]);
+    for (const c of ["mcu", "legacy"] as const) expect(moreOf(c), c).toEqual([]);
   });
 
   it("Animation's page and button hold every animated title", () => {

@@ -748,7 +748,8 @@
       "x-men": "More X-Men",
       "fantastic-four": "More Fantastic Four",
       "defenders": "The story goes on",
-      "animation": "More animation"
+      "animation": "More animation",
+      "marvel-tv": "More Marvel Television"
     },
     "moreElsewhere": "{n, plural, one {# title} other {# titles}} in other universes",
     "moreInMcu": "{n, plural, one {# title} other {# titles}} in the MCU",

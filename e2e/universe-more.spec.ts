@@ -8,6 +8,7 @@ const PAGES: [path: string, find: string, n: number][] = [
   ["spider-verse/release/timeline", "your-friendly-neighborhood-spider-man", 19],
   ["defenders", "the-punisher-one-last-kill", 5],
   ["animation", "spider-man-into-the-spider-verse", 14],
+  ["marvel-tv", "legion", 15],
 ];
 
 test.describe("a family's titles from other universes", () => {
@@ -30,7 +31,7 @@ test.describe("a family's titles from other universes", () => {
   test("the panel fits a small phone", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 700 });
     for (const locale of ["en", "ar"])
-      for (const id of ["spider-verse", "x-men", "fantastic-four", "defenders", "animation"]) {
+      for (const id of ["spider-verse", "x-men", "fantastic-four", "defenders", "animation", "marvel-tv"]) {
         await page.goto(`/${locale}/universes/${id}`);
         const button = page.locator(".collection-more > summary");
         await expect(button).toBeVisible();
@@ -43,7 +44,7 @@ test.describe("a family's titles from other universes", () => {
   });
 
   test("a universe with nothing missing has no button", async ({ page }) => {
-    for (const id of ["mcu", "marvel-tv", "legacy"]) {
+    for (const id of ["mcu", "legacy"]) {
       await page.goto(`/en/universes/${id}`);
       await expect(page.locator(".collection-more")).toHaveCount(0);
     }
