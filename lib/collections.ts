@@ -1,3 +1,4 @@
+import { categoriesOf } from "@/lib/categories";
 import type { TitleSource } from "@/content/schema";
 import { titles, posterOf } from "@/content/build";
 import { releaseOrder } from "@/lib/graph";
@@ -162,6 +163,21 @@ export function orderedMembers(c: Collection, order: Order): TitleSource[] {
     if (story) return story;
   }
   return releaseOrder(membersOf(c));
+}
+
+/**
+ * THE REST OF THE FAMILY, by the universe each part is in. These pages are split
+ * by who made a title, so First Steps is under the MCU and not under Fox's
+ * Fantastic Four, and a reader who came for it found three older films. The
+ * same titles /projects offers under the family's name.
+ */
+export function moreOf(c: Collection): { from: Collection; list: TitleSource[] }[] {
+  return COLLECTIONS.filter((from) => from !== c)
+    .map((from) => ({
+      from,
+      list: releaseOrder(membersOf(from).filter((t) => categoriesOf(t).includes(c))),
+    }))
+    .filter((g) => g.list.length > 0);
 }
 
 /** Does this collection offer the story toggle at all? */

@@ -4242,6 +4242,15 @@ a:has(.portrait):focus-visible {
   color: var(--color-ink-soft);
   line-height: 1.3;
 }
+/* A cartoon's actor can have twelve parts, which made one card eleven lines
+   tall. The photo's viewer names them all. */
+.cast-starring .cast-character {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  overflow: hidden;
+}
 
 .char-chip-list {
   list-style: none;
@@ -7250,6 +7259,7 @@ body > footer .footer-col a {
 }
 .gateway-name {
   font-family: var(--font-display);
+  font-weight: 700;
   font-size: var(--text-xl);
   line-height: 1.1;
   letter-spacing: -0.02em;
@@ -7257,6 +7267,8 @@ body > footer .footer-col a {
 /* Arabic display type is never tracked negative: the joins carry the word and
    tightening them is what breaks it. */
 .gateway-name:lang(ar) {
+  font-family: var(--font-ar-display);
+  line-height: 1.4;
   letter-spacing: normal;
 }
 .gateway-lede {
@@ -7519,6 +7531,83 @@ body > footer .footer-col a {
 .collapsible-more > summary:hover {
   color: var(--color-ink);
   border-color: var(--color-ink-faint);
+}
+/* Whose universe it was, beside its name: "X-Men Fox". Sized from the name, so
+   it is the smaller word in a page title and on a card alike. */
+.universe-studio {
+  margin-inline-start: 0.15em;
+  font-size: max(0.5em, var(--text-sm));
+  font-weight: 500;
+  letter-spacing: normal;
+  white-space: nowrap;
+  opacity: 0.72;
+}
+/* Arabic letters are smaller for the same size. */
+.universe-studio:lang(ar) {
+  font-size: max(0.55em, var(--text-base));
+}
+
+/* The rest of a family, from other universes, folded under its own list. A
+   panel and not a chip: it is the way to the film half the readers came for. */
+.collection-more {
+  margin-block-start: var(--space-6);
+}
+.collection-more > summary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--space-3);
+  max-inline-size: 32rem;
+  padding: var(--space-3);
+  border-radius: var(--radius-media);
+}
+/* The arrow's own margin: turned 45 degrees, it is wider than its box. */
+.collection-more > summary::after {
+  margin-inline: var(--space-1);
+}
+.more-peek {
+  display: flex;
+  isolation: isolate;
+}
+.more-peek .poster {
+  position: relative;
+  inline-size: 3rem;
+  border-radius: var(--radius-badge);
+  box-shadow: 0 0 0 2px var(--color-surface);
+}
+.more-peek .poster + .poster {
+  margin-inline-start: -1.25rem;
+}
+/* The first in front: it is the one most readers want. */
+.more-peek .poster:nth-child(1) {
+  z-index: 2;
+}
+.more-peek .poster:nth-child(2) {
+  z-index: 1;
+}
+.more-name {
+  display: block;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-lg);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.more-name:lang(ar) {
+  font-family: var(--font-ar-display);
+  line-height: 1.4;
+  letter-spacing: normal;
+}
+.more-count {
+  display: block;
+  color: var(--color-ink-soft);
+  margin-block-start: var(--space-1);
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+.collection-more h2 {
+  margin-block: var(--space-5) var(--space-3);
+  font-size: var(--text-lg);
 }
 
 

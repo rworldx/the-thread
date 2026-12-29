@@ -1,3 +1,4 @@
+import { UniverseName } from "@/app/components/universe-name";
 import { RANKED_COUNT } from "@/lib/versions";
 import Link from "next/link";
 import { imageSources } from "@/image-loader";
@@ -443,7 +444,7 @@ export default async function Home({
                     </span>
                     <span className="universe-slide-body">
                       <span className="universe-slide-name">
-                        {t(`universes.name.${id}`)}
+                        <UniverseName id={id} t={t} />
                       </span>
                       <span className="universe-slide-count">
                         <bdi>{t("projects.count", { n: own.length })}</bdi>

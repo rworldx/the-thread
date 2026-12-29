@@ -1,3 +1,4 @@
+import { studioOf, UniverseName } from "@/app/components/universe-name";
 import { IntentLink } from "@/app/components/intent-link";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -8,6 +9,7 @@ import {
   hasStoryOrder,
   isCollection,
   membersOf,
+  moreOf,
   orderedMembers,
   type Collection,
   type Order,
@@ -96,7 +98,9 @@ async function baseMetadata({ params }: Params) {
   const { locale, id } = await params;
   if (!isCollection(id)) return { title: "Not found" };
   const t = await getTranslations({ locale });
-  return { title: t("universes.name" + `.${id}`) };
+  const studio = studioOf(id);
+  const name = t("universes.name" + `.${id}`);
+  return { title: studio ? `${name} (${t(`universes.studio.${studio}`)})` : name };
 }
 
 export default async function CollectionPage({ params }: Params) {
@@ -111,6 +115,8 @@ export default async function CollectionPage({ params }: Params) {
      404ing: the data can arrive later and the link should keep working. */
   const order: Order = readOpts(opts).order === "story" && hasStoryOrder(id) ? "story" : "release";
   const list = orderedMembers(id, order);
+  const more = moreOf(id);
+  const rest = more.flatMap((g) => g.list);
   const base = `/${locale}/universes/${id}`;
   const Back = id === "mcu" ? Link : BackLink;
   const href = (o: Order, v: View) => (o === "release" && v === "posters" ? base : `${base}/${o}/${v}`);
@@ -127,7 +133,9 @@ export default async function CollectionPage({ params }: Params) {
       </p>
 
       <header className="page-head">
-        <h1>{t(`universes.name.${id}`)}</h1>
+        <h1>
+          <UniverseName id={id} t={t} />
+        </h1>
         <p className="page-lede">{t(`universes.bridge.${id}`)}</p>
         <p className="page-meta">
           <bdi>
@@ -206,6 +214,35 @@ export default async function CollectionPage({ params }: Params) {
       ) : (
         <PosterGrid list={list} locale={locale} m={msg} />
       )}
+
+      {/* Not numbered: these are not next in this list, they are in others. */}
+      {more.length > 0 && (
+        <details className="collapsible-more collection-more">
+          {/* Three of the posters inside, so it shows what it holds: a reader
+              looking for First Steps sees First Steps before pressing. */}
+          <summary>
+            <span className="more-peek" aria-hidden="true">
+              {rest.slice(0, 3).map((x) => (
+                <Poster key={x.id} title={x} posterPath={posterOf(x.id)} size="panel" locale={locale} />
+              ))}
+            </span>
+            <span className="more-words">
+              <span className="more-name">{t(`universes.more.${id}`)}</span>
+              <span className="more-count">
+                {t(more.every((g) => g.from === "mcu") ? "universes.moreInMcu" : "universes.moreElsewhere", {
+                  n: rest.length,
+                })}
+              </span>
+            </span>
+          </summary>
+          {more.map((g) => (
+            <section key={g.from} aria-labelledby={`more-${g.from}`}>
+              <h2 id={`more-${g.from}`}>{t(`universes.name.${g.from}`)}</h2>
+              <PosterGrid list={g.list} locale={locale} m={msg} numbered={false} />
+            </section>
+          ))}
+        </details>
+      )}
     </main>
   );
 }
@@ -221,10 +258,12 @@ function PosterGrid({
   list,
   locale,
   m,
+  numbered = true,
 }: {
   list: TitleSource[];
   locale: string;
   m: UiMessages;
+  numbered?: boolean;
 }) {
   return (
     <ol className="collection-grid" role="list">
@@ -243,9 +282,11 @@ function PosterGrid({
                 {!released && (
                   <SoonSlip overlay label={m.upcoming} {...soonOf(x.releaseDate, locale, m)} />
                 )}
-                <span className="tile-index tabular" aria-hidden="true">
-                  {i + 1}
-                </span>
+                {numbered && (
+                  <span className="tile-index tabular" aria-hidden="true">
+                    {i + 1}
+                  </span>
+                )}
               </span>
               <span className="project-title">
                 <bdi lang="en">{x.titleEn}</bdi>

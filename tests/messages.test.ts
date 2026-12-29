@@ -1,7 +1,8 @@
+import { studioOf } from "@/app/components/universe-name";
 import { describe, expect, it } from "vitest";
 import en from "@/messages/en.json";
 import ar from "@/messages/ar.json";
-import { COLLECTIONS } from "@/lib/collections";
+import { COLLECTIONS, moreOf } from "@/lib/collections";
 import { Universe } from "@/content/schema";
 import { CharacterCategory, RelationKind } from "@/content/character-schema";
 import { allCharacters } from "@/lib/characters";
@@ -68,6 +69,8 @@ function dynamicKeys(): string[] {
 
   for (const id of COLLECTIONS) {
     keys.push(`universes.name.${id}`, `universes.bridge.${id}`);
+    if (studioOf(id)) keys.push(`universes.studio.${id}`);
+    if (moreOf(id).length > 0) keys.push(`universes.more.${id}`);
   }
   for (const u of Universe.options) keys.push(`universe.name.${u}`);
   for (const s of sagaGroups(titles)) keys.push(`saga.${s.saga}`);

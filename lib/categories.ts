@@ -22,22 +22,31 @@ export function categoryOf(t: { id: string; universe: string; type: string }): s
 }
 
 /**
- * A SPIDER-MAN TITLE, wherever it was made. Spider-Verse is the one category a
- * reader means as "everything Spider-Man": Sony's own line, but also the MCU
- * trilogy, the animated films and series, and the 1970s live action. Spider-
- * Woman is her own character and stays out. Matched on the id, which names the
- * character for every one of them.
+ * WHOSE STORY A TITLE IS, wherever it was made. A reader who picks Fantastic
+ * Four means First Steps as much as the Fox films, and one who picks
+ * Spider-Verse means everything Spider-Man. Matched on the id, which names the
+ * characters for every one of them.
+ *
+ * Who stays out: Spider-Woman is her own character. Mutant X is not the X-Men,
+ * and Doomsday, where both teams appear, is an Avengers film. The old Daredevil
+ * and Punisher films are other versions, not the Netflix story; Echo, Born Again
+ * and One Last Kill carry that one on.
  */
-const SPIDER_MAN = /spider-man|spidey|spider-verse|spider-noir/;
+const FAMILY: [category: string, id: RegExp][] = [
+  ["spider-verse", /spider-man|spidey|spider-verse|spider-noir/],
+  ["x-men", /x-men|deadpool|generation-x|marvel-anime-wolverine/],
+  ["fantastic-four", /fantastic-four/],
+  ["defenders", /^(echo-|daredevil-born-again|the-punisher-one-last-kill)/],
+];
 
 /**
- * Every category a title answers to: its own first, then Spider-Verse for a
- * Spider-Man title filed elsewhere. Homecoming is still MCU, Into the
- * Spider-Verse still Animated; both also turn up under Spider-Verse.
+ * Every category a title answers to: its own first, then the family it belongs
+ * to when it is filed elsewhere. Homecoming is still MCU, Into the Spider-Verse
+ * still Animated; both also turn up under Spider-Verse.
  */
 export function categoriesOf(t: { id: string; universe: string; type: string }): string[] {
   const own = categoryOf(t);
-  return own !== "spider-verse" && SPIDER_MAN.test(t.id) ? [own, "spider-verse"] : [own];
+  return [own, ...FAMILY.filter(([c, id]) => c !== own && id.test(t.id)).map(([c]) => c)];
 }
 
 /** The order the categories are offered in, wherever they are offered. */

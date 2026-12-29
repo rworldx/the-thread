@@ -46,6 +46,9 @@ test.describe("the versions menu", () => {
 
   test("works by keyboard", async ({ page }) => {
     await page.goto("/ar/characters/storm");
+    /* `press` does not wait to be seen, as `click` does, and the page is
+       hidden until its content has streamed in: the key went nowhere. */
+    await expect(page.locator(open)).toBeVisible();
     await page.locator(open).press("Enter");
     const second = page.locator(".version-menu-filter button").nth(1);
     /* The menu opens before the page's script has loaded; the buttons need it. */
@@ -55,6 +58,21 @@ test.describe("the versions menu", () => {
     }).toPass();
     await page.keyboard.press("Tab");
     await expect(page.locator(rows).first()).toBeFocused();
+  });
+
+  test("opened before the script loads, it stays open", async ({ page }) => {
+    await page.route(/\/_next\/static\/.*\.js/, async (route) => {
+      await new Promise((r) => setTimeout(r, 1200));
+      await route.continue();
+    });
+    await page.goto("/en/characters/storm", { waitUntil: "commit" });
+    await page.locator(open).click();
+    const second = page.locator(".version-menu-filter button").nth(1);
+    await expect(async () => {
+      await second.click({ timeout: 500 });
+      await expect(second).toHaveAttribute("aria-pressed", "true", { timeout: 300 });
+    }).toPass({ timeout: 15000 });
+    await expect(page.locator(".version-menu")).toHaveAttribute("open", "");
   });
 
   test("a short menu keeps its headings and has no buttons", async ({ page }) => {

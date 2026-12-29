@@ -503,7 +503,7 @@
       "cosmic-entities": "Cosmic entities",
       "daily-bugle": "Daily Bugle",
       "defenders": "Defenders",
-      "defenders-netflix": "Defenders (Netflix)",
+      "defenders-netflix": "Defenders",
       "elders-of-the-universe": "Elders of the Universe",
       "eternals": "Eternals",
       "fantastic-four": "Fantastic Four",
@@ -737,6 +737,20 @@
     "viewLabel": "View",
     "viewPosters": "Posters",
     "viewTimeline": "Timeline",
+    "studio": {
+      "x-men": "Fox",
+      "fantastic-four": "Fox",
+      "spider-verse": "Sony",
+      "defenders": "Netflix"
+    },
+    "more": {
+      "spider-verse": "More Spider-Man",
+      "x-men": "More X-Men",
+      "fantastic-four": "More Fantastic Four",
+      "defenders": "The story goes on"
+    },
+    "moreElsewhere": "{n, plural, one {# title} other {# titles}} in other universes",
+    "moreInMcu": "{n, plural, one {# title} other {# titles}} in the MCU",
     "spoilerTitle": "Story order spoils things.",
     "spoilerBody": "A post-credits scene is written to surprise you at the end of one film and pay off in the next. Sorting by when events happen puts several of them before the films they were made to sell. Release order does not do this, which is why it is the default.",
     "name": {

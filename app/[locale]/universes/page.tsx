@@ -1,3 +1,4 @@
+import { UniverseName } from "@/app/components/universe-name";
 import Link from "next/link";
 import { imageSources } from "@/image-loader";
 import { SafeImage } from "@/app/components/safe-image";
@@ -115,7 +116,7 @@ export default async function UniversesPage({
                   </span>
                   <span className="gateway-body">
                     <span className="gateway-name">
-                      {t(`universes.name.${id}`)}
+                      <UniverseName id={id} t={t} />
                     </span>
                     <span className="gateway-lede">
                       {t(`universes.bridge.${id}`)}

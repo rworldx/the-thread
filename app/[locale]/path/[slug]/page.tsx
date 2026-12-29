@@ -51,6 +51,7 @@ import {
   characterIdForCredit,
   characterOf,
 } from "@/lib/characters";
+import { mergeCast } from "@/lib/cast";
 import { versionsAloneIn } from "@/lib/versions";
 import { Trailers } from "@/app/components/trailers";
 import { Ratings } from "@/app/components/ratings";
@@ -256,8 +257,9 @@ export default async function PathPage({ params }: Params) {
   const backdrop = backdropOf(target.id);
   const gallery = postersOf(target.id);
   /* The cast as announced. A credit added after release is a surprise and
-     lives behind the spoiler switch in Characters, not in this list. */
-  const cast = shownCastOf(target.id);
+     lives behind the spoiler switch in Characters, not in this list. An
+     actor credited twice is one entry with both roles. */
+  const cast = mergeCast(shownCastOf(target.id));
   const hasReveals = hasReveals_(target.id);
   const authors = authorsOf(target.id);
   const stone = stoneIntroducedBy(target.id);
@@ -1001,7 +1003,8 @@ export default async function PathPage({ params }: Params) {
                   href: null,
                 })),
                 ...cast.map((c) => {
-                  const id = characterIdForCredit(c, inThis);
+                  const id =
+                    c.credits.map((x) => characterIdForCredit(x, inThis)).find(Boolean) ?? null;
                   const version = alone.find((v) => v.actors.includes(c.actor));
                   return {
                     actor: c.actor,
@@ -1062,7 +1065,7 @@ export default async function PathPage({ params }: Params) {
                     <ul className="cast-rail" role="list" data-shown="2 rows">
                       {cast.map((c, i) => (
                         <li
-                          key={`${c.actor}-${c.character}`}
+                          key={c.actor}
                           className="cast-credit"
                         >
                           {/* A press opens the photo large, with the way on to the

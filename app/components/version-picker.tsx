@@ -88,7 +88,12 @@ export function VersionPicker({
       list.scrollTop = Math.min(list.scrollTop, first.offsetTop + first.offsetHeight);
   };
 
+  /* Only when the page changes: on the first run it shut a menu the reader had
+     opened while the script was still loading. */
+  const seenOn = useRef(pathname);
   useEffect(() => {
+    if (seenOn.current === pathname) return;
+    seenOn.current = pathname;
     ref.current?.removeAttribute("open");
   }, [pathname]);
 
