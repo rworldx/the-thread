@@ -491,6 +491,62 @@ async function youtubeLive(key: string): Promise<boolean> {
   }
 }
 
+/**
+ * A show's shorts, out of its "Specials". Everything the parent record says
+ * about ITSELF (its scores, trailer, cast, where it streams) is left out: it is
+ * true of the show and not of the shorts.
+ */
+async function fetchSpecials(
+  t: TitleSource,
+  id: number,
+  blank: SyncedFields,
+): Promise<SyncedFields> {
+  const [show, zero] = await Promise.all([
+    tmdb<{ genres?: { name: string }[]; backdrop_path: string | null }>(`/tv/${id}`),
+    tmdb<
+      Omit<SeasonDetail, "episodes"> & {
+        poster_path: string | null;
+        episodes: (SeasonDetail["episodes"][number] & {
+          air_date: string | null;
+          guest_stars?: { name: string; character?: string; profile_path?: string | null }[];
+        })[];
+      }
+    >(`/tv/${id}/season/0`),
+  ]);
+  const wanted = new Set(t.specials);
+  const eps = (zero?.episodes ?? []).filter((e) => wanted.has(e.episode_number));
+  if (!zero || eps.length !== wanted.size)
+    throw new Error(`${t.id}: TMDB has ${eps.length} of its ${wanted.size} specials`);
+  const cast = new Map<string, CastCredit>();
+  for (const g of eps.flatMap((e) => e.guest_stars ?? []))
+    if (g.character?.trim())
+      cast.set(g.name + g.character, {
+        actor: g.name,
+        actorPhoto: g.profile_path ?? null,
+        character: g.character.trim(),
+      });
+  const minutes = eps.reduce((n, e) => n + (e.runtime ?? 0), 0);
+  return {
+    ...blank,
+    tmdbId: id,
+    tmdbType: "tv",
+    releaseDate: eps.map((e) => e.air_date ?? "").filter(Boolean).sort()[0] ?? t.releaseDate,
+    runtimeMin: minutes > 0 ? minutes : null,
+    episodes: eps.map((e, i) => ({
+      season: 1,
+      number: i + 1,
+      name: e.name ?? "",
+      still: e.still_path ?? null,
+      runtime: e.runtime || null,
+    })),
+    posterPath: zero.poster_path,
+    posterTint: zero.poster_path ? await dominantColor(zero.poster_path) : NEUTRAL_TINT,
+    backdrop: show?.backdrop_path ?? null,
+    cast: [...cast.values()],
+    genres: (show?.genres ?? []).map((g) => g.name),
+  };
+}
+
 async function fetchOne(t: TitleSource): Promise<SyncedFields> {
   const resolved = await resolveId(t);
   const blank: SyncedFields = {
@@ -523,6 +579,7 @@ async function fetchOne(t: TitleSource): Promise<SyncedFields> {
   if (!resolved) return blank;
 
   const { id, kind } = resolved;
+  if (t.specials.length > 0) return fetchSpecials(t, id, blank);
   /**
    * ONE request for the detail plus images, videos, credits, external ids and
    * providers. `include_image_language=en,null` keeps the gallery from coming

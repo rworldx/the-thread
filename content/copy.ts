@@ -974,4 +974,180 @@ export const spoilerSafe: Record<string, Line> = {
     en: "A younger team, built around Kamala Khan and Squirrel Girl.",
     ar: "فريق أصغر سنًا، يتمحور حول كمالا خان وسكويرل غيرل.",
   },
+  "silver-surfer-1998": {
+    en: "A herald turns on his master and goes looking for the home he gave up.",
+    ar: "رسول يتمرد على سيده، ويمضي باحثًا عن الوطن الذي ضحّى به.",
+  },
+  "phineas-and-ferb-mission-marvel": {
+    en: "Four heroes lose their powers, and two inventive brothers try to get them back.",
+    ar: "أربعة أبطال يفقدون قواهم، وأخوان مخترعان يحاولان إعادتها إليهم.",
+  },
+  "marvel-super-hero-adventures-2017": {
+    en: "Forty very short adventures for young children, with Spidey and a new friend each time.",
+    ar: "أربعون مغامرة قصيرة جدًا للأطفال، ومع سبايدي في كل مرة صديق جديد.",
+  },
+  "iron-man-and-his-awesome-friends": {
+    en: "Tony, Riri and Amadeus as children, sharing one lab and one very good robot dog.",
+    ar: "توني وريري وأماديوس أطفالًا، يجمعهم مختبر واحد وكلب آلي رائع.",
+  },
+  "meet-iron-man-and-his-awesome-friends": {
+    en: "Tiny episodes that introduce the young heroes, their suits and their villains.",
+    ar: "حلقات صغيرة تعرّف الأطفال على الأبطال الصغار وبذلاتهم وأشرارهم.",
+  },
+  "meet-spidey-and-his-amazing-friends": {
+    en: "Shorts of a few minutes each, made to introduce the team to small children.",
+    ar: "حلقات من بضع دقائق، صُنعت لتعرّف الصغار على الفريق.",
+  },
+  "spidey-and-iron-man-avengers-team-up": {
+    en: "Two groups of little heroes meet when every device in the city goes wrong.",
+    ar: "فريقان من الأبطال الصغار يلتقيان حين تتعطل كل أجهزة المدينة.",
+  },
+  "spidey-and-the-avengers-halloween-team-up": {
+    en: "Somebody is playing magical tricks on Halloween night, and the costumes are real.",
+    ar: "هناك من يعبث بسحره ليلة الهالوين، والأزياء هذه المرة حقيقية.",
+  },
+  "jeff-and-his-super-hero-friends": {
+    en: "A small land shark who does not talk, and the heroes who have to look after him.",
+    ar: "قرش بري صغير لا يتكلم، وأبطال عليهم أن يعتنوا به.",
+  },
+  "doctor-doom-vs-the-avengers": {
+    en: "Ten minutes on who Victor von Doom is and why nobody wants to fight him.",
+    ar: "عشر دقائق تشرح من هو فيكتور فون دووم، ولماذا لا يرغب أحد في مواجهته.",
+  },
+  "moon-girls-lab": {
+    en: "Lunella shows her experiments, one short video at a time.",
+    ar: "لونيلا تعرض تجاربها، في مقطع قصير كل مرة.",
+  },
+  "ant-man-shorts": {
+    en: "Six quick cartoons about a very small hero with a daughter and homework to check.",
+    ar: "ست حلقات كرتونية سريعة عن بطل صغير جدًا، له ابنة وواجبات مدرسية يراجعها.",
+  },
+  "avengers-assemble-secret-wars-shorts": {
+    en: "Short missions, each for one of the team's newer members.",
+    ar: "مهام قصيرة، كل واحدة منها لأحد أعضاء الفريق الجدد.",
+  },
+  "spider-man-2017-shorts": {
+    en: "The bite, the lab and the first suit, told in six steps of a science experiment.",
+    ar: "اللدغة والمختبر والبذلة الأولى، في ست خطوات تشبه تجربة علمية.",
+  },
+  "guardians-of-the-galaxy-2015-shorts": {
+    en: "Where each member of the crew came from, in a few minutes apiece.",
+    ar: "من أين جاء كل فرد من الطاقم، في بضع دقائق لكل واحد.",
+  },
+  "marvels-rocket-and-groot": {
+    en: "Two bounty hunters try to earn enough money for a new ship.",
+    ar: "صائدا جوائز يحاولان جمع ما يكفي من المال لشراء سفينة جديدة.",
+  },
+  "marvels-ultimate-comics": {
+    en: "Comic-book panels brought to life with voices and a little movement.",
+    ar: "رسوم من القصص المصوّرة، تنبض بالأصوات وبقليل من الحركة.",
+  },
+  "marvel-funko-shorts": {
+    en: "Toy figures with enormous heads get into trouble, without a word.",
+    ar: "دمى برؤوس ضخمة تقع في المتاعب، من دون أن تنطق بكلمة.",
+  },
+  "marvel-battleworld-mystery-of-the-thanostones": {
+    en: "Heroes from different worlds wake up in the same strange place.",
+    ar: "أبطال من عوالم مختلفة يستيقظون في المكان الغريب نفسه.",
+  },
+  "marvel-battleworld-treachery-at-twilight": {
+    en: "The same strange world, and this time Loki has a plan for it.",
+    ar: "العالم الغريب نفسه، لكن لوكي هذه المرة يخبّئ له خطة.",
+  },
+  "marvel-rising-initiation": {
+    en: "Gwen Stacy is on the run, and the young heroes chasing her have it wrong.",
+    ar: "غوين ستايسي هاربة، والأبطال الشباب الذين يطاردونها مخطئون بشأنها.",
+  },
+  "marvel-rising-chasing-ghosts": {
+    en: "Gwen has unfinished business, and now she has a team to help with it.",
+    ar: "لدى غوين حساب لم يُغلق بعد، ولديها الآن فريق يساعدها.",
+  },
+  "marvel-rising-heart-of-iron": {
+    en: "The youngest student at college builds a suit to save her best friend.",
+    ar: "أصغر طالبة في الجامعة تصنع بذلة لتنقذ صديقتها المقرّبة.",
+  },
+  "marvel-rising-battle-of-the-bands": {
+    en: "Gwen has a concert tonight, and the city picks tonight to need saving.",
+    ar: "لدى غوين حفل الليلة، والمدينة تختار الليلة نفسها لتحتاج إلى من ينقذها.",
+  },
+  "marvel-rising-operation-shuri": {
+    en: "The mission: show the princess of Wakanda what an ordinary day is like.",
+    ar: "المهمة: أن تعيش أميرة واكاندا يومًا عاديًا واحدًا.",
+  },
+  "marvel-rising-playing-with-fire": {
+    en: "Inferno loses his powers, and is not sure he wants them back.",
+    ar: "إنفيرنو يفقد قواه، وليس واثقًا أنه يريد استعادتها.",
+  },
+  "lego-marvel-maximum-overload": {
+    en: "Loki hands out more power than anyone can hold, all of it in bricks.",
+    ar: "لوكي يوزّع قوى تفوق ما يحتمله أي أحد، وكل شيء من المكعبات.",
+  },
+  "lego-marvel-avengers-reassembled": {
+    en: "Ultron comes to the party and takes Tony's armour for himself.",
+    ar: "ألترون يأتي إلى الحفلة، ويستولي على بذلة توني.",
+  },
+  "lego-marvel-the-thanos-threat": {
+    en: "Everybody in space wants one small stone, and the crew is carrying it.",
+    ar: "الجميع في الفضاء يريد حجرًا صغيرًا واحدًا، والطاقم هو من يحمله.",
+  },
+  "lego-marvel-trouble-in-wakanda": {
+    en: "T'Challa beats Thanos, who then finds himself some new friends.",
+    ar: "تشالا يهزم ثانوس، فيبحث ثانوس لنفسه عن حلفاء جدد.",
+  },
+  "lego-spider-man-vexed-by-venom": {
+    en: "Two villains steal one machine, and Peter has homework due.",
+    ar: "شريران يسرقان آلة واحدة، وعلى بيتر واجب مدرسي لم ينجزه.",
+  },
+  "lego-marvel-climate-conundrum": {
+    en: "Tony goes to a clean-energy conference and meets his least favourite rival.",
+    ar: "توني يحضر مؤتمرًا للبيئة، فيلتقي أكثر منافسيه إزعاجًا له.",
+  },
+  "lego-marvel-loki-in-training": {
+    en: "Loki says he has changed and asks to join the team.",
+    ar: "لوكي يقول إنه تغيّر، ويطلب الانضمام إلى الفريق.",
+  },
+  "lego-marvel-time-twisted": {
+    en: "Thanos takes a time machine and starts moving history about.",
+    ar: "ثانوس يستولي على آلة زمن، ويبدأ بتغيير التاريخ.",
+  },
+  "lego-marvel-code-red": {
+    en: "People with red in their names keep going missing.",
+    ar: "كل من في اسمه كلمة «الأحمر» يختفي، واحدًا بعد آخر.",
+  },
+  "lego-marvel-mission-demolition": {
+    en: "A devoted fan lets a villain loose by accident and has to become a hero.",
+    ar: "معجب متحمس يطلق سراح شرير بالخطأ، فيصبح عليه أن يكون بطلًا.",
+  },
+  "lego-marvel-strange-tails": {
+    en: "Hawkeye against an influencer, with far too many cats.",
+    ar: "كلينت بارتون في مواجهة مؤثّرة على الإنترنت، ومعها قطط أكثر من اللازم.",
+  },
+  "history-of-the-marvel-universe-side-scroll": {
+    en: "Two hours of drawings and music, moving slowly past. There is no story to follow.",
+    ar: "ساعتان من الرسوم والموسيقى تمر ببطء أمامك، بلا قصة تتابعها.",
+  },
+  "find-the-x-men-with-cerebro": {
+    en: "Quiet music for the background while Professor X looks for mutants.",
+    ar: "موسيقى هادئة في الخلفية، بينما يبحث البروفيسور إكس عن المتحوّلين.",
+  },
+  "x-men-97-yule-log": {
+    en: "A fireplace at the X-Mansion, burning quietly for two and a half hours.",
+    ar: "مدفأة في مدرسة البروفيسور إكس، تشتعل بهدوء ساعتين ونصف الساعة.",
+  },
+  "avengers-mightiest-friends": {
+    en: "The famous team as small children, learning to be their best selves.",
+    ar: "الفريق الشهير أطفالًا صغارًا، يتعلمون كيف يكونون في أفضل حال.",
+  },
+  "marvel-zombies-the-fist-of-khonshu": {
+    en: "A Halloween special in the zombie world, this time with Khonshu's champion.",
+    ar: "حلقة خاصة بعيد الهالوين في عالم الزومبي، مع مقاتل خونشو هذه المرة.",
+  },
+  "marvel-zombies-the-last-guardian": {
+    en: "The third and last Halloween special in the zombie world.",
+    ar: "الحلقة الخاصة الثالثة والأخيرة بعيد الهالوين في عالم الزومبي.",
+  },
+  "zodiac": {
+    en: "Two spies on the trail of people with special abilities.",
+    ar: "جاسوسان يتعقبان أشخاصًا لديهم قدرات خاصة.",
+  },
 };

@@ -196,7 +196,13 @@ function TimelineRow({
             )}
           </p>
           {/* In the card, under its own meta line, as on the path pages. */}
-          <WatchedCheck id={t.id} title={t.titleEn} showLabel />
+          {released && (
+            <WatchedCheck
+              id={t.id}
+              title={locale === "ar" ? t.titleAr : t.titleEn}
+              showLabel
+            />
+          )}
         </div>
       </div>
 

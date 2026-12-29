@@ -10,10 +10,12 @@ test.describe("the filters on Projects", () => {
       const options = await genre.locator("option").allTextContents();
       expect(new Set(options).size).toBe(options.length);
       expect(options.filter((o) => o.includes("&"))).toEqual([]);
+      const more = page.locator(".filter-toggle");
       const tiles = page.locator(".project-grid > li");
       const all = await tiles.count();
       await expect(async () => {
-        await genre.selectOption({ label: name });
+        if ((await more.getAttribute("aria-expanded")) !== "true") await more.click();
+        await genre.selectOption({ label: name }, { timeout: 1000 });
         expect(await tiles.count()).toBeLessThan(all);
       }).toPass();
       /* A film and a series, which TMDB files under two names. */

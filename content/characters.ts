@@ -34,7 +34,7 @@ const avengers: CharacterDraft[] = [
     nameAr: "الرجل الحديدي",
     aliases: ["Tony Stark", "Anthony Stark", "Iron Man"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["spider-man-amazing-friends"],
+    alsoIn: ["spider-man-amazing-friends", "meet-spidey-and-his-amazing-friends", "jeff-and-his-super-hero-friends", "doctor-doom-vs-the-avengers", "marvel-funko-shorts", "avengers-mightiest-friends", "avengers-assemble-secret-wars-shorts"],
     category: "hero",
     affiliation: ["Avengers (MCU)", "Team Iron Man", "Original Six", "Illuminati", "Guardians of the Galaxy", "Hellfire Club", "Avengers: Founders", "West Coast Avengers", "New Avengers"],
     universe: ["mcu"],
@@ -81,6 +81,7 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "captain-america",
+    notIn: ["iron-man-and-his-awesome-friends", "spidey-and-iron-man-avengers-team-up"],
     /* TWO CAPTAINS, so the name carries the man. Sam Wilson has his own
        record below; see `creditWith` on the schema for how the credits that
        read "Sam Wilson / Captain America" stay off this one. */
@@ -91,7 +92,7 @@ const avengers: CharacterDraft[] = [
     /* Doomsday's ending: on Battleworld the arena crowd knows him as Nomad. */
     spoilerNames: [{ name: "Nomad", title: "avengers-doomsday" }],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["iron-man-armored-adventures", "spidey-and-his-amazing-friends"],
+    alsoIn: ["iron-man-armored-adventures", "spidey-and-his-amazing-friends", "avengers-mightiest-friends", "avengers-assemble-secret-wars-shorts", "marvel-funko-shorts"],
     category: "hero",
     affiliation: ["Avengers (MCU)", "Team Captain America", "Original Six", "Super-soldiers", "Illuminati", "S.H.I.E.L.D.", "New Avengers", "Secret Avengers", "Avengers Unity Division"],
     universe: ["mcu"],
@@ -163,7 +164,7 @@ const avengers: CharacterDraft[] = [
     nameAr: "ثور",
     aliases: ["Thor", "Thor Odinson"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["spider-man-amazing-friends"],
+    alsoIn: ["spider-man-amazing-friends", "doctor-doom-vs-the-avengers", "avengers-mightiest-friends", "avengers-assemble-secret-wars-shorts", "marvel-funko-shorts"],
     category: "hero",
     affiliation: ["Avengers (MCU)", "Asgard", "Revengers", "Gods", "Original Six", "Guardians of the Galaxy", "Avengers: Founders", "Avengers Unity Division", "Guardians of the Galaxy: MCU"],
     universe: ["mcu"],
@@ -219,7 +220,7 @@ const avengers: CharacterDraft[] = [
     nameAr: "هالك",
     aliases: ["Bruce Banner", "Hulk", "The Hulk", "Robert Bruce Banner"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["iron-man-armored-adventures"],
+    alsoIn: ["iron-man-armored-adventures", "meet-spidey-and-his-amazing-friends", "doctor-doom-vs-the-avengers", "avengers-mightiest-friends", "jeff-and-his-super-hero-friends", "avengers-assemble-secret-wars-shorts", "marvel-funko-shorts"],
     category: "hero",
     affiliation: ["Avengers (MCU)", "Hulks", "Revengers", "Original Six", "Defenders", "Illuminati", "Avengers: Founders", "Secret Avengers"],
     universe: ["mcu", "legacy"],
@@ -269,7 +270,7 @@ const avengers: CharacterDraft[] = [
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
-    alsoIn: ["the-super-hero-squad-show", "iron-man-armored-adventures", "marvel-future-avengers"],
+    alsoIn: ["the-super-hero-squad-show", "iron-man-armored-adventures", "marvel-future-avengers", "avengers-mightiest-friends", "avengers-assemble-secret-wars-shorts", "marvel-funko-shorts"],
     category: "hero",
     affiliation: ["Avengers (MCU)", "S.H.I.E.L.D.", "Team Iron Man", "Original Six", "Secret Avengers", "Savage Avengers"],
     universe: ["mcu"],
@@ -312,7 +313,7 @@ const avengers: CharacterDraft[] = [
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
-    alsoIn: ["the-super-hero-squad-show", "iron-man-armored-adventures", "marvel-future-avengers"],
+    alsoIn: ["the-super-hero-squad-show", "iron-man-armored-adventures", "marvel-future-avengers", "avengers-assemble-secret-wars-shorts"],
     category: "hero",
     affiliation: ["Avengers (MCU)", "S.H.I.E.L.D.", "Team Captain America", "Original Six", "Defenders", "West Coast Avengers", "New Avengers", "Secret Avengers"],
     universe: ["mcu"],
@@ -378,6 +379,7 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "vision",
+    alsoIn: ["avengers-assemble-secret-wars-shorts"],
     nameEn: "Vision",
     nameAr: "فيجن",
     aliases: ["Vision", "The Vision"],
@@ -446,7 +448,7 @@ const avengers: CharacterDraft[] = [
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
-    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers"],
+    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers", "avengers-assemble-secret-wars-shorts"],
     category: "hero",
     affiliation: ["Avengers (MCU)", "Team Captain America", "Avengers Unity Division"],
     universe: ["mcu"],
@@ -499,7 +501,7 @@ const avengers: CharacterDraft[] = [
     creditWith: ["Sam Wilson", "Captain America"],
     /* Real and uncredited: he takes the shield and the name in the last
        episode, and TMDB credits the whole season as "Sam Wilson / Falcon". */
-    alsoIn: ["the-falcon-and-the-winter-soldier-s1", "moon-girl-and-devil-dinosaur"],
+    alsoIn: ["the-falcon-and-the-winter-soldier-s1", "moon-girl-and-devil-dinosaur", "iron-man-and-his-awesome-friends", "spidey-and-iron-man-avengers-team-up", "doctor-doom-vs-the-avengers", "jeff-and-his-super-hero-friends"],
     category: "hero",
     affiliation: ["Avengers (MCU)"],
     universe: ["mcu"],
@@ -672,6 +674,7 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "ant-man",
+    alsoIn: ["avengers-assemble-secret-wars-shorts", "marvel-funko-shorts", "meet-spidey-and-his-amazing-friends"],
     nameEn: "Ant-Man (Scott Lang)",
     nameAr: "أنت مان (سكوت لانغ)",
     aliases: ["Scott Lang", "Ant-Man"],
@@ -717,6 +720,7 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "wasp",
+    alsoIn: ["avengers-assemble-secret-wars-shorts", "meet-spidey-and-his-amazing-friends"],
     nameEn: "Wasp (Hope van Dyne)",
     nameAr: "واسب (هوب فان دين)",
     aliases: ["Hope van Dyne", "Wasp", "Hope Van Dyne"],
@@ -766,7 +770,7 @@ const avengers: CharacterDraft[] = [
     nameAr: "دكتور سترينج",
     aliases: ["Stephen Strange", "Doctor Strange", "Dr. Stephen Strange", "Doctor Stephen Strange"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers"],
+    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers", "marvel-funko-shorts"],
     category: "hero",
     /* Strange Supreme on the team, and the same record: this corpus holds ONE record per character across every universe they appear in, which is why Thor carries Revengers from Ragnarok and Team Iron Man from Civil War on the same line. */
     affiliation: ["Masters of the Mystic Arts", "Midnight Sons", "Magic", "Illuminati", "Defenders", "Avengers", "New Avengers", "Savage Avengers"],
@@ -823,7 +827,7 @@ const avengers: CharacterDraft[] = [
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
-    alsoIn: ["the-super-hero-squad-show", "iron-man-armored-adventures", "marvel-future-avengers"],
+    alsoIn: ["the-super-hero-squad-show", "iron-man-armored-adventures", "marvel-future-avengers", "avengers-assemble-secret-wars-shorts", "avengers-mightiest-friends", "marvel-funko-shorts"],
     category: "hero",
     affiliation: ["Wakandans", "Team Iron Man", "Illuminati", "Defenders", "Fantastic Four", "Avengers"],
     universe: ["mcu"],
@@ -882,7 +886,7 @@ const avengers: CharacterDraft[] = [
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
-    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers"],
+    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers", "avengers-assemble-secret-wars-shorts", "marvel-funko-shorts"],
     category: "hero",
     affiliation: ["Avengers (MCU)", "Kree", "Guardians of the Galaxy", "New Avengers"],
     universe: ["mcu"],
@@ -960,7 +964,7 @@ const avengers: CharacterDraft[] = [
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
-    alsoIn: ["the-super-hero-squad-show", "spider-man-amazing-friends", "marvel-future-avengers"],
+    alsoIn: ["the-super-hero-squad-show", "spider-man-amazing-friends", "marvel-future-avengers", "marvel-funko-shorts", "jeff-and-his-super-hero-friends"],
     category: "antihero",
     affiliation: ["Asgard", "Revengers", "Gods", "Magic", "Loki variants", "Defenders"],
     universe: ["mcu"],
@@ -1005,7 +1009,7 @@ const avengers: CharacterDraft[] = [
       "Colonel Nick Fury",
     ],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show", "iron-man-armored-adventures"],
+    alsoIn: ["the-super-hero-squad-show", "iron-man-armored-adventures", "marvel-funko-shorts"],
     category: "supporting",
     affiliation: ["S.H.I.E.L.D.", "Avengers (MCU)", "Secret Avengers"],
     universe: ["mcu"],
@@ -1075,6 +1079,7 @@ const avengers: CharacterDraft[] = [
   },
   {
     id: "shuri",
+    alsoIn: ["doctor-doom-vs-the-avengers", "jeff-and-his-super-hero-friends"],
     /* The Black Panther from Wakanda Forever on: she remakes the heart-shaped
        herb, takes it, and beats Namor. TMDB credits her as "Shuri" every
        time, so a bare "Black Panther" credit stays T'Challa's and only one
@@ -1179,7 +1184,7 @@ const avengers: CharacterDraft[] = [
     nameAr: "مِس مارفل",
     aliases: ["Kamala Khan", "Ms. Marvel"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["marvel-future-avengers"],
+    alsoIn: ["marvel-future-avengers", "avengers-assemble-secret-wars-shorts"],
     /* The Squad Show's Ms. Marvel is Carol Danvers. */
     notIn: ["the-super-hero-squad-show"],
     category: "hero",
@@ -1346,6 +1351,7 @@ const avengers: CharacterDraft[] = [
 const guardians: CharacterDraft[] = [
   {
     id: "star-lord",
+    alsoIn: ["guardians-of-the-galaxy-2015-shorts", "marvel-funko-shorts"],
     nameEn: "Star-Lord",
     nameAr: "ستار لورد",
     aliases: ["Peter Quill", "Star-Lord", "Star Lord"],
@@ -1390,6 +1396,7 @@ const guardians: CharacterDraft[] = [
   },
   {
     id: "gamora",
+    alsoIn: ["guardians-of-the-galaxy-2015-shorts"],
     nameEn: "Gamora",
     nameAr: "جامورا",
     aliases: ["Gamora"],
@@ -1441,7 +1448,7 @@ const guardians: CharacterDraft[] = [
     nameAr: "روكيت",
     aliases: ["Rocket", "Rocket Raccoon"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["spidey-and-his-amazing-friends"],
+    alsoIn: ["spidey-and-his-amazing-friends", "guardians-of-the-galaxy-2015-shorts", "marvel-funko-shorts"],
     category: "hero",
     affiliation: ["Guardians of the Galaxy", "Guardians of the Galaxy: MCU"],
     universe: ["mcu"],
@@ -1485,7 +1492,7 @@ const guardians: CharacterDraft[] = [
     nameAr: "جروت",
     aliases: ["Groot"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show", "spidey-and-his-amazing-friends"],
+    alsoIn: ["the-super-hero-squad-show", "spidey-and-his-amazing-friends", "guardians-of-the-galaxy-2015-shorts", "marvel-funko-shorts"],
     category: "hero",
     affiliation: ["Guardians of the Galaxy", "Guardians of the Galaxy: MCU"],
     universe: ["mcu"],
@@ -1522,6 +1529,7 @@ const guardians: CharacterDraft[] = [
   },
   {
     id: "drax",
+    alsoIn: ["guardians-of-the-galaxy-2015-shorts"],
     nameEn: "Drax",
     nameAr: "دراكس",
     aliases: ["Drax", "Drax the Destroyer", "Arthur Douglas"],
@@ -1566,7 +1574,7 @@ const guardians: CharacterDraft[] = [
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
-    alsoIn: ["the-super-hero-squad-show"],
+    alsoIn: ["the-super-hero-squad-show", "guardians-of-the-galaxy-2015-shorts"],
     category: "antihero",
     affiliation: ["Guardians of the Galaxy", "Black Order", "Guardians of the Galaxy: MCU"],
     universe: ["mcu"],
@@ -1624,7 +1632,7 @@ const xmen: CharacterDraft[] = [
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
-    alsoIn: ["the-super-hero-squad-show", "spider-man-amazing-friends"],
+    alsoIn: ["the-super-hero-squad-show", "spider-man-amazing-friends", "find-the-x-men-with-cerebro", "marvel-funko-shorts"],
     category: "antihero",
     affiliation: ["X-Men", "Midnight Sons", "Weapon X", "Avengers", "X-Force", "New Avengers", "Savage Avengers", "Avengers Unity Division", "X-Men: Fox films"],
     universe: ["fox", "mcu"],
@@ -1699,7 +1707,7 @@ const xmen: CharacterDraft[] = [
      * characters: no matcher can split that, the way none can split three
      * Peter Parkers. Two right beats two right and one wrong.
      */
-    alsoIn: ["x-men", "spider-man-1994", "the-super-hero-squad-show", "spider-man-amazing-friends", "iron-man-armored-adventures"],
+    alsoIn: ["x-men", "spider-man-1994", "the-super-hero-squad-show", "spider-man-amazing-friends", "iron-man-armored-adventures", "find-the-x-men-with-cerebro"],
     related: [
       { id: "magneto", kind: "ally" },
       { id: "wolverine", kind: "ally" },
@@ -1731,7 +1739,7 @@ const xmen: CharacterDraft[] = [
      * weight on the wrong era.
      */
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show", "spider-man-amazing-friends", "iron-man-armored-adventures"],
+    alsoIn: ["the-super-hero-squad-show", "spider-man-amazing-friends", "iron-man-armored-adventures", "find-the-x-men-with-cerebro"],
     category: "antihero",
     affiliation: ["Brotherhood", "Acolytes", "X-Men", "Marauders", "Hellfire Club", "X-Men: Fox films", "Brotherhood: Fox films", "Marauders: Sinister's"],
     universe: ["fox"],
@@ -1787,7 +1795,7 @@ const xmen: CharacterDraft[] = [
        every real appearance. */
     aliases: ["Jean Grey", "Phoenix"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show", "spider-man-amazing-friends", "iron-man-armored-adventures"],
+    alsoIn: ["the-super-hero-squad-show", "spider-man-amazing-friends", "iron-man-armored-adventures", "find-the-x-men-with-cerebro"],
     category: "hero",
     affiliation: ["X-Men", "X-Factor", "X-Force", "X-Men: Original five", "X-Men: Fox films", "X-Factor: Original team"],
     universe: ["fox"],
@@ -1878,7 +1886,7 @@ const xmen: CharacterDraft[] = [
     nameAr: "سايكلوبس",
     aliases: ["Cyclops", "Scott Summers"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show"],
+    alsoIn: ["the-super-hero-squad-show", "find-the-x-men-with-cerebro"],
     category: "hero",
     affiliation: ["X-Men", "X-Factor", "X-Force", "X-Men: Original five", "X-Men: Fox films", "X-Factor: Original team"],
     universe: ["fox"],
@@ -2153,7 +2161,7 @@ const xmen: CharacterDraft[] = [
     nameAr: "ديدبول",
     aliases: ["Deadpool", "Wade Wilson"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["marvel-future-avengers"],
+    alsoIn: ["marvel-future-avengers", "marvel-funko-shorts"],
     category: "antihero",
     affiliation: ["X-Force (Deadpool 2)", "Weapon X", "Avengers", "Avengers Unity Division"],
     universe: ["fox", "mcu"],
@@ -2299,7 +2307,7 @@ const spiderVerse: CharacterDraft[] = [
       "Peter Parker / Spider-Man",
     ],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["marvel-future-avengers"],
+    alsoIn: ["marvel-future-avengers", "meet-spidey-and-his-amazing-friends", "spider-man-2017-shorts", "jeff-and-his-super-hero-friends", "marvel-funko-shorts"],
     category: "hero",
     affiliation: ["Avengers (MCU)", "Team Iron Man", "Spider-Society", "New Warriors", "Spider-Man's Team", "Fantastic Four", "New Avengers", "Avengers Unity Division", "Spider-Society: Across the Spider-Verse"],
     universe: ["mcu", "sony"],
@@ -2347,7 +2355,7 @@ const spiderVerse: CharacterDraft[] = [
     /* REAL AND UNCREDITED, like the Silver Surfer in the 1967 series. TMDB
        lists 66 credits for Ultimate Spider-Man and none of them is this
        character, who is a New Warrior across seasons 3 and 4. */
-    alsoIn: ["ultimate-spider-man"],
+    alsoIn: ["ultimate-spider-man", "meet-spidey-and-his-amazing-friends"],
     category: "hero",
     affiliation: ["Spider-Society", "New Warriors", "Avengers"],
     universe: ["sony"],
@@ -2378,6 +2386,7 @@ const spiderVerse: CharacterDraft[] = [
   },
   {
     id: "gwen-stacy",
+    alsoIn: ["meet-spidey-and-his-amazing-friends", "marvel-super-hero-adventures-2017", "marvel-funko-shorts"],
     nameEn: "Gwen Stacy",
     nameAr: "غوين ستايسي",
     aliases: ["Gwen Stacy", "Spider-Gwen"],
@@ -2422,6 +2431,7 @@ const spiderVerse: CharacterDraft[] = [
   },
   {
     id: "venom",
+    alsoIn: ["marvel-funko-shorts", "jeff-and-his-super-hero-friends"],
     nameEn: "Venom",
     nameAr: "فينوم",
     aliases: ["Venom", "Eddie Brock"],
@@ -2454,7 +2464,7 @@ const spiderVerse: CharacterDraft[] = [
        so a search for it lands on him rather than on a duplicate record. */
     aliases: ["Green Goblin", "Norman Osborn", "Red Goblin"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["spider-man-amazing-friends", "marvel-future-avengers"],
+    alsoIn: ["spider-man-amazing-friends", "marvel-future-avengers", "jeff-and-his-super-hero-friends", "spider-man-2017-shorts"],
     category: "villain",
     affiliation: ["Sinister Six", "Hellfire Club"],
     universe: ["sony", "mcu"],
@@ -2548,7 +2558,7 @@ const spiderVerse: CharacterDraft[] = [
     aliases: ["Electro", "Max Dillon", "Max Dillon / Electro"],
     /* ANTIVILLAIN. Max Dillon was ignored until it made him dangerous, and what he wanted was to be seen. */
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["spider-man-amazing-friends", "spider-man-1967"],
+    alsoIn: ["spider-man-amazing-friends", "spider-man-1967", "meet-spidey-and-his-amazing-friends"],
     category: "antivillain",
     affiliation: ["Sinister Six", "Sinister Six: Original six"],
     universe: ["sony", "mcu"],
@@ -2583,7 +2593,7 @@ const spiderVerse: CharacterDraft[] = [
     aliases: ["Sandman", "Flint Marko", "William Baker"],
     /* ANTIVILLAIN, not villain. Flint Marko robs to pay for a sick daughter and says so, and Spider-Man 3 ends with Peter forgiving him rather than beating him. */
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["spider-man-amazing-friends", "spider-man-1967"],
+    alsoIn: ["spider-man-amazing-friends", "spider-man-1967", "meet-spidey-and-his-amazing-friends"],
     category: "antivillain",
     affiliation: ["Sinister Six", "Avengers", "Sinister Six: Original six"],
     universe: ["sony", "mcu"],
@@ -2621,7 +2631,7 @@ const spiderVerse: CharacterDraft[] = [
     aliases: ["The Lizard", "Curt Connors", "Dr. Curt Connors", "Lizard"],
     /* ANTIVILLAIN, not villain. Curt Connors is trying to regrow his own arm and then everyone else's, which is the whole of his motive before the reptile takes over. */
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["spider-man-1967", "spidey-and-his-amazing-friends"],
+    alsoIn: ["spider-man-1967", "spidey-and-his-amazing-friends", "meet-spidey-and-his-amazing-friends"],
     category: "antivillain",
     affiliation: ["Sinister Six"],
     universe: ["sony", "mcu"],
@@ -3066,7 +3076,7 @@ const fantasticFour: CharacterDraft[] = [
     nameAr: "مستر فانتاستيك",
     aliases: ["Mister Fantastic", "Reed Richards", "Mr. Fantastic"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["spidey-and-his-amazing-friends"],
+    alsoIn: ["spidey-and-his-amazing-friends", "doctor-doom-vs-the-avengers", "marvel-funko-shorts", "meet-spidey-and-his-amazing-friends"],
     category: "hero",
     affiliation: ["Fantastic Four", "Illuminati (Earth-838)", "Avengers", "Defenders", "Fantastic Four: Family", "Fantastic Four: Founders"],
     universe: ["fox", "mcu"],
@@ -3097,6 +3107,7 @@ const fantasticFour: CharacterDraft[] = [
   },
   {
     id: "invisible-woman",
+    alsoIn: ["doctor-doom-vs-the-avengers", "marvel-funko-shorts"],
     nameEn: "Invisible Woman",
     nameAr: "المرأة الخفية",
     aliases: [
@@ -3140,6 +3151,7 @@ const fantasticFour: CharacterDraft[] = [
   },
   {
     id: "human-torch",
+    alsoIn: ["doctor-doom-vs-the-avengers", "marvel-funko-shorts"],
     nameEn: "Human Torch",
     nameAr: "الشعلة البشرية",
     aliases: ["Human Torch", "Johnny Storm", "The Human Torch"],
@@ -3190,7 +3202,7 @@ const fantasticFour: CharacterDraft[] = [
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
     /* On screen but in no TMDB credit. */
-    alsoIn: ["the-super-hero-squad-show", "fred-and-barney-meet-the-thing"],
+    alsoIn: ["the-super-hero-squad-show", "fred-and-barney-meet-the-thing", "doctor-doom-vs-the-avengers", "marvel-funko-shorts", "meet-spidey-and-his-amazing-friends"],
     category: "hero",
     affiliation: ["Fantastic Four", "Avengers", "Guardians of the Galaxy", "West Coast Avengers", "New Avengers", "Fantastic Four: Family", "Fantastic Four: Founders"],
     universe: ["fox", "mcu"],
@@ -3229,7 +3241,7 @@ const fantasticFour: CharacterDraft[] = [
        and mask, kneeling by baby Franklin, and the film credits nobody for it
        (Downey is not on its cast list). No credit to match, so the matcher
        cannot find it; this is the scene Doomsday picks up from. */
-    alsoIn: ["the-fantastic-four-first-steps", "spider-man-amazing-friends", "iron-man-armored-adventures"],
+    alsoIn: ["the-fantastic-four-first-steps", "spider-man-amazing-friends", "iron-man-armored-adventures", "doctor-doom-vs-the-avengers"],
     /* ANTIVILLAIN, not villain. A dictator who genuinely believes only he can protect Latveria, and is often right about the threat if never about himself. */
     category: "antivillain",
     affiliation: ["Magic", "Avengers", "Guardians of the Galaxy", "Savage Avengers"],
@@ -3347,6 +3359,7 @@ const fantasticFour: CharacterDraft[] = [
   },
   {
     id: "shalla-bal",
+    alsoIn: ["marvel-funko-shorts"],
     nameEn: "Silver Surfer (Shalla-Bal)",
     nameAr: "السيلفر سيرفر (شالا-بال)",
     /* NOT a bare "Silver Surfer": four other titles credit that and none of
@@ -3393,6 +3406,7 @@ const fantasticFour: CharacterDraft[] = [
 const villains: CharacterDraft[] = [
   {
     id: "thanos",
+    alsoIn: ["doctor-doom-vs-the-avengers", "guardians-of-the-galaxy-2015-shorts", "marvel-funko-shorts"],
     nameEn: "Thanos",
     nameAr: "ثانوس",
     aliases: ["Thanos"],
@@ -3450,7 +3464,7 @@ const villains: CharacterDraft[] = [
     nameAr: "ألترون",
     aliases: ["Ultron"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show"],
+    alsoIn: ["the-super-hero-squad-show", "doctor-doom-vs-the-avengers", "jeff-and-his-super-hero-friends", "avengers-assemble-secret-wars-shorts", "marvel-funko-shorts"],
     category: "villain",
     affiliation: ["Avengers", "West Coast Avengers"],
     universe: ["mcu"],
@@ -3932,7 +3946,7 @@ const villains: CharacterDraft[] = [
     nameAr: "كانغ الفاتح",
     aliases: ["Kang", "Kang the Conqueror", "Nathaniel Richards"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["marvel-future-avengers"],
+    alsoIn: ["marvel-future-avengers", "doctor-doom-vs-the-avengers", "avengers-assemble-secret-wars-shorts"],
     category: "villain",
     affiliation: ["Avengers", "Savage Avengers"],
     universe: ["mcu"],
@@ -4011,7 +4025,7 @@ const villains: CharacterDraft[] = [
     /* The Stonekeeper on Vormir in both films — Ross Marquand, and TMDB
        carries him in neither top-billed cast. He is the reason the Soul
        Stone has a price. */
-    alsoIn: ["avengers-infinity-war", "avengers-endgame", "the-super-hero-squad-show", "spider-man-amazing-friends", "marvel-future-avengers"],
+    alsoIn: ["avengers-infinity-war", "avengers-endgame", "the-super-hero-squad-show", "spider-man-amazing-friends", "marvel-future-avengers", "marvel-funko-shorts"],
     related: [
       { id: "captain-america", kind: "enemy" },
       { id: "sin", kind: "family" },
@@ -4236,8 +4250,7 @@ const villains: CharacterDraft[] = [
        because no actor played him. See `alsoIn` on the schema. */
     alsoIn: [
       "fantastic-four-rise-of-the-silver-surfer",
-      "the-super-hero-squad-show",
-    ],
+      "the-super-hero-squad-show", "marvel-funko-shorts"],
     related: [
       { id: "silver-surfer", kind: "enemy" },
       { id: "galacta", kind: "family" },
@@ -4984,6 +4997,7 @@ const supporting: CharacterDraft[] = [
   },
   {
     id: "mysterio",
+    alsoIn: ["marvel-funko-shorts"],
     nameEn: "Mysterio",
     nameAr: "ميستيريو",
     aliases: ["Mysterio", "Quentin Beck"],
@@ -5055,6 +5069,7 @@ const supporting: CharacterDraft[] = [
   },
   {
     id: "taskmaster",
+    alsoIn: ["marvel-funko-shorts"],
     nameEn: "Taskmaster",
     nameAr: "تاسك ماستر",
     aliases: ["Taskmaster", "Antonia Dreykov"],
@@ -5097,6 +5112,7 @@ const supporting: CharacterDraft[] = [
   },
   {
     id: "moon-knight",
+    alsoIn: ["marvel-zombies-the-fist-of-khonshu"],
     nameEn: "Moon Knight",
     nameAr: "موون نايت",
     /**
@@ -5515,7 +5531,7 @@ const supporting: CharacterDraft[] = [
     nameAr: "مودوك",
     aliases: ["MODOK", "M.O.D.O.K.", "George Tarleton"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["iron-man-armored-adventures", "marvel-future-avengers"],
+    alsoIn: ["iron-man-armored-adventures", "marvel-future-avengers", "guardians-of-the-galaxy-2015-shorts"],
     category: "villain",
     affiliation: [],
     universe: ["mcu", "animation"],
@@ -6283,6 +6299,7 @@ const supporting: CharacterDraft[] = [
 
   {
     id: "moon-girl",
+    alsoIn: ["moon-girls-lab"],
     nameEn: "Moon Girl",
     nameAr: "مون غيرل",
     aliases: ["Moon Girl", "Lunella Lafayette", "Lunella"],
@@ -6331,7 +6348,7 @@ const supporting: CharacterDraft[] = [
     nameAr: "ديفل ديناصور",
     aliases: ["Devil Dinosaur", "Devil"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show"],
+    alsoIn: ["the-super-hero-squad-show", "moon-girls-lab"],
     category: "hero",
     affiliation: ["Fantastic Four"],
     universe: ["animation"],
@@ -6964,7 +6981,7 @@ const ensemble: CharacterDraft[] = [
     nameAr: "ماي باركر",
     aliases: ["Aunt May", "May Parker", "Aunt May Parker"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-amazing-spider-man-1977"],
+    alsoIn: ["the-amazing-spider-man-1977", "spider-man-2017-shorts", "meet-spidey-and-his-amazing-friends"],
     category: "supporting",
     affiliation: [],
     universe: ["mcu", "sony"],
@@ -7145,7 +7162,7 @@ const ensemble: CharacterDraft[] = [
     /* The first Ant-Man, named like the two Caps: "Ant-Man (Hank Pym)". */
     aliases: ["Hank Pym", "Dr. Hank Pym", "Original Ant-Man", "Giant-Man"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers"],
+    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers", "avengers-assemble-secret-wars-shorts"],
     category: "supporting",
     /* S.H.I.E.L.D., which he actually was: the 1989 flashback is Hank
        resigning from it. An empty affiliation was dropping him into the
@@ -7690,6 +7707,7 @@ const ensemble: CharacterDraft[] = [
   },
   {
     id: "the-collector",
+    alsoIn: ["marvel-funko-shorts"],
     nameEn: "The Collector",
     nameAr: "الجامع",
     aliases: ["The Collector", "Taneleer Tivan"],
@@ -8157,6 +8175,7 @@ const abstracts: CharacterDraft[] = [
   },
   {
     id: "the-beyonder",
+    alsoIn: ["moon-girls-lab"],
     nameEn: "The Beyonder",
     nameAr: "البِيونْدر",
     aliases: ["The Beyonder", "Beyonder", "Pre-Retcon Beyonder"],
@@ -9644,7 +9663,7 @@ const inhumans: CharacterDraft[] = [
       ar: "كلب العائلة المالكة، بحجم سيارة، ينقل من يلمسه آنيًا إلى أي مكان في العالم أو خارجه. وهو أيضًا سبب انفراج معظم حبكاتهم.",
     },
     /* The teleporting dog. A CGI performance nobody is credited for. */
-    alsoIn: ["marvels-inhumans", "marvel-future-avengers"],
+    alsoIn: ["marvels-inhumans", "marvel-future-avengers", "meet-spidey-and-his-amazing-friends"],
     related: [
       { id: "black-bolt", kind: "ally" },
     ],
@@ -9711,6 +9730,7 @@ const thunderbolts: CharacterDraft[] = [
   },
   {
     id: "yelena-belova",
+    alsoIn: ["marvel-funko-shorts"],
     nameEn: "Yelena Belova",
     nameAr: "يلينا بيلوفا",
     aliases: ["Yelena Belova", "Yelena"],
@@ -10860,6 +10880,7 @@ const moreSpider: CharacterDraft[] = [
   },
   {
     id: "black-cat",
+    alsoIn: ["meet-spidey-and-his-amazing-friends"],
     nameEn: "Black Cat",
     nameAr: "القطة السوداء",
     aliases: ["Black Cat", "Felicia Hardy"],
@@ -11773,7 +11794,7 @@ const others: CharacterDraft[] = [
     nameAr: "بيتر",
     aliases: ["Peter", "Peter W."],
     /* "Peter / Quicksilver" is Peter Maximoff. */
-    notIn: ["x-men-days-of-future-past"],
+    notIn: ["x-men-days-of-future-past", "spidey-and-the-avengers-halloween-team-up"],
     category: "hero",
     affiliation: ["X-Force (Deadpool 2)"],
     universe: ["fox"],
@@ -11834,7 +11855,7 @@ const others: CharacterDraft[] = [
        bracket now, so the real appearance no longer needs the loose alias. */
     aliases: ["Man-Thing", "Ted Sallis"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show"],
+    alsoIn: ["the-super-hero-squad-show", "guardians-of-the-galaxy-2015-shorts"],
     category: "antihero",
     affiliation: ["Midnight Sons"],
     universe: ["mcu"],
@@ -11976,6 +11997,7 @@ const others: CharacterDraft[] = [
   },
   {
     id: "harry-osborn",
+    alsoIn: ["spider-man-2017-shorts"],
     /**
      * NEW GOBLIN LEADS, Harry Osborn follows — same call as Red Hulk over
      * Thaddeus Ross. A reader scanning a grid of faces is looking for the
@@ -12243,6 +12265,7 @@ const others: CharacterDraft[] = [
   },
   {
     id: "yondu",
+    alsoIn: ["guardians-of-the-galaxy-2015-shorts"],
     nameEn: "Yondu",
     nameAr: "يوندو",
     aliases: ["Yondu", "Yondu Udonta"],
@@ -13238,7 +13261,7 @@ const others: CharacterDraft[] = [
     /* Real and uncredited. TMDB lists 14 cast credits for The Super Hero Squad
        Show and the series has 35 characters; this one is on the show's own
        roster and in none of those credits. */
-    alsoIn: ["the-super-hero-squad-show"],
+    alsoIn: ["the-super-hero-squad-show", "guardians-of-the-galaxy-2015-shorts"],
     /* ANTIVILLAIN. A zealot who believes the Kree cause is righteous and his own treaty a betrayal. Wrong, and sincere about it. */
     category: "antivillain",
     affiliation: ["Kree"],
@@ -14101,7 +14124,7 @@ const whiteVision: CharacterDraft[] = [
        "Kevin", and the bare alias took both -- an algorithm invented in 2022
        appearing in a television show from 1978. Same fault that put Blade's
        Karen on a Spider-Man suit. */
-    notIn: ["the-incredible-hulk-1978", "helstrom"],
+    notIn: ["the-incredible-hulk-1978", "helstrom", "marvel-rising-initiation"],
     aliases: ["K.E.V.I.N.", "KEVIN"],
     alsoIn: ["she-hulk-attorney-at-law-s1"],
     category: "supporting",
@@ -15015,7 +15038,7 @@ const laterHeroes: CharacterDraft[] = [
     nameAr: "يوليسيس كلاو",
     aliases: ["Ulysses Klaue", "Ulysses Klaw", "Klaue", "Klaw"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show", "spider-man-amazing-friends", "marvel-future-avengers"],
+    alsoIn: ["the-super-hero-squad-show", "spider-man-amazing-friends", "marvel-future-avengers", "avengers-assemble-secret-wars-shorts"],
     category: "villain",
     affiliation: [],
     universe: ["mcu", "animation"],
@@ -15198,7 +15221,7 @@ const laterHeroes: CharacterDraft[] = [
     nameAr: "هيربي",
     aliases: ["H.E.R.B.I.E.", "HERBIE"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show"],
+    alsoIn: ["the-super-hero-squad-show", "marvel-funko-shorts", "meet-spidey-and-his-amazing-friends"],
     category: "supporting",
     affiliation: ["Fantastic Four", "Fantastic Four: Family"],
     universe: ["mcu", "animation"],
@@ -16884,6 +16907,7 @@ const laterHeroes: CharacterDraft[] = [
      were all borrowed and given back, so none of them is a chip. */
   {
     id: "jeff-the-land-shark",
+    alsoIn: ["meet-spidey-and-his-amazing-friends", "jeff-and-his-super-hero-friends"],
     nameEn: "Jeff the Land Shark",
     nameAr: "جيف القرش البري",
     /* NOT "Jeff" alone: Helstrom credits a man by that name, and the bare
@@ -17115,6 +17139,7 @@ const laterHeroes: CharacterDraft[] = [
   },
   {
     id: "white-tiger",
+    alsoIn: ["meet-spidey-and-his-amazing-friends"],
     nameEn: "White Tiger",
     nameAr: "النمر الأبيض",
     aliases: ["White Tiger", "Ava Ayala"],
@@ -18303,7 +18328,7 @@ const antagonists: CharacterDraft[] = [
     nameAr: "أرنيم زولا",
     aliases: ["Arnim Zola", "Zola"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers"],
+    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers", "meet-spidey-and-his-amazing-friends"],
     /* A role named after the actor, Zola Williams. */
     notIn: ["black-panther-wakanda-forever"],
     category: "villain",
@@ -19950,6 +19975,7 @@ const spiderRogues: CharacterDraft[] = [
   },
   {
     id: "hydro-man",
+    alsoIn: ["marvel-funko-shorts", "meet-spidey-and-his-amazing-friends"],
     nameEn: "Hydro-Man",
     nameAr: "هيدرو مان",
     aliases: ["Hydro-Man", "Morris Bench"],
@@ -20942,7 +20968,7 @@ const inheritors: CharacterDraft[] = [
     nameAr: "سِلك",
     aliases: ["Silk", "Cindy Moon"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["spidey-and-his-amazing-friends"],
+    alsoIn: ["spidey-and-his-amazing-friends", "meet-spidey-and-his-amazing-friends"],
     category: "hero",
     affiliation: ["Spider-Society"],
     universe: ["sony"],
@@ -23236,7 +23262,7 @@ const heralds: CharacterDraft[] = [
     nameAr: "هايبريون",
     aliases: ["Hyperion", "Marcus Milton"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show"],
+    alsoIn: ["the-super-hero-squad-show", "avengers-assemble-secret-wars-shorts"],
     category: "hero",
     affiliation: ["Squadron Supreme", "Avengers"],
     universe: ["mcu"],
@@ -25940,6 +25966,7 @@ const bugleAndRogues: CharacterDraft[] = [
   },
   {
     id: "mayday-parker",
+    notIn: ["marvel-super-hero-adventures-2017"],
     nameEn: "Spider-Girl",
     nameAr: "سبايدر غيرل",
     aliases: ["Mayday Parker", "May Parker (Earth-982)", "Spider-Girl"],
@@ -31613,7 +31640,7 @@ const hulkRogues: CharacterDraft[] = [
     aliases: ["The Leader", "Samuel Sterns", "Leader"],
     notIn: ["daredevil-s2"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers"],
+    alsoIn: ["the-super-hero-squad-show", "marvel-future-avengers", "avengers-assemble-secret-wars-shorts"],
     category: "villain",
     affiliation: ["Hulks"],
     universe: ["mcu"],
@@ -31922,7 +31949,7 @@ const newWarriors: CharacterDraft[] = [
     nameAr: "أماديوس تشو",
     aliases: ["Amadeus Cho", "Iron Spider", "Brawn", "Totally Awesome Hulk"],
     /* On screen but in no TMDB credit: the Marvel wiki's episode pages list them. */
-    alsoIn: ["the-super-hero-squad-show"],
+    alsoIn: ["the-super-hero-squad-show", "iron-man-and-his-awesome-friends"],
     category: "hero",
     /* HULKS TOO, not just the New Warriors. He pulled the gamma out of Bruce
        Banner and into himself and spent years as the Totally Awesome Hulk
@@ -33364,6 +33391,7 @@ const missingNames: CharacterDraft[] = [
   },
   {
     id: "korath",
+    alsoIn: ["guardians-of-the-galaxy-2015-shorts"],
     nameEn: "Korath",
     nameAr: "كوراث",
     aliases: ["Korath", "Korath-Thak", "Korath the Pursuer"],
@@ -34112,6 +34140,7 @@ const missingNames: CharacterDraft[] = [
   },
   {
     id: "meredith-quill",
+    alsoIn: ["guardians-of-the-galaxy-2015-shorts"],
     nameEn: "Meredith Quill",
     nameAr: "ميريديث كويل",
     aliases: ["Meredith Quill"],
@@ -34354,6 +34383,7 @@ const missingNames: CharacterDraft[] = [
   },
   {
     id: "liz-allan",
+    alsoIn: ["spider-man-2017-shorts"],
     nameEn: "Liz Allan",
     nameAr: "ليز آلان",
     aliases: ["Liz Allan", "Liz Allen", "Elizabeth Allan"],

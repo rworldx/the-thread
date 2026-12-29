@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import {
-  allCharacters,
+  allCharacters, facesOf,
   characterOf,
   charactersIn,
   revealsIn,
@@ -303,7 +303,7 @@ describe("C. the character corpus", () => {
     // 273: Cynthia von Doom, whom no film or series credits.
     // 295: twenty-one comics relatives, and Valeria von Doom, whose one credit
     // is held back as a surprise.
-    expect(offScreen).toHaveLength(295);
+    expect(offScreen).toHaveLength(292);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);
@@ -715,13 +715,13 @@ describe("C. the character corpus", () => {
      * Falcon and Captain America were all nineties cartoon voices. Correct by
      * the letter of the rule, useless on screen.
      *
-     * The portrait is now the most-credited actor. These four are the cases the
+     * The portrait is now the most-credited actor on camera. These four are the cases the
      * screenshot surfaced, pinned so the heuristic cannot quietly regress.
      */
     const photoOf = (id: string) => {
       const c = allCharacters.find((x) => x.id === id)!;
       const counts = new Map<string, number>();
-      for (const p of c.portrayals)
+      for (const p of facesOf(c.portrayals))
         counts.set(p.actor, (counts.get(p.actor) ?? 0) + 1);
       const top = [...counts.entries()].sort((a, b) => b[1] - a[1])[0]![0];
       return { top, image: c.leadActorPhoto };

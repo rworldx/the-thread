@@ -49,6 +49,24 @@ export function WatchedCheck({
 }
 
 /**
+ * On a poster: a tick once the title is watched, and nothing before that. The
+ * tile is one link to the title's own page, where the box to tick is, so this
+ * says what has been seen and is not another control on every poster.
+ */
+export function WatchedMark({ id }: { id: string }) {
+  const t = useTranslations("progress");
+  if (!useWatched().has(id)) return null;
+  return (
+    <span className="watched-mark">
+      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+        <path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" strokeWidth="2" />
+      </svg>
+      <span className="sr-only">{t("watchedShort")}</span>
+    </span>
+  );
+}
+
+/**
  * The progress counter, as three columns rather than one dotted string.
  *
  * It read "0 of 130 watched · ~0h done · ~747h left": three middle dots on one

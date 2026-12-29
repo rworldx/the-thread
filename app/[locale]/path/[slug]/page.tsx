@@ -387,7 +387,7 @@ export default async function PathPage({ params }: Params) {
   const jump: JumpItem[] = [
     {
       id: "trailer-heading",
-      label: t("jump.trailers"),
+      label: t(videos.length > 0 && videos.every((v) => v.type === "Clip") ? "title.clips" : "jump.trailers"),
       n: videos.length > 0 ? videos.length : undefined,
     },
     ...(stone ? [{ id: "stone-heading", label: t("jump.stone") }] : []),
@@ -922,7 +922,10 @@ export default async function PathPage({ params }: Params) {
             press plays it on the page; nothing from YouTube loads before that
             press (trailer-player.tsx). */}
         <section className="title-section" aria-labelledby="trailer-heading">
-          <h2 id="trailer-heading">{t("title.trailer")}</h2>
+          <h2 id="trailer-heading">
+            {/* No trailer was ever cut for some shorts: what there is is them. */}
+            {t(videos.length > 0 && videos.every((v) => v.type === "Clip") ? "title.clips" : "title.trailer")}
+          </h2>
           <Trailers videos={videos} />
         </section>
 

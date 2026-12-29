@@ -432,7 +432,7 @@ describe.skipIf(!built)("R. build output", () => {
       // A real total, e.g. "2h 06m" or "48h 09m".
       expect(t, route).toMatch(/\d+h(\s\d{2}m)?/);
       expect(t, route).not.toMatch(ZERO_RUNTIME);
-      expect(t, route).not.toContain("not yet synced");
+      expect(t, route).not.toContain("not known yet");
     }
   });
 
@@ -543,7 +543,7 @@ describe("U. universes and projects", () => {
 
   it("U2 projects offers both views and starts on posters", () => {
     const d = parse(readFileSync(`${OUT}en/projects.html`, "utf8"));
-    const views = d.querySelectorAll(".project-bar [role=radio]");
+    const views = d.querySelectorAll(".project-tools [role=radio]");
     expect(views.map((v) => [v.text, v.getAttribute("aria-checked")])).toEqual([
       ["Posters", "true"],
       ["Timeline", "false"],

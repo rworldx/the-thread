@@ -3,9 +3,9 @@ import { expect, test } from "@playwright/test";
 /** One title a reader would come for, and how many the button holds. */
 const PAGES: [path: string, find: string, n: number][] = [
   ["fantastic-four", "the-fantastic-four-first-steps", 5],
-  ["x-men", "deadpool-and-wolverine", 12],
-  ["spider-verse", "spider-man-no-way-home", 19],
-  ["spider-verse/release/timeline", "your-friendly-neighborhood-spider-man", 19],
+  ["x-men", "deadpool-and-wolverine", 14],
+  ["spider-verse", "spider-man-no-way-home", 28],
+  ["spider-verse/release/timeline", "your-friendly-neighborhood-spider-man", 28],
   ["defenders", "the-punisher-one-last-kill", 5],
   ["animation", "spider-man-into-the-spider-verse", 14],
   ["marvel-tv", "legion", 15],

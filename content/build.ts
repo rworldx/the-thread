@@ -184,10 +184,14 @@ function merge(t: TitleSource): TitleSource {
    * wholesale would silently blank it. Merging field-by-field means an authored
    * Arabic line wins over the `ar-SA` seed while the English keeps syncing.
    */
-  const seed =
-    g.overviewEn && g.overviewAr
-      ? { en: g.overviewEn, ar: g.overviewAr }
-      : null;
+  /* Both languages or neither, counting the authored line: an Arabic line
+     written by hand completes an English overview TMDB has. Requiring TMDB to
+     have both dropped the English from every title whose Arabic is ours. */
+  const both = {
+    en: t.context?.en ?? g.overviewEn,
+    ar: t.context?.ar ?? g.overviewAr,
+  };
+  const seed = both.en && both.ar ? { en: both.en, ar: both.ar } : null;
   const seededContext =
     t.context || seed ? { ...seed, ...stripUndefined(t.context) } : null;
 
@@ -406,7 +410,13 @@ export interface TitleVideo {
  * three or four, and showing one and calling it "the trailer" hid the rest.
  */
 export function videosOf(id: string): TitleVideo[] {
-  return generated[id]?.videos ?? [];
+  const fetched = generated[id]?.videos ?? [];
+  if (fetched.length > 0) return fetched;
+  return (byIdLate().get(id)?.videosFallback ?? []).map((v) => ({
+    ...v,
+    official: true,
+    publishedAt: null,
+  }));
 }
 
 /** The gallery. Capped at 8 by the sync so the committed JSON stays reviewable. */
@@ -419,9 +429,27 @@ export function backdropOf(id: string): string | null {
   return generated[id]?.backdrop ?? null;
 }
 
+/** An actor's photo wherever TMDB credits them, for a cast typed by hand. */
+let photos: Map<string, string> | null = null;
+function photoOf(actor: string): string | null {
+  photos ??= new Map(
+    Object.values(generated).flatMap((g) =>
+      (g?.cast ?? []).flatMap((c): [string, string][] =>
+        c.actorPhoto ? [[c.actor, c.actorPhoto]] : [],
+      ),
+    ),
+  );
+  return photos.get(actor) ?? null;
+}
+
 /** Top 12 by billing order. */
 export function castOf(id: string): CastCredit[] {
-  return generated[id]?.cast ?? [];
+  const fetched = generated[id]?.cast ?? [];
+  const missing = (byIdLate().get(id)?.castFallback ?? []).filter(
+    (c) => !fetched.some((f) => f.actor === c.actor),
+  );
+  if (missing.length === 0) return fetched;
+  return [...missing.map((c) => ({ ...c, actorPhoto: photoOf(c.actor) })), ...fetched];
 }
 
 const announced = announcedRaw as Record<string, string[]>;
@@ -445,8 +473,10 @@ export function isReveal(titleId: string, actor: string, now = new Date()): bool
 
 /** Is the title out? Partial dates count only once their whole span is past. */
 export function isOut(titleId: string, now = new Date()): boolean {
-  const date = byIdLate().get(titleId)?.releaseDate;
-  if (!date) return false;
+  const t = byIdLate().get(titleId);
+  if (!t) return false;
+  if (t.out) return true;
+  const date = t.releaseDate;
   const today = now.toISOString().slice(0, 10);
   if (/^\d{4}$/.test(date)) return date < today.slice(0, 4);
   if (/^\d{4}-\d{2}$/.test(date)) return date < today.slice(0, 7);

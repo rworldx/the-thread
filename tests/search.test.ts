@@ -78,11 +78,14 @@ describe("S. search", () => {
     expect(ids("الرجل الحديدي")).toContain("iron-man");
   });
 
-  it("S4b real matches push the guesses out: doom is Doomsday alone", () => {
+  it("S4b real matches push the guesses out: doom finds Doom and Doomsday", () => {
     /* "doom" used to reach Moon Knight, Death Too Soon and Far From Home by
        two edits on a four-letter word. */
     const titles = ITEMS.filter((i) => i.kind !== "character");
-    expect(search("doom", titles).map((r) => r.item.id)).toEqual(["avengers-doomsday"]);
+    expect(search("doom", titles).map((r) => r.item.id)).toEqual([
+      "doctor-doom-vs-the-avengers",
+      "avengers-doomsday",
+    ]);
   });
 
   it("S4c a series lists in order: Iron Man, then 2, then 3", () => {

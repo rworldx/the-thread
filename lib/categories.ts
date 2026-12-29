@@ -33,13 +33,17 @@ function homeOf(t: { id: string; universe: string }): string {
  * Spider-Verse means everything Spider-Man. Matched on the id, which names the
  * characters for every one of them.
  *
- * Who stays out: Spider-Woman is her own character. Mutant X is not the X-Men,
+ * Spider-Woman, the preschool shorts Spidey leads and the two crossovers he is in
+ * are Spider-Verse because Disney+ files them there. Who stays out: Mutant X is not the X-Men,
  * and Doomsday, where both teams appear, is an Avengers film. The old Daredevil
  * and Punisher films are other versions, not the Netflix story; Echo, Born Again
  * and One Last Kill carry that one on.
  */
 const FAMILY: [category: string, id: RegExp][] = [
-  ["spider-verse", /spider-man|spidey|spider-verse|spider-noir/],
+  [
+    "spider-verse",
+    /spider-man|spidey|spider-verse|spider-noir|spider-woman|super-hero-adventures-2017|mission-marvel|marvels-ultimate-comics/,
+  ],
   ["x-men", /x-men|deadpool|generation-x|marvel-anime-wolverine/],
   ["fantastic-four", /fantastic-four/],
   ["defenders", /^(echo-|daredevil-born-again|the-punisher-one-last-kill)/],

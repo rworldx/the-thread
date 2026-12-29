@@ -87060,5 +87060,6355 @@
       "Comedy",
       "Family"
     ]
+  },
+  "silver-surfer-1998": {
+    "tmdbId": 1130,
+    "tmdbType": "tv",
+    "releaseDate": "1998-02-07",
+    "runtimeMin": 257,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "The Origin of the Silver Surfer (1)",
+        "still": "/EiwtRrZliil0D1qhX5Uaae38zA.jpg",
+        "runtime": 19
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "The Origin of the Silver Surfer (2)",
+        "still": "/9hZSt1dOFPPI0tFb2n1ZlJO3C0y.jpg",
+        "runtime": 19
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "The Origin of the Silver Surfer (3)",
+        "still": "/mA1P88B1VJCc6GdHaE3qe45CltY.jpg",
+        "runtime": 19
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "The Planet of Dr. Moreau",
+        "still": "/gnaYt2ZQXasmrMCbj1wr35q4u7P.jpg",
+        "runtime": 20
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Learning Curve (1)",
+        "still": "/g8jlT5kB74byYbPaaGOjJUNgOzj.jpg",
+        "runtime": 20
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Learning Curve (2)",
+        "still": "/ADenndTYdwi4wC8oFUUTZVD8HU.jpg",
+        "runtime": 20
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "name": "Innervisions",
+        "still": "/e6mOVoyntG6xzprVULnfD0n9SMZ.jpg",
+        "runtime": 20
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "name": "Antibody",
+        "still": "/s2Fqk2KUJxO3wQoHiOecuA9XiER.jpg",
+        "runtime": 20
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "name": "Second Foundation",
+        "still": "/pV2WufVxLDvoTiGU0NHvOTgt9vM.jpg",
+        "runtime": 20
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "name": "Radical Justice",
+        "still": "/2yQDhjhJh1m05zHQ5eZix8EeWiH.jpg",
+        "runtime": 20
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "name": "Return to Zenn-La",
+        "still": "/vdndcH7grFWT6oelqY8GlcmMM7a.jpg",
+        "runtime": 20
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "name": "The End of Eternity",
+        "still": "/xOhirjjOkEtsI24ZwB3sgiFeVBp.jpg",
+        "runtime": 20
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "name": "The Forever War",
+        "still": "/jDKvv4KuHOUmo4YP6UQmHuPO8Oy.jpg",
+        "runtime": 20
+      }
+    ],
+    "posterPath": "/18rhdRDXAAHUTsbWtIQn2ZkjRL9.jpg",
+    "posterTint": "#505969",
+    "overviewEn": "The adventures of the cosmic wanderer as he seeks his lost home after rebelling from his master.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt0203268",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.4,
+    "tmdbVotes": 106,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/18rhdRDXAAHUTsbWtIQn2ZkjRL9.jpg",
+      "/a3QzBZjbZ6b26RS6LY828IbJWL2.jpg",
+      "/l6Vlb1KxWauhVz1zyO2C3Co2oJu.jpg",
+      "/mBJTL4CRSoNkAQRmfwbiLTtviuW.jpg",
+      "/uO4uvQMH7yysdDXoJLj33KK0VFU.jpg",
+      "/y3avRwCpoHrsv6n2J2qDmzc2jrv.jpg",
+      "/oBb1kR4sDndFIER95X0bV0zqNLz.jpg",
+      "/bcj6fyxXCiyIk0r68fbNSxagCmO.jpg"
+    ],
+    "backdrop": "/jTupUx9wdoIKe8BFoP5Z1xzEtno.jpg",
+    "cast": [
+      {
+        "actor": "Paul Essiembre",
+        "actorPhoto": "/cM9uhNoWtNBfjVpmESoL0HJf9UX.jpg",
+        "character": "Silver Surfer (voice)"
+      },
+      {
+        "actor": "James Blendick",
+        "actorPhoto": null,
+        "character": "Galactus (voice)"
+      },
+      {
+        "actor": "Tara Rosling",
+        "actorPhoto": "/x1vkkAW1EAUDT98S4hrRw6MVl1X.jpg",
+        "character": "Nova (voice) / Frankie Raye (voice)"
+      },
+      {
+        "actor": "Camilla Scott",
+        "actorPhoto": null,
+        "character": "Shalla-Bal (voice)"
+      },
+      {
+        "actor": "Elizabeth Shepherd",
+        "actorPhoto": "/3PdsbzGJ2zokEhSOgNl8dO74Uja.jpg",
+        "character": "Infinity (voice)"
+      },
+      {
+        "actor": "John Neville",
+        "actorPhoto": "/q9dqdcETh7fejWKYpIRz1tWnkN3.jpg",
+        "character": "Eternity (voice)"
+      },
+      {
+        "actor": "Gary Krawford",
+        "actorPhoto": null,
+        "character": "Thanos (voice)"
+      },
+      {
+        "actor": "Marc Strange",
+        "actorPhoto": "/vNAbFOm8f1eQs3235fBnP6BJN2i.jpg",
+        "character": "Lord Glenn (voice)"
+      },
+      {
+        "actor": "Robert Bockstael",
+        "actorPhoto": "/jDSaEKivomnhHisZoxD3N501HRB.jpg",
+        "character": "Pip the Troll (voice)"
+      },
+      {
+        "actor": "Colin Fox",
+        "actorPhoto": "/jerBP2JU4zgLEWRPwoMFzTUrnkr.jpg",
+        "character": "Uatu the Watcher (voice)"
+      },
+      {
+        "actor": "Norm Spencer",
+        "actorPhoto": "/2UgkhRFpZtGhEdbCkkeBfuwujTk.jpg",
+        "character": "Drax the Destroyer (voice)"
+      },
+      {
+        "actor": "John Stocker",
+        "actorPhoto": "/Aqz4LEZmrpnRCd1ru4y0A3jaoo7.jpg",
+        "character": "Ivar (voice)"
+      },
+      {
+        "actor": "Alison Sealy-Smith",
+        "actorPhoto": "/w4TSJBggA4c1YnXenKIOHYwuLla.jpg",
+        "character": "Gamora (voice)"
+      },
+      {
+        "actor": "Jennifer Darling",
+        "actorPhoto": "/rDD3Nrpm1m61gsk1i3bFvZw0ljZ.jpg",
+        "character": "Nebula (voice)"
+      },
+      {
+        "actor": "Cedric Smith",
+        "actorPhoto": "/wW6TtXWBChAD4ANSxVV8r6g8aw5.jpg",
+        "character": "Mentor (voice)"
+      },
+      {
+        "actor": "Roy Lewis",
+        "actorPhoto": "/5QOGzehKi2sk7JhovyybyqPIfo9.jpg",
+        "character": "Ego the Living Planet (voice)"
+      },
+      {
+        "actor": "Elizabeth Hanna",
+        "actorPhoto": "/ogiU5ZtrVrO9uWaUWuTfjvekuSv.jpg",
+        "character": "Kili the Troll (voice)"
+      },
+      {
+        "actor": "David Hemblen",
+        "actorPhoto": "/J4P6glhqi6wAVODKkuhiZm2dzM.jpg",
+        "character": "Husserl (voice) / The Supreme Intelligence (voice)"
+      },
+      {
+        "actor": "Don Francks",
+        "actorPhoto": "/q1bvy838NZCLDxWLpwhJYC5FsDA.jpg",
+        "character": "Kalek (voice)"
+      },
+      {
+        "actor": "Nicole Oliver",
+        "actorPhoto": "/plAsVfhTrYaU78JrZbJSQ4uXpX1.jpg",
+        "character": "Gamma (voice)"
+      },
+      {
+        "actor": "Chris Britton",
+        "actorPhoto": "/aglAvk5ctIPWVWsGHX5T41Cna2V.jpg",
+        "character": "Zarek (voice)"
+      },
+      {
+        "actor": "Karl Pruner",
+        "actorPhoto": "/vUX3LffH5W2nzYvOwCdTXCpowi2.jpg",
+        "character": "Beta Ray Bill (voice)"
+      },
+      {
+        "actor": "Oliver Becker",
+        "actorPhoto": "/thHAldvASqV6VNGjn5zWymYpC3B.jpg",
+        "character": "Adam Warlock (voice)"
+      },
+      {
+        "actor": "Alyson Court",
+        "actorPhoto": "/kPeTYEV6vyyAJEsUlomVpiLcd6v.jpg",
+        "character": "Amber (voice)"
+      },
+      {
+        "actor": "Colette Stevenson",
+        "actorPhoto": "/cw8MZts1nwxvq0xuijEuKTklApA.jpg",
+        "character": "Tor-Kay (voice)"
+      }
+    ],
+    "authors": [
+      "Larry Brody"
+    ],
+    "authorPhotos": [
+      null
+    ],
+    "authorRole": "creator",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Kids"
+    ]
+  },
+  "phineas-and-ferb-mission-marvel": {
+    "tmdbId": 284019,
+    "tmdbType": "movie",
+    "releaseDate": "2013-08-16",
+    "runtimeMin": 45,
+    "episodes": [],
+    "posterPath": "/da2AREjdecPInHzWeZ550X1aYDU.jpg",
+    "posterTint": "#bb8f40",
+    "overviewEn": "Phineas and Ferb team up with the Avengers to save the world from Dr. Doofenshmirtz and a group of dangerous supervillains.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt33336639",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.571,
+    "tmdbVotes": 210,
+    "trailerKey": "stHZPQQyuJ0",
+    "videos": [
+      {
+        "key": "stHZPQQyuJ0",
+        "name": "Phineas and Ferb: Mission Marvel Trailer",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2013-06-06T23:11:52.000Z"
+      }
+    ],
+    "posters": [
+      "/da2AREjdecPInHzWeZ550X1aYDU.jpg",
+      "/evzLYJK3QY9f0v1hoG3ZgGPYxB.jpg"
+    ],
+    "backdrop": "/cmQdrAsmZomfAl3v7WurDvZM7UK.jpg",
+    "cast": [
+      {
+        "actor": "Vincent Martella",
+        "actorPhoto": "/9vcbTBhKHsGrbZKEg4w9nFBWeQ6.jpg",
+        "character": "Phineas Flynn (voice)"
+      },
+      {
+        "actor": "Thomas Brodie-Sangster",
+        "actorPhoto": "/tapXeOg3wnezcjm2ENox0lL2b25.jpg",
+        "character": "Ferb Fletcher (voice)"
+      },
+      {
+        "actor": "Ashley French",
+        "actorPhoto": "/ot6ib67jxvKVG1JCBl0ROPGtdeP.jpg",
+        "character": "Candace Flynn (voice)"
+      },
+      {
+        "actor": "Dee Bradley Baker",
+        "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
+        "character": "Perry the Platypus (voice)"
+      },
+      {
+        "actor": "Maulik Pancholy",
+        "actorPhoto": "/89zHn7lNQEOfmOzv8A3LW3Gwqwm.jpg",
+        "character": "Baljeet Tjinder (voice)"
+      },
+      {
+        "actor": "Bobby Gaylor",
+        "actorPhoto": "/cnquuxR4N1JYPCYIgzFk5Ajdxxs.jpg",
+        "character": "Buford Van Stomm (voice)"
+      },
+      {
+        "actor": "Alyson Stoner",
+        "actorPhoto": "/oIjU19kaJv2laaYnAHemghHfyPh.jpg",
+        "character": "Isabella Garcia-Shapiro (voice)"
+      },
+      {
+        "actor": "Travis Willingham",
+        "actorPhoto": "/clvP30k6cUMf4hukRQqZD3k9z4S.jpg",
+        "character": "Thor (voice)"
+      },
+      {
+        "actor": "Adrian Pasdar",
+        "actorPhoto": "/4KdM69ljovbLumGoVe8ct9s6GJm.jpg",
+        "character": "Tony Stark / Iron Man (voice)"
+      },
+      {
+        "actor": "Drake Bell",
+        "actorPhoto": "/6KxFiHrqiniS3oxV4NCz0sYNTuo.jpg",
+        "character": "Peter Parker / Spider-Man (voice)"
+      },
+      {
+        "actor": "Fred Tatasciore",
+        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
+        "character": "Hulk (voice)"
+      },
+      {
+        "actor": "Liam O'Brien",
+        "actorPhoto": "/ko7Bba6fQEaAbVFAp1kQHTzuYCp.jpg",
+        "character": "Red Skull (voice)"
+      },
+      {
+        "actor": "Charlie Adler",
+        "actorPhoto": "/8BTRX2Udz3PWEMuoQX9vUxVKu38.jpg",
+        "character": "M.O.D.O.K. (voice)"
+      },
+      {
+        "actor": "Danny Trejo",
+        "actorPhoto": "/7JrUkRGBscZ1Hy5JinaaXjjzSCF.jpg",
+        "character": "Venom (voice)"
+      },
+      {
+        "actor": "Peter Stormare",
+        "actorPhoto": "/1rtpuUqBV29jDc1huUhtjGDbEwn.jpg",
+        "character": "Whiplash (voice)"
+      },
+      {
+        "actor": "Caroline Rhea",
+        "actorPhoto": "/mlZbWfwoGkoGlbDhOscfo9f0jT4.jpg",
+        "character": "Linda Flynn-Fletcher (voice)"
+      },
+      {
+        "actor": "Richard O'Brien",
+        "actorPhoto": "/9FMfj8IcXuwKrfBvdNRBKv6WPC1.jpg",
+        "character": "Lawrence Fletcher (voice)"
+      },
+      {
+        "actor": "Chi McBride",
+        "actorPhoto": "/cesCeJZ5gSywA9lTYReB5uhkfek.jpg",
+        "character": "Nick Fury (voice)"
+      },
+      {
+        "actor": "Tyler Alexander Mann",
+        "actorPhoto": "/z85TAwX6DN2xXaHbKBA6zwN1WzH.jpg",
+        "character": "Carl (voice)"
+      },
+      {
+        "actor": "John Viener",
+        "actorPhoto": "/zOrJ9ypXMjtlhqfl8JRop7my3cr.jpg",
+        "character": "Norm (voice)"
+      },
+      {
+        "actor": "Stan Lee",
+        "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
+        "character": "NY Hotdog Vendor / Narrator (voice)"
+      },
+      {
+        "actor": "Jack McBrayer",
+        "actorPhoto": "/cbr26xDPEiOuYQxggtCPbu5xhDU.jpg",
+        "character": "Irving DuBois (voice)"
+      },
+      {
+        "actor": "Allie Mac Kay",
+        "actorPhoto": null,
+        "character": "Little Old Lady"
+      }
+    ],
+    "authors": [
+      "Robert Hughes",
+      "Sue Perrotto"
+    ],
+    "authorPhotos": [
+      "/7r5iTGTwkI0GizUhRcjsqZP6AW7.jpg",
+      null
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Animation",
+      "Family",
+      "Comedy",
+      "TV Movie",
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ]
+  },
+  "marvel-super-hero-adventures-2017": {
+    "tmdbId": 93508,
+    "tmdbType": "tv",
+    "releaseDate": "2017-10-13",
+    "runtimeMin": 144,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "One Big Mess",
+        "still": "/7zrjdEP6rTpgQHmIZLVLcieAX2r.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Uh Oh, It's Magic!",
+        "still": "/rQKFdBLrzwUFkNlDdKAN9EdoJDA.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "That Drone Cat",
+        "still": "/ggYfSRpDVLV8YiaECCCf22f534R.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Rock and Roll",
+        "still": "/xDFHGvVvejBgOtOVSRmmLlBOToJ.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Electric Youth",
+        "still": "/qRJPbUYFQoXYhxrLuPvW2Rb7nNY.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "The Toys Are Back In Town",
+        "still": "/hwMCEnj61kDhV6zJ2UjSAnvNKB9.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "name": "Way Outer Space",
+        "still": "/2FtqonuYc2cGeLyI6aHcEjpvHUi.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "name": "Family Friendly",
+        "still": "/1Cre46td4wWXpyBauKEodYMiB1d.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "name": "Stomp and Listen",
+        "still": "/2qgCGE25Ti8IXNjQitPa8IppQmI.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "name": "Are You Sure? I'm Positive!",
+        "still": "/kkGqwq6bxLterpVCJBW9uGzIZy.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "name": "Evil Mittens",
+        "still": "/k8Z1RqnEyECZqJMQPQSmYVATnT8.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "name": "Dr. Octopus's Garden",
+        "still": "/Ak9WQdZhaJJ9onPYZqxZCyDDNs5.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "name": "Mine!",
+        "still": "/zl5b0Dhlx890K9pviNpspoyVwLw.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "name": "Now That's Funny!",
+        "still": "/6xpIBOANw62T1Y5AyQkrAjMcpZg.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "name": "LISTEN",
+        "still": "/hpCYfOvrAAnJlosQ3rV6zjqNSOK.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "name": "Sticky Mittens",
+        "still": "/A0HHN6zMLxEUE4c5y04mlb6FaFh.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "name": "Cloudy With A Chance of Smiles",
+        "still": "/x8uFGPloDQL04Y5TWW6IHztSOsh.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "name": "That's Why They Make Chocolate and Vanilla",
+        "still": "/sIBsr1Xi7TyT2MmHeFycdRT76Qn.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "name": "It's An Alien!",
+        "still": "/xSjciZ69rlInZ8woBCbLDDCTGcC.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "name": "You Go High, I'll Go Low",
+        "still": "/wJqyieh5VeFlYX0IptOE6s872cS.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 3,
+        "number": 1,
+        "name": "Sorry Seems To Be The Hardest Word",
+        "still": "/t4BEymv9EHpWLRiY689BZdA5URL.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 3,
+        "number": 2,
+        "name": "The Claws of Life",
+        "still": "/d9pj3YUq5FsrWaZ3oVMbaAGbuCT.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 3,
+        "number": 3,
+        "name": "Not So Dry Cleaners",
+        "still": "/vZMOA3G0o9G2iWp9zh6QKYP0fTM.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 3,
+        "number": 4,
+        "name": "From Hulk to Eternity",
+        "still": "/kZTLG9RQ5VPhoazNPtrnlZq7h2t.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 3,
+        "number": 5,
+        "name": "Sticky Rain",
+        "still": "/dBFqirqtDd6d126LKGT2EFX2aAo.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 3,
+        "number": 6,
+        "name": "Try It, You'll Like It",
+        "still": "/5V0IISj2IUQhq5xA05z3TWqBvBT.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 3,
+        "number": 7,
+        "name": "Bend, Don't Break",
+        "still": "/a1Bx7zUgyAAVV4sLkgbri9y6c60.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 3,
+        "number": 8,
+        "name": "That's What Friends Are For",
+        "still": "/mDSBptHYigWth1JqdMhDhrNb99x.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 3,
+        "number": 9,
+        "name": "Happy Birthday",
+        "still": "/m0LJZxUuKZFLleOPevT1Mavn7Es.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 3,
+        "number": 10,
+        "name": "Things That Go HaHa! In the Night",
+        "still": "/piKxjTGOvvP4D1aFXq3pNqzprxN.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 4,
+        "number": 1,
+        "name": "Charge Ahead",
+        "still": "/mkhQPefJoin5z9gbWvvb9FUfC9s.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 4,
+        "number": 2,
+        "name": "Aww... Do I Have To?",
+        "still": "/9NziJwWSARv2dWMcD0lcfowpUuA.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 4,
+        "number": 3,
+        "name": "It's On Me",
+        "still": "/tFEupFzddeX611hzZJzHxJt6AFd.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 4,
+        "number": 4,
+        "name": "Promises Promises",
+        "still": "/sb40SPR4iUUtTzOINxgfMXJq8bL.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 4,
+        "number": 5,
+        "name": "Outside The Box",
+        "still": "/pH4O7PbRCaXZt4cSPkOGOX8ziPA.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 4,
+        "number": 6,
+        "name": "It's Clobberin' Time",
+        "still": "/55FiepGRmAlaKXSrDN22lTFfjdL.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 4,
+        "number": 7,
+        "name": "It's Too Darn Hot",
+        "still": "/mEURFLktTjkqrPxXA2mwOLoVli5.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 4,
+        "number": 8,
+        "name": "One For All and All 4 One",
+        "still": "/uWghbxpq0RZtoesGdFPjU1WZi2E.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 4,
+        "number": 9,
+        "name": "Building Bridges",
+        "still": "/lTW6qKEIkjaKrux3ZxtaTzClMk0.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 4,
+        "number": 10,
+        "name": "Obstacle, Of Course",
+        "still": "/vBlwrUODFxd3yXG1Fzy7VCn5Bdn.jpg",
+        "runtime": 3
+      }
+    ],
+    "posterPath": "/9D5tShfIdGPo7sUB4vbe7qZ1DSx.jpg",
+    "posterTint": "#737f8f",
+    "overviewEn": "Our favorite crime-fighting super hero, Spider-Man, is back with more amazing adventures and, with the help of both old and new super hero friends, recounts the important lessons he’s learned along the way.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt7726152",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5,
+    "tmdbVotes": 8,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/9D5tShfIdGPo7sUB4vbe7qZ1DSx.jpg",
+      "/c3LbkTgpjeHkdz2fGsVtnYHIaGy.jpg"
+    ],
+    "backdrop": "/90NsrW9A9s5XS4qQJeSdO4b34QO.jpg",
+    "cast": [
+      {
+        "actor": "Cole Howard",
+        "actorPhoto": null,
+        "character": "Spider-Man (voice)"
+      },
+      {
+        "actor": "Michael Dobson",
+        "actorPhoto": "/AjzZvcIWkq6mUC5dIxgGsPCv8bk.jpg",
+        "character": "Ultron (voice) / Absorbing Man (voice)"
+      },
+      {
+        "actor": "Ian James Corlett",
+        "actorPhoto": "/y0p99omSo8CgHWPjv7qXtAQVyzr.jpg",
+        "character": "Electro (voice) / Swarm (voice)"
+      },
+      {
+        "actor": "Sam Vincent",
+        "actorPhoto": "/eJadsFcztqQZQIKzL5cMyasi1oa.jpg",
+        "character": "Green Goblin (voice) / Miek (voice)"
+      },
+      {
+        "actor": "Brian Drummond",
+        "actorPhoto": "/oNKCHFuMZTASvyayEj3cRXLEjJL.jpg",
+        "character": "Iron Man (voice) / Groot (voice)"
+      },
+      {
+        "actor": "Sam Vincent",
+        "actorPhoto": "/eJadsFcztqQZQIKzL5cMyasi1oa.jpg",
+        "character": "Green Goblin (voice) / Blackjack (voice)"
+      },
+      {
+        "actor": "Bill Newton",
+        "actorPhoto": "/qVrw91HR7dGFRfcyKuIgdPM58KR.jpg",
+        "character": "Mr. Fantastic (voice)"
+      },
+      {
+        "actor": "Lauren Jackson",
+        "actorPhoto": "/n4Bi60w570nsOpipDt7qLyvYqqs.jpg",
+        "character": "Sue Storm / Invisible Woman (voice)"
+      },
+      {
+        "actor": "Matt Cowlrick",
+        "actorPhoto": null,
+        "character": "Loki / Hot Dog Vendor (voice)"
+      },
+      {
+        "actor": "Brian Drummond",
+        "actorPhoto": "/oNKCHFuMZTASvyayEj3cRXLEjJL.jpg",
+        "character": "Iron Man (voice)"
+      },
+      {
+        "actor": "David Attar",
+        "actorPhoto": "/1lIN4todYkAdC4al3GyMLfYoKlX.jpg",
+        "character": "Thor (voice)"
+      },
+      {
+        "actor": "James Blight",
+        "actorPhoto": "/uHJ4OiRCe3kIa23ess2YtsfTxyl.jpg",
+        "character": "Hulk (voice)"
+      },
+      {
+        "actor": "Adrian Petriw",
+        "actorPhoto": "/3jbR14GEKoUCbrs3NVmQw8eWRvu.jpg",
+        "character": "Ant-Man (voice)"
+      },
+      {
+        "actor": "Luc Roderique",
+        "actorPhoto": "/jeAxcgvhKGTsiGyNnNTfG2qpK1S.jpg",
+        "character": "Doctor Octopus (voice)"
+      },
+      {
+        "actor": "Zac Siewert",
+        "actorPhoto": "/c61jyDw6acKL3bE8jjK3sUwRO3O.jpg",
+        "character": "Miles Morales (voice)"
+      },
+      {
+        "actor": "Ian James Corlett",
+        "actorPhoto": "/y0p99omSo8CgHWPjv7qXtAQVyzr.jpg",
+        "character": "Electro (voice)"
+      },
+      {
+        "actor": "Michael Daingerfield",
+        "actorPhoto": "/jvjsW7Qd7w7WWhtxRqUzuUAZepE.jpg",
+        "character": "Captain America / Tinkerer (voice)"
+      },
+      {
+        "actor": "Jacqueline Samuda",
+        "actorPhoto": "/vhyFejHUR3YOjZK3uykbrLFaWh3.jpg",
+        "character": "Captain Marvel (voice)"
+      },
+      {
+        "actor": "Omari Newton",
+        "actorPhoto": "/sm5maXokSm3X3ctZzb7htowLXNU.jpg",
+        "character": "Black Panther (voice)"
+      },
+      {
+        "actor": "Marlie Collins",
+        "actorPhoto": "/rEMLA1mGza69RtmGBjkLPL3FnKG.jpg",
+        "character": "Wasp (voice)"
+      },
+      {
+        "actor": "Jesse Inocalla",
+        "actorPhoto": null,
+        "character": "Reptil (voice)"
+      },
+      {
+        "actor": "Aliza Vellani",
+        "actorPhoto": "/tu1C6uOXmCOpINfAzPeXWbvyts9.jpg",
+        "character": "Ms. Marvel (voice)"
+      },
+      {
+        "actor": "Michael Dobson",
+        "actorPhoto": "/AjzZvcIWkq6mUC5dIxgGsPCv8bk.jpg",
+        "character": "Ultron (voice)"
+      },
+      {
+        "actor": "Emily Tennant",
+        "actorPhoto": "/feZDxU3OB9rJjqH3g7a3zH88mkG.jpg",
+        "character": "Ghost-Spider (voice)"
+      },
+      {
+        "actor": "Michael Daingerfield",
+        "actorPhoto": "/jvjsW7Qd7w7WWhtxRqUzuUAZepE.jpg",
+        "character": "Captain America (voice)"
+      },
+      {
+        "actor": "Gigi Saul Guerrero",
+        "actorPhoto": "/vCNCMd3bGpG9fSOTe7IiTOcTr1j.jpg",
+        "character": "Spider-Girl (voice)"
+      },
+      {
+        "actor": "Deven Mack",
+        "actorPhoto": "/qfFZTN1lgoliBK4uf9aHjejSqZF.jpg",
+        "character": "Falcon (voice)"
+      },
+      {
+        "actor": "Andrew Francis",
+        "actorPhoto": "/lvmgsIzCobciX8vDAX8wyBVDryq.jpg",
+        "character": "Hobgoblin (voice)"
+      },
+      {
+        "actor": "Diana Kaarina",
+        "actorPhoto": "/xXSKWcM0uztY2iwUz5U31Wn6etR.jpg",
+        "character": "Nebula (voice)"
+      },
+      {
+        "actor": "Trevor Devall",
+        "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
+        "character": "Rocket (voice)"
+      },
+      {
+        "actor": "Toren Atkinson",
+        "actorPhoto": null,
+        "character": "Doctor Strange (voice)"
+      },
+      {
+        "actor": "Elysia Rotaru",
+        "actorPhoto": "/fqrrrmc91VmLKQu7y4cW26YQKzh.jpg",
+        "character": "She-Hulk (voice)"
+      },
+      {
+        "actor": "Matt Cowlrick",
+        "actorPhoto": null,
+        "character": "Loki (voice)"
+      },
+      {
+        "actor": "Michael Dobson",
+        "actorPhoto": "/AjzZvcIWkq6mUC5dIxgGsPCv8bk.jpg",
+        "character": "Absorbing Man (voice)"
+      },
+      {
+        "actor": "Sam Vincent",
+        "actorPhoto": "/eJadsFcztqQZQIKzL5cMyasi1oa.jpg",
+        "character": "Blackjack (voice)"
+      },
+      {
+        "actor": "Odessa Rojen",
+        "actorPhoto": null,
+        "character": "Ironheart (voice)"
+      },
+      {
+        "actor": "Nicole Oliver",
+        "actorPhoto": "/plAsVfhTrYaU78JrZbJSQ4uXpX1.jpg",
+        "character": "Morgan Le Fay (voice)"
+      },
+      {
+        "actor": "Tabitha St. Germain",
+        "actorPhoto": "/bscsV3Gg7bmaZvvcbyS1265QaVT.jpg",
+        "character": "Boy / Girl (voice)"
+      }
+    ],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation",
+      "Kids",
+      "Comedy"
+    ]
+  },
+  "iron-man-and-his-awesome-friends": {
+    "tmdbId": 274388,
+    "tmdbType": "tv",
+    "releaseDate": "2025-08-11",
+    "runtimeMin": 962,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Enter the Iron Friends",
+        "still": "/6XafFXy8Xm6NRehSmKnkNuGpgsz.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Amadeus Cho's Eggcellent Eggventure!",
+        "still": "/7MCMaqDdskZZSMBzsy0PDRClzc4.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Great Expo-tations",
+        "still": "/yExiIu2VEWZKJVz7jfep35K3kEW.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Bouncy Boots",
+        "still": "/8fu8cVZkgFUD5xkZKjpP46rFd4k.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Totally Awesome Beach Day",
+        "still": "/gRwGQIu0KgFF5ip3iFb9o5JC158.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Swarm Stinks It Up",
+        "still": "/cimReNz5E4fqQpIqNVF082dqZLq.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "name": "The Ultron Song",
+        "still": "/c2AWbOEWdRVxDCvgbeA7WwybT4b.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "name": "Black Panther and the Boot",
+        "still": "/avGw9AYI3AsF5udL5XAoRXcCLYS.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "name": "Captain America Goes Fast",
+        "still": "/7RIf3OvSlccsmjKTWXl4g20n0rv.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "name": "Ironheart's Awesome Playground",
+        "still": "/8vBdyXJQdqwJjSKwSTFkB5ruyIJ.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "name": "Tony and the Rolling Stones",
+        "still": "/fUZ8ImDjptzozdBx7OfHXkliJXJ.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "name": "Ironheart's Muddy Adventure",
+        "still": "/9R1GhzohjDHTIZ5GllSDghJGw7i.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "name": "Welcome to Wakanda",
+        "still": "/cwV8WYCN5RPRYecNcS5mQ3WTQYQ.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 14,
+        "name": "Puppy Dog Fun",
+        "still": "/lvzUbRyoKKMCSki4hSunYTELVot.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 15,
+        "name": "Ironheart's Baseball Blast",
+        "still": "/p1Z5WWdIH8zZMV3YZaSsW4MzR7E.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 16,
+        "name": "Swarm the IQ",
+        "still": "/qJhhs6b5GI94hpKlJzwId1poFkp.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 17,
+        "name": "Iron Friends Trick or Treats!",
+        "still": "/dHEe06vDfDhe95iPRZA6Ho4aR9t.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 18,
+        "name": "Leaping into Fall",
+        "still": "/8qIpmGbb3I4oXhrdRVM2f6ExMbB.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 19,
+        "name": "Special Delivery for the Iron Friends",
+        "still": "/xXOJFnJTuGN1uTM2b1ywkEQzEKw.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 20,
+        "name": "The Fix-It Bot Fiasco",
+        "still": "/xwT6cVIP5h4Oums2TiqwF5ooSVi.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 21,
+        "name": "Baby Vision",
+        "still": "/vwx6M2cs51gJGXvnEd9C3fqlrJA.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 22,
+        "name": "Ironheart's Racing Adventure",
+        "still": "/aR2zFtCxdc6h28kt2zdgtgaphM0.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 23,
+        "name": "Iron Hulk and the Bees",
+        "still": "/4Ax6oGOVcqPL5YTOlgDi8hFTn8i.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 24,
+        "name": "Fly Away Iron Friends",
+        "still": "/av7hUCxOgZoCid64W4DUD5sIFUk.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 25,
+        "name": "The Iron Friends Go Camping",
+        "still": "/oxlLjc2WCXxU2R8KBIadAQBpzn8.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 26,
+        "name": "Swarm and Bugs Go to a Concert",
+        "still": "/pKpgNQ3C2Nx50S2Ii27UOnygWmi.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 27,
+        "name": "Redwing's First Flight",
+        "still": "/6EUfJO6HenFxDSAQbSUlO4ZJ66z.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 28,
+        "name": "Absorbing Man Gets Shiny",
+        "still": "/cBFjibJYwpZsrfdSN86Sss4Vv6Q.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 29,
+        "name": "An Iron Friends Christmas",
+        "still": "/QwgWKV2b1QaAv0XIDjZgg377jU.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 30,
+        "name": "Cold As Ice",
+        "still": "/yFw9KmoBWICoUTSuuIMo6ViPa0b.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 31,
+        "name": "The Tale of Hawkeye",
+        "still": "/pZCptMfWudcYMUfxjH2Vo5Bu9lx.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 32,
+        "name": "Iron Sleepover",
+        "still": "/miFnHWiUFKUGUvND5kTW0PIxd3z.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 33,
+        "name": "Ultron Ruins Valentine's Day",
+        "still": "/8hB4n0opH8aZoPNkRa0X3Zjx2o9.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 34,
+        "name": "The Iron Friends and the Trouble at the Tar Pits",
+        "still": "/9f2RFkSgIVcOEpq3OihMv9EQKyX.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 35,
+        "name": "Absorbing Man's Magnetic Mayhem",
+        "still": "/wzBx3buvlSG4UUhoKLLhoEjugLR.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 36,
+        "name": "The Iron Friends and the Baby Birds",
+        "still": "/fuWKohgAEH4PiMG0wMfetYOYEhb.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 37,
+        "name": "The Iron Friends vs. the Iron Fiends",
+        "still": "/tDN59XKimy47crL9Qpxwb1BZEL8.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 38,
+        "name": "Vision's Invisible Trouble",
+        "still": "/qKUbKUY9qPmDsiobzOcLkYpooC6.jpg",
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 39,
+        "name": "Enter the Giant-Sized Iron Friends",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 40,
+        "name": "The Mighty Thor and Mischievous Loki",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 41,
+        "name": "The Caves of Wakanda",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 42,
+        "name": "Swarm's Lightning Bug Blast",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 43,
+        "name": "Gamma's Birthday",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 44,
+        "name": "Ultron vs. Absorbing Man",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 45,
+        "name": "Hawkeye and the Super Smelly Stink Arrows",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 46,
+        "name": "Loki's Movie Mania",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 47,
+        "name": "Game On",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 48,
+        "name": "Let's Go Fly an Iron Kite",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 49,
+        "name": "Wonders of Wakanda",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 50,
+        "name": "Thor and Loki Hit the Road",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 51,
+        "name": "Giant-Man and the Iron Lighthouse",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 52,
+        "name": "Thor and the Frost Giant",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 53,
+        "name": "Sticky Fingers",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 54,
+        "name": "Swarm's Baseball Swing and a Mess",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 55,
+        "name": "Thor and the Legends of Asgard",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 56,
+        "name": "The Iron Friends and the Hot Air Balloons",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 57,
+        "name": "Giant-Sized Iron Pup",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 58,
+        "name": "Loki's Monorail Trouble",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 59,
+        "name": "Swarm Visits the Pier",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 60,
+        "name": "Ultron Says",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 61,
+        "name": "The Iron Friends and the Mystery of the Pier",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 62,
+        "name": "Absorbing Man's Hiccup Change-Up",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 63,
+        "name": "The Iron Friends Capture the Flag",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 64,
+        "name": "The Iron Friends and the Giant Peach Tree",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 65,
+        "name": "Swarm's Underground Shakedown",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 66,
+        "name": "The Iron Friends in Space",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 67,
+        "name": "Bubble Bubble Ultron Trouble",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 68,
+        "name": "The Winged Horses of Asgard",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 69,
+        "name": "Swarm's Robo Termite Takeover",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 70,
+        "name": "Ultron Traps the Iron Friends",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 71,
+        "name": "Absorbing Man and the Super Strong Vibranium",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 72,
+        "name": "Captain America and Loki's Shield Chase",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 73,
+        "name": "A Very Iron Christmas",
+        "still": null,
+        "runtime": 13
+      },
+      {
+        "season": 1,
+        "number": 74,
+        "name": "Hanukkah with the Iron Friends",
+        "still": null,
+        "runtime": 13
+      }
+    ],
+    "posterPath": "/3NlFaIdOkBg2VC3Imi1kbeeGynw.jpg",
+    "posterTint": "#a7a9ac",
+    "overviewEn": "Follow the adventures (and misadventures) of best friends and super geniuses, Tony Stark, Riri Williams and Amadeus Cho as they work together to solve problems both big and small and protect their city.",
+    "overviewAr": "يتعاون الأصدقاء العباقرة توني ستارك وريري ويليامز وأماديوس تشو لحل المشكلات وحماية مدينتهم. ويرتدون بدلاتهم الحديدية ليصبحوا آيرون مان وآيرون هارت وآيرون هالك، ويخوضوا مغامرات بمساعدة فيجن وآيرون باب.",
+    "providers": {
+      "OM": [
+        "TOD"
+      ],
+      "AE": [
+        "STARZPLAY",
+        "TOD"
+      ],
+      "SA": [
+        "STARZPLAY"
+      ],
+      "KW": [
+        "TOD"
+      ],
+      "QA": [
+        "TOD"
+      ],
+      "BH": [
+        "TOD"
+      ],
+      "EG": [
+        "STARZPLAY",
+        "TOD"
+      ],
+      "GB": [
+        "Disney Plus",
+        "Sky Go"
+      ],
+      "US": [
+        "Disney Plus",
+        "fuboTV",
+        "YouTube TV",
+        "DisneyNOW"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+",
+      "StarzPlay",
+      "TOD"
+    ],
+    "imdbId": "tt33997565",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 4.3,
+    "tmdbVotes": 13,
+    "trailerKey": "JYLQcnHxBBs",
+    "videos": [
+      {
+        "key": "JYLQcnHxBBs",
+        "name": "Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2025-07-21T16:05:12.000Z"
+      }
+    ],
+    "posters": [
+      "/3NlFaIdOkBg2VC3Imi1kbeeGynw.jpg",
+      "/dznIZf9IyqvZYmZNCT4eJCozQfU.jpg",
+      "/k88tMYtVYUwVzwAx1MEZEtJFUYa.jpg",
+      "/1upmEmosGxrXF5x6aALZsut6kGV.jpg",
+      "/76nfA3uh6TKHNHfihmAcC08NMSX.jpg"
+    ],
+    "backdrop": "/tHWW3xDD49UZuoirqzUQT046dWi.jpg",
+    "cast": [
+      {
+        "actor": "Kapri Ladd",
+        "actorPhoto": null,
+        "character": "Riri / Ironheart (voice)"
+      },
+      {
+        "actor": "Aidyn James Ahn",
+        "actorPhoto": "/oCkj5AksgUuPskka9Y1QLfUCsJk.jpg",
+        "character": "Amadeus / Iron Hulk (voice)"
+      },
+      {
+        "actor": "Tony Hale",
+        "actorPhoto": "/3dEyZgTye0Ec17VGKp0mJ3aU6ty.jpg",
+        "character": "Ultron (voice)"
+      },
+      {
+        "actor": "Fred Tatasciore",
+        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
+        "character": "Gamma / Iron Pup (voice)"
+      },
+      {
+        "actor": "David Kaye",
+        "actorPhoto": "/izxtFSio5twcVA1oJWPvobxpcZj.jpg",
+        "character": "Vision (voice)"
+      },
+      {
+        "actor": "Talon Warburton",
+        "actorPhoto": "/uJCEouwvWxS5aO9FDyMbukfSAUw.jpg",
+        "character": "Absorbing Man (voice)"
+      },
+      {
+        "actor": "Vanessa Bayer",
+        "actorPhoto": "/8IUjlVY8l7S7BEVhfHzKNgVGpUX.jpg",
+        "character": "Swarm (voice)"
+      },
+      {
+        "actor": "Mason Blomberg",
+        "actorPhoto": "/w7z7RRj5cBCWfOSWzyUfVJeRD8l.jpg",
+        "character": "Tony / Iron Man (voice)"
+      },
+      {
+        "actor": "Lincoln Bonilla",
+        "actorPhoto": "/f0DChUNUzAHbTLp3azrnG3Gb8LM.jpg",
+        "character": "Tony / Iron Man (voice)"
+      },
+      {
+        "actor": "Hero Hunter",
+        "actorPhoto": "/8K08qcirdPdatO5twnhLsw6atfx.jpg",
+        "character": "Sam / Captain America (voice) / Kid 1 (voice) / Kid 2 (voice)"
+      },
+      {
+        "actor": "Trinity Jo-Li Bliss",
+        "actorPhoto": "/a3WQPKhMHOZ5TjdnqStTfquzVB7.jpg",
+        "character": "Girl (voice) / Teen Girl / Little Girl (voice) / Museum Kid (voice)"
+      },
+      {
+        "actor": "Mo Collins",
+        "actorPhoto": "/o34lPu8SgYNeMnZ9WJS2iBvhzmb.jpg",
+        "character": "Bolts (voice)"
+      },
+      {
+        "actor": "Jess Harnell",
+        "actorPhoto": "/zQ2zg7PL3ut4JhfXMKSRV4FMnxR.jpg",
+        "character": "Santa Claus (voice)"
+      },
+      {
+        "actor": "Nylan Parthipan",
+        "actorPhoto": "/cwAUs4vWfZyn2cHNrGu9tC8W0yK.jpg",
+        "character": "Loki (voice)"
+      }
+    ],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation",
+      "Kids",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  "meet-iron-man-and-his-awesome-friends": {
+    "tmdbId": 294895,
+    "tmdbType": "tv",
+    "releaseDate": "2025-07-14",
+    "runtimeMin": 71,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Meet the IQ",
+        "still": "/iWI0uO9b9hWBcrVCNFcTnfkE2dC.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Meet Iron Man",
+        "still": "/mYTV201kpv64MwLgF23UJdKsj6Z.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Meet Ironheart",
+        "still": "/zxZJudyovSsDYiyV1PqHPLSwkGd.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Meet Iron Hulk",
+        "still": "/e98nSm1gaxUNqEFJIeu35JFiZ0m.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Meet Iron Pup",
+        "still": "/7jn5xiB50bh5ceZvIx9mTXOzjLG.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Meet Captain America",
+        "still": "/9NwaJsXMqCl1FUu2rG37QUiVBjl.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "name": "Meet Iron Spider",
+        "still": "/yaqr4kROiZVXocKu5HlmvpnnnCb.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "name": "Meet Black Panther",
+        "still": "/xl7mZ5rbMED3RT3HRCE10a17aQm.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "name": "Meet Ultron",
+        "still": "/vkAVdJtXkAD0OhfVzStBIwFkUH.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "name": "Meet Vision",
+        "still": "/lDNDC6wRDXt7pEUekelYlM2pLSN.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "name": "Giant Size Iron Friends",
+        "still": null,
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "name": "Iron Jet-Setting",
+        "still": null,
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "name": "The Mighty Thor",
+        "still": null,
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 14,
+        "name": "Gigantic Giant-Man",
+        "still": null,
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 15,
+        "name": "Ultron Goes Giant-Sized",
+        "still": null,
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 16,
+        "name": "Hawkeyes Can't Fly",
+        "still": null,
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 17,
+        "name": "Lunch with Loki",
+        "still": null,
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 18,
+        "name": "The Cap Cycle",
+        "still": null,
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 19,
+        "name": "The Flying Panther",
+        "still": null,
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 20,
+        "name": "Rock N Roll Starks",
+        "still": null,
+        "runtime": 4
+      }
+    ],
+    "posterPath": "/gg1Jo5iwoiuVwxGV7FgWxBlZSh5.jpg",
+    "posterTint": "#78a9bd",
+    "overviewEn": "Join young genius inventor Tony Stark (Iron Man) and his team of heroic friends as they embark on thrilling adventures, using their tech, teamwork, and quick thinking to save the day!",
+    "overviewAr": "ينطلق المخترع الصغير توني ستارك، المعروف بآيرون مان، مع أصدقائه الأبطال في مغامرات يستخدمون فيها التكنولوجيا والتعاون وسرعة البديهة لمساعدة الآخرين وإنقاذ الموقف.",
+    "providers": {
+      "US": [
+        "fuboTV",
+        "YouTube TV"
+      ]
+    },
+    "providersGlobal": [],
+    "imdbId": "tt37452743",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 3.8,
+    "tmdbVotes": 5,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/gg1Jo5iwoiuVwxGV7FgWxBlZSh5.jpg"
+    ],
+    "backdrop": "/iE0hoRpswifSpguQLVNhTe76JpL.jpg",
+    "cast": [
+      {
+        "actor": "Mason Blomberg",
+        "actorPhoto": "/w7z7RRj5cBCWfOSWzyUfVJeRD8l.jpg",
+        "character": "Tony Stark / Iron Man (voice) (uncredited)"
+      },
+      {
+        "actor": "Kapri Ladd",
+        "actorPhoto": null,
+        "character": "Riri Williams / Ironheart (voice) (uncredited)"
+      },
+      {
+        "actor": "Aidyn James Ahn",
+        "actorPhoto": "/oCkj5AksgUuPskka9Y1QLfUCsJk.jpg",
+        "character": "Amadeus Cho / Iron Hulk (voice) (uncredited)"
+      },
+      {
+        "actor": "David Kaye",
+        "actorPhoto": "/izxtFSio5twcVA1oJWPvobxpcZj.jpg",
+        "character": "Vision (voice) (uncredited)"
+      },
+      {
+        "actor": "Fred Tatasciore",
+        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
+        "character": "Gamma (voice) (uncredited)"
+      },
+      {
+        "actor": "Tony Hale",
+        "actorPhoto": "/3dEyZgTye0Ec17VGKp0mJ3aU6ty.jpg",
+        "character": "Ultron (voice) (uncredited)"
+      },
+      {
+        "actor": "Talon Warburton",
+        "actorPhoto": "/uJCEouwvWxS5aO9FDyMbukfSAUw.jpg",
+        "character": "Absorbing Man (voice) (uncredited)"
+      },
+      {
+        "actor": "Vanessa Bayer",
+        "actorPhoto": "/8IUjlVY8l7S7BEVhfHzKNgVGpUX.jpg",
+        "character": "Swarm (voice) (uncredited)"
+      },
+      {
+        "actor": "Hero Hunter",
+        "actorPhoto": "/8K08qcirdPdatO5twnhLsw6atfx.jpg",
+        "character": "Sam Wilson / Captain America (voice)"
+      }
+    ],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Kids",
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  "meet-spidey-and-his-amazing-friends": {
+    "tmdbId": 127635,
+    "tmdbType": "tv",
+    "releaseDate": "2021-06-21",
+    "runtimeMin": 203,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "WEB-STER",
+        "still": "/dsZPBIxRjYcZnzq5mJj4wV1QSfT.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "S.O.S. Kitty!",
+        "still": "/9d8q0Jd7azptCv5fjMapIiwj831.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Spidey Mystery",
+        "still": "/uNGr2bTNA24gsUg0fwiGFYi1IOZ.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "A Helping Hulk",
+        "still": "/cBhsQE0XcWXFxKrleXNPIX0kjme.jpg",
+        "runtime": 7
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Spidey Surprise",
+        "still": "/3s3DwauCFIQI4YIEX9mMvJQl6Fn.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Rock-a-Bye Rhino",
+        "still": "/fFOnpQNSHXv0KJ6FOpCF8STgKhN.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "name": "Stop Doc Ock",
+        "still": "/90UTSCPas8Lr5dL34tGiwEFRu5t.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "name": "The Spidey Team",
+        "still": "/sITZpPaz8CtDMXlzp3NVPCMzCbt.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "name": "Monkeying Around",
+        "still": "/8r3FHkYbQ81pIcWWObsm7E1jxpR.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "name": "Power Practice",
+        "still": "/lG1xrKLNZVOQHSDXuXtG78lJtau.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "name": "Road Raging Rhino",
+        "still": "/yylsIe2xCLYababAMMpaV0pIZvX.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "name": "Spidey Team Transport to the Rescue",
+        "still": "/brbUkQH26Big6VR85Ee8IDLbFbh.jpg",
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "name": "Iron Man Lends a Hand",
+        "still": "/9yVAzUD6g6kzkCVCFGQJ89bYVxt.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 14,
+        "name": "A Teeny Tiny Solution",
+        "still": "/q36ewDPaPtwGTqNSa4AfZDwxP5S.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 15,
+        "name": "A Dino Mite Friend",
+        "still": "/jgQ6erTwFiHH8DP7YO2NWvZsiNR.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 16,
+        "name": "Hulk's Hangout",
+        "still": "/Aa4IPQfX5U8VCyuv924QkRUZP4V.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 17,
+        "name": "Red Light Green Light",
+        "still": "/wp4cQrC2dQCIZcVuOHepxCNtdpz.jpg",
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 18,
+        "name": "Hi Felicia",
+        "still": "/34bwwwiE3O506FT3h8GpG7fH9n1.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 19,
+        "name": "When Ghosty Met TWIRL-E",
+        "still": "/stfzFRYTl2apucej99aO18tjasU.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 20,
+        "name": "Practice Makes You Better",
+        "still": "/rsJJijNUcWvXI1Jpyuwkxe6jrrl.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 21,
+        "name": "Webs Up",
+        "still": "/rwfWyz3p1UyDC7vAJzmeMlTUeAz.jpg",
+        "runtime": 1
+      },
+      {
+        "season": 1,
+        "number": 22,
+        "name": "Tricks for You, Treats for Me",
+        "still": "/qfdwYB9zCWQUcwEyuYWfoFHPCqU.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 23,
+        "name": "The New WQ",
+        "still": "/e1nmzFMJjnoHbxgDbRIPwv1sPNL.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 24,
+        "name": "Zola Song",
+        "still": "/1CWVlZFB2uSoUzK0yz1PTyOL1tn.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 25,
+        "name": "Web-Spinner Suits",
+        "still": "/5iMKVpP3sPFvO5ND3j2HOJCsDhT.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 26,
+        "name": "Thing and Herbie",
+        "still": "/pzsth8BmVIga93dnsBjPfvQAi8h.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 27,
+        "name": "WEB-Spinner Song",
+        "still": "/dPW1hGZ4EFBtyAaioqq9iDaVK7u.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 28,
+        "name": "Do The Spidey",
+        "still": "/iENEZyGwgQijJB3kKSdayaCP3bJ.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 29,
+        "name": "Go Dino-Webs Go",
+        "still": "/ahMAaNbF8ugCd92xSw7372Zidvk.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 30,
+        "name": "Meet Lizard",
+        "still": "/5aAj2ISzcuzp287e2nZOInDiQXL.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 31,
+        "name": "Welcome White Tiger",
+        "still": "/5VMuZGze3bVE2P8aAEYwZFbq23Y.jpg",
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 32,
+        "name": "The Treehouse Twist",
+        "still": "/8Ofxe2nvTuli2oZ2yphVh1eAUcF.jpg",
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 33,
+        "name": "Spidey Pirate Ship",
+        "still": "/uwDx3QjO4ayepEBoQHng6Z2LLaz.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 34,
+        "name": "Webs Ahoy!",
+        "still": "/6rrwEK12pSAWsFfQQug7VMYlane.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 35,
+        "name": "Spidey Island!",
+        "still": "/s4YkDm7uSg0W0dw81hvtx2kmTuc.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 36,
+        "name": "Wondeful Water-Webs",
+        "still": "/cJ3XuMEM0QV5QYbmitsA33FvliF.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 37,
+        "name": "Captain America Lends a Hand",
+        "still": "/3fmPbuv5yPd1Xe0DOiIwqh48mBf.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 38,
+        "name": "Meet Hydro-Man",
+        "still": "/3Q66AvJnwXufGCCLh82b0I96iry.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 39,
+        "name": "Pirate Gobby",
+        "still": "/rWpqr1j4tMGf9Ye8wujn7RT5SsZ.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 40,
+        "name": "Doc Ock's Marine Mischief",
+        "still": "/3gWssdRb8sFQwTa274mXcpfd0NM.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 41,
+        "name": "Underwater Rescue",
+        "still": "/cGNqFw2TR1qgxZPf8AUJTpYGeZW.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 42,
+        "name": "It's Jeff",
+        "still": "/ks59ujgY066Q7HA9RB1ro1iRg2h.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 43,
+        "name": "Meet Symbie!",
+        "still": "/fifXIWocc7R4rSyNKiqI6t1WwjZ.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 44,
+        "name": "Symbie Likes Crash-Crash",
+        "still": "/iuBh6Y8dhFatuY0d3jpaN4M4ls5.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 45,
+        "name": "Rocket and Groot Are Here to Help",
+        "still": "/i27hNTJHqnec78tKcYl4vmwsL48.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 46,
+        "name": "The Fantastic Mr. Fantastic",
+        "still": "/y2hUkQ0982EUEZHzoeNekBrCSvc.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 47,
+        "name": "Along Came Silk",
+        "still": "/v71i1VbB5mqlmk8l9bLXh9vMWE1.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 48,
+        "name": "Rescue-Webs Go!",
+        "still": "/4yASgrrLJL2NEi7SnHBo6i1wYdT.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 49,
+        "name": "Rescue-Webs Firetruck",
+        "still": "/ysoMpD6yuv0OAKt2ZIiWCfpiuBK.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 50,
+        "name": "Rescue-Webs Boat and Spin Cycle",
+        "still": "/yiVDpOnnCoNnt19BR3UjBTvnBQB.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 51,
+        "name": "Groot Meets Jeff the Land Shark",
+        "still": "/g1eDeYCDNs6VzNiJOhOihKVQl3E.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 52,
+        "name": "Rescue-Webs Copter",
+        "still": "/2Yh7rBhdKjO9r3sKcTrAIbyp8m8.jpg",
+        "runtime": 3
+      }
+    ],
+    "posterPath": "/A4slRjSusRIngWHamO0Jj2eYduy.jpg",
+    "posterTint": "#455280",
+    "overviewEn": null,
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": null,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [],
+    "backdrop": "/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg",
+    "cast": [
+      {
+        "actor": "Tru Valentino",
+        "actorPhoto": "/asdesapLhK2sS2nUhP6GSxFv715.jpg",
+        "character": "T'Challa / Black Panther (voice)"
+      },
+      {
+        "actor": "Justin Shenkarow",
+        "actorPhoto": "/uxy54aFyWM1Bow5P9EAY4iCyMbu.jpg",
+        "character": "Rhino (voice)"
+      },
+      {
+        "actor": "JP Karliak",
+        "actorPhoto": "/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg",
+        "character": "Green Goblin (voice)"
+      },
+      {
+        "actor": "Roger Craig Smith",
+        "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
+        "character": "Captain America (voice)"
+      },
+      {
+        "actor": "Kelly Ohanian",
+        "actorPhoto": "/sHBABIvVMRACGvnSlo5WTqRiGTv.jpg",
+        "character": "Doc Ock (voice)"
+      },
+      {
+        "actor": "Trevor Devall",
+        "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
+        "character": "Rocket (voice)"
+      },
+      {
+        "actor": "Kevin Michael Richardson",
+        "actorPhoto": "/xXt9Nh7RAT5bOen66TaXreNYmCl.jpg",
+        "character": "Groot (voice)"
+      }
+    ],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation",
+      "Kids",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ]
+  },
+  "spidey-and-iron-man-avengers-team-up": {
+    "tmdbId": 1564058,
+    "tmdbType": "movie",
+    "releaseDate": "2025-10-16",
+    "runtimeMin": 24,
+    "episodes": [],
+    "posterPath": "/aV8K3EevkFNwj41C2MwpjHfrCAi.jpg",
+    "posterTint": "#7e7b78",
+    "overviewEn": "Spidey and Iron Man team up with the Avengers to stop Ultron and Green Goblin from controlling all of the city's devices.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt37850663",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 4.2,
+    "tmdbVotes": 6,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/aV8K3EevkFNwj41C2MwpjHfrCAi.jpg",
+      "/30v2SeUE6XR0Y1PhiL4iXTaWNUQ.jpg",
+      "/fNBoV3WjUYu4emhcts4IdFPV4q2.jpg"
+    ],
+    "backdrop": "/5MBqVVijMPVfimKacXRkCaX90w.jpg",
+    "cast": [
+      {
+        "actor": "Mason Blomberg",
+        "actorPhoto": "/w7z7RRj5cBCWfOSWzyUfVJeRD8l.jpg",
+        "character": "Tony Stark (Iron Man) (voice)"
+      },
+      {
+        "actor": "Alkaio Thiele",
+        "actorPhoto": "/umGJFRItwlF6cejtv9Xglzxk4Vl.jpg",
+        "character": "Peter Parker (Spidey) (voice)"
+      },
+      {
+        "actor": "Armen Taylor",
+        "actorPhoto": "/3si7GEmEl58PYZ8msDH08ukYR08.jpg",
+        "character": "Hulk (voice)"
+      },
+      {
+        "actor": "Sandra Saad",
+        "actorPhoto": "/gmqI2bodZLeeHTmoQTLI3ZO01g4.jpg",
+        "character": "Ms. Marvel (voice)"
+      },
+      {
+        "actor": "Cruz Flateau",
+        "actorPhoto": "/l05nHHqz3xiDZyR02WfrLyVKbZf.jpg",
+        "character": "Black Panther (voice)"
+      },
+      {
+        "actor": "Hero Hunter",
+        "actorPhoto": "/8K08qcirdPdatO5twnhLsw6atfx.jpg",
+        "character": "Captain America (voice)"
+      },
+      {
+        "actor": "JP Karliak",
+        "actorPhoto": "/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg",
+        "character": "Green Goblin (voice)"
+      },
+      {
+        "actor": "Tony Hale",
+        "actorPhoto": "/3dEyZgTye0Ec17VGKp0mJ3aU6ty.jpg",
+        "character": "Ultron (voice)"
+      }
+    ],
+    "authors": [
+      "Darren Bachynski",
+      "Mitch Stookey"
+    ],
+    "authorPhotos": [
+      null,
+      null
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Animation"
+    ]
+  },
+  "spidey-and-the-avengers-halloween-team-up": {
+    "tmdbId": 1750432,
+    "tmdbType": "movie",
+    "releaseDate": "2026-09-24",
+    "runtimeMin": 26,
+    "episodes": [],
+    "posterPath": "/uYL9evXES3qtsEVJ3SF85krarrc.jpg",
+    "posterTint": "#60576a",
+    "overviewEn": "Spidey and the Avengers' Halloween plans are turned upside down by the mysterious Hallows' Eve, who plays magical tricks on trick or treaters and plans to ruin Halloween forever.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus",
+        "fuboTV"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt37850679",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.4,
+    "tmdbVotes": 15,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/uYL9evXES3qtsEVJ3SF85krarrc.jpg",
+      "/hPucpn2pmszkcqRVHmrlUYK0PtG.jpg",
+      "/dquNwPmBOMQSPXFI1vd2NAZ8wOi.jpg",
+      "/o3W29KKwmJ56A5QPkt7igIpN1Me.jpg"
+    ],
+    "backdrop": "/aIiCdNCo889J2QaaOd8TXaGXoO2.jpg",
+    "cast": [
+      {
+        "actor": "Nick Fisher",
+        "actorPhoto": "/k8fEQsNo7HsSePR0WXalDnHi8OS.jpg",
+        "character": "Peter / Spider-Man (Spidey) / Kid at Party (voice)"
+      },
+      {
+        "actor": "Este Haim",
+        "actorPhoto": "/aUVgUkRK980y030GMCNFsvRP9Vh.jpg",
+        "character": "Hallows Eve (voice)"
+      },
+      {
+        "actor": "Patrick Stump",
+        "actorPhoto": "/eGhFWcVls6L93lij5iY3thHaSQ6.jpg",
+        "character": "Jack O’Lantern / Party Goer (voice)"
+      },
+      {
+        "actor": "Lincoln Bonilla",
+        "actorPhoto": "/f0DChUNUzAHbTLp3azrnG3Gb8LM.jpg",
+        "character": "Tony / Iron Man (voice)"
+      },
+      {
+        "actor": "Armen Taylor",
+        "actorPhoto": "/3si7GEmEl58PYZ8msDH08ukYR08.jpg",
+        "character": "Hulk / Levitating Ghost Decoration (voice)"
+      },
+      {
+        "actor": "Cruz Flateau",
+        "actorPhoto": "/l05nHHqz3xiDZyR02WfrLyVKbZf.jpg",
+        "character": "T'Challa / Black Panther (voice)"
+      },
+      {
+        "actor": "Roger Craig Smith",
+        "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
+        "character": "Captain America / Owner (voice)"
+      },
+      {
+        "actor": "Maya Tuttle",
+        "actorPhoto": "/5hoy9xjZftmC9Q3Jzl5QCglGs29.jpg",
+        "character": "Wasp / Woman (voice)"
+      },
+      {
+        "actor": "Nicolas Roye",
+        "actorPhoto": "/mz96EUwWlbAeXrv2ybvx6uAR7Fj.jpg",
+        "character": "WEB-STER / Parent (voice)"
+      },
+      {
+        "actor": "John Eric Bentley",
+        "actorPhoto": "/2r2ybtn1qDCl3JlKFYklODelvW8.jpg",
+        "character": "Mr. Von Carnegie / Man (voice)"
+      },
+      {
+        "actor": "Eric Bauza",
+        "actorPhoto": "/lQl3CAkX5mY49bJUCGozO3wE6u1.jpg",
+        "character": "Mr. Kim / Dad (voice)"
+      },
+      {
+        "actor": "Lilou Lang",
+        "actorPhoto": null,
+        "character": "Daughter (voice)"
+      },
+      {
+        "actor": "Delilah Blomberg",
+        "actorPhoto": null,
+        "character": "Kid (voice)"
+      }
+    ],
+    "authors": [
+      "Darren Bachynski",
+      "Mitch Stookey"
+    ],
+    "authorPhotos": [
+      null,
+      null
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy",
+      "Family"
+    ]
+  },
+  "jeff-and-his-super-hero-friends": {
+    "tmdbId": 336977,
+    "tmdbType": "tv",
+    "releaseDate": "2026-07-17",
+    "runtimeMin": 18,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Episode 1",
+        "still": "/telj4rR6yeV06UIfotHvWTOMb22.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Episode 2",
+        "still": "/zZcEnX8xNzKSzwOG5f5zNLcxy3i.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Episode 3",
+        "still": "/8c8okbyOU1SdNTZean4nfwrvjOh.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Episode 4",
+        "still": "/gqAWhmM3GRo4QC0IdHX4FmD7SVI.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Episode 5",
+        "still": "/aEKCEL0G3ONT4ojX4Lenm5UVZv1.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Episode 6",
+        "still": "/aJRrpw2z4vxLC1HiFWMkABphoPZ.jpg",
+        "runtime": 3
+      }
+    ],
+    "posterPath": "/jUXnMzuISJnGvAo8apl5GkTnOmN.jpg",
+    "posterTint": "#6f6173",
+    "overviewEn": null,
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": "tt45381042",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 10,
+    "tmdbVotes": 2,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/jUXnMzuISJnGvAo8apl5GkTnOmN.jpg"
+    ],
+    "backdrop": "/hEbfpOUOYby6ETtC8ubaB6ktXFy.jpg",
+    "cast": [],
+    "authors": [
+      "Kelly Thompson",
+      "Daniele Di Nicolò"
+    ],
+    "authorPhotos": [
+      null,
+      null
+    ],
+    "authorRole": "creator",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Kids"
+    ]
+  },
+  "doctor-doom-vs-the-avengers": {
+    "tmdbId": 1876373,
+    "tmdbType": "movie",
+    "releaseDate": "2026-11-24",
+    "runtimeMin": 10,
+    "episodes": [],
+    "posterPath": "/8DBvNEIrieDpRiOJnHD7VIDgHIw.jpg",
+    "posterTint": "#323b35",
+    "overviewEn": "The Avengers – Hulk, Iron Man, Captain America, Thor, and Black Panther – go up against one of their most powerful foes yet: Doctor Doom! After mysterious run-ins with dinosaurs across New York City and robotic Doombots in Avengers Tower, the Fantastic Four's Invisible Woman reveals the culprit and explains Victor Von Doom's backstory. An epic superhero-vs-villain battle ensues in Latveria! Can the Avengers defeat Doctor Doom or are they... doomed?",
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": "tt53055982",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 3.571,
+    "tmdbVotes": 14,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/8DBvNEIrieDpRiOJnHD7VIDgHIw.jpg",
+      "/tzu94D0kp1rZvg1zEDx8GKZHwMf.jpg",
+      "/3GZyPzRrXtEwSxtXs3YxAbmMjQY.jpg",
+      "/hnhx2vgdaPT8N2ypP8828mmAnZQ.jpg"
+    ],
+    "backdrop": "/iqEDOvhCJsdfR56UbmonUUsz868.jpg",
+    "cast": [],
+    "authors": [
+      "Bryton Myler"
+    ],
+    "authorPhotos": [
+      null
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Animation",
+      "Action",
+      "Science Fiction",
+      "Family"
+    ]
+  },
+  "moon-girls-lab": {
+    "tmdbId": 302416,
+    "tmdbType": "tv",
+    "releaseDate": "2024-06-11",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": "/5VuDhCoGDLhqrN3Qi5SzXa80DBs.jpg",
+    "posterTint": "#816f73",
+    "overviewEn": null,
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt32598158",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/5VuDhCoGDLhqrN3Qi5SzXa80DBs.jpg"
+    ],
+    "backdrop": "/pfuvvUxgRl44dmDLzvYKxou614t.jpg",
+    "cast": [],
+    "authors": [
+      "Laurence Fishburne",
+      "Helen Sugland"
+    ],
+    "authorPhotos": [
+      "/2GbXERENPpl5MmlqOLlPVaVtifD.jpg",
+      null
+    ],
+    "authorRole": "creator",
+    "genres": [
+      "Animation"
+    ]
+  },
+  "ant-man-shorts": {
+    "tmdbId": 73919,
+    "tmdbType": "tv",
+    "releaseDate": "2017-06-10",
+    "runtimeMin": 12,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Science Fair",
+        "still": "/oFnYNGqQhVCiFZai6kOFAXIFORm.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Alien Invasion",
+        "still": "/gajzrFdup6QPON9E5ODtEc41o36.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Soup Time",
+        "still": "/zZcf0uVSl9PbxCktPdeil0E7HpW.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Exterminator",
+        "still": "/6NIwDLUVjxmu2rv0Aqehl8Q3POg.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Proton Cube",
+        "still": "/847yErYB0wsAXoZ0iIRePad8nOU.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Not a Date",
+        "still": "/yuySgs7WsGObJmamXlNqsfOIgZR.jpg",
+        "runtime": 2
+      }
+    ],
+    "posterPath": "/uxvNd3O6ssIfU5lE7zcp6kPVOVD.jpg",
+    "posterTint": "#1b6961",
+    "overviewEn": "Follow Scott Lang as Ant-Man, dealing with everything from super villains to miniature alien invasions (and occasionally helping Cassie with her homework). Along with The Wasp and Hank Pym, Ant-Man protects the world one inch at a time.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt7249258",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.2,
+    "tmdbVotes": 29,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/uxvNd3O6ssIfU5lE7zcp6kPVOVD.jpg",
+      "/6msLuFmP5MjyDW6x8vXHnFM86li.jpg",
+      "/8h9Z5hgFP71aLu0PutrfvMqJtoV.jpg"
+    ],
+    "backdrop": "/3QkMOMI3EPlhHAN1WFfXHRyTQSt.jpg",
+    "cast": [
+      {
+        "actor": "Josh Keaton",
+        "actorPhoto": "/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg",
+        "character": "Ant-Man / Scott Lang (voice)"
+      },
+      {
+        "actor": "William Salyers",
+        "actorPhoto": "/lB1R4NwWAlBnWkYCJdOrVDq92H2.jpg",
+        "character": "Darren Cross / Yellowjacket (voice)"
+      },
+      {
+        "actor": "Melissa Rauch",
+        "actorPhoto": "/2gdX9GwWL8ulRSYFv8iQ4ZP69Yp.jpg",
+        "character": "Hope Pym / Wasp (voice)"
+      },
+      {
+        "actor": "Dee Bradley Baker",
+        "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
+        "character": "Hank Pym (voice)"
+      },
+      {
+        "actor": "Sky Alexis",
+        "actorPhoto": "/huHnMGTD3KbYQjttAcagko2CQE4.jpg",
+        "character": "Cassie Lang (voice)"
+      },
+      {
+        "actor": "Eric Bauza",
+        "actorPhoto": "/lQl3CAkX5mY49bJUCGozO3wE6u1.jpg",
+        "character": "Alien Leader (voice)"
+      },
+      {
+        "actor": "Sam Riegel",
+        "actorPhoto": "/fgQMEXtqK4xubDf0a2P8r4VJ8SF.jpg",
+        "character": "Elihas Starr / Egghead (voice)"
+      },
+      {
+        "actor": "Nolan North",
+        "actorPhoto": "/gb499KZIoBTZnKCGKE4zwzlcfSe.jpg",
+        "character": "Exterminator (voice)"
+      },
+      {
+        "actor": "Fred Tatasciore",
+        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
+        "character": "David Cannon / Whirlwind (voice)"
+      }
+    ],
+    "authors": [
+      "Brian Wysol"
+    ],
+    "authorPhotos": [
+      null
+    ],
+    "authorRole": "creator",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Action & Adventure"
+    ]
+  },
+  "avengers-assemble-secret-wars-shorts": {
+    "tmdbId": 59427,
+    "tmdbType": "tv",
+    "releaseDate": "2017-06-03",
+    "runtimeMin": 25,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Secret Wars Shorts - Black Panther",
+        "still": null,
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Secret Wars Shorts - Captain Marvel",
+        "still": null,
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Secret Wars Shorts - Ant-Man and Wasp",
+        "still": null,
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Secret Wars Shorts - Vision",
+        "still": null,
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Secret Wars Shorts - Ms. Marvel",
+        "still": null,
+        "runtime": 5
+      }
+    ],
+    "posterPath": "/40T7kuvUqONopgSw8bxvTFFSLYt.jpg",
+    "posterTint": "#b3a5a4",
+    "overviewEn": null,
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": null,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [],
+    "backdrop": "/vQo0a7zj2Ba45IKLXDRsFBopR20.jpg",
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Action & Adventure",
+      "Animation",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  "spider-man-2017-shorts": {
+    "tmdbId": 314498,
+    "tmdbType": "tv",
+    "releaseDate": "2017-06-01",
+    "runtimeMin": 23,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Introduction",
+        "still": "/13KhS04lee5MePDGyU5aS35SiJp.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Observation",
+        "still": "/pA60EjkIGkFHPfetjSvlEELYpn2.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Hypothesis",
+        "still": "/etTgSQiVgzRNvSpSOw5K6qnXfH8.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Prediction",
+        "still": "/cCBY21kTBWkRclgQHQhWP3cWQ77.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Experimentation",
+        "still": "/phfBY57q9ednR49yQxyW7ktL283.jpg",
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Conclusion",
+        "still": "/8bOZw5rFUiCrASMROhdW5by9Yvo.jpg",
+        "runtime": 4
+      }
+    ],
+    "posterPath": "/dXT3vjlNOSp2UtV5BXKKMGidr1G.jpg",
+    "posterTint": "#6c7381",
+    "overviewEn": null,
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt7082912",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": 1,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/dXT3vjlNOSp2UtV5BXKKMGidr1G.jpg"
+    ],
+    "backdrop": "/8LNHHaPh4QTrM8YkGbFWsFDLw8v.jpg",
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation"
+    ]
+  },
+  "guardians-of-the-galaxy-2015-shorts": {
+    "tmdbId": 63181,
+    "tmdbType": "tv",
+    "releaseDate": "2015-08-01",
+    "runtimeMin": 69,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Origins: Star-Lord: Part 1",
+        "still": "/cQXBKga3dDioWG9J5NnIkPZQLPS.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Origins: Star-Lord: Part 2",
+        "still": "/owVIbRvjQpsYN13SSawafnklz93.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Origins: Groot: Part 1",
+        "still": "/mnjGc4v3OSqzcv4VRuyPLvTdm4u.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Origins: Groot: Part 2",
+        "still": "/jUkJSZADLRANu9LibMlZYUXO4Ck.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Origins: Rocket Raccoon: Part 1",
+        "still": "/8Ra7ZIPecJJycClQt4PXuYUAFuk.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Origins: Rocket Raccoon: Part 2",
+        "still": "/gJ8RdbNbsL8vvR8YLzc59w5AMsa.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "name": "Origins: Drax: Part 1",
+        "still": "/5iT8TfQQSUti5mBC8jjvuP16urU.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "name": "Origins: Drax: Part 2",
+        "still": "/yRLN5gWHGJUZE6738IKGoElLMXC.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "name": "Origins: Gamora: Part 1",
+        "still": "/gbHVDfnDQYFifsiSNktkmf50F46.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "name": "Origins: Gamora: Part 2",
+        "still": "/hMy2AhB6Zyp4zfD2vZJL2WUFxaU.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "name": "Pick up the Pieces",
+        "still": "/y691NJxPrnDlzEHSr9BCmNsQNHR.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "name": "Star-Lord vs. Modok!",
+        "still": "/mduY6RWgV43HlfuA6Qq41HtZANF.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "name": "Drax Attacks!",
+        "still": "/imSbWlQjFWHQgklOwGaZOnQ54V2.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 14,
+        "name": "Rocket! Groot! Man-Thing!",
+        "still": "/dsEaAYKwuRsMHOUtGoiQZ7xdwBP.jpg",
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 15,
+        "name": "Gamora Strikes!",
+        "still": "/mBKQqV1BCZyKMeVvW6M546wyJ9q.jpg",
+        "runtime": 6
+      },
+      {
+        "season": 1,
+        "number": 16,
+        "name": "Guardians Reunited!",
+        "still": "/9M9Bc4b4QjD8poY50Zf5IYHT8jD.jpg",
+        "runtime": 5
+      }
+    ],
+    "posterPath": "/oPj44hR4BKDdlP7rAtwqFNLXqVA.jpg",
+    "posterTint": "#4f5f70",
+    "overviewEn": null,
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": null,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [],
+    "backdrop": "/9yAhhj9toqP9z6CeoMbhJdNhXN3.jpg",
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  "marvels-rocket-and-groot": {
+    "tmdbId": 70784,
+    "tmdbType": "tv",
+    "releaseDate": "2017-03-10",
+    "runtimeMin": 24,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Dream Machine",
+        "still": "/oAXVoWX4UhKAph8OOyHt8psOtej.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "A Piece of Cake",
+        "still": "/1o7USAX0SJoyEPDYhuhtAUQaugo.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Black Tie Only",
+        "still": "/sohYFId9U9PmGDJU88g8C3g4ccM.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "The Space Race",
+        "still": "/yz3IsQ7j9a7iYa9lYogaOAlxeYc.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Space Walk",
+        "still": "/p3EXBHKwhT2V3busM1HSHVolbRR.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Shapeshifter",
+        "still": "/pZhTTVmlrCFatZWMfbg4QHInXDf.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "name": "Golden Nuggets",
+        "still": "/w6buwFyuT3KaByW5yfOvkJcTQAT.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "name": "Short Cut",
+        "still": "/t7B4ku1JhQt7fiw2vRODTNJSzth.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "name": "Distractions",
+        "still": "/2PgUoiHelRMKoUgZv4J1MEsrQr8.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "name": "It's the Little Things",
+        "still": "/g9yhpGmPQ4wIwso7LQIS1sU1YxE.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "name": "Desperate Measures",
+        "still": "/ukiSlv9xb3Kh3wAUWucPv0mux17.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "name": "That New Ship Smell",
+        "still": "/qNtXkoakJTRSr5zO9KO0vWYIuC1.jpg",
+        "runtime": 2
+      }
+    ],
+    "posterPath": "/2rCNP3beEllDgMHhqHFzMbQRFf9.jpg",
+    "posterTint": "#956868",
+    "overviewEn": "Before becoming Guardians of the Galaxy, Rocket and Groot were bounty hunters trying to get a ship.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt6603254",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.8,
+    "tmdbVotes": 31,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/2rCNP3beEllDgMHhqHFzMbQRFf9.jpg",
+      "/7FHJr40MPFwtHrOyOD9buQDoVcs.jpg",
+      "/zAYfFLj9K5GFY59v6hpsGP8EYLb.jpg",
+      "/pKutQ2pDlt2alnNfIhc61XuR7of.jpg",
+      "/bOtV8ZGad5lgP0Tza44h4T9hOs3.jpg"
+    ],
+    "backdrop": "/jLuoxdI4S6JxOdlQYg57JLwDuEK.jpg",
+    "cast": [
+      {
+        "actor": "Trevor Devall",
+        "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
+        "character": "Rocket Raccoon (voice)"
+      },
+      {
+        "actor": "Kevin Michael Richardson",
+        "actorPhoto": "/xXt9Nh7RAT5bOen66TaXreNYmCl.jpg",
+        "character": "Groot (voice)"
+      }
+    ],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Kids",
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Comedy",
+      "Family"
+    ]
+  },
+  "marvels-ultimate-comics": {
+    "tmdbId": 112193,
+    "tmdbType": "tv",
+    "releaseDate": "2016-11-04",
+    "runtimeMin": 19,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Spider-Man & Iron Man In... Training Day, Part 1",
+        "still": "/vgvSeq7oqR2ZjII9fdBEsQBbgCq.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Spider-Man & Iron Man In... Training Day, Part 2",
+        "still": "/plHv11vz4SYl1aUrexPubbwsnhg.jpg",
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Spider-Man & Iron Man In... Training Day, Part 3",
+        "still": "/2HgYreZTzgrD7mhnpaE0H4SFpbD.jpg",
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Black Panther in... The Visitor",
+        "still": "/nTfO6HjLN0qzB1tTFMuJ7dW3aJ1.jpg",
+        "runtime": 5
+      }
+    ],
+    "posterPath": "/6ObO02dL4QbzMuhnW3jU3XYkuAq.jpg",
+    "posterTint": "#52667d",
+    "overviewEn": "After Spider-Man stops some crooks from robbing a Stark Enterprises facility, Iron Man decides to pay him back with some on the job training. His plan goes awry when D-List villain Batroc the Leaper returns with new powers. Black Panther gets a visit from Everett K. Ross to discuss security for a possible international summit in Wakanda. The visit is unexpectedly interrupted by super-villain, Ghost.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt6343290",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.4,
+    "tmdbVotes": 7,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/6ObO02dL4QbzMuhnW3jU3XYkuAq.jpg",
+      "/rjo9PoTwCMVYA94WBX6W233vWIP.jpg"
+    ],
+    "backdrop": "/AnMW7fcDFtQcrKe2x7SF17OrdXp.jpg",
+    "cast": [
+      {
+        "actor": "Cole Howard",
+        "actorPhoto": null,
+        "character": "Spider-Man (voice)"
+      },
+      {
+        "actor": "Brian Drummond",
+        "actorPhoto": "/oNKCHFuMZTASvyayEj3cRXLEjJL.jpg",
+        "character": "Iron Man (voice)"
+      },
+      {
+        "actor": "Mark Oliver",
+        "actorPhoto": "/1JsuYa1mJARLdpQ9NEzT1ZNPmXI.jpg",
+        "character": "Batroc (voice)"
+      },
+      {
+        "actor": "Evans Johnson",
+        "actorPhoto": "/1igVN3aV1kFghsP1J8ho3I257Un.jpg",
+        "character": "Dora Milaje (voice)"
+      },
+      {
+        "actor": "Tabitha St. Germain",
+        "actorPhoto": "/bscsV3Gg7bmaZvvcbyS1265QaVT.jpg",
+        "character": "Friday (voice)"
+      }
+    ],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation"
+    ]
+  },
+  "marvel-funko-shorts": {
+    "tmdbId": 85324,
+    "tmdbType": "tv",
+    "releaseDate": "2016-11-30",
+    "runtimeMin": 35,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Spellbound",
+        "still": "/fINWmbHIO99JivGoov5EM05GDGW.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Bait 'n' Switch",
+        "still": "/u4cbdKc3EQ49DdtYHFAtcITdJGX.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Chimichangas",
+        "still": "/1X7mUB6v7hRA1EwN7zboFlAD3rJ.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Cosmic Sleigh Ride",
+        "still": "/ywYKP3RnV9bYFiBY4P8o4J0iTn8.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Mjolnir Mischief",
+        "still": "/hHmFVuML9PKok9vULDucP2YZVV3.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Tick Tick Smash!",
+        "still": "/5RfKR3N7uTT1UCHeTDp09CUqI8R.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "name": "Time to Unwind",
+        "still": "/5EFTXMoQ2R5ufRGwId8vwS2XMoF.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "name": "Submarine Showdown",
+        "still": "/4PTXiePkTv8LAftZfysAUlfCMWS.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "name": "Big Robot, Little Problem",
+        "still": "/jRDQjeMPOnWDO45DmsqvoR2dUN0.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "name": "Rooftop Rock!",
+        "still": "/tiuKwDi5RPL1aNwO7Vl5iEtHdhn.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "name": "Magnet Mayhem",
+        "still": "/fpL5zYbYIgPb2lTZd39I9GJtGQ.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "name": "Avengers- Endgame",
+        "still": "/jRbZ1KzJ9bUv9IvAWYEdXHBtkrS.jpg",
+        "runtime": 2
+      }
+    ],
+    "posterPath": "/fpqgYId4srQhyA1cXZZYzoRtYti.jpg",
+    "posterTint": "#b3553b",
+    "overviewEn": "In 2016, Marvel and Funko collaborated to create the first-ever Funko animated shorts. Each of the shorts featured some of Marvel’s most popular superheroes and villains, including Spider-Man, Iron Man, Loki, Rocket, Groot, the Collector, Deadpool and Venom.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt13802728",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 4.5,
+    "tmdbVotes": 4,
+    "trailerKey": "mQy9kZ3XgHs",
+    "videos": [
+      {
+        "key": "mQy9kZ3XgHs",
+        "name": "Infinity War is Available Now!",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2018-03-20T20:00:01.000Z"
+      }
+    ],
+    "posters": [
+      "/fpqgYId4srQhyA1cXZZYzoRtYti.jpg",
+      "/fdc2OR56WpFltFgJ4PsaNB6Yj1c.jpg"
+    ],
+    "backdrop": "/1BZOjJ2qQVxyVwUFZfbCv6N6Dhn.jpg",
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Kids",
+      "Comedy"
+    ]
+  },
+  "marvel-battleworld-mystery-of-the-thanostones": {
+    "tmdbId": 113903,
+    "tmdbType": "tv",
+    "releaseDate": "2020-06-17",
+    "runtimeMin": 24,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Dropped in Danger!",
+        "still": "/205LvrobvsG0aUGarCYq7Yfr4c5.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "High-Tech Hijinks",
+        "still": "/wWGyeeL4SdPELLC2U4KLqfvd1qn.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "It's Raining Pigs and Frogs",
+        "still": "/cnVorCTWsZ1bpCzYlMk7U59rvsM.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "King of the Jungle",
+        "still": "/9EZtrwbFheRvl3ecwPpQqorKXy4.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Out of Black Order",
+        "still": "/z7lXT8r7SthywRWEB5m4WmVBqkz.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "Battle for Battleworld",
+        "still": "/cwUUnzouKzsKMEaYzqtzEWsWySG.jpg",
+        "runtime": 4
+      }
+    ],
+    "posterPath": "/wu7VuEO9eRCtul31pV8MvWwAxyI.jpg",
+    "posterTint": "#275563",
+    "overviewEn": "Can Iron Man and this rag-tag group - Captain Marvel, Spider-Ham, Groot, and Throg - figure out what the Mad Titan Thanos wants and why they've been brought to this strange, new world?",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt12583300",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.3,
+    "tmdbVotes": 7,
+    "trailerKey": "jNy3QoHuY84",
+    "videos": [
+      {
+        "key": "jNy3QoHuY84",
+        "name": "Marvel Battleworld Trailer | Marvel HQ",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2020-06-16T17:59:27.000Z"
+      }
+    ],
+    "posters": [
+      "/wu7VuEO9eRCtul31pV8MvWwAxyI.jpg",
+      "/7YSgKDJvpzWUHjdToca9GWoiHFd.jpg"
+    ],
+    "backdrop": "/uQ74RD6wRLE3qOWU8Wie6ouzKaA.jpg",
+    "cast": [
+      {
+        "actor": "Rebecca Shoichet",
+        "actorPhoto": "/2VTrlND9ycbtTWGZsTnQg692sJI.jpg",
+        "character": "Captain Marvel (voice) / Valkyrie Gamora (voice)"
+      },
+      {
+        "actor": "Ian Hanlin",
+        "actorPhoto": "/o7uOuKMH7FN3kUnvfGW7LAdcZaz.jpg",
+        "character": "Throg (voice) / Ultimate Thor / Beta-Ray Bill"
+      },
+      {
+        "actor": "Giles Panton",
+        "actorPhoto": "/ixZb1aUaL7yScZYLgUU9LS2Grwk.jpg",
+        "character": "Iron Man (voice)"
+      },
+      {
+        "actor": "Deven Mack",
+        "actorPhoto": "/qfFZTN1lgoliBK4uf9aHjejSqZF.jpg",
+        "character": "Thanos (voice)"
+      },
+      {
+        "actor": "Jesse Inocalla",
+        "actorPhoto": null,
+        "character": "Spider Ham (voice)"
+      },
+      {
+        "actor": "Brad Swaile",
+        "actorPhoto": "/w94IguNRiehB5GpytaYsoPVXCvv.jpg",
+        "character": "Baby Groot (voice)"
+      },
+      {
+        "actor": "Michael Dobson",
+        "actorPhoto": "/AjzZvcIWkq6mUC5dIxgGsPCv8bk.jpg",
+        "character": "Ultron (voice)"
+      },
+      {
+        "actor": "Alex Zahara",
+        "actorPhoto": "/8T6k1sBrWyLI368Mk9iyYuwpqv2.jpg",
+        "character": "Zombie Red Skull (voice)"
+      },
+      {
+        "actor": "Richard Ian Cox",
+        "actorPhoto": "/pF7esxIeumjZnTjYTSoM9ZkPm8.jpg",
+        "character": "Pork Rind (voice)"
+      },
+      {
+        "actor": "Michael Daingerfield",
+        "actorPhoto": "/jvjsW7Qd7w7WWhtxRqUzuUAZepE.jpg",
+        "character": "Captain Americat (voice)"
+      },
+      {
+        "actor": "Brian Drummond",
+        "actorPhoto": "/oNKCHFuMZTASvyayEj3cRXLEjJL.jpg",
+        "character": "Red King (voice)"
+      },
+      {
+        "actor": "Bill Newton",
+        "actorPhoto": "/qVrw91HR7dGFRfcyKuIgdPM58KR.jpg",
+        "character": "Loki (voice)"
+      }
+    ],
+    "authors": [
+      "Alex Bland",
+      "Adam Jeffcoat",
+      "Seth Watkins"
+    ],
+    "authorPhotos": [
+      null,
+      null,
+      null
+    ],
+    "authorRole": "creator",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Comedy",
+      "Family",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  "marvel-battleworld-treachery-at-twilight": {
+    "tmdbId": 136455,
+    "tmdbType": "tv",
+    "releaseDate": "2021-06-11",
+    "runtimeMin": 17,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "The Twilight Sword",
+        "still": "/xMmo951sTY94mwaSO0Wn6oxjx5P.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "An Island of Spiders",
+        "still": "/8Jrie6HkPiCLWQodf8mT902yKNQ.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Party Like It's 2099",
+        "still": "/qU35UOVMqrNXQmChqdw98fsCc8x.jpg",
+        "runtime": 3
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Portal to the Collector's Tower",
+        "still": "/2y38qv9vSAvOeUCatDWhEJWNJ93.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Time to Collect",
+        "still": "/sDDzJ2zSETFFZSNIRj4S7wlXtam.jpg",
+        "runtime": 2
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "The Big Battle for Battleworld",
+        "still": "/zfrYapYjdz0dFq1CE0giN6603a0.jpg",
+        "runtime": 4
+      }
+    ],
+    "posterPath": "/oF3YhPPeqWmkO6J1CcRioIcwrPD.jpg",
+    "posterTint": "#4c2b4f",
+    "overviewEn": "Loki schemes with Thanos to win back control of Thanos' Battleworld, but what the Mad Titan doesn't realize is that Loki is after a mythical weapon: The Twilight Sword. Follow your favorite Marvel heroes as they try to stop Loki.",
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": "tt15167486",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 3,
+    "tmdbVotes": 1,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/oF3YhPPeqWmkO6J1CcRioIcwrPD.jpg"
+    ],
+    "backdrop": "/91ne7WmEmlf0aDoem2mKRoODxR8.jpg",
+    "cast": [
+      {
+        "actor": "Bill Newton",
+        "actorPhoto": "/qVrw91HR7dGFRfcyKuIgdPM58KR.jpg",
+        "character": "Loki (voice)"
+      },
+      {
+        "actor": "Jesse Inocalla",
+        "actorPhoto": null,
+        "character": "Spider-Ham (voice)"
+      },
+      {
+        "actor": "Omari Newton",
+        "actorPhoto": "/sm5maXokSm3X3ctZzb7htowLXNU.jpg",
+        "character": "Black Panther (voice)"
+      },
+      {
+        "actor": "Giles Panton",
+        "actorPhoto": "/ixZb1aUaL7yScZYLgUU9LS2Grwk.jpg",
+        "character": "Iron Man (voice)"
+      },
+      {
+        "actor": "Rebecca Shoichet",
+        "actorPhoto": "/2VTrlND9ycbtTWGZsTnQg692sJI.jpg",
+        "character": "Captain Marvel (voice)"
+      },
+      {
+        "actor": "Brad Swaile",
+        "actorPhoto": "/w94IguNRiehB5GpytaYsoPVXCvv.jpg",
+        "character": "Baby Groot (voice)"
+      },
+      {
+        "actor": "Deven Mack",
+        "actorPhoto": "/qfFZTN1lgoliBK4uf9aHjejSqZF.jpg",
+        "character": "Thanos (voice)"
+      },
+      {
+        "actor": "Ian Hanlin",
+        "actorPhoto": "/o7uOuKMH7FN3kUnvfGW7LAdcZaz.jpg",
+        "character": "Throg (voice) / Throg  (voice)"
+      },
+      {
+        "actor": "Brian Drummond",
+        "actorPhoto": "/oNKCHFuMZTASvyayEj3cRXLEjJL.jpg",
+        "character": "The Collector (voice) / Capwolf (voice)"
+      },
+      {
+        "actor": "Ian James Corlett",
+        "actorPhoto": "/y0p99omSo8CgHWPjv7qXtAQVyzr.jpg",
+        "character": "Iron Goblin (voice)"
+      },
+      {
+        "actor": "Princess Davis",
+        "actorPhoto": "/7xnPCaWsO4sOVVJaAQ4cfg4zWnH.jpg",
+        "character": "Scarlet Witch / Black Widow 2099 (voice)"
+      },
+      {
+        "actor": "Trevor Devall",
+        "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
+        "character": "Rocket Raccoon (voice)"
+      },
+      {
+        "actor": "Edwin Perez",
+        "actorPhoto": "/3GhHGH37AM7jOzVv62ofFxzkWGi.jpg",
+        "character": "Spider-Man 2099 (voice)"
+      }
+    ],
+    "authors": [
+      "Alex Bland",
+      "Adam Jeffcoat",
+      "Seth Watkins"
+    ],
+    "authorPhotos": [
+      null,
+      null,
+      null
+    ],
+    "authorRole": "creator",
+    "genres": [
+      "Animation",
+      "Family",
+      "Kids",
+      "Action & Adventure",
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  "marvel-rising-initiation": {
+    "tmdbId": 83043,
+    "tmdbType": "tv",
+    "releaseDate": "2018-08-13",
+    "runtimeMin": 24,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Mission: Ghost Hunter",
+        "still": "/r5ySs3MBwIdUSJBiunU0SrUcB5a.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Floor Toms and Spider Webs",
+        "still": "/h70MPT50aUYdQWbI00FogcHZEw1.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "BFHF",
+        "still": "/xlJ30MBsSX8fcOangSZYVc2iKuk.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Two On One",
+        "still": "/v0kb2MvbdQ6CavWAJ4KAoOHocBE.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "The Stories They Tell",
+        "still": "/8oolgw2dIpBa67u6QgSEQAhwccn.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "name": "The Secrets We Keep",
+        "still": "/3153fxcsqkUKokQAWip0A5W66g7.jpg",
+        "runtime": 4
+      }
+    ],
+    "posterPath": "/8z8Z7ZwFgatxp33fvxRKLyl2xd9.jpg",
+    "posterTint": "#965c56",
+    "overviewEn": "Gwen Stacy AKA Ghost-Spider, wrongly accused of a crime she didn’t commit, seeks to clear her name and deliver justice. Unfortunately, her dad is not only Captain of the NYPD, but spearheading the manhunt! To make matters worse, other young heroes—Ms. Marvel, Squirrel Girl, Quake and Patriot—are after Ghost Spider as well. But, as the chase to uncover the truth winds down, a darker threat looms along the horizon, and very soon, these heroes will need to put aside their differences and work together as a team.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt9073722",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.7,
+    "tmdbVotes": 35,
+    "trailerKey": "ZbhhBoFheaY",
+    "videos": [
+      {
+        "key": "ZbhhBoFheaY",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2018-07-16T23:00:53.000Z"
+      }
+    ],
+    "posters": [
+      "/8z8Z7ZwFgatxp33fvxRKLyl2xd9.jpg",
+      "/w79hdkfiDzd00SsJuZZvo8bFPhr.jpg",
+      "/nanDD3g6hF7JcrckygjxCPqViPT.jpg",
+      "/6efAPIzkmIvWwHjQA6RhYst4TBb.jpg",
+      "/mXZPVtc00W9R6B1MWSqdLPn2Qra.jpg"
+    ],
+    "backdrop": "/eB36Ys5Kg84iFO0HO2ZbUNe34VR.jpg",
+    "cast": [
+      {
+        "actor": "Milana Vayntrub",
+        "actorPhoto": "/i5Cou9ExwTZvRRtl79V75CsI7oC.jpg",
+        "character": "Doreen Green / Squirrel Girl (voice)"
+      },
+      {
+        "actor": "Dove Cameron",
+        "actorPhoto": "/7sfEvzwUGrqs1qORnXCnLehwHfm.jpg",
+        "character": "Gwen Stacy / Ghost-Spider (voice)"
+      },
+      {
+        "actor": "Chloe Bennet",
+        "actorPhoto": "/xVBralOFNCG3sXTcrd4d0wgaB42.jpg",
+        "character": "Daisy Johnson / Quake (voice)"
+      },
+      {
+        "actor": "Kathreen Khavari",
+        "actorPhoto": "/maa5uhT9np44gi1lNWBAbOyOrWv.jpg",
+        "character": "Kamala Khan / Ms. Marvel (voice)"
+      },
+      {
+        "actor": "Steven Weber",
+        "actorPhoto": "/8FtkapenCOpe39eE1sQus5WLWAq.jpg",
+        "character": "Capt. George Stacy (voice)"
+      },
+      {
+        "actor": "Skai Jackson",
+        "actorPhoto": "/5Hy1XF5QjERKuwOQLIUU3CyoCvH.jpg",
+        "character": "Gloria Grant (voice)"
+      },
+      {
+        "actor": "Dee Bradley Baker",
+        "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
+        "character": "Tippy Toe (voice)"
+      },
+      {
+        "actor": "Kamil McFadden",
+        "actorPhoto": "/xj48euLVpvF7uq8MTC00oQXzj3o.jpg",
+        "character": "Rayshaun Lucas / Patriot (voice)"
+      },
+      {
+        "actor": "Max Mittelman",
+        "actorPhoto": "/zQqiIgestpxssPrUXQXkY2Sq0y8.jpg",
+        "character": "Kevin (voice)"
+      },
+      {
+        "actor": "Tara Strong",
+        "actorPhoto": "/Cm3X7CCSuYbjW1ZKJ8vxCj4SI7.jpg",
+        "character": "Mary Jane Watson (voice)"
+      },
+      {
+        "actor": "Tyler Posey",
+        "actorPhoto": "/sWViYwUjkvARouQTKc6UeO3iK3y.jpg",
+        "character": "Inferno (voice) / Dante Pertuz (voice)"
+      }
+    ],
+    "authors": [
+      "Alfred Gimeno"
+    ],
+    "authorPhotos": [
+      "/tkQEjSwaom1OWQzuA29pmIwUqsH.jpg"
+    ],
+    "authorRole": "creator",
+    "genres": [
+      "Animation",
+      "Action & Adventure"
+    ]
+  },
+  "marvel-rising-chasing-ghosts": {
+    "tmdbId": 576743,
+    "tmdbType": "movie",
+    "releaseDate": "2019-01-16",
+    "runtimeMin": 22,
+    "episodes": [],
+    "posterPath": "/pufQvXrrxng95dT4kYlQtXn98kK.jpg",
+    "posterTint": "#77738b",
+    "overviewEn": "Hot on the trails of Sheath and Exile, Ghost-Spider teams up with the rest of the Secret Warriors to bring down the villains for good.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt9073748",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.4,
+    "tmdbVotes": 58,
+    "trailerKey": "ceUP2JNHaVI",
+    "videos": [
+      {
+        "key": "ceUP2JNHaVI",
+        "name": "Ghost-Spider Returns! | Marvel Rising: Chasing Ghosts TRAILER Feat. Dove Cameron",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2019-01-14T18:00:06.000Z"
+      }
+    ],
+    "posters": [
+      "/pufQvXrrxng95dT4kYlQtXn98kK.jpg",
+      "/fdi0esfdodruOBGHyZMTdwCrs75.jpg",
+      "/h1T06TepHcVPbyv06yNCraZ6P6j.jpg"
+    ],
+    "backdrop": "/tMOWRvHc7sdsc7UNtK6Nfb0onWD.jpg",
+    "cast": [
+      {
+        "actor": "Dee Bradley Baker",
+        "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
+        "character": "Tippy Toe / Lockjaw (voice)"
+      },
+      {
+        "actor": "Chloe Bennet",
+        "actorPhoto": "/xVBralOFNCG3sXTcrd4d0wgaB42.jpg",
+        "character": "Daisy Johnson / Quake (voice)"
+      },
+      {
+        "actor": "Dove Cameron",
+        "actorPhoto": "/7sfEvzwUGrqs1qORnXCnLehwHfm.jpg",
+        "character": "Gwen Stacy / Ghost-Spider (voice)"
+      },
+      {
+        "actor": "Skai Jackson",
+        "actorPhoto": "/5Hy1XF5QjERKuwOQLIUU3CyoCvH.jpg",
+        "character": "Gloria Grant"
+      },
+      {
+        "actor": "Kathreen Khavari",
+        "actorPhoto": "/maa5uhT9np44gi1lNWBAbOyOrWv.jpg",
+        "character": "Kamala Khan / Ms. Marvel (voice)"
+      },
+      {
+        "actor": "Kamil McFadden",
+        "actorPhoto": "/xj48euLVpvF7uq8MTC00oQXzj3o.jpg",
+        "character": "Patriot / Rayshaun Lucas (voice)"
+      },
+      {
+        "actor": "Bennett Abara",
+        "actorPhoto": "/lEIPulsWbbZ5QUuafqwPX1ilbQR.jpg",
+        "character": "Sheath (voice)"
+      },
+      {
+        "actor": "Tyler Posey",
+        "actorPhoto": "/sWViYwUjkvARouQTKc6UeO3iK3y.jpg",
+        "character": "Inferno / Dante Pertuz / Newspaper Man (voice)"
+      },
+      {
+        "actor": "Cierra Ramirez",
+        "actorPhoto": "/8CSdcCyr3E2kB5wOpYPNyYtVHgG.jpg",
+        "character": "America Chavez (voice)"
+      },
+      {
+        "actor": "Roger Craig Smith",
+        "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
+        "character": "Captain America / Doreen's Dad / Karl"
+      },
+      {
+        "actor": "Booboo Stewart",
+        "actorPhoto": "/8V4UXWSMZHJ5juaY7pp1KuVQp20.jpg",
+        "character": "Exile / Victor Kohl (voice)"
+      },
+      {
+        "actor": "Tara Strong",
+        "actorPhoto": "/Cm3X7CCSuYbjW1ZKJ8vxCj4SI7.jpg",
+        "character": "Mary Jane Watson / Automated Voice (voice)"
+      },
+      {
+        "actor": "Milana Vayntrub",
+        "actorPhoto": "/i5Cou9ExwTZvRRtl79V75CsI7oC.jpg",
+        "character": "Squirrel Girl / Doreen Green (voice)"
+      },
+      {
+        "actor": "Steven Weber",
+        "actorPhoto": "/8FtkapenCOpe39eE1sQus5WLWAq.jpg",
+        "character": "Captain Stacy / Security Guard (voice)"
+      }
+    ],
+    "authors": [
+      "Alfred Gimeno"
+    ],
+    "authorPhotos": [
+      "/tkQEjSwaom1OWQzuA29pmIwUqsH.jpg"
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Family",
+      "Animation",
+      "Action",
+      "Adventure"
+    ]
+  },
+  "marvel-rising-heart-of-iron": {
+    "tmdbId": 583209,
+    "tmdbType": "movie",
+    "releaseDate": "2019-04-03",
+    "runtimeMin": 44,
+    "episodes": [],
+    "posterPath": "/4IZv4EdqXNtMIpTqrwtLJubdYI2.jpg",
+    "posterTint": "#9b98a0",
+    "overviewEn": "Ironheart, AKA Riri Williams, is having difficulty adjusting to college life as the youngest student there when the college's engineering lab is demolished by an alien and her best friend is kidnapped. Inspired by Iron Man, she develops a plan to save her friend.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt9073746",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.4,
+    "tmdbVotes": 82,
+    "trailerKey": "1Ni50erpcwA",
+    "videos": [
+      {
+        "key": "1Ni50erpcwA",
+        "name": "Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2019-03-31T20:01:34.000Z"
+      }
+    ],
+    "posters": [
+      "/4IZv4EdqXNtMIpTqrwtLJubdYI2.jpg",
+      "/z3lD286jY8iYasC5hJZ2kgZF9uY.jpg",
+      "/dXdRvED8OhWY6tU4zuRebNJOZhF.jpg",
+      "/wnIwIiXX3m2Din4Ui0RWAkaZGS1.jpg",
+      "/eWHl0PKRkfa2d36Iu1qxOcSgo1J.jpg",
+      "/x9XOaYsAiMfw0djDAVJUBptAM3w.jpg",
+      "/iedODR6s6uO8sIp216ycfDf9jLj.jpg",
+      "/zMZp6wJcuDBAoBIYNELKtoCXBl6.jpg"
+    ],
+    "backdrop": "/2xYx2KU8KfqaI7efAmJgbZFzPWO.jpg",
+    "cast": [
+      {
+        "actor": "Sofia Wylie",
+        "actorPhoto": "/pHSzXbTDQiYukmMJs0Hb52xyS37.jpg",
+        "character": "Ironheart / Riri Williams (voice)"
+      },
+      {
+        "actor": "Melanie Minichino",
+        "actorPhoto": "/avh6oLRCYxd8tjnbdSnd7Nqfcvk.jpg",
+        "character": "A.M.I. (voice)"
+      },
+      {
+        "actor": "Mick Wingert",
+        "actorPhoto": "/2Apga68BihekhCSPHNk5pXqC5Gq.jpg",
+        "character": "Iron Man / Tony Stark (voice)"
+      },
+      {
+        "actor": "Milana Vayntrub",
+        "actorPhoto": "/i5Cou9ExwTZvRRtl79V75CsI7oC.jpg",
+        "character": "Doreen Green / Squirrel Girl (voice)"
+      },
+      {
+        "actor": "Dove Cameron",
+        "actorPhoto": "/7sfEvzwUGrqs1qORnXCnLehwHfm.jpg",
+        "character": "Gwen Stacy / Ghost-Spider (voice)"
+      },
+      {
+        "actor": "Dee Bradley Baker",
+        "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
+        "character": "Lockjaw / Tippy-Toe (voice)"
+      },
+      {
+        "actor": "Cierra Ramirez",
+        "actorPhoto": "/8CSdcCyr3E2kB5wOpYPNyYtVHgG.jpg",
+        "character": "America Chavez (voice)"
+      },
+      {
+        "actor": "Kim Raver",
+        "actorPhoto": "/o9OYkG0b48125tim78ebyGeC4lO.jpg",
+        "character": "Carol Danvers / Captain Marvel (voice)"
+      },
+      {
+        "actor": "Tyler Posey",
+        "actorPhoto": "/sWViYwUjkvARouQTKc6UeO3iK3y.jpg",
+        "character": "Dante Pertuz / Inferno (voice)"
+      },
+      {
+        "actor": "Ming-Na Wen",
+        "actorPhoto": "/eqCzFF83It56cUdjpskzvg8jgq.jpg",
+        "character": "Hala the Accuser (voice)"
+      },
+      {
+        "actor": "Chloe Bennet",
+        "actorPhoto": "/xVBralOFNCG3sXTcrd4d0wgaB42.jpg",
+        "character": "Daisy Johnson / Quake (voice)"
+      },
+      {
+        "actor": "Kamil McFadden",
+        "actorPhoto": "/xj48euLVpvF7uq8MTC00oQXzj3o.jpg",
+        "character": "Rayshaun Lucas / Patriot (voice)"
+      },
+      {
+        "actor": "Kathreen Khavari",
+        "actorPhoto": "/maa5uhT9np44gi1lNWBAbOyOrWv.jpg",
+        "character": "Kamala Khan / Ms. Marvel (voice)"
+      }
+    ],
+    "authors": [
+      "Sol Choi",
+      "Alfred Gimeno"
+    ],
+    "authorPhotos": [
+      "/n69OtJPQIowcNek8EvRzYPPlhpS.jpg",
+      "/tkQEjSwaom1OWQzuA29pmIwUqsH.jpg"
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Animation",
+      "Family",
+      "Science Fiction",
+      "Action"
+    ]
+  },
+  "marvel-rising-battle-of-the-bands": {
+    "tmdbId": 592687,
+    "tmdbType": "movie",
+    "releaseDate": "2019-08-28",
+    "runtimeMin": 22,
+    "episodes": [],
+    "posterPath": "/mFL0EzAhEj3vscyGUMk6sT7pfQg.jpg",
+    "posterTint": "#b89a9b",
+    "overviewEn": "On the day of Gwen’s “Battle of the Bands” competition, mysterious attacks force her and the Secret Warriors to investigate. Can they save the city and get Gwen to the concert on time?",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt10863978",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.1,
+    "tmdbVotes": 59,
+    "trailerKey": "dMs9PUlSrM0",
+    "videos": [
+      {
+        "key": "dMs9PUlSrM0",
+        "name": "Gwen Rocks Out! | Marvel Rising: Battle of the Bands | TRAILER Feat. Dove Cameron",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2019-08-24T02:15:02.000Z"
+      }
+    ],
+    "posters": [
+      "/mFL0EzAhEj3vscyGUMk6sT7pfQg.jpg",
+      "/2qp65civFYmIJiF98DmS8wORM77.jpg",
+      "/xRYu1AX7qObw7TVyWM8W4rbRUBk.jpg",
+      "/AaReEqmkBcmoHiP48zpsIMSFjsv.jpg",
+      "/8SYF1jxAP2oNOQA3fW4vhCzWzyy.jpg"
+    ],
+    "backdrop": "/ldKHOauVsqudHNbFpOczmrWA146.jpg",
+    "cast": [
+      {
+        "actor": "Dove Cameron",
+        "actorPhoto": "/7sfEvzwUGrqs1qORnXCnLehwHfm.jpg",
+        "character": "Gwen Stacy / Ghost-Spider (voice)"
+      },
+      {
+        "actor": "Tyler Posey",
+        "actorPhoto": "/sWViYwUjkvARouQTKc6UeO3iK3y.jpg",
+        "character": "Inferno"
+      },
+      {
+        "actor": "Cierra Ramirez",
+        "actorPhoto": "/8CSdcCyr3E2kB5wOpYPNyYtVHgG.jpg",
+        "character": "America Chavez"
+      },
+      {
+        "actor": "Milana Vayntrub",
+        "actorPhoto": "/i5Cou9ExwTZvRRtl79V75CsI7oC.jpg",
+        "character": "Squirrel Girl"
+      },
+      {
+        "actor": "Kathreen Khavari",
+        "actorPhoto": "/maa5uhT9np44gi1lNWBAbOyOrWv.jpg",
+        "character": "Kamala Khan / Ms. Marvel (voice)"
+      },
+      {
+        "actor": "Kamil McFadden",
+        "actorPhoto": "/xj48euLVpvF7uq8MTC00oQXzj3o.jpg",
+        "character": "Patriot"
+      },
+      {
+        "actor": "Sofia Wylie",
+        "actorPhoto": "/pHSzXbTDQiYukmMJs0Hb52xyS37.jpg",
+        "character": "Ironheart"
+      },
+      {
+        "actor": "Dee Bradley Baker",
+        "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
+        "character": "Tippy-Toe"
+      },
+      {
+        "actor": "Skai Jackson",
+        "actorPhoto": "/5Hy1XF5QjERKuwOQLIUU3CyoCvH.jpg",
+        "character": "Gloria"
+      },
+      {
+        "actor": "Tara Strong",
+        "actorPhoto": "/Cm3X7CCSuYbjW1ZKJ8vxCj4SI7.jpg",
+        "character": "Screaming Mimi/Mary Jane"
+      }
+    ],
+    "authors": [
+      "Chris Rutkowski"
+    ],
+    "authorPhotos": [
+      null
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Family",
+      "Animation",
+      "Action",
+      "Comedy",
+      "Science Fiction"
+    ]
+  },
+  "marvel-rising-operation-shuri": {
+    "tmdbId": 592688,
+    "tmdbType": "movie",
+    "releaseDate": "2019-10-11",
+    "runtimeMin": 22,
+    "episodes": [],
+    "posterPath": "/4fcvluN98HWo6VB7C5ONRNOL4CY.jpg",
+    "posterTint": "#8f6d96",
+    "overviewEn": "The lives of the Secret Warriors are turned upside down when faced with their latest mission: hang out with Shuri, the Crown Princess of Wakanda, and show her what it’s like to be an ordinary teenager. But nothing’s ordinary when you’re dealing with one of the smartest and most famous people on the planet.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt11113964",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.7,
+    "tmdbVotes": 36,
+    "trailerKey": "uY_g-0QObGQ",
+    "videos": [
+      {
+        "key": "uY_g-0QObGQ",
+        "name": "Shuri Joins the Secret Warriors! | Marvel Rising: Operation Shuri | TRAILER Feat. Daisy Lightfoot",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2019-10-06T18:00:06.000Z"
+      }
+    ],
+    "posters": [
+      "/4fcvluN98HWo6VB7C5ONRNOL4CY.jpg",
+      "/kyK1eSSZgoVb1q6R02GbYHvhzIt.jpg",
+      "/1JkSeqgkmMoPIXZFKSG9q5cwEbb.jpg",
+      "/hCA3U6hTvdx25G8BdRkBbCCHzs7.jpg"
+    ],
+    "backdrop": "/1esYKJTQTJkavBM8xtRX33dcobw.jpg",
+    "cast": [
+      {
+        "actor": "Daisy Lightfoot",
+        "actorPhoto": "/a00Y7syLYEIcLajD5lamM8LXKrQ.jpg",
+        "character": "Shuri (voice)"
+      },
+      {
+        "actor": "Dove Cameron",
+        "actorPhoto": "/7sfEvzwUGrqs1qORnXCnLehwHfm.jpg",
+        "character": "Gwen Stacy / Ghost-Spider (voice)"
+      },
+      {
+        "actor": "Kathreen Khavari",
+        "actorPhoto": "/maa5uhT9np44gi1lNWBAbOyOrWv.jpg",
+        "character": "Kamala Khan / Ms. Marvel (voice)"
+      },
+      {
+        "actor": "Cierra Ramirez",
+        "actorPhoto": "/8CSdcCyr3E2kB5wOpYPNyYtVHgG.jpg",
+        "character": "America Chavez (voice)"
+      },
+      {
+        "actor": "Milana Vayntrub",
+        "actorPhoto": "/i5Cou9ExwTZvRRtl79V75CsI7oC.jpg",
+        "character": "Squirrel Girl/Doreen Green (voice)"
+      },
+      {
+        "actor": "Kim Raver",
+        "actorPhoto": "/o9OYkG0b48125tim78ebyGeC4lO.jpg",
+        "character": "Captain Marvel/Carol Danvers (voice)"
+      },
+      {
+        "actor": "Dee Bradley Baker",
+        "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
+        "character": "Tippy-Toe (voice)"
+      },
+      {
+        "actor": "Skai Jackson",
+        "actorPhoto": "/5Hy1XF5QjERKuwOQLIUU3CyoCvH.jpg",
+        "character": "Gloria Grant (voice)"
+      },
+      {
+        "actor": "Tara Strong",
+        "actorPhoto": "/Cm3X7CCSuYbjW1ZKJ8vxCj4SI7.jpg",
+        "character": "Mary Jane Watson (voice)"
+      },
+      {
+        "actor": "Jessica DiCicco",
+        "actorPhoto": "/1Cp0PFtup0mlsecGyfImzd4LDiL.jpg",
+        "character": "Zoe Zimmer (voice)"
+      },
+      {
+        "actor": "James C. Mathis III",
+        "actorPhoto": "/m2K3qkTJYtpSOWbEKRLBsAM8W9H.jpg",
+        "character": "Black Panther (voice)"
+      },
+      {
+        "actor": "Roger Craig Smith",
+        "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
+        "character": "Wilson (voice)"
+      }
+    ],
+    "authors": [
+      "Chris Rutkowski"
+    ],
+    "authorPhotos": [
+      null
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Family",
+      "Animation",
+      "Science Fiction",
+      "Adventure"
+    ]
+  },
+  "marvel-rising-playing-with-fire": {
+    "tmdbId": 592689,
+    "tmdbType": "movie",
+    "releaseDate": "2019-12-18",
+    "runtimeMin": 44,
+    "episodes": [],
+    "posterPath": "/lelNkBnjIi4N1uQBV2TnODgS9UT.jpg",
+    "posterTint": "#bc7448",
+    "overviewEn": "Inferno’s powers are stolen by a young and powerful villain and it’s up to the Secret Warriors to defeat their new foe and help their friend. But does Inferno even WANT his powers back? Meanwhile, America Chavez learns a lesson about friendship and family from teammate Ms. Marvel.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt11483514",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.1,
+    "tmdbVotes": 60,
+    "trailerKey": "1H6SDiFwCug",
+    "videos": [
+      {
+        "key": "1H6SDiFwCug",
+        "name": "Inferno Turns Up The Heat! | Marvel Rising: Playing With Fire | TRAILER  Feat. Navia Robinson",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2019-12-05T18:00:01.000Z"
+      }
+    ],
+    "posters": [
+      "/lelNkBnjIi4N1uQBV2TnODgS9UT.jpg",
+      "/ckL7xPZYSBgcuLT87D4JjNcZn1O.jpg",
+      "/1HXBb60SrzyEfwspaQHtgeHlRa1.jpg",
+      "/7SvyRTIRUmRNVVQNLv5wxNCRcJQ.jpg"
+    ],
+    "backdrop": "/h6CDPPYv5ir8mEG6kRtgwnjCmlk.jpg",
+    "cast": [
+      {
+        "actor": "Tyler Posey",
+        "actorPhoto": "/sWViYwUjkvARouQTKc6UeO3iK3y.jpg",
+        "character": "Inferno / Dante Pertuz (voice)"
+      },
+      {
+        "actor": "Navia Robinson",
+        "actorPhoto": "/yU1My51UDpNjYWKfcGERhFhp7yD.jpg",
+        "character": "Zayla (voice)"
+      },
+      {
+        "actor": "Cierra Ramirez",
+        "actorPhoto": "/8CSdcCyr3E2kB5wOpYPNyYtVHgG.jpg",
+        "character": "America Chavez (voice)"
+      },
+      {
+        "actor": "Kathreen Khavari",
+        "actorPhoto": "/maa5uhT9np44gi1lNWBAbOyOrWv.jpg",
+        "character": "Kamala Khan / Ms. Marvel (voice)"
+      },
+      {
+        "actor": "Milana Vayntrub",
+        "actorPhoto": "/i5Cou9ExwTZvRRtl79V75CsI7oC.jpg",
+        "character": "Squirrel Girl / Doreen Green (voice)"
+      },
+      {
+        "actor": "Dove Cameron",
+        "actorPhoto": "/7sfEvzwUGrqs1qORnXCnLehwHfm.jpg",
+        "character": "Gwen Stacy / Ghost-Spider (voice)"
+      },
+      {
+        "actor": "Dee Bradley Baker",
+        "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
+        "character": "Lockjaw / Tippy-Toe (voice)"
+      },
+      {
+        "actor": "Gary Cole",
+        "actorPhoto": "/uWsqIlfHbyxkmBJLmq2mR93musF.jpg",
+        "character": "Invisibilio (voice)"
+      },
+      {
+        "actor": "Niecy Nash-Betts",
+        "actorPhoto": "/1QblRt1zawcjTHrdXyzAwtdXKYl.jpg",
+        "character": "Shocktress (voice)"
+      },
+      {
+        "actor": "Jeannie Tirado",
+        "actorPhoto": "/7Mu1azELbyw94pHNqZFloWp8FBI.jpg",
+        "character": "Gabriela / Teacher (voice)"
+      },
+      {
+        "actor": "Meera Rohit Kumbhani",
+        "actorPhoto": "/e0E2bDPfXk8dtARY6UnWZOj5xhl.jpg",
+        "character": "Ammi (voice)"
+      },
+      {
+        "actor": "Tony Mirrcandani",
+        "actorPhoto": "/jfWpLrbyNDYiJZVOCUtU2LRxXlA.jpg",
+        "character": "Abu (voice)"
+      }
+    ],
+    "authors": [
+      "Sol Choi"
+    ],
+    "authorPhotos": [
+      "/n69OtJPQIowcNek8EvRzYPPlhpS.jpg"
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Family"
+    ]
+  },
+  "lego-marvel-maximum-overload": {
+    "tmdbId": 62576,
+    "tmdbType": "tv",
+    "releaseDate": "2013-11-05",
+    "runtimeMin": 22,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "A Faceful of Danger!",
+        "still": "/d0NM4BQEzscKSWA3cfeI0QfPKfI.jpg",
+        "runtime": 5
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Slaughter on the 23rd Floor!",
+        "still": "/kkzNMTZHb1T7d3qT9lFf39pxaN8.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Obnoxious Mandarin!",
+        "still": "/bB3XsHpAweRP74lralTc5dpcs4Y.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Operation Doofus Drop!",
+        "still": "/u1BHYtJfGY1BaUElhWDiBGattpf.jpg",
+        "runtime": 4
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "name": "Assault, Off-Asgard!",
+        "still": "/juuQAywr3OfXz9HIo0ij8NIev9S.jpg",
+        "runtime": 5
+      }
+    ],
+    "posterPath": "/6JaUKywvJyq7g7qDTRYW6s3ZRm9.jpg",
+    "posterTint": "#8f8a70",
+    "overviewEn": "Spider-Man and Marvel's Super Heroes take on a mischievous Loki and a team of super villains in an all-new LEGO adventure.",
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": "tt3331092",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.4,
+    "tmdbVotes": 16,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/6JaUKywvJyq7g7qDTRYW6s3ZRm9.jpg",
+      "/zQ9QMws4yKjZpDz3aA7UOKWrU3F.jpg",
+      "/lA2cmvt0qP8uuRfHbBSpbLin4e1.jpg",
+      "/mOkpcSfb2EwvtgQ3OjQeoXqJjXq.jpg",
+      "/gK9AqtQdUUYQUpIY5mvesDZEqI9.jpg"
+    ],
+    "backdrop": "/2nXKdWx5X3QKA3FFnBdG1qjvcFW.jpg",
+    "cast": [
+      {
+        "actor": "Laura Bailey",
+        "actorPhoto": "/xrq33v9N78hhmApcfkoYx0TAw1A.jpg",
+        "character": "Black Widow (voice)"
+      },
+      {
+        "actor": "Dee Bradley Baker",
+        "actorPhoto": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
+        "character": "Venom / Chitauri (voice)"
+      },
+      {
+        "actor": "Troy Baker",
+        "actorPhoto": "/mppX8pDkwNvx3dJzclwcGkngEb3.jpg",
+        "character": "Loki (voice)"
+      },
+      {
+        "actor": "Drake Bell",
+        "actorPhoto": "/6KxFiHrqiniS3oxV4NCz0sYNTuo.jpg",
+        "character": "Spider-Man (voice)"
+      },
+      {
+        "actor": "Greg Cipes",
+        "actorPhoto": "/x6kE9Ox4sR3HnrF6qtnjGNgujzV.jpg",
+        "character": "Iron Fist (voice)"
+      },
+      {
+        "actor": "Grey DeLisle",
+        "actorPhoto": "/anib3yRL9GyUvTkYNHWxQPlXLUH.jpg",
+        "character": "Pepper Potts (voice)"
+      },
+      {
+        "actor": "Robin Atkin Downes",
+        "actorPhoto": "/qb4xPIJGiKyiQ2MhSDQzFWxN0jS.jpg",
+        "character": "Abomination (voice)"
+      },
+      {
+        "actor": "Tom Kenny",
+        "actorPhoto": "/kftXtExrcoTTjyeYmSXJ0Ogr3R7.jpg",
+        "character": "Doctor Octopus (voice)"
+      },
+      {
+        "actor": "Chi McBride",
+        "actorPhoto": "/cesCeJZ5gSywA9lTYReB5uhkfek.jpg",
+        "character": "Nick Fury / Red Skull (voice)"
+      },
+      {
+        "actor": "Adrian Pasdar",
+        "actorPhoto": "/4KdM69ljovbLumGoVe8ct9s6GJm.jpg",
+        "character": "Iron Man (voice)"
+      },
+      {
+        "actor": "J.K. Simmons",
+        "actorPhoto": "/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg",
+        "character": "J. Jonah Jameson (voice)"
+      },
+      {
+        "actor": "Roger Craig Smith",
+        "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
+        "character": "Captain America (voice)"
+      },
+      {
+        "actor": "Fred Tatasciore",
+        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
+        "character": "Hulk (voice)"
+      },
+      {
+        "actor": "Travis Willingham",
+        "actorPhoto": "/clvP30k6cUMf4hukRQqZD3k9z4S.jpg",
+        "character": "Thor (voice)"
+      },
+      {
+        "actor": "Steve Blum",
+        "actorPhoto": "/qgI8Lvzjpo4d7eMEdnahtDkPmiv.jpg",
+        "character": "Wolverine (voice)"
+      },
+      {
+        "actor": "Bumper Robinson",
+        "actorPhoto": "/9KU72zZXIfsGAPgHmhlJmTYvor9.jpg",
+        "character": "Falcon (voice) / S.H.I.E.L.D. Sentry (voice)"
+      },
+      {
+        "actor": "Barry Dennen",
+        "actorPhoto": "/6m6LMpQZlHLYDuMxbPU4R5gr75l.jpg",
+        "character": "Mandarin (voice)"
+      },
+      {
+        "actor": "Stan Lee",
+        "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
+        "character": "Hot Dog Vendor (voice)"
+      },
+      {
+        "actor": "Tony Matthews",
+        "actorPhoto": null,
+        "character": "Jogger (voice)"
+      }
+    ],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation",
+      "Kids"
+    ]
+  },
+  "lego-marvel-avengers-reassembled": {
+    "tmdbId": 368304,
+    "tmdbType": "movie",
+    "releaseDate": "2015-11-16",
+    "runtimeMin": 22,
+    "episodes": [],
+    "posterPath": "/2PMcA3X5rhBuQbiavLQLDqkXYfi.jpg",
+    "posterTint": "#9b7b56",
+    "overviewEn": "The Avengers are forced to “party” with Ultron when he seeks to disassemble the team by taking control of Iron Man’s armor and enact a nefarious scheme to take over the world.",
+    "overviewAr": null,
+    "providers": {
+      "OM": [
+        "Amazon Prime Video",
+        "OSN+"
+      ],
+      "AE": [
+        "Amazon Prime Video",
+        "OSN+"
+      ],
+      "SA": [
+        "Amazon Prime Video",
+        "OSN+"
+      ],
+      "KW": [
+        "Amazon Prime Video"
+      ],
+      "QA": [
+        "Amazon Prime Video",
+        "OSN+"
+      ],
+      "BH": [
+        "Amazon Prime Video",
+        "OSN+"
+      ],
+      "EG": [
+        "Amazon Prime Video",
+        "OSN+"
+      ],
+      "GB": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads",
+        "ITVX Premium"
+      ],
+      "US": [
+        "Peacock Premium",
+        "Peacock Premium Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Prime Video",
+      "OSN+"
+    ],
+    "imdbId": "tt5371572",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.6,
+    "tmdbVotes": 166,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/2PMcA3X5rhBuQbiavLQLDqkXYfi.jpg",
+      "/xUBZNoY7idPfqKZepnDEv7Qc8GC.jpg",
+      "/gexiv6tQ2vWuCp2xvsc0IxS3aiz.jpg",
+      "/y2Dy9cBCrEg38OcwoVX04LJbxsL.jpg",
+      "/cUoAn3osw9WU2r8we419UwejtiQ.jpg"
+    ],
+    "backdrop": "/4vWtpIyqdakMEwqEpNhjW2TLjJR.jpg",
+    "cast": [
+      {
+        "actor": "Laura Bailey",
+        "actorPhoto": "/xrq33v9N78hhmApcfkoYx0TAw1A.jpg",
+        "character": "Black Widow (voice)"
+      },
+      {
+        "actor": "Troy Baker",
+        "actorPhoto": "/mppX8pDkwNvx3dJzclwcGkngEb3.jpg",
+        "character": "Hawkeye (voice)"
+      },
+      {
+        "actor": "Eric Bauza",
+        "actorPhoto": "/lQl3CAkX5mY49bJUCGozO3wE6u1.jpg",
+        "character": "Iron Spider (voice)"
+      },
+      {
+        "actor": "Ben Diskin",
+        "actorPhoto": "/4RWjcrPgfTG1yp19kFKRZYimv2B.jpg",
+        "character": "Spider-Man (voice)"
+      },
+      {
+        "actor": "Grant George",
+        "actorPhoto": "/julROMpew9wvfV1z6Lzik1qngsn.jpg",
+        "character": "Ant-Man (voice)"
+      },
+      {
+        "actor": "JP Karliak",
+        "actorPhoto": "/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg",
+        "character": "Baron Strucker, Vision (voice)"
+      },
+      {
+        "actor": "Jim Meskimen",
+        "actorPhoto": "/18eXUo8DfTwannhq8FOwgVdFs9Y.jpg",
+        "character": "Ultron (voice)"
+      },
+      {
+        "actor": "Bumper Robinson",
+        "actorPhoto": "/9KU72zZXIfsGAPgHmhlJmTYvor9.jpg",
+        "character": "Falcon (voice)"
+      },
+      {
+        "actor": "Roger Craig Smith",
+        "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
+        "character": "Captain America (voice)"
+      },
+      {
+        "actor": "Fred Tatasciore",
+        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
+        "character": "Hulk (voice)"
+      },
+      {
+        "actor": "Travis Willingham",
+        "actorPhoto": "/clvP30k6cUMf4hukRQqZD3k9z4S.jpg",
+        "character": "Thor, Yellow Jacket (voice)"
+      },
+      {
+        "actor": "Mick Wingert",
+        "actorPhoto": "/2Apga68BihekhCSPHNk5pXqC5Gq.jpg",
+        "character": "Iron Man (voice)"
+      },
+      {
+        "actor": "J. Lee",
+        "actorPhoto": "/y7lED1RdCatEtPMu5cWlhLAjjmU.jpg",
+        "character": "NYC Citizens / HYDRA Troopers / S.H.I.E.L.D. Walla (voice)"
+      },
+      {
+        "actor": "Bobby Kesselman",
+        "actorPhoto": null,
+        "character": "NYC Citizens / HYDRA Troopers / S.H.I.E.L.D. Walla (voice)"
+      },
+      {
+        "actor": "Megan Grano",
+        "actorPhoto": "/vunOxTnCX1J5lkPZAyU1KfOaqRl.jpg",
+        "character": "NYC Citizens / HYDRA Troopers / S.H.I.E.L.D. Walla (voice)"
+      }
+    ],
+    "authors": [
+      "Rob Silvestri"
+    ],
+    "authorPhotos": [
+      null
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Family",
+      "Animation",
+      "Science Fiction",
+      "Action"
+    ]
+  },
+  "lego-marvel-the-thanos-threat": {
+    "tmdbId": 509080,
+    "tmdbType": "movie",
+    "releaseDate": "2017-12-09",
+    "runtimeMin": 22,
+    "episodes": [],
+    "posterPath": "/e5h1RlnQzjgEAh4s96k50S8XkKa.jpg",
+    "posterTint": "#6c6060",
+    "overviewEn": "The Guardians are on a mission to deliver the Build Stone to the Avengers before the Ravagers, Thanos and his underlings steal it from them.",
+    "overviewAr": null,
+    "providers": {
+      "OM": [
+        "OSN+"
+      ],
+      "AE": [
+        "OSN+",
+        "Shahid VIP"
+      ],
+      "SA": [
+        "OSN+",
+        "Shahid VIP"
+      ],
+      "QA": [
+        "OSN+"
+      ],
+      "BH": [
+        "OSN+"
+      ],
+      "EG": [
+        "OSN+",
+        "Shahid VIP"
+      ],
+      "GB": [
+        "ITVX Premium"
+      ],
+      "US": [
+        "Peacock Premium",
+        "Peacock Premium Plus"
+      ]
+    },
+    "providersGlobal": [
+      "OSN+",
+      "Shahid"
+    ],
+    "imdbId": "tt7387224",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.6,
+    "tmdbVotes": 68,
+    "trailerKey": "46oR6zCCwMQ",
+    "videos": [
+      {
+        "key": "46oR6zCCwMQ",
+        "name": "LEGO Marvel Super Heroes — Guardians of the Galaxy: The Thanos Threat",
+        "type": "Trailer",
+        "official": false,
+        "publishedAt": "2017-11-17T16:09:27.000Z"
+      }
+    ],
+    "posters": [
+      "/e5h1RlnQzjgEAh4s96k50S8XkKa.jpg",
+      "/zW996PxSHLac1jH0j7auAbBlRxO.jpg",
+      "/gpLNlA50iOIVmuREXjJgUPOMeo0.jpg",
+      "/5VDtlCTr7ykVYFGRK5wFrhNkWTz.jpg",
+      "/8iC42CvKENG2kbsqPDF9MH1E8Eq.jpg",
+      "/yJQI93E2axDq02wZ18s03bJJ3KM.jpg"
+    ],
+    "backdrop": "/hkllv8JmO3UuRNKSiIfks5plhgi.jpg",
+    "cast": [
+      {
+        "actor": "Trevor Devall",
+        "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
+        "character": "Rocket Raccoon (voice)"
+      },
+      {
+        "actor": "Jonathan Adams",
+        "actorPhoto": "/mkgyl2MciZ14wsYi6zedyj6hnR8.jpg",
+        "character": "Ronan the Accuser (voice)"
+      },
+      {
+        "actor": "Will Friedle",
+        "actorPhoto": "/Ao3fp9f4loVQ1Vvk6ph8HU5p0Lu.jpg",
+        "character": "Star-Lord (voice)"
+      },
+      {
+        "actor": "Jennifer Hale",
+        "actorPhoto": "/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg",
+        "character": "Mantis (voice)"
+      },
+      {
+        "actor": "Stan Lee",
+        "actorPhoto": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg",
+        "character": "Passenger (voice)"
+      },
+      {
+        "actor": "Vanessa Marshall",
+        "actorPhoto": "/yZsWfaiOxaN5MZkWIKPbxz1KKS1.jpg",
+        "character": "Gamora (voice)"
+      },
+      {
+        "actor": "Kevin Michael Richardson",
+        "actorPhoto": "/xXt9Nh7RAT5bOen66TaXreNYmCl.jpg",
+        "character": "Groot (voice)"
+      },
+      {
+        "actor": "Isaac C. Singleton, Jr.",
+        "actorPhoto": "/AsVdOAbT1Ewqy6fbWZTvfKWkt4r.jpg",
+        "character": "Thanos (voice)"
+      },
+      {
+        "actor": "David Sobolov",
+        "actorPhoto": "/eOBHvvlfQQ4b4120YJ2c2C7anKR.jpg",
+        "character": "Drax the Destroyer (voice)"
+      },
+      {
+        "actor": "Cree Summer",
+        "actorPhoto": "/7DRq0zPUUWu55pUbnc2roVnzOJ9.jpg",
+        "character": "Nebula (voice)"
+      },
+      {
+        "actor": "James Arnold Taylor",
+        "actorPhoto": "/A6J14W5kxsuEKXaRkiOXBIROO9t.jpg",
+        "character": "Yondu (voice)"
+      },
+      {
+        "actor": "Travis Willingham",
+        "actorPhoto": "/clvP30k6cUMf4hukRQqZD3k9z4S.jpg",
+        "character": "Thor (voice)"
+      }
+    ],
+    "authors": [
+      "Michael D. Black"
+    ],
+    "authorPhotos": [
+      null
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Animation",
+      "Family",
+      "Science Fiction"
+    ]
+  },
+  "lego-marvel-trouble-in-wakanda": {
+    "tmdbId": 528222,
+    "tmdbType": "movie",
+    "releaseDate": "2018-06-04",
+    "runtimeMin": 22,
+    "episodes": [],
+    "posterPath": "/auiRFbbnMhnclaIMNGcQg0Uba8Y.jpg",
+    "posterTint": "#4f4b48",
+    "overviewEn": "After speaking at the Wakanda Embassy, Black Panther fights Thanos and fends him off with the help of fellow Avengers Captain America, Thor, Iron Man, Hulk, and Black Widow. After regaining conscious, Thanos is approached by Erik Killmonger and Ulysses Klaue in a plot where they will obtain the Vibranium in Wakanda to empower Thanos. When Black Panther discovers this plot, he must work with Shuri, Okoye, and the Avengers to defeat them.",
+    "overviewAr": null,
+    "providers": {
+      "OM": [
+        "OSN+"
+      ],
+      "AE": [
+        "OSN+",
+        "Shahid VIP"
+      ],
+      "SA": [
+        "OSN+",
+        "Shahid VIP"
+      ],
+      "QA": [
+        "OSN+"
+      ],
+      "BH": [
+        "OSN+"
+      ],
+      "EG": [
+        "OSN+",
+        "Shahid VIP"
+      ],
+      "GB": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads",
+        "ITVX Premium"
+      ],
+      "US": [
+        "Peacock Premium",
+        "Peacock Premium Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Prime Video",
+      "OSN+",
+      "Shahid"
+    ],
+    "imdbId": "tt8205250",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.9,
+    "tmdbVotes": 73,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/auiRFbbnMhnclaIMNGcQg0Uba8Y.jpg",
+      "/2t6V87sYjESrtBj9flbHWhZKtAp.jpg",
+      "/kuNZOyFMMtKpV0NuHwxrgooEJjZ.jpg"
+    ],
+    "backdrop": "/96ANeIgnKUqrBNlG2ZdesuOsony.jpg",
+    "cast": [
+      {
+        "actor": "James C. Mathis III",
+        "actorPhoto": "/m2K3qkTJYtpSOWbEKRLBsAM8W9H.jpg",
+        "character": "T'Challa / Black Panther (voice)"
+      },
+      {
+        "actor": "Keston John",
+        "actorPhoto": "/zEqkvuCDDgiErHg3XNyoG5TulUg.jpg",
+        "character": "Erik Killmonger (voice)"
+      },
+      {
+        "actor": "Yvette Nicole Brown",
+        "actorPhoto": "/7cJowCcDPnyXqHJ46GgSNHomUGo.jpg",
+        "character": "Okoye (voice)"
+      },
+      {
+        "actor": "Daisy Lightfoot",
+        "actorPhoto": "/a00Y7syLYEIcLajD5lamM8LXKrQ.jpg",
+        "character": "Shuri (voice)"
+      },
+      {
+        "actor": "Isaac C. Singleton, Jr.",
+        "actorPhoto": "/AsVdOAbT1Ewqy6fbWZTvfKWkt4r.jpg",
+        "character": "Thanos (voice)"
+      },
+      {
+        "actor": "Trevor Devall",
+        "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
+        "character": "Klaue (voice)"
+      },
+      {
+        "actor": "Mick Wingert",
+        "actorPhoto": "/2Apga68BihekhCSPHNk5pXqC5Gq.jpg",
+        "character": "Iron Man (voice)"
+      },
+      {
+        "actor": "Fred Tatasciore",
+        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
+        "character": "Hulk (voice)"
+      },
+      {
+        "actor": "Laura Bailey",
+        "actorPhoto": "/xrq33v9N78hhmApcfkoYx0TAw1A.jpg",
+        "character": "Black Widow (voice) / Reporter (voice)"
+      },
+      {
+        "actor": "Roger Craig Smith",
+        "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
+        "character": "Captain America (voice)"
+      },
+      {
+        "actor": "Travis Willingham",
+        "actorPhoto": "/clvP30k6cUMf4hukRQqZD3k9z4S.jpg",
+        "character": "Thor (voice) / Parking Attendant (voice)"
+      },
+      {
+        "actor": "Liam O'Brien",
+        "actorPhoto": "/ko7Bba6fQEaAbVFAp1kQHTzuYCp.jpg",
+        "character": "Doctor Strange (voice)"
+      }
+    ],
+    "authors": [
+      "Michael D. Black"
+    ],
+    "authorPhotos": [
+      null
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Family"
+    ]
+  },
+  "lego-spider-man-vexed-by-venom": {
+    "tmdbId": 622230,
+    "tmdbType": "movie",
+    "releaseDate": "2019-08-03",
+    "runtimeMin": 21,
+    "episodes": [],
+    "posterPath": "/7M3fUjKWukFuPAJsFjZsTVQIRsJ.jpg",
+    "posterTint": "#5c5760",
+    "overviewEn": "Thanks to Green Goblin and Venom, tech theft is now at an all-time high. Can our Friendly Neighborhood Spider-Man put an end to their mysterious villainous scheme before all of New York City is destroyed?",
+    "overviewAr": null,
+    "providers": {
+      "OM": [
+        "OSN+"
+      ],
+      "AE": [
+        "OSN+",
+        "Shahid VIP"
+      ],
+      "SA": [
+        "OSN+",
+        "Shahid VIP"
+      ],
+      "QA": [
+        "OSN+"
+      ],
+      "BH": [
+        "OSN+"
+      ],
+      "EG": [
+        "OSN+",
+        "Shahid VIP"
+      ],
+      "GB": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads",
+        "ITVX Premium"
+      ],
+      "US": [
+        "Peacock Premium",
+        "Peacock Premium Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Prime Video",
+      "OSN+",
+      "Shahid"
+    ],
+    "imdbId": "tt10755644",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6,
+    "tmdbVotes": 47,
+    "trailerKey": "cMhzei6IedA",
+    "videos": [
+      {
+        "key": "cMhzei6IedA",
+        "name": "Trailer 🎥| LEGO Marvel Spider-Man Vexed By Venom | Disney XD",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2019-07-20T18:16:17.000Z"
+      }
+    ],
+    "posters": [
+      "/7M3fUjKWukFuPAJsFjZsTVQIRsJ.jpg",
+      "/gTo2r8nNU3ZYAS6DqdeSp1VEqkq.jpg",
+      "/vvKCWKI6yotCduN6eWWjoPZo2wu.jpg",
+      "/9cXYNXZZJqCnnLLwjTdeQue9SxH.jpg",
+      "/z1oIhZ6JLjsaTLg8TfskssbLWSO.jpg",
+      "/ceIGBzBWLxEf732NaZRy2Ho6oyv.jpg"
+    ],
+    "backdrop": "/EXJrCRBYAPffNuMQbX7irsbrRn.jpg",
+    "cast": [
+      {
+        "actor": "Robbie Daymond",
+        "actorPhoto": "/1Wu13TUN1FiTOx6K7nIDQo63SAX.jpg",
+        "character": "Spider-Man / Security Captain / Doc Ock (voice)"
+      },
+      {
+        "actor": "Ben Pronsky",
+        "actorPhoto": "/xdHHBqo8iEGRueXyD4tigYoZ4yW.jpg",
+        "character": "Venom / Security Guard #2 / Delivery guy (voice)"
+      },
+      {
+        "actor": "Josh Keaton",
+        "actorPhoto": "/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg",
+        "character": "Green Goblin / Police Officer / Security Guard #1 (voice)"
+      },
+      {
+        "actor": "Tara Strong",
+        "actorPhoto": "/Cm3X7CCSuYbjW1ZKJ8vxCj4SI7.jpg",
+        "character": "Mary Jane Watson / Scientist #2 (voice)"
+      },
+      {
+        "actor": "Jennifer Hale",
+        "actorPhoto": "/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg",
+        "character": "Science Teacher / Scientist #1 (voice)"
+      },
+      {
+        "actor": "Laura Bailey",
+        "actorPhoto": "/xrq33v9N78hhmApcfkoYx0TAw1A.jpg",
+        "character": "Gwen Stacy / Ghost-Spider / Child (voice)"
+      }
+    ],
+    "authors": [
+      "Andrew Duncan",
+      "Ken Cunningham"
+    ],
+    "authorPhotos": [
+      "/46H1XBLM1c95beuOAzNlglZUCkQ.jpg",
+      "/8e2qCGzpDXvAsLdPpzrUyDamyqD.jpg"
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Animation",
+      "Action"
+    ]
+  },
+  "lego-marvel-climate-conundrum": {
+    "tmdbId": 112851,
+    "tmdbType": "tv",
+    "releaseDate": "2020-11-01",
+    "runtimeMin": 88,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Iron Rivalry",
+        "still": "/qYGkmYzkRlIe7zMz6uccAzYNQLk.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Friends and Foes",
+        "still": "/apZqao4WzoGdqJaZWeFeWm2RH4r.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "name": "Wild Weather",
+        "still": "/sbpw8G0Qfv069W4ssxBAdgumnAs.jpg",
+        "runtime": 22
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "name": "Red Skull Rising",
+        "still": "/99hcecKRZNOgdLc9h3wYVpDSMii.jpg",
+        "runtime": 22
+      }
+    ],
+    "posterPath": "/yeCEBB9eLeJ4nmj00ePD7eqeWYx.jpg",
+    "posterTint": "#6a6667",
+    "overviewEn": "The Environmental Clean-up Conference is off to anything but a smooth start when Tony Stark realizes his fellow competitor is his rival Justin Hammer!",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads",
+        "ITVX Premium"
+      ],
+      "US": [
+        "Peacock Premium",
+        "Peacock Premium Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+",
+      "Prime Video"
+    ],
+    "imdbId": "tt13783758",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 4.6,
+    "tmdbVotes": 10,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/yeCEBB9eLeJ4nmj00ePD7eqeWYx.jpg",
+      "/xFbtHmcC31h0IluzJTPWhpnr2zg.jpg",
+      "/t5U8XGvPfNWK2kO8tdx5ozbUIfN.jpg"
+    ],
+    "backdrop": "/eToeY9TLq4xd4kOLnuYFccH0S3H.jpg",
+    "cast": [
+      {
+        "actor": "James Blight",
+        "actorPhoto": "/uHJ4OiRCe3kIa23ess2YtsfTxyl.jpg",
+        "character": "Bruce Banner / Hulk (voice)"
+      },
+      {
+        "actor": "Bill Newton",
+        "actorPhoto": "/qVrw91HR7dGFRfcyKuIgdPM58KR.jpg",
+        "character": "Justin Hammer / Detriot Steel (voice)"
+      },
+      {
+        "actor": "Michael Daingerfield",
+        "actorPhoto": "/jvjsW7Qd7w7WWhtxRqUzuUAZepE.jpg",
+        "character": "Steve Rogers / Captain America (voice)"
+      },
+      {
+        "actor": "Alex Barima",
+        "actorPhoto": "/7J2tCCoSaemBiEwljev6U9oTx6p.jpg",
+        "character": "James 'Rhodey' Rhodes / War Machine (voice)"
+      },
+      {
+        "actor": "Giles Panton",
+        "actorPhoto": "/ixZb1aUaL7yScZYLgUU9LS2Grwk.jpg",
+        "character": "Tony Stark / Iron Man / AIM Agent (voice)"
+      },
+      {
+        "actor": "Adrian Petriw",
+        "actorPhoto": "/3jbR14GEKoUCbrs3NVmQw8eWRvu.jpg",
+        "character": "Clint Barton / Hawkeye (voice)"
+      },
+      {
+        "actor": "Nicole Oliver",
+        "actorPhoto": "/plAsVfhTrYaU78JrZbJSQ4uXpX1.jpg",
+        "character": "Natasha Romanoff / Black Widow (voice) / Vacation Daughter (voice)"
+      },
+      {
+        "actor": "Alex Zahara",
+        "actorPhoto": "/8T6k1sBrWyLI368Mk9iyYuwpqv2.jpg",
+        "character": "Johann Schmidt / Red Skull (voice)"
+      },
+      {
+        "actor": "Ian Hanlin",
+        "actorPhoto": "/o7uOuKMH7FN3kUnvfGW7LAdcZaz.jpg",
+        "character": "AIM Agent (voice) / Thor (voice)"
+      },
+      {
+        "actor": "Rebecca Shoichet",
+        "actorPhoto": "/2VTrlND9ycbtTWGZsTnQg692sJI.jpg",
+        "character": "Female Inventor (voice) / Carol Danvers / Captain Marvel (voice)"
+      },
+      {
+        "actor": "Lucy McNulty",
+        "actorPhoto": "/x69Sc12KHK4NUzryhavNQ1zPd3D.jpg",
+        "character": "Vacation Mom (voice)"
+      },
+      {
+        "actor": "Brian Drummond",
+        "actorPhoto": "/oNKCHFuMZTASvyayEj3cRXLEjJL.jpg",
+        "character": "Vacation Dad (voice)"
+      },
+      {
+        "actor": "Britt McKillip",
+        "actorPhoto": "/qUa6360myhK6b9jz2XShMkaioLE.jpg",
+        "character": "Head Scientist (voice)"
+      },
+      {
+        "actor": "Cole Howard",
+        "actorPhoto": null,
+        "character": "Peter Parker / Spider-Man (voice)"
+      },
+      {
+        "actor": "Omari Newton",
+        "actorPhoto": "/sm5maXokSm3X3ctZzb7htowLXNU.jpg",
+        "character": "T'Challa / Black Panther (voice)"
+      }
+    ],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation",
+      "Kids",
+      "Family",
+      "Action & Adventure"
+    ]
+  },
+  "lego-marvel-loki-in-training": {
+    "tmdbId": 899249,
+    "tmdbType": "movie",
+    "releaseDate": "2021-11-01",
+    "runtimeMin": 22,
+    "episodes": [],
+    "posterPath": "/eyBifMbovoQbyuNXHOFYo7tsInp.jpg",
+    "posterTint": "#656f6b",
+    "overviewEn": "Loki declares he wants to be an Avenger, so Iron Man decides to make Loki an \"Avenger In Training.\" It's a great plan until Thanos arrives on Earth looking for Loki.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "ITVX Premium"
+      ],
+      "US": [
+        "Peacock Premium",
+        "Peacock Premium Plus"
+      ]
+    },
+    "providersGlobal": [],
+    "imdbId": "tt21072140",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.9,
+    "tmdbVotes": 21,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/eyBifMbovoQbyuNXHOFYo7tsInp.jpg",
+      "/9YuCAK670dnzmKwI2L5oEMeOjp0.jpg",
+      "/fVgIxCiFhKpy6d6AjHMtrqhRkrP.jpg"
+    ],
+    "backdrop": "/8q7wYWpD7WKl1GRBwe3svNjfxFk.jpg",
+    "cast": [
+      {
+        "actor": "Giles Panton",
+        "actorPhoto": "/ixZb1aUaL7yScZYLgUU9LS2Grwk.jpg",
+        "character": "Iron Man/Tony Stark/Crossbones (voice)"
+      },
+      {
+        "actor": "Ian Hanlin",
+        "actorPhoto": "/o7uOuKMH7FN3kUnvfGW7LAdcZaz.jpg",
+        "character": "Thor (voice)"
+      },
+      {
+        "actor": "Bill Newton",
+        "actorPhoto": "/qVrw91HR7dGFRfcyKuIgdPM58KR.jpg",
+        "character": "Loki (voice)"
+      },
+      {
+        "actor": "Michael Daingerfield",
+        "actorPhoto": "/jvjsW7Qd7w7WWhtxRqUzuUAZepE.jpg",
+        "character": "Captain America/Steve Rogers (voice)"
+      },
+      {
+        "actor": "Nicole Oliver",
+        "actorPhoto": "/plAsVfhTrYaU78JrZbJSQ4uXpX1.jpg",
+        "character": "Black Widow/Natasha Romanoff (voice)"
+      },
+      {
+        "actor": "Adrian Petriw",
+        "actorPhoto": "/3jbR14GEKoUCbrs3NVmQw8eWRvu.jpg",
+        "character": "Hawkeye/Clint Barton (voice)"
+      },
+      {
+        "actor": "James Blight",
+        "actorPhoto": "/uHJ4OiRCe3kIa23ess2YtsfTxyl.jpg",
+        "character": "Hulk/Bruce Banner (voice)"
+      },
+      {
+        "actor": "Alex Barima",
+        "actorPhoto": "/7J2tCCoSaemBiEwljev6U9oTx6p.jpg",
+        "character": "Nick Fury (voice)"
+      },
+      {
+        "actor": "Ashleigh Ball",
+        "actorPhoto": "/ovPv8tKP5ZYUtJ7AsKMvjwecsQT.jpg",
+        "character": "Nebula/Little Girl Becky (voice)"
+      },
+      {
+        "actor": "Deven Mack",
+        "actorPhoto": "/qfFZTN1lgoliBK4uf9aHjejSqZF.jpg",
+        "character": "Thanos/Chitauri Soldier Gavin (voice)"
+      }
+    ],
+    "authors": [
+      "Randi Rodrigues"
+    ],
+    "authorPhotos": [
+      "/4KFvJdHlcs274e5CJu8XF601n9K.jpg"
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Family",
+      "Animation",
+      "Action"
+    ]
+  },
+  "lego-marvel-time-twisted": {
+    "tmdbId": 940543,
+    "tmdbType": "movie",
+    "releaseDate": "2022-01-17",
+    "runtimeMin": 22,
+    "episodes": [],
+    "posterPath": "/7nA9AjJ8iZvbBPsFPC2FNoFj568.jpg",
+    "posterTint": "#6a6681",
+    "overviewEn": "When Thanos steals the quantum tunnel, the Avengers embark on a mission to stop him from changing history.",
+    "overviewAr": null,
+    "providers": {
+      "OM": [
+        "OSN+"
+      ],
+      "AE": [
+        "OSN+"
+      ],
+      "SA": [
+        "OSN+"
+      ],
+      "QA": [
+        "OSN+"
+      ],
+      "BH": [
+        "OSN+"
+      ],
+      "EG": [
+        "OSN+"
+      ],
+      "GB": [
+        "ITVX Premium"
+      ],
+      "US": [
+        "Peacock Premium",
+        "Peacock Premium Plus"
+      ]
+    },
+    "providersGlobal": [
+      "OSN+"
+    ],
+    "imdbId": "tt16531868",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7,
+    "tmdbVotes": 20,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/7nA9AjJ8iZvbBPsFPC2FNoFj568.jpg",
+      "/u4m1B6an9a4C1Ky4MxNViNhSx9w.jpg",
+      "/jtMDP3MaCFT8zCXJTodiari7Yel.jpg"
+    ],
+    "backdrop": "/fYVwmnRDCGQIpKA0QpzIEkczSes.jpg",
+    "cast": [
+      {
+        "actor": "Giles Panton",
+        "actorPhoto": "/ixZb1aUaL7yScZYLgUU9LS2Grwk.jpg",
+        "character": "Iron Man / Tony Stark (voice)"
+      },
+      {
+        "actor": "Michael Daingerfield",
+        "actorPhoto": "/jvjsW7Qd7w7WWhtxRqUzuUAZepE.jpg",
+        "character": "Captain America / Steve Rogers (voice)"
+      },
+      {
+        "actor": "Ian Hanlin",
+        "actorPhoto": "/o7uOuKMH7FN3kUnvfGW7LAdcZaz.jpg",
+        "character": "Ant-Man / Scott Lang / Thor (voice)"
+      },
+      {
+        "actor": "Nicole Oliver",
+        "actorPhoto": null,
+        "character": "Black Widow / Natasha Romanoff (voice)"
+      },
+      {
+        "actor": "James Blight",
+        "actorPhoto": "/uHJ4OiRCe3kIa23ess2YtsfTxyl.jpg",
+        "character": "Hulk / Bruce Banner (voice)"
+      },
+      {
+        "actor": "Adrian Petriw",
+        "actorPhoto": "/3jbR14GEKoUCbrs3NVmQw8eWRvu.jpg",
+        "character": "Hawkeye / Clint Barton (voice)"
+      },
+      {
+        "actor": "Omari Newton",
+        "actorPhoto": "/sm5maXokSm3X3ctZzb7htowLXNU.jpg",
+        "character": "Black Panther / T'Challa (voice)"
+      },
+      {
+        "actor": "Deven Mack",
+        "actorPhoto": "/qfFZTN1lgoliBK4uf9aHjejSqZF.jpg",
+        "character": "Thanos (voice)"
+      },
+      {
+        "actor": "Elyse Maloway",
+        "actorPhoto": "/3KlOIoCbPozNP5mWrqLlzVutbjT.jpg",
+        "character": "Pepper Potts / Wanda Maximoff (voice)"
+      },
+      {
+        "actor": "Alex Zahara",
+        "actorPhoto": "/8T6k1sBrWyLI368Mk9iyYuwpqv2.jpg",
+        "character": "Red Skull / Retro Red Skull (voice)"
+      },
+      {
+        "actor": "Brian Dobson",
+        "actorPhoto": "/3klT2K1UGl1wvmHKuDcSPuUFasV.jpg",
+        "character": "Iron Monger / Obadiah Stane (voice)"
+      },
+      {
+        "actor": "Michael Dobson",
+        "actorPhoto": "/AjzZvcIWkq6mUC5dIxgGsPCv8bk.jpg",
+        "character": "Ultron (voice)"
+      }
+    ],
+    "authors": [
+      "Randi Rodrigues"
+    ],
+    "authorPhotos": [
+      "/4KFvJdHlcs274e5CJu8XF601n9K.jpg"
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Family",
+      "Animation",
+      "Action",
+      "Adventure"
+    ]
+  },
+  "lego-marvel-code-red": {
+    "tmdbId": 1154598,
+    "tmdbType": "movie",
+    "releaseDate": "2023-10-26",
+    "runtimeMin": 48,
+    "episodes": [],
+    "posterPath": "/rDzig50dj7VpLwJ7SThbamETK1G.jpg",
+    "posterTint": "#6c5a6f",
+    "overviewEn": "The Avengers gather to celebrate their latest victory, but their celebration is quickly interrupted by the mysterious disappearance of Black Widow's father, Red Guardian. As the Avengers investigate, they discover that Red Guardian isn't the only one missing when they meet a dangerous new foe quite unlike anything they've ever encountered before.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt28477867",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.5,
+    "tmdbVotes": 170,
+    "trailerKey": "nsTMauyViHI",
+    "videos": [
+      {
+        "key": "nsTMauyViHI",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2023-10-23T16:00:45.000Z"
+      }
+    ],
+    "posters": [
+      "/rDzig50dj7VpLwJ7SThbamETK1G.jpg",
+      "/3uzVCmDm7J500MvfWi9DQMMqist.jpg",
+      "/2LmE0RR3ap0bdzBFi0WFyGvmueh.jpg",
+      "/rt9avOOtkATC2ZLFDw1GWpFW7Ku.jpg",
+      "/pptvylEMPM4ndXjFLPtKNFHoKm2.jpg"
+    ],
+    "backdrop": "/oFSQEG1lJTTISj3QKB7cJ9ANkFw.jpg",
+    "cast": [
+      {
+        "actor": "Laura Bailey",
+        "actorPhoto": "/xrq33v9N78hhmApcfkoYx0TAw1A.jpg",
+        "character": "Black Widow / Little Girl / Sister (voice)"
+      },
+      {
+        "actor": "Trevor Devall",
+        "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
+        "character": "Red Guardian / Hydra Goon 1 (voice)"
+      },
+      {
+        "actor": "Haley Joel Osment",
+        "actorPhoto": "/2rnMTQB9Q3vLtmRyyUaenVwSgfY.jpg",
+        "character": "The Collector (voice)"
+      },
+      {
+        "actor": "Steve Blum",
+        "actorPhoto": "/qgI8Lvzjpo4d7eMEdnahtDkPmiv.jpg",
+        "character": "Wolverine / Wendigo 3 / Hydra Goon 5 (voice)"
+      },
+      {
+        "actor": "Will Friedle",
+        "actorPhoto": "/Ao3fp9f4loVQ1Vvk6ph8HU5p0Lu.jpg",
+        "character": "Hydra Goon 3 (voice)"
+      },
+      {
+        "actor": "James C. Mathis III",
+        "actorPhoto": "/m2K3qkTJYtpSOWbEKRLBsAM8W9H.jpg",
+        "character": "Black Panther (voice)"
+      },
+      {
+        "actor": "Liam O'Brien",
+        "actorPhoto": "/ko7Bba6fQEaAbVFAp1kQHTzuYCp.jpg",
+        "character": "Red Skull / Hydra Goon 2 (voice)"
+      },
+      {
+        "actor": "Laura Post",
+        "actorPhoto": "/q95vgGRfaweU7ro1O4VA7KR11RY.jpg",
+        "character": "Red She-Hulk / Milk Woman / Computer Voice (voice)"
+      },
+      {
+        "actor": "Bumper Robinson",
+        "actorPhoto": "/9KU72zZXIfsGAPgHmhlJmTYvor9.jpg",
+        "character": "Captain America / Sam Wilson / Hydra Goon 4 (voice)"
+      },
+      {
+        "actor": "Roger Craig Smith",
+        "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
+        "character": "Captain America / Steve Rogers / Red Ghost / Brother / Bystander (voice)"
+      },
+      {
+        "actor": "Fred Tatasciore",
+        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
+        "character": "Hulk / Wendigo 1 / Santa Claus (voice)"
+      },
+      {
+        "actor": "Travis Willingham",
+        "actorPhoto": "/clvP30k6cUMf4hukRQqZD3k9z4S.jpg",
+        "character": "Thor / Wendigo 2 (voice)"
+      },
+      {
+        "actor": "Mick Wingert",
+        "actorPhoto": "/2Apga68BihekhCSPHNk5pXqC5Gq.jpg",
+        "character": "Iron Man / Omega Red / Hot Dog Vendor (voice)"
+      }
+    ],
+    "authors": [
+      "Ken Cunningham"
+    ],
+    "authorPhotos": [
+      "/8e2qCGzpDXvAsLdPpzrUyDamyqD.jpg"
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Animation",
+      "Action",
+      "Family",
+      "Science Fiction"
+    ]
+  },
+  "lego-marvel-mission-demolition": {
+    "tmdbId": 1359227,
+    "tmdbType": "movie",
+    "releaseDate": "2024-10-17",
+    "runtimeMin": 45,
+    "episodes": [],
+    "posterPath": "/s3qM33JHOntz2D7o6FGRf5yuI1v.jpg",
+    "posterTint": "#82877b",
+    "overviewEn": "A young, aspiring hero and superhero fan inadvertently unleashes a powerful new villain looking to rid the world of the Avengers.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt33653255",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.444,
+    "tmdbVotes": 135,
+    "trailerKey": "hqfL89ktaoY",
+    "videos": [
+      {
+        "key": "hqfL89ktaoY",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2024-10-11T16:00:47.000Z"
+      }
+    ],
+    "posters": [
+      "/s3qM33JHOntz2D7o6FGRf5yuI1v.jpg",
+      "/4KfgyzCgJeG0XJDbqNztdP730Pv.jpg",
+      "/x9Gi93zL1DZCNwcRkzpe1QndNlY.jpg",
+      "/wJSIqWoO4vevvbtk9S7Z0kEzUJX.jpg",
+      "/f9qO9P2ozJDK8BQpqRf9xwO0Nal.jpg",
+      "/goFO9r09JXotKRcawP46jhPX2H0.jpg",
+      "/mdrCFipYYaEHcMUJHb9WPkK8JnP.jpg"
+    ],
+    "backdrop": "/Al127H6f1RXpESdg0MGNL2g8mzO.jpg",
+    "cast": [
+      {
+        "actor": "Will Friedle",
+        "actorPhoto": "/Ao3fp9f4loVQ1Vvk6ph8HU5p0Lu.jpg",
+        "character": "Dennis / Demolition Man (voice)"
+      },
+      {
+        "actor": "Kevin Smith",
+        "actorPhoto": "/g8sC36zUTkSTh7y9HjWa4Rbr0JP.jpg",
+        "character": "Terry / Terrax (voice)"
+      },
+      {
+        "actor": "John Stamos",
+        "actorPhoto": "/5hFEsxkqI6uGa9ltX2soVqt8r1M.jpg",
+        "character": "Iron Man (voice)"
+      },
+      {
+        "actor": "Roger Craig Smith",
+        "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
+        "character": "Steve Rogers / Captain America / Frank Castle / The Thing (voice)"
+      },
+      {
+        "actor": "Ogie Banks",
+        "actorPhoto": "/upoI7qDPU4j7Q2WaddinquaTzrM.jpg",
+        "character": "Sam Wilson / Captain America / Soda Cup Vendor / Coffee Vendor (voice)"
+      },
+      {
+        "actor": "Laura Bailey",
+        "actorPhoto": "/xrq33v9N78hhmApcfkoYx0TAw1A.jpg",
+        "character": "Black Widow / Statue of Liberty (voice)"
+      },
+      {
+        "actor": "Fred Tatasciore",
+        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
+        "character": "Hulk / Devil Dinosaur / Ghost Rider (voice)"
+      },
+      {
+        "actor": "James C. Mathis III",
+        "actorPhoto": "/m2K3qkTJYtpSOWbEKRLBsAM8W9H.jpg",
+        "character": "Black Panther / Candy Suit Vendor (voice)"
+      },
+      {
+        "actor": "Travis Willingham",
+        "actorPhoto": "/clvP30k6cUMf4hukRQqZD3k9z4S.jpg",
+        "character": "Thor (voice)"
+      },
+      {
+        "actor": "Tiffani Thiessen",
+        "actorPhoto": "/2L2lENLehoG1OPgxtugS9gG1bdy.jpg",
+        "character": "She-Hulk (voice)"
+      },
+      {
+        "actor": "Susie Essman",
+        "actorPhoto": "/xeVB4LdahB3dvia0WqThHKoqwtH.jpg",
+        "character": "Gloria (voice)"
+      },
+      {
+        "actor": "Trevor Devall",
+        "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
+        "character": "Rocket / Klaw / Popcorn Suit Vendor (voice)"
+      },
+      {
+        "actor": "Kevin Michael Richardson",
+        "actorPhoto": "/xXt9Nh7RAT5bOen66TaXreNYmCl.jpg",
+        "character": "Ballinger / Groot (voice)"
+      },
+      {
+        "actor": "Scott Porter",
+        "actorPhoto": "/uvkZrnWSwxVn3oau2BwHuvUDzcb.jpg",
+        "character": "Ice Man / Moon Knight (voice)"
+      },
+      {
+        "actor": "Julie Nathanson",
+        "actorPhoto": "/sWAQkAZcs8GnsLg6nQdWf4uI9M9.jpg",
+        "character": "Dazzler / Titania (voice)"
+      },
+      {
+        "actor": "Diamond White",
+        "actorPhoto": "/tyuArlhNIl0WvhefEBXqM6Na7Mj.jpg",
+        "character": "Moon Girl (voice)"
+      },
+      {
+        "actor": "Lily Sanfelippo",
+        "actorPhoto": "/cbHIRjyzzFlbabaz6C0BQWNZCa2.jpg",
+        "character": "Ghost-Spider (voice)"
+      },
+      {
+        "actor": "Steve Blum",
+        "actorPhoto": "/qgI8Lvzjpo4d7eMEdnahtDkPmiv.jpg",
+        "character": "Wolverine / Gambit / Trapster (voice)"
+      },
+      {
+        "actor": "Vanessa Marshall",
+        "actorPhoto": "/yZsWfaiOxaN5MZkWIKPbxz1KKS1.jpg",
+        "character": "Invisible Woman / Computer Voice (voice)"
+      },
+      {
+        "actor": "Jason Mantzoukas",
+        "actorPhoto": "/sCG3UAdoxCy39gMd9ILlAFJbApS.jpg",
+        "character": "Deadpool (voice)"
+      },
+      {
+        "actor": "Benjamin Rein Brady",
+        "actorPhoto": null,
+        "character": "Excited Fan (voice)"
+      },
+      {
+        "actor": "Tom Brady",
+        "actorPhoto": "/2kL8pFhFBCP5EXbHXnS0Eg5wXLy.jpg",
+        "character": "Tom Brady (voice)"
+      },
+      {
+        "actor": "David Kaye",
+        "actorPhoto": "/izxtFSio5twcVA1oJWPvobxpcZj.jpg",
+        "character": "Vision / Hot Dog Suit Vendor (voice)"
+      }
+    ],
+    "authors": [
+      "Ken Cunningham"
+    ],
+    "authorPhotos": [
+      "/8e2qCGzpDXvAsLdPpzrUyDamyqD.jpg"
+    ],
+    "authorRole": "director",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Science Fiction"
+    ]
+  },
+  "lego-marvel-strange-tails": {
+    "tmdbId": 305165,
+    "tmdbType": "tv",
+    "releaseDate": "2025-11-14",
+    "runtimeMin": 52,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "name": "Part 1",
+        "still": "/3haArGchwx8bBbkZpYIbh9FGH50.jpg",
+        "runtime": 26
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "name": "Part 2",
+        "still": "/svItHxwYCW0R9qwhQyPW0hTl0xt.jpg",
+        "runtime": 26
+      }
+    ],
+    "posterPath": "/AkjaZgQWiXlLbgMR2ofT0b57VFh.jpg",
+    "posterTint": "#78523a",
+    "overviewEn": "Hawkeye and The Avengers have made saving the world look easy. But now they face their wildest threat yet: SOCIAL MEDIA. To save the world, a new team must be recruited to help our heroes contend with an influencer bent on cataclysmic destruction.",
+    "overviewAr": null,
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt38692893",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.3,
+    "tmdbVotes": 15,
+    "trailerKey": "NU44gS07Agw",
+    "videos": [
+      {
+        "key": "NU44gS07Agw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2025-11-07T14:00:40.000Z"
+      }
+    ],
+    "posters": [
+      "/AkjaZgQWiXlLbgMR2ofT0b57VFh.jpg",
+      "/6MhzH93izyEvVO15qgM8UJNvY4z.jpg",
+      "/aOs7dWU3AWF8prUr4WRG3Xum5xT.jpg",
+      "/wOQkXdRrXvniYrtlcmaefjHtTbJ.jpg"
+    ],
+    "backdrop": "/3FaimokK7FaufDYGIGnOG6uyp3f.jpg",
+    "cast": [
+      {
+        "actor": "Fred Tatasciore",
+        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
+        "character": "Hulk / Santa Claus (voice) / Hulk / Waiter (voice)"
+      },
+      {
+        "actor": "Laura Bailey",
+        "actorPhoto": "/xrq33v9N78hhmApcfkoYx0TAw1A.jpg",
+        "character": "Black Widow / Terrified Woman (voice) / Black Widow / Giggling Kid (voice)"
+      },
+      {
+        "actor": "James C. Mathis III",
+        "actorPhoto": "/m2K3qkTJYtpSOWbEKRLBsAM8W9H.jpg",
+        "character": "Black Panther / Thanos (voice) / Black Panther (voice)"
+      },
+      {
+        "actor": "Mick Wingert",
+        "actorPhoto": "/2Apga68BihekhCSPHNk5pXqC5Gq.jpg",
+        "character": "Iron Man / Stark Computer / Omega Red (voice) / Iron Man (voice)"
+      },
+      {
+        "actor": "Ogie Banks",
+        "actorPhoto": "/upoI7qDPU4j7Q2WaddinquaTzrM.jpg",
+        "character": "Captain America / Sam Wilson / Terrified Man (voice) / Captain America / Sam Wilson (voice)"
+      },
+      {
+        "actor": "Alia Shawkat",
+        "actorPhoto": "/kcTFBrPSQkenbPK76Iwj49c3Dku.jpg",
+        "character": "Meryet / Train Driver (voice) / Meryet (voice)"
+      },
+      {
+        "actor": "Travis Willingham",
+        "actorPhoto": "/clvP30k6cUMf4hukRQqZD3k9z4S.jpg",
+        "character": "Thor / Mayor (voice) / Thor (voice)"
+      },
+      {
+        "actor": "Roger Craig Smith",
+        "actorPhoto": "/6oE356GbRHAf91Llw7LDpvsAf5L.jpg",
+        "character": "Captain America / Steve Rogers / Attuma (voice)"
+      },
+      {
+        "actor": "Trevor Devall",
+        "actorPhoto": "/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg",
+        "character": "Sabretooth / Dry Cleaner Owner / Klaw (voice) / Sabretooth / Klaw (voice)"
+      },
+      {
+        "actor": "Troy Baker",
+        "actorPhoto": "/mppX8pDkwNvx3dJzclwcGkngEb3.jpg",
+        "character": "Hawkeye (voice) / hawkeye (voice)"
+      },
+      {
+        "actor": "Jason Alexander",
+        "actorPhoto": "/qRezZ2yhM2bmBERt7jVcxo8RVSA.jpg",
+        "character": "Magneto (voice)"
+      },
+      {
+        "actor": "Liam O'Brien",
+        "actorPhoto": "/ko7Bba6fQEaAbVFAp1kQHTzuYCp.jpg",
+        "character": "Doctor Strange / Red Skull (voice)"
+      },
+      {
+        "actor": "Catherine Taber",
+        "actorPhoto": "/tvNDxCQ3k8gjIIN6KV8AFCZORw8.jpg",
+        "character": "Tigra (voice)"
+      },
+      {
+        "actor": "Kevin Andrew Rivera",
+        "actorPhoto": null,
+        "character": "White Tiger (voice)"
+      },
+      {
+        "actor": "Kerem Erdinc",
+        "actorPhoto": null,
+        "character": "Anath Na-Mut (voice)"
+      },
+      {
+        "actor": "Sammy Sullivan",
+        "actorPhoto": null,
+        "character": "Black Cat (voice)"
+      },
+      {
+        "actor": "Steve Blum",
+        "actorPhoto": "/qgI8Lvzjpo4d7eMEdnahtDkPmiv.jpg",
+        "character": "Wolverine / J. Jonah Jameson (voice)"
+      },
+      {
+        "actor": "Brad Leone",
+        "actorPhoto": "/tjjYODuc0LP9ZDvdI9eZj06qITZ.jpg",
+        "character": "Pizza Delivery Guy (voice)"
+      },
+      {
+        "actor": "Benjamin Valic",
+        "actorPhoto": "/vpedWcdmhA9Fa6SiRDD7IKwgDey.jpg",
+        "character": "Spider-Man (voice)"
+      },
+      {
+        "actor": "Rob Riggle",
+        "actorPhoto": "/hQgOp8vWxl6KPZbqzKSSL4k6G1j.jpg",
+        "character": "Juggernaut (voice)"
+      },
+      {
+        "actor": "Patrick Stump",
+        "actorPhoto": "/eGhFWcVls6L93lij5iY3thHaSQ6.jpg",
+        "character": "Pyro (voice)"
+      }
+    ],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Family",
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ]
+  },
+  "history-of-the-marvel-universe-side-scroll": {
+    "tmdbId": 1814398,
+    "tmdbType": "movie",
+    "releaseDate": "2026-11-01",
+    "runtimeMin": 126,
+    "episodes": [],
+    "posterPath": "/a277rutyU8uZ8PlhW2UHFB3IkCp.jpg",
+    "posterTint": "#c5c6c8",
+    "overviewEn": "Enjoy a 2-hour musical scroll of Chris Giarrusso's artwork from \"History of the Marvel Universe.\"",
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": null,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/a277rutyU8uZ8PlhW2UHFB3IkCp.jpg",
+      "/3YVECJlQKkRZF2bicykQr6Nd7R2.jpg"
+    ],
+    "backdrop": "/xsW0whq6zH3r7eUEkfkRVmdmmCm.jpg",
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation"
+    ]
+  },
+  "find-the-x-men-with-cerebro": {
+    "tmdbId": 1879794,
+    "tmdbType": "movie",
+    "releaseDate": "2026",
+    "runtimeMin": 120,
+    "episodes": [],
+    "posterPath": null,
+    "posterTint": "#241414",
+    "overviewEn": "Featuring art from Marvel Comics artist Matt Brooks, check out this LoFi video of Professor X locating various X-Men and mutants, including Wolverine, Cyclops, Jean Grey, and Magneto, using Cerebro.",
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": null,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [],
+    "backdrop": null,
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": []
+  },
+  "x-men-97-yule-log": {
+    "tmdbId": 1886720,
+    "tmdbType": "movie",
+    "releaseDate": "2026-12-18",
+    "runtimeMin": 150,
+    "episodes": [],
+    "posterPath": "/cqXZMHaAstRb3rjSdE9Xuf2WZct.jpg",
+    "posterTint": "#4e2c19",
+    "overviewEn": "Relax to the crackles of the fire and a bit of mutant flair at Professor X's School for Gifted Youngsters. How many of these \"X-Men '97\" character-themed fires can you identify?",
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": null,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/cqXZMHaAstRb3rjSdE9Xuf2WZct.jpg"
+    ],
+    "backdrop": "/ImfzjsAZhfsoNUrri8KQYA4TRp.jpg",
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation"
+    ]
+  },
+  "avengers-mightiest-friends": {
+    "tmdbId": 297767,
+    "tmdbType": "tv",
+    "releaseDate": "2027",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": "/zAfQdTslcc6eAK98wYR2w9Ziukx.jpg",
+    "posterTint": "#1d170c",
+    "overviewEn": "The series introduces kid versions of Earth's Mightiest Heroes: Iron Man, Captain America, Hulk, Black Panther, Black Widow and Thor. Together, the young Avengers strive to be their best selves while facing off against classic Super Baddies.",
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": "tt37848966",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/zAfQdTslcc6eAK98wYR2w9Ziukx.jpg"
+    ],
+    "backdrop": null,
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation",
+      "Kids"
+    ]
+  },
+  "marvel-zombies-the-fist-of-khonshu": {
+    "tmdbId": null,
+    "tmdbType": null,
+    "releaseDate": "2028-10",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": null,
+    "posterTint": "#241414",
+    "overviewEn": null,
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": null,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [],
+    "backdrop": null,
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": []
+  },
+  "marvel-zombies-the-last-guardian": {
+    "tmdbId": null,
+    "tmdbType": null,
+    "releaseDate": "2029-10",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": null,
+    "posterTint": "#241414",
+    "overviewEn": null,
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": null,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [],
+    "backdrop": null,
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": []
+  },
+  "zodiac": {
+    "tmdbId": 337844,
+    "tmdbType": "tv",
+    "releaseDate": "2028",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": "/A0Q6ttr7FPG93Jmft45e8pwsPIn.jpg",
+    "posterTint": "#080707",
+    "overviewEn": "A pair of spies chase targets who have special abilities in the Marvel Cinematic Universe (MCU).",
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": "tt48452696",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/A0Q6ttr7FPG93Jmft45e8pwsPIn.jpg"
+    ],
+    "backdrop": "/3gx3P8y0TShRVuKId6WvUacheOy.jpg",
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Drama"
+    ]
   }
 }

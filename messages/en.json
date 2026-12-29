@@ -61,6 +61,7 @@
     "universeLabel": "Universe",
     "trailer": "Trailers and teasers",
     "noTrailer": "No trailer for this one.",
+    "clips": "Clips",
     "cast": "Cast",
     "gallery": "Posters",
     "galleryCount": "{n, plural, one {# poster} other {# posters}}",
@@ -78,7 +79,8 @@
     "videoCount": "{n, plural, one {# video} other {# videos}}",
     "videoType": {
       "trailer": "Trailer",
-      "teaser": "Teaser"
+      "teaser": "Teaser",
+      "clip": "Clip"
     },
     "ratingsLabel": "Ratings",
     "votes": "{n} votes",
@@ -103,9 +105,9 @@
     "signature": "- Ed."
   },
   "runtime": {
-    "notSynced": "runtime not yet synced ({missing}/{total})",
+    "notSynced": "runtime not known yet ({missing} of {total})",
     "costSynced": "~{runtime} ({titles}{seasons})",
-    "costUnsynced": "{titles}{seasons} · runtime not yet synced",
+    "costUnsynced": "{titles}{seasons} · runtime not known yet",
     "titleCount": "{n, plural, one {# title} other {# titles}}",
     "seasonSuffix": ", {n, plural, one {# season} other {# seasons}}",
     "hoursMinutes": "{h}h {mm}m",
@@ -239,7 +241,7 @@
     "lede": "Pick a person instead of a title. {count} of them, filtered by role, kind or team, each carrying every film and series they appear in.",
     "count": "{n, plural, one {# character} other {# characters}}",
     "searchLabel": "Search characters",
-    "searchPlaceholder": "Name or alias...",
+    "searchPlaceholder": "Name or alias…",
     "empty": "Nothing matches {query}.",
     "chip": {
       "all": "All",
@@ -783,12 +785,16 @@
     "lede": "All of it, oldest first. Pick anything and the next screen tells you what comes before it.",
     "count": "{n, plural, one {# project} other {# projects}}",
     "searchLabel": "Search",
-    "searchPlaceholder": "Title...",
+    "searchPlaceholder": "Search titles…",
     "empty": "Nothing matches those filters.",
     "filter": {
       "genre": "Genre",
       "decade": "Decade",
-      "any": "Any",
+      "any": {
+        "kind": "Any kind",
+        "genre": "Any genre",
+        "decade": "Any decade"
+      },
       "category": "Category",
       "clear": "Clear filters",
       "kind": "Kind",

@@ -1,3 +1,6 @@
+import { ThreadProgress, WatchedCheck, WatchedMark } from "@/app/components/watched";
+import { HideWatched } from "@/app/components/hide-watched";
+import { HandRail } from "@/app/components/hand-rail";
 import { studioOf, UniverseName } from "@/app/components/universe-name";
 import { IntentLink } from "@/app/components/intent-link";
 import Link from "next/link";
@@ -286,6 +289,7 @@ function PosterGrid({
                 {!released && (
                   <SoonSlip overlay label={m.upcoming} {...soonOf(x.releaseDate, locale, m)} />
                 )}
+                <WatchedMark id={x.id} />
                 {numbered && (
                   <span className="tile-index tabular" aria-hidden="true">
                     {i + 1}
@@ -347,15 +351,9 @@ function CollectionTimeline({
 
   return (
     <div className="saga-wrap">
-      <svg
-        className="thread-rail saga-rail"
-        aria-hidden="true"
-        focusable="false"
-        preserveAspectRatio="none"
-        viewBox="0 0 4 100"
-      >
-        <line className="thread-track" x1="2" y1="0" x2="2" y2="100" />
-      </svg>
+      <HandRail className="thread-rail saga-rail" />
+      <ThreadProgress items={list.map((x) => ({ id: x.id, runtimeMin: x.runtimeMin }))} />
+      <HideWatched ids={list.map((x) => x.id)} />
 
       <ol className="phase-titles" role="list">
         {list.map((x, i) => {
@@ -407,6 +405,15 @@ function CollectionTimeline({
                       </span>
                     )}
                   </p>
+                  {/* The box was only on the MCU's timeline, so somebody
+                      ticking their way through had nowhere to tick X-Men. */}
+                  {released && (
+                    <WatchedCheck
+                      id={x.id}
+                      title={locale === "ar" ? x.titleAr : x.titleEn}
+                      showLabel
+                    />
+                  )}
                 </div>
               </div>
             </li>

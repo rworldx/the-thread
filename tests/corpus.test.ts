@@ -43,7 +43,7 @@ describe("F. regression guards on the real corpus", () => {
   });
 
   it("F1 node count is stable — adding a title is a deliberate diff", () => {
-    expect(titles).toHaveLength(223);
+    expect(titles).toHaveLength(267);
   });
 
   it("F1b universe distribution is stable", () => {
@@ -64,7 +64,7 @@ describe("F. regression guards on the real corpus", () => {
       return acc;
     }, {});
     expect(counts).toEqual({
-      mcu: 78,
+      mcu: 81,
       sony: 15,
       fox: 18,
       defenders: 13,
@@ -72,7 +72,8 @@ describe("F. regression guards on the real corpus", () => {
          animations that had been missing entirely. */
       "marvel-tv": 8,
       legacy: 31,
-      animation: 60,
+      /* +41: the shorts, LEGO specials and preschool series Disney+ carries. */
+      animation: 101,
     });
   });
 
@@ -236,7 +237,7 @@ describe("F. regression guards on the real corpus", () => {
     const s = syncSummary();
     expect(s.total).toBe(titles.length);
     if (isSynced) {
-      // Post-sync: runtimes are real, and the page stops saying "not yet synced".
+      // Post-sync: runtimes are real, and the page stops saying "not known yet".
       expect(s.withRuntime).toBeGreaterThan(s.total * 0.9);
 
       // Every title TMDB actually matched gets a full-precision date. The ones
@@ -247,7 +248,15 @@ describe("F. regression guards on the real corpus", () => {
          the SHOW's first air date, years early, and the build keeps the
          authored year instead (pickReleaseDate). Named, so a real
          regression cannot hide here. */
-      const undatedSeasons = ["daredevil-born-again-s3", "x-men-97-s3"];
+      const undatedSeasons = [
+        "daredevil-born-again-s3",
+        "x-men-97-s3",
+        // Announced for a year and no more.
+        "zodiac",
+        "avengers-mightiest-friends",
+        // On Disney+ in 2026; TMDB has no day for it.
+        "find-the-x-men-with-cerebro",
+      ];
       for (const t of matched) {
         if (undatedSeasons.includes(t.id)) {
           expect(t.releaseDate, `${t.id}`).toMatch(/^\d{4}$/);
@@ -269,8 +278,10 @@ describe("F. regression guards on the real corpus", () => {
     expect(unmatched).toEqual(
       isSynced
         ? [
-            // Announced October 2026 for Halloween 2027; no TMDB record yet.
+            // Announced October 2026 for three Halloweens; no TMDB record yet.
             "marvel-zombies-the-winter-soldier",
+            "marvel-zombies-the-fist-of-khonshu",
+            "marvel-zombies-the-last-guardian",
             "elektra-the-hand-and-the-devil",
           ]
         : shipped.map((t) => t.id),

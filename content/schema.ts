@@ -231,6 +231,35 @@ export const TitleSource = z.object({
    * `[1,2,3,4,5,6,7]` for the single "Agents of S.H.I.E.L.D. season 1–7" node.
    */
   seasons: z.array(z.number().int().positive()).default([]),
+  /**
+   * Which episodes of the show's TMDB "Specials" (season 0) this node covers.
+   * TMDB files a show's web shorts there and gives them no record of their
+   * own, so `tmdbId` is the parent show and this says which part of it.
+   */
+  specials: z.array(z.number().int().positive()).default([]),
+  /**
+   * Out already, though nobody publishes the day. A bare year reads as still
+   * to come until that year is over, which is right for an announcement and
+   * wrong for something people can press play on.
+   */
+  out: z.boolean().default(false),
+  /**
+   * What TMDB is missing, from the title's own credits and its official
+   * channel: the people it leaves out, and videos where it has none at all.
+   * What the sync fetches wins, so these fall silent as TMDB catches up.
+   */
+  castFallback: z
+    .array(z.object({ actor: z.string().min(1), character: z.string().min(1) }))
+    .default([]),
+  videosFallback: z
+    .array(
+      z.object({
+        key: z.string().regex(/^.{11}$/),
+        name: z.string().min(1),
+        type: z.enum(["Trailer", "Teaser", "Clip"]),
+      }),
+    )
+    .default([]),
   /** Grouping key so the UI can gather Loki S1 + S2 under one show. Not a node ref. */
   showId: z.string().nullable().default(null),
 

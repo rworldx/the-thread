@@ -1,13 +1,16 @@
 "use client";
 
 import { onRadioKeys, tabStop } from "./radio-keys";
-import { useMemo } from "react";
+import { useId, useMemo, useState } from "react";
 import { useUrlState } from "@/lib/use-url-state";
 import Link from "next/link";
 import { imageSources } from "@/image-loader";
 import { SafeImage } from "./safe-image";
 import { SoonSlip } from "./soon-slip";
 import { SwapIcon } from "./icons";
+import { WatchedCheck, WatchedMark } from "./watched";
+import { HideWatched } from "./hide-watched";
+import { HandRail } from "./hand-rail";
 import { IntentLink } from "./intent-link";
 import { useTranslations } from "next-intl";
 import { GENRES, type Genre } from "@/lib/genres";
@@ -200,7 +203,8 @@ export function ProjectBrowser({
     setDecade("all");
     setQuery("");
   };
-  const filtered = shown.length !== index.length;
+  const [open, setOpen] = useState(false);
+  const panel = useId();
   /* What the folded summary owes the reader on a phone: how many of the
      hidden controls are doing something, so a closed fold never hides why the
      list is short. Category and search stay outside the fold and speak for
@@ -208,13 +212,41 @@ export function ProjectBrowser({
   const activeHidden =
     [kind, genre, decade].filter((v) => v !== "all").length;
 
+  const filtered = shown.length !== index.length;
+  const selects = [
+    {
+      name: "kind",
+      value: kind,
+      pick: setKind,
+      options: [
+        ["film", t("filter.kindFilm")],
+        ["series", t("filter.kindSeries")],
+        ["special", t("filter.kindSpecial")],
+        ["oneshot", t("filter.kindOneShot")],
+      ],
+    },
+    {
+      name: "genre",
+      value: genre,
+      pick: setGenre,
+      options: genres.map((g) => [g, t(`genre.${g}`)]),
+    },
+    {
+      name: "decade",
+      value: decade,
+      pick: setDecade,
+      options: decades.map((d) => [d, `${d}s`]),
+    },
+  ] as const;
+
   return (
     <>
       <div className="filters">
         <label className="filter-search">
-          <span className="filter-label">{t("searchLabel")}</span>
+          <span className="sr-only">{t("searchLabel")}</span>
           <input
             type="search"
+            name="q"
             /* "auto" only once there is text: an empty field resolves to LTR, which
                set the Arabic placeholder left-aligned and backwards. Empty, it
                inherits the page direction. */
@@ -233,92 +265,47 @@ export function ProjectBrowser({
         </label>
 
         {/**
-         * THE DROPDOWNS WERE THE WHOLE FIRST SCREEN ON A PHONE.
-         *
-         * Same pattern as the character bands: a native <details> that CSS
-         * forces open and summary-less from 48rem, so the desktop row is
-         * unchanged, and below it one row that says how many of them are
-         * set. No `open` attribute: closed is the point on a phone.
+         * ONE BUTTON FOR THE THREE LISTS, on every screen. Few people narrow
+         * by decade, and three boxes standing open made the page look like a
+         * form. With a list set the button takes the same outline as that list,
+         * so a closed panel never hides why the page is short.
          */}
-        <details className="filter-fold">
-          <summary className="filter-fold-summary">
-            <span>{t("filter.more")}</span>
-            {activeHidden > 0 && (
-              <span className="filter-fold-count tabular">{activeHidden}</span>
-            )}
-          </summary>
-        <div className="filter-selects">
-          <label className="filter-select">
-            <span className="filter-label">{t("filter.kind")}</span>
-            <select value={kind} onChange={(e) => setKind(e.target.value)}>
-              <option value="all">{t("filter.any")}</option>
-              <option value="film">{t("filter.kindFilm")}</option>
-              <option value="series">{t("filter.kindSeries")}</option>
-              <option value="special">{t("filter.kindSpecial")}</option>
-              <option value="oneshot">{t("filter.kindOneShot")}</option>
-            </select>
-          </label>
-
-          <label className="filter-select">
-            <span className="filter-label">{t("filter.genre")}</span>
-            <select value={genre} onChange={(e) => setGenre(e.target.value)}>
-              <option value="all">{t("filter.any")}</option>
-              {genres.map((g) => (
-                <option key={g} value={g}>
-                  {t(`genre.${g}`)}
-                </option>
-              ))}
-            </select>
-          </label>
-
-          <label className="filter-select">
-            <span className="filter-label">{t("filter.decade")}</span>
-            <select value={decade} onChange={(e) => setDecade(e.target.value)}>
-              <option value="all">{t("filter.any")}</option>
-              {decades.map((d) => (
-                <option key={d} value={d}>
-                  {d}s
-                </option>
-              ))}
-            </select>
-          </label>
+        <button
+          type="button"
+          className="filter-toggle"
+          data-set={activeHidden > 0 || undefined}
+          aria-expanded={open}
+          aria-controls={panel}
+          onClick={() => setOpen(!open)}
+        >
+          {t("filter.more")}
+          {activeHidden > 0 && <span className="sr-only"> ({activeHidden})</span>}
+        </button>
+        {/* Straight after its button, so Tab and a screen reader go from one to
+            the other; a wide screen draws it on the line below. */}
+        <div className="filter-selects" id={panel} data-open={open || undefined}>
+          {/* The empty choice names the list ("Any genre"), so the box needs no
+              label over it to say what it filters. */}
+          {selects.map((s) => (
+            <label key={s.name} className="filter-select">
+              <span className="sr-only">{t(`filter.${s.name}`)}</span>
+              <select
+                name={s.name}
+                autoComplete="off"
+                value={s.value}
+                data-set={s.value !== "all" || undefined}
+                onChange={(e) => s.pick(e.target.value)}
+              >
+                <option value="all">{t(`filter.any.${s.name}`)}</option>
+                {s.options.map(([value, label]) => (
+                  <option key={value} value={value}>
+                    {label}
+                  </option>
+                ))}
+              </select>
+            </label>
+          ))}
         </div>
-        </details>
-      </div>
-
-      <div
-        className="chip-row"
-        role="radiogroup"
-        aria-label={t("filter.category")}
-        onKeyDown={onRadioKeys}
-      >
-        {CATEGORIES.map((c, i) => (
-          <button
-            key={c}
-            type="button"
-            role="radio"
-            aria-checked={cat === c}
-            tabIndex={tabStop(cat === c, i === 0, (CATEGORIES as readonly string[]).includes(cat))}
-            className="chip"
-            onClick={() => setCat(c)}
-          >
-            {t(`category.${c}`)}
-          </button>
-        ))}
-      </div>
-
-      <div className="project-bar">
-      <p className="section-count" role="status" aria-live="polite">
-        {t("count", { n: shown.length })}
-        {filtered && (
-          <>
-            {" "}
-            <button type="button" className="filter-reset" onClick={reset}>
-              {t("filter.clear")}
-            </button>
-          </>
-        )}
-      </p>
         <div className="project-tools">
           {/* Two orders are one button that turns round, as on Characters, and
               it sits with the list it turns, not behind the fold on a phone. */}
@@ -353,6 +340,39 @@ export function ProjectBrowser({
             ))}
           </div>
         </div>
+      </div>
+
+      <div
+        className="chip-row category-row"
+        role="radiogroup"
+        aria-label={t("filter.category")}
+        onKeyDown={onRadioKeys}
+      >
+        {CATEGORIES.map((c, i) => (
+          <button
+            key={c}
+            type="button"
+            role="radio"
+            aria-checked={cat === c}
+            tabIndex={tabStop(cat === c, i === 0, (CATEGORIES as readonly string[]).includes(cat))}
+            className="chip"
+            onClick={() => setCat(c)}
+          >
+            {t(`category.${c}`)}
+          </button>
+        ))}
+      </div>
+
+      {/* Said aloud on every change, shown once there is something to clear. */}
+      <div className="filter-result" data-shown={filtered || undefined}>
+        <p className="section-count" role="status" aria-live="polite">
+          {t("count", { n: shown.length })}
+        </p>
+        {filtered && (
+          <button type="button" className="filter-reset" onClick={reset}>
+            {t("filter.clear")}
+          </button>
+        )}
       </div>
 
       {shown.length === 0 ? (
@@ -425,6 +445,7 @@ export function ProjectBrowser({
                       <span className="project-score tabular">{x.score.toFixed(1)}</span>
                     )
                   )}
+                  <WatchedMark id={x.id} />
                 </span>
                 <span className="project-title">
                   <bdi lang="en">{x.titleEn}</bdi>
@@ -449,15 +470,8 @@ export function ProjectBrowser({
 function ProjectTimeline({ list, locale }: { list: ProjectCard[]; locale: string }) {
   return (
     <div className="saga-wrap">
-      <svg
-        className="thread-rail saga-rail"
-        aria-hidden="true"
-        focusable="false"
-        preserveAspectRatio="none"
-        viewBox="0 0 4 100"
-      >
-        <line className="thread-track" x1="2" y1="0" x2="2" y2="100" />
-      </svg>
+      <HandRail className="thread-rail saga-rail" />
+      <HideWatched ids={list.map((x) => x.id)} />
       <ol className="phase-titles" role="list">
         {list.map((x, i) => (
           <li key={x.id} className="saga-row" data-unreleased={x.soon ? "true" : undefined}>
@@ -520,6 +534,13 @@ function ProjectTimeline({ list, locale }: { list: ProjectCard[]; locale: string
                     </span>
                   )}
                 </p>
+                {!x.soon && (
+                  <WatchedCheck
+                    id={x.id}
+                    title={locale === "ar" ? x.titleAr : x.titleEn}
+                    showLabel
+                  />
+                )}
               </div>
             </div>
           </li>

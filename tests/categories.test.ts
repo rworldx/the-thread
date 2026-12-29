@@ -43,8 +43,10 @@ describe("categories", () => {
     expect(of("venom")).toEqual(["spider-verse"]);
   });
 
-  it("leaves Spider-Woman out of Spider-Verse", () => {
-    expect(of("spider-woman-1979")).toEqual(["animated"]);
+  it("files under Spider-Verse what Disney+ does", () => {
+    for (const id of ["spider-woman-1979", "marvel-super-hero-adventures-2017", "phineas-and-ferb-mission-marvel", "marvels-ultimate-comics"])
+      expect(of(id), id).toEqual(["animated", "spider-verse"]);
+    expect(of("marvel-super-hero-adventures-frost-fight")).toEqual(["animated"]);
   });
 
   it("offers a family's titles from every universe, and nobody else's", () => {

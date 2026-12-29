@@ -61,6 +61,7 @@
     "universeLabel": "الكون",
     "trailer": "العروض الدعائية والتشويقية",
     "noTrailer": "لا يتوفّر إعلان لهذا العمل.",
+    "clips": "مقاطع من العمل",
     "cast": "طاقم التمثيل",
     "gallery": "الملصقات",
     "galleryCount": "{n, plural, zero {لا ملصقات} one {ملصق واحد} two {ملصقان} few {# ملصقات} many {# ملصقًا} other {# ملصق}}",
@@ -78,7 +79,8 @@
     "videoCount": "{n, plural, zero {لا مقاطع} one {مقطع واحد} two {مقطعان} few {# مقاطع} many {# مقطعًا} other {# مقطع}}",
     "videoType": {
       "trailer": "عرض دعائي",
-      "teaser": "مقطع تشويقي"
+      "teaser": "مقطع تشويقي",
+      "clip": "مقطع"
     },
     "ratingsLabel": "التقييمات",
     "votes": "{n} صوت",
@@ -239,7 +241,7 @@
     "lede": "اختر شخصية بدل عمل. {count} منها، صنّفها حسب الدور أو النوع أو الفريق، ومع كلٍّ منها كل فيلم ومسلسل ظهرت فيه.",
     "count": "{n, plural, zero {لا شخصيات} one {شخصية واحدة} two {شخصيتان} few {# شخصيات} many {# شخصية} other {# شخصية}}",
     "searchLabel": "ابحث في الشخصيات",
-    "searchPlaceholder": "اسم أو لقب...",
+    "searchPlaceholder": "اسم أو لقب…",
     "empty": "لا نتائج تطابق {query}.",
     "chip": {
       "all": "الكل",
@@ -783,12 +785,16 @@
     "lede": "كل شيء، من الأقدم إلى الأحدث. اختر أي عمل، وستعرف في الشاشة التالية ما يسبقه.",
     "count": "{n, plural, zero {لا أعمال} one {عمل واحد} two {عملان} few {# أعمال} many {# عملًا} other {# عمل}}",
     "searchLabel": "ابحث",
-    "searchPlaceholder": "اسم العمل…",
+    "searchPlaceholder": "ابحث باسم العمل…",
     "empty": "لا نتائج تطابق خيارات التصفية.",
     "filter": {
       "genre": "النوع",
       "decade": "العقد",
-      "any": "الكل",
+      "any": {
+        "kind": "كل الصيغ",
+        "genre": "كل الأنواع",
+        "decade": "كل العقود"
+      },
       "category": "الفئة",
       "clear": "إلغاء التصفية",
       "kind": "الصيغة",

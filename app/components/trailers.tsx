@@ -40,7 +40,7 @@ const WATCH = (key: string) => `https://www.youtube.com/watch?v=${key}`;
 // ascii-ok: video names come from TMDB in English, Latin by construction.
 const SPOT = /\b(tv spot|spot|clip|featurette|special|sneak|look|promo|announcement|recap|behind|policy)\b/i;
 function rank(v: TitleVideo): number {
-  if (SPOT.test(v.name)) return 2;
+  if (v.type === "Clip" || SPOT.test(v.name)) return 2;
   if (v.type === "Trailer") return 0;
   // ascii-ok: same English TMDB name.
   return /\bteaser\b/i.test(v.name) ? 1 : 2;

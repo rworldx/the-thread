@@ -601,10 +601,21 @@ function build(): Character[] {
 }
 
 /**
+ * The credits that say who people picture: those on camera, and the voices only
+ * where nobody has played the part. One cartoon voice across a dozen shorts
+ * outnumbered Hugh Jackman.
+ */
+export function facesOf<P extends { voice: boolean }>(own: readonly P[]): P[] {
+  const seen = own.filter((p) => !p.voice);
+  return seen.length > 0 ? seen : [...own];
+}
+
+/**
  * The actor with the most credits for this character, and their photo.
  * `own` arrives in release order, so a later entry wins a tie by overwriting.
  */
-function dominantPhoto(own: Character["portrayals"]): string | null {
+function dominantPhoto(all: Character["portrayals"]): string | null {
+  const own = facesOf(all);
   const counts = new Map<string, { n: number; photo: string | null }>();
   for (const p of own) {
     const prev = counts.get(p.actor);

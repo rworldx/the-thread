@@ -32,6 +32,9 @@ const config: NextConfig = {
        * i.annihil.us here.
        */
       { protocol: "https", hostname: "cdn.jsdelivr.net", pathname: "/gh/akabab/**" },
+      /* Our own /art, by its full address: a `posterUrl` is a URL, and one
+         title's official art exists online only as a wide picture. */
+      { protocol: "https", hostname: "the-thread-marvel.vercel.app", pathname: "/art/**" },
       /**
        * The MCU and Marvel wikis, for the character portraits the comics
        * dataset has never heard of. Keyless MediaWiki APIs; the URL is stored
@@ -39,11 +42,12 @@ const config: NextConfig = {
        */
       { protocol: "https", hostname: "static.wikia.nocookie.net" },
       /**
-       * IMDb's image CDN, for the ONE poster no other service carries. Not a
-       * general escape hatch: the pathname is pinned to their images tree and
-       * the corpus has exactly one `posterUrl`.
+       * IMDb's image CDN, for posters no other service carries. Not a
+       * general escape hatch: the pathname is pinned to their images tree.
        */
       { protocol: "https", hostname: "m.media-amazon.com", pathname: "/images/**" },
+      /* JustWatch, for a poster TMDB files under another show. */
+      { protocol: "https", hostname: "images.justwatch.com", pathname: "/poster/**" },
       /**
        * HAND-PICKED CHARACTER ART, one host per entry in `IMAGE_OVERRIDES`.
        *
@@ -226,7 +230,7 @@ const config: NextConfig = {
       `script-src 'self' 'unsafe-inline'${devEval}`,
       "style-src 'self' 'unsafe-inline'",
       // Posters are hotlinked from TMDB and re-hosted nowhere (§14.2).
-      "img-src 'self' blob: data: https://image.tmdb.org https://cdn.jsdelivr.net https://i.ytimg.com https://static.wikia.nocookie.net https://m.media-amazon.com https://www.hollywoodreporter.com https://upload.wikimedia.org https://i.pinimg.com https://cdn.marvel.com https://images.squarespace-cdn.com https://static.comicvine.com https://blogger.googleusercontent.com https://theronin.org https://playcontestofchampions.com https://i.redd.it https://media.zenfs.com https://64.media.tumblr.com https://comicvine.gamespot.com https://www.superherotoystore.com https://oyster.ignimgs.com https://images.weserv.nl https://i0.wp.com",
+      "img-src 'self' blob: data: https://the-thread-marvel.vercel.app https://image.tmdb.org https://cdn.jsdelivr.net https://i.ytimg.com https://static.wikia.nocookie.net https://m.media-amazon.com https://images.justwatch.com https://www.hollywoodreporter.com https://upload.wikimedia.org https://i.pinimg.com https://cdn.marvel.com https://images.squarespace-cdn.com https://static.comicvine.com https://blogger.googleusercontent.com https://theronin.org https://playcontestofchampions.com https://i.redd.it https://media.zenfs.com https://64.media.tumblr.com https://comicvine.gamespot.com https://www.superherotoystore.com https://oyster.ignimgs.com https://images.weserv.nl https://i0.wp.com",
       "font-src 'self'",
       // The spoiler context is fetched from our own origin; nothing else is.
       "connect-src 'self'",
