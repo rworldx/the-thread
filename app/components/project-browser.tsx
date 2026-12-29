@@ -363,8 +363,8 @@ export function ProjectBrowser({
         ))}
       </div>
 
-      {/* Said aloud on every change, shown once there is something to clear. */}
-      <div className="filter-result" data-shown={filtered || undefined}>
+      {/* The total, then how many a filter leaves. Said aloud on every change. */}
+      <div className="filter-result">
         <p className="section-count" role="status" aria-live="polite">
           {t("count", { n: shown.length })}
         </p>

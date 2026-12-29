@@ -5971,18 +5971,20 @@ a:has(.avatar):focus-visible {
   display: flex;
   align-items: center;
   gap: var(--space-3);
-  margin-block: calc(-1 * var(--space-2)) var(--space-4);
+  /* As tall as "Clear filters" at all times, so its coming and going never
+     moves the grid. */
+  min-block-size: 44px;
+  margin-block: calc(-1 * var(--space-4)) calc(-1 * var(--space-2));
+}
+/* The grid brings its own space above; the timeline brings none. */
+.filter-result:not(:has(+ .project-grid)) {
+  margin-block-end: var(--space-3);
 }
 .filter-result .section-count {
   margin: 0;
 }
-.filter-result:not([data-shown]) {
-  position: absolute;
-  inline-size: 1px;
-  block-size: 1px;
-  margin: 0;
-  overflow: hidden;
-  clip-path: inset(50%);
+.filter-result .filter-reset {
+  min-block-size: 44px;
 }
 @media (max-width: 47.99rem) {
   .filter-search {

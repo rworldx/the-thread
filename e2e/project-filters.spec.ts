@@ -45,4 +45,23 @@ test.describe("the filters on Projects", () => {
         await page.evaluate(() => document.documentElement.scrollWidth - innerWidth),
       ).toBeLessThanOrEqual(0);
     });
+
+  for (const [locale, word] of [["en", "projects"], ["ar", "عمل"]] as const)
+    test(`/${locale}: the total is shown, and a filter changes it in place`, async ({ page }) => {
+      await page.goto(`/${locale}/projects`);
+      const count = page.locator(".filter-result .section-count");
+      const tiles = page.locator(".project-grid > li");
+      const total = await tiles.count();
+      await expect(count).toBeInViewport();
+      await expect(count).toContainText(String(total));
+      await expect(count).toContainText(word);
+      const top = () => page.locator(".project-grid").evaluate((e) => e.getBoundingClientRect().top + scrollY);
+      const before = await top();
+      await expect(async () => {
+        await page.locator(".category-row > .chip").nth(1).click();
+        await expect(page.locator(".filter-reset")).toBeVisible({ timeout: 500 });
+      }).toPass();
+      await expect(count).toContainText(String(await tiles.count()));
+      expect(await top()).toBe(before);
+    });
 });
