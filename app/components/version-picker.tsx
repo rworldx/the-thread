@@ -18,10 +18,10 @@ import { chooseVersion } from "@/lib/version-choice";
  * Each row carries the form's art and its place in the power ranking, so the
  * menu answers the question a reader opens it with, "which of these is the
  * strongest?", before they pick one. The ranks are the same numbers the page
- * shows. Whoever the menu is read from comes first (see `seenFrom`), then its groups, each with a heading that
- * stays in view while its rows scroll: forms, variants, the variants' own
- * forms, other people. A group
- * with nobody in it is not drawn.
+ * shows. Whoever the menu is read from comes first (see `menuFor`), then its
+ * groups, each with a heading that stays in view while its rows scroll:
+ * forms, variants, the variants' own forms, other people. A group with nobody
+ * in it is not drawn.
  *
  * Closes when you leave it, and when the page changes under it: a native
  * <details> does neither on its own (see settings-dismiss.tsx).
@@ -40,7 +40,7 @@ export function VersionPicker({
   /** "#{n}", already localised, with {n} to fill. */
   rankLabel: string;
   /** The headings, localised, in the order they are drawn. */
-  groups: { id: string; name: string; note: string }[];
+  groups: { id: string; name: string }[];
   items: {
     key: string;
     /** The character it is a version of: the key a pick is saved under. */
@@ -135,7 +135,6 @@ export function VersionPicker({
                   menu does not add to it. The list is named by it instead. */}
               <div id={`${headId}-${g.id}`} className="version-menu-head">
                 <span>{g.name}</span>
-                <span className="version-menu-note">{g.note}</span>
                 <span className="version-menu-size tabular">{own.length}</span>
               </div>
               <ul role="list" aria-labelledby={`${headId}-${g.id}`}>

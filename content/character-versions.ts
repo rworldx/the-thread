@@ -2131,8 +2131,8 @@ const drafts: Record<string, VersionDraft[]> = {
       "group": "form",
       "affiliation": [],
       "category": "villain",
-      "nameEn": "The Red Queen",
-      "nameAr": "الملكة الحمراء",
+      "nameEn": "The Red Queen (Madelyne Pryor)",
+      "nameAr": "الملكة الحمراء (مادلين برايور)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/45/Uncanny_X-Men_Vol_1_511_Textless.jpg/revision/latest?cb=20090610021153",
       "species": "Psychic entity",
       "powers": [
@@ -20715,7 +20715,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "professor-x": [
     {
       "slug": "onslaught",
-      "group": "form",
+      "group": "other",
       "existing": "onslaught"
     },
     {
@@ -22244,8 +22244,8 @@ const drafts: Record<string, VersionDraft[]> = {
       "slug": "red-queen",
       "group": "variant",
       "category": "villain",
-      "nameEn": "The Red Queen",
-      "nameAr": "الملكة الحمراء",
+      "nameEn": "The Red Queen (Wanda Maximoff)",
+      "nameAr": "الملكة الحمراء (واندا ماكسيموف)",
       "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b1/Red_Queen_Infobox.png/revision/latest?cb=20261026122505",
       "species": "Mutant",
       "powers": [

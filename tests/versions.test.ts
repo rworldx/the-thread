@@ -13,6 +13,7 @@ import {
   RANKED_COUNT,
   revealedInForm,
   rankOf,
+  menuFor,
   seenFrom,
   switcherFor,
   variantsOf,
@@ -32,6 +33,7 @@ import { singleRecords } from "@/lib/version-choice";
 import { VERSION_FAME } from "@/content/version-fame";
 import { VERSION_GROUPS } from "@/content/character-versions";
 import { VERSION_ONLY } from "@/content/version-only";
+import { SHARED_NAMES } from "@/content/shared-names";
 import { VERSION_TIES } from "@/content/version-ties";
 
 const titleIds = new Set(titles.map((t) => t.id));
@@ -276,19 +278,82 @@ describe("V. character versions", () => {
     }
   });
 
-  it("V5e every variant is a connection, both ways", () => {
-    for (const base of Object.keys(SHOWN_VERSIONS)) {
-      const menu = switcherFor("en", base)!;
-      const seen = (key: string) =>
-        variantsOf(menu.map((i) => ({ ...i, current: i.key === key }))).map((i) => i.key);
-      expect(seen(""), base).toEqual(
-        menu.filter((i) => i.group === "variant").map((i) => i.key),
-      );
-      for (const i of menu.slice(1)) {
-        const isVariant = i.group === "variant" || i.group === "variant-form";
-        expect(seen(i.key), `${base}/${i.key}`).toEqual(isVariant ? [""] : []);
+  it("V5g everybody who shares a name is on the page of everybody else who does", () => {
+    const at = (ref: string) => {
+      const [base, slug] = ref.split("/") as [string, string?];
+      return menuFor("en", base, slug);
+    };
+    const paths = (ref: string) => (at(ref) ?? []).map((i) => i.href.split("/").pop());
+    for (const [name, holders] of SHARED_NAMES) {
+      expect(new Set(holders).size, name).toBe(holders.length);
+      for (const h of holders) {
+        const [base, slug] = h.split("/") as [string, string?];
+        expect(slug ? versionOf(base, slug) : characterOf(base), h).toBeTruthy();
+        const menu = at(h);
+        expect(menu, `${name}: ${h} has no menu`).not.toBeNull();
+        expect(menu!.filter((i) => i.current).length, h).toBe(1);
+        /* Each of the others is there, as this name or as themselves. */
+        for (const o of holders) {
+          const [person, form] = o.split("/") as [string, string?];
+          const there = menu!.some(
+            (i) => i.base === person || i.key === person || i.key === o || i.key.startsWith(`${person}/`) || (form && i.key === form),
+          );
+          expect(there, `${name}: ${o} is missing on ${h}`).toBe(true);
+        }
       }
     }
+    /* The three the readers looked for. */
+    expect(paths("danny-ketch")).toEqual(expect.arrayContaining(["ghost-rider", "robbie-reyes", "cosmic-ghost-rider"]));
+    expect(paths("captain-america-sam-wilson")).toContain("captain-america");
+    expect(paths("frankie-raye")).toEqual(expect.arrayContaining(["richard-rider", "sam-alexander"]));
+  });
+
+  it("V5h whoever has a card of their own comes first on their page, and no two rows read the same", () => {
+    for (const c of allCharacters) {
+      const menu = menuFor("en", c.id);
+      if (!menu) continue;
+      if (!VERSION_ONLY.has(c.id)) expect(menu[0]!.nameEn, c.id).toBe(c.nameEn);
+      for (const key of ["nameEn", "nameAr"] as const) {
+        const names = menu.map((i) => i[key]);
+        expect(names.filter((n, i) => names.indexOf(n) !== i), c.id).toEqual([]);
+      }
+      const hrefs = menu.map((i) => i.href);
+      expect(new Set(hrefs).size, c.id).toBe(hrefs.length);
+    }
+    for (const [base, list] of Object.entries(SHOWN_VERSIONS))
+      for (const v of list) {
+        if ("existing" in v) continue;
+        for (const key of ["nameEn", "nameAr"] as const) {
+          const names = menuFor("en", base, v.slug)!.map((i) => i[key]);
+          expect(names.filter((n, i) => names.indexOf(n) !== i), `${base}/${v.slug}`).toEqual([]);
+        }
+      }
+  });
+
+  it("V5e every variant is a connection, both ways", () => {
+    const keys = (list: { key: string; base: string }[]) => list.map((i) => i.key || i.base);
+    for (const [base, list] of Object.entries(SHOWN_VERSIONS)) {
+      const own = menuFor("en", base)!;
+      expect(keys(variantsOf(own, switcherFor("en", base))), base).toEqual(
+        keys(own.filter((i) => i.group === "variant")),
+      );
+      for (const v of list) {
+        const page = ("existing" in v
+          ? ["en", v.existing, undefined, base]
+          : ["en", base, v.slug]) as Parameters<typeof menuFor>;
+        const menu = menuFor(...page)!;
+        const got = keys(variantsOf(menu, switcherFor(...page)));
+        const want =
+          v.group === "form"
+            ? []
+            : v.group === "other"
+              ? keys(menu.filter((i) => i.group === "variant"))
+              : [base];
+        expect(got, `${base}/${v.slug}`).toEqual(want);
+      }
+    }
+    /* Kept in two places, and still a variant on both pages. */
+    expect(keys(variantsOf(menuFor("en", "peggy-carter"), null))).toEqual(["captain-carter"]);
   });
 
   it("V5c a form's page hides its surprises and offers them behind the switch", () => {

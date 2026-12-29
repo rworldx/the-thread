@@ -13,6 +13,7 @@ import {
   VERSION_NAMES,
   VERSION_SYMBIOTE_CLASS,
 } from "@/content/version-names";
+import { LOOKALIKES, SAME_PERSON, SHARED_NAMES } from "@/content/shared-names";
 import { VERSION_TIES } from "@/content/version-ties";
 import { VERSION_ONLY } from "@/content/version-only";
 import { allCharacters, characterOf, revealedAppearancesOf, shownCharacters } from "@/lib/characters";
@@ -350,7 +351,8 @@ export function switcherFor(
  * about comes first and the rest is grouped from there.
  *
  * - The character, or a form of it: the menu as it is. A form is the same
- *   person.
+ *   person. A form with a card of its own (Kosmos, whom the Beyonder became)
+ *   still comes first on its own page, with the character among the forms.
  * - A variant, or its form: the character joins the variants, and the
  *   character's forms are a variant's.
  * - Somebody else: their own forms and variants, then the character and the
@@ -361,11 +363,12 @@ export function seenFrom(menu: SwitcherItem[], own?: SwitcherItem[] | null): Swi
   const here = menu.find((i) => i.current);
   const centre =
     here?.formOf && here.group !== "form" ? menu.find((i) => i.key === here.formOf)! : here;
-  if (!centre?.group || centre.group === "form") return menu;
+  if (!centre?.group || (centre.group === "form" && !centre.person)) return menu;
 
   const groupOf = (i: SwitcherItem): VersionGroup | null => {
     if (i.formOf === centre.key) return "form";
     if (i.variantOf === centre.key || i.key === centre.variantOf) return "variant";
+    if (centre.group === "form") return i.group ?? "form";
     if (centre.group === "other") return !i.group || i.group === "other" ? "other" : null;
     if (!i.group || i.group === "variant") return "variant";
     return i.group === "other" ? "other" : "variant-form";
@@ -386,16 +389,136 @@ export function seenFrom(menu: SwitcherItem[], own?: SwitcherItem[] | null): Swi
   ];
 }
 
+/** How an entry is written in content/shared-names.ts: a record's id, or
+    "<base>/<slug>" for a version. */
+function refOf(i: SwitcherItem): string {
+  if (!i.key) return i.base;
+  return i.record || i.key.includes("/") ? i.key : `${i.base}/${i.key}`;
+}
+
+/** An entry from another menu, or a record that has none, as a row. */
+function itemOf(locale: string, ref: string, group?: VersionGroup): SwitcherItem | null {
+  const [baseId, slug] = ref.split("/") as [string, string?];
+  const home = slug ? baseId : baseIdOf(baseId);
+  const menu = home ? switcherFor(locale, home) : null;
+  const known = menu?.find((i) => refOf(i) === ref);
+  if (known) {
+    /* Somebody with a card of their own is visited at their own address. */
+    const href = known.person ? `/${locale}/characters/${ref}` : known.href;
+    return { ...known, key: ref, href, group, current: false, person: true, formOf: undefined, variantOf: undefined };
+  }
+  const c = slug ? undefined : characterOf(baseId);
+  if (!c) return null;
+  return {
+    key: ref,
+    base: ref,
+    group,
+    href: `/${locale}/characters/${ref}`,
+    nameEn: c.nameEn,
+    nameAr: c.nameAr,
+    image: c.image,
+    rank: rankOf(c.id),
+    sortRank: powerRankOf(c.id),
+    category: c.category,
+    current: false,
+    fame: FAME_ORDER.get(c.id) ?? Infinity,
+    record: true,
+    person: true,
+  };
+}
+
+/** Every version that is somebody of its own, with the menu it is in. */
+const PERSON = new Map<string, string>();
+/** SHARED_NAMES, and every character's menu read as one more such list. */
+const NAME_LISTS: string[][] = SHARED_NAMES.map(([, holders]) => holders);
+for (const [base, list] of Object.entries(SHOWN_VERSIONS)) {
+  const refs = list.map((v) => ({ v, ref: isNew(v) ? `${base}/${v.slug}` : v.existing }));
+  for (const { v, ref } of refs)
+    if (v.group !== "other" && !SHOWN_VERSIONS[ref]) PERSON.set(ref, base);
+  const others = refs.filter(({ v }) => v.group === "other").map(({ ref }) => ref);
+  if (others.length) NAME_LISTS.push([base, ...others.filter((r) => !LOOKALIKES.has(r))]);
+  for (const r of others) if (LOOKALIKES.has(r)) NAME_LISTS.push([base, r]);
+}
+const personOf = (ref: string) => {
+  const r = PERSON.get(ref) ?? ref;
+  return SAME_PERSON.find((x) => x.is === r)?.of ?? r;
+};
+
+/**
+ * THE WHOLE MENU OF A PAGE: its own versions as the page sees them (seenFrom),
+ * the same person where they are kept elsewhere, and everybody who shares a
+ * name with them (content/shared-names.ts). Null when that is nobody.
+ */
+export function menuFor(
+  locale: string,
+  id: string,
+  slug?: string,
+  menuBase?: string,
+): SwitcherItem[] | null {
+  const main = switcherFor(locale, id, slug, menuBase);
+  const ownMenu = menuBase && menuBase !== id ? switcherFor(locale, id) : null;
+  const self = itemOf(locale, id);
+  const seen = main
+    ? seenFrom(main, ownMenu?.[0]!.current ? ownMenu : null)
+    : self && [{ ...self, current: true }];
+  if (!seen) return null;
+
+  const centre = seen[0]!;
+  const here = main?.find((i) => i.current);
+  const pages = new Set([refOf(centre), ...(here ? [refOf(here)] : [])]);
+  /* A variant is still in its character's company. */
+  if (centre.group === undefined && main?.find((i) => i.key === centre.key)?.group === "variant")
+    pages.add(main[0]!.base);
+
+  const rows = [...seen];
+  const shown = new Set(rows.map(refOf));
+  const add = (ref: string, group: VersionGroup) => {
+    const item = shown.has(ref) ? null : itemOf(locale, ref, group);
+    if (!item) return;
+    shown.add(ref);
+    rows.push(item);
+  };
+  for (const x of SAME_PERSON) {
+    if (pages.has(x.of)) add(x.is, x.group);
+    if (pages.has(x.is)) add(x.of, x.group);
+  }
+  const people = new Set(rows.map((i) => personOf(refOf(i))));
+  /* The name of the very form being read first, so the page of Carol Danvers
+     as Binary shows the other Binary as Binary, not as Maria Rambeau. */
+  const read = here ? refOf(here) : refOf(centre);
+  const lists = NAME_LISTS.filter((l) => l.some((r) => pages.has(r)));
+  for (const list of [
+    ...lists.filter((l) => l.includes(read)),
+    ...lists.filter((l) => !l.includes(read)),
+  ]) {
+    for (const ref of list) {
+      if (people.has(personOf(ref))) continue;
+      people.add(personOf(ref));
+      add(ref, "other");
+    }
+  }
+  if (rows.length === 1) return null;
+  return [
+    centre,
+    ...rows
+      .slice(1)
+      .sort(
+        (a, b) =>
+          VERSION_GROUPS.indexOf(a.group!) - VERSION_GROUPS.indexOf(b.group!) || a.fame - b.fame,
+      ),
+  ];
+}
+
 /**
  * THE VARIANTS A PAGE IS CONNECTED TO, read off its menu so the two never
  * disagree: a character lists every variant of it, best known first, and a
- * variant (or a variant's own form) links back to the character.
+ * variant (or a variant's own form) links back to the character. `main` is the
+ * menu the page is in, as switcherFor gives it.
  */
-export function variantsOf(menu: SwitcherItem[] | null): SwitcherItem[] {
-  const here = menu?.find((i) => i.current);
-  if (!menu || !here) return [];
-  if (!here.group) return menu.filter((i) => i.group === "variant");
-  return here.group === "variant" || here.group === "variant-form" ? [menu[0]!] : [];
+export function variantsOf(menu: SwitcherItem[] | null, main: SwitcherItem[] | null): SwitcherItem[] {
+  const group = main?.find((i) => i.current)?.group;
+  if (group === "variant" || group === "variant-form") return [main![0]!];
+  return group === "form" ? [] : (menu ?? []).filter((i) => i.group === "variant");
 }
 
 /** One form as a card shows it: on the characters grid and the tier board. */

@@ -3581,12 +3581,9 @@ a:has(.portrait):focus-visible {
   font-size: var(--text-sm);
   font-weight: 600;
 }
-.version-menu-note,
 .version-menu-size {
   color: var(--color-ink-soft);
   font-weight: 400;
-}
-.version-menu-size {
   margin-inline-start: auto;
 }
 .version-menu-item {

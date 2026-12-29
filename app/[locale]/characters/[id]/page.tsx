@@ -30,7 +30,7 @@ import {
   asVersion,
   baseIdOf,
   existingOf,
-  seenFrom,
+  menuFor,
   switcherFor,
   variantsOf,
   versionOf,
@@ -134,10 +134,7 @@ export async function renderCharacter(
   const surprises = version ? revealedInForm(base.id, version) : revealedAppearancesOf(c.id);
   const screenCount = version ? c.appearances.length + surprises.length : screenCountOf(c);
   const switcher = switcherFor(locale, id, versionSlug, menuBase);
-  /* Sam Wilson opened from Steve Rogers's menu still has a menu of his own. */
-  const ownMenu = menuBase && menuBase !== id ? switcherFor(locale, id) : null;
-  const own = ownMenu?.[0]!.current ? ownMenu : null;
-  const menu = switcher && seenFrom(switcher, own);
+  const menu = menuFor(locale, id, versionSlug, menuBase);
   const anchor = version
     ? characterOf(
         "above" in version.placement ? version.placement.above : version.placement.below,
@@ -193,7 +190,7 @@ export async function renderCharacter(
 
   /* The variants of its menu, then any other the record names (Miles Morales
      has no place in Spider-Man's menu). A record in both is listed once. */
-  const variants = variantsOf(own ?? switcher).map((s) => ({
+  const variants = variantsOf(menu, switcher).map((s) => ({
     id: s.key || s.base,
     href: s.href,
     nameEn: s.nameEn,
@@ -309,7 +306,6 @@ export async function renderCharacter(
                 groups={VERSION_GROUPS.map((g) => ({
                   id: g,
                   name: t(`characters.versionGroup.${g}`),
-                  note: t(`characters.versionGroupNote.${g}`),
                 }))}
                 lang={ar ? "ar" : "en"}
                 items={menu.map((s) => ({
