@@ -12,8 +12,8 @@ import { CharacterCategory, Power, RelationKind } from "./character-schema";
  * art, the name, the abilities, the origin line and the power rank.
  *
  * The base record is always the default version and is not listed here.
- * MOST POPULAR FIRST: the switcher shows each list in the order written here,
- * so a new form goes where its fame puts it, linked records included.
+ * The menu sorts itself: into its groups (see VersionGroup), and inside each
+ * group from the best known to the least (content/version-fame.ts).
  *
  * Two kinds of entry:
  * - A NEW form, written out below. It has its own page at
@@ -23,9 +23,34 @@ import { CharacterCategory, Power, RelationKind } from "./character-schema";
  *   switcher links to that record's page, and that page shows the same
  *   switcher. Its credits, rank and surprises stay exactly as they were.
  *
- * Other people who share a name are NOT versions: Kate Bishop is a second
- * Hawkeye, not a form of Clint. Those stay separate records.
+ * Other people who held the role are in the menu too, in a group of their own:
+ * Kate Bishop is a second Hawkeye, not a form of Clint. Most of them are
+ * separate records.
  */
+
+/**
+ * WHAT A VERSION IS TO THE CHARACTER WHOSE MENU IT IS IN. Always judged from
+ * that character, never X only the Ultimate
+ * Iron Man wears is a variant on Iron Man's menu, because its wearer is one.
+ *
+ * - form: the same person, changed by a suit, a power, an event or time.
+ *   Alternate futures the story treats as this person grown old count
+ *   (King Thor, Maestro). A menu whose character is told by films and comics
+ *   together has both among its forms.
+ * - variant: another world's take on the character. Another Earth, another
+ *   film or cartoon or game, and the comics' own when the character here is
+ *   the films'.
+ * - variant-form: a variant, changed. Tom Holland's Night Monkey suit on the
+ *   comics Spider-Man's menu. Only when the variant is in the menu as well.
+ * - other: somebody else. A successor, a predecessor, an impostor, a clone or
+ *   a copy that lives beside the original.
+ *
+ * Where the true answer would give a twist away, the answer the story gives
+ * first is the one written (MODOK of Quantumania, Taskmaster).
+ */
+export const VERSION_GROUPS = ["form", "variant", "variant-form", "other"] as const;
+export type VersionGroup = (typeof VERSION_GROUPS)[number];
+const Group = z.enum(VERSION_GROUPS);
 
 const Placement = z.union([
   z.object({ above: z.string().min(1) }).strict(),
@@ -35,6 +60,7 @@ const Placement = z.union([
 const NewVersion = z
   .object({
     slug: z.string().regex(/^[a-z0-9-]+$/), // ascii-ok: a URL segment
+    group: Group,
     nameEn: z.string().trim().min(1),
     nameAr: z.string().trim().min(1),
     /* A remote URL, or art the site hosts itself under /art/ when no host
@@ -66,6 +92,7 @@ const NewVersion = z
 const ExistingVersion = z
   .object({
     slug: z.string().regex(/^[a-z0-9-]+$/), // ascii-ok: a URL segment
+    group: Group,
     existing: z.string().min(1),
   })
   .strict();
@@ -80,6 +107,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "starfox": [
     {
       "slug": "mcu",
+      "group": "variant",
       "affiliation": [
         "Eternals"
       ],
@@ -120,6 +148,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "what-if",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Eros (What If...? – An Immersive Story)",
       "nameAr": "إيروس (ماذا لو...؟: قصة تفاعلية)",
@@ -158,6 +187,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Zombie Starfox",
@@ -197,6 +227,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "knave-of-hearts",
+      "group": "form",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "The Knave of Hearts",
@@ -240,6 +271,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "isaiah-bradley": [
     {
       "slug": "mcu",
+      "group": "variant",
       "affiliation": [
         "Super-soldiers"
       ],
@@ -286,6 +318,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "ikaris": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [
         "Eternals"
       ],
@@ -338,12 +371,13 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "marvel-zombies",
+      "group": "variant",
       "affiliation": [
         "Eternals"
       ],
       "category": "hero",
       "nameEn": "Ikaris (Marvel Zombies)",
-      "nameAr": "إيكاريس (الزومبي)",
+      "nameAr": "إيكاريس الزومبي",
       "image": "/art/ikaris-marvel-zombies.jpg",
       "species": "Eternal",
       "powers": [
@@ -386,6 +420,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "sersi": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [
         "Eternals",
         "Avengers"
@@ -440,6 +475,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "thena": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [
         "Eternals"
       ],
@@ -492,6 +528,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "gilgamesh": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [
         "Eternals",
         "Avengers"
@@ -545,6 +582,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "makkari": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [
         "Eternals"
       ],
@@ -595,6 +633,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "reborn",
+      "group": "variant-form",
       "affiliation": [
         "Eternals"
       ],
@@ -648,6 +687,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "ajak": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [
         "Eternals"
       ],
@@ -698,6 +738,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "celestia",
+      "group": "variant-form",
       "affiliation": [
         "Eternals"
       ],
@@ -746,6 +787,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "druig": [
     {
       "slug": "prime-eternal",
+      "group": "variant",
       "affiliation": [
         "Eternals"
       ],
@@ -798,6 +840,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "phastos": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [
         "Eternals"
       ],
@@ -845,6 +888,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "kingo": [
     {
       "slug": "what-if",
+      "group": "variant",
       "affiliation": [
         "Eternals"
       ],
@@ -891,6 +935,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [
         "Eternals"
       ],
@@ -938,6 +983,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "sprite": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [
         "Eternals"
       ],
@@ -988,6 +1034,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "rachel-summers": [
     {
       "slug": "phoenix",
+      "group": "form",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Phoenix (Excalibur)",
@@ -1034,6 +1081,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "hound",
+      "group": "form",
       "affiliation": [],
       "category": "antivillain",
       "nameEn": "Hound",
@@ -1078,6 +1126,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "amadeus-cho": [
     {
       "slug": "brawn",
+      "group": "form",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Brawn",
@@ -1124,6 +1173,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "iron-spider",
+      "group": "variant",
       "affiliation": [
         "S.H.I.E.L.D.",
         "New Warriors"
@@ -1136,7 +1186,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "powers": [
         {
           "en": "Stark's Iron Spider armour, flown by a boy",
-          "ar": "درع العنكبوت الحديدي من ستارك، ويقوده صبي"
+          "ar": "درع آيرون سبايدر من ستارك، ويقوده صبي"
         },
         {
           "en": "Robotic spider legs on his back",
@@ -1157,7 +1207,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "In the animated series Amadeus is the new boy at school who does everything better than Peter Parker. The Iron Spider armour responds to him at once, and it annoys Peter that he has earned it. He joins S.H.I.E.L.D.'s young heroes.",
-        "ar": "في المسلسل الكرتوني أماديوس هو التلميذ الجديد الذي يتفوق على بيتر باركر في كل شيء. يستجيب له درع العنكبوت الحديدي فورًا، ويغيظ بيتر أنه يستحقه. ثم ينضم إلى أبطال شيلد الصغار."
+        "ar": "في المسلسل الكرتوني أماديوس هو التلميذ الجديد الذي يتفوق على بيتر باركر في كل شيء. يستجيب له درع آيرون سبايدر فورًا، ويغيظ بيتر أنه يستحقه. ثم ينضم إلى أبطال شيلد الصغار."
       },
       "related": [
         {"id": "spider-man", "kind": "ally"},
@@ -1177,6 +1227,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "luke-cage": [
     {
       "slug": "netflix",
+      "group": "variant",
       "affiliation": [
         "Defenders (Netflix)"
       ],
@@ -1224,6 +1275,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "power-man",
+      "group": "form",
       "affiliation": [
         "Defenders",
         "Fantastic Four"
@@ -1269,6 +1321,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "jessica-jones": [
     {
       "slug": "jewel",
+      "group": "form",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Jewel",
@@ -1310,6 +1363,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "ms-marvel": [
     {
       "slug": "mcu",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Ms. Marvel (MCU)",
@@ -1355,6 +1409,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "mystique": [
     {
       "slug": "films",
+      "group": "form",
       "affiliation": [
         "X-Men",
         "Brotherhood",
@@ -1408,6 +1463,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Mystique (Age of Apocalypse)",
@@ -1451,6 +1507,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "bishop": [
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "affiliation": [
         "X-Men"
       ],
@@ -1493,6 +1550,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "days-of-future-past",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Bishop (Days of Future Past)",
@@ -1542,6 +1600,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "hope-hunter",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Bishop (Hunter of Hope)",
@@ -1585,10 +1644,11 @@ const drafts: Record<string, VersionDraft[]> = {
   "bullseye": [
     {
       "slug": "dark-avengers",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Hawkeye of the Dark Avengers",
-      "nameAr": "هوك آي المنتقمين المظلمين",
+      "nameAr": "هوك آي من المنتقمين المظلمين",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0c/Dark_Reign_Hawkeye_Vol_1_1_Textless.jpg/revision/latest?cb=20091030195953",
       "species": "Human",
       "powers": [
@@ -1630,6 +1690,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "clea": [
     {
       "slug": "disciple",
+      "group": "form",
       "affiliation": [
         "Defenders",
         "Magic"
@@ -1677,6 +1738,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "vulcan": [
     {
       "slug": "emperor",
+      "group": "form",
       "affiliation": [
         "Shi'ar"
       ],
@@ -1729,6 +1791,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "absorbing-man": [
     {
       "slug": "greithoth",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Greithoth, Breaker of Wills",
@@ -1773,6 +1836,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mcu",
+      "group": "variant",
       "affiliation": [],
       "category": "antivillain",
       "nameEn": "Absorbing Man (Agents of S.H.I.E.L.D.)",
@@ -1814,6 +1878,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "quentin-quire": [
     {
       "slug": "phoenix",
+      "group": "form",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Quentin Quire, the Phoenix",
@@ -1856,6 +1921,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "sunfire": [
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "affiliation": [
         "X-Men"
       ],
@@ -1896,6 +1962,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "blob": [
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "affiliation": [
         "Brotherhood"
       ],
@@ -1941,6 +2008,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "morph": [
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "affiliation": [
         "X-Men"
       ],
@@ -1986,6 +2054,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "exiles",
+      "group": "variant",
       "affiliation": [
         "X-Men",
         "Avengers",
@@ -2041,6 +2110,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "madelyne-pryor": [
     {
       "slug": "red-queen",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "The Red Queen",
@@ -2089,6 +2159,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "multiple-man": [
     {
       "slug": "emperor-prime",
+      "group": "other",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Emperor Prime",
@@ -2127,6 +2198,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "kaine": [
     {
       "slug": "the-other",
+      "group": "form",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Kaine, the Other",
@@ -2171,6 +2243,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "clone-saga",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Kaine (The Clone Saga)",
@@ -2209,6 +2282,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "dylan-brock": [
     {
       "slug": "codex",
+      "group": "variant",
       "affiliation": [
         "Symbiotes"
       ],
@@ -2254,6 +2328,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "venom",
+      "group": "form",
       "affiliation": [
         "Symbiotes"
       ],
@@ -2294,6 +2369,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "j-jonah-jameson": [
     {
       "slug": "raimi",
+      "group": "variant",
       "affiliation": [
         "Daily Bugle"
       ],
@@ -2342,6 +2418,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mcu",
+      "group": "variant",
       "affiliation": [
         "Daily Bugle"
       ],
@@ -2388,6 +2465,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "havok": [
     {
       "slug": "films",
+      "group": "variant",
       "affiliation": [
         "X-Men",
         "X-Men: Fox films"
@@ -2434,6 +2512,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Havok (Age of Apocalypse)",
@@ -2474,9 +2553,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Ultimate Havok",
-      "nameAr": "ألتيميت هافوك",
+      "nameAr": "هافوك ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/93/Ultimate_Comics_X-Men_Vol_1_12_Textless.jpg/revision/latest?cb=20120221194323",
       "species": "Mutant",
       "powers": [
@@ -2526,6 +2606,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "evolution",
+      "group": "variant",
       "affiliation": [
         "X-Men"
       ],
@@ -2571,6 +2652,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "man-thing": [
     {
       "slug": "ted",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Man-Thing (Werewolf by Night special)",
       "nameAr": "الكائن المستنقعي (المستذئب)",
@@ -2612,9 +2694,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "film-2005",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Man-Thing (2005 film)",
-      "nameAr": "مان ثينغ (فيلم 2005)",
+      "nameAr": "الكائن المستنقعي (فيلم 2005)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2e/Theodore_Sallis_%28Earth-58460%29_from_Man-Thing_%28film%29_0013.jpg/revision/latest?cb=20211228080818",
       "species": "Plant elemental",
       "powers": [
@@ -2655,6 +2738,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "werewolf-by-night": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [
         "Midnight Sons"
       ],
@@ -2700,6 +2784,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "jake-gomez",
+      "group": "other",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Werewolf by Night (Jake Gomez)",
@@ -2740,6 +2825,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate-spider-man",
+      "group": "variant",
       "affiliation": [
         "S.H.I.E.L.D."
       ],
@@ -2787,6 +2873,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "sam-alexander": [
     {
       "slug": "ultimate-spider-man",
+      "group": "variant",
       "affiliation": [
         "Nova Corps",
         "Spider-Man's Team",
@@ -2853,11 +2940,12 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "nova-prime",
+      "group": "variant",
       "affiliation": [
         "Nova Corps"
       ],
       "nameEn": "Nova Prime (Old Man Quill)",
-      "nameAr": "نوفا برايم (العجوز كويل)",
+      "nameAr": "نوفا برايم (كويل العجوز)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f3/Samuel_Alexander_%28Earth-21923%29_from_Old_Man_Quill_Vol_1_5_001.png/revision/latest?cb=20190519040402",
       "species": "Enhanced human",
       "powers": [
@@ -2899,6 +2987,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "kid-spectrum",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Kid Spectrum (Heroes Reborn)",
       "nameAr": "كيد سبيكترم (ولادة الأبطال)",
@@ -2949,6 +3038,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "speed": [
     {
       "slug": "wandavision",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Tommy Maximoff (WandaVision)",
@@ -3004,6 +3094,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "quicksilver",
+      "group": "form",
       "affiliation": [
         "Avengers"
       ],
@@ -3061,6 +3152,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "black-knight": [
     {
       "slug": "proctor",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Proctor",
@@ -3110,10 +3202,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Ultimate Black Knight",
-      "nameAr": "ألتيميت الفارس الأسود",
+      "nameAr": "الفارس الأسود ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d7/Dane_Whitman_%28Earth-1610%29_from_Ultimate_Comics_Ultimates_Vol_1_24_001.jpg/revision/latest?cb=20130307201659",
       "species": "Cyborg",
       "powers": [
@@ -3163,6 +3256,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "sir-percy",
+      "group": "other",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Sir Percy of Scandia",
@@ -3203,6 +3297,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "jacks-chopra",
+      "group": "other",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Black Knight (Jacks Chopra)",
@@ -3248,6 +3343,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "nathan-garrett",
+      "group": "other",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Black Knight (Nathan Garrett)",
@@ -3293,10 +3389,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "eternals",
+      "group": "variant",
       "affiliation": [],
       "category": "supporting",
       "nameEn": "Dane Whitman (Eternals)",
-      "nameAr": "دين ويتمان (الأبديون)",
+      "nameAr": "دين ويتمان (الخالدون)",
       "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2e/Black_Knight_Character_Poster.jpg/revision/latest?cb=20231021144043",
       "species": "Human",
       "powers": [
@@ -3338,6 +3435,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "sunspot": [
     {
       "slug": "reignfire",
+      "group": "other",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Reignfire",
@@ -3387,6 +3485,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Sunspot (Age of Apocalypse)",
@@ -3440,6 +3539,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "x-men-97",
+      "group": "variant",
       "affiliation": [
         "X-Men"
       ],
@@ -3491,10 +3591,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Ultimate Sunspot",
-      "nameAr": "ألتيميت صنسبوت",
+      "nameAr": "صنسبوت ألتيميت",
       "image": "/art/sunspot-ultimate.jpg",
       "species": "Mutant",
       "powers": [
@@ -3540,6 +3641,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "days-of-future-past",
+      "group": "variant",
       "affiliation": [
         "X-Men",
         "X-Men: Fox films"
@@ -3598,6 +3700,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "the-new-mutants",
+      "group": "variant",
       "affiliation": [
         "New Mutants",
         "New Mutants: 2020 film"
@@ -3652,6 +3755,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "evolution",
+      "group": "variant",
       "affiliation": [
         "New Mutants",
         "X-Men"
@@ -3708,6 +3812,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "spider-man-2099": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Miguel O'Hara of the comics",
@@ -3757,6 +3862,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "shattered-dimensions",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Spider-Man 2099 (Shattered Dimensions)",
@@ -3806,6 +3912,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "poison",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Poison",
@@ -3855,6 +3962,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate-spider-man",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Spider-Man 2099 (Ultimate Spider-Man series)",
@@ -3906,6 +4014,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "timestorm",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Spider-Man 2099 (Timestorm)",
@@ -3957,6 +4066,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "x-23": [
     {
       "slug": "wolverine",
+      "group": "form",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Laura Kinney, the Wolverine",
@@ -3997,6 +4107,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "logan",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Laura (Logan)",
@@ -4041,6 +4152,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "the-mandarin": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "The Mandarin of the comics",
@@ -4098,6 +4210,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "taskmaster": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [],
       "category": "antivillain",
       "nameEn": "Tony Masters, Taskmaster",
@@ -4155,6 +4268,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "ulysses-klaue": [
     {
       "slug": "klaw",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Klaw, Master of Sound",
@@ -4218,6 +4332,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "mordo": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Baron Mordo of the comics",
@@ -4273,6 +4388,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "valkyrie": [
     {
       "slug": "brunnhilde",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Brunnhilde of the comics",
@@ -4319,6 +4435,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "nate-grey": [
     {
       "slug": "age-of-x-man",
+      "group": "form",
       "affiliation": [],
       "category": "antivillain",
       "nameEn": "Nate Grey (Age of X-Man)",
@@ -4374,6 +4491,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "love": [
     {
       "slug": "mortal",
+      "group": "form",
       "affiliation": [],
       "category": "supporting",
       "nameEn": "Love, before Eternity",
@@ -4415,6 +4533,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "modok": [
     {
       "slug": "quantumania",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "MODOK (Quantumania)",
@@ -4470,6 +4589,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "animated-series",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "MODOK (2021 series)",
@@ -4517,6 +4637,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "superior",
+      "group": "other",
       "affiliation": [
         "Avengers",
         "Secret Avengers",
@@ -4578,6 +4699,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "brodok",
+      "group": "other",
       "affiliation": [],
       "category": "villain",
       "nameEn": "BRODOK",
@@ -4637,6 +4759,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "the-leader": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "The Leader of the comics",
@@ -4681,6 +4804,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "immortal-hulk",
+      "group": "variant-form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "The Leader (Immortal Hulk)",
@@ -4729,6 +4853,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "quake": [
     {
       "slug": "comics",
+      "group": "variant",
       "affiliation": [
         "S.H.I.E.L.D.",
         "Secret Warriors",
@@ -4775,13 +4900,14 @@ const drafts: Record<string, VersionDraft[]> = {
   "enchantress": [
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [
         "Asgard",
         "Magic"
       ],
       "category": "villain",
       "nameEn": "Enchantress (Ultimate)",
-      "nameAr": "ألتيميت الساحرة",
+      "nameAr": "الساحرة ألتيميت",
       "image": "/art/enchantress-ultimate.jpg",
       "species": "Asgardian",
       "powers": [
@@ -4820,6 +4946,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "lady-deathstrike": [
     {
       "slug": "x2",
+      "group": "variant",
       "affiliation": [
         "Weapon X"
       ],
@@ -4865,6 +4992,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "betty-ross": [
     {
       "slug": "red-she-hulk",
+      "group": "form",
       "affiliation": [
         "Hulks",
         "Defenders"
@@ -4914,6 +5042,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "red-harpy",
+      "group": "form",
       "affiliation": [
         "Hulks"
       ],
@@ -4963,6 +5092,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "abomination": [
     {
       "slug": "she-hulk-series",
+      "group": "form",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Emil Blonsky (She-Hulk series)",
@@ -5008,6 +5138,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "angela": [
     {
       "slug": "queen-of-hel",
+      "group": "form",
       "affiliation": [
         "Asgard"
       ],
@@ -5054,6 +5185,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "queen-of-heven",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Angela, Queen of Heven",
@@ -5092,6 +5224,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "witch-hunter",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Witch Hunter Angela",
@@ -5132,6 +5265,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "dracula": [
     {
       "slug": "blade-trinity",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Drake (Blade: Trinity)",
@@ -5176,6 +5310,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "marvel-rivals",
+      "group": "variant",
       "affiliation": [
         "Magic"
       ],
@@ -5224,6 +5359,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mutant-x",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Dracula (Mutant X)",
@@ -5265,6 +5401,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "the-hood": [
     {
       "slug": "dormammu",
+      "group": "form",
       "affiliation": [
         "Magic"
       ],
@@ -5313,6 +5450,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infinity-gems",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "The Hood with the Infinity Gems",
@@ -5358,6 +5496,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ghost-rider",
+      "group": "form",
       "affiliation": [
         "Magic"
       ],
@@ -5399,6 +5538,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "marvel-rivals",
+      "group": "variant",
       "affiliation": [
         "Magic"
       ],
@@ -5446,6 +5586,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "luna-snow": [
     {
       "slug": "marvel-rivals",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Luna Snow of Marvel Rivals",
@@ -5492,6 +5633,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "white-fox": [
     {
       "slug": "marvel-rivals",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "White Fox of Marvel Rivals",
@@ -5537,6 +5679,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "rocket": [
     {
       "slug": "marvel-rivals",
+      "group": "variant",
       "affiliation": [
         "Guardians of the Galaxy"
       ],
@@ -5577,6 +5720,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "mantis": [
     {
       "slug": "celestial-madonna",
+      "group": "variant",
       "affiliation": [
         "Avengers"
       ],
@@ -5631,6 +5775,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "jubilee": [
     {
       "slug": "vampire",
+      "group": "form",
       "affiliation": [
         "X-Men"
       ],
@@ -5678,6 +5823,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "wondra",
+      "group": "form",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Wondra",
@@ -5718,6 +5864,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "affiliation": [
         "X-Men"
       ],
@@ -5765,6 +5912,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "cloak": [
     {
       "slug": "lightforce",
+      "group": "form",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Cloak of Light",
@@ -5805,10 +5953,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Cloak (Ultimate)",
-      "nameAr": "كلوك (ألتيمت)",
+      "nameAr": "كلوك ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/83/Tyrone_Johnson_%28Earth-1610%29_from_Ultimate_Comics_Spider-Man_Vol_1_24_002.jpg/revision/latest?cb=20130619205156",
       "species": "Enhanced human",
       "powers": [
@@ -5847,6 +5996,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "dagger": [
     {
       "slug": "darkforce",
+      "group": "form",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Dagger of Darkness",
@@ -5887,10 +6037,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Dagger (Ultimate)",
-      "nameAr": "داغر (ألتيمت)",
+      "nameAr": "داغر ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/cd/Tandy_Bowen_%28Earth-1610%29_from_All-New_Ultimates_Vol_1_1_001.jpg/revision/latest?cb=20190810222902",
       "species": "Enhanced human",
       "powers": [
@@ -5929,6 +6080,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "elsa-bloodstone": [
     {
       "slug": "nextwave",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Elsa Bloodstone (Nextwave)",
@@ -5968,6 +6120,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "marvel-rivals",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Elsa Bloodstone of Marvel Rivals",
@@ -6013,6 +6166,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "jeff-the-land-shark": [
     {
       "slug": "venom",
+      "group": "form",
       "affiliation": [
         "Kind: Animal"
       ],
@@ -6055,6 +6209,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "marvel-rivals",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Jeff of Marvel Rivals",
@@ -6097,6 +6252,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "peni-parker": [
     {
       "slug": "spider-verse",
+      "group": "variant",
       "affiliation": [
         "Spider-Society",
         "Spider-Society: Across the Spider-Verse"
@@ -6146,6 +6302,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "marvel-rivals",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Peni Parker of Marvel Rivals",
@@ -6191,6 +6348,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "devil-dinosaur": [
     {
       "slug": "phoenix",
+      "group": "form",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Phoenix Devil Dinosaur",
@@ -6232,16 +6390,19 @@ const drafts: Record<string, VersionDraft[]> = {
   "captain-america-sam-wilson": [
     {
       "slug": "falcon",
+      "group": "form",
       "existing": "falcon"
     },
   ],
   "falcon": [
     {
       "slug": "captain-america-sam-wilson",
+      "group": "form",
       "existing": "captain-america-sam-wilson"
     },
     {
       "slug": "comics",
+      "group": "variant",
       "nameEn": "The Falcon of the comics",
       "nameAr": "فالكون القصص المصوّرة",
       "image": "/art/falcon-classic.jpg",
@@ -6284,12 +6445,14 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "falcon-joaquin-torres",
+      "group": "other",
       "existing": "falcon-joaquin-torres"
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "nameEn": "Ultimate Falcon",
-      "nameAr": "ألتيميت فالكون",
+      "nameAr": "فالكون ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c3/Ultimate_Comics_Ultimates_Vol_1_7_Textless.jpg/revision/latest?cb=20111116175555",
       "category": "hero",
       "species": "Human",
@@ -6339,10 +6502,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "black-widow": [
     {
       "slug": "yelena-belova",
+      "group": "other",
       "existing": "yelena-belova"
     },
     {
       "slug": "what-if",
+      "group": "variant",
       "nameEn": "Black Widow, the Last Survivor",
       "nameAr": "الأرملة السوداء، آخر الناجين",
       "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5d/Black_Widow_-_Age_of_Ultron_Infobox.png/revision/latest?cb=20210801231312",
@@ -6384,8 +6549,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "nameEn": "Ultimate Black Widow",
-      "nameAr": "ألتيميت الأرملة السوداء",
+      "nameAr": "الأرملة السوداء ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f1/Ultimates_Vol_1_7_Textless.jpg/revision/latest?cb=20061218141358",
       "category": "villain",
       "species": "Enhanced human",
@@ -6420,6 +6586,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "venom",
+      "group": "form",
       "nameEn": "Black Widow and Sliver",
       "nameAr": "الأرملة السوداء وسليفر",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e4/Black_Widow_Venomous_Vol_1_1_Black_Widow_Virgin_Variant.jpg/revision/latest?cb=20240801175645",
@@ -6460,6 +6627,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "worthy",
+      "group": "variant",
       "nameEn": "Black Widow, Goddess of Thunder",
       "nameAr": "الأرملة السوداء، إلهة الرعد",
       "image": "/art/widow-thunder.jpg",
@@ -6517,6 +6685,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "space-stone",
+      "group": "form",
       "nameEn": "Black Widow with the Space Stone",
       "nameAr": "الأرملة السوداء وحجر الفضاء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/19/Infinity_Countdown_Black_Widow_Vol_1_1_Textless.jpg/revision/latest?cb=20180320200715",
@@ -6562,6 +6731,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "claire-voyant",
+      "group": "other",
       "nameEn": "The First Black Widow (Claire Voyant)",
       "nameAr": "الأرملة السوداء الأولى (كلير فويانت)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a3/Twelve_Vol_1_8_Textless.jpg/revision/latest?cb=20171012185500",
@@ -6604,12 +6774,14 @@ const drafts: Record<string, VersionDraft[]> = {
   "janet-van-dyne": [
     {
       "slug": "wasp",
+      "group": "other",
       "existing": "wasp"
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "nameEn": "Ultimate Wasp",
-      "nameAr": "ألتيميت واسب",
+      "nameAr": "واسب ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/06/Janet_Van_Dyne_%28Earth-1610%29_from_Ultimate_Power_Vol_1_6_Textless_Cover.png/revision/latest?cb=20230902192225",
       "category": "hero",
       "species": "Mutant",
@@ -6661,6 +6833,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "group": "variant",
       "nameEn": "Zombie Wasp",
       "nameAr": "واسب الزومبي",
       "image": "/art/janet-zombie.jpg",
@@ -6703,8 +6876,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate-universe",
+      "group": "variant",
       "nameEn": "Wasp of the Ultimate Universe",
-      "nameAr": "واسب الكون الألتيميت",
+      "nameAr": "واسب (عالم ألتيميت)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bd/Ultimate_Endgame_Vol_1_1_Lozano_Variant_Textless.jpg/revision/latest?cb=20251230055937",
       "category": "hero",
       "species": "Human",
@@ -6754,10 +6928,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "wasp": [
     {
       "slug": "janet-van-dyne",
+      "group": "other",
       "existing": "janet-van-dyne"
     },
     {
       "slug": "nadia",
+      "group": "other",
       "nameEn": "Nadia, the Unstoppable Wasp",
       "nameAr": "ناديا، واسب التي لا تُوقف",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4a/Unstoppable_Wasp_Vol_1_1_Torque_Variant_Textless.jpg/revision/latest?cb=20161019052601",
@@ -6800,6 +6976,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "group": "variant",
       "nameEn": "Zombie Wasp (What If...?)",
       "nameAr": "واسب الزومبي (ماذا لو...؟)",
       "image": "/art/wasp-zombies.jpg",
@@ -6853,6 +7030,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "red-queen",
+      "group": "variant",
       "nameEn": "Red Queen (Hope Pym)",
       "nameAr": "الملكة الحمراء (هوب بيم)",
       "image": "/art/wasp-red-queen.jpg",
@@ -6895,10 +7073,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "ant-man": [
     {
       "slug": "hank-pym",
+      "group": "other",
       "existing": "hank-pym"
     },
     {
       "slug": "head-in-a-jar",
+      "group": "variant",
       "nameEn": "Scott Lang, Head in a Jar",
       "nameAr": "سكوت لانغ، الرأس في الجرّة",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/35/Scott_Lang_%28Earth-89521%29_from_What_If...%3F_%28animated_series%29_Season_1_5_001.jpg/revision/latest?cb=20210909161139",
@@ -6958,6 +7138,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "eric-ogrady",
+      "group": "other",
       "nameEn": "Eric O'Grady, the Irredeemable Ant-Man",
       "nameAr": "إريك أوغريدي، أنت مان الذي لا أمل فيه",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/21/Irredeemable_Ant-Man_Vol_1_2_Textless.jpg/revision/latest?cb=20070727042113",
@@ -7011,6 +7192,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "nameEn": "Ultimate Giant-Man (Scott Lang)",
       "nameAr": "جاينت مان ألتيميت (سكوت لانغ)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/09/Scott_Lang_%28Earth-1610%29_from_Ultimate_Avengers_vs._New_Ultimates_Vol_1_3.jpg/revision/latest?cb=20110617193026",
@@ -7062,6 +7244,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "mary-jane-watson": [
     {
       "slug": "kirsten-dunst",
+      "group": "variant",
       "nameEn": "Mary Jane (Kirsten Dunst)",
       "nameAr": "ماري جين (كيرستن دانست)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/de/Mary_Jane_Watson_%28Earth-96283%29_from_Spider-Man_%282002_film%29_0001.jpg/revision/latest?cb=20080522041449",
@@ -7119,6 +7302,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "venom",
+      "group": "form",
       "nameEn": "Venom (Mary Jane)",
       "nameAr": "فينوم (ماري جين)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f7/All-New_Venom_Vol_1_1_Platt_Virgin_Variant.jpg/revision/latest?cb=20241202041026",
@@ -7176,6 +7360,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "jackpot",
+      "group": "form",
       "nameEn": "Jackpot",
       "nameAr": "جاكبوت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9b/Jackpot_and_Black_Cat_Vol_1_1_Jackpot_Virgin_Variant.jpg/revision/latest?cb=20240328071732",
@@ -7225,6 +7410,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "spinneret",
+      "group": "variant",
       "nameEn": "Spinneret",
       "nameAr": "سبينيريت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d5/Amazing_Spider-Man_Renew_Your_Vows_Vol_2_2_Textless.jpg/revision/latest?cb=20160921031522",
@@ -7277,6 +7463,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "carnage",
+      "group": "variant",
       "nameEn": "Carnage (Mary Jane of Earth-65)",
       "nameAr": "كارنيج (ماري جين الأرض-65)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ec/King_in_Black_Gwenom_vs_Carnage_Vol_1_1_KRS_Comics_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20210225234351",
@@ -7326,6 +7513,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "iron-spider",
+      "group": "form",
       "nameEn": "Iron Spider (Mary Jane)",
       "nameAr": "آيرون سبايدر (ماري جين)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/be/Amazing_Spider-Man_Vol_4_15_Textless.jpg/revision/latest?cb=20160330173439",
@@ -7375,6 +7563,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "scream",
+      "group": "variant",
       "nameEn": "Scream (Marvel's Spider-Man 2)",
       "nameAr": "سكريم (مارفل سبايدر مان 2)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/fc/Mary_Jane_Watson_%28Earth-1048%29_and_Scream_%28Symbiote%29_%28Earth-1048%29_from_Marvel%27s_Spider-Man_2_004.jpg/revision/latest?cb=20231224182911",
@@ -7424,6 +7613,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "spider-woman",
+      "group": "variant",
       "nameEn": "Spider-Woman (animated)",
       "nameAr": "المرأة العنكبوت (الرسوم المتحركة)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/84/Mary_Jane_Watson_%28Earth-12041%29_and_Carnage_%28Symbiote%29_%28Earth-12041%29_from_Ultimate_Spider-Man_%28animated_series%29_Season_4_22_002.jpg/revision/latest?cb=20231028145108",
@@ -7475,8 +7665,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "nameEn": "Ultimate Mary Jane",
-      "nameAr": "ألتيميت ماري جين",
+      "nameAr": "ماري جين ألتيميت",
       "image": "/art/mary-jane-ultimate.jpg",
       "category": "supporting",
       "species": "Human mutate",
@@ -7522,6 +7713,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "harry-osborn": [
     {
       "slug": "green-goblin",
+      "group": "variant",
       "nameEn": "Green Goblin (Harry Osborn)",
       "nameAr": "الغرين غوبلن (هاري أوزبورن)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/48/Amazing_Spider-Man_Vol_5_76_Marvel_Masterpieces_Variant_Textless.jpg/revision/latest?cb=20220405011735",
@@ -7562,6 +7754,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "venom",
+      "group": "variant",
       "nameEn": "Venom (Marvel's Spider-Man 2)",
       "nameAr": "فينوم (مارفل سبايدر مان 2)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/5b/Harold_Osborn_%28Earth-1048%29_and_Venom_%28Symbiote%29_%28Earth-1048%29_from_Marvel%27s_Spider-Man_2_%28video_game%29_006.jpg/revision/latest?cb=20231030103426",
@@ -7602,6 +7795,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "dane-dehaan",
+      "group": "variant",
       "nameEn": "Green Goblin (Dane DeHaan)",
       "nameAr": "الغرين غوبلن (دين ديهان)",
       "image": "/art/harry-green-goblin-film.jpg",
@@ -7646,6 +7840,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate-universe",
+      "group": "variant",
       "nameEn": "Green Goblin (Ultimate Universe)",
       "nameAr": "الغرين غوبلن (عالم ألتيميت)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/61/Amazing_Spider-Man_Spider-Versity_Vol_1_1_Ultimate_Farewell_Variant_Textless.jpg/revision/latest?cb=20260321225603",
@@ -7688,8 +7883,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "hobgoblin",
+      "group": "variant",
       "nameEn": "Ultimate Hobgoblin",
-      "nameAr": "ألتيميت هوبغوبلن",
+      "nameAr": "هوبغوبلن ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2d/Ultimate_Spider-Man_Vol_1_77_Textless.jpg/revision/latest?cb=20060215033550",
       "category": "antivillain",
       "species": "Human mutate",
@@ -7728,6 +7924,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "american-son",
+      "group": "variant-form",
       "nameEn": "American Son",
       "nameAr": "الابن الأمريكي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b7/Amazing_Spider-Man_Vol_2_599_Textless.jpg/revision/latest?cb=20091022171930",
@@ -7764,6 +7961,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "patrioteer",
+      "group": "variant",
       "nameEn": "Patrioteer (animated)",
       "nameAr": "باتريوتير (الرسوم المتحركة)",
       "image": "/art/harry-patrioteer.jpg",
@@ -7805,6 +8003,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "earth-65",
+      "group": "variant",
       "nameEn": "Green Goblin (Earth-65)",
       "nameAr": "الغرين غوبلن (الأرض-65)",
       "image": "/art/harry-lizard-goblin.jpg",
@@ -7843,6 +8042,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "gwen-stacy": [
     {
       "slug": "gwenom",
+      "group": "form",
       "nameEn": "Gwenom",
       "nameAr": "غوينوم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/87/Spider-Gwen_Vol_2_29_Textless.jpg/revision/latest?cb=20171121231523",
@@ -7904,6 +8104,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "original",
+      "group": "variant",
       "nameEn": "Gwen Stacy (the original)",
       "nameAr": "غوين ستايسي (الأصلية)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e7/Symbiote_Spider-Man_Vol_1_1_Artgerm_Virgin_Variant.jpg/revision/latest?cb=20190125221031",
@@ -7961,6 +8162,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "emma-stone",
+      "group": "variant",
       "nameEn": "Gwen Stacy (Emma Stone)",
       "nameAr": "غوين ستايسي (إيما ستون)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d5/Gwendolyne_Stacy_%28Earth-120703%29_from_The_Amazing_Spider-Man_%282012_film%29_003.jpg/revision/latest?cb=20120525002037",
@@ -8017,10 +8219,12 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "gwenpool",
+      "group": "other",
       "existing": "gwenpool"
     },
     {
       "slug": "carnage",
+      "group": "variant",
       "nameEn": "Carnage Gwen (Ultimate)",
       "nameAr": "غوين كارنيج (ألتيميت)",
       "image": "/art/gwen-carnage.jpg",
@@ -8061,6 +8265,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "thorgwen",
+      "group": "form",
       "nameEn": "Thorgwen",
       "nameAr": "ثورغوين",
       "image": "/art/gwen-thorgwen.jpg",
@@ -8108,6 +8313,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "green-goblin",
+      "group": "variant",
       "nameEn": "Green Goblin Gwen",
       "nameAr": "غوين الغرين غوبلن",
       "image": "/art/gwen-green-goblin.jpg",
@@ -8157,6 +8363,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "nightbird",
+      "group": "variant",
       "nameEn": "Nightbird",
       "nameAr": "نايتبيرد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c3/Heroes_Reborn_Night-Gwen_Vol_1_1_Black_Flag_Comics_and_KRS_Comics_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20210609195319",
@@ -8206,6 +8413,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "captain-america",
+      "group": "form",
       "nameEn": "Captain America Gwen",
       "nameAr": "غوين كابتن أمريكا",
       "image": "/art/gwen-captain-america.jpg",
@@ -8242,6 +8450,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "wolverine",
+      "group": "form",
       "nameEn": "Wolverine Gwen",
       "nameAr": "غوين وولفرين",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Spider-Gwen_Gwenverse_Vol_1_1_616_Comics_Comics_Elite_and_Comic_Kingdom_Creative_Exclusive_Virgin_Variant.jpg/revision/latest?cb=20220211202605",
@@ -8278,6 +8487,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mysterio",
+      "group": "variant",
       "nameEn": "Mysterio (Ultimate Universe)",
       "nameAr": "ميستيريو (عالم ألتيميت)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/58/Ultimate_Spider-Man_Vol_3_16_Ultimate_Special_Variant_Textless.jpg/revision/latest?cb=20250504155743",
@@ -8324,10 +8534,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "hawkeye": [
     {
       "slug": "kate-bishop",
+      "group": "other",
       "existing": "kate-bishop"
     },
     {
       "slug": "ronin",
+      "group": "form",
       "affiliation": [
         "Avengers",
         "New Avengers"
@@ -8370,9 +8582,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "old-man-hawkeye",
+      "group": "variant",
       "category": "antihero",
       "nameEn": "Old Man Hawkeye",
-      "nameAr": "العجوز هوك آي",
+      "nameAr": "هوك آي العجوز",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/db/Old_Man_Hawkeye_Vol_1_1_Textless.jpg/revision/latest?cb=20171017215631",
       "species": "Human",
       "powers": [
@@ -8419,8 +8632,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "nameEn": "Ultimate Hawkeye",
-      "nameAr": "ألتيميت هوك آي",
+      "nameAr": "هوك آي ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/28/Ultimate_Hawkeye_Vol_1_1_Textless.jpg/revision/latest?cb=20110615021522",
       "category": "antihero",
       "species": "Enhanced human",
@@ -8459,6 +8673,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "what-if",
+      "group": "variant",
       "nameEn": "Hawkeye, Last of the Avengers",
       "nameAr": "هوك آي، آخر المنتقمين",
       "image": "/art/hawkeye-what-if.jpg",
@@ -8499,6 +8714,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "goliath",
+      "group": "form",
       "affiliation": ["Avengers"],
       "nameEn": "Goliath",
       "nameAr": "غولاياث",
@@ -8540,6 +8756,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "charli-ramsey",
+      "group": "other",
       "nameEn": "Hawkeye (Charli Ramsey)",
       "nameAr": "هوك آي (تشارلي رامزي)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/26/Ultimates_Vol_3_5_Ultimate_Special_Variant_Textless.jpg/revision/latest?cb=20241106210107",
@@ -8585,6 +8802,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "group": "variant",
       "nameEn": "Zombie Hawkeye",
       "nameAr": "هوك آي الزومبي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b5/Clinton_Barton_%28Earth-2149%29_from_Marvel_Zombies_2_Vol_1_2_0001.jpg/revision/latest?cb=20200101225509",
@@ -8640,6 +8858,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "loki-controlled",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Hawkeye (Under Loki's Control)",
@@ -8685,6 +8904,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "green-goblin": [
     {
       "slug": "iron-patriot",
+      "group": "form",
       "nameEn": "Iron Patriot",
       "nameAr": "آيرون باتريوت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/94/Norman_Osborn_%28Iron_Patriot%29_%28Earth-78149%29_from_Marvel_Strike_Force_003.jpg/revision/latest?cb=20260531235256",
@@ -8737,6 +8957,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "red-goblin",
+      "group": "form",
       "nameEn": "Red Goblin",
       "nameAr": "الريد غوبلن",
       "image": "/art/red-goblin.jpg",
@@ -8778,8 +8999,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "nameEn": "Ultimate Green Goblin",
-      "nameAr": "ألتيميت الغرين غوبلن",
+      "nameAr": "الغرين غوبلن ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/14/Ultimate_Spider-Man_Vol_1_113_Textless.jpg/revision/latest?cb=20260711154629",
       "category": "villain",
       "species": "Human mutate",
@@ -8820,6 +9042,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "gold-goblin",
+      "group": "form",
       "category": "hero",
       "nameEn": "Gold Goblin",
       "nameAr": "الغولد غوبلن",
@@ -8865,6 +9088,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "goblin-king",
+      "group": "form",
       "nameEn": "Goblin King",
       "nameAr": "ملك الغوبلن",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/10/Superior_Spider-Man_Vol_1_28_Textless.jpg/revision/latest?cb=20131115012847",
@@ -8922,6 +9146,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "noir",
+      "group": "variant",
       "nameEn": "The Goblin (Noir)",
       "nameAr": "الغوبلن (نوار)",
       "image": "/art/norman-noir.jpg",
@@ -8975,6 +9200,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "spider-man",
+      "group": "variant",
       "nameEn": "Spider-Man (Norman Osborn)",
       "nameAr": "سبايدر مان (نورمان أوزبورن)",
       "image": "/art/norman-spider-man.jpg",
@@ -9024,6 +9250,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "spider-goblin",
+      "group": "variant",
       "nameEn": "Spider-Goblin (animated)",
       "nameAr": "سبايدر غوبلن (الرسوم المتحركة)",
       "image": "/art/norman-spider-goblin.jpg",
@@ -9066,6 +9293,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "super-adaptoid",
+      "group": "form",
       "nameEn": "Super-Adaptoid Norman",
       "nameAr": "نورمان السوبر أدابتويد",
       "image": "/art/norman-super-adaptoid.jpg",
@@ -9115,6 +9343,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "spider-norman",
+      "group": "variant",
       "nameEn": "Spider-Norman",
       "nameAr": "سبايدر نورمان",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6d/Edge_of_Spider-Geddon_Vol_1_4_Hamner_Variant_Textless.jpg/revision/latest?cb=20180922210549",
@@ -9157,6 +9386,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "doctor-octopus": [
     {
       "slug": "superior-spider-man",
+      "group": "form",
       "category": "antihero",
       "nameEn": "The Superior Spider-Man",
       "nameAr": "سبايدر مان المتفوّق",
@@ -9216,6 +9446,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "spider-man-2",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Doctor Octopus (Spider-Man 2)",
       "nameAr": "دكتور أوكتوبوس (سبايدر مان 2)",
@@ -9263,6 +9494,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "olivia-octavius",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Olivia Octavius",
       "nameAr": "أوليفيا أوكتافيوس",
@@ -9305,6 +9537,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "marvels-spider-man",
+      "group": "variant",
       "affiliation": [
         "Sinister Six"
       ],
@@ -9351,6 +9584,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "superior-octopus",
+      "group": "form",
       "affiliation": [
         "HYDRA"
       ],
@@ -9398,6 +9632,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [
         "Sinister Six"
       ],
@@ -9444,6 +9679,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "lady-octopus",
+      "group": "other",
       "affiliation": [
         "Sinister Syndicate"
       ],
@@ -9490,10 +9726,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate-universe",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Otto Octavius (new Ultimate Universe)",
-      "nameAr": "أوتو أوكتافيوس (كون ألتيميت الجديد)",
+      "nameAr": "أوتو أوكتافيوس (عالم ألتيميت)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b3/Otto_Octavius_%28Earth-6160%29_from_Ultimate_Spider-Man_Vol_3_9_001.jpg/revision/latest?cb=20240925031017",
       "species": "Human mutate",
       "powers": [
@@ -9537,6 +9774,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "invisible-woman": [
     {
       "slug": "malice",
+      "group": "form",
       "category": "villain",
       "nameEn": "Malice",
       "nameAr": "ماليس",
@@ -9588,10 +9826,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Ultimate Invisible Woman",
-      "nameAr": "ألتيميت المرأة الخفية",
+      "nameAr": "المرأة الخفية ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/1d/Ultimate_Fantastic_Four_Vol_1_9_Textless.jpg/revision/latest?cb=20070407174743",
       "species": "Human mutate",
       "powers": [
@@ -9630,6 +9869,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "human-torch": [
     {
       "slug": "light-brigade",
+      "group": "form",
       "affiliation": [
         "Fantastic Four",
         "Fantastic Four: Family",
@@ -9694,10 +9934,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Ultimate Human Torch",
-      "nameAr": "ألتيميت الشعلة البشرية",
+      "nameAr": "الشعلة البشرية ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/87/Ultimate_Comics_X-Men_Vol_1_2_Textless.jpg/revision/latest?cb=20110725231241",
       "species": "Human mutate",
       "powers": [
@@ -9736,6 +9977,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "the-thing": [
     {
       "slug": "angrir",
+      "group": "form",
       "category": "villain",
       "nameEn": "Angrir, Breaker of Souls",
       "nameAr": "أنغرير، محطّم الأرواح",
@@ -9789,10 +10031,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Ultimate Thing",
-      "nameAr": "ألتيميت ثينغ",
+      "nameAr": "ثينغ ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f8/Benjamin_Grimm_%28Earth-1610%29_from_Ultimate_Doom_Vol_1_4_001.jpg/revision/latest?cb=20110325025340",
       "species": "Human mutate",
       "powers": [
@@ -9831,10 +10074,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "hank-pym": [
     {
       "slug": "ant-man",
+      "group": "other",
       "existing": "ant-man"
     },
     {
       "slug": "giant-man",
+      "group": "form",
       "nameEn": "Giant-Man",
       "nameAr": "جاينت مان",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/25/Avengers_Academy_Vol_1_7_Textless.jpg/revision/latest?cb=20191109193842",
@@ -9890,6 +10135,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "yellowjacket",
+      "group": "form",
       "nameEn": "Yellowjacket (Hank Pym)",
       "nameAr": "يلوجاكيت (هانك بيم)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ac/Superior_Avengers_Vol_1_2_Timeless_Variant.jpg/revision/latest?cb=20250521154518",
@@ -9943,6 +10189,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "what-if-yellowjacket",
+      "group": "variant",
       "category": "villain",
       "nameEn": "Yellowjacket (What If...?)",
       "nameAr": "يلوجاكيت (ماذا لو...؟)",
@@ -9985,6 +10232,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "group": "variant",
       "nameEn": "Zombie Giant-Man",
       "nameAr": "جاينت مان الزومبي",
       "image": "/art/hank-zombie.jpg",
@@ -10027,8 +10275,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "nameEn": "Ultimate Hank Pym",
-      "nameAr": "ألتيميت هانك بيم",
+      "nameAr": "هانك بيم ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c6/Henry_Pym_%28Earth-1610%29_from_Ultimates_Vol_1_3_001.jpg/revision/latest?cb=20260102230635",
       "category": "antivillain",
       "species": "Human",
@@ -10067,6 +10316,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "wasp",
+      "group": "form",
       "nameEn": "The Wasp (Hank Pym)",
       "nameAr": "واسب (هانك بيم)",
       "image": "/art/hank-wasp.jpg",
@@ -10118,6 +10368,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "skrull",
+      "group": "other",
       "affiliation": [
         "Skrull"
       ],
@@ -10171,6 +10422,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "beast": [
     {
       "slug": "dark-beast",
+      "group": "variant",
       "category": "villain",
       "nameEn": "Dark Beast",
       "nameAr": "دارك بيست",
@@ -10228,6 +10480,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "nightcrawler": [
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "category": "antihero",
       "nameEn": "Nightcrawler (Age of Apocalypse)",
       "nameAr": "نايت كرولر (عصر أبوكاليبس)",
@@ -10282,6 +10535,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "angel": [
     {
       "slug": "archangel",
+      "group": "form",
       "category": "antihero",
       "nameEn": "Archangel",
       "nameAr": "أركانجل",
@@ -10347,6 +10601,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "dark-angel",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Dark Angel",
@@ -10394,6 +10649,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "gambit": [
     {
       "slug": "death",
+      "group": "form",
       "category": "villain",
       "nameEn": "Gambit, Horseman of Death",
       "nameAr": "غامبيت، فارس الموت",
@@ -10443,6 +10699,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "new-sun",
+      "group": "variant",
       "category": "villain",
       "nameEn": "New Sun",
       "nameAr": "نيو صن",
@@ -10485,6 +10742,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "nebula": [
     {
       "slug": "infinity-gauntlet",
+      "group": "form",
       "category": "villain",
       "nameEn": "Nebula with the Infinity Gauntlet",
       "nameAr": "نيبيولا بقفاز اللانهاية",
@@ -10538,6 +10796,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "nova-corps",
+      "group": "variant",
       "category": "hero",
       "nameEn": "Nebula of the Nova Corps",
       "nameAr": "نيبيولا من فيلق نوفا",
@@ -10602,6 +10861,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "blade": [
     {
       "slug": "blade-knight",
+      "group": "variant",
       "category": "hero",
       "nameEn": "Blade Knight",
       "nameAr": "بليد نايت",
@@ -10653,6 +10913,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "varnae",
+      "group": "form",
       "category": "villain",
       "nameEn": "Blade, possessed by Varnae",
       "nameAr": "بليد الذي سكنه فارنيه",
@@ -10712,6 +10973,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "nick-fury": [
     {
       "slug": "unseen",
+      "group": "form",
       "category": "antihero",
       "nameEn": "The Unseen",
       "nameAr": "غير المرئي",
@@ -10761,6 +11023,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "1602",
+      "group": "variant",
       "nameEn": "Sir Nicholas Fury (1602)",
       "nameAr": "السير نيكولاس فيوري (1602)",
       "image": "/art/nick-fury-1602.jpg",
@@ -10815,6 +11078,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "juggernaut": [
     {
       "slug": "kuurth",
+      "group": "form",
       "nameEn": "Kuurth, Breaker of Stone",
       "nameAr": "كورث، محطّم الحجر",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/33/Cain_Marko_%28Earth-616%29_and_Kuurth_%28Earth-616%29_from_Thunderbolts_Vol_2_158_001.png/revision/latest?cb=20200904211454",
@@ -10877,6 +11141,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "apocalypse": [
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Apocalypse (Age of Apocalypse)",
       "nameAr": "أبوكاليبس (عصر أبوكاليبس)",
@@ -10939,6 +11204,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "cable": [
     {
       "slug": "messiah",
+      "group": "form",
       "nameEn": "Cable, Saviour of Providence",
       "nameAr": "كايبل، مخلّص بروفيدنس",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3c/Cable_%26_Deadpool_Vol_1_10_Textless.jpg/revision/latest?cb=20071023022908",
@@ -10989,6 +11255,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "carnage": [
     {
       "slug": "dark-carnage",
+      "group": "form",
       "affiliation": ["Symbiotes"],
       "nameEn": "Dark Carnage",
       "nameAr": "دارك كارنيج",
@@ -11041,6 +11308,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "let-there-be-carnage",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Carnage (Let There Be Carnage)",
@@ -11090,6 +11358,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "psylocke": [
     {
       "slug": "captain-britain",
+      "group": "form",
       "affiliation": ["X-Force"],
       "nameEn": "Captain Britain",
       "nameAr": "كابتن بريطانيا",
@@ -11146,6 +11415,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "lady-mandarin",
+      "group": "form",
       "affiliation": [
         "The Hand"
       ],
@@ -11191,6 +11461,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "kitty-pryde": [
     {
       "slug": "captain-kate",
+      "group": "form",
       "nameEn": "Captain Kate Pryde",
       "nameAr": "الكابتن كيت برايد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0c/Katherine_Pryde_%28Earth-616%29_from_Marauders_Vol_1_12_002.jpg/revision/latest?cb=20200910214234",
@@ -11252,6 +11523,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "black-vortex",
+      "group": "form",
       "nameEn": "Cosmic Kitty Pryde",
       "nameAr": "كيتي برايد الكونية",
       "image": "/art/kitty-pryde-black-vortex.jpg",
@@ -11294,6 +11566,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "jane-foster": [
     {
       "slug": "human",
+      "group": "form",
       "affiliation": [],
       "category": "supporting",
       "nameEn": "Dr. Jane Foster",
@@ -11343,6 +11616,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "valkyrie",
+      "group": "form",
       "nameEn": "Valkyrie (Jane Foster)",
       "nameAr": "فالكيري (جين فوستر)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/dc/Valkyrie_Jane_Foster_Vol_1_1_Textless.jpg/revision/latest?cb=20190418233232",
@@ -11404,6 +11678,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "hercules": [
     {
       "slug": "chaos-war",
+      "group": "form",
       "affiliation": ["Gods"],
       "nameEn": "Hercules the Skyfather",
       "nameAr": "هرقل، سيّد الآلهة",
@@ -11462,6 +11737,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "sabretooth": [
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "category": "hero",
       "nameEn": "Sabretooth (Age of Apocalypse)",
       "nameAr": "سيبرتوث (عصر أبوكاليبس)",
@@ -11502,6 +11778,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "echo": [
     {
       "slug": "phoenix",
+      "group": "form",
       "category": "hero",
       "nameEn": "Echo, the Phoenix",
       "nameAr": "إيكو، العنقاء",
@@ -11561,6 +11838,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "gladiator": [
     {
       "slug": "majestor",
+      "group": "form",
       "nameEn": "Majestor Gladiator",
       "nameAr": "الماجستور غلاديتور",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/81/Kallark_%28Earth-616%29_from_War_of_Kings_Who_Will_Rule%3F_Vol_1_1_001.jpg/revision/latest?cb=20150105160205",
@@ -11611,6 +11889,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "x-men-animated",
+      "group": "variant",
       "nameEn": "Gladiator (X-Men '97)",
       "nameAr": "غلاديتور (إكس مِن '97)",
       "image": "/art/gladiator-x-men-97.jpg",
@@ -11664,6 +11943,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "group": "variant",
       "category": "villain",
       "nameEn": "Zombie Gladiator",
       "nameAr": "غلاديتور الزومبي",
@@ -11715,6 +11995,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "old-man-quill",
+      "group": "variant",
       "category": "villain",
       "nameEn": "Gladiator of the Universal Church",
       "nameAr": "غلاديتور، قائد الكنيسة الكونية",
@@ -11744,7 +12025,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "In the future of Old Man Quill, he and his Guard serve the Universal Church of Truth. He hunted an aged Star-Lord across a ruined Earth, was pulled into the timestream with him, and was wiped out there by the Ultimate Nullifier.",
-        "ar": "في مستقبل قصة «العجوز كويل» يخدم هو وحرسه كنيسة الحقيقة الكونية. طارد ستار لورد العجوز عبر أرض مدمّرة، ثم سُحب معه إلى مجرى الزمن، وهناك محاه ستار لورد بسلاح المُبطل الأقصى."
+        "ar": "في مستقبل قصة «كويل العجوز» يخدم هو وحرسه كنيسة الحقيقة الكونية. طارد ستار لورد العجوز عبر أرض مدمّرة، ثم سُحب معه إلى مجرى الزمن، وهناك محاه ستار لورد بسلاح المُبطل الأقصى."
       },
       "titles": [],
       "placement": {
@@ -11760,6 +12041,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "brood",
+      "group": "variant",
       "category": "villain",
       "nameEn": "Brood Gladiator",
       "nameAr": "غلاديتور البرود",
@@ -11809,6 +12091,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "hyperion": [
     {
       "slug": "king-hyperion",
+      "group": "variant",
       "category": "villain",
       "nameEn": "King Hyperion",
       "nameAr": "الملك هايبريون",
@@ -11862,6 +12145,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mark-milton",
+      "group": "variant",
       "nameEn": "Hyperion (Mark Milton)",
       "nameAr": "هايبريون (مارك ميلتون)",
       "image": "/art/hyperion-mark-milton.jpg",
@@ -11916,6 +12200,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "supreme-power",
+      "group": "variant",
       "category": "antihero",
       "nameEn": "Hyperion (Supreme Power)",
       "nameAr": "هايبريون (القوة العليا)",
@@ -11958,6 +12243,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "squadron-sinister",
+      "group": "other",
       "category": "villain",
       "nameEn": "Hyperion of the Squadron Sinister",
       "nameAr": "هايبريون من السرب الشرير",
@@ -12007,6 +12293,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "squadron-supreme-of-america",
+      "group": "other",
       "nameEn": "Hyperion of the Squadron Supreme of America",
       "nameAr": "هايبريون من السرب الأعلى الأمريكي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Mark_Milton_%28Mephisto%27s_Simulacrum%29_%28Earth-616%29_from_Avengers_Vol_8_18_002.jpg/revision/latest?cb=20200316040903",
@@ -12061,6 +12348,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "quasar": [
     {
       "slug": "avril-kincaid",
+      "group": "other",
       "nameEn": "Quasar (Avril Kincaid)",
       "nameAr": "كوازار (أفريل كينكيد)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/fe/Avril_Kincaid_%28Earth-616%29_from_Guardians_of_the_Galaxy_Vol_7_13_002.jpg/revision/latest?cb=20210829164744",
@@ -12113,6 +12401,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "avatar-of-infinity",
+      "group": "form",
       "nameEn": "Quasar, Avatar of Infinity",
       "nameAr": "كوازار، أفاتار اللانهاية",
       "image": "/art/quasar-infinity.jpg",
@@ -12167,6 +12456,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "marvel-man",
+      "group": "form",
       "nameEn": "Marvel Man (Wendell Vaughn)",
       "nameAr": "مارفل مان (ويندل فون)",
       "image": "/art/quasar-marvel-man.jpg",
@@ -12217,6 +12507,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "quantum-energy",
+      "group": "form",
       "nameEn": "Quasar, Living Quantum Energy",
       "nameAr": "كوازار، طاقة كمّية حيّة",
       "image": "/art/quasar-quantum.jpg",
@@ -12275,6 +12566,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "blue-marvel": [
     {
       "slug": "mighty-avengers",
+      "group": "form",
       "affiliation": ["Avengers"],
       "nameEn": "Blue Marvel of the Mighty Avengers",
       "nameAr": "بلو مارفل مع المنتقمين الأشدّاء",
@@ -12327,6 +12619,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "1962",
+      "group": "form",
       "nameEn": "Blue Marvel (1962)",
       "nameAr": "بلو مارفل (1962)",
       "image": "/art/blue-marvel-1962.jpg",
@@ -12370,10 +12663,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "captain-marvel-maria": [
     {
       "slug": "binary",
+      "group": "variant",
       "existing": "binary"
     },
     {
       "slug": "pilot",
+      "group": "variant",
       "nameEn": "Maria Rambeau",
       "nameAr": "ماريا رامبو",
       "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/27/Maria_Rambeau_Infobox.jpg/revision/latest?cb=20231025002315",
@@ -12420,6 +12715,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "monica-rambeau": [
     {
       "slug": "photon",
+      "group": "form",
       "affiliation": ["Avengers"],
       "nameEn": "Photon (Monica Rambeau)",
       "nameAr": "فوتون (مونيكا رامبو)",
@@ -12476,6 +12772,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "spectrum",
+      "group": "form",
       "affiliation": ["Avengers"],
       "nameEn": "Spectrum (Monica Rambeau)",
       "nameAr": "سبكتروم (مونيكا رامبو)",
@@ -12540,6 +12837,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "captain-marvel",
+      "group": "form",
       "affiliation": ["Avengers"],
       "nameEn": "Captain Marvel (Monica Rambeau)",
       "nameAr": "كابتن مارفل (مونيكا رامبو)",
@@ -12596,6 +12894,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "nextwave",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Monica Rambeau of Nextwave",
       "nameAr": "مونيكا رامبو من نكستويف",
@@ -12645,6 +12944,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "howard-the-duck": [
     {
       "slug": "film-1986",
+      "group": "variant",
       "nameEn": "Howard the Duck (1986 film)",
       "nameAr": "هوارد البطة (فيلم 1986)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/74/Howard_Duck_%28Earth-58470%29_from_Howard_the_Duck_%28film%29_002.jpg/revision/latest?cb=20201028034014",
@@ -12686,6 +12986,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "group": "variant",
       "category": "villain",
       "nameEn": "Zombie Howard",
       "nameAr": "هوارد الزومبي",
@@ -12733,6 +13034,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "iron-duck",
+      "group": "form",
       "nameEn": "Iron Duck",
       "nameAr": "البطة الحديدية",
       "image": "/art/iron-duck.jpg",
@@ -12781,6 +13083,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mouse",
+      "group": "form",
       "nameEn": "Howard the Mouse",
       "nameAr": "هوارد الفأر",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/36/Howard_the_Duck_Vol_3_1_Textless.jpg/revision/latest?cb=20251112141639",
@@ -12818,6 +13121,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "adam-warlock": [
     {
       "slug": "magus",
+      "group": "form",
       "affiliation": [
         "Magic"
       ],
@@ -12868,6 +13172,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infinity-gauntlet",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Adam Warlock with the Infinity Gauntlet",
       "nameAr": "آدم وارلوك بقفاز اللانهاية",
@@ -12919,6 +13224,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "beta-ray-bill": [
     {
       "slug": "twilight",
+      "group": "form",
       "affiliation": ["Asgard"],
       "nameEn": "Beta Ray Bill, wielder of Twilight",
       "nameAr": "بيتا راي بيل حامل سيف الغسق",
@@ -12964,9 +13270,10 @@ const drafts: Record<string, VersionDraft[]> = {
   "black-bolt": [
     {
       "slug": "earth-838",
+      "group": "variant",
       "affiliation": ["Illuminati (Earth-838)"],
       "nameEn": "Black Bolt of the Illuminati (Earth-838)",
-      "nameAr": "بلاك بولت من الإلوميناتي (الأرض-838)",
+      "nameAr": "بلاك بولت من المستنيرين (الأرض 838)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2b/Blackagar_Boltagon_%28Earth-838%29_from_Doctor_Strange_in_the_Multiverse_of_Madness_002.jpg/revision/latest?cb=20220908223821",
       "species": "Inhuman",
       "powers": [
@@ -12984,7 +13291,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "en": "Helped the Illuminati defeat their Thanos",
-          "ar": "ساعد الإلوميناتي على هزيمة ثانوس عالمهم"
+          "ar": "ساعد المستنيرون على هزيمة ثانوس عالمهم"
         },
         {
           "en": "King of the Inhumans, keeper of the Mists",
@@ -12997,7 +13304,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "In a universe where their own Strange read the Darkhold, the Inhuman king joined the Illuminati, helped them beat Thanos, and then carried out their sentence on Strange himself.",
-        "ar": "في كون قرأ فيه سترينج الخاص به كتاب الدارك هولد، انضم ملك اللابشر إلى الإلوميناتي، وساعدهم على هزيمة ثانوس، ثم نفّذ بنفسه حكمهم على سترينج."
+        "ar": "في كون قرأ فيه سترينج الخاص به كتاب الدارك هولد، انضم ملك اللابشر إلى المستنيرين، وساعدهم على هزيمة ثانوس، ثم نفّذ بنفسه حكمهم على سترينج."
       },
       "related": [
         {"id": "mordo", "kind": "ally"},
@@ -13014,6 +13321,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "prisoner",
+      "group": "form",
       "affiliation": ["Inhumans"],
       "nameEn": "Black Bolt, Prisoner of the Jailer",
       "nameAr": "بلاك بولت، سجين السجّان",
@@ -13057,6 +13365,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "skrull",
+      "group": "other",
       "affiliation": [
         "Skrull"
       ],
@@ -13114,18 +13423,22 @@ const drafts: Record<string, VersionDraft[]> = {
   "black-panther": [
     {
       "slug": "shuri",
+      "group": "other",
       "existing": "shuri"
     },
     {
       "slug": "star-lord-tchalla",
+      "group": "variant",
       "existing": "star-lord-tchalla"
     },
     {
       "slug": "killmonger",
+      "group": "other",
       "existing": "killmonger"
     },
     {
       "slug": "killmonger-what-if",
+      "group": "other",
       "nameEn": "Black Panther (Killmonger)",
       "nameAr": "بلاك بانثر (كيلمونجر)",
       "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/ba/Erik_Killmonger_-_Killmonger%27s_War_Infobox.png/revision/latest?cb=20231021045057",
@@ -13172,6 +13485,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "king-of-the-dead",
+      "group": "form",
       "affiliation": ["Avengers", "Wakandans", "Illuminati"],
       "nameEn": "T'Challa, King of the Dead",
       "nameAr": "تشالا، ملك الموتى",
@@ -13222,6 +13536,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infinity-gauntlet",
+      "group": "form",
       "nameEn": "Black Panther with the Infinity Gauntlet",
       "nameAr": "بلاك بانثر وقفاز اللانهاية",
       "image": "/art/panther-infinity-gauntlet.jpg",
@@ -13277,8 +13592,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate-universe",
+      "group": "variant",
       "nameEn": "Black Panther of the Ultimate Universe",
-      "nameAr": "بلاك بانثر الكون الألتيميت",
+      "nameAr": "بلاك بانثر (عالم ألتيميت)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c4/Ultimate_Black_Panther_Vol_1_15_Textless.jpg/revision/latest?cb=20250423173010",
       "category": "hero",
       "species": "Enhanced human",
@@ -13315,8 +13631,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "nameEn": "Ultimate Black Panther",
-      "nameAr": "ألتيميت بلاك بانثر",
+      "nameAr": "بلاك بانثر ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/53/T%27Challa_Udaku_%28Earth-1610%29_from_Ultimate_Captain_America_Annual_Vol_1_1_0005.jpg/revision/20220729214334",
       "category": "hero",
       "species": "Enhanced human",
@@ -13353,6 +13670,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "star-panther",
+      "group": "variant",
       "nameEn": "Star Panther",
       "nameAr": "ستار بانثر",
       "image": "/art/panther-star.jpg",
@@ -13402,6 +13720,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "group": "variant",
       "nameEn": "Zombie Black Panther",
       "nameAr": "بلاك بانثر الزومبي",
       "image": "/art/panther-zombie.jpg",
@@ -13456,14 +13775,17 @@ const drafts: Record<string, VersionDraft[]> = {
   "captain-america": [
     {
       "slug": "captain-america-sam-wilson",
+      "group": "other",
       "existing": "captain-america-sam-wilson"
     },
     {
       "slug": "captain-carter",
+      "group": "other",
       "existing": "captain-carter"
     },
     {
       "slug": "worthy",
+      "group": "form",
       "affiliation": ["Avengers (MCU)", "Super-soldiers"],
       "nameEn": "Captain America, Worthy of Mjolnir",
       "nameAr": "كابتن أمريكا حامل ميولنير",
@@ -13515,6 +13837,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "hydra-supreme",
+      "group": "form",
       "affiliation": [
         "HYDRA",
         "Super-soldiers",
@@ -13572,20 +13895,24 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "isaiah-bradley",
+      "group": "other",
       "existing": "isaiah-bradley"
     },
     {
       "slug": "john-walker",
+      "group": "other",
       "existing": "john-walker"
     },
     {
       "slug": "nomad",
+      "group": "form",
       "existing": "nomad"
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "nameEn": "Ultimate Captain America",
-      "nameAr": "ألتيميت كابتن أمريكا",
+      "nameAr": "كابتن أمريكا ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/dd/Ultimate_Captain_America_Vol_1_1_Textless.jpg/revision/latest?cb=20190806212158",
       "category": "hero",
       "species": "Enhanced human",
@@ -13624,6 +13951,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "group": "variant",
       "category": "villain",
       "nameEn": "Zombie Captain America",
       "nameAr": "كابتن أمريكا الزومبي",
@@ -13676,6 +14004,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "old-steve-mcu",
+      "group": "form",
       "affiliation": [
         "Avengers (MCU)",
         "Super-soldiers"
@@ -13717,6 +14046,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "old-man",
+      "group": "form",
       "nameEn": "Old Man Steve",
       "nameAr": "ستيف العجوز",
       "image": "/art/captain-america-old.jpg",
@@ -13756,6 +14086,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "cap-wolf",
+      "group": "form",
       "nameEn": "Cap-Wolf",
       "nameAr": "كاب وولف",
       "image": "/art/cap-wolf.jpg",
@@ -13800,6 +14131,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "hydra-stomper",
+      "group": "variant",
       "nameEn": "The Hydra Stomper",
       "nameAr": "ساحق هايدرا",
       "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/50/Hydra_Stomper_Infobox.jpg/revision/latest?cb=20231226155737",
@@ -13842,6 +14174,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "skrull",
+      "group": "other",
       "affiliation": [
         "Skrull"
       ],
@@ -13893,6 +14226,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "captain-carter": [
     {
       "slug": "illuminati",
+      "group": "variant",
       "affiliation": [
         "Illuminati (Earth-838)",
         "Super-soldiers"
@@ -13941,6 +14275,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infinity",
+      "group": "form",
       "affiliation": [
         "Super-soldiers"
       ],
@@ -13991,6 +14326,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "captain-america",
+      "group": "variant",
       "affiliation": [
         "Super-soldiers"
       ],
@@ -14038,6 +14374,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "strike",
+      "group": "variant",
       "affiliation": [
         "Super-soldiers"
       ],
@@ -14083,6 +14420,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "captain-marvel": [
     {
       "slug": "ms-marvel",
+      "group": "form",
       "affiliation": ["Avengers", "Kree"],
       "nameEn": "Ms. Marvel (Carol Danvers)",
       "nameAr": "مِس مارفل (كارول دانفرز)",
@@ -14134,6 +14472,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "binary-form",
+      "group": "form",
       "affiliation": [
         "Kree"
       ],
@@ -14188,6 +14527,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "warbird",
+      "group": "form",
       "affiliation": ["Avengers", "Kree"],
       "nameEn": "Warbird",
       "nameAr": "واربيرد",
@@ -14238,20 +14578,21 @@ const drafts: Record<string, VersionDraft[]> = {
   "colossus": [
     {
       "slug": "phoenix-five",
+      "group": "form",
       "affiliation": ["X-Men"],
       "category": "antivillain",
       "nameEn": "Phoenix Five Colossus",
-      "nameAr": "كولوسس من خماسي الفينيكس",
+      "nameAr": "كولوسس من خماسي العنقاء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9c/Piotr_Rasputin_%28Earth-616%29_from_Avengers_vs._X-Men_Vol_1_6_0001.png/revision/latest?cb=20120706031536",
       "species": "Mutant",
       "powers": [
         {
           "en": "One fifth of the Phoenix Force",
-          "ar": "خُمس قوة الفينيكس"
+          "ar": "خُمس قوة العنقاء"
         },
         {
           "en": "Phoenix fire and Cyttorak's power at once",
-          "ar": "نار الفينيكس وقوة سيتوراك معًا"
+          "ar": "نار العنقاء وقوة سيتوراك معًا"
         },
         {
           "en": "With Magik, beat Thor and threw him in a volcano",
@@ -14259,7 +14600,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "en": "Raised a farm in Siberia with Phoenix power",
-          "ar": "أنشأ مزرعة في سيبيريا بقوة الفينيكس"
+          "ar": "أنشأ مزرعة في سيبيريا بقوة العنقاء"
         },
         {
           "en": "Beat Spider-Man to a bloody pulp",
@@ -14268,7 +14609,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "Already the Juggernaut, Colossus took a fifth of the split Phoenix Force on the Moon and hoped it would free him from Cyttorak's pull.",
-        "ar": "كان كولوسس جاغرنوت بالفعل حين حلّ فيه خُمس قوة الفينيكس المنشطرة على القمر، وأمل أن تحرره من سطوة سيتوراك."
+        "ar": "كان كولوسس جاغرنوت بالفعل حين حلّ فيه خُمس قوة العنقاء المنشطرة على القمر، وأمل أن تحرره من سطوة سيتوراك."
       },
       "related": [
         {"id": "phoenix", "kind": "host"},
@@ -14286,6 +14627,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "juggernaut",
+      "group": "form",
       "affiliation": ["X-Men"],
       "nameEn": "Colossus as the Juggernaut",
       "nameAr": "كولوسس الجاغرنوت",
@@ -14333,16 +14675,17 @@ const drafts: Record<string, VersionDraft[]> = {
   "cyclops": [
     {
       "slug": "phoenix-five",
+      "group": "form",
       "affiliation": ["X-Men"],
       "category": "antivillain",
       "nameEn": "Phoenix Five Cyclops",
-      "nameAr": "سايكلوبس من خماسي الفينيكس",
+      "nameAr": "سايكلوبس من خماسي العنقاء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/70/Avengers_vs._X-Men_Vol_1_6_Textless.jpg/revision/latest?cb=20120607064204",
       "species": "Mutant",
       "powers": [
         {
           "en": "A fifth of the Phoenix, growing as hosts fell",
-          "ar": "خُمس قوة الفينيكس، ويزداد كلما سقط مضيف"
+          "ar": "خُمس قوة العنقاء، ويزداد كلما سقط مضيف"
         },
         {
           "en": "Cosmic fire, flight, and power over matter",
@@ -14367,7 +14710,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "When Iron Man's weapon split the Phoenix Force on the Moon, one fifth of it took Cyclops as its host, and he led the Phoenix Five in remaking the world.",
-        "ar": "حين شطر سلاح آيرون مان قوة الفينيكس على القمر، حلّ خُمسها في سايكلوبس، فقاد خماسي الفينيكس لإعادة تشكيل العالم."
+        "ar": "حين شطر سلاح آيرون مان قوة العنقاء على القمر، حلّ خُمسها في سايكلوبس، فقاد خماسي العنقاء لإعادة تشكيل العالم."
       },
       "related": [
         {"id": "phoenix", "kind": "host"},
@@ -14387,16 +14730,17 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "dark-phoenix",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Dark Phoenix Cyclops",
-      "nameAr": "سايكلوبس الفينيكس المظلم",
+      "nameAr": "سايكلوبس العنقاء المظلمة",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/23/Scott_Summers_%28Earth-616%29_from_Avengers_vs._X-Men_Vol_1_11_0001.jpg/revision/latest?cb=20120912154419",
       "species": "Mutant",
       "powers": [
         {
           "en": "The whole Phoenix Force, in one host",
-          "ar": "قوة الفينيكس كاملة في جسد واحد"
+          "ar": "قوة العنقاء كاملة في جسد واحد"
         },
         {
           "en": "Quakes, eruptions and fire rained worldwide",
@@ -14421,7 +14765,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "With only Emma left beside him, Cyclops tore her share of the Phoenix Force away and held all of it alone; when Xavier tried to stop him, he killed him and became the Dark Phoenix.",
-        "ar": "حين لم يبقَ معه سوى إيما، انتزع سايكلوبس حصتها من قوة الفينيكس وحمل القوة كلها وحده، وحين حاول إكزافيير إيقافه قتله فصار الفينيكس المظلم."
+        "ar": "حين لم يبقَ معه سوى إيما، انتزع سايكلوبس حصتها من قوة العنقاء وحمل القوة كلها وحده، وحين حاول إكزافيير إيقافه قتله فصار العنقاء المظلمة."
       },
       "related": [
         {"id": "phoenix", "kind": "host"},
@@ -14440,6 +14784,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "daredevil": [
     {
       "slug": "shadowland",
+      "group": "form",
       "affiliation": ["The Hand"],
       "category": "villain",
       "nameEn": "Shadowland Daredevil",
@@ -14494,6 +14839,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "god-without-fear",
+      "group": "form",
       "affiliation": [],
       "nameEn": "God Without Fear",
       "nameAr": "الإله الذي لا يعرف الخوف",
@@ -14541,6 +14887,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "hand-of-god",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Daredevil, Hand of God",
       "nameAr": "ديرديفل، يد الله",
@@ -14585,14 +14932,17 @@ const drafts: Record<string, VersionDraft[]> = {
   "deadpool": [
     {
       "slug": "lady-deadpool",
+      "group": "variant",
       "existing": "lady-deadpool"
     },
     {
       "slug": "gwenpool",
+      "group": "other",
       "existing": "gwenpool"
     },
     {
       "slug": "dogpool",
+      "group": "variant",
       "nameEn": "Dogpool",
       "nameAr": "دوغبول",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8b/Mary_Puppins_%28Earth-TRN872%29_from_Deadpool_%26_Wolverine_004.png/revision/latest?cb=20250326145331",
@@ -14633,6 +14983,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "kills-the-marvel-universe",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Deadpool Kills the Marvel Universe",
@@ -14684,6 +15035,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "headpool",
+      "group": "variant",
       "nameEn": "Headpool",
       "nameAr": "هيدبول",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4e/Deadpool_Merc_with_a_Mouth_Vol_1_2_Textless.jpg/revision/latest?cb=20090709132634",
@@ -14734,6 +15086,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "weapon-xi",
+      "group": "variant",
       "affiliation": ["Weapon X"],
       "category": "villain",
       "nameEn": "Weapon XI",
@@ -14785,6 +15138,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "nicepool",
+      "group": "variant",
       "nameEn": "Nicepool",
       "nameAr": "نايسبول",
       "image": "/art/deadpool-nicepool.jpg",
@@ -14823,6 +15177,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "venompool",
+      "group": "variant",
       "nameEn": "Venompool",
       "nameAr": "فينومبول",
       "image": "/art/deadpool-venompool.jpg",
@@ -14872,6 +15227,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zenpool",
+      "group": "form",
       "nameEn": "Zenpool",
       "nameAr": "زينبول",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/19/Deadpool_Vol_4_37_Textless.jpg/revision/latest?cb=20140818225922",
@@ -14917,6 +15273,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "kidpool",
+      "group": "variant",
       "nameEn": "Kidpool",
       "nameAr": "كيدبول",
       "image": "/art/deadpool-kidpool.jpg",
@@ -14966,6 +15323,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "king-deadpool",
+      "group": "form",
       "nameEn": "King Deadpool",
       "nameAr": "الملك ديدبول",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/19/Deadpool_Vol_7_1_Finch_Variant_Textless.jpg/revision/latest?cb=20210305175824",
@@ -15019,6 +15377,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "back-in-black",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Deadpool: Back in Black",
       "nameAr": "ديدبول بالأسود",
@@ -15061,6 +15420,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "evil-deadpool",
+      "group": "other",
       "nameEn": "Evil Deadpool",
       "nameAr": "ديدبول الشرير",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ef/Deadpool_Vol_3_45_Textless.jpg/revision/latest?cb=20110811221922",
@@ -15104,6 +15464,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "doctor-doom": [
     {
       "slug": "god-emperor",
+      "group": "form",
       "affiliation": ["Magic"],
       "nameEn": "God Emperor Doom",
       "nameAr": "الإمبراطور الإله دووم",
@@ -15157,6 +15518,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infamous-iron-man",
+      "group": "form",
       "affiliation": ["Magic"],
       "category": "antihero",
       "nameEn": "Infamous Iron Man",
@@ -15207,6 +15569,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "sorcerer-supreme",
+      "group": "form",
       "affiliation": ["Magic"],
       "nameEn": "Doom, Sorcerer Supreme",
       "nameAr": "دووم، الساحر الأعظم",
@@ -15256,6 +15619,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "2099",
+      "group": "form",
       "affiliation": [],
       "category": "antivillain",
       "nameEn": "Doom 2099",
@@ -15296,10 +15660,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Ultimate Doctor Doom",
-      "nameAr": "ألتيميت دكتور دووم",
+      "nameAr": "دكتور دووم ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a1/Victor_Van_Damme_%28Earth-1610%29_from_Miles_Morales_Ultimate_Spider-Man_Vol_1_11_001.jpg/revision/latest?cb=20150313011109",
       "species": "Human mutate",
       "powers": [
@@ -15343,6 +15708,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "doctor-strange": [
     {
       "slug": "strange-supreme",
+      "group": "variant",
       "affiliation": ["Masters of the Mystic Arts", "Magic", "Guardians of the Multiverse"],
       "category": "antivillain",
       "nameEn": "Strange Supreme",
@@ -15386,6 +15752,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "sinister-strange",
+      "group": "variant",
       "affiliation": ["Masters of the Mystic Arts", "Magic"],
       "category": "villain",
       "nameEn": "Sinister Strange",
@@ -15430,6 +15797,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "drax": [
     {
       "slug": "classic",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Classic Drax the Destroyer",
       "nameAr": "دراكس المدمّر الكلاسيكي",
@@ -15480,9 +15848,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "annihilation",
+      "group": "form",
       "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Annihilation Drax",
-      "nameAr": "دراكس حرب الإبادة",
+      "nameAr": "دراكس (الإبادة)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/ec/Drax_the_Destroyer_Vol_1_4_Textless.jpg/revision/latest?cb=20130222211439",
       "species": "Artificial being",
       "powers": [
@@ -15531,6 +15900,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infinity-watch",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Drax, Keeper of the Power Gem",
       "nameAr": "دراكس حارس حجر القوة",
@@ -15583,16 +15953,17 @@ const drafts: Record<string, VersionDraft[]> = {
   "emma-frost": [
     {
       "slug": "phoenix-five",
+      "group": "form",
       "affiliation": ["X-Men"],
       "category": "antivillain",
       "nameEn": "Phoenix Five Emma Frost",
-      "nameAr": "إيما فروست من خماسي الفينيكس",
+      "nameAr": "إيما فروست من خماسي العنقاء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/21/Emma_Frost_%28Earth-616%29_from_Avengers_vs._X-Men_Vol_1_6_001.jpg/revision/latest?cb=20200808090609",
       "species": "Mutant",
       "powers": [
         {
           "en": "A fifth of the Phoenix, then part of Namor's",
-          "ar": "خُمس قوة الفينيكس، ثم جزء من حصة نامور"
+          "ar": "خُمس قوة العنقاء، ثم جزء من حصة نامور"
         },
         {
           "en": "Read every mind on the planet at once",
@@ -15617,7 +15988,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "When Iron Man split the Phoenix Force on the Moon, a fifth of it took Emma as its host; as the shares of fallen hosts passed to her, she began killing those who had harmed mutants.",
-        "ar": "حين شطر آيرون مان قوة الفينيكس على القمر، حلّ خُمسها في إيما، ومع انتقال حصص المضيفين الساقطين إليها بدأت تقتل كل من آذى المتحولين."
+        "ar": "حين شطر آيرون مان قوة العنقاء على القمر، حلّ خُمسها في إيما، ومع انتقال حصص المضيفين الساقطين إليها بدأت تقتل كل من آذى المتحولين."
       },
       "related": [
         {"id": "phoenix", "kind": "host"},
@@ -15637,6 +16008,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "flash-thompson": [
     {
       "slug": "agent-venom",
+      "group": "form",
       "affiliation": [
         "New Warriors",
         "Avengers",
@@ -15646,7 +16018,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "category": "hero",
       "nameEn": "Agent Venom",
-      "nameAr": "الوكيل فينوم",
+      "nameAr": "العميل فينوم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/4e/Venom_Vol_2_25_Textless.jpg/revision/latest?cb=20120613172329",
       "species": "Symbiote host",
       "powers": [
@@ -15702,6 +16074,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "franklin-richards": [
     {
       "slug": "adult",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Adult Franklin Richards",
       "nameAr": "فرانكلين ريتشاردز البالغ",
@@ -15750,6 +16123,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "psi-lord",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Psi-Lord",
       "nameAr": "ساي لورد",
@@ -15800,6 +16174,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "galacta": [
     {
       "slug": "marvel-rivals",
+      "group": "variant",
       "nameEn": "Galacta of Marvel Rivals",
       "nameAr": "جالاكتا في مارفل رايفلز",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d1/Gali_%28Earth-610102%29_from_Marvel_Rivals_001.png/revision/latest?cb=20241208212403",
@@ -15844,6 +16219,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "gail-arakawa",
+      "group": "other",
       "nameEn": "Gail Arakawa",
       "nameAr": "غيل أراكاوا",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3a/Gail_Arakawa_%28Earth-616%29_from_Storm_Earth%27s_Mightiest_Mutant_Vol_1_5_001.jpg/revision/latest?cb=20260605034944",
@@ -15882,6 +16258,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "galactako",
+      "group": "variant",
       "nameEn": "Galactako",
       "nameAr": "جالاكتاكو",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/65/Sai_Dimensional_Rivals_Vol_1_1_Virgin_Variant.jpg/revision/latest?cb=20260119055801",
@@ -15918,6 +16295,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "galactus": [
     {
       "slug": "lifebringer",
+      "group": "form",
       "affiliation": ["Cosmic entities"],
       "category": "hero",
       "nameEn": "Galactus the Lifebringer",
@@ -15973,6 +16351,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "gah-lak-tus",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Gah Lak Tus",
@@ -16024,6 +16403,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "gamora": [
     {
       "slug": "what-if",
+      "group": "variant",
       "nameEn": "Gamora, Destroyer of Thanos",
       "nameAr": "جامورا، قاتلة ثانوس",
       "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d7/Gamora_-_Sakaarian_Iron_Man_Infobox.png/revision/latest?cb=20231021045255",
@@ -16078,6 +16458,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infinity",
+      "group": "form",
       "affiliation": [],
       "category": "antivillain",
       "nameEn": "Infinity Gamora",
@@ -16130,6 +16511,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "ghost-rider": [
     {
       "slug": "king-of-hell",
+      "group": "form",
       "affiliation": ["Midnight Sons"],
       "nameEn": "Johnny Blaze, King of Hell",
       "nameAr": "جوني بليز ملك الجحيم",
@@ -16178,6 +16560,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "films",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Ghost Rider (film series)",
@@ -16232,6 +16615,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "gorr": [
     {
       "slug": "god-butcher",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Gorr the God Butcher, at his peak",
       "nameAr": "غور ذابح الآلهة في أوج قوته",
@@ -16277,6 +16661,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "necroverse",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Gorr, All-Black the Necroverse",
       "nameAr": "غور، السواد المطلق كونُ الموت",
@@ -16322,6 +16707,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "groot": [
     {
       "slug": "baby-groot",
+      "group": "form",
       "affiliation": [
         "Guardians of the Galaxy",
         "Guardians of the Galaxy: MCU"
@@ -16369,6 +16755,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "teen-groot",
+      "group": "form",
       "affiliation": [
         "Guardians of the Galaxy",
         "Guardians of the Galaxy: MCU"
@@ -16415,6 +16802,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "grown-groot",
+      "group": "form",
       "affiliation": [
         "Guardians of the Galaxy",
         "Guardians of the Galaxy: MCU"
@@ -16464,6 +16852,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "giant-groot",
+      "group": "form",
       "affiliation": [
         "Guardians of the Galaxy",
         "Guardians of the Galaxy: MCU"
@@ -16508,6 +16897,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "planet-x",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Groot (Monster from Planet X)",
@@ -16550,6 +16940,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "hela": [
     {
       "slug": "queen-in-black",
+      "group": "variant-form",
       "affiliation": ["Asgard", "Gods"],
       "nameEn": "Hela, Queen in Black",
       "nameAr": "هيلا، الملكة السوداء",
@@ -16596,6 +16987,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "queen-of-hel",
+      "group": "variant",
       "affiliation": ["Asgard", "Gods"],
       "nameEn": "Hela, Queen of Hel (comics)",
       "nameAr": "هيلا، ملكة هيل (القصص المصورة)",
@@ -16644,6 +17036,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "merciful-hela",
+      "group": "variant",
       "category": "hero",
       "nameEn": "Hela, Queen of Mercy",
       "nameAr": "هيلا، ملكة الرحمة",
@@ -16704,6 +17097,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "hulk": [
     {
       "slug": "world-breaker",
+      "group": "form",
       "affiliation": ["Hulks"],
       "category": "antihero",
       "nameEn": "World Breaker Hulk",
@@ -16738,7 +17132,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "Exiled into space by the Illuminati, he became a king on Sakaar, until the ship that carried him there exploded and killed his queen. He came back to Earth with an army and the full weight of a grudge.",
-        "ar": "نفاه الإلوميناتي إلى الفضاء فصار ملكًا على ساكار، حتى انفجرت السفينة التي أقلّته وقتلت ملكته. فعاد إلى الأرض ومعه جيش وثأر بكامل ثقله."
+        "ar": "نفاه المستنيرون إلى الفضاء فصار ملكًا على ساكار، حتى انفجرت السفينة التي أقلّته وقتلت ملكته. فعاد إلى الأرض ومعه جيش وثأر بكامل ثقله."
       },
       "related": [
         {"id": "she-hulk", "kind": "family"},
@@ -16758,6 +17152,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "immortal-hulk",
+      "group": "form",
       "affiliation": ["Hulks", "Defenders"],
       "category": "antihero",
       "nameEn": "Immortal Hulk",
@@ -16810,6 +17205,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "professor-hulk",
+      "group": "form",
       "affiliation": ["Avengers (MCU)", "Hulks"],
       "nameEn": "Professor Hulk",
       "nameAr": "البروفيسور هالك",
@@ -16852,10 +17248,12 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "maestro",
+      "group": "form",
       "existing": "maestro"
     },
     {
       "slug": "hulkbuster",
+      "group": "form",
       "affiliation": [
         "Avengers (MCU)"
       ],
@@ -16904,6 +17302,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "grey-hulk",
+      "group": "form",
       "affiliation": ["Hulks"],
       "category": "antihero",
       "nameEn": "Grey Hulk (Joe Fixit)",
@@ -16950,6 +17349,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infinity-hulk",
+      "group": "variant",
       "nameEn": "Infinity Hulk",
       "nameAr": "هالك اللانهاية",
       "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3a/Infinity_Hulk_Infobox.png/revision/latest?cb=20250924181710",
@@ -17008,6 +17408,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "host-of-the-one-below-all",
+      "group": "form",
       "affiliation": ["Hulks"],
       "category": "villain",
       "nameEn": "Hulk, Host of the One Below All",
@@ -17054,10 +17455,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "old-man-logan",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Hulk (Old Man Logan)",
-      "nameAr": "هالك (أولد مان لوغان)",
+      "nameAr": "هالك (لوغان العجوز)",
       "image": "/art/hulk-old-man-logan.jpg",
       "species": "Human mutate",
       "powers": [
@@ -17090,10 +17492,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Ultimate Hulk",
-      "nameAr": "ألتيميت هالك",
+      "nameAr": "هالك ألتيميت",
       "image": "/art/hulk-ultimate.jpg",
       "species": "Human mutate",
       "powers": [
@@ -17137,6 +17540,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "bruce-banner",
+      "group": "form",
       "affiliation": [
         "Avengers (MCU)"
       ],
@@ -17189,6 +17593,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "iceman": [
     {
       "slug": "unleashed",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Iceman Unleashed",
       "nameAr": "آيسمان بلا قيود",
@@ -17235,6 +17640,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Iceman (Age of Apocalypse)",
@@ -17290,6 +17696,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "iron-fist": [
     {
       "slug": "immortal-iron-fist",
+      "group": "form",
       "affiliation": [
         "Avengers",
         "Defenders",
@@ -17338,6 +17745,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ghost-fist",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Ghost Fist",
       "nameAr": "قبضة الشبح",
@@ -17383,6 +17791,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "iron-man": [
     {
       "slug": "hulkbuster",
+      "group": "form",
       "affiliation": [
         "Avengers (MCU)"
       ],
@@ -17430,6 +17839,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mark-85",
+      "group": "form",
       "affiliation": [
         "Avengers (MCU)"
       ],
@@ -17477,6 +17887,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mark-50",
+      "group": "form",
       "affiliation": [
         "Avengers (MCU)"
       ],
@@ -17525,6 +17936,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mark-1",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Iron Man (Mark 1)",
       "nameAr": "الرجل الحديدي (مارك 1)",
@@ -17566,6 +17978,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "bleeding-edge",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Iron Man (Bleeding Edge Armor)",
       "nameAr": "الرجل الحديدي (درع بليدينغ إيدج)",
@@ -17609,6 +18022,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "thorbuster",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Iron Man (Thorbuster Armor)",
       "nameAr": "الرجل الحديدي (درع ثورباستر)",
@@ -17648,6 +18062,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "superior-iron-man",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Superior Iron Man",
@@ -17695,6 +18110,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "extremis",
+      "group": "form",
       "affiliation": [
         "Avengers",
         "Illuminati",
@@ -17739,9 +18155,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Ultimate Iron Man",
-      "nameAr": "ألتيميت الرجل الحديدي",
+      "nameAr": "الرجل الحديدي ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/70/Ultimate_Armor_Wars_Vol_1_1_Textless.jpg/revision/latest?cb=20090915003412",
       "species": "Human",
       "powers": [
@@ -17782,6 +18199,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "godkiller",
+      "group": "form",
       "affiliation": ["Avengers"],
       "nameEn": "Godkiller Iron Man",
       "nameAr": "الرجل الحديدي قاتل الآلهة",
@@ -17827,6 +18245,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "iron-god",
+      "group": "form",
       "category": "antihero",
       "nameEn": "The Iron God",
       "nameAr": "الإله الحديدي",
@@ -17884,6 +18303,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "iron-maniac",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Iron Maniac",
@@ -17926,6 +18346,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "jean-grey": [
     {
       "slug": "dark-phoenix",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Dark Phoenix",
@@ -17979,6 +18400,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "phoenix",
+      "group": "form",
       "affiliation": [
         "X-Men",
         "Hellfire Club"
@@ -18027,6 +18449,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "white-phoenix",
+      "group": "form",
       "affiliation": [],
       "nameEn": "White Phoenix of the Crown",
       "nameAr": "العنقاء البيضاء صاحبة التاج",
@@ -18076,10 +18499,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "kang": [
     {
       "slug": "he-who-remains",
+      "group": "variant",
       "existing": "he-who-remains"
     },
     {
       "slug": "victor-timely",
+      "group": "variant",
       "affiliation": [],
       "category": "supporting",
       "nameEn": "Victor Timely",
@@ -18130,6 +18555,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "immortus",
+      "group": "form",
       "affiliation": [],
       "category": "antivillain",
       "nameEn": "Immortus",
@@ -18182,6 +18608,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "iron-lad",
+      "group": "form",
       "affiliation": ["Young Avengers"],
       "category": "hero",
       "nameEn": "Iron Lad",
@@ -18234,6 +18661,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "rama-tut",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Rama-Tut",
       "nameAr": "راما توت",
@@ -18284,6 +18712,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "scarlet-centurion",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Scarlet Centurion",
       "nameAr": "القائد القرمزي",
@@ -18332,6 +18761,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "legion": [
     {
       "slug": "dan-stevens",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Legion (Dan Stevens)",
       "nameAr": "ليجن (دان ستيفنز)",
@@ -18386,6 +18816,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "god-mutant",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Legion, the God-Mutant",
       "nameAr": "ليجن، المتحوّل الإله",
@@ -18434,6 +18865,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "force-warrior",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Legion, Force Warrior (Age of X)",
       "nameAr": "ليجن، محارب القوة (عصر إكس)",
@@ -18479,6 +18911,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "evolution",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Legion (X-Men: Evolution)",
       "nameAr": "ليجن (إكس مِن: التطوّر)",
@@ -18523,6 +18956,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "sentinel-one",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Legion, Sentinel One (Ultimate Universe)",
       "nameAr": "ليجن، سنتينل ون (عالم ألتيميت)",
@@ -18578,14 +19012,17 @@ const drafts: Record<string, VersionDraft[]> = {
   "loki": [
     {
       "slug": "sylvie",
+      "group": "variant",
       "existing": "sylvie"
     },
     {
       "slug": "alligator-loki",
+      "group": "variant",
       "existing": "alligator-loki"
     },
     {
       "slug": "lady-loki",
+      "group": "form",
       "nameEn": "Lady Loki",
       "nameAr": "ليدي لوكي",
       "image": "/art/loki-lady.jpg",
@@ -18652,10 +19089,12 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "kid-loki",
+      "group": "variant",
       "existing": "kid-loki"
     },
     {
       "slug": "god-of-stories",
+      "group": "form",
       "affiliation": ["Asgard", "Gods", "Magic", "Loki variants"],
       "category": "hero",
       "nameEn": "God of Stories Loki",
@@ -18702,14 +19141,17 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "president-loki",
+      "group": "variant",
       "existing": "president-loki"
     },
     {
       "slug": "classic-loki",
+      "group": "variant",
       "existing": "classic-loki"
     },
     {
       "slug": "king-loki",
+      "group": "form",
       "affiliation": ["Asgard", "Gods", "Magic", "Loki variants"],
       "category": "villain",
       "nameEn": "King Loki",
@@ -18754,6 +19196,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "agent-of-asgard",
+      "group": "form",
       "nameEn": "Loki, Agent of Asgard",
       "nameAr": "لوكي، عميل أسغارد",
       "image": "/art/loki-agent-of-asgard.jpg",
@@ -18808,6 +19251,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "frost-giant",
+      "group": "variant",
       "nameEn": "Frost Giant Loki",
       "nameAr": "لوكي العملاق الجليدي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9a/Loki_Laufeyson_%28Earth-72124%29_from_What_If...%3F_%28animated_series%29_Season_1_7_001.png/revision/latest?cb=20210924224429",
@@ -18858,6 +19302,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "sorcerer-supreme",
+      "group": "form",
       "nameEn": "Loki, Sorcerer Supreme",
       "nameAr": "لوكي، الساحر الأعظم",
       "image": "/art/loki-sorcerer-supreme.jpg",
@@ -18916,10 +19361,12 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "boastful-loki",
+      "group": "variant",
       "existing": "boastful-loki"
     },
     {
       "slug": "worthy",
+      "group": "form",
       "nameEn": "Worthy Loki",
       "nameAr": "لوكي حامل ميولنير",
       "image": "/art/loki-worthy.jpg",
@@ -18970,8 +19417,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "nameEn": "Ultimate Loki",
-      "nameAr": "ألتيميت لوكي",
+      "nameAr": "لوكي ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bd/Ultimate_Thor_Vol_1_2_Textless.jpg/revision/latest?cb=20260126131421",
       "category": "villain",
       "species": "Frost Giant",
@@ -19019,8 +19467,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "earth-x",
+      "group": "variant",
       "nameEn": "Earth X Loki",
-      "nameAr": "لوكي إيرث إكس",
+      "nameAr": "لوكي (إيرث إكس)",
       "image": "/art/loki-earth-x.jpg",
       "category": "antihero",
       "species": "Frost Giant",
@@ -19081,6 +19530,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "magik": [
     {
       "slug": "darkchylde",
+      "group": "form",
       "affiliation": ["New Mutants"],
       "category": "villain",
       "nameEn": "Darkchylde",
@@ -19125,16 +19575,17 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "phoenix-five",
+      "group": "form",
       "affiliation": ["X-Men"],
       "category": "antivillain",
       "nameEn": "Phoenix Five Magik",
-      "nameAr": "ماجيك من خماسي الفينيكس",
+      "nameAr": "ماجيك من خماسي العنقاء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/49/Illyana_Rasputina_%28Earth-616%29_from_Avengers_vs._X-Men_Vol_1_6_001.png/revision/latest?cb=20120710150710",
       "species": "Mutant",
       "powers": [
         {
           "en": "A fifth of the Phoenix Force, then more",
-          "ar": "خُمس قوة الفينيكس، ثم أكثر"
+          "ar": "خُمس قوة العنقاء، ثم أكثر"
         },
         {
           "en": "Flies through space; cosmic fire anywhere",
@@ -19159,7 +19610,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "When Iron Man shattered the Phoenix Force over the Moon, one of its five pieces chose Magik. It made her crueller, until a brawl with her own brother knocked the power out of them both.",
-        "ar": "حين حطّم آيرون مان قوة الفينيكس فوق القمر، اختارت إحدى قطعها الخمس ماجيك. زادتها قسوة، إلى أن أفقدها عراكٌ مع أخيها تلك القوة، وأفقده إياها معها."
+        "ar": "حين حطّم آيرون مان قوة العنقاء فوق القمر، اختارت إحدى قطعها الخمس ماجيك. زادتها قسوة، إلى أن أفقدها عراكٌ مع أخيها تلك القوة، وأفقده إياها معها."
       },
       "related": [
         {"id": "phoenix", "kind": "host"},
@@ -19178,10 +19629,11 @@ const drafts: Record<string, VersionDraft[]> = {
   "magneto": [
     {
       "slug": "ultimate-magneto",
+      "group": "variant",
       "affiliation": ["Brotherhood"],
       "category": "villain",
       "nameEn": "Ultimate Magneto",
-      "nameAr": "ألتيميت ماغنيتو",
+      "nameAr": "ماغنيتو ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/35/Ultimate_Origins_Vol_1_3_Textless.jpg/revision/latest?cb=20260124151032",
       "species": "Mutant",
       "powers": [
@@ -19225,6 +19677,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "horseman-of-apocalypse",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Magneto, Horseman of Apocalypse",
@@ -19274,6 +19727,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Magneto (Age of Apocalypse)",
@@ -19329,6 +19783,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "miles-morales": [
     {
       "slug": "captain-universe",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Captain Universe Miles",
       "nameAr": "مايلز كابتن يونيفرس",
@@ -19379,6 +19834,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "vampire",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Vampire Miles Morales",
       "nameAr": "مايلز موراليس مصاص الدماء",
@@ -19427,6 +19883,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimatum",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Ultimatum",
@@ -19465,10 +19922,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "mister-fantastic": [
     {
       "slug": "the-maker",
+      "group": "variant",
       "existing": "the-maker"
     },
     {
       "slug": "beyonder-powered",
+      "group": "form",
       "affiliation": [
         "Fantastic Four",
         "Fantastic Four: Family",
@@ -19525,6 +19984,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "mister-sinister": [
     {
       "slug": "celestial",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Mister Sinister, Celestial-powered",
       "nameAr": "مستر سِنِستر بقوة السماويين",
@@ -19575,6 +20035,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "moira-engine",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Mister Sinister and the Moira Engine",
       "nameAr": "مستر سِنِستر ومحرّك مويرا",
@@ -19626,6 +20087,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "moon-knight": [
     {
       "slug": "mr-knight",
+      "group": "form",
       "affiliation": [
         "Midnight Sons"
       ],
@@ -19672,6 +20134,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "age-of-khonshu",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Moon Knight (Age of Khonshu)",
       "nameAr": "موون نايت (عصر خونشو)",
@@ -19723,6 +20186,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "marc-spector",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Marc Spector",
       "nameAr": "مارك سبكتر",
@@ -19767,6 +20231,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "jake-lockley",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Jake Lockley",
       "nameAr": "جيك لوكلي",
@@ -19808,6 +20273,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "steven-grant",
+      "group": "form",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Steven Grant",
@@ -19855,16 +20321,17 @@ const drafts: Record<string, VersionDraft[]> = {
   "namor": [
     {
       "slug": "phoenix-five",
+      "group": "form",
       "affiliation": ["X-Men", "Talokanil"],
       "category": "antivillain",
       "nameEn": "Phoenix Five Namor",
-      "nameAr": "نامور من خماسي الفينيكس",
+      "nameAr": "نامور من خماسي العنقاء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/ba/Avengers_vs._X-Men_Vol_1_8_Textless.jpg/revision/latest?cb=20200811061027",
       "species": "Mutant hybrid",
       "powers": [
         {
           "en": "One fifth of the Phoenix Force",
-          "ar": "خُمس قوة الفينيكس"
+          "ar": "خُمس قوة العنقاء"
         },
         {
           "en": "Raised a lake into a wall to drown Wakanda",
@@ -19880,7 +20347,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "en": "Flies through space, as a Phoenix host",
-          "ar": "يطير في الفضاء كمضيف للفينيكس"
+          "ar": "يطير في الفضاء كمضيف للعنقاء"
         },
         {
           "en": "It took every Avenger there, and Wanda",
@@ -19889,7 +20356,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "A fifth of the split Phoenix Force took Namor on the Moon; against Cyclops's orders he went after the Avengers hiding in Wakanda.",
-        "ar": "حلّ خُمس قوة الفينيكس المنشطرة في نامور على القمر، فطارد المنتقمين المختبئين في واكاندا رغم أوامر سايكلوبس."
+        "ar": "حلّ خُمس قوة العنقاء المنشطرة في نامور على القمر، فطارد المنتقمين المختبئين في واكاندا رغم أوامر سايكلوبس."
       },
       "related": [
         {"id": "phoenix", "kind": "host"},
@@ -19910,6 +20377,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "odin": [
     {
       "slug": "destroyer",
+      "group": "form",
       "affiliation": ["Asgard", "Gods"],
       "nameEn": "Odin in the Destroyer",
       "nameAr": "أودين في درع المدمّر",
@@ -19960,6 +20428,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "pepper-potts": [
     {
       "slug": "rescue",
+      "group": "form",
       "affiliation": [
         "Stark Industries"
       ],
@@ -20019,6 +20488,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "phyla-vell": [
     {
       "slug": "quasar",
+      "group": "form",
       "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Quasar (Phyla-Vell)",
       "nameAr": "كوازار (فيلا-فيل)",
@@ -20071,6 +20541,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "captain-marvel",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Captain Marvel (Phyla-Vell)",
       "nameAr": "كابتن مارفل (فيلا-فيل)",
@@ -20117,6 +20588,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "martyr",
+      "group": "form",
       "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Martyr (Phyla-Vell)",
       "nameAr": "الشهيدة (فيلا-فيل)",
@@ -20168,6 +20640,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "polaris": [
     {
       "slug": "pestilence",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Polaris, Horseman of Pestilence",
@@ -20219,10 +20692,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "professor-x": [
     {
       "slug": "onslaught",
+      "group": "form",
       "existing": "onslaught"
     },
     {
       "slug": "logan",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Charles Xavier (Logan)",
       "nameAr": "تشارلز إكزافييه (لوغان)",
@@ -20268,9 +20743,10 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "illuminati",
+      "group": "variant",
       "affiliation": ["Illuminati (Earth-838)"],
       "nameEn": "Professor X (Illuminati)",
-      "nameAr": "بروفيسور إكس (الإلوميناتي)",
+      "nameAr": "بروفيسور إكس (المستنيرون)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6b/Charles_Xavier_%28Earth-838%29_from_Doctor_Strange_in_the_Multiverse_of_Madness_003.png/revision/latest?cb=20220908222425",
       "species": "Mutant",
       "powers": [
@@ -20297,7 +20773,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "On Earth-838, Charles Xavier sits on the Illuminati, the council that judges threats to its world, and that is how he meets a Doctor Strange from another reality.",
-        "ar": "على الأرض 838، يجلس تشارلز إكزافييه في مجلس الإلوميناتي الذي يحكم على ما يهدّد عالمه، وهكذا يلتقي دكتور سترينج قادمًا من واقع آخر."
+        "ar": "على الأرض 838، يجلس تشارلز إكزافييه في مجلس المستنيرين الذي يحكم على ما يهدّد عالمه، وهكذا يلتقي دكتور سترينج قادمًا من واقع آخر."
       },
       "related": [
         {"id": "mordo", "kind": "ally"},
@@ -20315,6 +20791,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "prowler": [
     {
       "slug": "earth-42",
+      "group": "other",
       "affiliation": [],
       "category": "antivillain",
       "nameEn": "The Prowler of Earth-42 (Miles G. Morales)",
@@ -20354,6 +20831,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "hobie-brown",
+      "group": "other",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Hobie Brown, the first Prowler",
@@ -20401,6 +20879,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "iron-spider",
+      "group": "form",
       "affiliation": [
         "Sinister Six"
       ],
@@ -20448,6 +20927,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mcu",
+      "group": "variant",
       "affiliation": [],
       "category": "supporting",
       "nameEn": "Aaron Davis (MCU)",
@@ -20484,10 +20964,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "punisher": [
     {
       "slug": "cosmic-ghost-rider",
+      "group": "form",
       "existing": "cosmic-ghost-rider"
     },
     {
       "slug": "war-machine",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Punisher in the War Machine Armor",
       "nameAr": "المعاقب بدرع آلة الحرب",
@@ -20536,6 +21018,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "franken-castle",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Franken-Castle",
       "nameAr": "فرانكن كاسل",
@@ -20584,6 +21067,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "fist-of-the-beast",
+      "group": "form",
       "affiliation": ["The Hand"],
       "nameEn": "Punisher, Fist of the Beast",
       "nameAr": "المعاقب، قبضة الوحش",
@@ -20635,6 +21119,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "kills-the-marvel-universe",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Punisher Kills the Marvel Universe",
@@ -20681,6 +21166,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "quicksilver": [
     {
       "slug": "son-of-m",
+      "group": "form",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Quicksilver, Son of M",
@@ -20732,6 +21218,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "fox-films",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Peter Maximoff (X-Men films)",
@@ -20789,6 +21276,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "age-of-ultron",
+      "group": "variant",
       "affiliation": [],
       "category": "hero",
       "nameEn": "Pietro Maximoff (Age of Ultron)",
@@ -20844,10 +21332,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Ultimate Quicksilver",
-      "nameAr": "ألتيميت كويك سيلفر",
+      "nameAr": "كويك سيلفر ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/8e/Pietro_Lensherr_%28Earth-1610%29_from_Marvel_War_of_Heroes_008.jpg/revision/latest?cb=20180411055712",
       "species": "Mutant",
       "powers": [
@@ -20895,6 +21384,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "red-skull": [
     {
       "slug": "red-onslaught",
+      "group": "other",
       "affiliation": [],
       "nameEn": "Red Onslaught",
       "nameAr": "أونسلوت الأحمر",
@@ -20946,6 +21436,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "stonekeeper",
+      "group": "form",
       "affiliation": ["Super-soldiers"],
       "nameEn": "Red Skull, Keeper of the Soul Stone",
       "nameAr": "الجمجمة الحمراء، حارس حجر الروح",
@@ -20995,6 +21486,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "cosmic-cube",
+      "group": "form",
       "affiliation": ["HYDRA"],
       "nameEn": "Red Skull with the Cosmic Cube",
       "nameAr": "الجمجمة الحمراء والمكعب الكوني",
@@ -21043,6 +21535,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "richard-rider": [
     {
       "slug": "human-rocket",
+      "group": "form",
       "affiliation": [
         "Nova Corps",
         "Defenders"
@@ -21094,6 +21587,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Zombie Nova",
@@ -21141,6 +21635,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "rogue": [
     {
       "slug": "one-woman-army",
+      "group": "form",
       "affiliation": ["X-Men"],
       "nameEn": "Rogue, One-Woman Army",
       "nameAr": "روغ، جيش في امرأة واحدة",
@@ -21185,6 +21680,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "wonder-man-powers",
+      "group": "form",
       "affiliation": [
         "X-Men",
         "Avengers",
@@ -21238,6 +21734,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "brotherhood",
+      "group": "form",
       "affiliation": [
         "Brotherhood"
       ],
@@ -21287,6 +21784,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "phil-coulson": [
     {
       "slug": "sarge",
+      "group": "other",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Sarge",
@@ -21330,6 +21828,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "wonder-man": [
     {
       "slug": "masters-of-evil",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Wonder Man (Masters of Evil)",
@@ -21376,6 +21875,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "molecule-man": [
     {
       "slug": "first-villain",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Molecule Man (First Appearance)",
@@ -21418,12 +21918,14 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "kosmos",
+      "group": "other",
       "existing": "kosmos"
     },
   ],
   "cosmic-cube": [
     {
       "slug": "tesseract",
+      "group": "variant",
       "affiliation": [
         "Cosmic entities"
       ],
@@ -21473,18 +21975,22 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "kubik",
+      "group": "other",
       "existing": "kubik"
     },
     {
       "slug": "kosmos",
+      "group": "other",
       "existing": "kosmos"
     },
     {
       "slug": "shaper-of-worlds",
+      "group": "other",
       "existing": "shaper-of-worlds"
     },
     {
       "slug": "kobik",
+      "group": "other",
       "affiliation": [
         "Cosmic entities"
       ],
@@ -21534,6 +22040,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "the-beyonder": [
     {
       "slug": "child-unit",
+      "group": "form",
       "affiliation": ["Cosmic entities"],
       "nameEn": "Child Beyonder",
       "nameAr": "البِيونْدر الطفل",
@@ -21559,6 +22066,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "grown",
+      "group": "form",
       "affiliation": ["Cosmic entities"],
       "nameEn": "The Grown Beyonder",
       "nameAr": "البِيونْدر البالغ",
@@ -21586,9 +22094,10 @@ const drafts: Record<string, VersionDraft[]> = {
       "titles": [],
       "placement": { "below": "first-firmament" }
     },
-    { "slug": "kosmos", "existing": "kosmos" },
+    { "slug": "kosmos", "group": "form", "existing": "kosmos" },
     {
       "slug": "inhuman",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Inhuman Beyonder",
       "nameAr": "البِيونْدر الإنهيومان",
@@ -21613,6 +22122,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "scarlet-witch": [
     {
       "slug": "house-of-m",
+      "group": "form",
       "affiliation": ["Magic"],
       "nameEn": "House of M Scarlet Witch",
       "nameAr": "الساحرة القرمزية في «بيت إم»",
@@ -21665,6 +22175,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "darkhold",
+      "group": "form",
       "affiliation": ["Magic"],
       "category": "villain",
       "nameEn": "Darkhold Scarlet Witch",
@@ -21708,6 +22219,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "red-queen",
+      "group": "variant",
       "category": "villain",
       "nameEn": "The Red Queen",
       "nameAr": "الملكة الحمراء",
@@ -21772,6 +22284,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "sentry": [
     {
       "slug": "the-void",
+      "group": "form",
       "affiliation": ["Super-soldiers"],
       "category": "villain",
       "nameEn": "The Void",
@@ -21821,6 +22334,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "void-sentry",
+      "group": "form",
       "affiliation": ["Super-soldiers"],
       "category": "villain",
       "nameEn": "Void Sentry",
@@ -21870,6 +22384,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "merged",
+      "group": "form",
       "affiliation": ["Super-soldiers"],
       "category": "antihero",
       "nameEn": "Sentry, merged with the Void",
@@ -21916,6 +22431,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "void-victorious",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "The Void Who Won",
@@ -21960,6 +22476,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "bob",
+      "group": "form",
       "affiliation": [],
       "category": "supporting",
       "nameEn": "Bob Reynolds",
@@ -22011,6 +22528,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "shang-chi": [
     {
       "slug": "phoenix",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Phoenix Shang-Chi",
       "nameAr": "شانغ تشي العنقاء",
@@ -22056,6 +22574,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "avenger",
+      "group": "form",
       "affiliation": ["Avengers"],
       "nameEn": "Shang-Chi, the Avenger",
       "nameAr": "شانغ تشي المنتقم",
@@ -22108,6 +22627,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "she-hulk": [
     {
       "slug": "savage",
+      "group": "form",
       "affiliation": ["Hulks", "Avengers"],
       "nameEn": "Savage She-Hulk",
       "nameAr": "شي هالك المتوحشة",
@@ -22154,6 +22674,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "grey",
+      "group": "form",
       "affiliation": ["Hulks"],
       "nameEn": "Grey She-Hulk",
       "nameAr": "شي هالك الرمادية",
@@ -22198,6 +22719,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "winter-hulk",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Winter Hulk",
@@ -22241,6 +22763,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "silver-surfer": [
     {
       "slug": "black",
+      "group": "form",
       "affiliation": ["Cosmic entities", "Heralds of Galactus"],
       "nameEn": "Silver Surfer Black",
       "nameAr": "السيلفر سيرفر الأسود",
@@ -22288,6 +22811,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "fallen-one",
+      "group": "form",
       "affiliation": ["Cosmic entities", "Heralds of Galactus"],
       "nameEn": "Silver Surfer, the Fallen One",
       "nameAr": "السيلفر سيرفر، الساقط",
@@ -22334,6 +22858,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "annihilation",
+      "group": "form",
       "affiliation": ["Cosmic entities", "Heralds of Galactus"],
       "nameEn": "Silver Surfer (Annihilation)",
       "nameAr": "السيلفر سيرفر (الإبادة)",
@@ -22386,6 +22911,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "skaar": [
     {
       "slug": "she-hulk-series",
+      "group": "variant",
       "affiliation": [
         "Hulks"
       ],
@@ -22433,6 +22959,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "son-of-sakaar",
+      "group": "form",
       "affiliation": ["Hulks"],
       "nameEn": "Skaar, Son of Sakaar",
       "nameAr": "سكار، ابن ساكار",
@@ -22480,6 +23007,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "agents-of-smash",
+      "group": "variant",
       "affiliation": [
         "Hulks"
       ],
@@ -22528,11 +23056,12 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "dark-avengers",
+      "group": "form",
       "affiliation": [
         "Hulks"
       ],
       "nameEn": "Skaar of the Dark Avengers",
-      "nameAr": "سكار المنتقمين المظلمين",
+      "nameAr": "سكار من المنتقمين المظلمين",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f3/Dark_Avengers_Vol_1_190_Textless.jpg/revision/latest?cb=20130215023934",
       "species": "Gamma mutate",
       "powers": [
@@ -22578,12 +23107,13 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "green-spring",
+      "group": "form",
       "affiliation": [
         "Hulks"
       ],
       "category": "villain",
       "nameEn": "Skaar of Project Green Spring",
-      "nameAr": "سكار مشروع جرين سبرينج",
+      "nameAr": "سكار (مشروع جرين سبرينج)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c9/Skaar_%28Earth-616%29_from_Gamma_Flight_Vol_1_2_cover_001.jpg/revision/latest?cb=20250427013549",
       "species": "Gamma mutate",
       "powers": [
@@ -22623,6 +23153,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "super-skrull": [
     {
       "slug": "giah",
+      "group": "other",
       "affiliation": [
         "Skrull"
       ],
@@ -22671,6 +23202,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "gravik",
+      "group": "other",
       "affiliation": [
         "Skrull"
       ],
@@ -22724,12 +23256,13 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "annihilation",
+      "group": "form",
       "affiliation": [
         "Skrull"
       ],
       "category": "antihero",
       "nameEn": "Annihilation Super-Skrull",
-      "nameAr": "سوبر سكرَل الإبادة",
+      "nameAr": "سوبر سكرَل (الإبادة)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7c/Annihilation_Super-Skrull_Vol_1_4_Textless.jpg/revision/latest?cb=20160706210144",
       "species": "Skrull",
       "powers": [
@@ -22775,6 +23308,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [
         "Skrull"
       ],
@@ -22826,6 +23360,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "earths-mightiest-heroes",
+      "group": "variant",
       "affiliation": [
         "Skrull"
       ],
@@ -22871,6 +23406,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "illuminati-powers",
+      "group": "other",
       "affiliation": [
         "Skrull"
       ],
@@ -22918,18 +23454,22 @@ const drafts: Record<string, VersionDraft[]> = {
   "spider-man": [
     {
       "slug": "spider-man-tom",
+      "group": "variant",
       "existing": "spider-man-tom"
     },
     {
       "slug": "spider-man-tobey",
+      "group": "variant",
       "existing": "spider-man-tobey"
     },
     {
       "slug": "spider-man-andrew",
+      "group": "variant",
       "existing": "spider-man-andrew"
     },
     {
       "slug": "symbiote",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Symbiote Spider-Man",
       "nameAr": "سبايدر مان بالبدلة السوداء",
@@ -22985,16 +23525,18 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "spider-man-noir",
+      "group": "variant",
       "existing": "spider-man-noir"
     },
     {
       "slug": "iron-spider",
+      "group": "form",
       "affiliation": [
         "Avengers (MCU)",
         "New Avengers"
       ],
       "nameEn": "Iron Spider",
-      "nameAr": "العنكبوت الحديدي",
+      "nameAr": "آيرون سبايدر",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/40/Amazing_Spider-Man_Vol_2_529_Textless.jpg/revision/latest?cb=20251015140959",
       "species": "Human mutate",
       "powers": [
@@ -23035,14 +23577,17 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ben-reilly",
+      "group": "other",
       "existing": "ben-reilly"
     },
     {
       "slug": "spider-ham",
+      "group": "variant",
       "existing": "spider-ham"
     },
     {
       "slug": "ultimate-universe",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Spider-Man (Ultimate Universe)",
       "nameAr": "سبايدر مان (عالم ألتيميت)",
@@ -23087,6 +23632,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "night-monkey",
+      "group": "variant-form",
       "affiliation": [
         "Avengers (MCU)"
       ],
@@ -23130,6 +23676,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "homemade-suit",
+      "group": "variant-form",
       "affiliation": [],
       "nameEn": "Spider-Man (Homemade Suit)",
       "nameAr": "سبايدر مان (بدلة منزلية الصنع)",
@@ -23172,6 +23719,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "cosmic",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Cosmic Spider-Man",
       "nameAr": "سبايدر مان الكوني",
@@ -23220,6 +23768,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "group": "variant",
       "category": "antihero",
       "nameEn": "Zombie Spider-Man",
       "nameAr": "سبايدر مان الزومبي",
@@ -23262,6 +23811,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "six-arms",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Six-Armed Spider-Man",
       "nameAr": "سبايدر مان بستة أذرع",
@@ -23302,6 +23852,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "man-spider",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Man-Spider",
       "nameAr": "مان سبايدر",
@@ -23347,6 +23898,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "the-other",
+      "group": "form",
       "affiliation": [
         "Avengers",
         "New Avengers"
@@ -23393,10 +23945,12 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "old-man-spider",
+      "group": "variant",
       "existing": "old-man-spider"
     },
     {
       "slug": "spider-carnage",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Spider-Carnage",
@@ -23446,10 +24000,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "star-lord": [
     {
       "slug": "tchalla",
+      "group": "other",
       "existing": "star-lord-tchalla"
     },
     {
       "slug": "celestial",
+      "group": "form",
       "affiliation": [
         "Guardians of the Galaxy",
         "Guardians of the Galaxy: MCU"
@@ -23500,6 +24056,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "beetle": [
     {
       "slug": "janice-lincoln",
+      "group": "other",
       "affiliation": [
         "Sinister Syndicate",
         "Sinister Six"
@@ -23541,6 +24098,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "black-cat": [
     {
       "slug": "animated-1994",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Black Cat (1994 animated series)",
@@ -23581,6 +24139,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "electro": [
     {
       "slug": "amazing-spider-man-2",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Electro (The Amazing Spider-Man 2)",
@@ -23629,6 +24188,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "francine-frye",
+      "group": "other",
       "affiliation": [
         "Sinister Syndicate",
         "Sinister Six"
@@ -23675,6 +24235,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "hobgoblin": [
     {
       "slug": "ned-leeds",
+      "group": "other",
       "affiliation": [],
       "category": "antivillain",
       "nameEn": "Hobgoblin (Ned Leeds)",
@@ -23713,6 +24274,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "kingpin": [
     {
       "slug": "daredevil-series",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Kingpin (Daredevil series)",
@@ -23756,6 +24318,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "spider-verse",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Kingpin (Into the Spider-Verse)",
@@ -23794,6 +24357,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mayor-fisk",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Mayor Fisk (Devil's Reign)",
@@ -23843,6 +24407,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "daredevil-2003",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Kingpin (2003 film)",
@@ -23886,6 +24451,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Ultimate Kingpin",
@@ -23924,6 +24490,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "kraven": [
     {
       "slug": "kraven-the-hunter-film",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Kraven the Hunter (2024 film)",
@@ -23967,6 +24534,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "marvels-spider-man-2",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Kraven (Marvel's Spider-Man 2 game)",
@@ -24005,6 +24573,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "lizard": [
     {
       "slug": "the-amazing-spider-man",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "The Lizard (The Amazing Spider-Man)",
@@ -24049,6 +24618,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "earth-65",
+      "group": "other",
       "affiliation": [],
       "category": "antivillain",
       "nameEn": "The Lizard of Earth-65 (Peter Parker)",
@@ -24083,6 +24653,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "mister-negative": [
     {
       "slug": "marvels-spider-man",
+      "group": "variant",
       "affiliation": [
         "Sinister Six"
       ],
@@ -24136,6 +24707,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "morbius": [
     {
       "slug": "morbius-film",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Morbius (2022 film)",
@@ -24180,6 +24752,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "mysterio": [
     {
       "slug": "far-from-home",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Mysterio (Far From Home)",
@@ -24223,6 +24796,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "old-man-logan",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Mysterio (Old Man Logan)",
@@ -24262,6 +24836,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "rhino": [
     {
       "slug": "amazing-spider-man-2",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Rhino (The Amazing Spider-Man 2)",
@@ -24303,6 +24878,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "sandman": [
     {
       "slug": "spider-man-3",
+      "group": "variant",
       "affiliation": [],
       "category": "antivillain",
       "nameEn": "Sandman (Spider-Man 3)",
@@ -24349,6 +24925,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "scorpion": [
     {
       "slug": "venom",
+      "group": "form",
       "affiliation": [
         "Sinister Six"
       ],
@@ -24394,6 +24971,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "shocker": [
     {
       "slug": "homecoming",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Shocker (Homecoming)",
@@ -24439,6 +25017,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "the-spot": [
     {
       "slug": "spider-verse",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "The Spot (Across the Spider-Verse)",
@@ -24485,6 +25064,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "vulture": [
     {
       "slug": "homecoming",
+      "group": "variant",
       "affiliation": [],
       "category": "antivillain",
       "nameEn": "Vulture (Homecoming)",
@@ -24535,6 +25115,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "starbrand": [
     {
       "slug": "ken-connell",
+      "group": "other",
       "nameEn": "Star Brand (Ken Connell)",
       "nameAr": "ستار براند (كين كونيل)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/84/Untold_Tales_of_the_New_Universe_Vol_1_1_Textless.jpg/revision/latest?cb=20260717162303",
@@ -24578,6 +25159,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "brandy-selby",
+      "group": "other",
       "nameEn": "Starbrand (Brandy Selby)",
       "nameAr": "ستاربراند (براندي سيلبي)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/26/Brandy_Selby_%28Earth-616%29_from_Avengers_Vol_8_55_001.jpg/revision/latest?cb=20220724154940",
@@ -24636,6 +25218,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "prehistoric",
+      "group": "other",
       "nameEn": "Prehistoric Starbrand",
       "nameAr": "ستاربراند ما قبل التاريخ",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/17/Avengers_Vol_8_26_Textless.jpg/revision/latest?cb=20210825145712",
@@ -24692,6 +25275,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "storm": [
     {
       "slug": "eternal",
+      "group": "form",
       "affiliation": [
         "X-Men"
       ],
@@ -24738,6 +25322,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "hadari-yao",
+      "group": "form",
       "affiliation": [
         "Wakandans",
         "Gods"
@@ -24785,6 +25370,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "what-if",
+      "group": "variant",
       "affiliation": [
         "Guardians of the Multiverse",
         "Gods"
@@ -24838,6 +25424,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "regent-of-arakko",
+      "group": "form",
       "affiliation": [
         "X-Men"
       ],
@@ -24884,6 +25471,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "queen-of-wakanda",
+      "group": "form",
       "affiliation": [
         "Wakandans",
         "X-Men",
@@ -24937,6 +25525,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "marvel-rivals",
+      "group": "variant",
       "affiliation": [
         "X-Men"
       ],
@@ -24978,6 +25567,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "animated",
+      "group": "variant",
       "affiliation": [
         "X-Men"
       ],
@@ -25028,6 +25618,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "affiliation": [
         "X-Men"
       ],
@@ -25078,11 +25669,12 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate-universe",
+      "group": "variant",
       "affiliation": [
         "Wakandans"
       ],
       "nameEn": "Storm of the Ultimate Universe",
-      "nameAr": "ستورم الكون الألتيميت",
+      "nameAr": "ستورم (عالم ألتيميت)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d4/Ororo_Munroe_%28Earth-6160%29_from_Ultimate_Black_Panther_Vol_1_2_001.jpg/revision/latest?cb=20240313142147",
       "species": "Mutant",
       "powers": [
@@ -25132,6 +25724,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "horseman-of-apocalypse",
+      "group": "form",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Storm, Horseman of Apocalypse",
@@ -25183,11 +25776,12 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [
         "X-Men"
       ],
       "nameEn": "Ultimate Storm",
-      "nameAr": "ألتيميت ستورم",
+      "nameAr": "ستورم ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f1/Ultimate_X-Men_Vol_1_26_Textless.jpg/revision/latest?cb=20051101184344",
       "species": "Mutant",
       "powers": [
@@ -25229,6 +25823,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "goddess-of-thunder",
+      "group": "form",
       "affiliation": ["X-Men", "Gods"],
       "nameEn": "Storm, Goddess of Thunder",
       "nameAr": "ستورم، إلهة الرعد",
@@ -25271,6 +25866,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mohawk",
+      "group": "form",
       "affiliation": [
         "X-Men",
         "Morlocks"
@@ -25315,6 +25911,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "bloodstorm",
+      "group": "variant",
       "category": "antihero",
       "nameEn": "Bloodstorm",
       "nameAr": "بلودستورم",
@@ -25364,6 +25961,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "talos": [
     {
       "slug": "untamed",
+      "group": "variant",
       "affiliation": [
         "Skrull"
       ],
@@ -25411,6 +26009,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "party-thor",
+      "group": "variant",
       "affiliation": [
         "Skrull"
       ],
@@ -25455,6 +26054,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "abundant-glove",
+      "group": "variant-form",
       "affiliation": [
         "Skrull"
       ],
@@ -25500,6 +26100,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "thanos": [
     {
       "slug": "infinity-gauntlet",
+      "group": "form",
       "affiliation": ["Titans"],
       "nameEn": "Thanos with the Infinity Gauntlet (comics)",
       "nameAr": "ثانوس بقفاز اللانهاية (القصص المصورة)",
@@ -25549,6 +26150,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "infinity-war",
+      "group": "form",
       "affiliation": ["Titans"],
       "nameEn": "Thanos with the Infinity Gauntlet (MCU)",
       "nameAr": "ثانوس بقفاز اللانهاية (عالم مارفل السينمائي)",
@@ -25590,6 +26192,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "heart-of-the-universe",
+      "group": "form",
       "affiliation": ["Titans"],
       "nameEn": "Thanos with the Heart of the Universe",
       "nameAr": "ثانوس بقلب الكون",
@@ -25634,6 +26237,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "king-thanos",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "King Thanos",
@@ -25689,10 +26293,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "thor": [
     {
       "slug": "jane-foster",
+      "group": "other",
       "existing": "jane-foster"
     },
     {
       "slug": "rune-king",
+      "group": "form",
       "affiliation": ["Asgard", "Gods"],
       "nameEn": "Rune King Thor",
       "nameAr": "ثور ملك الرونات",
@@ -25736,6 +26342,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "king-thor",
+      "group": "form",
       "affiliation": ["Asgard", "Gods"],
       "nameEn": "King Thor",
       "nameAr": "الملك ثور",
@@ -25784,6 +26391,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "unworthy-thor",
+      "group": "form",
       "affiliation": ["Avengers", "Asgard", "Gods"],
       "nameEn": "Unworthy Thor",
       "nameAr": "ثور غير الجدير",
@@ -25823,8 +26431,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "nameEn": "Ultimate Thor",
-      "nameAr": "ألتيميت ثور",
+      "nameAr": "ثور ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e5/Ultimate_Thor_Vol_1_1_Textless.jpg/revision/latest?cb=20100828133919",
       "category": "hero",
       "species": "Asgardian",
@@ -25870,6 +26479,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "herald-of-thunder",
+      "group": "form",
       "nameEn": "Thor, Herald of Thunder",
       "nameAr": "ثور، رسول الرعد",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/45/Thor_Odinson_%28Earth-616%29_from_Thor_Vol_6_1_002.png/revision/latest?cb=20200101224528",
@@ -25925,10 +26535,12 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "throg",
+      "group": "other",
       "existing": "throg"
     },
     {
       "slug": "party-prince",
+      "group": "variant",
       "nameEn": "Party Thor",
       "nameAr": "ثور أمير الحفلات",
       "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/26/Thor_-_Party_Prince_Thor_Infobox.png/revision/latest?cb=20260820190609",
@@ -25976,6 +26588,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ragnarok",
+      "group": "other",
       "nameEn": "Ragnarok",
       "nameAr": "راغناروك",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bf/Ragnarok_%28Earth-616%29_from_Dark_Avengers_Vol_1_189_001.png/revision/latest?cb=20130524163118",
@@ -26037,6 +26650,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "thunderstrike",
+      "group": "other",
       "nameEn": "Thunderstrike (Eric Masterson)",
       "nameAr": "ثندرسترايك (إريك ماسترسون)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7f/Thunderstrike_Vol_1_1_Textless.jpg/revision/latest?cb=20130720145039",
@@ -26096,6 +26710,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "zombie",
+      "group": "variant",
       "nameEn": "Zombie Thor",
       "nameAr": "ثور الزومبي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9e/Thor_Odinson_%28Earth-2149%29_from_Marvel_Zombies_Vol_1_1_0001.jpg/revision/latest?cb=20191203052453",
@@ -26145,6 +26760,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "thor-2099",
+      "group": "other",
       "nameEn": "Thor 2099 (Cecil McAdam)",
       "nameAr": "ثور 2099 (سيسيل ماك آدم)",
       "image": "/art/thor-2099.jpg",
@@ -26190,6 +26806,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "destroyer",
+      "group": "form",
       "nameEn": "Thor in the Destroyer",
       "nameAr": "ثور داخل المدمّر",
       "image": "/art/thor-destroyer.jpg",
@@ -26247,6 +26864,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "war-thor",
+      "group": "other",
       "nameEn": "War Thor (Volstagg)",
       "nameAr": "ثور الحرب (فولستاغ)",
       "image": "/art/thor-war-thor.jpg",
@@ -26305,6 +26923,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "spider-woman": [
     {
       "slug": "veranke",
+      "group": "other",
       "affiliation": [
         "Skrull"
       ],
@@ -26358,6 +26977,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "elektra": [
     {
       "slug": "skrull",
+      "group": "other",
       "affiliation": [
         "Skrull"
       ],
@@ -26407,6 +27027,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "war-machine": [
     {
       "slug": "raava",
+      "group": "other",
       "affiliation": [
         "Skrull"
       ],
@@ -26458,10 +27079,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "ultron": [
     {
       "slug": "infinity-ultron",
+      "group": "variant",
       "existing": "infinity-ultron"
     },
     {
       "slug": "age-of-ultron",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Ultron (Age of Ultron comic)",
       "nameAr": "ألترون (قصة عصر ألترون)",
@@ -26509,6 +27132,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultron-pym",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Ultron Pym",
       "nameAr": "ألترون بيم",
@@ -26556,6 +27180,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "sigma",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Ultron Sigma",
       "nameAr": "ألترون سيجما",
@@ -26604,6 +27229,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "mighty-avengers",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Ultron in the Wasp's image",
       "nameAr": "ألترون بهيئة واسب",
@@ -26652,6 +27278,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "next-avengers",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Ultron (Next Avengers)",
       "nameAr": "ألترون (المنتقمون القادمون)",
@@ -26702,6 +27329,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultron-phalanx",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Ultron-Phalanx",
       "nameAr": "ألترون الفالانكس",
@@ -26751,6 +27379,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "venom": [
     {
       "slug": "king-in-black",
+      "group": "form",
       "affiliation": ["Symbiotes"],
       "nameEn": "King in Black Venom",
       "nameAr": "فينوم ملك السواد",
@@ -26801,10 +27430,12 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "anti-venom",
+      "group": "form",
       "existing": "anti-venom"
     },
     {
       "slug": "films",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Venom (2018 film series)",
@@ -26866,10 +27497,11 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Ultimate Venom",
-      "nameAr": "ألتيميت فينوم",
+      "nameAr": "فينوم ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/41/Ultimate_Spider-Man_Vol_1_128_Textless.jpg/revision/latest?cb=20130112040042",
       "species": "Symbiote",
       "powers": [
@@ -26915,6 +27547,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "spider-man-3",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Venom (Spider-Man 3)",
@@ -26968,10 +27601,12 @@ const drafts: Record<string, VersionDraft[]> = {
   "vision": [
     {
       "slug": "white-vision",
+      "group": "form",
       "existing": "white-vision"
     },
     {
       "slug": "westview-vision",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Westview Vision",
       "nameAr": "فيجن ويستفيو",
@@ -27000,7 +27635,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "en": "Talked White Vision into remembering",
-          "ar": "أقنع الرؤية البيضاء باستعادة ذاكرته"
+          "ar": "أقنع فيجن الأبيض باستعادة ذاكرته"
         }
       ],
       "origin": {
@@ -27017,6 +27652,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "what-if",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Vision (What If...?)",
       "nameAr": "فيجن (ماذا لو...؟)",
@@ -27058,6 +27694,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "the-visions",
+      "group": "form",
       "affiliation": [
         "Avengers"
       ],
@@ -27103,12 +27740,13 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "young-avengers",
+      "group": "other",
       "affiliation": [
         "Avengers",
         "Young Avengers"
       ],
       "nameEn": "Vision of the Young Avengers",
-      "nameAr": "فيجن المنتقمين اليافعين",
+      "nameAr": "فيجن من المنتقمين اليافعين",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/82/Young_Avengers_Presents_Vol_1_4_Textless.jpg/revision/latest?cb=20170116083837",
       "species": "Artificial intelligence",
       "powers": [
@@ -27153,6 +27791,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "ultimate",
+      "group": "variant",
       "affiliation": [],
       "category": "supporting",
       "nameEn": "Ultimate Vision",
@@ -27200,6 +27839,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "wiccan": [
     {
       "slug": "demiurge",
+      "group": "form",
       "affiliation": ["Young Avengers", "Magic"],
       "nameEn": "Wiccan, the Demiurge",
       "nameAr": "ويكان، الديميورغ",
@@ -27253,6 +27893,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "winter-soldier": [
     {
       "slug": "white-wolf",
+      "group": "form",
       "affiliation": [
         "Super-soldiers"
       ],
@@ -27304,6 +27945,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "captain-america",
+      "group": "form",
       "affiliation": [
         "Avengers",
         "Super-soldiers",
@@ -27364,6 +28006,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "wolverine": [
     {
       "slug": "old-man-logan",
+      "group": "variant",
       "affiliation": ["X-Men"],
       "nameEn": "Old Man Logan",
       "nameAr": "لوغان العجوز",
@@ -27412,6 +28055,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "weapon-x",
+      "group": "form",
       "affiliation": ["Weapon X"],
       "nameEn": "Weapon X",
       "nameAr": "السلاح إكس",
@@ -27462,6 +28106,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "age-of-apocalypse",
+      "group": "variant",
       "nameEn": "Weapon X (Age of Apocalypse)",
       "nameAr": "السلاح إكس (عصر أبوكاليبس)",
       "image": "/art/wolverine-age-of-apocalypse.jpg",
@@ -27512,6 +28157,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "horseman-death",
+      "group": "form",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Wolverine, Horseman of Death",
@@ -27561,8 +28207,9 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "old-man-phoenix",
+      "group": "form",
       "nameEn": "Old Man Phoenix",
-      "nameAr": "العجوز فينيكس",
+      "nameAr": "العنقاء العجوز",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/57/James_Howlett_%28Earth-14412%29_from_Avengers_Vol_8_38_001.jpg/revision/latest?cb=20210407223611",
       "species": "Mutant",
       "powers": [
@@ -27609,6 +28256,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "enemy-of-the-state",
+      "group": "form",
       "affiliation": [
         "HYDRA",
         "The Hand"
@@ -27657,6 +28305,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "thaddeus-ross": [
     {
       "slug": "human",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Thaddeus Ross",
       "nameAr": "ثاديوس روس",

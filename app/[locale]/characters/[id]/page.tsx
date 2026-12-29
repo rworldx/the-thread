@@ -24,12 +24,14 @@ import type { RelationKind } from "@/content/character-schema";
 import { social } from "@/lib/page-meta";
 import { VersionPicker } from "@/app/components/version-picker";
 import { RankLink } from "@/app/components/rank-link";
+import { VERSION_GROUPS } from "@/content/character-versions";
 import { VERSION_ONLY } from "@/content/version-only";
 import {
   asVersion,
   baseIdOf,
   existingOf,
   switcherFor,
+  variantsOf,
   versionOf,
   versionRank,
   revealedInForm,
@@ -184,13 +186,25 @@ export async function renderCharacter(
       .values(),
   ].sort((a, b) => b.count - a.count);
 
-  const grouped = KIND_ORDER.map((kind) => ({
-    kind,
-    items: c.related
-      .filter((r) => r.kind === kind)
+  /* The variants of its menu, then any other the record names (Miles Morales
+     has no place in Spider-Man's menu). A record in both is listed once. */
+  const menuId = menuBase ?? baseIdOf(id);
+  const variants = variantsOf(switcher).map((s) => ({
+    id: s.key || menuId!,
+    href: s.href,
+    nameEn: s.nameEn,
+    nameAr: s.nameAr,
+    image: s.image,
+  }));
+  const fromMenu = new Set(variants.map((v) => v.id));
+  const grouped = KIND_ORDER.map((kind) => {
+    const own = c.related
+      .filter((r) => r.kind === kind && !(kind === "variant" && fromMenu.has(r.id)))
       .map((r) => characterOf(r.id))
-      .filter((x): x is NonNullable<typeof x> => Boolean(x)),
-  })).filter((g) => g.items.length > 0);
+      .filter((x): x is NonNullable<typeof x> => Boolean(x))
+      .map((x) => ({ ...x, href: `/${locale}/characters/${x.id}` }));
+    return { kind, items: kind === "variant" ? [...variants, ...own] : own };
+  }).filter((g) => g.items.length > 0);
 
   /* Only the lists this character has. A tab that opens on nothing is a
      dead end; with one list left there is no bar at all. */
@@ -289,9 +303,15 @@ export async function renderCharacter(
                 label={t("characters.versions")}
                 count={t("characters.versionCount", { n: switcher.length })}
                 rankLabel={t("characters.versionRank", { n: "{n}" })}
+                groups={VERSION_GROUPS.map((g) => ({
+                  id: g,
+                  name: t(`characters.versionGroup.${g}`),
+                  note: t(`characters.versionGroupNote.${g}`),
+                }))}
                 lang={ar ? "ar" : "en"}
                 items={switcher.map((s) => ({
                   key: s.key,
+                  group: s.group,
                   href: s.href,
                   name: ar ? s.nameAr : s.nameEn,
                   image: s.image,
@@ -777,7 +797,7 @@ export async function renderCharacter(
                     {g.items.map((r) => (
                       <li key={r.id}>
                         <Link
-                          href={`/${locale}/characters/${r.id}`}
+                          href={r.href}
                           className="relation"
                         >
                           <Avatar

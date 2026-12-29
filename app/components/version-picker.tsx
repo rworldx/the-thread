@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef } from "react";
+import { useEffect, useId, useRef } from "react";
 import { Avatar } from "@/app/components/avatar";
 import { chooseVersion } from "@/lib/version-choice";
 
@@ -18,7 +18,10 @@ import { chooseVersion } from "@/lib/version-choice";
  * Each row carries the form's art and its place in the power ranking, so the
  * menu answers the question a reader opens it with, "which of these is the
  * strongest?", before they pick one. The ranks are the same numbers the page
- * shows, and the rows stay in the base's order: base first, then the forms.
+ * shows. The character comes first, then its groups, each with a heading that
+ * stays in view while its rows scroll: forms, variants, the variants' own
+ * forms, other people. A group
+ * with nobody in it is not drawn.
  *
  * Closes when you leave it, and when the page changes under it: a native
  * <details> does neither on its own (see settings-dismiss.tsx).
@@ -28,6 +31,7 @@ export function VersionPicker({
   label,
   count,
   rankLabel,
+  groups,
   items,
   lang,
 }: {
@@ -38,8 +42,11 @@ export function VersionPicker({
   count: string;
   /** "#{n}", already localised, with {n} to fill. */
   rankLabel: string;
+  /** The headings, localised, in the order they are drawn. */
+  groups: { id: string; name: string; note: string }[];
   items: {
     key: string;
+    group?: string;
     href: string;
     name: string;
     image: string | null;
@@ -52,6 +59,7 @@ export function VersionPicker({
   lang: string;
 }) {
   const ref = useRef<HTMLDetailsElement>(null);
+  const headId = useId();
   const pathname = usePathname();
   const current = items.find((i) => i.current) ?? items[0]!;
 
@@ -79,6 +87,32 @@ export function VersionPicker({
     };
   }, []);
 
+  const row = (i: (typeof items)[number]) => (
+    <li key={i.href}>
+      <Link
+        href={i.href}
+        className="version-menu-item"
+        aria-current={i.current ? "page" : undefined}
+        onClick={() => {
+          if (!i.person) chooseVersion(baseId, i.key, i.record);
+        }}
+        /* REPLACE, not push: switching form is changing this page,
+           not going somewhere. Pushed, "All characters" (a history
+           back) walked through every form picked before reaching the
+           grid. */
+        replace
+      >
+        <Avatar src={i.image} name={i.name} />
+        <bdi lang={lang} className="version-menu-name">
+          {i.name}
+        </bdi>
+        <span className="version-menu-rank tabular">
+          {rankLabel.replace("{n}", String(i.rank))}
+        </span>
+      </Link>
+    </li>
+  );
+
   return (
     <details ref={ref} className="version-menu">
       {/* A small chip, the count of forms. Its accessible name says what it
@@ -92,31 +126,25 @@ export function VersionPicker({
         <span className="settings-caret" aria-hidden="true" />
       </summary>
       <ul className="version-menu-list" role="list">
-        {items.map((i) => (
-          <li key={i.href}>
-            <Link
-              href={i.href}
-              className="version-menu-item"
-              aria-current={i.current ? "page" : undefined}
-              onClick={() => {
-                if (!i.person) chooseVersion(baseId, i.key, i.record);
-              }}
-              /* REPLACE, not push: switching form is changing this page,
-                 not going somewhere. Pushed, "All characters" (a history
-                 back) walked through every form picked before reaching the
-                 grid. */
-              replace
-            >
-              <Avatar src={i.image} name={i.name} />
-              <bdi lang={lang} className="version-menu-name">
-                {i.name}
-              </bdi>
-              <span className="version-menu-rank tabular">
-                {rankLabel.replace("{n}", String(i.rank))}
-              </span>
-            </Link>
-          </li>
-        ))}
+        {items.filter((i) => !i.group).map(row)}
+        {groups.map((g) => {
+          const own = items.filter((i) => i.group === g.id);
+          if (!own.length) return null;
+          return (
+            <li key={g.id} className="version-menu-group">
+              {/* Not a heading: the page's outline is the character's, and a
+                  menu does not add to it. The list is named by it instead. */}
+              <div id={`${headId}-${g.id}`} className="version-menu-head">
+                <span>{g.name}</span>
+                <span className="version-menu-note">{g.note}</span>
+                <span className="version-menu-size tabular">{own.length}</span>
+              </div>
+              <ul role="list" aria-labelledby={`${headId}-${g.id}`}>
+                {own.map(row)}
+              </ul>
+            </li>
+          );
+        })}
       </ul>
     </details>
   );

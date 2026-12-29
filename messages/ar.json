@@ -382,7 +382,7 @@
       "ally": "حلفاء",
       "enemy": "أعداء",
       "family": "عائلة",
-      "variant": "نسخ",
+      "variant": "نسخ بديلة",
       "team": "فريق",
       "host": "المضيف",
       "love": "علاقة حب",
@@ -607,7 +607,19 @@
     "notInThisForm": "لم يظهر على الشاشة بهذا الشكل بعد.",
     "versionAbove": "فوق {name} مباشرة",
     "versionBelow": "تحت {name} مباشرة",
-    "versionCount": "{n, plural, one {شكل واحد} two {شكلان} few {# أشكال} many {# شكلًا} other {# شكل}}",
+    "versionCount": "{n, plural, one {نسخة واحدة} two {نسختان} few {# نسخ} many {# نسخة} other {# نسخة}}",
+    "versionGroup": {
+      "form": "أشكال أخرى",
+      "variant": "نسخ بديلة",
+      "variant-form": "أشكال النسخ البديلة",
+      "other": "شخصيات أخرى"
+    },
+    "versionGroupNote": {
+      "form": "الشخصية نفسها، لكن تغيّرت",
+      "variant": "من أكوان أخرى",
+      "variant-form": "نسخة بديلة، لكن تغيّرت",
+      "other": "بالزي أو اللقب نفسه"
+    },
     "versionRank": "رقم {n}",
     "artNote": "الصورة في الأعلى رسم للشخصية، أما صور الوجوه فهي للممثلين الذين أدّوا الدور.",
     "playedByHeading": "الوجوه التي جسّدتها",

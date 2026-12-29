@@ -607,7 +607,19 @@
     "notInThisForm": "Not on screen in this form yet.",
     "versionAbove": "just above {name}",
     "versionBelow": "just below {name}",
-    "versionCount": "{n, plural, one {# form} other {# forms}}",
+    "versionCount": "{n, plural, one {# version} other {# versions}}",
+    "versionGroup": {
+      "form": "Forms",
+      "variant": "Variants",
+      "variant-form": "Variants' forms",
+      "other": "Other people"
+    },
+    "versionGroupNote": {
+      "form": "Same person, changed",
+      "variant": "From another universe",
+      "variant-form": "A variant, changed",
+      "other": "Someone else in the role"
+    },
     "versionRank": "#{n}",
     "artNote": "The picture at the top is character artwork; the photographs of the faces are the actors who played them.",
     "playedByHeading": "The faces that played them",

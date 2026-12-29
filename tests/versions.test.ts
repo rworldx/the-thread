@@ -14,6 +14,7 @@ import {
   revealedInForm,
   rankOf,
   switcherFor,
+  variantsOf,
   versionOf,
   versionParams,
   versionGap,
@@ -28,6 +29,7 @@ import {
 } from "@/content/version-names";
 import { singleRecords } from "@/lib/version-choice";
 import { VERSION_FAME } from "@/content/version-fame";
+import { VERSION_GROUPS } from "@/content/character-versions";
 import { VERSION_ONLY } from "@/content/version-only";
 import { VERSION_TIES } from "@/content/version-ties";
 
@@ -160,7 +162,7 @@ describe("V. character versions", () => {
     }
   });
 
-  it("V5b the menu lists the forms from the best known to the least", () => {
+  it("V5b each group of the menu runs from the best known to the least", () => {
     const order = new Map(shownCharacters.map((c, i) => [c.id, i]));
     const written = new Map(
       VERSION_FAME.flatMap(([after, list]) =>
@@ -168,10 +170,12 @@ describe("V. character versions", () => {
       ),
     );
     for (const base of Object.keys(SHOWN_VERSIONS)) {
-      const places = switcherFor("en", base)!
-        .slice(1)
-        .flatMap((i) => written.get(`${base}/${i.key}`) ?? []);
-      expect(places, base).toEqual([...places].sort((a, b) => a - b));
+      for (const g of VERSION_GROUPS) {
+        const places = switcherFor("en", base)!
+          .filter((i) => i.group === g)
+          .flatMap((i) => written.get(`${base}/${i.key}`) ?? []);
+        expect(places, `${base} ${g}`).toEqual([...places].sort((a, b) => a - b));
+      }
     }
     /* Named, so an order that is wrong in both places still fails. */
     const menu = (id: string) => switcherFor("en", id)!.map((i) => i.key);
@@ -180,8 +184,46 @@ describe("V. character versions", () => {
     expect(jean.indexOf("dark-phoenix")).toBeLessThan(jean.indexOf("white-phoenix"));
     const spidey = menu("spider-man");
     expect(spidey.indexOf("symbiote")).toBeLessThan(spidey.indexOf("cosmic"));
-    expect(spidey.slice(1, 3)).toEqual(["spider-man-tobey", "spider-man-tom"]);
-    expect(menu("venom")[1]).toBe("films");
+    const variants = switcherFor("en", "spider-man")!.filter((i) => i.group === "variant");
+    expect(variants.slice(0, 2).map((i) => i.key)).toEqual(["spider-man-tobey", "spider-man-tom"]);
+  });
+
+  it("V5d every menu is the character, its forms, its variants, their forms, then other people", () => {
+    for (const base of Object.keys(SHOWN_VERSIONS)) {
+      const [first, ...rest] = switcherFor("en", base)!;
+      expect([first!.key, first!.group], base).toEqual(["", undefined]);
+      const places = rest.map((i) => VERSION_GROUPS.indexOf(i.group!));
+      expect(places, base).not.toContain(-1);
+      expect(places, base).toEqual([...places].sort((a, b) => a - b));
+    }
+    /* Named, one of each kind that is easy to get wrong. */
+    const groupIn = (base: string, key: string) =>
+      switcherFor("en", base)!.find((i) => i.key === key)!.group;
+    expect(groupIn("iron-man", "mark-50")).toBe("form");
+    expect(groupIn("thor", "king-thor")).toBe("form");
+    expect(groupIn("iron-man", "ultimate")).toBe("variant");
+    /* Tom Holland's own suits, on the comics character's menu. */
+    expect(groupIn("spider-man", "night-monkey")).toBe("variant-form");
+    expect(groupIn("hela", "queen-in-black")).toBe("variant-form");
+    /* One record, two menus: a T'Challa of another world, and not Peter Quill. */
+    expect(groupIn("black-panther", "star-lord-tchalla")).toBe("variant");
+    expect(groupIn("star-lord", "star-lord-tchalla")).toBe("other");
+    expect(groupIn("spider-man", "ben-reilly")).toBe("other");
+  });
+
+  it("V5e every variant is a connection, both ways", () => {
+    for (const base of Object.keys(SHOWN_VERSIONS)) {
+      const menu = switcherFor("en", base)!;
+      const seen = (key: string) =>
+        variantsOf(menu.map((i) => ({ ...i, current: i.key === key }))).map((i) => i.key);
+      expect(seen(""), base).toEqual(
+        menu.filter((i) => i.group === "variant").map((i) => i.key),
+      );
+      for (const i of menu.slice(1)) {
+        const isVariant = i.group === "variant" || i.group === "variant-form";
+        expect(seen(i.key), `${base}/${i.key}`).toEqual(isVariant ? [""] : []);
+      }
+    }
   });
 
   it("V5c a form's page hides its surprises and offers them behind the switch", () => {

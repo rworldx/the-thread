@@ -3497,8 +3497,10 @@ a:has(.portrait):focus-visible {
 .version-menu .settings-caret {
   inline-size: 0.4em;
   block-size: 0.4em;
-  border-inline-end-width: 1.5px;
-  border-block-end-width: 1.5px;
+  /* Physical, like the caret's own two borders: a logical width went to the
+     left side in Arabic and drew the arrow crooked. */
+  border-right-width: 1.5px;
+  border-bottom-width: 1.5px;
 }
 .version-menu-count {
   white-space: nowrap;
@@ -3516,13 +3518,22 @@ a:has(.portrait):focus-visible {
   margin: 0;
   padding: var(--space-2);
   list-style: none;
-  max-block-size: min(26rem, 60dvh);
+  max-block-size: min(30rem, 66dvh);
   overflow-y: auto;
   overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-hairline) transparent;
+  /* A row reached with Tab stops below the heading that stays on top. */
+  scroll-padding-block-start: 2.75rem;
   border: 1px solid var(--color-hairline);
   border-radius: var(--radius-card);
   background: var(--color-surface-2);
   box-shadow: var(--shadow-card);
+}
+@media (min-width: 48rem) {
+  .version-menu-list {
+    inline-size: min(25rem, calc(100vw - 3rem));
+  }
 }
 /* On a phone the name line is a narrow column beside the art, too narrow
    for the panel. There the panel spans the hero instead: the hero is its
@@ -3545,12 +3556,38 @@ a:has(.portrait):focus-visible {
     margin-block-start: var(--space-2);
   }
 }
-/* The base, then its forms: a hairline under the first row says the list
-   is "this person" and then "this person, otherwise". */
-.version-menu-list > li:first-child {
-  padding-block-end: var(--space-1);
-  margin-block-end: var(--space-1);
+/* THE GROUPS: forms, variants, their forms, other people. Each heading sticks to the top
+   of the panel, over its own padding, so a long menu always says which group
+   the rows in view belong to. The count sits in the ranks' column. */
+.version-menu-group {
+  margin-block-start: var(--space-2);
+}
+.version-menu-group > ul {
+  margin: 0;
+  padding: var(--space-1) 0 0;
+  list-style: none;
+}
+.version-menu-head {
+  position: sticky;
+  inset-block-start: calc(-1 * var(--space-2));
+  z-index: 1;
+  display: flex;
+  align-items: baseline;
+  column-gap: var(--space-2);
+  padding: 0.75rem var(--space-2) 0.5rem;
   border-block-end: 1px solid var(--color-hairline);
+  background: var(--color-surface-2);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+.version-menu-note,
+.version-menu-size {
+  color: var(--color-ink-soft);
+  font-weight: 400;
+}
+.version-menu-size {
+  margin-inline-start: auto;
 }
 .version-menu-item {
   display: grid;

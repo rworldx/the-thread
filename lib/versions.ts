@@ -1,8 +1,10 @@
 import type { Character } from "@/content/character-schema";
 import {
   VERSIONS,
+  VERSION_GROUPS,
   type AnyVersion,
   type NewVersion,
+  type VersionGroup,
 } from "@/content/character-versions";
 import { VERSION_FAME } from "@/content/version-fame";
 import {
@@ -237,6 +239,8 @@ export interface SwitcherItem {
   /** Its place in the power ranking: the form's own slot for a version. */
   rank: number;
   current: boolean;
+  /** Which part of the menu it is in. None for the character itself. */
+  group?: VersionGroup;
   /** Hero, villain and so on, as this form. */
   category: Character["category"];
   /** A form that is a character of its own: its key is that record's id. */
@@ -247,8 +251,9 @@ export interface SwitcherItem {
 }
 
 /**
- * THE SWITCHER for a page: the base first, then each version in its listed
- * order. Null for a character with no versions. `current` is the page being
+ * THE SWITCHER for a page: the base first, then the forms, the variants, the
+ * variants' own forms and the other people, each group from the best known to
+ * the least. Null for a character with no versions. `current` is the page being
  * shown: the base id, an existing version's id, or a new version's slug.
  */
 export function switcherFor(
@@ -275,14 +280,16 @@ export function switcherFor(
       current: id === baseId && !slug,
     },
   ];
-  /* The character first, then the forms from the best known to the least. */
-  const byFame = [...SHOWN_VERSIONS[baseId]!].sort(
-    (a, b) => formFame(FAME_ORDER, baseId, a) - formFame(FAME_ORDER, baseId, b),
+  const inOrder = [...SHOWN_VERSIONS[baseId]!].sort(
+    (a, b) =>
+      VERSION_GROUPS.indexOf(a.group) - VERSION_GROUPS.indexOf(b.group) ||
+      formFame(FAME_ORDER, baseId, a) - formFame(FAME_ORDER, baseId, b),
   );
-  for (const v of byFame) {
+  for (const v of inOrder) {
     if (isNew(v)) {
       items.push({
         key: v.slug,
+        group: v.group,
         href: `/${locale}/characters/${baseId}/${v.slug}`,
         nameEn: v.nameEn,
         nameAr: v.nameAr,
@@ -297,6 +304,7 @@ export function switcherFor(
       if (!c) continue;
       items.push({
         key: c.id,
+        group: v.group,
         href: `/${locale}/characters/${baseId}/${v.slug}`,
         nameEn: c.nameEn,
         nameAr: c.nameAr,
@@ -311,6 +319,18 @@ export function switcherFor(
     }
   }
   return items;
+}
+
+/**
+ * THE VARIANTS A PAGE IS CONNECTED TO, read off its menu so the two never
+ * disagree: a character lists every variant of it, best known first, and a
+ * variant (or a variant's own form) links back to the character.
+ */
+export function variantsOf(menu: SwitcherItem[] | null): SwitcherItem[] {
+  const here = menu?.find((i) => i.current);
+  if (!menu || !here) return [];
+  if (!here.group) return menu.filter((i) => i.group === "variant");
+  return here.group === "variant" || here.group === "variant-form" ? [menu[0]!] : [];
 }
 
 /** One form as a card shows it: on the characters grid and the tier board. */

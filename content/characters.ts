@@ -13668,7 +13668,7 @@ const whiteVision: CharacterDraft[] = [
   {
     id: "white-vision",
     nameEn: "White Vision",
-    nameAr: "الرؤية البيضاء",
+    nameAr: "فيجن الأبيض",
     aliases: ["White Vision"],
     category: "antihero",
     affiliation: [],
