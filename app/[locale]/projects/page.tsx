@@ -7,6 +7,7 @@ import { seasonLabel } from "@/lib/describe";
 import { uiMessages } from "@/lib/ui-messages";
 import { isReleased } from "@/lib/saga";
 import { categoriesOf } from "@/lib/categories";
+import { readerGenres } from "@/lib/genres";
 import { soonOf } from "@/app/components/soon-slip";
 import { ProjectBrowser, type ProjectCard } from "@/app/components/project-browser";
 import { social } from "@/lib/page-meta";
@@ -59,11 +60,10 @@ export default async function ProjectsPage({
     titleEn: x.titleEn,
     titleAr: x.titleAr,
     year: x.releaseDate.slice(0, 4),
-    universe: x.universe,
     categories: categoriesOf(x),
     type: x.type,
     episodic: episodesOf(x.id).length > 0,
-    genres: genresOf(x.id),
+    genres: readerGenres(genresOf(x.id)),
     score: ratingsOf(x.id).imdb?.score ?? null,
     poster: posterOf(x.id),
     seasons: seasonLabel(x, msg) || null,

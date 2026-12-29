@@ -117,6 +117,8 @@ export default async function CollectionPage({ params }: Params) {
   const list = orderedMembers(id, order);
   const more = moreOf(id);
   const rest = more.flatMap((g) => g.list);
+  /* One from each universe first: two seasons of I Am Groot share a poster. */
+  const peek = [...new Set([...more.map((g) => g.list[0]!), ...rest])].slice(0, 3);
   const base = `/${locale}/universes/${id}`;
   const Back = id === "mcu" ? Link : BackLink;
   const href = (o: Order, v: View) => (o === "release" && v === "posters" ? base : `${base}/${o}/${v}`);
@@ -222,7 +224,7 @@ export default async function CollectionPage({ params }: Params) {
               looking for First Steps sees First Steps before pressing. */}
           <summary>
             <span className="more-peek" aria-hidden="true">
-              {rest.slice(0, 3).map((x) => (
+              {peek.map((x) => (
                 <Poster key={x.id} title={x} posterPath={posterOf(x.id)} size="panel" locale={locale} />
               ))}
             </span>
@@ -237,7 +239,9 @@ export default async function CollectionPage({ params }: Params) {
           </summary>
           {more.map((g) => (
             <section key={g.from} aria-labelledby={`more-${g.from}`}>
-              <h2 id={`more-${g.from}`}>{t(`universes.name.${g.from}`)}</h2>
+              <h2 id={`more-${g.from}`}>
+                <UniverseName id={g.from} t={t} />
+              </h2>
               <PosterGrid list={g.list} locale={locale} m={msg} numbered={false} />
             </section>
           ))}

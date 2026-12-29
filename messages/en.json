@@ -135,7 +135,7 @@
       "fox": "Fox: X-Men and Fantastic Four",
       "defenders": "The Defenders Saga",
       "marvel-tv": "Marvel Television",
-      "legacy": "Before Marvel Studios",
+      "legacy": "Other Live-Action",
       "animation": "Animation"
     },
     "short": {
@@ -144,7 +144,7 @@
       "fox": "Fox",
       "defenders": "Defenders",
       "marvel-tv": "Marvel TV",
-      "legacy": "Pre-MCU",
+      "legacy": "Live-action",
       "animation": "Animation"
     }
   },
@@ -728,7 +728,7 @@
   },
   "universes": {
     "metaTitle": "Multiverse",
-    "metaDescription": "The MCU, the X-Men, the Fantastic Four, the Spider-Verse, Marvel television, the animation, and what came before — each in release or story order, as posters or on a timeline.",
+    "metaDescription": "The MCU, the X-Men, the Fantastic Four, the Spider-Verse, Marvel television, the animation, and every other live-action title — each in release or story order, as posters or on a timeline.",
     "heading": "The Multiverse",
     "lede": "Marvel is not one universe. Pick one: each has the same two views, and some can also be put in story order.",
     "hasStory": "Story order available",
@@ -747,7 +747,8 @@
       "spider-verse": "More Spider-Man",
       "x-men": "More X-Men",
       "fantastic-four": "More Fantastic Four",
-      "defenders": "The story goes on"
+      "defenders": "The story goes on",
+      "animation": "More animation"
     },
     "moreElsewhere": "{n, plural, one {# title} other {# titles}} in other universes",
     "moreInMcu": "{n, plural, one {# title} other {# titles}} in the MCU",
@@ -759,7 +760,7 @@
       "fantastic-four": "Fantastic Four",
       "spider-verse": "Spider-Verse",
       "marvel-tv": "Marvel Television",
-      "legacy": "Before Marvel Studios",
+      "legacy": "Other Live-Action",
       "animation": "Animation",
       "defenders": "The Defenders Saga"
     },
@@ -769,7 +770,7 @@
       "fantastic-four": "The same studio, an entirely separate thing. Three attempts before Marvel Studios got the rights back.",
       "spider-verse": "Sony has held the Spider-Man film rights since 1999. Three live-action eras and an animated one, and the reason No Way Home needs homework.",
       "marvel-tv": "A different company from Marvel Studios: ABC, Freeform and Hulu, under a different executive. Absorbed in 2019, and its canon status went with it. Watch these because they are good, not because the films need them.",
-      "legacy": "Everything live-action Marvel licensed out before it started making its own — the 1944 serial, the television Hulk, Blade, the Raimi era's ancestors.",
+      "legacy": "The live-action Marvel that belongs to none of the others: the 1944 serial, the television Hulk, Blade, Ghost Rider, the first Punisher films. They are separate stories, so start with whichever you like.",
       "animation": "Separate continuities that borrow the same characters, and occasionally get referenced back.",
       "defenders": "Netflix's thirteen seasons ran alongside the films for years and then were folded in. One continuous story with its own crossover, and Echo requires all of it."
     }
@@ -784,7 +785,6 @@
     "searchPlaceholder": "Title...",
     "empty": "Nothing matches those filters.",
     "filter": {
-      "studio": "Studio",
       "genre": "Genre",
       "decade": "Decade",
       "any": "Any",
@@ -795,10 +795,24 @@
       "kindSeries": "Series",
       "kindSpecial": "Specials",
       "kindOneShot": "One-shots",
-      "order": "Order",
+      "orderFlip": "Press for {other}",
       "oldestFirst": "Oldest first",
       "newestFirst": "Newest first",
-      "more": "Filter and sort"
+      "more": "Filters"
+    },
+    "genre": {
+      "action": "Action",
+      "adventure": "Adventure",
+      "comedy": "Comedy",
+      "crime": "Crime",
+      "drama": "Drama",
+      "family": "Family",
+      "fantasy": "Fantasy",
+      "horror": "Horror",
+      "mystery": "Mystery",
+      "romance": "Romance",
+      "science-fiction": "Science fiction",
+      "thriller": "Thriller"
     },
     "category": {
       "all": "All",
@@ -808,7 +822,7 @@
       "fantastic-four": "Fantastic Four",
       "defenders": "Defenders Saga",
       "marvel-tv": "Marvel Television",
-      "legacy": "Legacy",
+      "legacy": "Other Live-Action",
       "animated": "Animated"
     }
   },

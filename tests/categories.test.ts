@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { titles } from "@/content/build";
 import { categoriesOf, CATEGORY_ORDER } from "@/lib/categories";
-import { membersOf, moreOf } from "@/lib/collections";
+import { collectionOf, membersOf, moreOf } from "@/lib/collections";
 
 const of = (id: string) => {
   const t = titles.find((x) => x.id === id);
@@ -21,6 +21,18 @@ describe("categories", () => {
     expect(of("spider-man-into-the-spider-verse")).toEqual(["animated", "spider-verse"]);
     expect(of("the-spectacular-spider-man")).toEqual(["animated", "spider-verse"]);
     expect(of("the-amazing-spider-man-1977")).toEqual(["legacy", "spider-verse"]);
+  });
+
+  it("every title is under its universe's button, and animated ones under Animated too", () => {
+    for (const t of titles) {
+      const home = collectionOf(t) === "animation" ? "animated" : collectionOf(t);
+      expect(categoriesOf(t), t.id).toContain(home);
+      if (t.type === "animation") expect(categoriesOf(t), t.id).toContain("animated");
+      expect(new Set(categoriesOf(t)).size, t.id).toBe(categoriesOf(t).length);
+    }
+    expect(of("what-if-s1")).toEqual(["animated", "mcu"]);
+    expect(of("modok-s1")).toEqual(["animated", "marvel-tv"]);
+    expect(of("your-friendly-neighborhood-spider-man")).toEqual(["animated", "mcu", "spider-verse"]);
   });
 
   it("lists Sony's own titles once", () => {
@@ -49,6 +61,12 @@ describe("categories", () => {
       const projects = titles.filter((t) => categoriesOf(t).includes(c)).map((t) => t.id);
       expect(page.sort(), c).toEqual(projects.sort());
     }
-    expect(moreOf("mcu")).toEqual([]);
+    for (const c of ["mcu", "marvel-tv", "legacy"] as const) expect(moreOf(c), c).toEqual([]);
+  });
+
+  it("Animation's page and button hold every animated title", () => {
+    const page = [...membersOf("animation"), ...moreOf("animation").flatMap((g) => g.list)];
+    const animated = titles.filter((t) => categoriesOf(t)[0] === "animated");
+    expect(page.map((t) => t.id).sort()).toEqual(animated.map((t) => t.id).sort());
   });
 });

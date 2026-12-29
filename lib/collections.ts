@@ -1,4 +1,4 @@
-import { categoriesOf } from "@/lib/categories";
+import { categoriesOf, categoryOf } from "@/lib/categories";
 import type { TitleSource } from "@/content/schema";
 import { titles, posterOf } from "@/content/build";
 import { releaseOrder } from "@/lib/graph";
@@ -166,17 +166,20 @@ export function orderedMembers(c: Collection, order: Order): TitleSource[] {
 }
 
 /**
- * THE REST OF THE FAMILY, by the universe each part is in. These pages are split
- * by who made a title, so First Steps is under the MCU and not under Fox's
- * Fantastic Four, and a reader who came for it found three older films. The
- * same titles /projects offers under the family's name.
+ * THE REST OF WHAT A PAGE'S NAME PROMISES, by the universe each part is in.
+ * These pages are split by who made a title, so First Steps is under the MCU and
+ * not under Fox's Fantastic Four, and a reader who came for it found three older
+ * films. A family's page holds what /projects offers under its name; Animation
+ * holds every other animated title (What If...?, the Spider-Verse films). The
+ * other live-action titles are what no universe claims, so nothing is missing.
  */
 export function moreOf(c: Collection): { from: Collection; list: TitleSource[] }[] {
+  const belongs = (t: TitleSource) =>
+    c === "animation"
+      ? categoryOf(t) === "animated"
+      : categoriesOf(t).includes(c);
   return COLLECTIONS.filter((from) => from !== c)
-    .map((from) => ({
-      from,
-      list: releaseOrder(membersOf(from).filter((t) => categoriesOf(t).includes(c))),
-    }))
+    .map((from) => ({ from, list: releaseOrder(membersOf(from).filter(belongs)) }))
     .filter((g) => g.list.length > 0);
 }
 

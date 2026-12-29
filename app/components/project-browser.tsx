@@ -7,8 +7,10 @@ import Link from "next/link";
 import { imageSources } from "@/image-loader";
 import { SafeImage } from "./safe-image";
 import { SoonSlip } from "./soon-slip";
+import { SwapIcon } from "./icons";
 import { IntentLink } from "./intent-link";
 import { useTranslations } from "next-intl";
+import { GENRES, type Genre } from "@/lib/genres";
 import { normalise, squash } from "@/lib/search";
 import { dismissOnEnter } from "./keyboard";
 
@@ -19,9 +21,10 @@ import { dismissOnEnter } from "./keyboard";
  * it runs in the browser over an index passed down from the server: 155 rows is
  * nothing to ship, and it means a filter is instant with no navigation.
  *
- * The four are deliberately different questions. Category is "which corner of
- * this", studio is "who owned it", genre is "what kind of night", year is
- * "when". A reader has one of those in mind, rarely two.
+ * They are deliberately different questions. Category is "which corner of
+ * this", kind is "how long have I got", genre is "what kind of night", decade is
+ * "when". Studio was a fifth, and it was the category list a second time: the
+ * same names, one of them (Fox) covering two of the buttons.
  */
 
 export interface ProjectCard {
@@ -29,14 +32,13 @@ export interface ProjectCard {
   titleEn: string;
   titleAr: string;
   year: string;
-  universe: string;
   /** Its own category first; a Spider-Man title also carries "spider-verse". */
   categories: string[];
   type: string;
   /** Whether TMDB lists episodes for it. See KINDS — this, not `type`, is
       what makes something a show. */
   episodic: boolean;
-  genres: string[];
+  genres: Genre[];
   score: number | null;
   poster: string | null;
   runtime: string | null;
@@ -57,9 +59,9 @@ export interface ProjectCard {
  */
 /** Module-level, so the hook's mount effect runs once per mount. */
 const PROJECT_DEFAULTS: {
-  order: string; kind: string; cat: string; studio: string;
+  order: string; kind: string; cat: string;
   genre: string; decade: string; q: string; view: string;
-} = { view: "posters", order: "oldest", kind: "all", cat: "all", studio: "all", genre: "all", decade: "all", q: "" };
+} = { view: "posters", order: "oldest", kind: "all", cat: "all", genre: "all", decade: "all", q: "" };
 
 /**
  * TWO WAYS TO LOOK AT THE SAME LIST. The timeline was its own page,
@@ -105,23 +107,18 @@ export function ProjectBrowser({
   /* Every filter in the URL, so back restores the whole view. */
   const [st, set] = useUrlState(PROJECT_DEFAULTS);
   const newestFirst = st.order === "newest";
-  const { kind, cat, studio, genre, decade, q: query } = st;
+  const { kind, cat, genre, decade, q: query } = st;
   const view = st.view === "timeline" ? "timeline" : "posters";
   const setNewestFirst = (v: boolean) => set({ order: v ? "newest" : "oldest" });
   const setKind = (v: string) => set({ kind: v });
   const setCat = (v: string) => set({ cat: v });
-  const setStudio = (v: string) => set({ studio: v });
   const setGenre = (v: string) => set({ genre: v });
   const setDecade = (v: string) => set({ decade: v });
   const setQuery = (v: string) => set({ q: v });
 
   /** Built from the data, so an option can never point at an empty set. */
-  const studios = useMemo(
-    () => [...new Set(index.map((x) => x.universe))].sort(),
-    [index],
-  );
   const genres = useMemo(
-    () => [...new Set(index.flatMap((x) => x.genres))].sort(),
+    () => GENRES.filter((g) => index.some((x) => x.genres.includes(g))),
     [index],
   );
   const decades = useMemo(
@@ -185,8 +182,7 @@ export function ProjectBrowser({
       (x) =>
         (kind === "all" || (KINDS[kind]?.(x) ?? true)) &&
         (cat === "all" || x.categories.includes(cat)) &&
-        (studio === "all" || x.universe === studio) &&
-        (genre === "all" || x.genres.includes(genre)) &&
+        (genre === "all" || (x.genres as string[]).includes(genre)) &&
         (decade === "all" || x.year.startsWith(decade.slice(0, 3))) &&
         (q === "" || (haystack.get(x.id) ?? "").includes(q) ||
           (haystack.get(x.id) ?? "").includes(squash(query))),
@@ -194,13 +190,12 @@ export function ProjectBrowser({
     /* `index` is already release order, so oldest-first is free and
        newest-first is one reverse — no date parsing, no re-sort. */
     return newestFirst ? [...kept].reverse() : kept;
-  }, [index, kind, cat, studio, genre, decade, query, haystack, newestFirst]);
+  }, [index, kind, cat, genre, decade, query, haystack, newestFirst]);
 
   const reset = () => {
     setNewestFirst(false);
     setKind("all");
     setCat("all");
-    setStudio("all");
     setGenre("all");
     setDecade("all");
     setQuery("");
@@ -211,7 +206,7 @@ export function ProjectBrowser({
      list is short. Category and search stay outside the fold and speak for
      themselves. */
   const activeHidden =
-    [kind, studio, genre, decade].filter((v) => v !== "all").length + (newestFirst ? 1 : 0);
+    [kind, genre, decade].filter((v) => v !== "all").length;
 
   return (
     <>
@@ -238,11 +233,11 @@ export function ProjectBrowser({
         </label>
 
         {/**
-         * FIVE DROPDOWNS WERE THE WHOLE FIRST SCREEN ON A PHONE.
+         * THE DROPDOWNS WERE THE WHOLE FIRST SCREEN ON A PHONE.
          *
          * Same pattern as the character bands: a native <details> that CSS
          * forces open and summary-less from 48rem, so the desktop row is
-         * unchanged, and below it one row that says how many of the five are
+         * unchanged, and below it one row that says how many of them are
          * set. No `open` attribute: closed is the point on a phone.
          */}
         <details className="filter-fold">
@@ -253,17 +248,6 @@ export function ProjectBrowser({
             )}
           </summary>
         <div className="filter-selects">
-          <label className="filter-select">
-            <span className="filter-label">{t("filter.order")}</span>
-            <select
-              value={newestFirst ? "newest" : "oldest"}
-              onChange={(e) => setNewestFirst(e.target.value === "newest")}
-            >
-              <option value="oldest">{t("filter.oldestFirst")}</option>
-              <option value="newest">{t("filter.newestFirst")}</option>
-            </select>
-          </label>
-
           <label className="filter-select">
             <span className="filter-label">{t("filter.kind")}</span>
             <select value={kind} onChange={(e) => setKind(e.target.value)}>
@@ -276,24 +260,12 @@ export function ProjectBrowser({
           </label>
 
           <label className="filter-select">
-            <span className="filter-label">{t("filter.studio")}</span>
-            <select value={studio} onChange={(e) => setStudio(e.target.value)}>
-              <option value="all">{t("filter.any")}</option>
-              {studios.map((s) => (
-                <option key={s} value={s}>
-                  {s}
-                </option>
-              ))}
-            </select>
-          </label>
-
-          <label className="filter-select">
             <span className="filter-label">{t("filter.genre")}</span>
             <select value={genre} onChange={(e) => setGenre(e.target.value)}>
               <option value="all">{t("filter.any")}</option>
               {genres.map((g) => (
                 <option key={g} value={g}>
-                  {g}
+                  {t(`genre.${g}`)}
                 </option>
               ))}
             </select>
@@ -347,24 +319,39 @@ export function ProjectBrowser({
           </>
         )}
       </p>
-        <div
-          className="seg"
-          role="radiogroup"
-          aria-label={tu("viewLabel")}
-          onKeyDown={onRadioKeys}
-        >
-          {VIEWS.map((v, i) => (
-            <button
-              key={v}
-              type="button"
-              role="radio"
-              aria-checked={view === v}
-              tabIndex={tabStop(view === v, i === 0, true)}
-              onClick={() => set({ view: v })}
-            >
-              {tu(v === "timeline" ? "viewTimeline" : "viewPosters")}
-            </button>
-          ))}
+        <div className="project-tools">
+          {/* Two orders are one button that turns round, as on Characters, and
+              it sits with the list it turns, not behind the fold on a phone. */}
+          <button
+            type="button"
+            className="chip project-order"
+            aria-description={t("filter.orderFlip", {
+              other: t(newestFirst ? "filter.oldestFirst" : "filter.newestFirst"),
+            })}
+            onClick={() => setNewestFirst(!newestFirst)}
+          >
+            {t(newestFirst ? "filter.newestFirst" : "filter.oldestFirst")}
+            <SwapIcon />
+          </button>
+          <div
+            className="seg"
+            role="radiogroup"
+            aria-label={tu("viewLabel")}
+            onKeyDown={onRadioKeys}
+          >
+            {VIEWS.map((v, i) => (
+              <button
+                key={v}
+                type="button"
+                role="radio"
+                aria-checked={view === v}
+                tabIndex={tabStop(view === v, i === 0, true)}
+                onClick={() => set({ view: v })}
+              >
+                {tu(v === "timeline" ? "viewTimeline" : "viewPosters")}
+              </button>
+            ))}
+          </div>
         </div>
       </div>
 

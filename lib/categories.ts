@@ -14,6 +14,12 @@ export function categoryOf(t: { id: string; universe: string; type: string }): s
      under an "animation" universe with type "series", and without this they
      landed in a category no filter offers. */
   if (t.type === "animation" || t.universe === "animation") return "animated";
+  return homeOf(t);
+}
+
+/** The category of the universe it is in, whatever it is drawn with. */
+function homeOf(t: { id: string; universe: string }): string {
+  if (t.universe === "animation") return "animated";
   if (t.universe === "sony") return "spider-verse";
   if (t.universe === "fox") {
     return t.id.startsWith("fantastic-four") ? "fantastic-four" : "x-men";
@@ -40,13 +46,13 @@ const FAMILY: [category: string, id: RegExp][] = [
 ];
 
 /**
- * Every category a title answers to: its own first, then the family it belongs
- * to when it is filed elsewhere. Homecoming is still MCU, Into the Spider-Verse
- * still Animated; both also turn up under Spider-Verse.
+ * Every category a title answers to: its own first, then its universe's, then
+ * the family's it belongs to. What If...? is Animated and MCU: under Animated
+ * alone, the MCU button was nine titles short.
  */
 export function categoriesOf(t: { id: string; universe: string; type: string }): string[] {
-  const own = categoryOf(t);
-  return [own, ...FAMILY.filter(([c, id]) => c !== own && id.test(t.id)).map(([c]) => c)];
+  const family = FAMILY.filter(([, id]) => id.test(t.id)).map(([c]) => c);
+  return [...new Set([categoryOf(t), homeOf(t), ...family])];
 }
 
 /** The order the categories are offered in, wherever they are offered. */
