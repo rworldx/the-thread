@@ -219,7 +219,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["zuri", ["deadpool/venompool", "thanos/king-thanos"]],
   ["deathlok", ["the-leader/comics"]],
   ["hyperion", ["captain-america/cap-wolf", "storm/what-if"]],
-  ["muneeba-khan", ["captain-america/ultimate", "groot/giant-groot"]],
+  ["muneeba-khan", ["captain-america/ultimate", "iron-man/ultimate", "groot/giant-groot"]],
   ["darwin", ["sersi/comics", "iron-man/superior-iron-man"]],
   ["njobu", ["galacta/marvel-rivals"]],
   ["cannonball", ["she-hulk/savage"]],

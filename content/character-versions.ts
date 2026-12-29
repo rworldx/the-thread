@@ -6416,7 +6416,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "below": "karolina-dean"
       },
       "affiliation": [],
-      "related": [{"id": "iron-man", "kind": "enemy"},{"id": "hawkeye", "kind": "enemy"},{"id": "thor", "kind": "enemy"},{"id": "captain-america", "kind": "enemy"},{"id": "red-guardian", "kind": "love"}]
+      "related": [{"id": "iron-man", "kind": "love"},{"id": "iron-man", "kind": "enemy"},{"id": "hawkeye", "kind": "enemy"},{"id": "thor", "kind": "enemy"},{"id": "captain-america", "kind": "enemy"},{"id": "red-guardian", "kind": "love"}]
     },
     {
       "slug": "venom",
@@ -17381,6 +17381,49 @@ const drafts: Record<string, VersionDraft[]> = {
       "titles": [],
       "placement": {
         "above": "the-mandarin"
+      }
+    },
+    {
+      "slug": "ultimate",
+      "affiliation": [],
+      "nameEn": "Ultimate Iron Man",
+      "nameAr": "ألتيميت الرجل الحديدي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/70/Ultimate_Armor_Wars_Vol_1_1_Textless.jpg/revision/latest?cb=20090915003412",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "A two-thousand-pound powered armour",
+          "ar": "درع آلي يزن قرابة طن"
+        },
+        {
+          "en": "Repulsor rays that disintegrate targets",
+          "ar": "أشعة دافعة تفتّت ما تصيبه"
+        },
+        {
+          "en": "Nanites in his blood run the armour",
+          "ar": "روبوتات نانوية في دمه تتحكم بالدرع"
+        },
+        {
+          "en": "Supersonic flight, cloaking, force fields",
+          "ar": "طيران أسرع من الصوت وتخفٍّ ودروع طاقة"
+        },
+        {
+          "en": "Later, a mind that enters any computer",
+          "ar": "لاحقًا، عقل يدخل أي حاسوب"
+        },
+        {
+          "en": "Super-genius with seven doctorates",
+          "ar": "عبقري خارق يحمل سبع شهادات دكتوراه"
+        }
+      ],
+      "origin": {
+        "en": "The Tony Stark of the Ultimate universe learned he had an inoperable brain tumour. He built the armour to spend the time he had left helping people, and joined the Ultimates.",
+        "ar": "توني ستارك في عالم ألتيميت، اكتشف أنه مصاب بورم في الدماغ لا يمكن استئصاله، فبنى الدرع ليقضي ما بقي من عمره في مساعدة الناس، وانضم إلى فريق الألتيميتس."
+      },
+      "related": [{"id": "black-widow", "kind": "love"},{"id": "black-widow", "kind": "enemy"},{"id": "captain-marvel", "kind": "love"},{"id": "thor", "kind": "friend"},{"id": "war-machine", "kind": "friend"},{"id": "captain-america", "kind": "ally"},{"id": "nick-fury", "kind": "ally"},{"id": "invisible-woman", "kind": "ally"},{"id": "spider-man", "kind": "student"},{"id": "the-maker", "kind": "enemy"},{"id": "hulk", "kind": "enemy"},{"id": "magneto", "kind": "enemy"},{"id": "ultron", "kind": "enemy"},{"id": "galactus", "kind": "enemy"},{"id": "howard-stark", "kind": "family"},{"id": "maria-stark", "kind": "family"}],
+      "titles": [],
+      "placement": {
+        "below": "frigga"
       }
     },
     {

@@ -260,6 +260,10 @@ export const VERSION_TIES: string[][] = [
     "iron-man/iron-maniac",
   ],
   [
+    "starfox/what-if",
+    "iron-man/ultimate",
+  ],
+  [
     "daredevil/god-without-fear",
     "loki/frost-giant",
   ],
