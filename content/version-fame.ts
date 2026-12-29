@@ -202,7 +202,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["korath", ["scorpion/venom"]],
   ["laufey", ["loki/frost-giant"]],
   ["wkabi", ["storm/mohawk"]],
-  ["morgan-le-fay", ["spider-man/cosmic"]],
+  ["morgan-le-fay", ["spider-man/ultimate-universe", "spider-man/cosmic"]],
   ["rhomann-dey", ["iron-man/extremis"]],
   ["stick", ["elsa-bloodstone/marvel-rivals"]],
   ["hogun", ["man-thing/ted"]],

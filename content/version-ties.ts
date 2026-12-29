@@ -335,6 +335,7 @@ export const VERSION_TIES: string[][] = [
   [
     "black-panther/king-of-the-dead",
     "bishop/age-of-apocalypse",
+    "spider-man/ultimate-universe",
     "doctor-octopus/ultimate-universe",
   ],
   [

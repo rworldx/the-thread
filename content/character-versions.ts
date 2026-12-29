@@ -22824,6 +22824,50 @@ const drafts: Record<string, VersionDraft[]> = {
       "existing": "spider-ham"
     },
     {
+      "slug": "ultimate-universe",
+      "affiliation": [],
+      "nameEn": "Spider-Man (Ultimate Universe)",
+      "nameAr": "سبايدر مان (عالم ألتيميت)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/11/Peter_Parker_%28Earth-6160%29_from_Ultimate_Spider-Man_Vol_3_1_002.jpg/revision/latest?cb=20240110231924",
+      "category": "hero",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Lifts a school bus",
+          "ar": "يرفع حافلة مدرسية"
+        },
+        {
+          "en": "Wall-crawling, and web-shooters",
+          "ar": "تسلّق الجدران وقاذفات الشباك"
+        },
+        {
+          "en": "Dodges machine-gun fire up close",
+          "ar": "يتفادى رصاص الرشاشات من مسافة قريبة"
+        },
+        {
+          "en": "A spider-sense that is still growing",
+          "ar": "حاسة عنكبوتية ما زالت تنمو"
+        },
+        {
+          "en": "Falls several storeys and gets up",
+          "ar": "يسقط من عدة طوابق ثم ينهض"
+        },
+        {
+          "en": "Wore a picotech suit with its own AI",
+          "ar": "ارتدى بدلة بيكوية لها ذكاؤها الاصطناعي"
+        }
+      ],
+      "origin": {
+        "en": "The Maker stopped the spider from biting Peter at fifteen, so he grew up, married Mary Jane and had two children. At thirty-five a young Tony Stark gave him the spider back, and he chose to let it bite him.",
+        "ar": "منع الصانع العنكبوت من لدغ بيتر وهو في الخامسة عشرة، فكبر وتزوّج ماري جين وأنجبا طفلين. وفي الخامسة والثلاثين أعاد إليه توني ستارك الشاب ذلك العنكبوت، فاختار أن يدعه يلدغه."
+      },
+      "related": [{"id": "mary-jane-watson", "kind": "love"},{"id": "ben-parker", "kind": "family"},{"id": "aunt-may", "kind": "family"},{"id": "richard-parker", "kind": "family"},{"id": "mary-parker", "kind": "family"},{"id": "harry-osborn", "kind": "friend"},{"id": "gwen-stacy", "kind": "ally"},{"id": "j-jonah-jameson", "kind": "ally"},{"id": "doctor-octopus", "kind": "ally"},{"id": "iron-man", "kind": "ally"},{"id": "kingpin", "kind": "enemy"},{"id": "the-maker", "kind": "enemy"},{"id": "kraven", "kind": "enemy"},{"id": "bullseye", "kind": "enemy"},{"id": "black-cat", "kind": "enemy"},{"id": "mister-negative", "kind": "enemy"},{"id": "shocker", "kind": "enemy"}],
+      "titles": [],
+      "placement": {
+        "below": "spider-man-andrew"
+      }
+    },
+    {
       "slug": "cosmic",
       "affiliation": [],
       "nameEn": "Cosmic Spider-Man",
