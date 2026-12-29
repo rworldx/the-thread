@@ -16899,7 +16899,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "avengers-endgame"
       ],
       "placement": {
-        "below": "black-swan"
+        "below": "cull-obsidian"
       }
     },
     {
@@ -17509,7 +17509,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "en": "The Tony Stark of the Ultimate universe learned he had an inoperable brain tumour. He built the armour to spend the time he had left helping people, and joined the Ultimates.",
         "ar": "توني ستارك في عالم ألتيميت، اكتشف أنه مصاب بورم في الدماغ لا يمكن استئصاله، فبنى الدرع ليقضي ما بقي من عمره في مساعدة الناس، وانضم إلى فريق الألتيميتس."
       },
-      "related": [{"id": "black-widow", "kind": "love"},{"id": "black-widow", "kind": "enemy"},{"id": "captain-marvel", "kind": "love"},{"id": "thor", "kind": "friend"},{"id": "war-machine", "kind": "friend"},{"id": "captain-america", "kind": "ally"},{"id": "nick-fury", "kind": "ally"},{"id": "invisible-woman", "kind": "ally"},{"id": "spider-man", "kind": "student"},{"id": "the-maker", "kind": "enemy"},{"id": "hulk", "kind": "enemy"},{"id": "magneto", "kind": "enemy"},{"id": "ultron", "kind": "enemy"},{"id": "galactus", "kind": "enemy"},{"id": "howard-stark", "kind": "family"},{"id": "maria-stark", "kind": "family"}],
+      "related": [{"id": "black-widow", "kind": "love"},{"id": "black-widow", "kind": "enemy"},{"id": "captain-marvel", "kind": "love"},{"id": "thor", "kind": "friend"},{"id": "war-machine", "kind": "friend"},{"id": "captain-america", "kind": "ally"},{"id": "nick-fury", "kind": "ally"},{"id": "invisible-woman", "kind": "ally"},{"id": "hawkeye", "kind": "ally"},{"id": "janet-van-dyne", "kind": "ally"},{"id": "spider-man", "kind": "student"},{"id": "the-maker", "kind": "enemy"},{"id": "hulk", "kind": "enemy"},{"id": "magneto", "kind": "enemy"},{"id": "ultron", "kind": "enemy"},{"id": "galactus", "kind": "enemy"},{"id": "howard-stark", "kind": "family"},{"id": "maria-stark", "kind": "family"}],
       "titles": [],
       "placement": {
         "below": "frigga"
@@ -25472,7 +25472,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "Asgard",
         "Gods"
       ],
-      "related": [{"id": "loki", "kind": "enemy"},{"id": "hulk", "kind": "enemy"},{"id": "iron-man", "kind": "ally"},{"id": "captain-america", "kind": "ally"},{"id": "odin", "kind": "family"}]
+      "related": [{"id": "loki", "kind": "enemy"},{"id": "hulk", "kind": "enemy"},{"id": "iron-man", "kind": "friend"},{"id": "captain-america", "kind": "ally"},{"id": "odin", "kind": "family"}]
     },
     {
       "slug": "herald-of-thunder",
