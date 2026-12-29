@@ -393,7 +393,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "category": "hero",
       "nameEn": "Ikaris (Marvel Zombies)",
-      "nameAr": "إيكاريس الزومبي",
+      "nameAr": "إيكاريس (مارفل زومبيز)",
       "image": "/art/ikaris-marvel-zombies.jpg",
       "species": "Eternal",
       "powers": [
@@ -1427,7 +1427,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "mystique": [
     {
       "slug": "films",
-      "group": "form",
+      "group": "variant",
       "affiliation": [
         "X-Men",
         "Brotherhood",
@@ -2673,7 +2673,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "group": "variant",
       "affiliation": [],
       "nameEn": "Man-Thing (Werewolf by Night special)",
-      "nameAr": "الكائن المستنقعي (المستذئب)",
+      "nameAr": "الكائن المستنقعي (حلقة «المستذئب» الخاصة)",
       "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/bc/Man-Thing.png/revision/latest?cb=20261129201942",
       "species": "Plant elemental",
       "powers": [
@@ -5383,7 +5383,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [],
       "category": "villain",
       "nameEn": "Dracula (Mutant X)",
-      "nameAr": "دراكولا (Mutant X)",
+      "nameAr": "دراكولا (ميوتانت إكس)",
       "image": "/art/dracula-mutant-x.jpg",
       "species": "Vampire",
       "powers": [
@@ -6424,7 +6424,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "slug": "comics",
       "group": "variant",
       "nameEn": "The Falcon of the comics",
-      "nameAr": "فالكون القصص المصوّرة",
+      "nameAr": "فالكون في القصص المصوّرة",
       "image": "/art/falcon-classic.jpg",
       "category": "hero",
       "species": "Human mutate",
@@ -6921,8 +6921,8 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ],
       "origin": {
-        "en": "The Maker rewrote this world so that it would have no heroes. Janet and Hank Pym lived quietly, she a waitress and he a cleaner. Then the Vision told her who she should have been, and trained her in secret before Iron Lad came to recruit them both.",
-        "ar": "أعاد الصانع كتابة هذا العالم كي يخلو من الأبطال. عاشت جانيت مع هانك بيم حياة هادئة، هي نادلة وهو عامل نظافة. ثم أخبرها فيجن بمن كان ينبغي أن تكون، ودرّبها سرًّا قبل أن يأتي آيرون لاد لتجنيدهما معًا."
+        "en": "The Maker rewrote this world so that it would have no heroes. Janet and Hank Pym lived quietly, running a small pest-control business. Then the Vision told her who she should have been, and trained her in secret before Iron Lad came to recruit them both.",
+        "ar": "أعاد الصانع كتابة هذا العالم كي يخلو من الأبطال. عاشت جانيت مع هانك بيم حياة هادئة يديران شركة صغيرة لمكافحة الحشرات. ثم أخبرها فيجن بمن كان ينبغي أن تكون، ودرّبها سرًّا قبل أن يأتي آيرون لاد لتجنيدهما معًا."
       },
       "titles": [],
       "placement": {
@@ -7634,8 +7634,8 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "spider-woman",
       "group": "variant",
-      "nameEn": "Spider-Woman (animated)",
-      "nameAr": "المرأة العنكبوت (الرسوم المتحركة)",
+      "nameEn": "Spider-Woman (Mary Jane, animated)",
+      "nameAr": "المرأة العنكبوت (ماري جين، الرسوم المتحركة)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/84/Mary_Jane_Watson_%28Earth-12041%29_and_Carnage_%28Symbiote%29_%28Earth-12041%29_from_Ultimate_Spider-Man_%28animated_series%29_Season_4_22_002.jpg/revision/latest?cb=20231028145108",
       "category": "hero",
       "species": "Symbiote host",
@@ -8926,8 +8926,8 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "iron-patriot",
       "group": "form",
-      "nameEn": "Iron Patriot",
-      "nameAr": "آيرون باتريوت",
+      "nameEn": "Iron Patriot (Norman Osborn)",
+      "nameAr": "آيرون باتريوت (نورمان أوزبورن)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/94/Norman_Osborn_%28Iron_Patriot%29_%28Earth-78149%29_from_Marvel_Strike_Force_003.jpg/revision/latest?cb=20260531235256",
       "species": "Human mutate",
       "powers": [
@@ -9750,7 +9750,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "group": "variant",
       "affiliation": [],
       "category": "hero",
-      "nameEn": "Otto Octavius (new Ultimate Universe)",
+      "nameEn": "Otto Octavius (Ultimate Universe)",
       "nameAr": "أوتو أوكتافيوس (عالم ألتيميت)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b3/Otto_Octavius_%28Earth-6160%29_from_Ultimate_Spider-Man_Vol_3_9_001.jpg/revision/latest?cb=20240925031017",
       "species": "Human mutate",
@@ -10056,7 +10056,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": [],
       "category": "hero",
       "nameEn": "Ultimate Thing",
-      "nameAr": "ثينغ ألتيميت",
+      "nameAr": "الشيء ألتيميت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f8/Benjamin_Grimm_%28Earth-1610%29_from_Ultimate_Doom_Vol_1_4_001.jpg/revision/latest?cb=20110325025340",
       "species": "Human mutate",
       "powers": [
@@ -11128,7 +11128,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "In Fear Itself one of the Serpent's hammers fell near the Raft and Cain Marko lifted it. Now there were two gods in one body, and he walked in a straight line to San Francisco. Colossus had to become the new Juggernaut to push him back.",
-        "ar": "في قصة Fear Itself سقطت إحدى مطارق الأفعى قرب سجن الرافت، فرفعها كين ماركو. صار في جسده إلهان، ومشى في خط مستقيم إلى سان فرانسيسكو. واضطر كولوسس أن يصير هو جاغرنوت الجديد ليدفعه إلى الوراء."
+        "ar": "في قصة Fear Itself سقطت إحدى مطارق الأفعى قرب سجن الرافت، فرفعها كين ماركو. صار في جسده إلهان، ومشى في خط مستقيم إلى سان فرانسيسكو. واضطر كولوسوس أن يصير هو جاغرنوت الجديد ليدفعه إلى الوراء."
       },
       "titles": [],
       "placement": {
@@ -11381,8 +11381,8 @@ const drafts: Record<string, VersionDraft[]> = {
       "slug": "captain-britain",
       "group": "form",
       "affiliation": ["X-Force"],
-      "nameEn": "Captain Britain",
-      "nameAr": "كابتن بريطانيا",
+      "nameEn": "Captain Britain (Betsy Braddock)",
+      "nameAr": "كابتن بريطانيا (بيتسي برادوك)",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3d/Elizabeth_Braddock_%28Earth-616%29_from_Excalibur_Vol_4_4_001.jpg/revision/latest?cb=20191222223949",
       "species": "Mutant",
       "powers": [
@@ -12065,7 +12065,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "group": "variant",
       "category": "villain",
       "nameEn": "Brood Gladiator",
-      "nameAr": "غلاديتور البرود",
+      "nameAr": "غلاديتور من فصيلة البرود",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/ca/Kallark_%28Earth-21798%29_from_Heroes_Reborn_Vol_2_2_001.jpg/revision/latest?cb=20210516001149",
       "species": "Strontian",
       "powers": [
@@ -14529,8 +14529,8 @@ const drafts: Record<string, VersionDraft[]> = {
         }
       ],
       "origin": {
-        "en": "Brood experiments on her Kree-altered genes linked Carol to a white hole and turned her into a living star she named Binary (Uncanny X-Men #164, 1983). Jean Grey later cut that link, but a big enough energy source still brings Binary back for a while.",
-        "ar": "أجرى البرود تجارب على جيناتها المعدّلة بفعل الكري، فربطتها بثقب أبيض وحوّلتها إلى نجمة حيّة سمّت نفسها باينري (Uncanny X-Men، العدد 164، 1983). قطعت جين غراي ذلك الرابط لاحقًا، لكن مصدر طاقة هائلًا يكفي لإعادتها باينري إلى حين."
+        "en": "Brood experiments on her Kree-altered genes linked Carol to a white hole and turned her into a living star she named Binary (Uncanny X-Men #164, 1982). Jean Grey later cut that link, but a big enough energy source still brings Binary back for a while.",
+        "ar": "أجرى البرود تجارب على جيناتها المعدّلة بفعل الكري، فربطتها بثقب أبيض وحوّلتها إلى نجمة حيّة سمّت نفسها باينري (Uncanny X-Men، العدد 164، 1982). قطعت جين غراي ذلك الرابط لاحقًا، لكن مصدر طاقة هائلًا يكفي لإعادتها باينري إلى حين."
       },
       "related": [
         {"id": "corsair", "kind": "ally"},
@@ -14604,7 +14604,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": ["X-Men"],
       "category": "antivillain",
       "nameEn": "Phoenix Five Colossus",
-      "nameAr": "كولوسس من خماسي العنقاء",
+      "nameAr": "كولوسوس من خماسي العنقاء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9c/Piotr_Rasputin_%28Earth-616%29_from_Avengers_vs._X-Men_Vol_1_6_0001.png/revision/latest?cb=20120706031536",
       "species": "Mutant",
       "powers": [
@@ -14631,7 +14631,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "Already the Juggernaut, Colossus took a fifth of the split Phoenix Force on the Moon and hoped it would free him from Cyttorak's pull.",
-        "ar": "كان كولوسس جاغرنوت بالفعل حين حلّ فيه خُمس قوة العنقاء المنشطرة على القمر، وأمل أن تحرره من سطوة سيتوراك."
+        "ar": "كان كولوسوس جاغرنوت بالفعل حين حلّ فيه خُمس قوة العنقاء المنشطرة على القمر، وأمل أن تحرره من سطوة سيتوراك."
       },
       "related": [
         {"id": "phoenix", "kind": "host"},
@@ -14652,7 +14652,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "group": "form",
       "affiliation": ["X-Men"],
       "nameEn": "Colossus as the Juggernaut",
-      "nameAr": "كولوسس الجاغرنوت",
+      "nameAr": "كولوسوس الجاغرنوت",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/Uncanny_X-Men_Vol_1_543_Textless.jpg/revision/latest?cb=20110821003820",
       "species": "Mutant",
       "powers": [
@@ -14679,7 +14679,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "When Cain Marko turned to the Serpent as Kuurth, Cyttorak took his power back, and Colossus offered himself in place of his sister Magik as the new Juggernaut.",
-        "ar": "حين انضم كين ماركو إلى الأفعى باسم كورث، استرد سيتوراك قوته، فقدّم كولوسس نفسه بدلًا من أخته ماجيك ليصبح الجاغرنوت الجديد."
+        "ar": "حين انضم كين ماركو إلى الأفعى باسم كورث، استرد سيتوراك قوته، فقدّم كولوسوس نفسه بدلًا من أخته ماجيك ليصبح الجاغرنوت الجديد."
       },
       "related": [
         {"id": "cyttorak", "kind": "host"},
@@ -15375,7 +15375,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "Deadpool was hired to kill the king of the monsters, who had taken over Staten Island. Under monster law, whoever kills the king becomes the king. He took the job badly at first and then seriously, with the monster hunter Elsa Bloodstone at his side.",
-        "ar": "استُؤجر ديدبول لقتل ملك الوحوش الذي استولى على ستاتن آيلاند. وقانون الوحوش يقول إن من يقتل الملك يصير ملكًا. استهان بالمنصب أولًا ثم أخذه بجدية، وإلى جانبه صائدة الوحوش إلسا بلَدستون."
+        "ar": "استُؤجر ديدبول لقتل ملك الوحوش الذي استولى على ستاتن آيلاند. وقانون الوحوش يقول إن من يقتل الملك يصير ملكًا. استهان بالمنصب أولًا ثم أخذه بجدية، وإلى جانبه صائدة الوحوش إلسا بلودستون."
       },
       "titles": [],
       "placement": {
@@ -15985,7 +15985,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "powers": [
         {
           "en": "A fifth of the Phoenix, then part of Namor's",
-          "ar": "خُمس قوة العنقاء، ثم جزء من حصة نامور"
+          "ar": "خُمس قوة العنقاء، ثم جزء من حصة نيمور"
         },
         {
           "en": "Read every mind on the planet at once",
@@ -16637,10 +16637,10 @@ const drafts: Record<string, VersionDraft[]> = {
   "gorr": [
     {
       "slug": "god-butcher",
-      "group": "form",
+      "group": "variant",
       "affiliation": [],
-      "nameEn": "Gorr the God Butcher, at his peak",
-      "nameAr": "غور ذابح الآلهة في أوج قوته",
+      "nameEn": "Gorr of the comics",
+      "nameAr": "غور في القصص المصوّرة",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/09/Gorr_%28Earth-616%29_and_All-Black_%28Symbiote%29_%28Earth-616%29_from_Thor_God_of_Thunder_Vol_1_9_001.jpg/revision/latest?cb=20200709050734",
       "species": "Symbiote host",
       "powers": [
@@ -16683,7 +16683,8 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "necroverse",
-      "group": "form",
+      "group": "variant-form",
+      "formOf": "god-butcher",
       "affiliation": [],
       "nameEn": "Gorr, All-Black the Necroverse",
       "nameAr": "غور، السواد المطلق كونُ الموت",
@@ -16861,7 +16862,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "The twig from the first film, grown all the way back to a full Flora colossus by the third, and fighting for Rocket's life alongside the rest of the Guardians.",
-        "ar": "الغصن الذي بدأ في الفيلم الأول، وقد عاد إلى كامل حجمه كواحد من «فلورا كولوسس» في الفيلم الثالث، يقاتل مع بقية الحرّاس لإنقاذ حياة روكيت."
+        "ar": "الغصن الذي بدأ في الفيلم الأول، وقد عاد إلى كامل حجمه كواحد من «فلورا كولوسوس» في الفيلم الثالث، يقاتل مع بقية الحرّاس لإنقاذ حياة روكيت."
       },
       "related": [{"id": "rocket", "kind": "friend"},{"id": "rocket", "kind": "family"},{"id": "star-lord", "kind": "ally"},{"id": "nebula", "kind": "ally"},{"id": "drax", "kind": "ally"},{"id": "mantis", "kind": "ally"},{"id": "cosmo", "kind": "ally"},{"id": "high-evolutionary", "kind": "enemy"}],
       "titles": [
@@ -19620,7 +19621,7 @@ const drafts: Record<string, VersionDraft[]> = {
         },
         {
           "en": "With Colossus, beat Thor; he went in a volcano",
-          "ar": "هزمت ثور مع كولوسس، فانتهى في بركان"
+          "ar": "هزمت ثور مع كولوسوس، فانتهى في بركان"
         },
         {
           "en": "Raised part of Limbo on Earth to jail Avengers",
@@ -19700,7 +19701,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "horseman-of-apocalypse",
-      "group": "form",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Magneto, Horseman of Apocalypse",
@@ -20348,7 +20349,7 @@ const drafts: Record<string, VersionDraft[]> = {
       "affiliation": ["X-Men", "Talokanil"],
       "category": "antivillain",
       "nameEn": "Phoenix Five Namor",
-      "nameAr": "نامور من خماسي العنقاء",
+      "nameAr": "نيمور من خماسي العنقاء",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/ba/Avengers_vs._X-Men_Vol_1_8_Textless.jpg/revision/latest?cb=20200811061027",
       "species": "Mutant hybrid",
       "powers": [
@@ -20379,7 +20380,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "origin": {
         "en": "A fifth of the split Phoenix Force took Namor on the Moon; against Cyclops's orders he went after the Avengers hiding in Wakanda.",
-        "ar": "حلّ خُمس قوة العنقاء المنشطرة في نامور على القمر، فطارد المنتقمين المختبئين في واكاندا رغم أوامر سايكلوبس."
+        "ar": "حلّ خُمس قوة العنقاء المنشطرة في نيمور على القمر، فطارد المنتقمين المختبئين في واكاندا رغم أوامر سايكلوبس."
       },
       "related": [
         {"id": "phoenix", "kind": "host"},
@@ -20511,7 +20512,8 @@ const drafts: Record<string, VersionDraft[]> = {
   "phyla-vell": [
     {
       "slug": "quasar",
-      "group": "form",
+      "group": "variant-form",
+      "formOf": "captain-marvel",
       "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Quasar (Phyla-Vell)",
       "nameAr": "كوازار (فيلا-فيل)",
@@ -20564,7 +20566,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "captain-marvel",
-      "group": "form",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Captain Marvel (Phyla-Vell)",
       "nameAr": "كابتن مارفل (فيلا-فيل)",
@@ -20611,7 +20613,8 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "martyr",
-      "group": "form",
+      "group": "variant-form",
+      "formOf": "captain-marvel",
       "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Martyr (Phyla-Vell)",
       "nameAr": "الشهيدة (فيلا-فيل)",
@@ -20720,7 +20723,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "logan",
-      "group": "form",
+      "group": "variant",
       "affiliation": [],
       "nameEn": "Charles Xavier (Logan)",
       "nameAr": "تشارلز إكزافييه (لوغان)",
@@ -21851,7 +21854,7 @@ const drafts: Record<string, VersionDraft[]> = {
   "wonder-man": [
     {
       "slug": "masters-of-evil",
-      "group": "form",
+      "group": "variant",
       "affiliation": [],
       "category": "villain",
       "nameEn": "Wonder Man (Masters of Evil)",
@@ -25456,7 +25459,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "X-Men"
       ],
       "nameEn": "Storm, Regent of Arakko",
-      "nameAr": "ستورم، وصية أراكو",
+      "nameAr": "ستورم، الوصيّة على عرش أراكو",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b4/Ororo_Munroe_%28Earth-616%29_from_S.W.O.R.D_Vol_2_9_001.jpg/revision/latest?cb=20211029135641",
       "species": "Mutant",
       "powers": [
@@ -25751,7 +25754,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "horseman-of-apocalypse",
-      "group": "form",
+      "group": "variant",
       "affiliation": [],
       "category": "antihero",
       "nameEn": "Storm, Horseman of Apocalypse",

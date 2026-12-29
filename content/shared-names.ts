@@ -5,9 +5,13 @@
  * version of another. Each of them is under "Other people" in the menus of the
  * rest. Written once here, so nobody can be linked one way only.
  *
- * An entry is a record's id, or "<base>/<slug>" for a version. The first entry
- * a person has in a list is the one shown for them; a second one only puts the
- * list on that page as well (Laura Kinney's own page, for Wolverine).
+ * An entry is a record's id, or "<base>/<slug>" for a version. A name held as a
+ * form counts for the person: Bucky Barnes was Captain America, so the others
+ * are on his own page too. The first entry a person has in a list is the one
+ * shown for them.
+ *
+ * Only names a reader knows them by. Somebody who wore the suit for an issue
+ * or two (Blade as Ronin, Danny Rand as Daredevil) would only look misplaced.
  *
  * The people already under "Other people" in a character's menu
  * (content/character-versions.ts) are such a list by themselves, and are only
@@ -20,14 +24,12 @@ export const SHARED_NAMES: [name: string, holders: string[]][] = [
     "captain-carter/captain-america", "john-walker", "isaiah-bradley", "danielle-cage",
     "captain-america/skrull", "gwen-stacy/captain-america",
   ]],
-  ["Iron Man", ["iron-man", "ironheart", "doctor-doom/infamous-iron-man"]],
+  ["Iron Man", ["iron-man", "war-machine", "ironheart", "doctor-doom/infamous-iron-man"]],
   ["Iron Patriot", ["war-machine", "green-goblin/iron-patriot"]],
   ["War Machine", ["war-machine", "punisher/war-machine"]],
   ["Hulk", ["hulk", "thaddeus-ross", "amadeus-cho"]],
   ["She-Hulk", ["she-hulk", "betty-ross/red-she-hulk", "lyra"]],
   ["Hawkeye", ["hawkeye", "kate-bishop", "hawkeye/charli-ramsey", "bullseye/dark-avengers"]],
-  ["Ronin", ["hawkeye/ronin", "echo"]],
-  ["Goliath", ["hank-pym", "hawkeye/goliath"]],
   ["Thor", ["thor", "jane-foster", "throg", "gwen-stacy/thorgwen"]],
   ["Spider-Man", [
     "spider-man", "miles-morales", "spider-man-2099", "pavitr-prabhakar", "spider-man-2211", "ben-reilly",
@@ -55,11 +57,11 @@ export const SHARED_NAMES: [name: string, holders: string[]][] = [
   ]],
   ["Red Goblin", ["green-goblin/red-goblin", "normie-osborn"]],
   ["Super-Adaptoid", ["super-adaptoid", "green-goblin/super-adaptoid"]],
-  ["Hobgoblin", ["hobgoblin", "hobgoblin/ned-leeds", "phil-urich", "harry-osborn/hobgoblin"]],
+  ["Hobgoblin", ["hobgoblin", "hobgoblin/ned-leeds", "jack-o-lantern", "phil-urich", "harry-osborn/hobgoblin"]],
   ["Mysterio", ["mysterio", "gwen-stacy/mysterio"]],
   ["Captain Marvel", [
-    "captain-marvel", "mar-vell", "monica-rambeau/captain-marvel", "monica-rambeau", "genis-vell",
-    "phyla-vell/captain-marvel", "phyla-vell", "captain-marvel-maria",
+    "captain-marvel", "mar-vell", "monica-rambeau/captain-marvel", "genis-vell",
+    "phyla-vell/captain-marvel", "captain-marvel-maria",
   ]],
   ["Ms. Marvel", ["ms-marvel", "captain-marvel/ms-marvel", "moonstone"]],
   ["Photon", ["monica-rambeau/photon", "genis-vell"]],
@@ -91,8 +93,17 @@ export const SHARED_NAMES: [name: string, holders: string[]][] = [
   ["Juggernaut", ["juggernaut", "colossus/juggernaut"]],
   ["Quicksilver", ["quicksilver", "speed/quicksilver"]],
   ["Baron Zemo", ["zemo", "heinrich-zemo"]],
+  ["Onslaught", ["onslaught", "red-skull/red-onslaught"]],
+  ["Deadpool", ["deadpool", "ellie-camacho"]],
+  ["Kraven the Hunter", ["kraven", "ana-kravinoff"]],
+  ["Scarlet Witch", ["scarlet-witch", "natalya-maximoff"]],
+  ["Iron Fist", ["iron-fist", "davos"]],
+  ["The Mandarin", ["the-mandarin", "trevor-slattery"]],
+  ["Wraith", ["wraith", "yuri-watanabe"]],
+  ["The Demiurge", ["the-demiurge", "wiccan/demiurge"]],
+  ["The Destroyer", ["the-destroyer", "thor/destroyer", "odin/destroyer"]],
   ["Red Skull", ["red-skull", "sin"]],
-  ["Doctor Doom", ["doctor-doom", "kristoff-vernard"]],
+  ["Doctor Doom", ["doctor-doom", "kristoff-vernard", "doombots"]],
   ["Captain Universe", ["captain-universe", "spider-man/cosmic", "miles-morales/captain-universe"]],
   ["Lilith", ["lilith", "lilith-drake"]],
 ];
@@ -104,6 +115,14 @@ export const SHARED_NAMES: [name: string, holders: string[]][] = [
  * `group` is what `is` is to `of`; it shows on both pages.
  */
 export const SAME_PERSON: { of: string; is: string; group: "form" | "variant" }[] = [
+  { of: "spider-man", is: "spider-rex", group: "variant" },
+  { of: "cable", is: "nate-grey", group: "variant" },
+  { of: "karn", is: "master-weaver", group: "form" },
+  { of: "hank-pym", is: "ultron/ultron-pym", group: "form" },
+  { of: "captain-america-sam-wilson", is: "falcon/comics", group: "variant" },
+  { of: "captain-america-sam-wilson", is: "falcon/ultimate", group: "variant" },
+  { of: "peggy-carter", is: "captain-carter/captain-america", group: "variant" },
+  { of: "peggy-carter", is: "captain-carter/strike", group: "variant" },
   { of: "peggy-carter", is: "captain-carter", group: "variant" },
   { of: "miles-morales", is: "prowler/earth-42", group: "variant" },
   { of: "spider-man", is: "lizard/earth-65", group: "variant" },
@@ -113,6 +132,29 @@ export const SAME_PERSON: { of: string; is: string; group: "form" | "variant" }[
   { of: "volstagg", is: "thor/war-thor", group: "form" },
 ];
 
+/**
+ * MADE FROM SOMEBODY, AND SOMEBODY ELSE: a clone, or a being that came out of
+ * one or two others. Each is under "Other people" on the other's page.
+ */
+export const BORN_FROM: [source: string, born: string][] = [
+  ["jean-grey", "madelyne-pryor"],
+  ["spider-man", "kaine"],
+  ["cable", "stryfe"],
+  ["emma-frost", "stepford-cuckoos"],
+  ["namora", "namorita"],
+  ["x-23", "honey-badger"],
+  ["magneto", "onslaught"],
+  ["jack-o-lantern", "demogoblin"],
+  ["master-order", "logos"],
+  ["lord-chaos", "logos"],
+  ["nimrod", "bastion"],
+  ["master-mold", "bastion"],
+];
+
+/** Variants who never held the name their character is known by: the first
+    Gwen Stacy was never Spider-Woman. */
+export const NEVER_HELD: ReadonlySet<string> = new Set(["gwen-stacy/original", "gwen-stacy/emma-stone"]);
+
 /** In a menu for looking like its character, not for holding the name: linked
     with that character and with nobody else in the menu. */
-export const LOOKALIKES: ReadonlySet<string> = new Set(["hank-pym/skrull"]);
+export const LOOKALIKES: ReadonlySet<string> = new Set(["hank-pym/skrull", "gwenpool"]);

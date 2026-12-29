@@ -1100,7 +1100,7 @@ const avengers: CharacterDraft[] = [
       },
       {
         en: "Beat Namor hand to hand",
-        ar: "هزمت نامور في قتال مباشر",
+        ar: "هزمت نيمور في قتال مباشر",
       },
       {
         en: "Leading engineer of Wakanda",
@@ -1212,8 +1212,8 @@ const avengers: CharacterDraft[] = [
       { en: "Inhuman, and a mutant as well", ar: "إنهيومانية، ومتحوّلة أيضًا" },
     ],
     origin: {
-      en: "A teenager in New Jersey who writes fan fiction about the Avengers, finds a bangle in her grandmother's things, and discovers her family has a longer story than she was told.",
-      ar: "مراهقة من نيوجيرسي تكتب قصصًا من خيال المعجبين عن المنتقمين، تعثر على سوار بين أغراض جدتها، فتكتشف أن لعائلتها حكاية أطول مما رُوي لها.",
+      en: "A teenager in Jersey City who writes fan fiction about the Avengers. A strange mist rolls over the city one night and wakes the Inhuman gene she never knew she had. She can stretch, shrink and grow, and she takes the name her hero Carol Danvers used to carry.",
+      ar: "مراهقة من جيرسي سيتي تكتب قصصًا من خيال المعجبين عن المنتقمين. ذات ليلة يغمر المدينة ضباب غريب، فيوقظ فيها جينًا من جينات الإنهيومان لم تكن تعلم به. صارت تتمدد وتصغر وتكبر، وحملت الاسم الذي كانت تحمله بطلتها كارول دانفرز.",
     },
     related: [
       { id: "muneeba-khan", kind: "family" },
@@ -1958,8 +1958,8 @@ const xmen: CharacterDraft[] = [
       },
     ],
     origin: {
-      en: "She can look like anyone, and spent a childhood being told that was useful rather than that she was fine as she was. Which side she is on depends on who last asked her that question.",
-      ar: "تستطيع أن تتخذ هيئة أي شخص، وأمضت طفولتها تسمع أن ذلك مفيد، لا أنها مقبولة كما هي. أما الجانب الذي تقف فيه فيتوقف على آخر من طرح عليها هذا السؤال.",
+      en: "She can look like anyone, and has done it for more than a century: as a spy, as an assassin, and as the leader of her own Brotherhood of Evil Mutants. She raised Rogue as a daughter, and even Rogue has never been sure whose side she is on.",
+      ar: "تستطيع أن تتخذ هيئة أي شخص، وتفعل ذلك منذ أكثر من قرن: جاسوسة، وقاتلة مأجورة، وقائدة لجماعة إخوان المتحولين الأشرار. ربّت روغ كابنتها، وحتى روغ لم تعرف يقينًا في أي صف تقف.",
     },
     related: [
       { id: "magneto", kind: "ally" },
@@ -2536,8 +2536,8 @@ const spiderVerse: CharacterDraft[] = [
       },
     ],
     origin: {
-      en: "A fusion scientist whose harness was built to obey him and stopped, on the day the experiment it was designed for went wrong.",
-      ar: "عالِم اندماج نووي صُمّم حزامه الآلي ليطيعه، فكفّ عن طاعته يوم أخفقت التجربة التي صُنع من أجلها.",
+      en: "A nuclear scientist who worked with dangerous material through four mechanical arms, until an explosion in the lab fused them to his body. They obey his mind now, and the accident did nothing good to it.",
+      ar: "عالِم نووي كان يتعامل مع المواد الخطرة بأربع أذرع آلية، إلى أن دمجها انفجار في المختبر بجسده. صارت تطيع عقله، وهو عقل لم يخرج من الحادث سليمًا.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -2571,8 +2571,8 @@ const spiderVerse: CharacterDraft[] = [
       { en: "Water is what stops him", ar: "الماء هو ما يوقفه" },
     ],
     origin: {
-      en: "An engineer nobody at his company could name, who fell into something live and came out able to power a city or take it down.",
-      ar: "مهندس لا يعرف اسمه أحد في شركته، سقط في تيار كهربائي حيّ فخرج قادرًا على أن يمدّ مدينة بالطاقة أو يغرقها في الظلام.",
+      en: "A lineman who was struck by lightning while he was working on a live power line. It should have killed him. It made him a living battery instead, and he saw no reason to use that for anything but money.",
+      ar: "عامل خطوط كهرباء ضربته صاعقة وهو يعمل على خط حيّ. كان يُفترض أن تقتله، لكنها جعلت منه بطارية حية، ولم يرَ سببًا ليستخدم ذلك في شيء غير المال.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -2609,8 +2609,8 @@ const spiderVerse: CharacterDraft[] = [
       { en: "Water and glass are the answer", ar: "الماء والزجاج هما الحل" },
     ],
     origin: {
-      en: "A thief on the run who hid in the wrong test site, and who has been trying to pay for his daughter's treatment ever since.",
-      ar: "لص هارب اختبأ في موقع الاختبار الخطأ، ومنذ ذلك الحين وهو يحاول أن يدفع تكاليف علاج ابنته.",
+      en: "A convict on the run who hid on a beach where a nuclear test was about to happen, and got up made of sand. He has been a thief, a killer and even an Avenger, and he has never quite settled on which one he is.",
+      ar: "سجين هارب اختبأ على شاطئ توشك أن تُجرى عليه تجربة نووية، فنهض وجسده من رمل. كان لصًا وقاتلًا، بل وصار من المنتقمين، ولم يحسم قط أيّهم هو.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -2700,8 +2700,8 @@ const spiderVerse: CharacterDraft[] = [
       { en: "Hunts with spears and with poison", ar: "يصطاد بالرماح والسموم" },
     ],
     origin: {
-      en: "The son of a Russian crime family who went to Africa to hunt and came back believing he was the last real predator left.",
-      ar: "ابن عائلة إجرامية روسية ذهب إلى أفريقيا ليصطاد، فعاد مؤمنًا بأنه آخر المفترسين الحقيقيين.",
+      en: "The son of Russian aristocrats who lost everything in the revolution. He made himself the greatest hunter alive, grew bored of animals, and decided that only Spider-Man was worth the hunt.",
+      ar: "ابن عائلة روسية نبيلة خسرت كل شيء في الثورة. صنع من نفسه أعظم صياد حي، ثم ملّ الحيوانات، وقرر أن سبايدر مان وحده يستحق أن يُصطاد.",
     },
     related: [
       { id: "calypso", kind: "love" },
@@ -5048,8 +5048,8 @@ const supporting: CharacterDraft[] = [
       },
     ],
     origin: {
-      en: "A salvage contractor pushed out of a city-sized clean-up job, who kept the alien technology and built wings out of it.",
-      ar: "مقاول انتشال حطام أُبعد عن عقد تنظيف مدينة كاملة، فاحتفظ بالتقنية الفضائية وصنع منها جناحين.",
+      en: "An ageing engineer who built a flying harness, then found that his business partner had been robbing him. He put the wings on to take back what he was owed, liked it, and never stopped stealing.",
+      ar: "مهندس متقدم في السن اخترع حزامًا للطيران، ثم اكتشف أن شريكه في العمل يسرقه. ارتدى الجناحين ليستردّ حقه، فأعجبه الأمر، ولم يتوقف عن السرقة بعدها.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -5950,8 +5950,8 @@ const supporting: CharacterDraft[] = [
       },
     ],
     origin: {
-      en: "A hired thug with a mechanical tail and a long memory for the person who put him inside.",
-      ar: "بلطجي مأجور بذيل آلي، لا ينسى أبدًا من زجّ به في السجن.",
+      en: "A private detective whom J. Jonah Jameson paid to go through an experiment and beat Spider-Man. It gave him the strength and a mechanical tail, and it cost him his mind. He blames both of them.",
+      ar: "محقق خاص دفع له جي جونا جيمسون ليخضع لتجربة ويهزم سبايدر مان. منحته التجربة القوة وذيلًا آليًا، وسلبته عقله. وهو يحمّل الاثنين الذنب.",
     },
     related: [{ id: "spider-man", kind: "enemy" }],
   },
@@ -6155,8 +6155,8 @@ const supporting: CharacterDraft[] = [
       },
     ],
     origin: {
-      en: "A scientist turned into a walking set of holes by the accident that made Miles Morales Spider-Man. He starts as a joke nobody takes seriously and works out, slowly, exactly whose fault he is.",
-      ar: "عالِم حوّله الحادث نفسه الذي صنع من مايلز موراليس سبايدر مان إلى كومة ثقوب تمشي. يبدأ نكتة لا يأخذها أحد على محمل الجد، ثم يدرك رويدًا من يتحمل ذنب ما صار إليه بالضبط.",
+      en: "A scientist working for the Kingpin, trying to copy the darkness inside Cloak. He opened a portal, stepped through it, and came back covered in holes that lead anywhere. Spider-Man laughed when he heard the name, and then lost to him.",
+      ar: "عالِم يعمل لدى كينغ بن، حاول أن ينسخ الظلام الذي يسكن كلوك. فتح بوابة وعبرها، فعاد وجسده مغطى بثقوب تفضي إلى أي مكان. ضحك سبايدر مان حين سمع اسمه، ثم خسر أمامه.",
     },
     related: [
       { id: "miles-morales", kind: "enemy" },
@@ -11866,7 +11866,7 @@ const others: CharacterDraft[] = [
   {
     id: "elsa-bloodstone",
     nameEn: "Elsa Bloodstone",
-    nameAr: "إلسا بلَدستون",
+    nameAr: "إلسا بلودستون",
     aliases: ["Elsa Bloodstone", "Elsa"],
     category: "antihero",
     affiliation: ["Midnight Sons"],
@@ -13321,8 +13321,8 @@ const others: CharacterDraft[] = [
       },
     ],
     origin: {
-      en: "A museum historian who finds out what his family has been keeping in a case, and reaches for it in the last thirty seconds of a film that never comes back to explain. The Ebony Blade is cursed and the curse is the whole character.",
-      ar: "مؤرّخ في متحف يكتشف ما تحفظه عائلته في صندوق، فيمدّ يده إليه في آخر ثلاثين ثانية من فيلم لا يعود ليشرح. النصل الأبنوسي ملعون، واللعنة هي الشخصية كلها.",
+      en: "A scientist whose dying uncle, a criminal, asked him to give the name Black Knight a better end. Dane Whitman took the name, the winged horse and a seat with the Avengers. The Ebony Blade that comes with them carries a curse, and it feeds on every drop of blood he spills.",
+      ar: "عالِم طلب منه عمه المجرم وهو يحتضر أن يمنح اسم الفارس الأسود نهاية أكرم. حمل دين ويتمان الاسم، وركب الحصان المجنّح، وجلس بين المنتقمين. أما النصل الأبنوسي الذي ورثه معهما فملعون، ويتغذى على كل قطرة دم يسفكها.",
     },
     related: [
       { id: "sersi", kind: "love" },
@@ -16192,7 +16192,7 @@ const laterHeroes: CharacterDraft[] = [
     ],
     origin: {
       en: "Professor Phineas Horton built an artificial man in 1939, and the moment air touched him he caught fire. The world was frightened, so he was sealed in concrete. He broke out, learned to control the flame, and fought beside Captain America and Namor. He was the Human Torch decades before Johnny Storm.",
-      ar: "صنع البروفيسور فينياس هورتون إنسانًا اصطناعيًا عام 1939، وما إن لامسه الهواء حتى اشتعل. خاف منه الناس فدُفن في الخرسانة. خرج منها وتعلّم التحكم باللهب، وقاتل إلى جانب كابتن أمريكا ونامور. كان هو الشعلة البشرية قبل جوني ستورم بعقود.",
+      ar: "صنع البروفيسور فينياس هورتون إنسانًا اصطناعيًا عام 1939، وما إن لامسه الهواء حتى اشتعل. خاف منه الناس فدُفن في الخرسانة. خرج منها وتعلّم التحكم باللهب، وقاتل إلى جانب كابتن أمريكا ونيمور. كان هو الشعلة البشرية قبل جوني ستورم بعقود.",
     },
     related: [
       { id: "captain-america", kind: "ally" },
@@ -17858,8 +17858,8 @@ const smallScreen: CharacterDraft[] = [
       },
     ],
     origin: {
-      en: "A Brazilian heir who burned a girl to death the first time it happened, in front of everyone, and has been performing arrogance over it ever since.",
-      ar: "وريث برازيلي أحرق فتاة حتى الموت أمام الجميع في أول مرة ظهرت فيها قدرته، ومنذ ذلك الحين وهو يتصنّع الغطرسة فوق ما حدث.",
+      en: "The heir to a Brazilian fortune whose powers broke out in the middle of a football match, when a rival's racist attack went too far. The girl he loved died taking a bullet meant for him, and he has hidden the hurt behind charm and arrogance ever since.",
+      ar: "وريث ثروة برازيلية تفجّرت قدراته وسط مباراة كرة قدم، حين تمادى خصم في الاعتداء عليه بدافع عنصري. ماتت الفتاة التي أحبها برصاصة كانت موجّهة إليه، ومنذ ذلك الحين يخفي جرحه وراء الجاذبية والغطرسة.",
     },
     related: [{ id: "magik", kind: "ally" },
       { id: "professor-x", kind: "mentor" },
@@ -30801,8 +30801,8 @@ const collectives: CharacterDraft[] = [
       },
     ],
     origin: {
-      en: "The Cosmic Cube that formed when the Beyonder and Molecule Man merged, which expelled them both and became its own being. It took a female form deliberately, hoping to avoid what its previous incarnation had been.",
-      ar: "المكعب الكوني الذي تشكّل حين اندمج البِيونْدر ورجل الجزيئات، فطردهما وصار كائنًا مستقلًا. واختار هيئة أنثى عن قصد، أملًا في ألا يعود إلى ما كانه في تجسده السابق.",
+      en: "When the Beyonder and Molecule Man merged, they made one whole Cosmic Cube. It let Molecule Man go, and what was left became a new being who chose to be a woman, hoping not to turn into what the Beyonder had been.",
+      ar: "حين اندمج البِيونْدر ورجل الجزيئات تشكّل منهما مكعب كوني كامل. أخرج المكعب رجل الجزيئات، وصار ما بقي كائنًا جديدًا اختار أن يكون امرأة، أملًا في ألا يعود إلى ما كان عليه البِيونْدر.",
     },
     related: [
       { id: "the-beyonder", kind: "variant" },
@@ -35104,6 +35104,7 @@ const missingNames: CharacterDraft[] = [
       { en: "Drinks the same potions he did", ar: "تشرب الجرعات نفسها التي شربها" },
       { en: "Fast and strong enough to fight spiders", ar: "سريعة وقوية بما يكفي لمقاتلة العناكب" },
       { en: "Never leaves a hunt unfinished", ar: "لا تترك صيدًا قبل أن تنهيه" },
+      { en: "Took her father's name, Kraven", ar: "حملت اسم أبيها، كرايفن" },
     ],
     origin: {
       en: "Kraven the Hunter's daughter. She was twelve when she set out to finish the hunt that had ended him, and she had the wrong man in the trap before Spider-Man found her.",
@@ -35151,6 +35152,7 @@ const missingNames: CharacterDraft[] = [
       { en: "No scars, and no cancer", ar: "بلا ندوب ولا سرطان" },
       { en: "Learns fast, because her brain heals too", ar: "تتعلم بسرعة لأن دماغها يتجدد أيضًا" },
       { en: "Carries his swords in one future", ar: "تحمل سيفيه في أحد المستقبلات" },
+      { en: "Took the Deadpool name when he fell", ar: "حملت اسم ديدبول حين سقط" },
     ],
     origin: {
       en: "Deadpool's daughter. He could not believe that somebody so lovely was his, and he has kept her far from his life ever since, which is the kindest thing he knows how to do.",

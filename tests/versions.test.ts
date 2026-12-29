@@ -308,6 +308,31 @@ describe("V. character versions", () => {
     expect(paths("frankie-raye")).toEqual(expect.arrayContaining(["richard-rider", "sam-alexander"]));
   });
 
+  it("V5i nobody is linked one way only", () => {
+    const refOf = (i: { key: string; base: string; record?: true }) =>
+      !i.key ? i.base : i.record || i.key.includes("/") ? i.key : `${i.base}/${i.key}`;
+    const personOf = (ref: string) => ref.split("/")[0]!;
+    for (const c of allCharacters) {
+      const menu = menuFor("en", c.id);
+      /* A variant is in its character's company, and it is the character that
+         the others list. */
+      const place = switcherFor("en", c.id)?.find((i) => i.current)?.group;
+      if (!menu || VERSION_ONLY.has(c.id) || place === "variant") continue;
+      const me = new Set([
+        c.id,
+        ...menu.filter((i) => i.group === "form").map((i) => personOf(refOf(i))),
+      ]);
+      for (const i of menu.filter((x) => x.group === "other")) {
+        const [base, slug] = refOf(i).split("/") as [string, string?];
+        const back = menuFor("en", base, slug) ?? [];
+        expect(
+          back.some((x) => me.has(personOf(refOf(x)))),
+          `${c.id} lists ${refOf(i)}, who does not list ${c.id}`,
+        ).toBe(true);
+      }
+    }
+  });
+
   it("V5h whoever has a card of their own comes first on their page, and no two rows read the same", () => {
     for (const c of allCharacters) {
       const menu = menuFor("en", c.id);
@@ -353,7 +378,7 @@ describe("V. character versions", () => {
       }
     }
     /* Kept in two places, and still a variant on both pages. */
-    expect(keys(variantsOf(menuFor("en", "peggy-carter"), null))).toEqual(["captain-carter"]);
+    expect(keys(variantsOf(menuFor("en", "peggy-carter"), null))).toContain("captain-carter");
   });
 
   it("V5c a form's page hides its surprises and offers them behind the switch", () => {

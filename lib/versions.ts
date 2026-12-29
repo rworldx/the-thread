@@ -13,7 +13,7 @@ import {
   VERSION_NAMES,
   VERSION_SYMBIOTE_CLASS,
 } from "@/content/version-names";
-import { LOOKALIKES, SAME_PERSON, SHARED_NAMES } from "@/content/shared-names";
+import { BORN_FROM, LOOKALIKES, NEVER_HELD, SAME_PERSON, SHARED_NAMES } from "@/content/shared-names";
 import { VERSION_TIES } from "@/content/version-ties";
 import { VERSION_ONLY } from "@/content/version-only";
 import { allCharacters, characterOf, revealedAppearancesOf, shownCharacters } from "@/lib/characters";
@@ -365,11 +365,13 @@ export function seenFrom(menu: SwitcherItem[], own?: SwitcherItem[] | null): Swi
     here?.formOf && here.group !== "form" ? menu.find((i) => i.key === here.formOf)! : here;
   if (!centre?.group || (centre.group === "form" && !centre.person)) return menu;
 
+  const alone = LOOKALIKES.has(refOf(centre));
   const groupOf = (i: SwitcherItem): VersionGroup | null => {
     if (i.formOf === centre.key) return "form";
     if (i.variantOf === centre.key || i.key === centre.variantOf) return "variant";
     if (centre.group === "form") return i.group ?? "form";
-    if (centre.group === "other") return !i.group || i.group === "other" ? "other" : null;
+    if (centre.group === "other")
+      return !i.group || (i.group === "other" && !alone && !LOOKALIKES.has(refOf(i))) ? "other" : null;
     if (!i.group || i.group === "variant") return "variant";
     return i.group === "other" ? "other" : "variant-form";
   };
@@ -430,7 +432,7 @@ function itemOf(locale: string, ref: string, group?: VersionGroup): SwitcherItem
 /** Every version that is somebody of its own, with the menu it is in. */
 const PERSON = new Map<string, string>();
 /** SHARED_NAMES, and every character's menu read as one more such list. */
-const NAME_LISTS: string[][] = SHARED_NAMES.map(([, holders]) => holders);
+const NAME_LISTS: string[][] = [...SHARED_NAMES.map(([, holders]) => holders), ...BORN_FROM];
 for (const [base, list] of Object.entries(SHOWN_VERSIONS)) {
   const refs = list.map((v) => ({ v, ref: isNew(v) ? `${base}/${v.slug}` : v.existing }));
   for (const { v, ref } of refs)
@@ -467,7 +469,10 @@ export function menuFor(
   const here = main?.find((i) => i.current);
   const pages = new Set([refOf(centre), ...(here ? [refOf(here)] : [])]);
   /* A variant is still in its character's company. */
-  if (centre.group === undefined && main?.find((i) => i.key === centre.key)?.group === "variant")
+  if (
+    main?.find((i) => i.key === centre.key)?.group === "variant" &&
+    !NEVER_HELD.has(refOf(centre))
+  )
     pages.add(main[0]!.base);
 
   const rows = [...seen];
@@ -483,6 +488,8 @@ export function menuFor(
     if (pages.has(x.is)) add(x.of, x.group);
   }
   const people = new Set(rows.map((i) => personOf(refOf(i))));
+  /* A name held as one of their forms is theirs. */
+  for (const i of seen) if (i.group === "form") pages.add(refOf(i));
   /* The name of the very form being read first, so the page of Carol Danvers
      as Binary shows the other Binary as Binary, not as Maria Rambeau. */
   const read = here ? refOf(here) : refOf(centre);
