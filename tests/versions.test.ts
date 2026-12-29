@@ -13,6 +13,7 @@ import {
   RANKED_COUNT,
   revealedInForm,
   rankOf,
+  seenFrom,
   switcherFor,
   variantsOf,
   versionOf,
@@ -209,6 +210,70 @@ describe("V. character versions", () => {
     expect(groupIn("black-panther", "star-lord-tchalla")).toBe("variant");
     expect(groupIn("star-lord", "star-lord-tchalla")).toBe("other");
     expect(groupIn("spider-man", "ben-reilly")).toBe("other");
+  });
+
+  it("V5f on a variant's page the menu is judged from that variant", () => {
+    const seen = (base: string, key: string) =>
+      seenFrom(switcherFor("en", base)!.map((i) => ({ ...i, current: i.key === key })));
+    const groupsOf = (menu: ReturnType<typeof seen>) =>
+      Object.fromEntries(menu.map((i) => [i.key, i.group]));
+    for (const page of ["spider-man-tom", "night-monkey"]) {
+      const tom = seen("spider-man", page);
+      expect(tom[0]!.key).toBe("spider-man-tom");
+      expect(groupsOf(tom)).toMatchObject({
+        "night-monkey": "form",
+        "homemade-suit": "form",
+        "iron-spider": "form",
+        "": "variant",
+        "spider-man-tobey": "variant",
+        symbiote: "variant-form",
+        "ben-reilly": "other",
+      });
+    }
+    /* Somebody else: Clint Barton is the other person on Kate Bishop's page,
+       and his Ronin is no version of Kate. */
+    const kate = seen("hawkeye", "kate-bishop");
+    expect(kate.map((i) => [i.key, i.group])).toEqual([
+      ["kate-bishop", undefined],
+      ["", "other"],
+      ["charli-ramsey", "other"],
+    ]);
+    /* With a menu of their own, that comes first: Sam Wilson was the Falcon. */
+    const sam = seenFrom(
+      switcherFor("en", "captain-america-sam-wilson", undefined, "captain-america")!,
+      switcherFor("en", "captain-america-sam-wilson"),
+    );
+    expect(sam[0]!.key).toBe("captain-america-sam-wilson");
+    expect(groupsOf(sam)).toMatchObject({ falcon: "form", "": "other", "john-walker": "other" });
+    expect(groupsOf(seen("black-panther", "killmonger"))["killmonger-what-if"]).toBe("variant");
+    /* Shared with a variant, and still the character's own on its page. */
+    expect(seen("spider-man", "iron-spider")).toEqual(
+      switcherFor("en", "spider-man")!.map((i) => ({ ...i, current: i.key === "iron-spider" })),
+    );
+    expect(groupsOf(seen("iron-man", "ultimate"))["mark-85"]).toBe("variant-form");
+    for (const [base, list] of Object.entries(SHOWN_VERSIONS)) {
+      for (const v of list) {
+        if (v.group === "variant-form") expect(v.formOf, `${base}/${v.slug}`).toBeTruthy();
+        for (const owner of [v.formOf, v.variantOf])
+          if (owner)
+            expect(list.find((x) => x.slug === owner)?.group, `${base}/${v.slug}`).toBe(
+              v.group === "other" ? "other" : "variant",
+            );
+      }
+      /* Nobody is doubled or lost, but for the character's forms and variants on
+         somebody else's page, and the groups stay in order. */
+      const keys = switcherFor("en", base)!.map((i) => i.key);
+      for (const key of keys) {
+        const menu = seen(base, key);
+        const other = switcherFor("en", base)!.find((i) => i.key === key)!.group === "other";
+        const shown = menu.map((i) => i.key).sort();
+        if (other) expect(new Set(shown).size, `${base}/${key}`).toBe(shown.length);
+        else expect(shown, `${base}/${key}`).toEqual([...keys].sort());
+        const places = menu.map((i) => (i.group ? VERSION_GROUPS.indexOf(i.group) : -1));
+        expect(places, `${base}/${key}`).toEqual([...places].sort((a, b) => a - b));
+        expect(places.filter((x) => x === -1).length, `${base}/${key}`).toBe(1);
+      }
+    }
   });
 
   it("V5e every variant is a connection, both ways", () => {

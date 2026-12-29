@@ -52,6 +52,18 @@ export const VERSION_GROUPS = ["form", "variant", "variant-form", "other"] as co
 export type VersionGroup = (typeof VERSION_GROUPS)[number];
 const Group = z.enum(VERSION_GROUPS);
 
+/**
+ * WHOSE IT IS, when that is not only the character's: the slug of another entry
+ * in the same menu. `formOf` is Tom Holland's Spider-Man for Night Monkey,
+ * always written on a variant-form. On a form it says the variant had it too
+ * (the Iron Spider). `variantOf` is the same for another world's version of
+ * somebody who is not the character (What If's Killmonger).
+ *
+ * The menu is read from whoever's page it is on, and this is what puts Tom's
+ * own suits under Forms there: see `seenFrom` in lib/versions.ts.
+ */
+const Owner = z.string().optional();
+
 const Placement = z.union([
   z.object({ above: z.string().min(1) }).strict(),
   z.object({ below: z.string().min(1) }).strict(),
@@ -61,6 +73,8 @@ const NewVersion = z
   .object({
     slug: z.string().regex(/^[a-z0-9-]+$/), // ascii-ok: a URL segment
     group: Group,
+    formOf: Owner,
+    variantOf: Owner,
     nameEn: z.string().trim().min(1),
     nameAr: z.string().trim().min(1),
     /* A remote URL, or art the site hosts itself under /art/ when no host
@@ -93,6 +107,8 @@ const ExistingVersion = z
   .object({
     slug: z.string().regex(/^[a-z0-9-]+$/), // ascii-ok: a URL segment
     group: Group,
+    formOf: Owner,
+    variantOf: Owner,
     existing: z.string().min(1),
   })
   .strict();
@@ -634,6 +650,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "reborn",
       "group": "variant-form",
+      "formOf": "comics",
       "affiliation": [
         "Eternals"
       ],
@@ -739,6 +756,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "celestia",
       "group": "variant-form",
+      "formOf": "comics",
       "affiliation": [
         "Eternals"
       ],
@@ -4700,6 +4718,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "brodok",
       "group": "other",
+      "formOf": "superior",
       "affiliation": [],
       "category": "villain",
       "nameEn": "BRODOK",
@@ -4805,6 +4824,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "immortal-hulk",
       "group": "variant-form",
+      "formOf": "comics",
       "affiliation": [],
       "category": "villain",
       "nameEn": "The Leader (Immortal Hulk)",
@@ -7925,6 +7945,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "american-son",
       "group": "variant-form",
+      "formOf": "green-goblin",
       "nameEn": "American Son",
       "nameAr": "الابن الأمريكي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b7/Amazing_Spider-Man_Vol_2_599_Textless.jpg/revision/latest?cb=20091022171930",
@@ -13439,6 +13460,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "killmonger-what-if",
       "group": "other",
+      "variantOf": "killmonger",
       "nameEn": "Black Panther (Killmonger)",
       "nameAr": "بلاك بانثر (كيلمونجر)",
       "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/ba/Erik_Killmonger_-_Killmonger%27s_War_Infobox.png/revision/latest?cb=20231021045057",
@@ -16941,6 +16963,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "queen-in-black",
       "group": "variant-form",
+      "formOf": "queen-of-hel",
       "affiliation": ["Asgard", "Gods"],
       "nameEn": "Hela, Queen in Black",
       "nameAr": "هيلا، الملكة السوداء",
@@ -23470,6 +23493,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "symbiote",
       "group": "form",
+      "formOf": "spider-man-tobey",
       "affiliation": [],
       "nameEn": "Symbiote Spider-Man",
       "nameAr": "سبايدر مان بالبدلة السوداء",
@@ -23531,6 +23555,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "iron-spider",
       "group": "form",
+      "formOf": "spider-man-tom",
       "affiliation": [
         "Avengers (MCU)",
         "New Avengers"
@@ -23633,6 +23658,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "night-monkey",
       "group": "variant-form",
+      "formOf": "spider-man-tom",
       "affiliation": [
         "Avengers (MCU)"
       ],
@@ -23677,6 +23703,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "homemade-suit",
       "group": "variant-form",
+      "formOf": "spider-man-tom",
       "affiliation": [],
       "nameEn": "Spider-Man (Homemade Suit)",
       "nameAr": "سبايدر مان (بدلة منزلية الصنع)",
@@ -25867,6 +25894,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "mohawk",
       "group": "form",
+      "formOf": "animated",
       "affiliation": [
         "X-Men",
         "Morlocks"
@@ -26055,6 +26083,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "abundant-glove",
       "group": "variant-form",
+      "formOf": "untamed",
       "affiliation": [
         "Skrull"
       ],

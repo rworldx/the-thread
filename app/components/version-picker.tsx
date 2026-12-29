@@ -18,7 +18,7 @@ import { chooseVersion } from "@/lib/version-choice";
  * Each row carries the form's art and its place in the power ranking, so the
  * menu answers the question a reader opens it with, "which of these is the
  * strongest?", before they pick one. The ranks are the same numbers the page
- * shows. The character comes first, then its groups, each with a heading that
+ * shows. Whoever the menu is read from comes first (see `seenFrom`), then its groups, each with a heading that
  * stays in view while its rows scroll: forms, variants, the variants' own
  * forms, other people. A group
  * with nobody in it is not drawn.
@@ -27,7 +27,6 @@ import { chooseVersion } from "@/lib/version-choice";
  * <details> does neither on its own (see settings-dismiss.tsx).
  */
 export function VersionPicker({
-  baseId,
   label,
   count,
   rankLabel,
@@ -35,8 +34,6 @@ export function VersionPicker({
   items,
   lang,
 }: {
-  /** The character the forms belong to: the key a pick is saved under. */
-  baseId: string;
   label: string;
   /** "7 versions": the summary says how many forms there are to find. */
   count: string;
@@ -46,6 +43,8 @@ export function VersionPicker({
   groups: { id: string; name: string; note: string }[];
   items: {
     key: string;
+    /** The character it is a version of: the key a pick is saved under. */
+    base: string;
     group?: string;
     href: string;
     name: string;
@@ -94,7 +93,7 @@ export function VersionPicker({
         className="version-menu-item"
         aria-current={i.current ? "page" : undefined}
         onClick={() => {
-          if (!i.person) chooseVersion(baseId, i.key, i.record);
+          if (!i.person) chooseVersion(i.base, i.key, i.record);
         }}
         /* REPLACE, not push: switching form is changing this page,
            not going somewhere. Pushed, "All characters" (a history

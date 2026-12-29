@@ -30,6 +30,7 @@ import {
   asVersion,
   baseIdOf,
   existingOf,
+  seenFrom,
   switcherFor,
   variantsOf,
   versionOf,
@@ -133,6 +134,10 @@ export async function renderCharacter(
   const surprises = version ? revealedInForm(base.id, version) : revealedAppearancesOf(c.id);
   const screenCount = version ? c.appearances.length + surprises.length : screenCountOf(c);
   const switcher = switcherFor(locale, id, versionSlug, menuBase);
+  /* Sam Wilson opened from Steve Rogers's menu still has a menu of his own. */
+  const ownMenu = menuBase && menuBase !== id ? switcherFor(locale, id) : null;
+  const own = ownMenu?.[0]!.current ? ownMenu : null;
+  const menu = switcher && seenFrom(switcher, own);
   const anchor = version
     ? characterOf(
         "above" in version.placement ? version.placement.above : version.placement.below,
@@ -188,9 +193,8 @@ export async function renderCharacter(
 
   /* The variants of its menu, then any other the record names (Miles Morales
      has no place in Spider-Man's menu). A record in both is listed once. */
-  const menuId = menuBase ?? baseIdOf(id);
-  const variants = variantsOf(switcher).map((s) => ({
-    id: s.key || menuId!,
+  const variants = variantsOf(own ?? switcher).map((s) => ({
+    id: s.key || s.base,
     href: s.href,
     nameEn: s.nameEn,
     nameAr: s.nameAr,
@@ -297,11 +301,10 @@ export async function renderCharacter(
               character page keeps the same shape. Each form is a page. */}
           <div className="panel-title-ar char-alt-row">
             <bdi lang={ar ? "en" : "ar"}>{ar ? c.nameEn : c.nameAr}</bdi>
-            {switcher && (
+            {menu && (
               <VersionPicker
-                baseId={menuBase ?? baseIdOf(id)!}
                 label={t("characters.versions")}
-                count={t("characters.versionCount", { n: switcher.length })}
+                count={t("characters.versionCount", { n: menu.length })}
                 rankLabel={t("characters.versionRank", { n: "{n}" })}
                 groups={VERSION_GROUPS.map((g) => ({
                   id: g,
@@ -309,8 +312,9 @@ export async function renderCharacter(
                   note: t(`characters.versionGroupNote.${g}`),
                 }))}
                 lang={ar ? "ar" : "en"}
-                items={switcher.map((s) => ({
+                items={menu.map((s) => ({
                   key: s.key,
+                  base: s.base,
                   group: s.group,
                   href: s.href,
                   name: ar ? s.nameAr : s.nameEn,

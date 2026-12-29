@@ -241,6 +241,13 @@ export interface SwitcherItem {
   current: boolean;
   /** Which part of the menu it is in. None for the character itself. */
   group?: VersionGroup;
+  /** Its place among the best known, lowest first. */
+  fame: number;
+  /** The character the menu belongs to: the key a pick is saved under. */
+  base: string;
+  /** The keys of the entry this is a form of, or a variant of. See Owner. */
+  formOf?: string;
+  variantOf?: string;
   /** Hero, villain and so on, as this form. */
   category: Character["category"];
   /** A form that is a character of its own: its key is that record's id. */
@@ -278,8 +285,14 @@ export function switcherFor(
       sortRank: powerRankOf(base.id),
       category: base.category,
       current: id === baseId && !slug,
+      fame: FAME_ORDER.get(baseId) ?? 0,
+      base: baseId,
     },
   ];
+  const keyOf = (slug?: string) => {
+    const v = slug && SHOWN_VERSIONS[baseId]!.find((x) => x.slug === slug);
+    return v ? (isNew(v) ? v.slug : v.existing) : undefined;
+  };
   const inOrder = [...SHOWN_VERSIONS[baseId]!].sort(
     (a, b) =>
       VERSION_GROUPS.indexOf(a.group) - VERSION_GROUPS.indexOf(b.group) ||
@@ -290,6 +303,10 @@ export function switcherFor(
       items.push({
         key: v.slug,
         group: v.group,
+        fame: formFame(FAME_ORDER, baseId, v),
+        base: baseId,
+        formOf: keyOf(v.formOf),
+        variantOf: keyOf(v.variantOf),
         href: `/${locale}/characters/${baseId}/${v.slug}`,
         nameEn: v.nameEn,
         nameAr: v.nameAr,
@@ -305,6 +322,10 @@ export function switcherFor(
       items.push({
         key: c.id,
         group: v.group,
+        fame: formFame(FAME_ORDER, baseId, v),
+        base: baseId,
+        formOf: keyOf(v.formOf),
+        variantOf: keyOf(v.variantOf),
         href: `/${locale}/characters/${baseId}/${v.slug}`,
         nameEn: c.nameEn,
         nameAr: c.nameAr,
@@ -319,6 +340,50 @@ export function switcherFor(
     }
   }
   return items;
+}
+
+/**
+ * THE MENU AS THE PAGE BEING READ SEES IT. switcherFor groups everything from
+ * its character's side, and that is wrong on the page of anybody else in it:
+ * to Tom Holland's Spider-Man, Night Monkey is a form of his own and the
+ * comics' Peter Parker is the one from another universe. So whoever the page is
+ * about comes first and the rest is grouped from there.
+ *
+ * - The character, or a form of it: the menu as it is. A form is the same
+ *   person.
+ * - A variant, or its form: the character joins the variants, and the
+ *   character's forms are a variant's.
+ * - Somebody else: their own forms and variants, then the character and the
+ *   others who held the role. The character's forms are no version of them and
+ *   are left out. `own` is their own menu, when they have one (Sam Wilson).
+ */
+export function seenFrom(menu: SwitcherItem[], own?: SwitcherItem[] | null): SwitcherItem[] {
+  const here = menu.find((i) => i.current);
+  const centre =
+    here?.formOf && here.group !== "form" ? menu.find((i) => i.key === here.formOf)! : here;
+  if (!centre?.group || centre.group === "form") return menu;
+
+  const groupOf = (i: SwitcherItem): VersionGroup | null => {
+    if (i.formOf === centre.key) return "form";
+    if (i.variantOf === centre.key || i.key === centre.variantOf) return "variant";
+    if (centre.group === "other") return !i.group || i.group === "other" ? "other" : null;
+    if (!i.group || i.group === "variant") return "variant";
+    return i.group === "other" ? "other" : "variant-form";
+  };
+  const recordOf = (i: SwitcherItem) => i.key || i.base;
+  const mine = own?.slice(1) ?? [];
+  const known = new Set(mine.map(recordOf));
+  const rest = menu.flatMap((i) => {
+    const group = i === centre || known.has(recordOf(i)) ? null : groupOf(i);
+    return group ? [{ ...i, group }] : [];
+  });
+  return [
+    { ...centre, group: undefined },
+    ...[...mine, ...rest].sort(
+      (a, b) =>
+        VERSION_GROUPS.indexOf(a.group!) - VERSION_GROUPS.indexOf(b.group!) || a.fame - b.fame,
+    ),
+  ];
 }
 
 /**
