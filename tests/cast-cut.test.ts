@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { castCut, keepOnlyTitle } from "@/lib/cast-cut";
+import { castCut, keepOnlyTitle, leftWithNothing } from "@/lib/cast-cut";
 
 /** `n` extras, then the one the test is about. */
 const billed = (n: number, last: { name: string; character: string }) => [
@@ -67,5 +67,23 @@ describe("CC. a character's only title", () => {
     const recast = { actor: "Somebody New", character: "Miles Warren" };
     expect(keepOnlyTitle([recast], [was], only)).toEqual({ cast: [recast], kept: [] });
     expect(keepOnlyTitle([other], [other, was], () => [])).toEqual({ cast: [other], kept: [] });
+  });
+
+  it("CC9 only somebody who loses every credited title is left with nothing", () => {
+    const people = [
+      { id: "one", appearances: ["a"] },
+      { id: "both-seasons", appearances: ["a", "b"] },
+      { id: "still-in-b", appearances: ["a", "b"] },
+      { id: "listed-by-hand", appearances: ["a", "c"] },
+      { id: "never", appearances: [] },
+    ];
+    const before: Record<string, string[]> = {
+      a: ["one", "both-seasons", "still-in-b", "listed-by-hand"],
+      b: ["both-seasons", "still-in-b"],
+      c: [],
+    };
+    const after: Record<string, string[]> = { a: [], b: ["still-in-b"], c: [] };
+    const at = (m: Record<string, string[]>) => (t: string) => new Set(m[t]);
+    expect([...leftWithNothing(people, at(before), at(after))]).toEqual(["one", "both-seasons"]);
   });
 });

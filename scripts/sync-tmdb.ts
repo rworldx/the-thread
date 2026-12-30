@@ -28,7 +28,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { generateTintStylesheet } from "./gen-tints";
 import { titles } from "../content/titles";
-import { castCut, keepOnlyTitle } from "../lib/cast-cut";
+import { castCut, keepOnlyTitle, leftWithNothing } from "../lib/cast-cut";
 import { allCharacters, idsInCredit, namesKnownCharacter } from "../lib/characters";
 import type { TitleSource } from "../content/schema";
 
@@ -553,19 +553,33 @@ const STORED: Record<string, SyncedFields | undefined> = JSON.parse(
   await readFile(new URL("../content/tmdb.generated.json", import.meta.url), "utf8"),
 );
 
-/** Nobody loses the one title they are in to a TMDB edit: lib/cast-cut.ts. */
-function holdOnlyTitles(titleId: string, fresh: CastCredit[]): CastCredit[] {
-  const onlyHere = new Set(
-    allCharacters.filter((c) => c.appearances.length === 1 && c.appearances[0] === titleId).map((c) => c.id),
-  );
-  const { cast, kept } = keepOnlyTitle(fresh, STORED[titleId]?.cast ?? [], (c) =>
-    idsInCredit(c.character).filter((id) => onlyHere.has(id)),
-  );
-  for (const k of kept) {
-    const message = `${k.ids.join(" and ")} keeps ${titleId}, their only title: TMDB ${k.now ? `now credits ${k.credit.actor} as "${k.now}"` : `no longer lists ${k.credit.actor}`}. Read it and decide.`;
-    console.log(process.env.GITHUB_ACTIONS ? `\n::warning::${message}` : `\n  ${message}`);
+/**
+ * Nobody loses every title they are in to a TMDB edit: lib/cast-cut.ts. Runs
+ * once all the casts are in, because a show's seasons can lose a name together.
+ */
+function holdLastTitles(out: Record<string, SyncedFields>): void {
+  const named = (from: Record<string, SyncedFields | undefined>) => {
+    const seen = new Map<string, ReadonlySet<string>>();
+    return (id: string) => {
+      const had = seen.get(id);
+      if (had) return had;
+      const ids = new Set((from[id]?.cast ?? []).flatMap((c) => idsInCredit(c.character)));
+      seen.set(id, ids);
+      return ids;
+    };
+  };
+  const left = leftWithNothing(allCharacters, named(STORED), named(out));
+  const titlesOf = new Map(allCharacters.map((c) => [c.id, new Set(c.appearances)]));
+  for (const [titleId, fields] of Object.entries(out)) {
+    const { cast, kept } = keepOnlyTitle(fields.cast, STORED[titleId]?.cast ?? [], (c) =>
+      idsInCredit(c.character).filter((id) => left.has(id) && titlesOf.get(id)?.has(titleId)),
+    );
+    fields.cast = cast;
+    for (const k of kept) {
+      const message = `${k.ids.join(" and ")} would be in nothing, so ${titleId} keeps the stored credit: TMDB ${k.now ? `now credits ${k.credit.actor} as "${k.now}"` : `no longer lists ${k.credit.actor}`}. Read it and decide.`;
+      console.log(process.env.GITHUB_ACTIONS ? `::warning::${message}` : `  ${message}`);
+    }
   }
-  return cast;
 }
 
 async function fetchOne(t: TitleSource): Promise<SyncedFields> {
@@ -1092,7 +1106,6 @@ async function main() {
   for (const [i, t] of todo.entries()) {
     process.stdout.write(`\r[${i + 1}/${todo.length}] ${t.id}`.padEnd(70));
     const synced = await fetchOne(t);
-    if (synced.tmdbId) synced.cast = holdOnlyTitles(t.id, synced.cast);
     out[t.id] = synced;
 
     if (!synced.tmdbId) noMatch.push(t.id);
@@ -1105,6 +1118,7 @@ async function main() {
     await sleep(60); // stay well under TMDB's rate limit
   }
   process.stdout.write("\n");
+  holdLastTitles(out);
 
   await writeFile(
     new URL("../content/tmdb.generated.json", import.meta.url),

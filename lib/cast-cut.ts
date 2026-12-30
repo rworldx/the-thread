@@ -44,14 +44,13 @@ export function castCut<T extends Credit>(
  *
  * TMDB is edited by hand, and an edit that removes or rewords one credit can
  * empty a character's page. The corpus tests then stop the whole sync over it,
- * so a day of prices and pictures waits on one name. When the credit that went
- * was the only title its character had, the stored one stays and the sync says
- * so. Somebody then reads it and decides: a `notIn` where TMDB was right, an
+ * so a day of prices and pictures waits on one name. When a character would be
+ * left with no title at all, the stored credit stays and the sync says so. Somebody then reads it and decides: a `notIn` where TMDB was right, an
  * alias where the credit was only reworded.
  *
- * `only` answers for a credit: whose single title is this? One voice actor's
- * credit can be two characters', and nobody else is in the answer: their
- * credits come and go as TMDB says.
+ * `only` answers for a credit: which of the characters in it would be left with
+ * nothing (`leftWithNothing`)? One voice actor's credit can be two characters',
+ * and nobody else is in the answer: their credits come and go as TMDB says.
  */
 export function keepOnlyTitle<T extends { actor: string; character: string }>(
   cast: readonly T[],
@@ -73,4 +72,25 @@ export function keepOnlyTitle<T extends { actor: string; character: string }>(
     else out[i] = credit;
   }
   return { cast: out, kept };
+}
+
+/**
+ * Who had titles from their credits before, and has none now. A character with
+ * even one title that no credit gave them (`alsoIn`) still has it, so they are
+ * not in the answer.
+ */
+export function leftWithNothing(
+  characters: readonly { id: string; appearances: readonly string[] }[],
+  before: (titleId: string) => ReadonlySet<string>,
+  after: (titleId: string) => ReadonlySet<string>,
+): Set<string> {
+  return new Set(
+    characters
+      .filter(
+        (c) =>
+          c.appearances.length > 0 &&
+          c.appearances.every((t) => before(t).has(c.id) && !after(t).has(c.id)),
+      )
+      .map((c) => c.id),
+  );
 }
