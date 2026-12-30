@@ -141,6 +141,11 @@ const EMBED_RESTRICTED = new Set([401, 403]);
  */
 const TRANSIENT = new Set([408, 425, 429, 500, 502, 503, 504]);
 
+/** How long a host that says 429 gets before it is asked a last time. */
+const THROTTLE_WAIT_MS = 60_000;
+/** More than this many left unchecked by rate limiting still fails the run. */
+const MAX_UNCHECKED = 5;
+
 /**
  * FANDOM SAYS 403 WHERE EVERYONE ELSE SAYS 429.
  *
@@ -209,8 +214,15 @@ const isLocal = (url: string) => url.startsWith("/");
 const onDisk = (url: string) =>
   existsSync(new URL(`../public${url}`, import.meta.url));
 
+/* The same file by its full address, which `posterUrl` needs. A picture added
+   in this push is not on the live site until the push has been deployed, so
+   asking the live site failed the very run that added it. */
+const OWN = "https://the-thread-marvel.vercel.app";
+const localPath = (url: string) => (url.startsWith(`${OWN}/art/`) ? url.slice(OWN.length) : url);
+
 async function check(t: Target): Promise<number> {
-  if (isLocal(t.url)) return onDisk(t.url) ? 200 : 404;
+  const path = localPath(t.url);
+  if (isLocal(path)) return onDisk(path) ? 200 : 404;
   let status = await once(t);
   for (
     let attempt = 1;
@@ -313,8 +325,46 @@ async function main() {
       if (!ok(status, f.what)) survived.push({ ...f, status });
       await new Promise((r) => setTimeout(r, 250));
     }
+    /**
+     * A 429 OUTLASTS THE QUIET PASS. That pass asks three times in five
+     * seconds, and Wikimedia holds a shared datacenter address off for longer:
+     * the Paramount logo failed two pushes in a row that way on 27 December,
+     * with nothing wrong with it. So the throttled ones get one more minute.
+     */
+    if (survived.some((f) => f.status === 429)) {
+      await new Promise((r) => setTimeout(r, THROTTLE_WAIT_MS));
+      for (const f of survived) if (f.status === 429) f.status = await check(f);
+    }
     failures.length = 0;
-    failures.push(...survived);
+    failures.push(...survived.filter((f) => !ok(f.status, f.what)));
+  }
+
+  /**
+   * STILL 429: NOT CHECKED, WHICH IS NOT THE SAME AS BROKEN.
+   *
+   * The host refused to say whether the URL exists, so there is no verdict to
+   * fail on, and this gate also stands in front of the daily sync. A fabricated
+   * identifier is not hidden by this: a server that is willing to answer says
+   * 404, and that still fails. Said out loud, and only for a few. If a host
+   * throttles more than that, the sweep has not done its job and must not pass.
+   */
+  const unchecked = failures.filter((f) => f.status === 429);
+  if (unchecked.length > 0 && unchecked.length <= MAX_UNCHECKED) {
+    for (const f of unchecked) {
+      const message = `not checked, the host is rate limiting: ${f.what}, ${f.where}, ${f.url}`;
+      console.log(process.env.GITHUB_ACTIONS ? `::warning::${message}` : `  ${message}`);
+    }
+    console.log("");
+    const broken = failures.filter((f) => f.status !== 429);
+    failures.length = 0;
+    failures.push(...broken);
+    if (failures.length === 0) {
+      console.log(
+        `  ${targets.length - unchecked.length} of ${targets.length} external URLs resolve, ` +
+          `${unchecked.length} not checked.\n`,
+      );
+      return;
+    }
   }
 
   if (restricted.length > 0) {

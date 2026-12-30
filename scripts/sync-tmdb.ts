@@ -28,7 +28,8 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { generateTintStylesheet } from "./gen-tints";
 import { titles } from "../content/titles";
-import { namesKnownCharacter } from "../lib/characters";
+import { castCut, keepOnlyTitle, leftWithNothing } from "../lib/cast-cut";
+import { allCharacters, idsInCredit, namesKnownCharacter } from "../lib/characters";
 import type { TitleSource } from "../content/schema";
 
 const TOKEN = process.env.TMDB_READ_TOKEN;
@@ -547,6 +548,40 @@ async function fetchSpecials(
   };
 }
 
+/** The last sync's answer, read before this one replaces it. */
+const STORED: Record<string, SyncedFields | undefined> = JSON.parse(
+  await readFile(new URL("../content/tmdb.generated.json", import.meta.url), "utf8"),
+);
+
+/**
+ * Nobody loses every title they are in to a TMDB edit: lib/cast-cut.ts. Runs
+ * once all the casts are in, because a show's seasons can lose a name together.
+ */
+function holdLastTitles(out: Record<string, SyncedFields>): void {
+  const named = (from: Record<string, SyncedFields | undefined>) => {
+    const seen = new Map<string, ReadonlySet<string>>();
+    return (id: string) => {
+      const had = seen.get(id);
+      if (had) return had;
+      const ids = new Set((from[id]?.cast ?? []).flatMap((c) => idsInCredit(c.character)));
+      seen.set(id, ids);
+      return ids;
+    };
+  };
+  const left = leftWithNothing(allCharacters, named(STORED), named(out));
+  const titlesOf = new Map(allCharacters.map((c) => [c.id, new Set(c.appearances)]));
+  for (const [titleId, fields] of Object.entries(out)) {
+    const { cast, kept } = keepOnlyTitle(fields.cast, STORED[titleId]?.cast ?? [], (c) =>
+      idsInCredit(c.character).filter((id) => left.has(id) && titlesOf.get(id)?.has(titleId)),
+    );
+    fields.cast = cast;
+    for (const k of kept) {
+      const message = `${k.ids.join(" and ")} would be in nothing, so ${titleId} keeps the stored credit: TMDB ${k.now ? `now credits ${k.credit.actor} as "${k.now}"` : `no longer lists ${k.credit.actor}`}. Read it and decide.`;
+      console.log(process.env.GITHUB_ACTIONS ? `::warning::${message}` : `  ${message}`);
+    }
+  }
+}
+
 async function fetchOne(t: TitleSource): Promise<SyncedFields> {
   const resolved = await resolveId(t);
   const blank: SyncedFields = {
@@ -862,23 +897,17 @@ async function fetchOne(t: TitleSource): Promise<SyncedFields> {
     (c) => c.character && !GENERIC.test(c.character),
   );
   const ranked = eligible.sort((a, b) => a.order - b.order);
-  const top = ranked.slice(0, kind === "tv" ? 100 : 40);
-  const kept = new Set(top);
-  /* THE CUT IS FOR EXTRAS, not for characters. A big ensemble bills its
-     cast past the limit: Endgame has 108 credits and Gwyneth Paltrow is the
-     50th, so Pepper Potts was missing from the film she fights in. A credit
-     that names a character the corpus knows is kept wherever it is billed. */
-  for (const c of ranked)
-    if (ALWAYS_KEEP.has(c.name) || (kind === "movie" && namesKnownCharacter(c.character)))
-      kept.add(c);
-
-  const cast: CastCredit[] = ranked
-    .filter((c) => kept.has(c))
-    .map((c) => ({
-      actor: c.name,
-      actorPhoto: c.profile_path ?? null,
-      character: c.character,
-    }));
+  /* What is cut, and what is kept past the cut and why: lib/cast-cut.ts. */
+  const cast: CastCredit[] = castCut(ranked, {
+    kind,
+    always: ALWAYS_KEEP,
+    knows: namesKnownCharacter,
+    stored: STORED[t.id]?.cast ?? [],
+  }).map((c) => ({
+    actor: c.name,
+    actorPhoto: c.profile_path ?? null,
+    character: c.character,
+  }));
 
   let runtimeMin: number | null = null;
   let releaseDate = t.releaseDate;
@@ -1089,6 +1118,7 @@ async function main() {
     await sleep(60); // stay well under TMDB's rate limit
   }
   process.stdout.write("\n");
+  holdLastTitles(out);
 
   await writeFile(
     new URL("../content/tmdb.generated.json", import.meta.url),

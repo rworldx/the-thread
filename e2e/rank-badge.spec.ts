@@ -49,7 +49,9 @@ test.describe("the Strongest badge", () => {
     expect(seen.length).toBeGreaterThan(3);
     for (const [href, n] of seen) {
       await page.goto(href!);
-      await expect(page.locator("main")).toContainText(`#${n} of `);
+      /* Not the loading skeleton, which is a `main` too and is still in the
+         page for a moment beside the real one. */
+      await expect(page.locator('main:not([aria-busy="true"])')).toContainText(`#${n} of `);
     }
   });
 
