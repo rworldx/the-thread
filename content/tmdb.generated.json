@@ -6,7 +6,7 @@
     "runtimeMin": 126,
     "episodes": [],
     "posterPath": "/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
-    "posterTint": "#272327",
+    "posterTint": "#282327",
     "overviewEn": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
     "overviewAr": "بعد أن تم احتجازه أسيراً في كهف أفغاني، قام المهندس الملياردير توني ستارك بصنع بدلة درع فريدة من نوعها مزودة بأسلحة لمحاربة الشر.",
     "providers": {
@@ -24,10 +24,10 @@
       "Hulu"
     ],
     "imdbId": "tt0371746",
-    "rtScore": 94,
-    "metacritic": 79,
-    "tmdbRating": 7.669,
-    "tmdbVotes": 29496,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.67,
+    "tmdbVotes": 29596,
     "trailerKey": "8ugaeA-nMTc",
     "videos": [
       {
@@ -281,7 +281,7 @@
     "runtimeMin": 114,
     "episodes": [],
     "posterPath": "/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
-    "posterTint": "#24292c",
+    "posterTint": "#25292c",
     "overviewEn": "Scientist Bruce Banner scours the planet for an antidote to the unbridled force of rage within him: the Hulk. But when the military masterminds who dream of exploiting his powers force him back to civilization, he finds himself coming face to face with a new, deadly foe.",
     "overviewAr": "بروس بانر، عالم هارب من الحكومة الأمريكية، عليه أن يجد علاجاً للوحش الذي يتحول إليه كلما فقد أعصابه.",
     "providers": {
@@ -298,10 +298,10 @@
       "Hulu"
     ],
     "imdbId": "tt0800080",
-    "rtScore": 68,
-    "metacritic": 61,
-    "tmdbRating": 6.267,
-    "tmdbVotes": 13473,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.265,
+    "tmdbVotes": 13520,
     "trailerKey": "dz6eBeW19Lg",
     "videos": [
       {
@@ -331,7 +331,7 @@
       },
       {
         "actor": "Liv Tyler",
-        "actorPhoto": "/hXFKqlOPVjtfBSPlmQwFnJvhvmU.jpg",
+        "actorPhoto": "/wXZ83A3iQOiHutpuxzhrdjNiYMM.jpg",
         "character": "Betty Ross"
       },
       {
@@ -431,7 +431,7 @@
       },
       {
         "actor": "Nick Alachiotis",
-        "actorPhoto": "/xaf3rahwlFrHj8Bww7Tuh6sRoxw.jpg",
+        "actorPhoto": null,
         "character": "Tough Guy"
       },
       {
@@ -451,12 +451,12 @@
       },
       {
         "actor": "Arnold Pinnock",
-        "actorPhoto": "/7AET3sstZdRgoWlqgXdBcE935HE.jpg",
+        "actorPhoto": "/iqffRem8QFy81jVEVOO910vUcB0.jpg",
         "character": "Soldier"
       },
       {
         "actor": "Tig Fong",
-        "actorPhoto": "/e0HEDArgeEN2fQ7WgOFXG9InDK5.jpg",
+        "actorPhoto": null,
         "character": "Cop"
       },
       {
@@ -548,11 +548,6 @@
         "actor": "Jonathan Lipow",
         "actorPhoto": "/mSy3SCQYg4QP1BU86w56MRmBbqD.jpg",
         "character": "The Hulk/Abonimation (voice) (uncredited)"
-      },
-      {
-        "actor": "Fred Tatasciore",
-        "actorPhoto": "/8YCIAGSWcxeTmPfOWMtVjLSwGOH.jpg",
-        "character": "The Hulk / Abomination (voice) (uncredited)"
       }
     ],
     "authors": [
@@ -590,10 +585,10 @@
       "Disney+"
     ],
     "imdbId": "tt1228705",
-    "rtScore": 72,
-    "metacritic": 57,
-    "tmdbRating": 6.857,
-    "tmdbVotes": 23419,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.855,
+    "tmdbVotes": 23502,
     "trailerKey": "5fUQkLdJ2kE",
     "videos": [
       {
@@ -817,11 +812,6 @@
         "character": "Hammer Expo Tech"
       },
       {
-        "actor": "Jack White",
-        "actorPhoto": "/1bk9fZkuD7uDfh5lz90V4ngGR6M.jpg",
-        "character": "Jack"
-      },
-      {
         "actor": "Max Favreau",
         "actorPhoto": "/sgmhqF0kJ1ZrqG4Eabkn9iyTouq.jpg",
         "character": "Peter Parker / Expo Kid (uncredited)"
@@ -862,10 +852,10 @@
       "Disney+"
     ],
     "imdbId": "tt0800369",
-    "rtScore": 77,
-    "metacritic": 57,
-    "tmdbRating": 6.772,
-    "tmdbVotes": 23233,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.771,
+    "tmdbVotes": 23304,
     "trailerKey": "uHBnrJowBZE",
     "videos": [
       {
@@ -927,13 +917,13 @@
     ],
     "posters": [
       "/jWnbuXuzMIl3FDIs0qY9ZdDPxCl.jpg",
-      "/2fuUzNnA1GBcOfmJ9vJ7ZWmu37J.jpg",
       "/mfjJLZK9JvflsKM3gVMnX7QJzKJ.jpg",
+      "/2fuUzNnA1GBcOfmJ9vJ7ZWmu37J.jpg",
       "/cyjH91ZMyLAsPOwVv7Nllew1qXs.jpg",
-      "/t16Ppp5Xn4QuKCCKOU6yaNHmis.jpg",
+      "/hj3M6bBZ7V8ovj5nWbuBgwBRoIe.jpg",
       "/keWcMivbttKLCkjOfnlBbsRsxUa.jpg",
-      "/4orbobSnGQrzxQvVz4n8jYnTxIO.jpg",
-      "/kOaKa9doAJanZexIxqzbGkWQ52C.jpg"
+      "/t16Ppp5Xn4QuKCCKOU6yaNHmis.jpg",
+      "/4orbobSnGQrzxQvVz4n8jYnTxIO.jpg"
     ],
     "backdrop": "/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
     "cast": [
@@ -949,12 +939,12 @@
       },
       {
         "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
         "character": "Loki"
       },
       {
         "actor": "Anthony Hopkins",
-        "actorPhoto": "/iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg",
+        "actorPhoto": "/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg",
         "character": "Odin"
       },
       {
@@ -1193,10 +1183,10 @@
       "Disney+"
     ],
     "imdbId": "tt0458339",
-    "rtScore": 80,
-    "metacritic": 66,
-    "tmdbRating": 7.014,
-    "tmdbVotes": 23702,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.013,
+    "tmdbVotes": 23771,
     "trailerKey": "W4DlMggBPvc",
     "videos": [
       {
@@ -1501,7 +1491,7 @@
     "runtimeMin": 143,
     "episodes": [],
     "posterPath": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-    "posterTint": "#3c4e52",
+    "posterTint": "#3d4d52",
     "overviewEn": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
     "overviewAr": "يجب على أقوى أبطال الأرض أن يتحدوا ويتعلموا القتال كفريق واحد إذا أرادوا إيقاف لوكي الشرير وجيشه الفضائي من استعباد البشرية.",
     "providers": {
@@ -1516,10 +1506,10 @@
       "Disney+"
     ],
     "imdbId": "tt0848228",
-    "rtScore": 91,
-    "metacritic": 69,
-    "tmdbRating": 8.088,
-    "tmdbVotes": 40744,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 8.09,
+    "tmdbVotes": 40916,
     "trailerKey": "hIR8Ar-Z4hw",
     "videos": [
       {
@@ -1601,14 +1591,14 @@
       }
     ],
     "posters": [
-      "/qMxAmzGQO722q0UlssCOPhrXmvX.jpg",
       "/yHdPTs239Cqce1s6y9figbeolR1.jpg",
+      "/qMxAmzGQO722q0UlssCOPhrXmvX.jpg",
       "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
       "/ywb9dKBMdu3DEiTFpXrLofYizVC.jpg",
       "/qyNX4w5T5HpMHvYPRih7jTnD5Fj.jpg",
       "/n3G6dLQPDDdKvUKWMlCI7LRH9TQ.jpg",
       "/34hNNUdN3HF7SII9oJ75nskN3CA.jpg",
-      "/ijusZrGxBYFs9W9QSFdLClH1Cd4.jpg"
+      "/3ND0OSYvVW2qG0YHUp43Di80d93.jpg"
     ],
     "backdrop": "/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
     "cast": [
@@ -1644,7 +1634,7 @@
       },
       {
         "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
         "character": "Loki"
       },
       {
@@ -1654,7 +1644,7 @@
       },
       {
         "actor": "Cobie Smulders",
-        "actorPhoto": "/1b0mYokcGsfFRge4bjXlS5ihtek.jpg",
+        "actorPhoto": "/klOl0L9mSV74DRgVRgaY7pUnVXm.jpg",
         "character": "Agent Maria Hill"
       },
       {
@@ -1858,10 +1848,10 @@
       "Disney+"
     ],
     "imdbId": "tt1300854",
-    "rtScore": 79,
-    "metacritic": 62,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 6.933,
-    "tmdbVotes": 24354,
+    "tmdbVotes": 24420,
     "trailerKey": "YLorLVa95Xo",
     "videos": [
       {
@@ -1965,7 +1955,7 @@
       },
       {
         "actor": "Miguel Ferrer",
-        "actorPhoto": "/n6VZ8OQmozHmnJQRwR55gBH8Tl0.jpg",
+        "actorPhoto": "/jTEwIAYcEyfIqVxSHkYc01t9INh.jpg",
         "character": "Vice President Rodriguez"
       },
       {
@@ -2070,7 +2060,7 @@
       },
       {
         "actor": "John Eddins",
-        "actorPhoto": "/uxH76wdkIoOl0CdVLexHlphu20e.jpg",
+        "actorPhoto": "/tXFWS6wx8uTKDHYLu6gzERNwB6p.jpg",
         "character": "Mandarin Look-Out"
       },
       {
@@ -2144,10 +2134,10 @@
       "Disney+"
     ],
     "imdbId": "tt1981115",
-    "rtScore": 67,
-    "metacritic": 54,
-    "tmdbRating": 6.503,
-    "tmdbVotes": 19134,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.501,
+    "tmdbVotes": 19195,
     "trailerKey": "npvJ9FTgZbM",
     "videos": [
       {
@@ -2252,7 +2242,7 @@
       },
       {
         "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
         "character": "Loki"
       },
       {
@@ -2262,7 +2252,7 @@
       },
       {
         "actor": "Anthony Hopkins",
-        "actorPhoto": "/iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg",
+        "actorPhoto": "/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg",
         "character": "Odin"
       },
       {
@@ -2481,10 +2471,10 @@
       "Disney+"
     ],
     "imdbId": "tt1843866",
-    "rtScore": 90,
-    "metacritic": 70,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 7.65,
-    "tmdbVotes": 20907,
+    "tmdbVotes": 20976,
     "trailerKey": "7SlILk2WMTI",
     "videos": [
       {
@@ -2546,7 +2536,7 @@
       },
       {
         "actor": "Cobie Smulders",
-        "actorPhoto": "/1b0mYokcGsfFRge4bjXlS5ihtek.jpg",
+        "actorPhoto": "/klOl0L9mSV74DRgVRgaY7pUnVXm.jpg",
         "character": "Maria Hill"
       },
       {
@@ -2651,7 +2641,7 @@
       },
       {
         "actor": "Joe Russo",
-        "actorPhoto": "/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg",
+        "actorPhoto": "/8aI7fipvtufHOI4rfvnSxFvq40f.jpg",
         "character": "Dr. Fine"
       },
       {
@@ -2730,7 +2720,7 @@
       "Anthony Russo"
     ],
     "authorPhotos": [
-      "/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg",
+      "/8aI7fipvtufHOI4rfvnSxFvq40f.jpg",
       "/adZKicRealrYLH3iuXclnqUqX1O.jpg"
     ],
     "authorRole": "director",
@@ -2762,10 +2752,10 @@
       "Disney+"
     ],
     "imdbId": "tt2015381",
-    "rtScore": 91,
-    "metacritic": 76,
-    "tmdbRating": 7.906,
-    "tmdbVotes": 30865,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.905,
+    "tmdbVotes": 30963,
     "trailerKey": "3CqymRQ1uUU",
     "videos": [
       {
@@ -3103,19 +3093,10 @@
     "runtimeMin": 141,
     "episodes": [],
     "posterPath": "/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
-    "posterTint": "#575763",
+    "posterTint": "#565663",
     "overviewEn": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure.",
     "overviewAr": "عندما يحاول توني ستارك إعادة تشغيل برنامج لحفظ السلام كان متوقفًا، تسير الأمور بشكل كارثي، ويجد أقوى أبطال الأرض أنفسهم أمام أصعب اختبار في حياتهم، بينما يصبح مصير الكوكب بأكمله على المحك.  ومع ظهور الشرير ألترون، يصبح على \"المنتقمون\" إيقافه قبل أن ينفذ خططه المروعة. وسرعان ما تؤدي التحالفات غير المستقرة والمواجهات غير المتوقعة إلى انطلاق مغامرة عالمية ملحمية وفريدة من نوعها.",
     "providers": {
-      "AE": [
-        "STARZPLAY"
-      ],
-      "SA": [
-        "STARZPLAY"
-      ],
-      "EG": [
-        "STARZPLAY"
-      ],
       "GB": [
         "Disney Plus"
       ],
@@ -3134,10 +3115,10 @@
       "Apple TV"
     ],
     "imdbId": "tt2395427",
-    "rtScore": 75,
-    "metacritic": 66,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 7.276,
-    "tmdbVotes": 25568,
+    "tmdbVotes": 25660,
     "trailerKey": "JAUoeqvedMo",
     "videos": [
       {
@@ -3212,7 +3193,7 @@
       "/yK5tnKo5dSRs6d544cxjEcyys2o.jpg",
       "/aOdpiWmZUZmOzEtepWmN1Uv9s0G.jpg",
       "/fW6pOb6EEJ8wAoIhwtcOuuKY4v3.jpg",
-      "/XbyWYhpZ70RoH54Zq4DNOPVCgf.jpg"
+      "/hkgef2p68opPc4nVNIpV6reRetc.jpg"
     ],
     "backdrop": "/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
     "cast": [
@@ -3278,7 +3259,7 @@
       },
       {
         "actor": "Cobie Smulders",
-        "actorPhoto": "/1b0mYokcGsfFRge4bjXlS5ihtek.jpg",
+        "actorPhoto": "/klOl0L9mSV74DRgVRgaY7pUnVXm.jpg",
         "character": "Maria Hill"
       },
       {
@@ -3474,10 +3455,10 @@
       "Apple TV"
     ],
     "imdbId": "tt0478970",
-    "rtScore": 83,
-    "metacritic": 64,
-    "tmdbRating": 7.066,
-    "tmdbVotes": 21633,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.065,
+    "tmdbVotes": 21698,
     "trailerKey": "cx3joJnXydc",
     "videos": [
       {
@@ -3821,10 +3802,10 @@
       "Disney+"
     ],
     "imdbId": "tt3498820",
-    "rtScore": 90,
-    "metacritic": 75,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 7.455,
-    "tmdbVotes": 25056,
+    "tmdbVotes": 25141,
     "trailerKey": "dKrVegVI0Us",
     "videos": [
       {
@@ -3951,7 +3932,7 @@
       },
       {
         "actor": "Tom Holland",
-        "actorPhoto": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg",
+        "actorPhoto": "/5OK84Wn1bIEIThFKcVoaN087mLj.jpg",
         "character": "Peter Parker / Spider-Man"
       },
       {
@@ -4105,7 +4086,7 @@
       "Anthony Russo"
     ],
     "authorPhotos": [
-      "/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg",
+      "/8aI7fipvtufHOI4rfvnSxFvq40f.jpg",
       "/adZKicRealrYLH3iuXclnqUqX1O.jpg"
     ],
     "authorRole": "director",
@@ -4138,10 +4119,10 @@
       "Disney+"
     ],
     "imdbId": "tt1211837",
-    "rtScore": 89,
-    "metacritic": 72,
-    "tmdbRating": 7.425,
-    "tmdbVotes": 24400,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.424,
+    "tmdbVotes": 24472,
     "trailerKey": "HSzx-zryEgM",
     "videos": [
       {
@@ -4197,7 +4178,7 @@
       },
       {
         "actor": "Rachel McAdams",
-        "actorPhoto": "/2zyOjda95OfAAsJvuwTV0UaznPZ.jpg",
+        "actorPhoto": "/2DPh6KoNg0p57vvGc6N468zr3ct.jpg",
         "character": "Dr. Christine Palmer"
       },
       {
@@ -4217,7 +4198,7 @@
       },
       {
         "actor": "Michael Stuhlbarg",
-        "actorPhoto": "/aYB3SQm3h6ZyAdlbGyiNfakjx56.jpg",
+        "actorPhoto": "/k19IHs9sJj66F882tWmwWR0Rj7t.jpg",
         "character": "Dr. Nicodemus West"
       },
       {
@@ -4411,7 +4392,7 @@
     "runtimeMin": 133,
     "episodes": [],
     "posterPath": "/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
-    "posterTint": "#6a6668",
+    "posterTint": "#6a6669",
     "overviewEn": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges.",
     "overviewAr": "يحاول بيتر باركر منع أدريان \"النسر\" تومز من بيع أسلحة مصنوعة بتقنية تشيتوري المتطورة، بينما يسعى في الوقت نفسه إلى تحقيق التوازن بين حياته كطالب ثانوي عادي.",
     "providers": {
@@ -4422,7 +4403,8 @@
       ],
       "SA": [
         "STARZPLAY",
-        "Shahid VIP"
+        "Shahid VIP",
+        "TOD"
       ],
       "KW": [
         "TOD"
@@ -4464,10 +4446,10 @@
       "TOD"
     ],
     "imdbId": "tt2250912",
-    "rtScore": 92,
-    "metacritic": 73,
-    "tmdbRating": 7.332,
-    "tmdbVotes": 24442,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.331,
+    "tmdbVotes": 24522,
     "trailerKey": "xEvV3OsE2WM",
     "videos": [
       {
@@ -4632,7 +4614,7 @@
     "cast": [
       {
         "actor": "Tom Holland",
-        "actorPhoto": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg",
+        "actorPhoto": "/5OK84Wn1bIEIThFKcVoaN087mLj.jpg",
         "character": "Peter Parker / Spider-Man"
       },
       {
@@ -4717,7 +4699,7 @@
       },
       {
         "actor": "Angourie Rice",
-        "actorPhoto": "/i8Wzov1P4HUMaK7rcG250nhxTg3.jpg",
+        "actorPhoto": "/iHZzyhvIYW9CSsMSLnxm9FsJohL.jpg",
         "character": "Betty"
       },
       {
@@ -4747,7 +4729,7 @@
       },
       {
         "actor": "Jennifer Connelly",
-        "actorPhoto": "/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg",
+        "actorPhoto": "/wdmcJagSRJ65AuJ4IUCzuHAdvgy.jpg",
         "character": "Karen / Suit Lady (voice)"
       },
       {
@@ -4817,7 +4799,7 @@
       },
       {
         "actor": "Bob Adrian",
-        "actorPhoto": "/tY11cR250ETCYDhLL1a13VV4gM1.jpg",
+        "actorPhoto": null,
         "character": "Yelling Man"
       },
       {
@@ -4861,7 +4843,7 @@
     "runtimeMin": 137,
     "episodes": [],
     "posterPath": "/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
-    "posterTint": "#724952",
+    "posterTint": "#714952",
     "overviewEn": "The Guardians must fight to keep their newfound family together as they unravel the mysteries of Peter Quill's true parentage.",
     "overviewAr": "يُكافح حراس المجرة للحفاظ على تماسكهم كفريق واحد، بينما يواجهون مشاكلهم العائلية الشخصية، ولا سيما لقاء ستار-لورد مع والده، الكائن السماوي الطموح إيغو.",
     "providers": {
@@ -4876,10 +4858,10 @@
       "Disney+"
     ],
     "imdbId": "tt3896198",
-    "rtScore": 85,
-    "metacritic": 67,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 7.606,
-    "tmdbVotes": 23940,
+    "tmdbVotes": 24026,
     "trailerKey": "wUn05hdkhjM",
     "videos": [
       {
@@ -4973,7 +4955,7 @@
       },
       {
         "actor": "Bradley Cooper",
-        "actorPhoto": "/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg",
+        "actorPhoto": "/vRjKkbaH5ZARDnflEyVLY966J5I.jpg",
         "character": "Rocket (voice)"
       },
       {
@@ -5003,7 +4985,7 @@
       },
       {
         "actor": "Elizabeth Debicki",
-        "actorPhoto": "/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg",
+        "actorPhoto": "/uszKiJ85lXmbNpUZ4n8dQg9OtPn.jpg",
         "character": "Ayesha"
       },
       {
@@ -5202,10 +5184,10 @@
       "Disney+"
     ],
     "imdbId": "tt3501632",
-    "rtScore": 93,
-    "metacritic": 74,
-    "tmdbRating": 7.576,
-    "tmdbVotes": 22957,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.574,
+    "tmdbVotes": 23028,
     "trailerKey": "ue80QwXMRHg",
     "videos": [
       {
@@ -5247,7 +5229,7 @@
       },
       {
         "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
         "character": "Loki"
       },
       {
@@ -5277,7 +5259,7 @@
       },
       {
         "actor": "Anthony Hopkins",
-        "actorPhoto": "/iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg",
+        "actorPhoto": "/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg",
         "character": "Odin"
       },
       {
@@ -5482,10 +5464,10 @@
       "Disney+"
     ],
     "imdbId": "tt1825683",
-    "rtScore": 96,
-    "metacritic": 88,
-    "tmdbRating": 7.357,
-    "tmdbVotes": 24432,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.355,
+    "tmdbVotes": 24509,
     "trailerKey": "xjDjIWPwcPU",
     "videos": [
       {
@@ -5574,7 +5556,7 @@
       },
       {
         "actor": "Danai Gurira",
-        "actorPhoto": "/z7H7QeQvr24vskGlANQhG43vozQ.jpg",
+        "actorPhoto": "/AQXXQ6Uc0L0keDIlesC5NybBuE.jpg",
         "character": "Okoye"
       },
       {
@@ -5594,7 +5576,7 @@
       },
       {
         "actor": "Winston Duke",
-        "actorPhoto": "/MhBiZbryibwuoEtPL9Ns8pYHC1.jpg",
+        "actorPhoto": "/pqwok07EgGGTCa80kmGQmb8ut8M.jpg",
         "character": "M'Baku"
       },
       {
@@ -5754,7 +5736,7 @@
       },
       {
         "actor": "Jalil Jay Lynch",
-        "actorPhoto": "/jntS01iuTmxNmOJR1ijl1V9cK3H.jpg",
+        "actorPhoto": null,
         "character": "Nigerian Militant #1"
       },
       {
@@ -5792,6 +5774,15 @@
     "overviewEn": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
     "overviewAr": "مع استمرار المنتقمون وحلفائهم في حماية العالم من التهديدات التي لا يمكن لأي بطل لوحده التعامل معها، ظهر خطر جديد من الظلال الكوني - ثانوس -  مستبد من العار المجحف، هدفه هو جمع كل حجارة اللانهاية الستة، التي تحمل قوة لا يمكن تصورها، واستخدامها لإلحاق إرادته الملتوية على كل الواقع. لقد قادت كل الأمور التي كافحها المنتقمون حتى هذه اللحظة  - لم يكن مصير الأرض ووجودها أكثر غموضاً من ذي قبل.",
     "providers": {
+      "AE": [
+        "STARZPLAY"
+      ],
+      "SA": [
+        "STARZPLAY"
+      ],
+      "EG": [
+        "STARZPLAY"
+      ],
       "GB": [
         "Disney Plus"
       ],
@@ -5802,13 +5793,14 @@
       ]
     },
     "providersGlobal": [
-      "Disney+"
+      "Disney+",
+      "StarzPlay"
     ],
     "imdbId": "tt4154756",
-    "rtScore": 85,
-    "metacritic": 68,
-    "tmdbRating": 8.245,
-    "tmdbVotes": 33696,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 8.246,
+    "tmdbVotes": 33832,
     "trailerKey": "QwievZ1Tx-8",
     "videos": [
       {
@@ -5908,7 +5900,7 @@
       },
       {
         "actor": "Tom Holland",
-        "actorPhoto": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg",
+        "actorPhoto": "/5OK84Wn1bIEIThFKcVoaN087mLj.jpg",
         "character": "Peter Parker / Spider-Man"
       },
       {
@@ -5928,7 +5920,7 @@
       },
       {
         "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
         "character": "Loki"
       },
       {
@@ -5958,7 +5950,7 @@
       },
       {
         "actor": "Danai Gurira",
-        "actorPhoto": "/z7H7QeQvr24vskGlANQhG43vozQ.jpg",
+        "actorPhoto": "/AQXXQ6Uc0L0keDIlesC5NybBuE.jpg",
         "character": "Okoye"
       },
       {
@@ -5988,7 +5980,7 @@
       },
       {
         "actor": "Bradley Cooper",
-        "actorPhoto": "/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg",
+        "actorPhoto": "/vRjKkbaH5ZARDnflEyVLY966J5I.jpg",
         "character": "Rocket (voice)"
       },
       {
@@ -6038,7 +6030,7 @@
       },
       {
         "actor": "Winston Duke",
-        "actorPhoto": "/MhBiZbryibwuoEtPL9Ns8pYHC1.jpg",
+        "actorPhoto": "/pqwok07EgGGTCa80kmGQmb8ut8M.jpg",
         "character": "M'Baku"
       },
       {
@@ -6083,7 +6075,7 @@
       },
       {
         "actor": "Cobie Smulders",
-        "actorPhoto": "/1b0mYokcGsfFRge4bjXlS5ihtek.jpg",
+        "actorPhoto": "/klOl0L9mSV74DRgVRgaY7pUnVXm.jpg",
         "character": "Maria Hill (uncredited)"
       }
     ],
@@ -6092,7 +6084,7 @@
       "Anthony Russo"
     ],
     "authorPhotos": [
-      "/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg",
+      "/8aI7fipvtufHOI4rfvnSxFvq40f.jpg",
       "/adZKicRealrYLH3iuXclnqUqX1O.jpg"
     ],
     "authorRole": "director",
@@ -6108,8 +6100,8 @@
     "releaseDate": "2018-07-04",
     "runtimeMin": 119,
     "episodes": [],
-    "posterPath": "/4YDAODnSkxtPjvDDSJjm1JLIz0i.jpg",
-    "posterTint": "#a46434",
+    "posterPath": "/cFQEO687n1K6umXbInzocxcnAQz.jpg",
+    "posterTint": "#cb8b7d",
     "overviewEn": "Just when his time under house arrest is about to end, Scott Lang once again puts his freedom at risk to help Hope van Dyne and Dr. Hank Pym dive into the quantum realm and try to accomplish, against time and any chance of success, a very dangerous rescue mission.",
     "overviewAr": "بينما يوازن سكوت لانغ بين كونه بطلاً خارقاً وأباً، تُقدّم هوب فان داين والدكتور هانك بيم مهمةً جديدةً عاجلةً يجد فيها الرجل النملة نفسه يقاتل جنباً إلى جنب مع الدبور لكشف أسرار من ماضيهما.",
     "providers": {
@@ -6124,10 +6116,10 @@
       "Disney+"
     ],
     "imdbId": "tt5095030",
-    "rtScore": 87,
-    "metacritic": 70,
-    "tmdbRating": 6.889,
-    "tmdbVotes": 14836,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.886,
+    "tmdbVotes": 14893,
     "trailerKey": "UUkn-enk2RU",
     "videos": [
       {
@@ -6154,8 +6146,8 @@
     ],
     "posters": [
       "/oSeG3qqCZggWqJX2PL5wjFb5ltv.jpg",
-      "/4YDAODnSkxtPjvDDSJjm1JLIz0i.jpg",
       "/cFQEO687n1K6umXbInzocxcnAQz.jpg",
+      "/4YDAODnSkxtPjvDDSJjm1JLIz0i.jpg",
       "/pTrXR7B1RM7bv4lwclV0OBPXt63.jpg",
       "/gMEtbUQGgUHwdo8d4ZpdOer3Nxu.jpg",
       "/rv1AWImgx386ULjcf62VYaW8zSt.jpg",
@@ -6385,7 +6377,7 @@
     "runtimeMin": 124,
     "episodes": [],
     "posterPath": "/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
-    "posterTint": "#835660",
+    "posterTint": "#84555f",
     "overviewEn": "The story follows Carol Danvers as she becomes one of the universe’s most powerful heroes when Earth is caught in the middle of a galactic war between two alien races. Set in the 1990s, Captain Marvel is an all-new adventure from a previously unseen period in the history of the Marvel Cinematic Universe.",
     "overviewAr": "تُصبح كارول دانفرز واحدة من أقوى أبطال الكون عندما تجد الأرض نفسها عالقة في خضم حرب مجرية بين عرقين فضائيين.",
     "providers": {
@@ -6400,10 +6392,10 @@
       "Disney+"
     ],
     "imdbId": "tt4154664",
-    "rtScore": 79,
-    "metacritic": 64,
-    "tmdbRating": 6.759,
-    "tmdbVotes": 17519,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.757,
+    "tmdbVotes": 17583,
     "trailerKey": "GX33bIOA5aA",
     "videos": [
       {
@@ -6607,7 +6599,7 @@
       },
       {
         "actor": "Mckenna Grace",
-        "actorPhoto": "/xDu93HDRDCKuzotH1Ojz2gXPjmc.jpg",
+        "actorPhoto": "/liUIubLxm7uaClq1ASwDOx0mwnq.jpg",
         "character": "Young Carol (13 Years Old)"
       },
       {
@@ -6712,7 +6704,7 @@
       },
       {
         "actor": "Nelson Franklin",
-        "actorPhoto": "/2YYnTxpFmS5i9qRkb6H4Nxky2px.jpg",
+        "actorPhoto": "/9dPkJjHnfHYomXG7Bd7j1hbnacj.jpg",
         "character": "Medical Examiner"
       },
       {
@@ -6802,13 +6794,14 @@
       ]
     },
     "providersGlobal": [
-      "Disney+"
+      "Disney+",
+      "StarzPlay"
     ],
     "imdbId": "tt4154796",
-    "rtScore": 94,
-    "metacritic": 78,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 8.245,
-    "tmdbVotes": 29764,
+    "tmdbVotes": 29905,
     "trailerKey": "L2NAh3CIdig",
     "videos": [
       {
@@ -7110,7 +7103,7 @@
       },
       {
         "actor": "Tom Holland",
-        "actorPhoto": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg",
+        "actorPhoto": "/5OK84Wn1bIEIThFKcVoaN087mLj.jpg",
         "character": "Peter Parker / Spider-Man"
       },
       {
@@ -7155,12 +7148,12 @@
       },
       {
         "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
         "character": "Loki"
       },
       {
         "actor": "Danai Gurira",
-        "actorPhoto": "/z7H7QeQvr24vskGlANQhG43vozQ.jpg",
+        "actorPhoto": "/AQXXQ6Uc0L0keDIlesC5NybBuE.jpg",
         "character": "Okoye"
       },
       {
@@ -7240,13 +7233,23 @@
       },
       {
         "actor": "Cobie Smulders",
-        "actorPhoto": "/1b0mYokcGsfFRge4bjXlS5ihtek.jpg",
+        "actorPhoto": "/klOl0L9mSV74DRgVRgaY7pUnVXm.jpg",
         "character": "Maria Hill"
       },
       {
         "actor": "Winston Duke",
-        "actorPhoto": "/MhBiZbryibwuoEtPL9Ns8pYHC1.jpg",
+        "actorPhoto": "/pqwok07EgGGTCa80kmGQmb8ut8M.jpg",
         "character": "M'Baku"
+      },
+      {
+        "actor": "Linda Cardellini",
+        "actorPhoto": "/bcycvynDprC1rrhBNrnBjn5uOUd.jpg",
+        "character": "Laura Barton"
+      },
+      {
+        "actor": "Maximiliano Hernández",
+        "actorPhoto": "/yZYUmF4t7Wu3CWjAcSANvTlSop9.jpg",
+        "character": "Agent Sitwell"
       },
       {
         "actor": "Frank Grillo",
@@ -7275,7 +7278,7 @@
       },
       {
         "actor": "Bradley Cooper",
-        "actorPhoto": "/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg",
+        "actorPhoto": "/vRjKkbaH5ZARDnflEyVLY966J5I.jpg",
         "character": "Rocket (voice)"
       },
       {
@@ -7357,21 +7360,6 @@
         "actor": "John Michael Morris",
         "actorPhoto": "/nSXqbe6DDQ8Y5HybqkGvtyJH2Sd.jpg",
         "character": "Young Hank Pym"
-      },
-      {
-        "actor": "Owen Wilson",
-        "actorPhoto": "/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg",
-        "character": "Mobius"
-      },
-      {
-        "actor": "Ke Huy Quan",
-        "actorPhoto": "/iestHyn7PLuVowj5Jaa1SGPboQ4.jpg",
-        "character": "Ouroboros 'O.B'"
-      },
-      {
-        "actor": "Tara Strong",
-        "actorPhoto": "/Cm3X7CCSuYbjW1ZKJ8vxCj4SI7.jpg",
-        "character": "Miss Minutes (voice)"
       }
     ],
     "authors": [
@@ -7380,7 +7368,7 @@
     ],
     "authorPhotos": [
       "/adZKicRealrYLH3iuXclnqUqX1O.jpg",
-      "/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg"
+      "/8aI7fipvtufHOI4rfvnSxFvq40f.jpg"
     ],
     "authorRole": "director",
     "genres": [
@@ -7400,6 +7388,9 @@
     "overviewEn": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest - Peter will have to agree to help Nick Fury uncover the mystery of creatures that cause natural disasters and destruction throughout the continent.",
     "overviewAr": "يواجه بيتر باركر، البطل الخارق المحبوب سبايدرمان، أربعة وحوش عنصرية مدمرة أثناء عطلته في أوروبا. وسرعان ما يتلقى المساعدة من ميستيريو، بطل آخر ذو أصول غامضة.",
     "providers": {
+      "OM": [
+        "TOD"
+      ],
       "AE": [
         "STARZPLAY",
         "Shahid VIP",
@@ -7448,10 +7439,10 @@
       "TOD"
     ],
     "imdbId": "tt6320628",
-    "rtScore": 91,
-    "metacritic": 69,
-    "tmdbRating": 7.383,
-    "tmdbVotes": 18101,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.4,
+    "tmdbVotes": 18165,
     "trailerKey": "LFoz8ZJWmPs",
     "videos": [
       {
@@ -7567,7 +7558,7 @@
     "cast": [
       {
         "actor": "Tom Holland",
-        "actorPhoto": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg",
+        "actorPhoto": "/5OK84Wn1bIEIThFKcVoaN087mLj.jpg",
         "character": "Peter Parker / Spider-Man"
       },
       {
@@ -7607,7 +7598,7 @@
       },
       {
         "actor": "Angourie Rice",
-        "actorPhoto": "/i8Wzov1P4HUMaK7rcG250nhxTg3.jpg",
+        "actorPhoto": "/iHZzyhvIYW9CSsMSLnxm9FsJohL.jpg",
         "character": "Betty Brant"
       },
       {
@@ -7632,7 +7623,7 @@
       },
       {
         "actor": "Cobie Smulders",
-        "actorPhoto": "/1b0mYokcGsfFRge4bjXlS5ihtek.jpg",
+        "actorPhoto": "/klOl0L9mSV74DRgVRgaY7pUnVXm.jpg",
         "character": "Maria Hill"
       },
       {
@@ -7813,7 +7804,7 @@
         "season": 1,
         "number": 3,
         "name": "Now in Color",
-        "still": "/tUyNXvZQ4FKBT6T5nOVhF255GlU.jpg",
+        "still": "/zT55iSCAWsKJOpEc6s989lgok65.jpg",
         "runtime": 35
       },
       {
@@ -7827,14 +7818,14 @@
         "season": 1,
         "number": 5,
         "name": "On a Very Special Episode...",
-        "still": "/43wMXcFfFsV50UBvcvPACeu9015.jpg",
+        "still": "/8b3iZ1JldI9dzoz3FWeRBc4hfdM.jpg",
         "runtime": 43
       },
       {
         "season": 1,
         "number": 6,
         "name": "All-New Halloween Spooktacular!",
-        "still": "/qdgEQGtjqy2ykz2C0VOu6x56wIn.jpg",
+        "still": "/uNB7e6JjmFBOzuVp2duZ4pNwvmm.jpg",
         "runtime": 40
       },
       {
@@ -7860,7 +7851,7 @@
       }
     ],
     "posterPath": "/glKDfE6btIRcVB5zrjspRIs4r52.jpg",
-    "posterTint": "#63535d",
+    "posterTint": "#62535c",
     "overviewEn": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
     "overviewAr": "بدأ واندا ماكسيموف وفيجن - وهما مخلوقان يتمتعان بقوة فائقة يعيشان حياة مثالية في الضواحي - في الشك في أن كل شيء ليس كما يبدو.",
     "providers": {
@@ -7879,8 +7870,8 @@
     "imdbId": "tt9140560",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.177,
-    "tmdbVotes": 13123,
+    "tmdbRating": 8.2,
+    "tmdbVotes": 13163,
     "trailerKey": "UBhlqe2OTt4",
     "videos": [
       {
@@ -7943,7 +7934,7 @@
       },
       {
         "actor": "Kathryn Hahn",
-        "actorPhoto": "/9sVllAKfEls3SJD3GoPm2JEZoa5.jpg",
+        "actorPhoto": "/dh6MQiVHCnH3YS12ZjcI75FDFJK.jpg",
         "character": "Agnes / Agatha Harkness"
       },
       {
@@ -8183,7 +8174,7 @@
       },
       {
         "actor": "Amor Owens",
-        "actorPhoto": "/miUA9xloUc3a0UOCHu7KWut2Z42.jpg",
+        "actorPhoto": "/swG0c1DYnnJB0QOOyRG1zAMBFUy.jpg",
         "character": "Parent"
       },
       {
@@ -8303,7 +8294,7 @@
       },
       {
         "actor": "Richard Burden",
-        "actorPhoto": "/agRbR622xLuJL41NQnHyxwqSbK0.jpg",
+        "actorPhoto": null,
         "character": "SWORD Tactical Team"
       },
       {
@@ -8447,8 +8438,8 @@
     "imdbId": "tt9208876",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.576,
-    "tmdbVotes": 9138,
+    "tmdbRating": 7.574,
+    "tmdbVotes": 9158,
     "trailerKey": "ojGHE581lsM",
     "videos": [
       {
@@ -8558,7 +8549,7 @@
       "/qGA31gx01iIJMgk2MyVgurhCGeO.jpg",
       "/zA8ld5GRfLAjw1ow8Fm4IDyWYvi.jpg",
       "/orax8qROn7kCx9mZngfrqRvUq7M.jpg",
-      "/oLYfHijhmxEe0q6cSAPwHs0dYi6.jpg"
+      "/eLdeI87pXEMr6TQ03zpW5NqAPy4.jpg"
     ],
     "backdrop": "/aTjbqMONy77fHJrIYu14g1F0d5h.jpg",
     "cast": [
@@ -8574,7 +8565,7 @@
       },
       {
         "actor": "Wyatt Russell",
-        "actorPhoto": "/zIldBzXdBWskPZB7x35G2hYEVDo.jpg",
+        "actorPhoto": "/tOodupCDElZitKwOy7NkmQaltDc.jpg",
         "character": "John Walker"
       },
       {
@@ -9078,8 +9069,8 @@
     "imdbId": "tt9140554",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.183,
-    "tmdbVotes": 13022,
+    "tmdbRating": 8.182,
+    "tmdbVotes": 13079,
     "trailerKey": "nW948Va-l10",
     "videos": [
       {
@@ -9181,7 +9172,7 @@
     "cast": [
       {
         "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
         "character": "Loki"
       },
       {
@@ -9206,7 +9197,7 @@
       },
       {
         "actor": "Owen Wilson",
-        "actorPhoto": "/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg",
+        "actorPhoto": "/lFxHIlcywMlYpe6wkW39sfBrqag.jpg",
         "character": "Mobius"
       },
       {
@@ -9276,7 +9267,7 @@
       },
       {
         "actor": "Richard E. Grant",
-        "actorPhoto": "/92oaBntIXhndCxUXaGywUyILIIE.jpg",
+        "actorPhoto": "/6UXv8E4WWvRCKMQx1FQ0FJVyu0a.jpg",
         "character": "Classic Loki"
       },
       {
@@ -9483,8 +9474,8 @@
     "releaseDate": "2021-07-07",
     "runtimeMin": 134,
     "episodes": [],
-    "posterPath": "/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg",
-    "posterTint": "#3d1112",
+    "posterPath": "/ytnhzdwtj0YfC5NVWrrPRGSGZb7.jpg",
+    "posterTint": "#7c5957",
     "overviewEn": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger.",
     "overviewAr": "تواجه ناتاشا رومانوف الجوانب المظلمة من ماضيها حين تظهر مؤامرة خطيرة مرتبطة بماضيها.",
     "providers": {
@@ -9499,10 +9490,10 @@
       "Disney+"
     ],
     "imdbId": "tt3480822",
-    "rtScore": 79,
-    "metacritic": 68,
-    "tmdbRating": 7.133,
-    "tmdbVotes": 11973,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.129,
+    "tmdbVotes": 12036,
     "trailerKey": "Fp9pNPdNwjI",
     "videos": [
       {
@@ -9711,8 +9702,8 @@
     ],
     "posters": [
       "/m5HGwOz92gKrAAqZHkcMF09nXFm.jpg",
-      "/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg",
       "/ytnhzdwtj0YfC5NVWrrPRGSGZb7.jpg",
+      "/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg",
       "/kwB7d51AIcyzPOBOHLCEZJkmPhQ.jpg",
       "/2z2ZytvEeby180J1EOEJELaKot0.jpg",
       "/ukR9EDaoM8LqWnrhOa8ps6IppW5.jpg",
@@ -9853,7 +9844,7 @@
       },
       {
         "actor": "Eniko Fulop",
-        "actorPhoto": "/xoYaskmRgAKexpobG0D9EpkHiN0.jpg",
+        "actorPhoto": "/xeWUgyJiYP8kRdc85FpTN3k7dAx.jpg",
         "character": "Widow"
       },
       {
@@ -9930,6 +9921,11 @@
         "actor": "Jeremy Renner",
         "actorPhoto": "/yB84D1neTYXfWBaV0QOE9RF2VCu.jpg",
         "character": "Clint Barton / Hawkeye (voice) (uncredited)"
+      },
+      {
+        "actor": "Chris Evans",
+        "actorPhoto": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
+        "character": "Steve Rogers / Captain America (archive footage) (uncredited)"
       }
     ],
     "authors": [
@@ -10033,8 +10029,8 @@
     "imdbId": "tt10168312",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.017,
-    "tmdbVotes": 4804,
+    "tmdbRating": 8,
+    "tmdbVotes": 4815,
     "trailerKey": "x9D0uUKJ5KI",
     "videos": [
       {
@@ -10112,7 +10108,7 @@
       },
       {
         "actor": "Danai Gurira",
-        "actorPhoto": "/z7H7QeQvr24vskGlANQhG43vozQ.jpg",
+        "actorPhoto": "/AQXXQ6Uc0L0keDIlesC5NybBuE.jpg",
         "character": "Okoye (voice)"
       },
       {
@@ -10142,7 +10138,7 @@
       },
       {
         "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
         "character": "Loki (voice)"
       },
       {
@@ -10337,7 +10333,7 @@
       },
       {
         "actor": "Rachel McAdams",
-        "actorPhoto": "/2zyOjda95OfAAsJvuwTV0UaznPZ.jpg",
+        "actorPhoto": "/2DPh6KoNg0p57vvGc6N468zr3ct.jpg",
         "character": "Christine Palmer (voice)"
       },
       {
@@ -10422,7 +10418,7 @@
       },
       {
         "actor": "Cobie Smulders",
-        "actorPhoto": "/1b0mYokcGsfFRge4bjXlS5ihtek.jpg",
+        "actorPhoto": "/klOl0L9mSV74DRgVRgaY7pUnVXm.jpg",
         "character": "Maria Hill (voice)"
       },
       {
@@ -10487,10 +10483,10 @@
       "Disney+"
     ],
     "imdbId": "tt9376612",
-    "rtScore": 92,
-    "metacritic": 71,
-    "tmdbRating": 7.471,
-    "tmdbVotes": 11136,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.468,
+    "tmdbVotes": 11219,
     "trailerKey": "8YjFbMbfXaQ",
     "videos": [
       {
@@ -10924,7 +10920,7 @@
       "Destin Daniel Cretton"
     ],
     "authorPhotos": [
-      "/s8uAUG9egZlRIU0PKNkTkIz9E6g.jpg"
+      "/wtA2EtkvCyxu4oWECzqAF7G8IZH.jpg"
     ],
     "authorRole": "director",
     "genres": [
@@ -10955,10 +10951,10 @@
       "Disney+"
     ],
     "imdbId": "tt9032400",
-    "rtScore": 48,
-    "metacritic": 52,
-    "tmdbRating": 6.7,
-    "tmdbVotes": 9692,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.726,
+    "tmdbVotes": 9742,
     "trailerKey": "x_me3xsvDgk",
     "videos": [
       {
@@ -11202,7 +11198,7 @@
       },
       {
         "actor": "Haaz Sleiman",
-        "actorPhoto": "/vhNbQ8BTP6wK2jArwv2bwbuN31t.jpg",
+        "actorPhoto": "/m5ROjCdfCq9c0xc6ZhLdDQAqqV8.jpg",
         "character": "Ben"
       },
       {
@@ -11212,7 +11208,7 @@
       },
       {
         "actor": "Harry Styles",
-        "actorPhoto": "/9EKjDDD8Naa7dBH76renIjso6CP.jpg",
+        "actorPhoto": "/kCHF4vPX9PxjN0CaUt2G2k3fy3J.jpg",
         "character": "Eros"
       },
       {
@@ -11404,7 +11400,7 @@
       }
     ],
     "posterPath": "/ct5pNE5dDHryHLDnxyZPYcqO1sz.jpg",
-    "posterTint": "#67356e",
+    "posterTint": "#66356e",
     "overviewEn": "Former Avenger Clint Barton has a seemingly simple mission: get back to his family for Christmas. Possible? Maybe with the help of Kate Bishop, a 22-year-old archer with dreams of becoming a superhero. The two are forced to work together when a presence from Barton’s past threatens to derail far more than the festive spirit.",
     "overviewAr": "بعد سلسلة من المتاعب التي تورط بها بعد أحداث (Avengers: Infinity War)، يعود كلينت بارون مجددًا في مغامرة جديدة على أمل البدء في حياة جديدة والتخلص من الماضي الذي يُطارده، وسرعان ما يتقابل مع فتاه تُشبهه تُدعى كيت بيشوب.",
     "providers": {
@@ -11421,8 +11417,8 @@
     "imdbId": "tt10160804",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.762,
-    "tmdbVotes": 3967,
+    "tmdbRating": 7.756,
+    "tmdbVotes": 3990,
     "trailerKey": "5VYb3B1ETlk",
     "videos": [
       {
@@ -11933,7 +11929,7 @@
     "runtimeMin": 148,
     "episodes": [],
     "posterPath": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
-    "posterTint": "#7d6669",
+    "posterTint": "#7c656a",
     "overviewEn": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
     "overviewAr": "بعد أن كُشِفَت هوية سبايدرمان، يطلب بيتر المساعدة من دكتور سترينج. وعندما تسوء الأمور بسبب تعويذة، يبدأ أعداء خطرون من عوالم أخرى بالظهور.",
     "providers": {
@@ -11984,10 +11980,10 @@
       "TOD"
     ],
     "imdbId": "tt10872600",
-    "rtScore": 93,
-    "metacritic": 71,
-    "tmdbRating": 7.942,
-    "tmdbVotes": 23806,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.941,
+    "tmdbVotes": 23901,
     "trailerKey": "1mTjfMFyPi8",
     "videos": [
       {
@@ -12117,7 +12113,17 @@
     "cast": [
       {
         "actor": "Tom Holland",
-        "actorPhoto": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg",
+        "actorPhoto": "/5OK84Wn1bIEIThFKcVoaN087mLj.jpg",
+        "character": "Peter Parker / Spider-Man"
+      },
+      {
+        "actor": "Andrew Garfield",
+        "actorPhoto": "/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg",
+        "character": "Peter Parker / Spider-Man"
+      },
+      {
+        "actor": "Tobey Maguire",
+        "actorPhoto": "/kOJelnLSb89SeivbOCt1l94Hz2d.jpg",
         "character": "Peter Parker / Spider-Man"
       },
       {
@@ -12171,23 +12177,13 @@
         "character": "May Parker"
       },
       {
-        "actor": "Andrew Garfield",
-        "actorPhoto": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg",
-        "character": "Peter Parker / Spider-Man"
-      },
-      {
-        "actor": "Tobey Maguire",
-        "actorPhoto": "/s6PwSvq6gC7PGEjIku69tPbvR8M.jpg",
-        "character": "Peter Parker / Spider-Man"
-      },
-      {
         "actor": "Angourie Rice",
-        "actorPhoto": "/i8Wzov1P4HUMaK7rcG250nhxTg3.jpg",
+        "actorPhoto": "/iHZzyhvIYW9CSsMSLnxm9FsJohL.jpg",
         "character": "Betty Brant"
       },
       {
         "actor": "Arian Moayed",
-        "actorPhoto": "/hYBqwt0HelUqgKSd1VDUAyvfDME.jpg",
+        "actorPhoto": "/oowLlySfh5HrZmcyE01NAfmx8jr.jpg",
         "character": "Agent Cleary"
       },
       {
@@ -12406,8 +12402,8 @@
     "imdbId": "tt10234724",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.633,
-    "tmdbVotes": 3858,
+    "tmdbRating": 7.6,
+    "tmdbVotes": 3888,
     "trailerKey": "x7Krla_UxRg",
     "videos": [
       {
@@ -12843,10 +12839,10 @@
       "Disney+"
     ],
     "imdbId": "tt9419884",
-    "rtScore": 73,
-    "metacritic": 60,
-    "tmdbRating": 7.213,
-    "tmdbVotes": 11336,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.208,
+    "tmdbVotes": 11420,
     "trailerKey": "Rf8LAYJSOL8",
     "videos": [
       {
@@ -13058,7 +13054,7 @@
       },
       {
         "actor": "Xochitl Gomez",
-        "actorPhoto": "/q39DOx44YHrGF1h88R9HxRNZS3.jpg",
+        "actorPhoto": "/zCkrJ1bOPyO0Az3M5rp428lTrgN.jpg",
         "character": "America Chavez"
       },
       {
@@ -13078,7 +13074,7 @@
       },
       {
         "actor": "Rachel McAdams",
-        "actorPhoto": "/2zyOjda95OfAAsJvuwTV0UaznPZ.jpg",
+        "actorPhoto": "/2DPh6KoNg0p57vvGc6N468zr3ct.jpg",
         "character": "Dr. Christine Palmer"
       },
       {
@@ -13093,7 +13089,7 @@
       },
       {
         "actor": "Michael Stuhlbarg",
-        "actorPhoto": "/aYB3SQm3h6ZyAdlbGyiNfakjx56.jpg",
+        "actorPhoto": "/k19IHs9sJj66F882tWmwWR0Rj7t.jpg",
         "character": "Dr. Nic West"
       },
       {
@@ -13332,8 +13328,8 @@
     "imdbId": "tt10857164",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.248,
-    "tmdbVotes": 1597,
+    "tmdbRating": 6.242,
+    "tmdbVotes": 1612,
     "trailerKey": "m9EX0f6V11Y",
     "videos": [
       {
@@ -13407,7 +13403,7 @@
     "cast": [
       {
         "actor": "Iman Vellani",
-        "actorPhoto": "/jD2TNIyJQmdqijGTzhvdiYabYix.jpg",
+        "actorPhoto": "/oBpOjLAH8heYNNJZN1Z5jVQhAKC.jpg",
         "character": "Kamala Khan"
       },
       {
@@ -13467,7 +13463,7 @@
       },
       {
         "actor": "Arian Moayed",
-        "actorPhoto": "/hYBqwt0HelUqgKSd1VDUAyvfDME.jpg",
+        "actorPhoto": "/oowLlySfh5HrZmcyE01NAfmx8jr.jpg",
         "character": "Agent Cleary"
       },
       {
@@ -13782,7 +13778,7 @@
       },
       {
         "actor": "Ismail Bashey",
-        "actorPhoto": "/8siTb4IKjtbPinJvVygWlShdr0A.jpg",
+        "actorPhoto": "/x1XeSzwZ9KYD7omVuwWkQCnGw0H.jpg",
         "character": "Flight Passenger (voice)"
       },
       {
@@ -13876,10 +13872,10 @@
       "Disney+"
     ],
     "imdbId": "tt10648342",
-    "rtScore": 64,
-    "metacritic": 57,
-    "tmdbRating": 6.341,
-    "tmdbVotes": 9310,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.335,
+    "tmdbVotes": 9373,
     "trailerKey": "Go8nTmfrQd8",
     "videos": [
       {
@@ -14067,7 +14063,7 @@
       },
       {
         "actor": "Bradley Cooper",
-        "actorPhoto": "/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg",
+        "actorPhoto": "/vRjKkbaH5ZARDnflEyVLY966J5I.jpg",
         "character": "Rocket (voice)"
       },
       {
@@ -14236,7 +14232,7 @@
     "runtimeMin": 45,
     "episodes": [],
     "posterPath": "/8dqXyslZ2hv49Oiob9UjlGSHSTR.jpg",
-    "posterTint": "#5a4034",
+    "posterTint": "#5a3f33",
     "overviewEn": "On a mission to make Christmas unforgettable for Quill, the Guardians head to Earth in search of the perfect present.",
     "overviewAr": "يعود ستار لورد وروكيت ومانتيس وجروت ودراكس من جديد، حيث يقضي حراس المجرة معًا عطلة رأس السنة بشكل مختلف.",
     "providers": {
@@ -14251,10 +14247,10 @@
       "Disney+"
     ],
     "imdbId": "tt13623136",
-    "rtScore": 95,
+    "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.066,
-    "tmdbVotes": 2588,
+    "tmdbRating": 7.063,
+    "tmdbVotes": 2610,
     "trailerKey": "OYhFFQl4fLs",
     "videos": [
       {
@@ -14318,7 +14314,7 @@
       },
       {
         "actor": "Bradley Cooper",
-        "actorPhoto": "/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg",
+        "actorPhoto": "/vRjKkbaH5ZARDnflEyVLY966J5I.jpg",
         "character": "Rocket (voice)"
       },
       {
@@ -14530,8 +14526,8 @@
     "imdbId": "tt13623148",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.008,
-    "tmdbVotes": 579,
+    "tmdbRating": 7.002,
+    "tmdbVotes": 582,
     "trailerKey": "D7eFpRf4tac",
     "videos": [
       {
@@ -14561,7 +14557,7 @@
       },
       {
         "actor": "Bradley Cooper",
-        "actorPhoto": "/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg",
+        "actorPhoto": "/vRjKkbaH5ZARDnflEyVLY966J5I.jpg",
         "character": "Rocket (voice)"
       },
       {
@@ -14657,7 +14653,7 @@
       }
     ],
     "posterPath": "/5xz2orV8f0usyrfGNshcoXHmiaV.jpg",
-    "posterTint": "#555f51",
+    "posterTint": "#555e51",
     "overviewEn": "Jennifer Walters navigates the complicated life of a single, 30-something attorney who also happens to be a green 6-foot-7-inch superpowered hulk.",
     "overviewAr": "في إطار من الخيال العلمي والكوميديا، يتناول العمل قصة المحامية جينيفر والترز، والتي تتغير الأمور في حياتها تمامًا حينما تكتسب قدرات خارقة تحولها إلى نسخة نسائية من هولك، وتتلقى العون من ابن عمها بروس بانر.",
     "providers": {
@@ -14674,8 +14670,8 @@
     "imdbId": "tt10857160",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.035,
-    "tmdbVotes": 2682,
+    "tmdbRating": 6.031,
+    "tmdbVotes": 2698,
     "trailerKey": "u7JsKhI2An0",
     "videos": [
       {
@@ -15289,10 +15285,10 @@
       "Disney+"
     ],
     "imdbId": "tt15318872",
-    "rtScore": 90,
+    "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.962,
-    "tmdbVotes": 1681,
+    "tmdbRating": 6.958,
+    "tmdbVotes": 1700,
     "trailerKey": "kyaCzFvWbdM",
     "videos": [
       {
@@ -15442,10 +15438,10 @@
       "Disney+"
     ],
     "imdbId": "tt9114286",
-    "rtScore": 84,
-    "metacritic": 67,
-    "tmdbRating": 6.972,
-    "tmdbVotes": 8096,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7,
+    "tmdbVotes": 8141,
     "trailerKey": "_Z3QKkl1WyM",
     "videos": [
       {
@@ -15636,7 +15632,7 @@
       },
       {
         "actor": "Tenoch Huerta Mejía",
-        "actorPhoto": "/cgHc2IeZ5ifsAhTKW4Rddh2EP9h.jpg",
+        "actorPhoto": "/5qoAmQpcPCjf4Pd6aTZOeINGYzk.jpg",
         "character": "Namor"
       },
       {
@@ -15646,12 +15642,12 @@
       },
       {
         "actor": "Danai Gurira",
-        "actorPhoto": "/z7H7QeQvr24vskGlANQhG43vozQ.jpg",
+        "actorPhoto": "/AQXXQ6Uc0L0keDIlesC5NybBuE.jpg",
         "character": "Okoye"
       },
       {
         "actor": "Winston Duke",
-        "actorPhoto": "/MhBiZbryibwuoEtPL9Ns8pYHC1.jpg",
+        "actorPhoto": "/pqwok07EgGGTCa80kmGQmb8ut8M.jpg",
         "character": "M'Baku"
       },
       {
@@ -15816,7 +15812,7 @@
       },
       {
         "actor": "Robert John Burke",
-        "actorPhoto": "/uWEaY5gypb6cp1bdUYG4uCKw4sK.jpg",
+        "actorPhoto": "/kQw8Ejl0Epl9zPFb2e48gCtANMI.jpg",
         "character": "Smitty"
       },
       {
@@ -15875,10 +15871,10 @@
       "Disney+"
     ],
     "imdbId": "tt10954600",
-    "rtScore": 46,
-    "metacritic": 48,
-    "tmdbRating": 6.186,
-    "tmdbVotes": 6385,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.177,
+    "tmdbVotes": 6433,
     "trailerKey": "5WfTEZJnv_8",
     "videos": [
       {
@@ -16215,12 +16211,12 @@
       },
       {
         "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
         "character": "Loki (uncredited)"
       },
       {
         "actor": "Owen Wilson",
-        "actorPhoto": "/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg",
+        "actorPhoto": "/lFxHIlcywMlYpe6wkW39sfBrqag.jpg",
         "character": "Mobius M. Mobius (uncredited)"
       }
     ],
@@ -16259,10 +16255,10 @@
       "Disney+"
     ],
     "imdbId": "tt6791350",
-    "rtScore": 82,
-    "metacritic": 64,
-    "tmdbRating": 7.93,
-    "tmdbVotes": 9297,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.928,
+    "tmdbVotes": 9379,
     "trailerKey": "AAE5VZktooM",
     "videos": [
       {
@@ -16434,8 +16430,8 @@
       "/uyh673GUi1MBHMlisNBfOeNl70O.jpg",
       "/bCXgdvCobMHYIGblzbaNMF4SnCm.jpg",
       "/nAbpLidFdbbi3efFQKMPQJkaZ1r.jpg",
-      "/9UQMzjDgkapYMrwmvNNSVpAnjsV.jpg",
-      "/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg"
+      "/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+      "/9UQMzjDgkapYMrwmvNNSVpAnjsV.jpg"
     ],
     "backdrop": "/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg",
     "cast": [
@@ -16496,7 +16492,7 @@
       },
       {
         "actor": "Elizabeth Debicki",
-        "actorPhoto": "/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg",
+        "actorPhoto": "/uszKiJ85lXmbNpUZ4n8dQg9OtPn.jpg",
         "character": "Ayesha"
       },
       {
@@ -16735,8 +16731,8 @@
     "imdbId": "tt13157618",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.407,
-    "tmdbVotes": 1533,
+    "tmdbRating": 6.392,
+    "tmdbVotes": 1547,
     "trailerKey": "Tp_YZNqNBhw",
     "videos": [
       {
@@ -16856,7 +16852,7 @@
       },
       {
         "actor": "Dermot Mulroney",
-        "actorPhoto": "/kkrMKD6b4vEdphVgKsenRY4NgiC.jpg",
+        "actorPhoto": "/5gJszOF45KMPB5tmAbKdK0qgQBx.jpg",
         "character": "President Ritson"
       },
       {
@@ -16881,7 +16877,7 @@
       },
       {
         "actor": "Charlayne Woodard",
-        "actorPhoto": "/bBr6sZO2DCjgnsntidiUHVYzKLA.jpg",
+        "actorPhoto": "/zDli4oMulE7O4RdfPIIGeJXv4UG.jpg",
         "character": "Varra / Priscilla Fury"
       },
       {
@@ -16896,12 +16892,12 @@
       },
       {
         "actor": "Cobie Smulders",
-        "actorPhoto": "/1b0mYokcGsfFRge4bjXlS5ihtek.jpg",
+        "actorPhoto": "/klOl0L9mSV74DRgVRgaY7pUnVXm.jpg",
         "character": "Maria Hill"
       },
       {
         "actor": "Anna Madeley",
-        "actorPhoto": "/AeJzif36VlCz1QqpMhKWnlCugXf.jpg",
+        "actorPhoto": "/3Km2BAQ3FCiuSZ4f5vqt5YIUdIG.jpg",
         "character": "Pamela Lawton"
       },
       {
@@ -17333,8 +17329,8 @@
     "imdbId": "tt13623148",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.008,
-    "tmdbVotes": 579,
+    "tmdbRating": 7.002,
+    "tmdbVotes": 582,
     "trailerKey": "D7eFpRf4tac",
     "videos": [
       {
@@ -17374,7 +17370,7 @@
       },
       {
         "actor": "Bradley Cooper",
-        "actorPhoto": "/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg",
+        "actorPhoto": "/vRjKkbaH5ZARDnflEyVLY966J5I.jpg",
         "character": "Rocket (voice)"
       }
     ],
@@ -17399,14 +17395,14 @@
         "season": 2,
         "number": 1,
         "name": "Ouroboros",
-        "still": "/aIJvoQAal0TDDIl5plfKfSnAish.jpg",
+        "still": "/5c1FcOnGJgd7xBsRdnrD2KiaKLM.jpg",
         "runtime": 48
       },
       {
         "season": 2,
         "number": 2,
         "name": "Breaking Brad",
-        "still": "/cNyNfCWMdLpTXquuGzUvZwhBaVJ.jpg",
+        "still": "/teNLlVV8GEi56knCVGur1nlPkyo.jpg",
         "runtime": 52
       },
       {
@@ -17420,7 +17416,7 @@
         "season": 2,
         "number": 4,
         "name": "Heart of the TVA",
-        "still": "/3NUiKf3CEoZtXB4EaBPOHVEPUxR.jpg",
+        "still": "/5BKvxpb9igCIPdLU5oo3Db46D3Y.jpg",
         "runtime": 51
       },
       {
@@ -17456,8 +17452,8 @@
     "imdbId": "tt9140554",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.183,
-    "tmdbVotes": 13022,
+    "tmdbRating": 8.182,
+    "tmdbVotes": 13079,
     "trailerKey": "nW948Va-l10",
     "videos": [
       {
@@ -17559,7 +17555,7 @@
     "cast": [
       {
         "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
         "character": "Loki"
       },
       {
@@ -17584,7 +17580,7 @@
       },
       {
         "actor": "Owen Wilson",
-        "actorPhoto": "/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg",
+        "actorPhoto": "/lFxHIlcywMlYpe6wkW39sfBrqag.jpg",
         "character": "Mobius"
       },
       {
@@ -17777,10 +17773,10 @@
       "Disney+"
     ],
     "imdbId": "tt10676048",
-    "rtScore": 63,
-    "metacritic": 50,
-    "tmdbRating": 5.888,
-    "tmdbVotes": 3848,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.877,
+    "tmdbVotes": 3895,
     "trailerKey": "uwmDH12MAA4",
     "videos": [
       {
@@ -17927,7 +17923,7 @@
       },
       {
         "actor": "Iman Vellani",
-        "actorPhoto": "/jD2TNIyJQmdqijGTzhvdiYabYix.jpg",
+        "actorPhoto": "/oBpOjLAH8heYNNJZN1Z5jVQhAKC.jpg",
         "character": "Kamala Khan / Ms. Marvel"
       },
       {
@@ -17942,7 +17938,7 @@
       },
       {
         "actor": "Gary Lewis",
-        "actorPhoto": "/cOaibfAluUeWPtcSOjedfGXn9ym.jpg",
+        "actorPhoto": "/xymiCEvRqNi6M1lq4RlRTRp5ebG.jpg",
         "character": "Emperor Dro'ge"
       },
       {
@@ -18182,8 +18178,8 @@
     "imdbId": "tt10168312",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.017,
-    "tmdbVotes": 4804,
+    "tmdbRating": 8,
+    "tmdbVotes": 4815,
     "trailerKey": "x9D0uUKJ5KI",
     "videos": [
       {
@@ -18346,7 +18342,7 @@
       },
       {
         "actor": "Cobie Smulders",
-        "actorPhoto": "/1b0mYokcGsfFRge4bjXlS5ihtek.jpg",
+        "actorPhoto": "/klOl0L9mSV74DRgVRgaY7pUnVXm.jpg",
         "character": "Maria Hill (voice)"
       },
       {
@@ -18376,7 +18372,7 @@
       },
       {
         "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
         "character": "Loki (voice)"
       },
       {
@@ -18589,8 +18585,8 @@
     "imdbId": "tt13966962",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6,
-    "tmdbVotes": 704,
+    "tmdbRating": 6.008,
+    "tmdbVotes": 710,
     "trailerKey": "g0f1o-KGWPM",
     "videos": [
       {
@@ -18939,7 +18935,7 @@
       },
       {
         "actor": "Eric VanArsdale",
-        "actorPhoto": "/azGHfXZZdeuxaG2ieqBsxhihH5D.jpg",
+        "actorPhoto": "/bQoWt19ZbYRKk3hbUcoRNyoGagb.jpg",
         "character": "Lighthorseman"
       },
       {
@@ -19195,10 +19191,10 @@
       "Disney+"
     ],
     "imdbId": "tt6263850",
-    "rtScore": 77,
-    "metacritic": 56,
-    "tmdbRating": 7.579,
-    "tmdbVotes": 10050,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.576,
+    "tmdbVotes": 10140,
     "trailerKey": "Idh8n5XuYIA",
     "videos": [
       {
@@ -19478,7 +19474,7 @@
       },
       {
         "actor": "Jennifer Garner",
-        "actorPhoto": "/eiX083VOa0RCGSgwENZgVi5MgDi.jpg",
+        "actorPhoto": "/ftymEXqdTnXfaI6dGd9qrJoFOSE.jpg",
         "character": "Elektra"
       },
       {
@@ -19488,7 +19484,7 @@
       },
       {
         "actor": "Channing Tatum",
-        "actorPhoto": "/uRpdedAXhbQdzNs3wHPImLpYV4g.jpg",
+        "actorPhoto": "/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg",
         "character": "Gambit"
       },
       {
@@ -19681,7 +19677,7 @@
       "Shawn Levy"
     ],
     "authorPhotos": [
-      "/x7dJcZeemLlgRB2eHlBG60WFc2Q.jpg"
+      "/uZ40wDFzxPmzROJl9KxPgEGv9ME.jpg"
     ],
     "authorRole": "director",
     "genres": [
@@ -19778,8 +19774,8 @@
     "imdbId": "tt15571732",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.4,
-    "tmdbVotes": 1141,
+    "tmdbRating": 7.427,
+    "tmdbVotes": 1156,
     "trailerKey": "R9pXbNz6Vbw",
     "videos": [
       {
@@ -19881,7 +19877,7 @@
     "cast": [
       {
         "actor": "Kathryn Hahn",
-        "actorPhoto": "/9sVllAKfEls3SJD3GoPm2JEZoa5.jpg",
+        "actorPhoto": "/dh6MQiVHCnH3YS12ZjcI75FDFJK.jpg",
         "character": "Agnes O'Connor / Agatha Harkness"
       },
       {
@@ -20173,8 +20169,8 @@
     "imdbId": "tt10168312",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.017,
-    "tmdbVotes": 4804,
+    "tmdbRating": 8,
+    "tmdbVotes": 4815,
     "trailerKey": "x9D0uUKJ5KI",
     "videos": [
       {
@@ -20392,7 +20388,7 @@
       },
       {
         "actor": "Kathryn Hahn",
-        "actorPhoto": "/9sVllAKfEls3SJD3GoPm2JEZoa5.jpg",
+        "actorPhoto": "/dh6MQiVHCnH3YS12ZjcI75FDFJK.jpg",
         "character": "Agatha Harkness (voice)"
       },
       {
@@ -20432,7 +20428,7 @@
       },
       {
         "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
         "character": "Frost Giant Loki (voice)"
       },
       {
@@ -20482,7 +20478,7 @@
       },
       {
         "actor": "Wyatt Russell",
-        "actorPhoto": "/zIldBzXdBWskPZB7x35G2hYEVDo.jpg",
+        "actorPhoto": "/tOodupCDElZitKwOy7NkmQaltDc.jpg",
         "character": "John Walker (voice)"
       },
       {
@@ -20588,7 +20584,7 @@
       }
     ],
     "posterPath": "/kjcsNeqF52YUQ2rUBGLMHwLkxvR.jpg",
-    "posterTint": "#97a990",
+    "posterTint": "#96a990",
     "overviewEn": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
     "overviewAr": "بيتر باركر في طريقه لأن يصبح بطلاً، لكن طريقه ليصبح كذلك ليس عادياً إطلاقاً.",
     "providers": {
@@ -20602,8 +20598,8 @@
     "imdbId": "tt16027074",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.769,
-    "tmdbVotes": 322,
+    "tmdbRating": 7.776,
+    "tmdbVotes": 323,
     "trailerKey": "N3J2JRQg040",
     "videos": [
       {
@@ -20638,12 +20634,12 @@
     "posters": [
       "/kjcsNeqF52YUQ2rUBGLMHwLkxvR.jpg",
       "/rp1YzWWo2lZjMKeJq049e8HsXr4.jpg",
-      "/udK1DahUs0tVKZBTtOdquw7cqGS.jpg",
       "/lYT266FYNHVWuIMYFfwkVgJlyYY.jpg",
       "/bifTEU63VFt2ugUte9LqNBb1Dno.jpg",
       "/kQnFRx4jiu2Rl8y88waNECeIw2c.jpg",
       "/veiBnuG9wl8gLm1uEmujlOcHG8e.jpg",
-      "/1lrRQszNFVAOesUjk4yuingKVLp.jpg"
+      "/1lrRQszNFVAOesUjk4yuingKVLp.jpg",
+      "/7tnDD1MqCWMf2ORQapJJLsyNBye.jpg"
     ],
     "backdrop": "/kkT2B2gmynoh9kZMo1gromLNeqy.jpg",
     "cast": [
@@ -20744,7 +20740,7 @@
       },
       {
         "actor": "Jonathan Medina",
-        "actorPhoto": "/es90kItvUMGxJqI3dRuruWoAwMJ.jpg",
+        "actorPhoto": "/9aOcFTeqwRl6A8BZKgyadjcHpzN.jpg",
         "character": "Mac Gargan (voice)"
       },
       {
@@ -20890,7 +20886,7 @@
       }
     ],
     "posterPath": "/kjcsNeqF52YUQ2rUBGLMHwLkxvR.jpg",
-    "posterTint": "#97a990",
+    "posterTint": "#96a990",
     "overviewEn": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
     "overviewAr": "بيتر باركر في طريقه لأن يصبح بطلاً، لكن طريقه ليصبح كذلك ليس عادياً إطلاقاً.",
     "providers": {
@@ -20904,8 +20900,8 @@
     "imdbId": "tt16027074",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.769,
-    "tmdbVotes": 322,
+    "tmdbRating": 7.776,
+    "tmdbVotes": 323,
     "trailerKey": "N3J2JRQg040",
     "videos": [
       {
@@ -20940,12 +20936,12 @@
     "posters": [
       "/kjcsNeqF52YUQ2rUBGLMHwLkxvR.jpg",
       "/rp1YzWWo2lZjMKeJq049e8HsXr4.jpg",
-      "/udK1DahUs0tVKZBTtOdquw7cqGS.jpg",
       "/lYT266FYNHVWuIMYFfwkVgJlyYY.jpg",
       "/bifTEU63VFt2ugUte9LqNBb1Dno.jpg",
       "/kQnFRx4jiu2Rl8y88waNECeIw2c.jpg",
       "/veiBnuG9wl8gLm1uEmujlOcHG8e.jpg",
-      "/1lrRQszNFVAOesUjk4yuingKVLp.jpg"
+      "/1lrRQszNFVAOesUjk4yuingKVLp.jpg",
+      "/7tnDD1MqCWMf2ORQapJJLsyNBye.jpg"
     ],
     "backdrop": "/kkT2B2gmynoh9kZMo1gromLNeqy.jpg",
     "cast": [
@@ -20996,10 +20992,10 @@
       "Disney+"
     ],
     "imdbId": "tt14513804",
-    "rtScore": 46,
-    "metacritic": 42,
-    "tmdbRating": 5.929,
-    "tmdbVotes": 3758,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.9,
+    "tmdbVotes": 3810,
     "trailerKey": "5PSzFLV-EyQ",
     "videos": [
       {
@@ -21213,7 +21209,7 @@
       },
       {
         "actor": "Liv Tyler",
-        "actorPhoto": "/hXFKqlOPVjtfBSPlmQwFnJvhvmU.jpg",
+        "actorPhoto": "/wXZ83A3iQOiHutpuxzhrdjNiYMM.jpg",
         "character": "Betty Ross"
       },
       {
@@ -21248,7 +21244,7 @@
       },
       {
         "actor": "Todd Allen Durkin",
-        "actorPhoto": "/xFlN4fhMnOp17nniC9f58PVHY1O.jpg",
+        "actorPhoto": "/43yv5ZHJaSWLsfMOGtSHCg1xJUg.jpg",
         "character": "Senior Advisor #1"
       },
       {
@@ -21484,7 +21480,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 8.137,
-    "tmdbVotes": 1213,
+    "tmdbVotes": 1229,
     "trailerKey": "7xALolZzhSM",
     "videos": [
       {
@@ -21707,7 +21703,7 @@
       },
       {
         "actor": "Cillian O'Sullivan",
-        "actorPhoto": "/8uazSJXtTzvtCDYNeLouHQGhyIc.jpg",
+        "actorPhoto": "/2STsL5UGz08FJngXgGpHvNPqvJA.jpg",
         "character": "Devlin"
       },
       {
@@ -21747,7 +21743,7 @@
       },
       {
         "actor": "Deborah Ann Woll",
-        "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
+        "actorPhoto": "/e3gDBWyiGVeSQbVr66KGKC7PSkM.jpg",
         "character": "Karen Page / Karen Page (archive footage)"
       },
       {
@@ -21797,7 +21793,7 @@
       },
       {
         "actor": "Jon Bernthal",
-        "actorPhoto": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg",
+        "actorPhoto": "/iair2HP4SDBVYNL0YOniyIq4UsZ.jpg",
         "character": "Frank Castle / Punisher"
       },
       {
@@ -22145,10 +22141,10 @@
       "Disney+"
     ],
     "imdbId": "tt20969586",
-    "rtScore": 88,
-    "metacritic": 68,
-    "tmdbRating": 7.279,
-    "tmdbVotes": 4525,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.3,
+    "tmdbVotes": 4631,
     "trailerKey": "7rs_HhSA7XY",
     "videos": [
       {
@@ -22555,7 +22551,7 @@
       },
       {
         "actor": "Wyatt Russell",
-        "actorPhoto": "/zIldBzXdBWskPZB7x35G2hYEVDo.jpg",
+        "actorPhoto": "/tOodupCDElZitKwOy7NkmQaltDc.jpg",
         "character": "John Walker"
       },
       {
@@ -22590,7 +22586,7 @@
       },
       {
         "actor": "Alexa Swinton",
-        "actorPhoto": "/udm4LLhC2I4XoeEwz456spZyKLv.jpg",
+        "actorPhoto": "/1PPKZqXddkxu8q6XEHGAddOkdck.jpg",
         "character": "Anya"
       },
       {
@@ -22724,9 +22720,9 @@
         "character": "Soldier"
       },
       {
-        "actor": "Agung Bagus",
-        "actorPhoto": "/iVD3sXOTrpvH8EbajI3gPTtEAJt.jpg",
-        "character": "Soldier"
+        "actor": "Bruce Brockett",
+        "actorPhoto": null,
+        "character": "Security"
       }
     ],
     "authors": [
@@ -22809,8 +22805,8 @@
     "imdbId": "tt13623126",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 5.239,
-    "tmdbVotes": 545,
+    "tmdbRating": 5.234,
+    "tmdbVotes": 553,
     "trailerKey": "r6j-wSIqJJ0",
     "videos": [
       {
@@ -23011,7 +23007,7 @@
       },
       {
         "actor": "Regan Aliyah",
-        "actorPhoto": "/JIlvGvReVAJyPUklsL0yh1Lqt.jpg",
+        "actorPhoto": null,
         "character": "Zelma"
       },
       {
@@ -23285,7 +23281,7 @@
     "runtimeMin": 115,
     "episodes": [],
     "posterPath": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
-    "posterTint": "#7f959f",
+    "posterTint": "#7f959e",
     "overviewEn": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
     "overviewAr": "في قلب عالمٍ يمزج بين سحر الستينات وتكنولوجيا المستقبل، تجد عائلة مارفل الأولى نفسها في مواجهة الاختبار الأصعب. بينما يسعون جاهدين للحفاظ على روابطهم العائلية، يبرز تهديدٌ كوني مرعب: (غالاكتوس) ملتهم العوالم، يسبقه تابعه الغامض (سيلفر سيرفر). هل ستصمد قوة العائلة أمام فناء الأرض؟",
     "providers": {
@@ -23301,9 +23297,9 @@
     ],
     "imdbId": "tt10676052",
     "rtScore": null,
-    "metacritic": 65,
-    "tmdbRating": 6.917,
-    "tmdbVotes": 4362,
+    "metacritic": null,
+    "tmdbRating": 6.91,
+    "tmdbVotes": 4468,
     "trailerKey": "LJa5wv93YGM",
     "videos": [
       {
@@ -23824,6 +23820,11 @@
         "actor": "Robert Downey Jr.",
         "actorPhoto": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
         "character": "Victor von Doom / Doctor Doom (uncredited)"
+      },
+      {
+        "actor": "Freddie Morrison",
+        "actorPhoto": null,
+        "character": "Franklin Richards (uncredited)"
       }
     ],
     "authors": [
@@ -23892,8 +23893,8 @@
     "imdbId": "tt13968252",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.233,
-    "tmdbVotes": 221,
+    "tmdbRating": 6.2,
+    "tmdbVotes": 225,
     "trailerKey": "ODHh6oe4MlE",
     "videos": [
       {
@@ -24172,8 +24173,8 @@
     "imdbId": "tt16027014",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.291,
-    "tmdbVotes": 461,
+    "tmdbRating": 7.279,
+    "tmdbVotes": 468,
     "trailerKey": "8VEmp_Ycjws",
     "videos": [
       {
@@ -24226,7 +24227,7 @@
     "cast": [
       {
         "actor": "Iman Vellani",
-        "actorPhoto": "/jD2TNIyJQmdqijGTzhvdiYabYix.jpg",
+        "actorPhoto": "/oBpOjLAH8heYNNJZN1Z5jVQhAKC.jpg",
         "character": "Kamala Khan (voice)"
       },
       {
@@ -24326,7 +24327,7 @@
       },
       {
         "actor": "Wyatt Russell",
-        "actorPhoto": "/zIldBzXdBWskPZB7x35G2hYEVDo.jpg",
+        "actorPhoto": "/tOodupCDElZitKwOy7NkmQaltDc.jpg",
         "character": "John Walker (voice)"
       },
       {
@@ -24390,6 +24391,91 @@
     "authorPhotos": [],
     "authorRole": null,
     "genres": []
+  },
+  "marvel-zombies-the-fist-of-khonshu": {
+    "tmdbId": null,
+    "tmdbType": null,
+    "releaseDate": "2028-10",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": null,
+    "posterTint": "#241414",
+    "overviewEn": null,
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": null,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [],
+    "backdrop": null,
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": []
+  },
+  "marvel-zombies-the-last-guardian": {
+    "tmdbId": null,
+    "tmdbType": null,
+    "releaseDate": "2029-10",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": null,
+    "posterTint": "#241414",
+    "overviewEn": null,
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": null,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [],
+    "backdrop": null,
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": []
+  },
+  "zodiac": {
+    "tmdbId": 337844,
+    "tmdbType": "tv",
+    "releaseDate": "2028",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": "/A0Q6ttr7FPG93Jmft45e8pwsPIn.jpg",
+    "posterTint": "#080707",
+    "overviewEn": "A pair of spies chase targets who have special abilities in the Marvel Cinematic Universe (MCU).",
+    "overviewAr": null,
+    "providers": {},
+    "providersGlobal": [],
+    "imdbId": "tt48452696",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": null,
+    "tmdbVotes": null,
+    "trailerKey": null,
+    "videos": [],
+    "posters": [
+      "/A0Q6ttr7FPG93Jmft45e8pwsPIn.jpg"
+    ],
+    "backdrop": "/3gx3P8y0TShRVuKId6WvUacheOy.jpg",
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Drama"
+    ]
   },
   "wonder-man-s1": {
     "tmdbId": 198178,
@@ -24472,8 +24558,8 @@
     "imdbId": "tt21066182",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.1,
-    "tmdbVotes": 423,
+    "tmdbRating": 7.09,
+    "tmdbVotes": 439,
     "trailerKey": "wHuWmjXsReU",
     "videos": [
       {
@@ -24575,12 +24661,12 @@
     "cast": [
       {
         "actor": "Yahya Abdul-Mateen II",
-        "actorPhoto": "/38D1WYFVUlcuaVvMbyFvctrDlDR.jpg",
+        "actorPhoto": "/iyciE4Wgc07gQDvipd3gbZD01a1.jpg",
         "character": "Simon Williams"
       },
       {
         "actor": "Arian Moayed",
-        "actorPhoto": "/hYBqwt0HelUqgKSd1VDUAyvfDME.jpg",
+        "actorPhoto": "/oowLlySfh5HrZmcyE01NAfmx8jr.jpg",
         "character": "Agent Cleary"
       },
       {
@@ -24765,7 +24851,7 @@
       },
       {
         "actor": "Aisha Lomax",
-        "actorPhoto": "/5oWsUsO6WGRMsSCTMsUbisEmIlt.jpg",
+        "actorPhoto": "/4h2S8ytfZ5nYzOpk4wgyQ6LCMdj.jpg",
         "character": "Pediatrician"
       },
       {
@@ -25040,7 +25126,7 @@
     ],
     "authorPhotos": [
       "/s4844Z9kRkNlw9yCth1tKkpzAhC.jpg",
-      "/s8uAUG9egZlRIU0PKNkTkIz9E6g.jpg"
+      "/wtA2EtkvCyxu4oWECzqAF7G8IZH.jpg"
     ],
     "authorRole": "creator",
     "genres": [
@@ -25130,7 +25216,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 8.137,
-    "tmdbVotes": 1213,
+    "tmdbVotes": 1229,
     "trailerKey": "7xALolZzhSM",
     "videos": [
       {
@@ -25268,7 +25354,7 @@
       },
       {
         "actor": "Deborah Ann Woll",
-        "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
+        "actorPhoto": "/e3gDBWyiGVeSQbVr66KGKC7PSkM.jpg",
         "character": "Karen Page"
       },
       {
@@ -25468,7 +25554,7 @@
       },
       {
         "actor": "Toby Leonard Moore",
-        "actorPhoto": "/7GiM5k3T7QfvOOuXvrjNqduhIK4.jpg",
+        "actorPhoto": "/hR3vkEjSymdt23NYfcO2axUFMe1.jpg",
         "character": "Wesley / Wyatt (archive footage)"
       },
       {
@@ -25563,7 +25649,7 @@
       },
       {
         "actor": "Benny Iler",
-        "actorPhoto": "/smeJLkns8A3vHzOLdwVXgr4NhAw.jpg",
+        "actorPhoto": "/lSBAK9t6aCepWqVGagT1nfIwqaD.jpg",
         "character": "Task Force #4"
       },
       {
@@ -25794,7 +25880,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 8.137,
-    "tmdbVotes": 1213,
+    "tmdbVotes": 1229,
     "trailerKey": "7xALolZzhSM",
     "videos": [
       {
@@ -25982,7 +26068,7 @@
       },
       {
         "actor": "Deborah Ann Woll",
-        "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
+        "actorPhoto": "/e3gDBWyiGVeSQbVr66KGKC7PSkM.jpg",
         "character": "Karen Page / Karen Page (archive footage)"
       },
       {
@@ -26077,7 +26163,7 @@
       },
       {
         "actor": "Cillian O'Sullivan",
-        "actorPhoto": "/8uazSJXtTzvtCDYNeLouHQGhyIc.jpg",
+        "actorPhoto": "/2STsL5UGz08FJngXgGpHvNPqvJA.jpg",
         "character": "Devlin"
       },
       {
@@ -26192,7 +26278,7 @@
       },
       {
         "actor": "Jon Bernthal",
-        "actorPhoto": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg",
+        "actorPhoto": "/iair2HP4SDBVYNL0YOniyIq4UsZ.jpg",
         "character": "Frank Castle / Punisher"
       },
       {
@@ -26297,7 +26383,7 @@
       },
       {
         "actor": "Toby Leonard Moore",
-        "actorPhoto": "/7GiM5k3T7QfvOOuXvrjNqduhIK4.jpg",
+        "actorPhoto": "/hR3vkEjSymdt23NYfcO2axUFMe1.jpg",
         "character": "Wesley / Wyatt (archive footage)"
       },
       {
@@ -26455,10 +26541,10 @@
       "Disney+"
     ],
     "imdbId": "tt36042156",
-    "rtScore": 73,
+    "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.202,
-    "tmdbVotes": 2482,
+    "tmdbRating": 8.183,
+    "tmdbVotes": 2510,
     "trailerKey": "oSeqs_xeqv4",
     "videos": [
       {
@@ -26523,21 +26609,21 @@
       "/gOggsBCSypNXq0yApYeXe7nnopT.jpg",
       "/wjcPbV53ovhlogVFYdmkTDBooqg.jpg",
       "/3PVrDwyym0B2hRF18xVKtI92uHv.jpg",
-      "/u4pdyUcuIIdglSQqKZiQ8PkNdSm.jpg",
       "/rwHm8SvdkcSCxozc8YxNrQbWk9g.jpg",
       "/4RNdLzUBamvk0PdXHAEOwioe7M4.jpg",
-      "/aM4L8vrhtoL0sUwXEre56MqiEEO.jpg"
+      "/aM4L8vrhtoL0sUwXEre56MqiEEO.jpg",
+      "/7zjbYdpPyxIwRdjzvtGrSuVvGRh.jpg"
     ],
     "backdrop": "/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
     "cast": [
       {
         "actor": "Jon Bernthal",
-        "actorPhoto": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg",
+        "actorPhoto": "/iair2HP4SDBVYNL0YOniyIq4UsZ.jpg",
         "character": "Frank Castle"
       },
       {
         "actor": "Deborah Ann Woll",
-        "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
+        "actorPhoto": "/e3gDBWyiGVeSQbVr66KGKC7PSkM.jpg",
         "character": "Karen Page"
       },
       {
@@ -26722,20 +26808,20 @@
   "avengers-doomsday": {
     "tmdbId": 1003596,
     "tmdbType": "movie",
-    "releaseDate": "2026-12-15",
+    "releaseDate": "2026-12-16",
     "runtimeMin": 152,
     "episodes": [],
-    "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "posterTint": "#3b4535",
+    "posterPath": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+    "posterTint": "#222422",
     "overviewEn": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "overviewAr": "أبطال محبوبون من ثلاثة أكوان مختلفة يُدفعون نحو صدام مميت، ويواجهون تهديدًا مرعبًا قد يمحو وجودهم بالكامل… شيء يفوق كل ما عرفوه من قبل.",
     "providers": {},
     "providersGlobal": [],
     "imdbId": "tt21357150",
     "rtScore": null,
-    "metacritic": 38,
-    "tmdbRating": 6.657,
-    "tmdbVotes": 618,
+    "metacritic": null,
+    "tmdbRating": 6.491,
+    "tmdbVotes": 1729,
     "trailerKey": "Wb8Tq_HD4E8",
     "videos": [
       {
@@ -26898,24 +26984,66 @@
         "type": "Teaser",
         "official": true,
         "publishedAt": "2026-12-18T20:15:03.000Z"
+      },
+      {
+        "key": "zm2N_Ao5MCc",
+        "name": "Let's get started.",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2026-12-19T19:45:01.000Z"
+      },
+      {
+        "key": "y8vFyRJViVQ",
+        "name": "All hail Doom. Avengers: Doomsday is the #1 movie in the world.",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2026-12-19T20:30:21.000Z"
+      },
+      {
+        "key": "xe_5-NJqp_8",
+        "name": "Stronger and better together.",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2026-12-20T22:00:24.000Z"
+      },
+      {
+        "key": "w68LlIk8B2M",
+        "name": "He used to be kind. He used to be caring.",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2026-12-22T19:00:28.000Z"
+      },
+      {
+        "key": "wIM2L_3ENKk",
+        "name": "Merry Doommas!",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2026-12-23T12:30:23.000Z"
+      },
+      {
+        "key": "MZGapaVVriE",
+        "name": "Avengers: Doomsday is the #1 movie in the world 2 weeks in a row.",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2026-12-26T18:56:02.000Z"
       }
     ],
     "posters": [
-      "/zhYu1P6AloNRVYS6O89sEEpruy1.jpg",
-      "/5lqTP2YmjHA7O7TxDrkxo3eUKxo.jpg",
-      "/5pOEr3ypuPhrXACdeesHj01VAM8.jpg",
-      "/sKtKn660vapCgngdjj1f3mPZbnQ.jpg",
-      "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
-      "/cWXtJhrlruF8CeYuaBGE8vdj3Q9.jpg"
+      "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "/cWXtJhrlruF8CeYuaBGE8vdj3Q9.jpg",
+      "/5pOEr3ypuPhrXACdeesHj01VAM8.jpg",
+      "/eLMAAmzA7koQTGreHmnVayDIBBC.jpg",
+      "/zHTxblqPcqRpA93ex2Hj0RdpVBs.jpg",
+      "/5lqTP2YmjHA7O7TxDrkxo3eUKxo.jpg"
     ],
-    "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
     "cast": [
       {
         "actor": "Robert Downey Jr.",
         "actorPhoto": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
-        "character": "Victor von Doom  / Doctor Doom"
+        "character": "Victor von Doom"
       },
       {
         "actor": "Chris Evans",
@@ -26930,7 +27058,7 @@
       {
         "actor": "Pedro Pascal",
         "actorPhoto": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg",
-        "character": "Reed Richards / Mister Fantastic"
+        "character": "Reed Richards / Mr. Fantastic"
       },
       {
         "actor": "Paul Rudd",
@@ -26958,29 +27086,14 @@
         "character": "Ben Grimm / The Thing"
       },
       {
-        "actor": "Wyatt Russell",
-        "actorPhoto": "/zIldBzXdBWskPZB7x35G2hYEVDo.jpg",
-        "character": "John Walker"
-      },
-      {
         "actor": "Channing Tatum",
-        "actorPhoto": "/uRpdedAXhbQdzNs3wHPImLpYV4g.jpg",
-        "character": "Gambit"
+        "actorPhoto": "/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg",
+        "character": "Remy LaBeau / Gambit"
       },
       {
         "actor": "Simu Liu",
         "actorPhoto": "/cCx2OghLj9KN73oyRZe92i2p3Ih.jpg",
-        "character": "Shaun / Shang-Chi"
-      },
-      {
-        "actor": "Hayley Atwell",
-        "actorPhoto": "/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg",
-        "character": "Peggy Carter"
-      },
-      {
-        "actor": "Tom Hiddleston",
-        "actorPhoto": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
-        "character": "Loki"
+        "character": "Shang-Chi"
       },
       {
         "actor": "James Marsden",
@@ -27000,7 +27113,32 @@
       {
         "actor": "David Harbour",
         "actorPhoto": "/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg",
-        "character": "Alexei Shostakov"
+        "character": "Alexei Shostakov / Red Guardian"
+      },
+      {
+        "actor": "Ian McKellen",
+        "actorPhoto": "/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg",
+        "character": "Erik Lehnsherr / Magneto"
+      },
+      {
+        "actor": "Patrick Stewart",
+        "actorPhoto": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg",
+        "character": "Professor Charles Xavier / Professor X"
+      },
+      {
+        "actor": "Wyatt Russell",
+        "actorPhoto": "/tOodupCDElZitKwOy7NkmQaltDc.jpg",
+        "character": "John Walker"
+      },
+      {
+        "actor": "Hayley Atwell",
+        "actorPhoto": "/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg",
+        "character": "Peggy Carter"
+      },
+      {
+        "actor": "Tom Hiddleston",
+        "actorPhoto": "/pf5KIY4DTEys5Ccmzuh62KBs4NU.jpg",
+        "character": "Loki"
       },
       {
         "actor": "Letitia Wright",
@@ -27010,12 +27148,12 @@
       {
         "actor": "Lewis Pullman",
         "actorPhoto": "/ws3WR1F2DfjtLLbK8XOGHEZbX1A.jpg",
-        "character": "Robert Reynolds"
+        "character": "Bob / Sentry"
       },
       {
         "actor": "Kelsey Grammer",
         "actorPhoto": "/qn38jJHEqRBsj50Gqo2uM38fgJx.jpg",
-        "character": "Dr. Henry 'Hank' McCoy / Beast"
+        "character": "Hank McCoy / Beast"
       },
       {
         "actor": "Kathryn Newton",
@@ -27023,13 +27161,18 @@
         "character": "Cassie Lang"
       },
       {
+        "actor": "Owen Wilson",
+        "actorPhoto": "/lFxHIlcywMlYpe6wkW39sfBrqag.jpg",
+        "character": "Mobius"
+      },
+      {
         "actor": "Danny Ramirez",
         "actorPhoto": "/7ZvcfWA5O5ULiupbHZtGGEPwnpI.jpg",
-        "character": "Joaquin Torres"
+        "character": "Joaquin Torres / Falcon"
       },
       {
         "actor": "Winston Duke",
-        "actorPhoto": "/MhBiZbryibwuoEtPL9Ns8pYHC1.jpg",
+        "actorPhoto": "/pqwok07EgGGTCa80kmGQmb8ut8M.jpg",
         "character": "M'Baku"
       },
       {
@@ -27040,12 +27183,12 @@
       {
         "actor": "Hannah John-Kamen",
         "actorPhoto": "/2fqNQQW3B7upH4rBubhxXkIIoGk.jpg",
-        "character": "Ava Starr"
+        "character": "Ava Starr / Ghost"
       },
       {
         "actor": "Rebecca Romijn",
         "actorPhoto": "/doqFBHNbNhoLF9RX9SYPqwu1mvd.jpg",
-        "character": "Raven Darkholme / Mystique"
+        "character": "Mystique"
       },
       {
         "actor": "Hailee Steinfeld",
@@ -27053,8 +27196,13 @@
         "character": "Kate Bishop"
       },
       {
+        "actor": "Iman Vellani",
+        "actorPhoto": "/oBpOjLAH8heYNNJZN1Z5jVQhAKC.jpg",
+        "character": "Kamala Khan / Ms. Marvel"
+      },
+      {
         "actor": "Tenoch Huerta Mejía",
-        "actorPhoto": "/cgHc2IeZ5ifsAhTKW4Rddh2EP9h.jpg",
+        "actorPhoto": "/5qoAmQpcPCjf4Pd6aTZOeINGYzk.jpg",
         "character": "Namor"
       },
       {
@@ -27068,49 +27216,9 @@
         "character": "Attuma"
       },
       {
-        "actor": "Ian McKellen",
-        "actorPhoto": "/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg",
-        "character": "Magneto"
-      },
-      {
-        "actor": "Patrick Stewart",
-        "actorPhoto": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg",
-        "character": "Professor Charles Xavier"
-      },
-      {
-        "actor": "Wesley Holloway",
-        "actorPhoto": "/3PcwUCcn7B3PKgwDhJwzYiiVAUX.jpg",
-        "character": "James Rogers"
-      },
-      {
-        "actor": "India Rose Hemsworth",
-        "actorPhoto": "/9lpLgWh7R2EZfdtiqxaOo0OVxjP.jpg",
-        "character": "Gorr's Daughter"
-      },
-      {
-        "actor": "Sandra Hüller",
-        "actorPhoto": "/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg",
-        "character": "Valeria von Doom"
-      },
-      {
-        "actor": "Pacino Khan",
-        "actorPhoto": "/rdTKrJUCBDqr3sj1FGKxX7vMAF0.jpg",
-        "character": "James Rogers"
-      },
-      {
-        "actor": "Owen Wilson",
-        "actorPhoto": "/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg",
-        "character": "Mobius"
-      },
-      {
-        "actor": "Iman Vellani",
-        "actorPhoto": "/jD2TNIyJQmdqijGTzhvdiYabYix.jpg",
-        "character": "Kamala Khan / Ms. Marvel"
-      },
-      {
-        "actor": "Tobey Maguire",
-        "actorPhoto": "/s6PwSvq6gC7PGEjIku69tPbvR8M.jpg",
-        "character": "Peter Parker / Spider-Man"
+        "actor": "Elizabeth Olsen",
+        "actorPhoto": "/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg",
+        "character": "Wanda Maximoff / Scarlet Witch"
       },
       {
         "actor": "Hugh Jackman",
@@ -27123,14 +27231,14 @@
         "character": "Wade Wilson / Deadpool"
       },
       {
-        "actor": "Elizabeth Olsen",
-        "actorPhoto": "/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg",
-        "character": "Wanda Maximoff / Scarlet Witch"
+        "actor": "Tobey Maguire",
+        "actorPhoto": "/kOJelnLSb89SeivbOCt1l94Hz2d.jpg",
+        "character": "Peter Parker / Spider-Man"
       },
       {
-        "actor": "Anthony Hopkins",
-        "actorPhoto": "/iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg",
-        "character": "Odin (voice)"
+        "actor": "Wesley Holloway",
+        "actorPhoto": "/3PcwUCcn7B3PKgwDhJwzYiiVAUX.jpg",
+        "character": "James Rogers"
       },
       {
         "actor": "Freddie Morrison",
@@ -27138,19 +27246,29 @@
         "character": "Franklin Richards"
       },
       {
-        "actor": "Teyonah Parris",
-        "actorPhoto": "/mArqi5mGbKvfrNsrEEkdy0gDvGu.jpg",
-        "character": "Monica Rambeau / Photon (uncredited)"
+        "actor": "Sandra Hüller",
+        "actorPhoto": "/eytKTAVD9fP8kklbW4dMilbceig.jpg",
+        "character": "Valeria von Doom"
       },
       {
-        "actor": "Brie Larson",
-        "actorPhoto": "/xSGvMwNNJcEQvVcjiIUTyxyMfkZ.jpg",
-        "character": "Carol Danvers / Captain Marvel (uncredited)"
+        "actor": "India Rose Hemsworth",
+        "actorPhoto": "/9lpLgWh7R2EZfdtiqxaOo0OVxjP.jpg",
+        "character": "Love"
+      },
+      {
+        "actor": "Anthony Hopkins",
+        "actorPhoto": "/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg",
+        "character": "Odin (voice)"
+      },
+      {
+        "actor": "Matthew Wood",
+        "actorPhoto": "/u1UjHLTeS5Dregg85A3GICf7Nkf.jpg",
+        "character": "H.E.R.B.I.E. (voice)"
       },
       {
         "actor": "Benedict Cumberbatch",
         "actorPhoto": "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg",
-        "character": "Stephen Strange / Doctor Strange (uncredited)"
+        "character": "Doctor Strange (uncredited)"
       },
       {
         "actor": "Benedict Wong",
@@ -27163,7 +27281,7 @@
       "Anthony Russo"
     ],
     "authorPhotos": [
-      "/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg",
+      "/8aI7fipvtufHOI4rfvnSxFvq40f.jpg",
       "/adZKicRealrYLH3iuXclnqUqX1O.jpg"
     ],
     "authorRole": "director",
@@ -27181,7 +27299,7 @@
     "episodes": [],
     "posterPath": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
     "posterTint": "#130804",
-    "overviewEn": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. TBA.",
+    "overviewEn": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. Plot TBA.",
     "overviewAr": "فيلم قادم ضمن \"المرحلة السادسة\" من عالم مارفل السينمائي (MCU)، ويُعد خاتمة ملحمة الأكوان المتعددة.  القصة لم تُعلن بعد.",
     "providers": {},
     "providersGlobal": [],
@@ -27194,20 +27312,19 @@
     "videos": [],
     "posters": [
       "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
-      "/8chwENebfUEJzZ7sMUA0nOgiCKk.jpg",
-      "/7rxOB4YFVhTr3VNVwyyGZy9oLL8.jpg"
+      "/8chwENebfUEJzZ7sMUA0nOgiCKk.jpg"
     ],
-    "backdrop": "/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
+    "backdrop": "/40huPDIkTJLIU3eDH8SfGWPLLvD.jpg",
     "cast": [
       {
         "actor": "Robert Downey Jr.",
         "actorPhoto": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
-        "character": "Victor von Doom  / Doctor Doom"
+        "character": "Victor von Doom"
       },
       {
         "actor": "Pedro Pascal",
         "actorPhoto": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg",
-        "character": "Reed Richards / Mister Fantastic"
+        "character": "Reed Richards / Mr. Fantastic"
       },
       {
         "actor": "Vanessa Kirby",
@@ -27237,17 +27354,17 @@
       {
         "actor": "David Harbour",
         "actorPhoto": "/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg",
-        "character": "Alexei Shostakov"
+        "character": "Alexei Shostakov / Red Guardian"
       },
       {
         "actor": "Wyatt Russell",
-        "actorPhoto": "/zIldBzXdBWskPZB7x35G2hYEVDo.jpg",
+        "actorPhoto": "/tOodupCDElZitKwOy7NkmQaltDc.jpg",
         "character": "John Walker"
       },
       {
         "actor": "Hannah John-Kamen",
         "actorPhoto": "/2fqNQQW3B7upH4rBubhxXkIIoGk.jpg",
-        "character": "Ava Starr"
+        "character": "Ava Starr / Ghost"
       },
       {
         "actor": "Julia Louis-Dreyfus",
@@ -27265,11 +27382,6 @@
         "character": "Jean Grey"
       },
       {
-        "actor": "Chris Hemsworth",
-        "actorPhoto": "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg",
-        "character": "Thor"
-      },
-      {
         "actor": "Mark Ruffalo",
         "actorPhoto": "/iYzEb3Aaz294F9QwXjqwNfXjLiG.jpg",
         "character": "Bruce Banner / Hulk"
@@ -27283,25 +27395,15 @@
         "actor": "Chris Evans",
         "actorPhoto": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
         "character": "Steve Rogers"
-      },
-      {
-        "actor": "Robert Downey Jr.",
-        "actorPhoto": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
-        "character": "Tony Stark"
-      },
-      {
-        "actor": "Chris Evans",
-        "actorPhoto": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
-        "character": "Nomad"
       }
     ],
     "authors": [
-      "Joe Russo",
-      "Anthony Russo"
+      "Anthony Russo",
+      "Joe Russo"
     ],
     "authorPhotos": [
-      "/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg",
-      "/adZKicRealrYLH3iuXclnqUqX1O.jpg"
+      "/adZKicRealrYLH3iuXclnqUqX1O.jpg",
+      "/8aI7fipvtufHOI4rfvnSxFvq40f.jpg"
     ],
     "authorRole": "director",
     "genres": [
@@ -27347,7 +27449,7 @@
       },
       {
         "actor": "Winston Duke",
-        "actorPhoto": "/MhBiZbryibwuoEtPL9Ns8pYHC1.jpg",
+        "actorPhoto": "/pqwok07EgGGTCa80kmGQmb8ut8M.jpg",
         "character": "M'Baku"
       }
     ],
@@ -27385,12 +27487,10 @@
     "videos": [],
     "posters": [
       "/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
-      "/pLtwkpq9vkl193Ce4hoMdwtKtAa.jpg",
       "/yjzwpjcarHKPRzikKldryuo2luo.jpg",
-      "/qlzlNVlASmULE11U7d2LkUS1FKm.jpg",
       "/oms5LG3KJaLgNU6VGMnrzEoQjot.jpg"
     ],
-    "backdrop": "/30avL0vOOqlbN5kODDZZHDwbkr8.jpg",
+    "backdrop": "/6LyOKq70BT52qYlxLzAZ65H4DX7.jpg",
     "cast": [
       {
         "actor": "Sadie Sink",
@@ -27414,7 +27514,7 @@
       },
       {
         "actor": "Inde Navarrette",
-        "actorPhoto": "/qlNBUGON8FebgzcqVhhRSVFYSa5.jpg",
+        "actorPhoto": "/8mYBaOximzwBgXOYRzbS6eUnoMX.jpg",
         "character": "Rogue"
       },
       {
@@ -27431,6 +27531,11 @@
         "actor": "Asa Germann",
         "actorPhoto": "/ggtAKelkVGw5jAhcuZDN5QA2ntI.jpg",
         "character": "Angel"
+      },
+      {
+        "actor": "Ben Wang",
+        "actorPhoto": "/5A6JgNR9nlFVjuzJ1oOXyj2hfJo.jpg",
+        "character": "Bobby Drake / Iceman"
       }
     ],
     "authors": [
@@ -27470,7 +27575,7 @@
       "/fhq8vbKjLs8uY2WaYVR8UyXs7Ew.jpg",
       "/yM6ZdSUKpyb1t0WeUoOMNoa8HYl.jpg"
     ],
-    "backdrop": "/8ZuU1bCXvqcHdFIIiJAtkGRPw1j.jpg",
+    "backdrop": "/v4uIYO7prW3bbMgEEPAghn7Lz9y.jpg",
     "cast": [
       {
         "actor": "Ryan Gosling",
@@ -27482,7 +27587,7 @@
       "Shawn Levy"
     ],
     "authorPhotos": [
-      "/x7dJcZeemLlgRB2eHlBG60WFc2Q.jpg"
+      "/uZ40wDFzxPmzROJl9KxPgEGv9ME.jpg"
     ],
     "authorRole": "director",
     "genres": [
@@ -27527,7 +27632,7 @@
         "season": 1,
         "number": 5,
         "name": "Firewall",
-        "still": "/aV5shTLgl6FJvLlt45MPmhOtvM3.jpg",
+        "still": "/6aBaiK5WPQrJ5L5cyBXJQwu4iGE.jpg",
         "runtime": 48
       },
       {
@@ -27541,7 +27646,7 @@
         "season": 1,
         "number": 7,
         "name": "Immolation",
-        "still": "/kH5ICfwnmJ8BBPnoEuUxiUHKGNu.jpg",
+        "still": "/xesTTPkIZoKYAMT0PH0jl49hMaK.jpg",
         "runtime": 65
       },
       {
@@ -27570,8 +27675,8 @@
     "imdbId": "tt23112594",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.119,
-    "tmdbVotes": 668,
+    "tmdbRating": 8.1,
+    "tmdbVotes": 709,
     "trailerKey": "sXKnmgmbkoE",
     "videos": [
       {
@@ -27718,6 +27823,11 @@
         "character": "Lisa Molinari"
       },
       {
+        "actor": "T'Nia Miller",
+        "actorPhoto": "/rNsPJGkQz2yMbqcrWQCdGxq7t20.jpg",
+        "character": "The Butcherbird / Jocasta"
+      },
+      {
         "actor": "Orla Brady",
         "actorPhoto": "/wjo8xposTE0HenFopy6KELCWoD0.jpg",
         "character": "F.R.I.D.A.Y."
@@ -27728,11 +27838,6 @@
         "character": "D.U.M.-E."
       },
       {
-        "actor": "T'Nia Miller",
-        "actorPhoto": "/rNsPJGkQz2yMbqcrWQCdGxq7t20.jpg",
-        "character": "The Butcherbird / Jocasta"
-      },
-      {
         "actor": "Jonathan Sayer",
         "actorPhoto": "/cfF9sJMiJyxkYATv47H2qRabCVB.jpg",
         "character": "U."
@@ -27741,11 +27846,6 @@
         "actor": "Emily Hampshire",
         "actorPhoto": "/vYlecHv7jzLcq24Um6ME8Jn1gMt.jpg",
         "character": "E.D.I.T.H."
-      },
-      {
-        "actor": "Diane Morgan",
-        "actorPhoto": "/46Mdcr9ycOaLCKApoj101Cx1c1S.jpg",
-        "character": "Tactical A.I. / Handler"
       },
       {
         "actor": "Jonathan Rhodes",
@@ -27761,6 +27861,11 @@
         "actor": "Elizabeth Olsen",
         "actorPhoto": "/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg",
         "character": "Wanda Maximoff / Scarlet Witch (archive footage) (uncredited) / Wanda Maximoff / The Scarlet Witch (uncredited)"
+      },
+      {
+        "actor": "Diane Morgan",
+        "actorPhoto": "/46Mdcr9ycOaLCKApoj101Cx1c1S.jpg",
+        "character": "Handler"
       },
       {
         "actor": "Nicola Alexis",
@@ -27869,7 +27974,7 @@
       },
       {
         "actor": "Jennifer Connelly",
-        "actorPhoto": "/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg",
+        "actorPhoto": "/wdmcJagSRJ65AuJ4IUCzuHAdvgy.jpg",
         "character": "D.E.E.D.E.E. (voice)"
       },
       {
@@ -27945,16 +28050,21 @@
     "posterTint": "#461e23",
     "overviewEn": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
     "overviewAr": "بينما يواصل \"بيتر باركر\" حماية المدينة بصفته \"الرجل العنكبوت\" في عالمٍ لم يعد يتذكره أحد، يجد نفسه وحيدًا وهو يشاهد أصدقاءه القدامى يمضون في حياتهم من دونه. ومع تصاعد الضغوط، يبدأ بالتغير بطريقة قد تعجز قواه عن كبحها. لكن هذا التحول قد يكون أمله الوحيد لمواجهة تهديدٍ غامض وخطير يلوح في الأفق، عدو يمتلك قوة مرعبة لا يستطيع أحد حتى رؤيته، ويهدد المدينة وكل من يهتم \"بيتر\" لأمرهم.",
-    "providers": {},
+    "providers": {
+      "US": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
     "providersGlobal": [
       "Netflix",
       "HBO Max"
     ],
     "imdbId": "tt22084616",
-    "rtScore": 90,
-    "metacritic": 66,
-    "tmdbRating": 8.41,
-    "tmdbVotes": 7697,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 8.395,
+    "tmdbVotes": 8019,
     "trailerKey": "P3uI5sLosKU",
     "videos": [
       {
@@ -28554,20 +28664,20 @@
       }
     ],
     "posters": [
-      "/ghF1JYv7P5BgWHYfq9dqhqqNfz8.jpg",
-      "/dswjf9LMu2DAffcvTBzqYK3pu10.jpg",
       "/6RZeNvMy2IBjk9SgpAeecakv6tm.jpg",
-      "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "/ghF1JYv7P5BgWHYfq9dqhqqNfz8.jpg",
       "/yxOxOBxspl3NgC676W62G02g1cR.jpg",
+      "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "/dswjf9LMu2DAffcvTBzqYK3pu10.jpg",
       "/37PERiF0BA36UfQLLoLQ8Ui9ME7.jpg",
       "/tF1CrnAUIlDhFWjXpzb0rhQ9pLb.jpg",
       "/x19dchU8e38vQfW4epzOsQNLuZ2.jpg"
     ],
-    "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+    "backdrop": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
     "cast": [
       {
         "actor": "Tom Holland",
-        "actorPhoto": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg",
+        "actorPhoto": "/5OK84Wn1bIEIThFKcVoaN087mLj.jpg",
         "character": "Peter Parker / Spider-Man"
       },
       {
@@ -28592,7 +28702,7 @@
       },
       {
         "actor": "Jon Bernthal",
-        "actorPhoto": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg",
+        "actorPhoto": "/iair2HP4SDBVYNL0YOniyIq4UsZ.jpg",
         "character": "Frank Castle / Punisher"
       },
       {
@@ -28677,12 +28787,12 @@
       },
       {
         "actor": "Ethan Sokontwe",
-        "actorPhoto": null,
+        "actorPhoto": "/mPmYinxXFPLViCMJRBQYuRgRmY0.jpg",
         "character": "Scooter Kid"
       },
       {
         "actor": "Tariyé Peterside",
-        "actorPhoto": null,
+        "actorPhoto": "/hI90fjjjNtvNwQzMERxVD59TuMG.jpg",
         "character": "Tour Bus Guide"
       },
       {
@@ -28702,7 +28812,7 @@
       },
       {
         "actor": "Marc Small",
-        "actorPhoto": null,
+        "actorPhoto": "/eUzdc2t5lcyTksQSFxIAuyEWJWg.jpg",
         "character": "DODC Box Agent"
       },
       {
@@ -28717,7 +28827,7 @@
       },
       {
         "actor": "Lieve Carchon",
-        "actorPhoto": null,
+        "actorPhoto": "/zUqgTEfmLh8PknEkEtK3o29GwhC.jpg",
         "character": "Bathhouse Attendant"
       },
       {
@@ -28732,7 +28842,7 @@
       },
       {
         "actor": "Camila López",
-        "actorPhoto": null,
+        "actorPhoto": "/lRvLsjbOnqCB2Fe4PrFWsU5nFhy.jpg",
         "character": "Bodega Clerk"
       },
       {
@@ -28770,7 +28880,7 @@
       "Destin Daniel Cretton"
     ],
     "authorPhotos": [
-      "/s8uAUG9egZlRIU0PKNkTkIz9E6g.jpg"
+      "/wtA2EtkvCyxu4oWECzqAF7G8IZH.jpg"
     ],
     "authorRole": "director",
     "genres": [
@@ -28790,6 +28900,9 @@
     "overviewEn": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
     "overviewAr": "يتعرض مراهق خجول للدغة عنكبوت معدل وراثيًا، فيستغل قدراته الجديدة الشبيهة بالعنكبوت لمحاربة الظلم كبطل خارق مقنع.",
     "providers": {
+      "OM": [
+        "TOD"
+      ],
       "AE": [
         "STARZPLAY",
         "Shahid VIP",
@@ -28797,7 +28910,8 @@
       ],
       "SA": [
         "STARZPLAY",
-        "Shahid VIP"
+        "Shahid VIP",
+        "TOD"
       ],
       "KW": [
         "TOD"
@@ -28838,10 +28952,10 @@
       "TOD"
     ],
     "imdbId": "tt0145487",
-    "rtScore": 90,
-    "metacritic": 73,
-    "tmdbRating": 7.365,
-    "tmdbVotes": 21986,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.366,
+    "tmdbVotes": 22067,
     "trailerKey": "t06RUxPbp_c",
     "videos": [
       {
@@ -28880,7 +28994,7 @@
     "cast": [
       {
         "actor": "Tobey Maguire",
-        "actorPhoto": "/s6PwSvq6gC7PGEjIku69tPbvR8M.jpg",
+        "actorPhoto": "/kOJelnLSb89SeivbOCt1l94Hz2d.jpg",
         "character": "Spider-Man / Peter Parker"
       },
       {
@@ -28940,7 +29054,7 @@
       },
       {
         "actor": "Ron Perkins",
-        "actorPhoto": "/ld3OJ0WpMv0Rcml59WuVzKoQWaB.jpg",
+        "actorPhoto": null,
         "character": "Dr. Mendel Stromm"
       },
       {
@@ -29155,10 +29269,10 @@
       "TOD"
     ],
     "imdbId": "tt0316654",
-    "rtScore": 93,
-    "metacritic": 83,
-    "tmdbRating": 7.345,
-    "tmdbVotes": 17381,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.344,
+    "tmdbVotes": 17442,
     "trailerKey": "CA5vsCnLm34",
     "videos": [
       {
@@ -29190,7 +29304,7 @@
     "cast": [
       {
         "actor": "Tobey Maguire",
-        "actorPhoto": "/s6PwSvq6gC7PGEjIku69tPbvR8M.jpg",
+        "actorPhoto": "/kOJelnLSb89SeivbOCt1l94Hz2d.jpg",
         "character": "Spider-Man / Peter Parker"
       },
       {
@@ -29360,7 +29474,7 @@
       },
       {
         "actor": "Joanne Baron",
-        "actorPhoto": "/cd9dbkbTcDTtFWli2YrkYMgiwGU.jpg",
+        "actorPhoto": "/cNWZmV2CnOy3eA4TJY9tNqlqhO4.jpg",
         "character": "Skeptical Scientist"
       },
       {
@@ -29387,11 +29501,6 @@
         "actor": "Donnell Rawlings",
         "actorPhoto": "/aX3heIwidVKia6xjqib6pPsjzkY.jpg",
         "character": "Pizza \"Heist\" Witness"
-      },
-      {
-        "actor": "Dan Callahan",
-        "actorPhoto": "/anDbPDbFeftVrnlirB3VQVfwsYT.jpg",
-        "character": "'Jack'"
       }
     ],
     "authors": [
@@ -29414,7 +29523,7 @@
     "runtimeMin": 139,
     "episodes": [],
     "posterPath": "/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg",
-    "posterTint": "#4c4843",
+    "posterTint": "#4b4844",
     "overviewEn": "Peter Parker finally has the girl of his dreams, Mary Jane Watson, and New York City is in the throes of Spider-mania! But when a strange alien symbiote turns Spider-Man's suit black, his darkest demons come to light changing Spider-Man inside as well as out. Spider-Man is in for the fight of his life against a lethal mix of villains - the deadly Sandman, Venom, and the New Goblin - as well as the enemy within himself.",
     "overviewAr": "كيانٌ أسود غريب من عالمٍ آخر يرتبط ببيتر باركر، مُسبباً له اضطراباً داخلياً بينما يُواجه أشراراً جدداً، وإغراءات، ورغبةً في الانتقام.",
     "providers": {
@@ -29466,10 +29575,10 @@
       "TOD"
     ],
     "imdbId": "tt0413300",
-    "rtScore": 62,
-    "metacritic": 59,
-    "tmdbRating": 6.491,
-    "tmdbVotes": 16169,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.49,
+    "tmdbVotes": 16225,
     "trailerKey": "e5wUilOeOmg",
     "videos": [
       {
@@ -29522,7 +29631,7 @@
     "cast": [
       {
         "actor": "Tobey Maguire",
-        "actorPhoto": "/s6PwSvq6gC7PGEjIku69tPbvR8M.jpg",
+        "actorPhoto": "/kOJelnLSb89SeivbOCt1l94Hz2d.jpg",
         "character": "Spider-Man / Peter Parker"
       },
       {
@@ -29794,10 +29903,10 @@
       "TOD"
     ],
     "imdbId": "tt0948470",
-    "rtScore": 71,
-    "metacritic": 66,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 6.769,
-    "tmdbVotes": 19515,
+    "tmdbVotes": 19576,
     "trailerKey": "WLxul0Vzuhk",
     "videos": [
       {
@@ -29850,7 +29959,7 @@
     "cast": [
       {
         "actor": "Andrew Garfield",
-        "actorPhoto": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg",
+        "actorPhoto": "/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg",
         "character": "Spider-Man / Peter Parker"
       },
       {
@@ -30126,10 +30235,10 @@
       "TOD"
     ],
     "imdbId": "tt1872181",
-    "rtScore": 51,
-    "metacritic": 53,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 6.568,
-    "tmdbVotes": 15103,
+    "tmdbVotes": 15168,
     "trailerKey": "DlM2CWNTQ84",
     "videos": [
       {
@@ -30210,7 +30319,7 @@
     "cast": [
       {
         "actor": "Andrew Garfield",
-        "actorPhoto": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg",
+        "actorPhoto": "/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg",
         "character": "Spider-Man / Peter Parker"
       },
       {
@@ -30449,7 +30558,7 @@
     "runtimeMin": 117,
     "episodes": [],
     "posterPath": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
-    "posterTint": "#647d99",
+    "posterTint": "#647c99",
     "overviewEn": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
     "overviewAr": "يعيش مايلز موراليس حياة طبيعية كمراهق في نيويورك، إلى أن يتعرض للدغة عنكبوت تمنحه قدرات خارقة وتغير حياته بالكامل. وبينما يحاول مايلز فهم قواه الجديدة والتكيف مع هويته كبطل خارق، يكتشف وجود عوالم موازية يصل منها عدد من نسخ سبايدرمان المختلفة إلى عالمه. يجد مايلز نفسه وسط مهمة لإنقاذ المدينة وإعادة التوازن بين العوالم، ويتعلم من أبطال العنكبوت الآخرين كيفية التحكم في قدراته وتحمل مسؤولية أن يصبح سبايدرمان.",
     "providers": {
@@ -30496,10 +30605,10 @@
       "TOD"
     ],
     "imdbId": "tt4633694",
-    "rtScore": 97,
-    "metacritic": 87,
-    "tmdbRating": 8.4,
-    "tmdbVotes": 18469,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 8.404,
+    "tmdbVotes": 18545,
     "trailerKey": "tg52up16eq0",
     "videos": [
       {
@@ -30614,7 +30723,7 @@
       },
       {
         "actor": "Kathryn Hahn",
-        "actorPhoto": "/9sVllAKfEls3SJD3GoPm2JEZoa5.jpg",
+        "actorPhoto": "/dh6MQiVHCnH3YS12ZjcI75FDFJK.jpg",
         "character": "Doc Ock (voice)"
       },
       {
@@ -30762,9 +30871,9 @@
     "releaseDate": "2023-05-31",
     "runtimeMin": 140,
     "episodes": [],
-    "posterPath": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
-    "posterTint": "#7f4545",
-    "overviewEn": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+    "posterPath": "/b0h6oQPbfGIE4xohgl0Y4mAoYVk.jpg",
+    "posterTint": "#844a4a",
+    "overviewEn": "After reuniting with Gwen Stacy, Brooklyn's full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
     "overviewAr": "يواصل مايلز موراليس رحلته كبطل خارق بعد أن اعتاد على حياته الجديدة كسبايدرمان، لكنه يجد نفسه أمام مغامرة تتجاوز عالمه عندما تفتح أمامه بوابات تقوده إلى أكوان موازية. يلتقي مايلز بعدد كبير من نسخ سبايدرمان من عوالم مختلفة، من بينهم غوين ستايسي، وينضم إلى مجموعة من أبطال العنكبوت الذين يحمون توازن الأكوان. ومع اكتشافه أن هناك أحداثًا مأساوية تبدو مرتبطة بمصير كل سبايدرمان، يحاول مايلز تحدي القواعد وإنقاذ الأشخاص الذين يحبهم، ليجد نفسه في مواجهة صراع يهدد بتغيير مصير الأكوان المتعددة.",
     "providers": {
       "US": [
@@ -30783,10 +30892,10 @@
       "HBO Max"
     ],
     "imdbId": "tt9362722",
-    "rtScore": 95,
-    "metacritic": 86,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 8.344,
-    "tmdbVotes": 9721,
+    "tmdbVotes": 9795,
     "trailerKey": "yFrxzaBLDQM",
     "videos": [
       {
@@ -31123,11 +31232,11 @@
       "/uc5U4GCZu9Z2Zb3yqk5fZfLwawR.jpg",
       "/igFOJA8TY1K7l8KwSq75yXK8N6L.jpg",
       "/gtngzBAmyHMCV2rMCqE2WHd0KDJ.jpg",
-      "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
       "/okQzkB2VtM1HZU8oqPL4boeSiGi.jpg",
       "/zknrogDlwcmaz3yHkA3yEhy005t.jpg",
       "/2DAlwQVzW89uFBtLiW52M5mAGXR.jpg",
-      "/jN1tz3Z10gUOdb11iPwQd6JBlms.jpg"
+      "/jN1tz3Z10gUOdb11iPwQd6JBlms.jpg",
+      "/wIOZhUPVIrfxxK10YUqeubSbPbK.jpg"
     ],
     "backdrop": "/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
     "cast": [
@@ -31248,7 +31357,7 @@
       },
       {
         "actor": "Kathryn Hahn",
-        "actorPhoto": "/9sVllAKfEls3SJD3GoPm2JEZoa5.jpg",
+        "actorPhoto": "/dh6MQiVHCnH3YS12ZjcI75FDFJK.jpg",
         "character": "Doc Ock (voice)"
       },
       {
@@ -31338,7 +31447,7 @@
       },
       {
         "actor": "Tobey Maguire",
-        "actorPhoto": "/s6PwSvq6gC7PGEjIku69tPbvR8M.jpg",
+        "actorPhoto": "/kOJelnLSb89SeivbOCt1l94Hz2d.jpg",
         "character": "Peter Parker / Spider-Man (archive footage) (uncredited)"
       },
       {
@@ -31348,7 +31457,7 @@
       },
       {
         "actor": "Andrew Garfield",
-        "actorPhoto": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg",
+        "actorPhoto": "/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg",
         "character": "Peter Parker / Spider-Man (archive footage) (uncredited)"
       }
     ],
@@ -31425,8 +31534,8 @@
       "/7j03O1XEdvYUxN2oWXOxjEJicwN.jpg",
       "/tAkHkJlNwDa5My9WMcIX93schqi.jpg",
       "/46bNLJbgzffVEY3BHDeuCQ1jW4z.jpg",
-      "/oGw4Ynq9pOuz27qMwhUQ5bsirbm.jpg",
-      "/gVsZ1O1LWJH4fzKCDb1VeuluYcZ.jpg"
+      "/gVsZ1O1LWJH4fzKCDb1VeuluYcZ.jpg",
+      "/tDNFKKSWHao7cKYWPstCgoBSyJ6.jpg"
     ],
     "backdrop": "/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
     "cast": [
@@ -31656,8 +31765,8 @@
     "imdbId": "tt30460310",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.248,
-    "tmdbVotes": 977,
+    "tmdbRating": 8.22,
+    "tmdbVotes": 1002,
     "trailerKey": "e5QW457407U",
     "videos": [
       {
@@ -32123,7 +32232,7 @@
     "runtimeMin": 112,
     "episodes": [],
     "posterPath": "/2uNW4WbgBXL25BAbXGLnLqX71Sw.jpg",
-    "posterTint": "#272a32",
+    "posterTint": "#262a33",
     "overviewEn": "Investigative journalist Eddie Brock attempts a comeback following a scandal, but accidentally becomes the host of Venom, a violent, super powerful alien symbiote. Soon, he must rely on his newfound powers to protect the world from a shadowy organization looking for a symbiote of their own.",
     "overviewAr": "عندما يستحوذ إدي بروك على قوه خارقه من السمبيود، سيكون عليه أن يطلق سراح - فينوم -  من أجل إنقاذ حياته.",
     "providers": {
@@ -32134,7 +32243,8 @@
       ],
       "SA": [
         "STARZPLAY",
-        "Shahid VIP"
+        "Shahid VIP",
+        "TOD"
       ],
       "KW": [
         "TOD"
@@ -32157,7 +32267,6 @@
       ],
       "US": [
         "Disney Plus",
-        "fuboTV",
         "YouTube TV"
       ]
     },
@@ -32172,10 +32281,10 @@
       "TOD"
     ],
     "imdbId": "tt1270797",
-    "rtScore": 31,
-    "metacritic": 35,
-    "tmdbRating": 6.818,
-    "tmdbVotes": 17934,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.816,
+    "tmdbVotes": 17993,
     "trailerKey": "xLCn88bfW1o",
     "videos": [
       {
@@ -32238,7 +32347,7 @@
       },
       {
         "actor": "Riz Ahmed",
-        "actorPhoto": "/1uP9RaX7BGVx7XGTEmwObBJJzsC.jpg",
+        "actorPhoto": "/iA0Nstny5ZUeYQ5dkKS1bonDuyj.jpg",
         "character": "Carlton Drake / Riot"
       },
       {
@@ -32432,11 +32541,6 @@
         "character": "Dapper Dog Walker"
       },
       {
-        "actor": "Ron Cephas Jones",
-        "actorPhoto": "/lT5Jl1jgZVPWZdEeFHGN1G0Yc9A.jpg",
-        "character": "Jack"
-      },
-      {
         "actor": "Shameik Moore",
         "actorPhoto": "/ovUKfVOwJ7CadEHaG3NDsfA5xRq.jpg",
         "character": "Miles Morales / Spider-Man (voice) (uncredited)"
@@ -32475,7 +32579,8 @@
         "TOD"
       ],
       "SA": [
-        "Shahid VIP"
+        "Shahid VIP",
+        "TOD"
       ],
       "KW": [
         "TOD"
@@ -32513,10 +32618,10 @@
       "TOD"
     ],
     "imdbId": "tt7097896",
-    "rtScore": 58,
-    "metacritic": 49,
-    "tmdbRating": 6.711,
-    "tmdbVotes": 11669,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.708,
+    "tmdbVotes": 11710,
     "trailerKey": "GVwq2HlKYpE",
     "videos": [
       {
@@ -32788,7 +32893,7 @@
       },
       {
         "actor": "Tom Holland",
-        "actorPhoto": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg",
+        "actorPhoto": "/5OK84Wn1bIEIThFKcVoaN087mLj.jpg",
         "character": "Peter Parker / Spider-Man (uncredited)"
       }
     ],
@@ -32848,10 +32953,10 @@
       "TOD"
     ],
     "imdbId": "tt16366836",
-    "rtScore": 40,
-    "metacritic": 41,
-    "tmdbRating": 6.655,
-    "tmdbVotes": 4755,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.653,
+    "tmdbVotes": 4787,
     "trailerKey": "FKBN1qAzW3s",
     "videos": [
       {
@@ -33113,11 +33218,6 @@
         "character": "Driver (uncredited)"
       },
       {
-        "actor": "Agung Bagus",
-        "actorPhoto": "/iVD3sXOTrpvH8EbajI3gPTtEAJt.jpg",
-        "character": "Gangster Members (uncredited)"
-      },
-      {
         "actor": "Aliah Scott",
         "actorPhoto": "/aFMNeyy1joAZR6NsI1fDlWeuCXl.jpg",
         "character": "Cocktail Waiterss"
@@ -33181,10 +33281,10 @@
       "TOD"
     ],
     "imdbId": "tt5108870",
-    "rtScore": 15,
-    "metacritic": 35,
-    "tmdbRating": 5.883,
-    "tmdbVotes": 5128,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.879,
+    "tmdbVotes": 5141,
     "trailerKey": "wG2TjtueeSU",
     "videos": [
       {
@@ -33438,7 +33538,7 @@
     "runtimeMin": 117,
     "episodes": [],
     "posterPath": "/rULWuutDcN5NvtiZi4FRPzRYWSh.jpg",
-    "posterTint": "#472929",
+    "posterTint": "#482829",
     "overviewEn": "Forced to confront revelations about her past, paramedic Cassandra Webb forges a relationship with three young women destined for powerful futures...if they can all survive a deadly present.",
     "overviewAr": "قصة أصل العراف المعروف باسم مدام ويب ، الذي تسمح لها قدراته النفسية برؤية عالم العنكبوت.",
     "providers": {
@@ -33478,10 +33578,10 @@
       "TOD"
     ],
     "imdbId": "tt11057302",
-    "rtScore": 10,
-    "metacritic": 26,
-    "tmdbRating": 5.23,
-    "tmdbVotes": 2805,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.223,
+    "tmdbVotes": 2822,
     "trailerKey": "s_76M4c4LTo",
     "videos": [
       {
@@ -33597,7 +33697,7 @@
     "cast": [
       {
         "actor": "Dakota Johnson",
-        "actorPhoto": "/bSfVBJ8S3F1MPpCmIWb8UJcUZGP.jpg",
+        "actorPhoto": "/qFek0KqpaPV5mVyHHNfAapDE9Tj.jpg",
         "character": "Cassandra Webb"
       },
       {
@@ -33811,10 +33911,10 @@
       "TOD"
     ],
     "imdbId": "tt8790086",
-    "rtScore": 15,
-    "metacritic": 35,
-    "tmdbRating": 6.4,
-    "tmdbVotes": 2645,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.385,
+    "tmdbVotes": 2659,
     "trailerKey": "hR1-ihzff3I",
     "videos": [
       {
@@ -34199,10 +34299,10 @@
       "Disney+"
     ],
     "imdbId": "tt0120667",
-    "rtScore": 28,
-    "metacritic": 40,
-    "tmdbRating": 5.817,
-    "tmdbVotes": 10432,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.815,
+    "tmdbVotes": 10462,
     "trailerKey": "QIx2jkXYu34",
     "videos": [
       {
@@ -34466,10 +34566,10 @@
       "Disney+"
     ],
     "imdbId": "tt0486576",
-    "rtScore": 37,
-    "metacritic": 45,
-    "tmdbRating": 5.641,
-    "tmdbVotes": 8752,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.64,
+    "tmdbVotes": 8781,
     "trailerKey": "7whodtti908",
     "videos": [
       {
@@ -34514,7 +34614,7 @@
       {
         "actor": "Jessica Alba",
         "actorPhoto": "/hPoy6FRfiCIxguX3w2CoBbDoaEV.jpg",
-        "character": "Sue Richards"
+        "character": "Sue Storm"
       },
       {
         "actor": "Chris Evans",
@@ -34742,10 +34842,10 @@
       "Disney+"
     ],
     "imdbId": "tt1502712",
-    "rtScore": 9,
-    "metacritic": 27,
-    "tmdbRating": 4.433,
-    "tmdbVotes": 6674,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 4.43,
+    "tmdbVotes": 6693,
     "trailerKey": "AAgnQdiZFsQ",
     "videos": [
       {
@@ -35095,7 +35195,7 @@
       }
     ],
     "posterPath": "/QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
-    "posterTint": "#261412",
+    "posterTint": "#251412",
     "overviewEn": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil.",
     "overviewAr": "فاقدًا لبصره منذ الصّغر، يحارب \"مات موردوك\" الظلم في حي \"هيلز كيتشن\" في نيويورك كمحامٍ نهارًا وكبطل عظيم معروف بـ \"ديرديفيل\" ليلًا.",
     "providers": {
@@ -35112,8 +35212,8 @@
     "imdbId": "tt3322312",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.172,
-    "tmdbVotes": 5569,
+    "tmdbRating": 8.173,
+    "tmdbVotes": 5594,
     "trailerKey": "jAy6NJ_D5vU",
     "videos": [
       {
@@ -35168,12 +35268,12 @@
     ],
     "posters": [
       "/QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
+      "/mFg28Xslo8sMMRft7gxqVudCwkj.jpg",
       "/u6tICVagGwukuFPr0qBUwOqCKSn.jpg",
       "/c4lulIeTZxPh4xqOcUNH5qlZVpx.jpg",
-      "/mFg28Xslo8sMMRft7gxqVudCwkj.jpg",
+      "/5ND7iEoiDEaKBdE6ol5f9ovAM9v.jpg",
       "/ig5sp7GzfQZw2dXgrM8OXUpOPri.jpg",
       "/2qfaHJaodEbMmj9GXMvj84mbpy3.jpg",
-      "/bxrqfVMWJjca3IqRofG4IQiBYS.jpg",
       "/hQQ9an4J1m3rQldfYRalxWNFWAD.jpg"
     ],
     "backdrop": "/pPALpad1Fh14g7ejyQjqKzlhrBw.jpg",
@@ -35185,7 +35285,7 @@
       },
       {
         "actor": "Deborah Ann Woll",
-        "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
+        "actorPhoto": "/e3gDBWyiGVeSQbVr66KGKC7PSkM.jpg",
         "character": "Karen Page"
       },
       {
@@ -35215,7 +35315,7 @@
       },
       {
         "actor": "Toby Leonard Moore",
-        "actorPhoto": "/7GiM5k3T7QfvOOuXvrjNqduhIK4.jpg",
+        "actorPhoto": "/hR3vkEjSymdt23NYfcO2axUFMe1.jpg",
         "character": "James Wesley"
       },
       {
@@ -35270,7 +35370,7 @@
       },
       {
         "actor": "Adriane Lenox",
-        "actorPhoto": "/6uwcIdXFMCZntOxpEjiNOZfYbDv.jpg",
+        "actorPhoto": "/wStRkJS1gGidy1noEF8Cfy17fuZ.jpg",
         "character": "Doris Urich"
       },
       {
@@ -35808,8 +35908,8 @@
     "imdbId": "tt2357547",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.464,
-    "tmdbVotes": 2811,
+    "tmdbRating": 7.465,
+    "tmdbVotes": 2822,
     "trailerKey": "nWHUjuJ8zxE",
     "videos": [
       {
@@ -35905,7 +36005,7 @@
       },
       {
         "actor": "Colby Minifie",
-        "actorPhoto": "/56FVZRFdctYhZI8zHNbegkKMwl3.jpg",
+        "actorPhoto": "/h7c33XRHOdOLIh6bzNZFs5gts2R.jpg",
         "character": "Robyn"
       },
       {
@@ -36045,7 +36145,7 @@
       },
       {
         "actor": "Birkett Turton",
-        "actorPhoto": "/dsmW4TgzKUcLpWyE3hhZ8POmjS2.jpg",
+        "actorPhoto": "/41fxaJZVXCE14oFxLkweIcuF5sD.jpg",
         "character": "Holden"
       },
       {
@@ -36465,7 +36565,7 @@
       }
     ],
     "posterPath": "/QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
-    "posterTint": "#261412",
+    "posterTint": "#251412",
     "overviewEn": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil.",
     "overviewAr": "فاقدًا لبصره منذ الصّغر، يحارب \"مات موردوك\" الظلم في حي \"هيلز كيتشن\" في نيويورك كمحامٍ نهارًا وكبطل عظيم معروف بـ \"ديرديفيل\" ليلًا.",
     "providers": {
@@ -36482,8 +36582,8 @@
     "imdbId": "tt3322312",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.172,
-    "tmdbVotes": 5569,
+    "tmdbRating": 8.173,
+    "tmdbVotes": 5594,
     "trailerKey": "jAy6NJ_D5vU",
     "videos": [
       {
@@ -36538,12 +36638,12 @@
     ],
     "posters": [
       "/QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
+      "/mFg28Xslo8sMMRft7gxqVudCwkj.jpg",
       "/u6tICVagGwukuFPr0qBUwOqCKSn.jpg",
       "/c4lulIeTZxPh4xqOcUNH5qlZVpx.jpg",
-      "/mFg28Xslo8sMMRft7gxqVudCwkj.jpg",
+      "/5ND7iEoiDEaKBdE6ol5f9ovAM9v.jpg",
       "/ig5sp7GzfQZw2dXgrM8OXUpOPri.jpg",
       "/2qfaHJaodEbMmj9GXMvj84mbpy3.jpg",
-      "/bxrqfVMWJjca3IqRofG4IQiBYS.jpg",
       "/hQQ9an4J1m3rQldfYRalxWNFWAD.jpg"
     ],
     "backdrop": "/pPALpad1Fh14g7ejyQjqKzlhrBw.jpg",
@@ -36555,7 +36655,7 @@
       },
       {
         "actor": "Deborah Ann Woll",
-        "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
+        "actorPhoto": "/e3gDBWyiGVeSQbVr66KGKC7PSkM.jpg",
         "character": "Karen Page"
       },
       {
@@ -36565,7 +36665,7 @@
       },
       {
         "actor": "Jon Bernthal",
-        "actorPhoto": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg",
+        "actorPhoto": "/iair2HP4SDBVYNL0YOniyIq4UsZ.jpg",
         "character": "Frank Castle / Punisher"
       },
       {
@@ -36940,7 +37040,7 @@
       },
       {
         "actor": "David L. Townsend",
-        "actorPhoto": "/l1Gn3hUFn5pLNB41KLlpB3UZSEk.jpg",
+        "actorPhoto": "/ma9uOzptk7IfT1GfEEmz1SmTDDK.jpg",
         "character": "Waiter"
       },
       {
@@ -37178,8 +37278,8 @@
     "imdbId": "tt3322314",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.899,
-    "tmdbVotes": 2164,
+    "tmdbRating": 6.9,
+    "tmdbVotes": 2176,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -37824,8 +37924,8 @@
     "imdbId": "tt3322310",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.492,
-    "tmdbVotes": 2820,
+    "tmdbRating": 6.49,
+    "tmdbVotes": 2830,
     "trailerKey": "f9OKL5no-S0",
     "videos": [
       {
@@ -37909,7 +38009,7 @@
       },
       {
         "actor": "Clifton Davis",
-        "actorPhoto": "/4MGjuTMpRmHPJUDzX81ycKxQzNn.jpg",
+        "actorPhoto": "/38Ya9rTzGrM5Yo9Ew72QQUSPzC2.jpg",
         "character": "Lawrence Wilkins"
       },
       {
@@ -38412,8 +38512,8 @@
     "imdbId": "tt4230076",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.025,
-    "tmdbVotes": 1792,
+    "tmdbRating": 7.02,
+    "tmdbVotes": 1798,
     "trailerKey": "MAbjq7ydKDI",
     "videos": [
       {
@@ -38534,7 +38634,7 @@
       },
       {
         "actor": "Deborah Ann Woll",
-        "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
+        "actorPhoto": "/e3gDBWyiGVeSQbVr66KGKC7PSkM.jpg",
         "character": "Karen Page"
       },
       {
@@ -38739,7 +38839,7 @@
       },
       {
         "actor": "Brandon Morris",
-        "actorPhoto": "/eRQkcibCXrTeTxU6d2cvhW7BXSl.jpg",
+        "actorPhoto": "/A9JuOmFaiyhXGNeJOw81ZgmLSNY.jpg",
         "character": "Cop #1"
       },
       {
@@ -38889,8 +38989,8 @@
     "imdbId": "tt5675620",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.156,
-    "tmdbVotes": 3491,
+    "tmdbRating": 8.152,
+    "tmdbVotes": 3518,
     "trailerKey": "sDp4AuNen0Y",
     "videos": [
       {
@@ -38915,7 +39015,7 @@
     "cast": [
       {
         "actor": "Jon Bernthal",
-        "actorPhoto": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg",
+        "actorPhoto": "/iair2HP4SDBVYNL0YOniyIq4UsZ.jpg",
         "character": "Frank Castle / Punisher"
       },
       {
@@ -38985,7 +39085,7 @@
       },
       {
         "actor": "Deborah Ann Woll",
-        "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
+        "actorPhoto": "/e3gDBWyiGVeSQbVr66KGKC7PSkM.jpg",
         "character": "Karen Page"
       },
       {
@@ -39180,12 +39280,12 @@
       },
       {
         "actor": "Quincy Chad",
-        "actorPhoto": "/aUXApnhutkhBUuoKW4o0g4C03GO.jpg",
+        "actorPhoto": "/tjBmFV9qPCzklvYOxCaJiaERXUM.jpg",
         "character": "Geiger"
       },
       {
         "actor": "Andrea Leigh",
-        "actorPhoto": "/3A3k25iiVTrVamPerRln3HRQRtN.jpg",
+        "actorPhoto": null,
         "character": "Carla"
       },
       {
@@ -39403,8 +39503,8 @@
     "imdbId": "tt2357547",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.464,
-    "tmdbVotes": 2811,
+    "tmdbRating": 7.465,
+    "tmdbVotes": 2822,
     "trailerKey": "nWHUjuJ8zxE",
     "videos": [
       {
@@ -39470,7 +39570,7 @@
       },
       {
         "actor": "Janet McTeer",
-        "actorPhoto": "/qOKAI6aunD4J5MXiwwomAhI3jI2.jpg",
+        "actorPhoto": "/3hpdKWwKi0a3bokZfTPeMKY4Jrr.jpg",
         "character": "Alisa Jones"
       },
       {
@@ -39635,7 +39735,7 @@
       },
       {
         "actor": "Keilly McQuail",
-        "actorPhoto": "/yzUNOVRzY3nMO19HaU3GqGwzigk.jpg",
+        "actorPhoto": "/tsfLJJfSd9yziM83HM9XmxRpzGm.jpg",
         "character": "Nutty Woman"
       },
       {
@@ -40077,8 +40177,8 @@
     "imdbId": "tt3322314",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.899,
-    "tmdbVotes": 2164,
+    "tmdbRating": 6.9,
+    "tmdbVotes": 2176,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -40230,7 +40330,7 @@
       },
       {
         "actor": "Truck Hudson",
-        "actorPhoto": "/sstA0AQaj1pVxIl8I8yIHF7vFPG.jpg",
+        "actorPhoto": null,
         "character": "Goon Three"
       },
       {
@@ -40430,7 +40530,7 @@
       },
       {
         "actor": "Stephanie Berry",
-        "actorPhoto": "/wFLrNH4xoW13W1IXgqDNhqM6OlU.jpg",
+        "actorPhoto": null,
         "character": "Older Woman"
       },
       {
@@ -40702,8 +40802,8 @@
     "imdbId": "tt3322310",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.492,
-    "tmdbVotes": 2820,
+    "tmdbRating": 6.49,
+    "tmdbVotes": 2830,
     "trailerKey": "f9OKL5no-S0",
     "videos": [
       {
@@ -41213,7 +41313,7 @@
       }
     ],
     "posterPath": "/QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
-    "posterTint": "#261412",
+    "posterTint": "#251412",
     "overviewEn": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil.",
     "overviewAr": "فاقدًا لبصره منذ الصّغر، يحارب \"مات موردوك\" الظلم في حي \"هيلز كيتشن\" في نيويورك كمحامٍ نهارًا وكبطل عظيم معروف بـ \"ديرديفيل\" ليلًا.",
     "providers": {
@@ -41230,8 +41330,8 @@
     "imdbId": "tt3322312",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.172,
-    "tmdbVotes": 5569,
+    "tmdbRating": 8.173,
+    "tmdbVotes": 5594,
     "trailerKey": "jAy6NJ_D5vU",
     "videos": [
       {
@@ -41286,12 +41386,12 @@
     ],
     "posters": [
       "/QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
+      "/mFg28Xslo8sMMRft7gxqVudCwkj.jpg",
       "/u6tICVagGwukuFPr0qBUwOqCKSn.jpg",
       "/c4lulIeTZxPh4xqOcUNH5qlZVpx.jpg",
-      "/mFg28Xslo8sMMRft7gxqVudCwkj.jpg",
+      "/5ND7iEoiDEaKBdE6ol5f9ovAM9v.jpg",
       "/ig5sp7GzfQZw2dXgrM8OXUpOPri.jpg",
       "/2qfaHJaodEbMmj9GXMvj84mbpy3.jpg",
-      "/bxrqfVMWJjca3IqRofG4IQiBYS.jpg",
       "/hQQ9an4J1m3rQldfYRalxWNFWAD.jpg"
     ],
     "backdrop": "/pPALpad1Fh14g7ejyQjqKzlhrBw.jpg",
@@ -41303,7 +41403,7 @@
       },
       {
         "actor": "Deborah Ann Woll",
-        "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
+        "actorPhoto": "/e3gDBWyiGVeSQbVr66KGKC7PSkM.jpg",
         "character": "Karen Page"
       },
       {
@@ -41926,8 +42026,8 @@
     "imdbId": "tt5675620",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.156,
-    "tmdbVotes": 3491,
+    "tmdbRating": 8.152,
+    "tmdbVotes": 3518,
     "trailerKey": "sDp4AuNen0Y",
     "videos": [
       {
@@ -41952,7 +42052,7 @@
     "cast": [
       {
         "actor": "Jon Bernthal",
-        "actorPhoto": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg",
+        "actorPhoto": "/iair2HP4SDBVYNL0YOniyIq4UsZ.jpg",
         "character": "Frank Castle / Punisher"
       },
       {
@@ -42007,7 +42107,7 @@
       },
       {
         "actor": "Todd Alan Crain",
-        "actorPhoto": "/tdXXHdcNry1dLmNhZlUDkDtQYic.jpg",
+        "actorPhoto": "/lotsTvRR7xUkz7qfjy0M1lsBJYr.jpg",
         "character": "David Schultz"
       },
       {
@@ -42122,7 +42222,7 @@
       },
       {
         "actor": "Deborah Ann Woll",
-        "actorPhoto": "/btTnyvRLXOH0pz2SLBwyKbmnFhX.jpg",
+        "actorPhoto": "/e3gDBWyiGVeSQbVr66KGKC7PSkM.jpg",
         "character": "Karen Page"
       },
       {
@@ -42580,8 +42680,8 @@
     "imdbId": "tt2357547",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.464,
-    "tmdbVotes": 2811,
+    "tmdbRating": 7.465,
+    "tmdbVotes": 2822,
     "trailerKey": "nWHUjuJ8zxE",
     "videos": [
       {
@@ -43007,7 +43107,7 @@
       },
       {
         "actor": "Mateo Gómez",
-        "actorPhoto": "/zjTKPia0NsDw6PwkogR8bRxMx0n.jpg",
+        "actorPhoto": "/zX8nD67uuigMiE7itd2Th4hPGD3.jpg",
         "character": "Manuel Silva"
       },
       {
@@ -43165,10 +43265,10 @@
       "Apple TV"
     ],
     "imdbId": "tt1270798",
-    "rtScore": 86,
-    "metacritic": 65,
-    "tmdbRating": 7.31,
-    "tmdbVotes": 14183,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.308,
+    "tmdbVotes": 14223,
     "trailerKey": "2BAYQD_j6Xc",
     "videos": [
       {
@@ -43273,7 +43373,7 @@
       },
       {
         "actor": "Jennifer Lawrence",
-        "actorPhoto": "/6WTY6HjXMGxnHilJRVC3eLnu43F.jpg",
+        "actorPhoto": "/cIPgD3wEI3guK7H1HfcIkY7LtaE.jpg",
         "character": "Raven / Mystique"
       },
       {
@@ -43507,10 +43607,10 @@
       "Disney+"
     ],
     "imdbId": "tt0458525",
-    "rtScore": 37,
-    "metacritic": 40,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 6.303,
-    "tmdbVotes": 11816,
+    "tmdbVotes": 11852,
     "trailerKey": "8TQ-gD4UCmI",
     "videos": [
       {
@@ -43632,7 +43732,7 @@
       },
       {
         "actor": "Philip A. Patterson",
-        "actorPhoto": "/kPUlWbXC2rTtZhMGRMWjrbocG37.jpg",
+        "actorPhoto": null,
         "character": "Firing Squad Leader"
       },
       {
@@ -43781,10 +43881,10 @@
       "Disney+"
     ],
     "imdbId": "tt0120903",
-    "rtScore": 82,
-    "metacritic": 64,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 7.027,
-    "tmdbVotes": 12895,
+    "tmdbVotes": 12947,
     "trailerKey": "s4Wqw8tqgdM",
     "videos": [
       {
@@ -44061,10 +44161,10 @@
       "Disney+"
     ],
     "imdbId": "tt0290334",
-    "rtScore": 85,
-    "metacritic": 68,
-    "tmdbRating": 7,
-    "tmdbVotes": 11498,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.049,
+    "tmdbVotes": 11555,
     "trailerKey": "yVzqz_zpP20",
     "videos": [
       {
@@ -44344,17 +44444,18 @@
         "Disney Plus"
       ],
       "US": [
-        "Disney Plus"
+        "Disney Plus",
+        "fuboTV"
       ]
     },
     "providersGlobal": [
       "Disney+"
     ],
     "imdbId": "tt0376994",
-    "rtScore": 56,
-    "metacritic": 58,
-    "tmdbRating": 6.4,
-    "tmdbVotes": 10937,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.429,
+    "tmdbVotes": 10976,
     "trailerKey": "X8ozc_dQprk",
     "videos": [
       {
@@ -44414,7 +44515,7 @@
       },
       {
         "actor": "James Marsden",
-        "actorPhoto": "/lf7OnfKZnMgNh9b98764tqSocGK.jpg",
+        "actorPhoto": "/gmM9kCBzMeSGmkVXJGAkm25i9pe.jpg",
         "character": "Scott Summers / Cyclops"
       },
       {
@@ -44626,10 +44727,10 @@
       "HBO Max"
     ],
     "imdbId": "tt1430132",
-    "rtScore": 70,
-    "metacritic": 61,
-    "tmdbRating": 6.436,
-    "tmdbVotes": 10825,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.434,
+    "tmdbVotes": 10861,
     "trailerKey": "DwG56k6VGOE",
     "videos": [
       {
@@ -44650,12 +44751,12 @@
     "posters": [
       "/t2wVAcoRlKvEIVSbiYDb8d0QqqS.jpg",
       "/8lzmovtARDXnE7kTDOum02i6fXv.jpg",
-      "/xNi8daRmN4XY8rXHd4rwLbJf1cU.jpg",
-      "/kyH36VMtY98tAeYXr70aE1S6aF2.jpg",
       "/fvNIRADfDNihVNWx2JvBsaPYUow.jpg",
       "/c7qW9fYlgQkAZcusZVCdtwGNPds.jpg",
       "/9zvDWFdc22pzq0BMcEsQaakBgPj.jpg",
-      "/twM6SgptCD9NcCLwQckBHSiK7e.jpg"
+      "/twM6SgptCD9NcCLwQckBHSiK7e.jpg",
+      "/ulDEp8kxKFjtmpRXDym3t1fNzAe.jpg",
+      "/hYVajhy4a3yQaue2XgaVuj3AEbv.jpg"
     ],
     "backdrop": "/bEAQfLTykGg232kJogBlxRYaRqU.jpg",
     "cast": [
@@ -44905,10 +45006,10 @@
       "Disney+"
     ],
     "imdbId": "tt1877832",
-    "rtScore": 90,
-    "metacritic": 75,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 7.541,
-    "tmdbVotes": 17044,
+    "tmdbVotes": 17101,
     "trailerKey": "gsjtg7m1MMM",
     "videos": [
       {
@@ -44972,7 +45073,7 @@
       },
       {
         "actor": "Jennifer Lawrence",
-        "actorPhoto": "/6WTY6HjXMGxnHilJRVC3eLnu43F.jpg",
+        "actorPhoto": "/cIPgD3wEI3guK7H1HfcIkY7LtaE.jpg",
         "character": "Raven / Mystique"
       },
       {
@@ -45052,7 +45153,7 @@
       },
       {
         "actor": "James Marsden",
-        "actorPhoto": "/lf7OnfKZnMgNh9b98764tqSocGK.jpg",
+        "actorPhoto": "/gmM9kCBzMeSGmkVXJGAkm25i9pe.jpg",
         "character": "Scott Summers"
       },
       {
@@ -45107,7 +45208,7 @@
       },
       {
         "actor": "Gregg Lowe",
-        "actorPhoto": "/8LgzzDn7AIUXdgwVczyw8YhgEiq.jpg",
+        "actorPhoto": "/nGFFi4TThUkSls6mXUhkRlogLWS.jpg",
         "character": "Ink"
       },
       {
@@ -45191,10 +45292,10 @@
       "Disney+"
     ],
     "imdbId": "tt3385516",
-    "rtScore": 47,
-    "metacritic": 52,
-    "tmdbRating": 6.532,
-    "tmdbVotes": 14413,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.531,
+    "tmdbVotes": 14456,
     "trailerKey": "Jer8XjMrUB4",
     "videos": [
       {
@@ -45257,7 +45358,7 @@
       },
       {
         "actor": "Jennifer Lawrence",
-        "actorPhoto": "/6WTY6HjXMGxnHilJRVC3eLnu43F.jpg",
+        "actorPhoto": "/cIPgD3wEI3guK7H1HfcIkY7LtaE.jpg",
         "character": "Raven / Mystique"
       },
       {
@@ -45312,7 +45413,7 @@
       },
       {
         "actor": "Alexandra Shipp",
-        "actorPhoto": "/98AfO5NSqWnlhIxjSg08gGYdxUG.jpg",
+        "actorPhoto": "/gGAh9UDh3C94yZlxb1uBWH9jMmw.jpg",
         "character": "Ororo Munroe / Storm"
       },
       {
@@ -45332,7 +45433,7 @@
       },
       {
         "actor": "Rochelle Okoye",
-        "actorPhoto": "/jeIYs0OoYFXIYuwFu1VXFR4SsmZ.jpg",
+        "actorPhoto": "/9pN3iimR0UNZdGkeLYuiXOq2kMV.jpg",
         "character": "Horseman - Famine"
       },
       {
@@ -45499,10 +45600,10 @@
       "Disney+"
     ],
     "imdbId": "tt6565702",
-    "rtScore": 22,
-    "metacritic": 43,
-    "tmdbRating": 5.956,
-    "tmdbVotes": 7510,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.955,
+    "tmdbVotes": 7540,
     "trailerKey": "azvR__GRQic",
     "videos": [
       {
@@ -45580,7 +45681,7 @@
       },
       {
         "actor": "Alexandra Shipp",
-        "actorPhoto": "/98AfO5NSqWnlhIxjSg08gGYdxUG.jpg",
+        "actorPhoto": "/gGAh9UDh3C94yZlxb1uBWH9jMmw.jpg",
         "character": "Ororo Munroe / Storm"
       },
       {
@@ -45600,7 +45701,7 @@
       },
       {
         "actor": "Jennifer Lawrence",
-        "actorPhoto": "/6WTY6HjXMGxnHilJRVC3eLnu43F.jpg",
+        "actorPhoto": "/cIPgD3wEI3guK7H1HfcIkY7LtaE.jpg",
         "character": "Raven Darkholme / Mystique"
       },
       {
@@ -45610,7 +45711,7 @@
       },
       {
         "actor": "Ato Essandoh",
-        "actorPhoto": "/bXwpCbl2grM5UYv5l5DXMrqrlxp.jpg",
+        "actorPhoto": "/wfeKOEUN5KyZUgoyTM6lcIBuO3d.jpg",
         "character": "Jones"
       },
       {
@@ -45795,10 +45896,10 @@
       "Disney+"
     ],
     "imdbId": "tt1431045",
-    "rtScore": 85,
-    "metacritic": 65,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 7.625,
-    "tmdbVotes": 33850,
+    "tmdbVotes": 33943,
     "trailerKey": "9vN6DHB6bJc",
     "videos": [
       {
@@ -45934,7 +46035,7 @@
       },
       {
         "actor": "Style Dayne",
-        "actorPhoto": "/mTFwryyzG0elLpnwxJmYs4Ca3l9.jpg",
+        "actorPhoto": "/d96tnfghApK2a6ivd2fJfEzlrnc.jpg",
         "character": "Jeremy (Pizza Guy)"
       },
       {
@@ -45944,7 +46045,7 @@
       },
       {
         "actor": "Taylor Hickson",
-        "actorPhoto": "/klmOBCxnVWJ2mJg87nflYccJuHN.jpg",
+        "actorPhoto": "/grXxlfBgLeAh65vFq0wK3TXoni3.jpg",
         "character": "Meghan Orlovsky"
       },
       {
@@ -45954,7 +46055,7 @@
       },
       {
         "actor": "Naika Toussaint",
-        "actorPhoto": "/bggKxiJjUAOwbb5kYKfdWzbvvG5.jpg",
+        "actorPhoto": "/3ZQgQOmnucMZQb09qJsfXR6nhRv.jpg",
         "character": "Teen Girl #2"
       },
       {
@@ -46116,10 +46217,10 @@
       "HBO Max"
     ],
     "imdbId": "tt5463162",
-    "rtScore": 83,
-    "metacritic": 66,
-    "tmdbRating": 7.486,
-    "tmdbVotes": 20108,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.485,
+    "tmdbVotes": 20171,
     "trailerKey": "20bpjtCbCz0",
     "videos": [
       {
@@ -46413,7 +46514,7 @@
       },
       {
         "actor": "Alexandra Shipp",
-        "actorPhoto": "/98AfO5NSqWnlhIxjSg08gGYdxUG.jpg",
+        "actorPhoto": "/gGAh9UDh3C94yZlxb1uBWH9jMmw.jpg",
         "character": "Storm (uncredited)"
       },
       {
@@ -46465,10 +46566,10 @@
       "Disney+"
     ],
     "imdbId": "tt4682266",
-    "rtScore": 36,
-    "metacritic": 43,
-    "tmdbRating": 6,
-    "tmdbVotes": 3920,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.029,
+    "tmdbVotes": 3934,
     "trailerKey": "W_vJhUAOFpI",
     "videos": [
       {
@@ -46597,7 +46698,7 @@
       },
       {
         "actor": "Anya Taylor-Joy",
-        "actorPhoto": "/qYNofOjlRke2MlJVihmJmEdQI4v.jpg",
+        "actorPhoto": "/78goCTnwhvEKfYFQ17Pex4Qw2bM.jpg",
         "character": "Illyana Rasputin"
       },
       {
@@ -46685,10 +46786,10 @@
       "Disney+"
     ],
     "imdbId": "tt3315342",
-    "rtScore": 93,
-    "metacritic": 77,
+    "rtScore": null,
+    "metacritic": null,
     "tmdbRating": 7.824,
-    "tmdbVotes": 21254,
+    "tmdbVotes": 21324,
     "trailerKey": "XaE_9pfybL4",
     "videos": [
       {
@@ -46764,7 +46865,7 @@
       },
       {
         "actor": "Richard E. Grant",
-        "actorPhoto": "/92oaBntIXhndCxUXaGywUyILIIE.jpg",
+        "actorPhoto": "/6UXv8E4WWvRCKMQx1FQ0FJVyu0a.jpg",
         "character": "Dr. Rice"
       },
       {
@@ -46784,7 +46885,7 @@
       },
       {
         "actor": "Quincy Fouse",
-        "actorPhoto": "/dhmAa34BkmKiPwvEthEYhOT4CSE.jpg",
+        "actorPhoto": "/fGLKHfYPVLN0bx5wiTuLMC4w1Dr.jpg",
         "character": "Nate Munson"
       },
       {
@@ -47923,8 +48024,8 @@
     "imdbId": "tt2364582",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.48,
-    "tmdbVotes": 3987,
+    "tmdbRating": 7.478,
+    "tmdbVotes": 4000,
     "trailerKey": "T3T-evQZiQo",
     "videos": [
       {
@@ -47981,7 +48082,7 @@
       },
       {
         "actor": "Iain De Caestecker",
-        "actorPhoto": "/1xYV3gY412Sy2f5LE2gi5is0GaV.jpg",
+        "actorPhoto": "/hzVs6FtrYWfG8FF3Xye677i9hQH.jpg",
         "character": "Leo Fitz"
       },
       {
@@ -48016,7 +48117,7 @@
       },
       {
         "actor": "John Hannah",
-        "actorPhoto": "/8GzJhaZrChZpv84SU4vAsvsR3cl.jpg",
+        "actorPhoto": "/x9JdZexPV0hYIbSRanchjP7pABk.jpg",
         "character": "Holden Radcliffe"
       },
       {
@@ -48101,12 +48202,12 @@
       },
       {
         "actor": "Dichen Lachman",
-        "actorPhoto": "/ySRHqthzU1gcEhV5rt7awZCzcwd.jpg",
+        "actorPhoto": "/yLrpMHBNtuUAu3M9EjaYHnn5EEY.jpg",
         "character": "Jiaying"
       },
       {
         "actor": "Joel Stoffer",
-        "actorPhoto": "/uYVpFmgks5XjiFqJQL60e1qKaLe.jpg",
+        "actorPhoto": "/dOv3SXnX41VGBhux1JtVGeYSraQ.jpg",
         "character": "Enoch"
       },
       {
@@ -48628,8 +48729,8 @@
     "imdbId": "tt3475734",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.515,
-    "tmdbVotes": 2104,
+    "tmdbRating": 7.514,
+    "tmdbVotes": 2110,
     "trailerKey": "V13W9gQ_1GA",
     "videos": [
       {
@@ -48709,7 +48810,7 @@
       },
       {
         "actor": "Rey Valentin",
-        "actorPhoto": "/icaUmGZfCvltIDmYxsP3SgCii2v.jpg",
+        "actorPhoto": "/3RSVp9CPmCc2ExkVy7wrtPIsUkK.jpg",
         "character": "Agent Vega"
       },
       {
@@ -48749,7 +48850,7 @@
       },
       {
         "actor": "Alexander Carroll",
-        "actorPhoto": "/l4aw6O7mSrsWOdpJZFnaUVKx8f9.jpg",
+        "actorPhoto": "/kU90XG6EXB5XHoNgQzI4nFHRViu.jpg",
         "character": "Agent Yauch"
       },
       {
@@ -49248,8 +49349,8 @@
     "imdbId": "tt4154858",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 5.788,
-    "tmdbVotes": 822,
+    "tmdbRating": 5.8,
+    "tmdbVotes": 825,
     "trailerKey": "xU9Z6cKsbY0",
     "videos": [
       {
@@ -49878,8 +49979,8 @@
     "imdbId": "tt1236246",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.244,
-    "tmdbVotes": 1022,
+    "tmdbRating": 7.2,
+    "tmdbVotes": 1023,
     "trailerKey": "jwgUGF_pqMk",
     "videos": [
       {
@@ -50580,8 +50681,8 @@
     "imdbId": "tt5614844",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.052,
-    "tmdbVotes": 706,
+    "tmdbRating": 7.051,
+    "tmdbVotes": 707,
     "trailerKey": "rg8PPGBu3gA",
     "videos": [
       {
@@ -51368,8 +51469,8 @@
     "imdbId": "tt4396630",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.576,
-    "tmdbVotes": 1632,
+    "tmdbRating": 7.568,
+    "tmdbVotes": 1638,
     "trailerKey": "3pDdXYf3nfc",
     "videos": [
       {
@@ -51519,12 +51620,12 @@
       },
       {
         "actor": "Lowrey Brown",
-        "actorPhoto": "/qLcTFnD4QVDPxSZxmK96KMF5a34.jpg",
+        "actorPhoto": "/zNETpkxOCdBzOvfEuhODkY6Ir7M.jpg",
         "character": "Kyle"
       },
       {
         "actor": "Frances Turner",
-        "actorPhoto": "/ik2MNJFA2CzeuGtdwrpgUJaidef.jpg",
+        "actorPhoto": "/pfePQaaMUnZAsDTDNzqTOtQRyLt.jpg",
         "character": "Paula Turner"
       },
       {
@@ -52125,7 +52226,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 7.505,
-    "tmdbVotes": 1649,
+    "tmdbVotes": 1659,
     "trailerKey": "bybp0iQpzIs",
     "videos": [
       {
@@ -52622,7 +52723,7 @@
     "imdbId": "tt10266874",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.688,
+    "tmdbRating": 6.7,
     "tmdbVotes": 269,
     "trailerKey": "XKeugS4qjag",
     "videos": [
@@ -52985,7 +53086,7 @@
       },
       {
         "actor": "Jasmine Lukuku",
-        "actorPhoto": "/dUf5gooYnFIKwo8iHOklXfkE1M5.jpg",
+        "actorPhoto": null,
         "character": "Nurse"
       },
       {
@@ -53449,8 +53550,8 @@
     "imdbId": "tt9811316",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.76,
-    "tmdbVotes": 217,
+    "tmdbRating": 7.752,
+    "tmdbVotes": 218,
     "trailerKey": "gb72HBB1QbA",
     "videos": [
       {
@@ -53487,7 +53588,7 @@
       },
       {
         "actor": "Jason Sudeikis",
-        "actorPhoto": "/mtyHlptqMhIwnUhTGRQX55evvsz.jpg",
+        "actorPhoto": "/uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg",
         "character": "Bryce (voice)"
       },
       {
@@ -53509,11 +53610,6 @@
         "actor": "Nobi Nakanishi",
         "actorPhoto": null,
         "character": "Ito (voice)"
-      },
-      {
-        "actor": "Reiko Aylesworth",
-        "actorPhoto": "/bznmFIKDFalcTDUxneXgY33YOn0.jpg",
-        "character": "Yuki"
       },
       {
         "actor": "Eric Roberts",
@@ -53554,6 +53650,11 @@
         "actor": "Keith David",
         "actorPhoto": "/jJLJuR7FNHYL1fB5igjj7IXzOel.jpg",
         "character": "The Devil"
+      },
+      {
+        "actor": "Reiko Aylesworth",
+        "actorPhoto": "/bznmFIKDFalcTDUxneXgY33YOn0.jpg",
+        "character": "Yuki"
       },
       {
         "actor": "Ivana Miličević",
@@ -53610,21 +53711,24 @@
         "OSN+"
       ],
       "GB": [
+        "Amazon Prime Video",
         "HBO Max Amazon Channel",
+        "Amazon Prime Video with Ads",
         "HBO Max"
       ]
     },
     "providersGlobal": [
       "Netflix",
+      "Prime Video",
       "OSN+",
       "HBO Max",
       "Hulu"
     ],
     "imdbId": "tt0120611",
-    "rtScore": 59,
-    "metacritic": 47,
-    "tmdbRating": 6.863,
-    "tmdbVotes": 7183,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.864,
+    "tmdbVotes": 7223,
     "trailerKey": "O2Y3FFFIvRI",
     "videos": [
       {
@@ -53741,7 +53845,7 @@
       },
       {
         "actor": "Judson Scott",
-        "actorPhoto": "/u4RtHhi8KNpuQU5vTlKDDa1bRgM.jpg",
+        "actorPhoto": null,
         "character": "Pallantine"
       },
       {
@@ -53831,7 +53935,7 @@
       },
       {
         "actor": "Jenya Lano",
-        "actorPhoto": "/2qCIPFxrsmExvIw2q1WWi3Z19oV.jpg",
+        "actorPhoto": "/1wDR4cwyzbdlmafBx41m1z1jmQ3.jpg",
         "character": "Russian Woman"
       },
       {
@@ -53895,6 +53999,10 @@
       ],
       "EG": [
         "OSN+"
+      ],
+      "GB": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
       ]
     },
     "providersGlobal": [
@@ -53906,10 +54014,10 @@
       "Hulu"
     ],
     "imdbId": "tt0187738",
-    "rtScore": 56,
-    "metacritic": 52,
-    "tmdbRating": 6.577,
-    "tmdbVotes": 5572,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.578,
+    "tmdbVotes": 5593,
     "trailerKey": "fcCQ7xk8zzM",
     "videos": [
       {
@@ -54146,10 +54254,9 @@
     ],
     "authorRole": "director",
     "genres": [
-      "Fantasy",
       "Horror",
       "Action",
-      "Thriller"
+      "Science Fiction"
     ]
   },
   "daredevil-2003": {
@@ -54159,7 +54266,7 @@
     "runtimeMin": 103,
     "episodes": [],
     "posterPath": "/oCDBwSkntYamuw8VJIxMRCtDBmi.jpg",
-    "posterTint": "#3d363a",
+    "posterTint": "#3e3639",
     "overviewEn": "By day, blind attorney Matt Murdock toils for justice in Hell's Kitchen. By night, he's Daredevil, The Man Without Fear - a powerful, masked vigilante stalking the dark streets with an uncanny \"radar sense\" that allows him to \"see\" with superhuman capabilities. But when the love of his life, fiery Elektra Natchios, is targeted by New York City's ruthless Kingpin of crime and his deadly assassin Bullseye, Daredevil may be about to meet his match.",
     "overviewAr": "محامٍ ضرير يكافح من أجل العدالة نهارًا في حي هيلز كيتشن، ويتحول ليلًا إلى مقتص مقنّع لا يعرف الخوف، يملك حاسة رادارية تتيح له «الرؤية» بقدرات خارقة، لكن حين يستهدف زعيم الجريمة في نيويورك وقاتله المأجور حبيبته، قد يكون على موعد مع ند حقيقي.",
     "providers": {
@@ -54194,6 +54301,7 @@
         "Netflix",
         "Amazon Prime Video",
         "HBO Max Amazon Channel",
+        "Sky Go",
         "Netflix Standard with Ads",
         "Amazon Prime Video with Ads",
         "HBO Max"
@@ -54210,10 +54318,10 @@
       "HBO Max"
     ],
     "imdbId": "tt0287978",
-    "rtScore": 43,
-    "metacritic": 42,
-    "tmdbRating": 5.303,
-    "tmdbVotes": 5734,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.301,
+    "tmdbVotes": 5753,
     "trailerKey": "t3Xc6FjRfoA",
     "videos": [
       {
@@ -54250,7 +54358,7 @@
       },
       {
         "actor": "Jennifer Garner",
-        "actorPhoto": "/eiX083VOa0RCGSgwENZgVi5MgDi.jpg",
+        "actorPhoto": "/ftymEXqdTnXfaI6dGd9qrJoFOSE.jpg",
         "character": "Elektra"
       },
       {
@@ -54477,10 +54585,10 @@
       "StarzPlay"
     ],
     "imdbId": "tt0286716",
-    "rtScore": 63,
-    "metacritic": 54,
-    "tmdbRating": 5.601,
-    "tmdbVotes": 6622,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.603,
+    "tmdbVotes": 6644,
     "trailerKey": "2ErnLuJKQA4",
     "videos": [
       {
@@ -54524,7 +54632,7 @@
       },
       {
         "actor": "Jennifer Connelly",
-        "actorPhoto": "/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg",
+        "actorPhoto": "/wdmcJagSRJ65AuJ4IUCzuHAdvgy.jpg",
         "character": "Betty Ross"
       },
       {
@@ -54534,7 +54642,7 @@
       },
       {
         "actor": "Josh Lucas",
-        "actorPhoto": "/ueR4CH32f22DGjFxuhnW1o3YKB3.jpg",
+        "actorPhoto": "/mgA2drqb0oAa4XWUNhvkDdB4rMq.jpg",
         "character": "Talbot"
       },
       {
@@ -54780,10 +54888,10 @@
       "Hulu"
     ],
     "imdbId": "tt0359013",
-    "rtScore": 24,
-    "metacritic": 38,
-    "tmdbRating": 5.862,
-    "tmdbVotes": 4592,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.858,
+    "tmdbVotes": 4610,
     "trailerKey": "qcHEDGs7eAY",
     "videos": [
       {
@@ -54801,8 +54909,8 @@
       "/4RfJi6OYqOxULTe1RpjHSsC7Kh2.jpg",
       "/lHJZAhRyy68TJ9qgBK9q0Zr9cbw.jpg",
       "/deSGr7bUpYsJHp8AoMYCEuGtd4i.jpg",
-      "/pqBUkYV41QHqrBgdtBrRv0q7r0J.jpg",
-      "/rodqqX8NLe3cdcgBMc4CFTPidTy.jpg"
+      "/1biKUxOqeCYGzgkB0naKV3r8Den.jpg",
+      "/pqBUkYV41QHqrBgdtBrRv0q7r0J.jpg"
     ],
     "backdrop": "/63eAFgJtN6ZTyFFzlAOoZLhlYqc.jpg",
     "cast": [
@@ -54908,7 +55016,7 @@
       },
       {
         "actor": "Birkett Turton",
-        "actorPhoto": "/dsmW4TgzKUcLpWyE3hhZ8POmjS2.jpg",
+        "actorPhoto": "/41fxaJZVXCE14oFxLkweIcuF5sD.jpg",
         "character": "Dingo"
       },
       {
@@ -55041,10 +55149,10 @@
       "HBO Max"
     ],
     "imdbId": "tt0330793",
-    "rtScore": 30,
-    "metacritic": 33,
-    "tmdbRating": 6.393,
-    "tmdbVotes": 3392,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 6.392,
+    "tmdbVotes": 3403,
     "trailerKey": "TqVSFchQEyM",
     "videos": [
       {
@@ -55299,10 +55407,6 @@
     "overviewEn": "Elektra the warrior survives a near-death experience, becomes an assassin-for-hire, and tries to protect her two latest targets, a single father and his young daughter, from a group of supernatural assassins.",
     "overviewAr": "محاربة تنجو من تجربة قريبة من الموت وتصبح قاتلة مأجورة، وحين تُكلف بقتل أب أعزب وابنته الصغيرة، تنقلب لحمايتهما من جماعة من القتلة الخارقين.",
     "providers": {
-      "GB": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
-      ],
       "US": [
         "Disney Plus"
       ]
@@ -55312,10 +55416,10 @@
       "Prime Video"
     ],
     "imdbId": "tt0357277",
-    "rtScore": 11,
-    "metacritic": 34,
-    "tmdbRating": 5.038,
-    "tmdbVotes": 2820,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.033,
+    "tmdbVotes": 2830,
     "trailerKey": "etfIjKxKzqw",
     "videos": [
       {
@@ -55340,7 +55444,7 @@
     "cast": [
       {
         "actor": "Jennifer Garner",
-        "actorPhoto": "/eiX083VOa0RCGSgwENZgVi5MgDi.jpg",
+        "actorPhoto": "/ftymEXqdTnXfaI6dGd9qrJoFOSE.jpg",
         "character": "Elektra"
       },
       {
@@ -55534,10 +55638,10 @@
       "Apple TV"
     ],
     "imdbId": "tt0259324",
-    "rtScore": 28,
-    "metacritic": 35,
-    "tmdbRating": 5.628,
-    "tmdbVotes": 6831,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.626,
+    "tmdbVotes": 6853,
     "trailerKey": "nu6R7ypaz5g",
     "videos": [
       {
@@ -55761,10 +55865,10 @@
       "StarzPlay"
     ],
     "imdbId": "tt1071875",
-    "rtScore": 18,
-    "metacritic": 34,
-    "tmdbRating": 5.019,
-    "tmdbVotes": 4287,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.017,
+    "tmdbVotes": 4294,
     "trailerKey": "ibZPd9MX0zg",
     "videos": [
       {
@@ -57661,8 +57765,8 @@
     "imdbId": "tt0061250",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.2,
-    "tmdbVotes": 104,
+    "tmdbRating": 7.195,
+    "tmdbVotes": 105,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -58264,8 +58368,8 @@
     "imdbId": "tt0061301",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.9,
-    "tmdbVotes": 253,
+    "tmdbRating": 7.884,
+    "tmdbVotes": 254,
     "trailerKey": "Ef5KrsUQAIg",
     "videos": [
       {
@@ -58531,7 +58635,7 @@
       "E.W. Swackhamer"
     ],
     "authorPhotos": [
-      "/tPpYQHNO0RrSXyuO1VUYH1NhCQD.jpg"
+      null
     ],
     "authorRole": "director",
     "genres": [
@@ -58787,7 +58891,7 @@
       },
       {
         "actor": "Selma Archerd",
-        "actorPhoto": null,
+        "actorPhoto": "/wmPAXuWOZNZBgsD9rGbRXbkhz6M.jpg",
         "character": "Miss Galaxy Beauty Pageant Director"
       },
       {
@@ -58847,7 +58951,7 @@
       },
       {
         "actor": "Allan Arbus",
-        "actorPhoto": "/tsQdkA9Fm7sVvvBt6C8StnLtkJr.jpg",
+        "actorPhoto": null,
         "character": "George Hanson"
       },
       {
@@ -59977,7 +60081,7 @@
       },
       {
         "actor": "Charlie Picerni",
-        "actorPhoto": null,
+        "actorPhoto": "/8r0jJsPdN78LnwnyfKb6ZmF00LR.jpg",
         "character": "Charlie"
       },
       {
@@ -60244,9 +60348,9 @@
     ],
     "posters": [
       "/hi98SQoZgxBMHmWsbhxyh5tNQcB.jpg",
+      "/q6vZEMbvRmozEiwqmj23Lhdeljy.jpg",
       "/42m2DnUS1bOMjvDSq0Fjvzggb3X.jpg",
       "/mVeOiXqSIYRLkuC8HtLKpHRzuek.jpg",
-      "/q6vZEMbvRmozEiwqmj23Lhdeljy.jpg",
       "/yAQpC1wRxgfSXIYDHuroaiW5o1Y.jpg",
       "/hG52Im5I629eQRhMmJvQdqAZ2Vg.jpg"
     ],
@@ -60345,7 +60449,7 @@
     "imdbId": "tt0078937",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 3.899,
+    "tmdbRating": 3.9,
     "tmdbVotes": 94,
     "trailerKey": "LD6UJ6hdT7g",
     "videos": [
@@ -60401,7 +60505,7 @@
       },
       {
         "actor": "Frank Marth",
-        "actorPhoto": null,
+        "actorPhoto": "/qDrs8aO8SC8PL54gdRAeWkbbifg.jpg",
         "character": "Charles Barber"
       },
       {
@@ -60504,7 +60608,7 @@
     "imdbId": "tt0078938",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 3.739,
+    "tmdbRating": 3.7,
     "tmdbVotes": 69,
     "trailerKey": "ST9AXa_XQ-I",
     "videos": [
@@ -60615,7 +60719,7 @@
       },
       {
         "actor": "Bud Davis",
-        "actorPhoto": "/eRrEI58V3JlIL6c2xFHeuYrvuzs.jpg",
+        "actorPhoto": null,
         "character": "Les (uncredited)"
       },
       {
@@ -61276,8 +61380,8 @@
     "imdbId": "tt0081938",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.4,
-    "tmdbVotes": 89,
+    "tmdbRating": 7.422,
+    "tmdbVotes": 90,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -61526,8 +61630,8 @@
     "imdbId": "tt0083481",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.6,
-    "tmdbVotes": 274,
+    "tmdbRating": 7.551,
+    "tmdbVotes": 275,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -61842,7 +61946,7 @@
       "Prime Video"
     ],
     "imdbId": "tt0095368",
-    "rtScore": 50,
+    "rtScore": null,
     "metacritic": null,
     "tmdbRating": 6.3,
     "tmdbVotes": 174,
@@ -61999,7 +62103,7 @@
     "imdbId": "tt0098512",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.443,
+    "tmdbRating": 6.4,
     "tmdbVotes": 158,
     "trailerKey": null,
     "videos": [],
@@ -62008,10 +62112,10 @@
       "/30byddPAlNalaVed3o59IVjhzJg.jpg",
       "/rwaH2I44q5jXJ2iMIuCenAUqZko.jpg",
       "/4FWyNyOerBTxeU85RJTCoBTCih9.jpg",
+      "/lEulPnVFXQ6VbEDXQ8ZgQE02ZMC.jpg",
       "/pStE8fkPIKoQYcqESNWvY2s9nuo.jpg",
       "/xBWFlc3XyDpkjfjAVechLczYdED.jpg",
-      "/6EbkBFnyduQEereuXO5ml86ReIy.jpg",
-      "/xquA6APYibbJY0H3GlqZiNbfsj6.jpg"
+      "/6EbkBFnyduQEereuXO5ml86ReIy.jpg"
     ],
     "backdrop": "/apshJk3Dp2WG4DO3ZzovyXlWwX6.jpg",
     "cast": [
@@ -62282,7 +62386,7 @@
     "providers": {},
     "providersGlobal": [],
     "imdbId": "tt0099387",
-    "rtScore": 20,
+    "rtScore": null,
     "metacritic": null,
     "tmdbRating": 5.8,
     "tmdbVotes": 123,
@@ -62777,8 +62881,8 @@
     "imdbId": "tt0203247",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.6,
-    "tmdbVotes": 35,
+    "tmdbRating": 6.583,
+    "tmdbVotes": 36,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -64003,8 +64107,8 @@
     "imdbId": "tt0290983",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.2,
-    "tmdbVotes": 400,
+    "tmdbRating": 7.247,
+    "tmdbVotes": 401,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -64041,7 +64145,7 @@
       },
       {
         "actor": "Angelle Brooks",
-        "actorPhoto": "/2TSLiidwPy9GQlW7WuKUS0O3Xes.jpg",
+        "actorPhoto": "/iuRztRmToRKQeEskZ8hciBA53fD.jpg",
         "character": "Indira 'Indy' Daimonji (voice)"
       },
       {
@@ -64061,7 +64165,7 @@
       },
       {
         "actor": "Ethan Embry",
-        "actorPhoto": "/feYnMlTejbHfkhD1akVVXKWG0u1.jpg",
+        "actorPhoto": "/cOwVYxvB7uaZtS0kKtwJUvjKHOf.jpg",
         "character": "Max Dillon / Electro (voice) / Max Dillon (voice)"
       },
       {
@@ -64621,8 +64725,11 @@
     "overviewEn": "Waging his one-man war on the world of organized crime, ruthless vigilante-hero Frank Castle sets his sights on overeager mob boss Billy Russoti. After Russoti is left horribly disfigured by Castle, he sets out for vengeance under his new alias: Jigsaw. With the \"Punisher Task Force\" hot on his trail and the FBI unable to take Jigsaw in, Frank must stand up to the formidable army that Jigsaw has recruited before more of his evil deeds go unpunished.",
     "overviewAr": "فرانك كاسل، البطل المتفاني والقاسي، يخوض حربه بمفرده على عالم الجريمة المنظمة، ويضع نصب عينيه زعيم المافيا المتعطش بيلي روسوتي. بعد أن شوّه كاسل روسوتي بشكل مروع، ينطلق للانتقام باسمه الجديد: جيغسو. مع مطاردة \"فرقة المعاقبين\" له، وعجز مكتب التحقيقات الفيدرالي عن القبض عليه، يجب على فرانك مواجهة الجيش الهائل الذي جنده جيغسو قبل أن تفلت المزيد من أفعاله الشريرة من العقاب.",
     "providers": {
+      "GB": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ],
       "US": [
-        "fuboTV",
         "MovieSphere+ Amazon Channel"
       ]
     },
@@ -64632,10 +64739,10 @@
       "Prime Video"
     ],
     "imdbId": "tt0450314",
-    "rtScore": 29,
-    "metacritic": 30,
-    "tmdbRating": 5.885,
-    "tmdbVotes": 1423,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.9,
+    "tmdbVotes": 1432,
     "trailerKey": "liABMxEvPAc",
     "videos": [
       {
@@ -66149,8 +66256,8 @@
     "imdbId": "tt1847521",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.5,
-    "tmdbVotes": 92,
+    "tmdbRating": 6.484,
+    "tmdbVotes": 93,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -66530,8 +66637,8 @@
     "imdbId": "tt1988235",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.184,
-    "tmdbVotes": 106,
+    "tmdbRating": 7.173,
+    "tmdbVotes": 107,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -68759,7 +68866,7 @@
       "/mKUvoIXdK4UhUnJ8JVyGtCtFZ5W.jpg",
       "/qTO9i0PyE9cPO1tLxy8zF2icb3O.jpg",
       "/pMcT6ZA4BilNRssvO7loWAi1Eyg.jpg",
-      "/61JDGH9suGUXHSG0npCWOjReVS8.jpg"
+      "/cA1lBvsrNLNpdEnShIr4G25LUpM.jpg"
     ],
     "backdrop": "/vQo0a7zj2Ba45IKLXDRsFBopR20.jpg",
     "cast": [
@@ -68942,7 +69049,7 @@
     "tmdbId": 127635,
     "tmdbType": "tv",
     "releaseDate": "2021-08-06",
-    "runtimeMin": 2592,
+    "runtimeMin": 2591,
     "episodes": [
       {
         "season": 1,
@@ -70538,7 +70645,7 @@
         "number": 22,
         "name": "Squirrel Girl's Arctic Adventure",
         "still": null,
-        "runtime": null
+        "runtime": 11
       }
     ],
     "posterPath": "/etO5jDS5WgR4Y1lTyXhQcilJ6u2.jpg",
@@ -70588,7 +70695,7 @@
     "imdbId": "tt10862280",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.065,
+    "tmdbRating": 7.1,
     "tmdbVotes": 270,
     "trailerKey": "mzuAyY8WzWA",
     "videos": [
@@ -70605,10 +70712,10 @@
       "/5gJRRxelAEN6bj9Cm49pk0OYLK9.jpg",
       "/dG0qTd7pyEmjKaKwOKF316W815Y.jpg",
       "/gjpO3monHhdhsJZNe4RLKLWBgdr.jpg",
+      "/zElt9tnQeK2AZQ1CY0onJJOfkNC.jpg",
       "/dA4S18rnLx4sWW8agmLLKUvRM7n.jpg",
       "/btHnjfGQSwYYDXCrYcrqYYhOJ22.jpg",
-      "/tm4g1XnK9wKJFFjTriqUEd0dnNG.jpg",
-      "/jkPlbP6J4OVgTpKsj1lT0Wmbf2L.jpg"
+      "/tm4g1XnK9wKJFFjTriqUEd0dnNG.jpg"
     ],
     "backdrop": "/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg",
     "cast": [
@@ -71221,7 +71328,7 @@
       }
     ],
     "posterPath": "/1oFkjiF9fT2asKWjRiJtlbhu3hn.jpg",
-    "posterTint": "#7b44a0",
+    "posterTint": "#7a439f",
     "overviewEn": "After 13-year-old super-genius Lunella accidentally brings ten-ton T-Rex, Devil Dinosaur into present-day New York City via a time vortex, the duo works together to protect the city's Lower East Side from danger.",
     "overviewAr": null,
     "providers": {
@@ -71346,7 +71453,7 @@
       },
       {
         "actor": "Myha'la",
-        "actorPhoto": "/xSzmgj7XUG0lz84EnTsWv0JfwPM.jpg",
+        "actorPhoto": "/3BgUk6WZL8vUOzDqqWGadQzMwuL.jpg",
         "character": "Jurnee (voice)"
       },
       {
@@ -71688,10 +71795,10 @@
     "providers": {},
     "providersGlobal": [],
     "imdbId": "tt0091225",
-    "rtScore": 14,
-    "metacritic": 28,
-    "tmdbRating": 5.439,
-    "tmdbVotes": 1212,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.436,
+    "tmdbVotes": 1218,
     "trailerKey": "yeU4UlDWfKI",
     "videos": [
       {
@@ -71800,7 +71907,7 @@
       },
       {
         "actor": "Holly Robinson Peete",
-        "actorPhoto": "/kIIPNgWLBb5jXLceEeKM3wwhJzL.jpg",
+        "actorPhoto": "/5UNaBbjJDQ70CPGLWtP9ZFrRx9f.jpg",
         "character": "K.C."
       },
       {
@@ -71949,7 +72056,7 @@
     "runtimeMin": 89,
     "episodes": [],
     "posterPath": "/tA0O0hYyHX7Hl2Fl8VEtGtfBtjI.jpg",
-    "posterTint": "#405475",
+    "posterTint": "#3f5576",
     "overviewEn": "The avenging angel of Marvel Comics fame comes brilliantly to life in this searing action-adventure thriller! Dolph Lundgren stars as Frank Castle, a veteran cop who loses his entire family to a mafia car bomb. His ex-partner believes Castle survived the blast and became the Punisher, living in the sewers and exacting vigilante violence against mob bosses throughout the city. When the populace is caught in the midst of a gang war that he caused, Castle must again emerge from the shadows and save the innocent.",
     "overviewAr": "بعد مقتل زوجته وابنتيه على يد المافيا، يختفي الشرطي فرانك كاسل ويبدأ حربًا منفردة ضد الجريمة باسم «المعاقب». وعندما تختطف عصابة الياكوزا أبناء زعماء المافيا، يضطر فرانك إلى التحالف مؤقتًا مع الرجل المسؤول عن مقتل عائلته لإنقاذ الأطفال والقضاء على الياكوزا.",
     "providers": {},
@@ -71957,10 +72064,10 @@
       "Disney+"
     ],
     "imdbId": "tt0098141",
-    "rtScore": 19,
-    "metacritic": 63,
-    "tmdbRating": 5.784,
-    "tmdbVotes": 746,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 5.792,
+    "tmdbVotes": 749,
     "trailerKey": "WvcieGlrp68",
     "videos": [
       {
@@ -71977,9 +72084,9 @@
       "/r7FhyLf8NLtV4b5mwRGuI06OOir.jpg",
       "/4Rw3PslFBelajbWpngfg70FPxaj.jpg",
       "/vfJqbXmx6TfbeSZgLGQfgQWnm97.jpg",
-      "/uibUalyv4gJTh1Q9zl5JSE5CKg0.jpg",
       "/p7CNykYyLG1mA1OazOtUsLxeWxD.jpg",
-      "/3S08msaVvjoGJsvMgKIGmIuotZ0.jpg"
+      "/3S08msaVvjoGJsvMgKIGmIuotZ0.jpg",
+      "/6cdSjq64FbCKUCseJpKAjSmqVgT.jpg"
     ],
     "backdrop": "/tFmrdnfXM0p6ihMTFpptYOKEfSl.jpg",
     "cast": [
@@ -72005,7 +72112,7 @@
       },
       {
         "actor": "Bryan Marshall",
-        "actorPhoto": "/7g6rBCW7N49J9wwuFxoUr3KSeFk.jpg",
+        "actorPhoto": "/1d4SFmPnRECSq4Q45GgxlFiznjm.jpg",
         "character": "Dino Moretti"
       },
       {
@@ -72025,7 +72132,7 @@
       },
       {
         "actor": "Zoshka Mizak",
-        "actorPhoto": "/wjoo0zv3jf4OiHeCP9wSJ1s7y4u.jpg",
+        "actorPhoto": null,
         "character": "Tanaka's Daughter"
       },
       {
@@ -72135,7 +72242,7 @@
       },
       {
         "actor": "Lois Larimore",
-        "actorPhoto": "/2GyvWmvThiZXRS7TAtRznN5Wabr.jpg",
+        "actorPhoto": null,
         "character": "Nanny"
       },
       {
@@ -72208,17 +72315,17 @@
     "releaseDate": "1990-12-14",
     "runtimeMin": 97,
     "episodes": [],
-    "posterPath": "/vdHrLFfHcJX9nlvUfG3LK2a2hq4.jpg",
-    "posterTint": "#89838b",
+    "posterPath": "/ySOb8ryuZ5JCB4bbIpnNFuJQJb8.jpg",
+    "posterTint": "#91786b",
     "overviewEn": "During World War II, a brave, patriotic American Soldier undergoes experiments to become a new supersoldier, \"Captain America\". Racing to Germany to sabotage the rockets of Nazi baddie \"Red Skull\", Captain America winds up frozen until the 1990s. He reawakens to find that the Red Skull has changed identities and is now planning to kidnap the President of the United States.",
     "overviewAr": "خلال الحرب العالمية الثانية، يخضع جندي أمريكي شجاع ووطني لتجارب ليصبح جنديًا خارقًا جديدًا، يُدعى \"كابتن أمريكا\". وفي سباق محموم إلى ألمانيا لتخريب صواريخ الشرير النازي \"الجمجمة الحمراء\"، يجد كابتن أمريكا نفسه مُجمدًا حتى تسعينيات القرن العشرين. يستيقظ ليجد أن الجمجمة الحمراء قد غيّرت هويتها، وأنها تُخطط الآن لاختطاف رئيس الولايات المتحدة",
     "providers": {},
     "providersGlobal": [],
     "imdbId": "tt0103923",
-    "rtScore": 17,
+    "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 4.54,
-    "tmdbVotes": 476,
+    "tmdbRating": 4.5,
+    "tmdbVotes": 477,
     "trailerKey": "cs8rFsmhNTc",
     "videos": [
       {
@@ -72230,9 +72337,9 @@
       }
     ],
     "posters": [
+      "/ySOb8ryuZ5JCB4bbIpnNFuJQJb8.jpg",
       "/vdHrLFfHcJX9nlvUfG3LK2a2hq4.jpg",
       "/rgMb8WPFDNPCS8DzIvHxGhG7Z2z.jpg",
-      "/ySOb8ryuZ5JCB4bbIpnNFuJQJb8.jpg",
       "/lELfOtc18N88mlSqpk0uNF5JFjK.jpg",
       "/lvHr3y3g63hrpXI3pSCLF62tRSZ.jpg",
       "/bhN6oAvVjwiVEhKssM2yxo3cO8g.jpg",
@@ -72471,7 +72578,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 4.3,
-    "tmdbVotes": 71,
+    "tmdbVotes": 72,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -72761,7 +72868,7 @@
       },
       {
         "actor": "Campbell Lane",
-        "actorPhoto": "/qK8GdBBGLnVZf1TKD7Sghq1gc0H.jpg",
+        "actorPhoto": null,
         "character": "Baron Von Strucker"
       },
       {
@@ -72816,9 +72923,9 @@
     },
     "providersGlobal": [],
     "imdbId": "tt0290747",
-    "rtScore": 14,
+    "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 4.295,
+    "tmdbRating": 4.287,
     "tmdbVotes": 239,
     "trailerKey": "RTUL1GWbrRw",
     "videos": [
@@ -73048,8 +73155,8 @@
     "imdbId": "tt0823333",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.4,
-    "tmdbVotes": 93,
+    "tmdbRating": 6.441,
+    "tmdbVotes": 94,
     "trailerKey": "wjgHNDO3kLY",
     "videos": [
       {
@@ -73067,7 +73174,7 @@
       "/pHMXi30FTFNLGzI0164b5GPECkE.jpg",
       "/9n1kYtHNeOxXNSDBqzOJF6sNzFW.jpg"
     ],
-    "backdrop": "/eF7DaPaNJyIs1cQQJ0ECIc7I11z.jpg",
+    "backdrop": "/aZkUbLPcPoLKRxu4T7i2RnL3y3n.jpg",
     "cast": [
       {
         "actor": "Sticky Fingaz",
@@ -73155,8 +73262,8 @@
     "imdbId": "tt2011118",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.3,
-    "tmdbVotes": 683,
+    "tmdbRating": 6.327,
+    "tmdbVotes": 687,
     "trailerKey": "5fqkhw1jiZI",
     "videos": [
       {
@@ -73240,8 +73347,8 @@
     "imdbId": "tt2011109",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.9,
-    "tmdbVotes": 625,
+    "tmdbRating": 6.863,
+    "tmdbVotes": 629,
     "trailerKey": "AqcnUD468no",
     "videos": [
       {
@@ -73324,8 +73431,8 @@
     "imdbId": "tt2247732",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.4,
-    "tmdbVotes": 674,
+    "tmdbRating": 6.415,
+    "tmdbVotes": 679,
     "trailerKey": "Gog0_GKYpIg",
     "videos": [
       {
@@ -73406,8 +73513,8 @@
     "imdbId": "tt3067038",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.2,
-    "tmdbVotes": 982,
+    "tmdbRating": 7.241,
+    "tmdbVotes": 990,
     "trailerKey": "hsmexv78GMg",
     "videos": [
       {
@@ -73518,8 +73625,8 @@
     "imdbId": "tt3438640",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.7,
-    "tmdbVotes": 678,
+    "tmdbRating": 6.731,
+    "tmdbVotes": 683,
     "trailerKey": "XlJuWdLpdNw",
     "videos": [
       {
@@ -74168,8 +74275,8 @@
     "imdbId": "tt0103584",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.203,
-    "tmdbVotes": 1443,
+    "tmdbRating": 8.202,
+    "tmdbVotes": 1447,
     "trailerKey": "gh0KJImjkqc",
     "videos": [
       {
@@ -74763,35 +74870,35 @@
         "season": 3,
         "number": 7,
         "name": "The Sins of the Fathers: The Man Without Fear",
-        "still": "/5pFVavZyGZ9X2um3ddkJ6fI2150.jpg",
+        "still": "/r9WiC5AFWXBIuUUMNzw8aEjLvXf.jpg",
         "runtime": 19
       },
       {
         "season": 3,
         "number": 8,
         "name": "The Sins of the Fathers: The Ultimate Slayer",
-        "still": "/bdtJkySm2h88945ptD9iQcQiRY2.jpg",
+        "still": "/a1h8bR3vz5sbNdaljK8muzbYUbR.jpg",
         "runtime": 20
       },
       {
         "season": 3,
         "number": 9,
         "name": "The Sins of the Fathers: Tombstone",
-        "still": "/lqXC5z4GCE9ooOXwmdknn9XZx4j.jpg",
+        "still": "/rYCUDAaOY61JLjUVp2zk7PzPrBj.jpg",
         "runtime": 20
       },
       {
         "season": 3,
         "number": 10,
         "name": "The Sins of the Fathers: Venom Returns",
-        "still": "/1qWPi5vIxUyq366LOPnr9fKg0rc.jpg",
+        "still": "/fHZiK0HMCKCPB3Ows7c6O0S6mG3.jpg",
         "runtime": 20
       },
       {
         "season": 3,
         "number": 11,
         "name": "The Sins of the Fathers: Carnage",
-        "still": "/pQAUqMxdzoSUIEoDb8jpzFmLPxr.jpg",
+        "still": "/27bcMyABkOVmswife6APpjgDATy.jpg",
         "runtime": 20
       },
       {
@@ -75002,8 +75109,8 @@
     "imdbId": "tt0112175",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.3,
-    "tmdbVotes": 1203,
+    "tmdbRating": 8.304,
+    "tmdbVotes": 1208,
     "trailerKey": null,
     "videos": [],
     "posters": [
@@ -75735,7 +75842,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 8.622,
-    "tmdbVotes": 963,
+    "tmdbVotes": 965,
     "trailerKey": "wkbKbeEEr0s",
     "videos": [
       {
@@ -75950,7 +76057,7 @@
       },
       {
         "actor": "Miguel Ferrer",
-        "actorPhoto": "/n6VZ8OQmozHmnJQRwR55gBH8Tl0.jpg",
+        "actorPhoto": "/jTEwIAYcEyfIqVxSHkYc01t9INh.jpg",
         "character": "Silvermane (voice) / Silvio Manfredi / Silvermane (voice)"
       },
       {
@@ -76729,7 +76836,7 @@
       }
     ],
     "posterPath": "/jK3pc8XOQT8UgdvSjMFk8xLQOxE.jpg",
-    "posterTint": "#bda8ab",
+    "posterTint": "#bda8aa",
     "overviewEn": "While being trained by S.H.I.E.L.D., Spider-Man battles evil with a new team of teen colleagues.",
     "overviewAr": "أثناء تدريبه من قبل منظمة شيلد، يحارب سبايدرمان الشر مع فريق جديد من زملائه المراهقين",
     "providers": {
@@ -76746,7 +76853,7 @@
     "imdbId": "tt1722512",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.69,
+    "tmdbRating": 7.7,
     "tmdbVotes": 1074,
     "trailerKey": "lr-OBTLvWak",
     "videos": [
@@ -77102,7 +77209,7 @@
       },
       {
         "actor": "Rose McGowan",
-        "actorPhoto": "/cWggkWqhs5IIuSHxjoRuxlze1C9.jpg",
+        "actorPhoto": "/eNy014gMBmG8MOEsb4N3p1zj2Er.jpg",
         "character": "Medusa(voice)"
       }
     ],
@@ -77540,7 +77647,7 @@
     "imdbId": "tt6135682",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.467,
+    "tmdbRating": 7.5,
     "tmdbVotes": 403,
     "trailerKey": "X814eTVbEyI",
     "videos": [
@@ -77741,6 +77848,11 @@
         "character": "Sand Girl (voice) / Keemia (voice)"
       },
       {
+        "actor": "Aubrey Joseph",
+        "actorPhoto": "/cUdkKvjf9JzgRKvA4snH2sdTbhP.jpg",
+        "character": "Cloak / Tyrone Johnson (voice)"
+      },
+      {
         "actor": "Sofia Wylie",
         "actorPhoto": "/pHSzXbTDQiYukmMJs0Hb52xyS37.jpg",
         "character": "Ironheart / Riri Williams (voice) / Ironheart / Riri Williams / Venomized Ironheart (voice)"
@@ -77839,6 +77951,11 @@
         "actor": "Yvette Nicole Brown",
         "actorPhoto": "/7cJowCcDPnyXqHJ46GgSNHomUGo.jpg",
         "character": "Head Administrator (voice)"
+      },
+      {
+        "actor": "Aubrey Joseph",
+        "actorPhoto": "/cUdkKvjf9JzgRKvA4snH2sdTbhP.jpg",
+        "character": "Cloak / Venomized Cloak (voice)"
       }
     ],
     "authors": [],
@@ -77946,8 +78063,8 @@
     "imdbId": "tt16026746",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.7,
-    "tmdbVotes": 946,
+    "tmdbRating": 8.692,
+    "tmdbVotes": 953,
     "trailerKey": "pv3Ss8o9gGQ",
     "videos": [
       {
@@ -78263,7 +78380,7 @@
     "providers": {},
     "providersGlobal": [],
     "imdbId": "tt1325753",
-    "rtScore": 100,
+    "rtScore": null,
     "metacritic": null,
     "tmdbRating": 6.6,
     "tmdbVotes": 251,
@@ -78446,13 +78563,13 @@
       }
     ],
     "authors": [
-      "Curt Geda",
       "Steven E. Gordon",
+      "Curt Geda",
       "Bob Richardson"
     ],
     "authorPhotos": [
-      "/jRcadH8KfIBe4JZzifNC7Zmxrv6.jpg",
       "/5Y2YSf1atpDVFsgGFRDKqsONRVV.jpg",
+      "/jRcadH8KfIBe4JZzifNC7Zmxrv6.jpg",
       "/8Vln8INxhyYrTURoFfakCQmpS5n.jpg"
     ],
     "authorRole": "director",
@@ -78606,7 +78723,7 @@
     "rtScore": null,
     "metacritic": null,
     "tmdbRating": 7.1,
-    "tmdbVotes": 581,
+    "tmdbVotes": 582,
     "trailerKey": "l1Y88nfJhDM",
     "videos": [
       {
@@ -78709,7 +78826,7 @@
       },
       {
         "actor": "Campbell Lane",
-        "actorPhoto": "/qK8GdBBGLnVZf1TKD7Sghq1gc0H.jpg",
+        "actorPhoto": null,
         "character": "(voice)"
       },
       {
@@ -78746,8 +78863,8 @@
     "imdbId": "tt0910865",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.731,
-    "tmdbVotes": 363,
+    "tmdbRating": 6.732,
+    "tmdbVotes": 364,
     "trailerKey": "L4kCgHvsACo",
     "videos": [
       {
@@ -78832,8 +78949,8 @@
     "imdbId": "tt1259998",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.1,
-    "tmdbVotes": 323,
+    "tmdbRating": 7.055,
+    "tmdbVotes": 327,
     "trailerKey": "swn4H4sqm1A",
     "videos": [
       {
@@ -78933,7 +79050,7 @@
     "runtimeMin": 77,
     "episodes": [],
     "posterPath": "/nM2rBqEMrAFiNFHXKWOhUgdKK45.jpg",
-    "posterTint": "#79707d",
+    "posterTint": "#79717d",
     "overviewEn": "Hungry for adventure, Thor secretly embarks on the journey of a lifetime, joined by his loyal brother Loki, whose budding sorcery equips him with just enough magic to conjure up trouble, along with the Warriors Three - a band of boastful travelers reluctant to set sail on any adventure that might actually be dangerous. But what starts out as a harmless treasure hunt quickly turns deadly, and Thor must now prove himself worthy of the destiny he covets by saving Asgard itself.",
     "overviewAr": null,
     "providers": {},
@@ -79259,7 +79376,7 @@
     "runtimeMin": 83,
     "episodes": [],
     "posterPath": "/eebNTSRa5Hh5skPKGdGJIJpo9Ls.jpg",
-    "posterTint": "#a36130",
+    "posterTint": "#a46130",
     "overviewEn": "When a cocky industrialist's efforts to raise an ancient Chinese temple leads him to be seriously wounded and captured by enemy forces, he must use his ideas for a revolutionary power armor in order to fight back as a superhero.",
     "overviewAr": "عندما تؤدي جهود أحد الصناعيين المتغطرسين في تشييد معبد صيني قديم إلى إصابته بجروح خطيرة وأسره من قبل قوات العدو، يجب عليه استخدام أفكاره في صنع درع طاقة ثوري من أجل القتال كبطل خارق.",
     "providers": {},
@@ -79363,7 +79480,7 @@
       "Disney+"
     ],
     "imdbId": "tt7728344",
-    "rtScore": 100,
+    "rtScore": null,
     "metacritic": null,
     "tmdbRating": 6.354,
     "tmdbVotes": 130,
@@ -79825,7 +79942,7 @@
       },
       {
         "actor": "David Warner",
-        "actorPhoto": "/AlsZcAY2c4chfOxMW69gHQzH1B2.jpg",
+        "actorPhoto": "/sJ5NyKkTmFGyiTrpCnZ1v0DSnQG.jpg",
         "character": "Arthur Dearborn (voice)"
       },
       {
@@ -80704,35 +80821,35 @@
     "tmdbId": 668,
     "tmdbType": "tv",
     "releaseDate": "2000-11-04",
-    "runtimeMin": 1022,
+    "runtimeMin": 1026,
     "episodes": [
       {
         "season": 1,
         "number": 1,
         "name": "Strategy X",
         "still": "/a5IrCluNHD89woWlkdfjPC6UbO4.jpg",
-        "runtime": 19
+        "runtime": 20
       },
       {
         "season": 1,
         "number": 2,
         "name": "The X-Impulse",
         "still": "/gTNQIiygyaHAs4VXGRzRS1VFcHS.jpg",
-        "runtime": 20
+        "runtime": 21
       },
       {
         "season": 1,
         "number": 3,
         "name": "Rogue Recruit",
         "still": "/1x6fbbx5JNQSSOkuBPZTBD6Cn3G.jpg",
-        "runtime": 20
+        "runtime": 21
       },
       {
         "season": 1,
         "number": 4,
         "name": "Mutant Crush",
         "still": "/6C0guafzqwIj9xPtGGAqvWB14UY.jpg",
-        "runtime": 20
+        "runtime": 21
       },
       {
         "season": 1,
@@ -81086,8 +81203,8 @@
     "imdbId": "tt0247827",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.949,
-    "tmdbVotes": 559,
+    "tmdbRating": 7.955,
+    "tmdbVotes": 561,
     "trailerKey": "7Z7chBBJx1o",
     "videos": [
       {
@@ -81590,7 +81707,7 @@
       }
     ],
     "posterPath": "/oSeJ2nESB77iC6SLo4qcqoadjdt.jpg",
-    "posterTint": "#653627",
+    "posterTint": "#663627",
     "overviewEn": "Wolverine and the X-Men must join together again to not only battle the increasingly powerful Mutant Response Division, but also to prevent a catastrophic future that Xavier has warned Wolverine must never come to pass.",
     "overviewAr": "يجب على ولفيرين و إكس مان أن يتحدوا مرة أخرى ليس فقط لمحاربة قسم الاستجابة للمتحولين الذي يزداد قوة، ولكن أيضًا لمنع مستقبل كارثي حذر زافيير ولفيرين من أنه يجب ألا يحدث أبدًا",
     "providers": {
@@ -81724,375 +81841,375 @@
     "tmdbId": 33623,
     "tmdbType": "tv",
     "releaseDate": "2010-10-20",
-    "runtimeMin": 1322,
+    "runtimeMin": 1155,
     "episodes": [
       {
         "season": 1,
         "number": 1,
         "name": "Breakout (1)",
         "still": "/vOGASvWX1ODxomAJz1Da5jX9nXp.jpg",
-        "runtime": 26
+        "runtime": 23
       },
       {
         "season": 1,
         "number": 2,
         "name": "Breakout (2)",
         "still": "/bQQ1VLWF8knQPRMljxnaG55LliU.jpg",
-        "runtime": 26
+        "runtime": 23
       },
       {
         "season": 1,
         "number": 3,
         "name": "Iron Man Is Born",
         "still": "/3TnaQh2Hn3luPG1arc5tzVkUArG.jpg",
-        "runtime": 26
+        "runtime": 23
       },
       {
         "season": 1,
         "number": 4,
         "name": "Thor the Mighty",
         "still": "/e6Qxqx0Qz5USPnncH5UotXTABuo.jpg",
-        "runtime": 26
+        "runtime": 23
       },
       {
         "season": 1,
         "number": 5,
         "name": "Hulk Versus the World",
         "still": "/pEuT19ZmiyiG7oqeS6pa58bXI90.jpg",
-        "runtime": 26
+        "runtime": 23
       },
       {
         "season": 1,
         "number": 6,
         "name": "Meet Captain America",
         "still": "/oJ5k0D7ooJVyXNHwgPgF3LOYwHZ.jpg",
-        "runtime": 26
+        "runtime": 23
       },
       {
         "season": 1,
         "number": 7,
         "name": "The Man in the Ant Hill",
         "still": "/xuJ5Cv9tKK0N6V1NtWcQhLl4dZT.jpg",
-        "runtime": 26
+        "runtime": 23
       },
       {
         "season": 1,
         "number": 8,
         "name": "Some Assembly Required",
         "still": "/nnS3v6Y4uv2ov33cqB3uhwa7bqc.jpg",
-        "runtime": 26
+        "runtime": 23
       },
       {
         "season": 1,
         "number": 9,
         "name": "Living Legend",
         "still": "/8PzfRzpK4e6hswotWA2jDg2eh3M.jpg",
-        "runtime": 26
+        "runtime": 23
       },
       {
         "season": 1,
         "number": 10,
         "name": "Everything Is Wonderful",
         "still": "/rQMccCa3XcP4ISUJ1idS6NwiUq3.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 11,
         "name": "Panther's Quest",
         "still": "/sDSiAeauaSTTMKDH2eeqw7gdLps.jpg",
-        "runtime": 26
+        "runtime": 23
       },
       {
         "season": 1,
         "number": 12,
         "name": "Gamma World (1)",
         "still": "/zqOzgZqBXihIvIgjEZtoNKXOsTz.jpg",
-        "runtime": 26
+        "runtime": 23
       },
       {
         "season": 1,
         "number": 13,
         "name": "Gamma World (2)",
         "still": "/fFbmmBZRGXumfjDL0ZaFwvZRoa7.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 14,
         "name": "Masters of Evil",
         "still": "/x3gOuE0XRbBEIr3Y4RBmSiJJEPJ.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 15,
         "name": "459",
         "still": "/fUrnzc0ExOABxscOHdZ4Um5CBiS.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 16,
         "name": "Widow's Sting",
         "still": "/xKGdq5O35DcOCnL9lpAHTz92qU9.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 17,
         "name": "The Man Who Stole Tomorrow",
         "still": "/oW53TGXRBGTL2hORvpDEr8Fatxo.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 18,
         "name": "Come the Conqueror",
         "still": "/qDx6sPTF4rjdbsekiKsAfsfvLEO.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 19,
         "name": "The Kang Dynasty",
         "still": "/iQrlz6tejti4owGfEA552u8S6HB.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 20,
         "name": "The Casket of Ancient Winters",
         "still": "/cImttjdC5dIv3eVMAyimvkcaD8k.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 21,
         "name": "Hail Hydra!",
         "still": "/h5MYKQpD5tCx3RCCS7KiWcYInj0.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 22,
         "name": "Ultron-5",
         "still": "/z2VQc7gKWoFu3er7qVxNuRLUj1s.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 23,
         "name": "The Ultron Imperative",
         "still": "/bWd2ZdkUER6J9BXYCM2WKsgf5sF.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 24,
         "name": "This Hostage Earth",
         "still": "/jabFynJnWTulkEcDsK8STapUQxJ.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 25,
         "name": "The Fall of Asgard",
         "still": "/6L2g9OVSPYRtZJ9YtFCbJSXlDxu.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 1,
         "number": 26,
         "name": "A Day Unlike Any Other",
         "still": "/xneM4laLa5M9m25ykOhyfwd6UXC.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 1,
         "name": "The Private War of Doctor Doom",
         "still": "/1ZANdvZfFdjIb9Xhd5H87qrpSLc.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 2,
         "name": "Alone Against A.I.M.",
         "still": "/gyTh2z0Ey491CaHHYS0HaINANRx.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 3,
         "name": "Acts of Vengeance",
         "still": "/i21b342jqBJjkIg1ybIYQEfSm1Y.jpg",
-        "runtime": 26
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 4,
         "name": "Welcome to the Kree Empire",
         "still": "/ctxKDFl9r3sPMD554LEhumdbN8X.jpg",
-        "runtime": 26
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 5,
         "name": "To Steal an Ant-Man",
         "still": "/jVH06Ta2cDfUHELVMp9SpqGnEsl.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 6,
         "name": "Michael Korvac",
         "still": "/hUR0yv9BUHzy4rHXt0Z3S0du7iR.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 7,
         "name": "Who Do You Trust?",
         "still": "/oWdCm8Z1AXxpASn31oDq2Awt6Ez.jpg",
-        "runtime": 26
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 8,
         "name": "The Ballad of Beta Ray Bill",
         "still": "/zOJW7rEkG7txe51sk4vcyAw5JLO.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 9,
         "name": "Nightmare in Red",
         "still": "/fZVEZw78ZCiyh4CGjzcFsGTy0We.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 10,
         "name": "Prisoner of War",
         "still": "/d6sUNywmBgeXyOUCxecQfyZSK6H.jpg",
-        "runtime": 26
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 11,
         "name": "Infiltration",
         "still": "/oXUr9Ccv4b5WcSp1mgoxLE9UO3p.jpg",
-        "runtime": 26
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 12,
         "name": "Secret Invasion",
         "still": "/A73mVMV4gQMc1Ay9Uy4tL8mYxMz.jpg",
-        "runtime": 26
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 13,
         "name": "Along Came a Spider…",
         "still": "/wqSo4zESJbhe0NnGsHsBMieFBg0.jpg",
-        "runtime": 26
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 14,
         "name": "Behold… The Vision",
         "still": "/z9uYPsuIsb7ntoYo0PoReK9lhlZ.jpg",
-        "runtime": 26
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 15,
         "name": "Powerless",
         "still": "/8KTexRzVEpKZ4vJkyoRyrDUQ0fo.jpg",
-        "runtime": 26
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 16,
         "name": "Assault on 42",
         "still": "/9csIhgfr5jQjZ4aeNP5dCbV79H5.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 17,
         "name": "Ultron Unlimited",
         "still": "/AdO0RUr5bTvy483AW04UNImu4Tw.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 18,
         "name": "Yellowjacket",
         "still": "/li5nDuEcywKr3mugci7H7HIWuD1.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 19,
         "name": "Emperor Stark",
         "still": "/hRVdPD5EKKTIgDEFD6hoW303TEe.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 20,
         "name": "Code Red",
         "still": "/sM63yEDam8m0jiHwHZNdzYr6aoL.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 21,
         "name": "Winter Soldier",
         "still": "/1tvnUgz0qmj7tjbifM2HokM0itc.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 22,
         "name": "The Deadliest Man Alive",
         "still": "/2Fh75NPmhJM6m9oCCuijGObOmyK.jpg",
-        "runtime": 26
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 23,
         "name": "New Avengers",
         "still": "/dbWWSbIOCMeQpcHyL9YEIGJkKdq.jpg",
-        "runtime": 26
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 24,
         "name": "Operation Galactic Storm",
         "still": "/uhO17TimQCHXfnvfiXNZmd034Wu.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 25,
         "name": "Live Kree or Die",
         "still": "/wYlzzKN2E4znAzB8N4T2ZMsGuRx.jpg",
-        "runtime": 25
+        "runtime": 22
       },
       {
         "season": 2,
         "number": 26,
         "name": "Avengers Assemble",
         "still": "/8ZRm2TcI5QgcjPAu02syvN4uE1P.jpg",
-        "runtime": 25
+        "runtime": 22
       }
     ],
     "posterPath": "/r1JDhMrqCOZKh7lc0vQlRYQ46cE.jpg",
-    "posterTint": "#6b7447",
+    "posterTint": "#6a7446",
     "overviewEn": "The most powerful villains on the planet escape from prison. However, none of the superheroes can stop them without help, not even S.H.I.E.L.D. The Avengers then join forces to fight evil, and discover that as a group they are stronger.",
     "overviewAr": null,
     "providers": {
@@ -83332,7 +83449,7 @@
       "/mKUvoIXdK4UhUnJ8JVyGtCtFZ5W.jpg",
       "/qTO9i0PyE9cPO1tLxy8zF2icb3O.jpg",
       "/pMcT6ZA4BilNRssvO7loWAi1Eyg.jpg",
-      "/61JDGH9suGUXHSG0npCWOjReVS8.jpg"
+      "/cA1lBvsrNLNpdEnShIr4G25LUpM.jpg"
     ],
     "backdrop": "/vQo0a7zj2Ba45IKLXDRsFBopR20.jpg",
     "cast": [
@@ -83688,7 +83805,7 @@
       },
       {
         "actor": "Jeremy Kent Jackson",
-        "actorPhoto": "/jpVI15LVSS8f7VGDay35mGaxvAR.jpg",
+        "actorPhoto": "/2ejurdy0rqXlqzv0AaBy13AFOQj.jpg",
         "character": "X-Ray (voice)"
       },
       {
@@ -84205,7 +84322,7 @@
     "imdbId": "tt2455514",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.284,
+    "tmdbRating": 6.3,
     "tmdbVotes": 88,
     "trailerKey": null,
     "videos": [],
@@ -84213,11 +84330,11 @@
       "/gkGIiIIkHOeVXzwjBNFTRqTCnqF.jpg",
       "/fx40XTBggNxO7wvhpQOVahxAlRz.jpg",
       "/xxJbuRwU3ssxxrxrI38URtLkf6L.jpg",
-      "/tZp2K5oQBSDePDpSsHgGRNwy9lQ.jpg",
       "/o4cYQm20gWdYnllHKrBIVL5rdWd.jpg",
       "/eRG9OumCkqRAHlfPnpLmUBWJdh6.jpg",
-      "/qh0c7PhhYnSiQPOTRCWFBbg0TqB.jpg",
-      "/6KosLUxtEB2AceZM5e7vzCpMKwY.jpg"
+      "/6KosLUxtEB2AceZM5e7vzCpMKwY.jpg",
+      "/xpo41VWOmRRnFe48b5921kVRIhV.jpg",
+      "/5kDLoPfyIOLYC8uWUZb8vI50VSN.jpg"
     ],
     "backdrop": "/7p0QLfjFx1iJzJ6iB82mp7E9qIH.jpg",
     "cast": [
@@ -84427,7 +84544,7 @@
         "season": 1,
         "number": 9,
         "name": "We Are Family",
-        "still": "/u3KdnPc4PT7tFh20c46cMfCjBEs.jpg",
+        "still": "/3XyF0daivDUoulUXESXt8GqmpB1.jpg",
         "runtime": 22
       },
       {
@@ -84448,7 +84565,7 @@
         "season": 1,
         "number": 12,
         "name": "Crystal Blue Persuasion",
-        "still": "/oyVAvhGM8WHamURXlwwD9mH8PGT.jpg",
+        "still": "/vpSIVHU0baxyBfFv0PX0s4pjJMM.jpg",
         "runtime": 22
       },
       {
@@ -84469,7 +84586,7 @@
         "season": 1,
         "number": 15,
         "name": "Accidents Will Happen",
-        "still": "/6BX87gCJyThPWFDJVWp8HM5f4Mq.jpg",
+        "still": "/6oX7PPkJmNG5vtZBqg4OSymlYIa.jpg",
         "runtime": 22
       },
       {
@@ -84644,7 +84761,7 @@
         "season": 2,
         "number": 14,
         "name": "Back in Black",
-        "still": "/trzXb32waOSBjAv4yg8WdqjJMnf.jpg",
+        "still": "/ultNnaBOQ4bzD0fThbdHeC8DKKi.jpg",
         "runtime": 22
       },
       {
@@ -85136,8 +85253,8 @@
     "imdbId": "tt16026746",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.7,
-    "tmdbVotes": 946,
+    "tmdbRating": 8.692,
+    "tmdbVotes": 953,
     "trailerKey": "pv3Ss8o9gGQ",
     "videos": [
       {
@@ -85382,7 +85499,7 @@
       },
       {
         "actor": "Ben Pronsky",
-        "actorPhoto": "/d4I1Y8LiELi6mY8A9RLX0ZHfdlL.jpg",
+        "actorPhoto": "/xdHHBqo8iEGRueXyD4tigYoZ4yW.jpg",
         "character": "Garrison Kane (voice)"
       },
       {
@@ -85469,8 +85586,8 @@
     "imdbId": "tt16026746",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 8.7,
-    "tmdbVotes": 946,
+    "tmdbRating": 8.692,
+    "tmdbVotes": 953,
     "trailerKey": "pv3Ss8o9gGQ",
     "videos": [
       {
@@ -85825,7 +85942,7 @@
       },
       {
         "actor": "Ben Pronsky",
-        "actorPhoto": "/d4I1Y8LiELi6mY8A9RLX0ZHfdlL.jpg",
+        "actorPhoto": "/xdHHBqo8iEGRueXyD4tigYoZ4yW.jpg",
         "character": "Garrison Kane (voice)"
       },
       {
@@ -85900,10 +86017,10 @@
       "Disney+"
     ],
     "imdbId": "tt2245084",
-    "rtScore": 90,
-    "metacritic": 74,
-    "tmdbRating": 7.723,
-    "tmdbVotes": 17238,
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 7.722,
+    "tmdbVotes": 17289,
     "trailerKey": "8IdMPpKMdcc",
     "videos": [
       {
@@ -86156,12 +86273,12 @@
       }
     ],
     "authors": [
-      "Chris Williams",
-      "Don Hall"
+      "Don Hall",
+      "Chris Williams"
     ],
     "authorPhotos": [
-      "/eE2NDdeKN1DC3XuV6L4xuEbVaS.jpg",
-      "/wT8rqrI65ROqwuJUGEv1A0rLoE0.jpg"
+      "/wT8rqrI65ROqwuJUGEv1A0rLoE0.jpg",
+      "/eE2NDdeKN1DC3XuV6L4xuEbVaS.jpg"
     ],
     "authorRole": "director",
     "genres": [
@@ -86652,8 +86769,8 @@
     "imdbId": "tt5515212",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.569,
-    "tmdbVotes": 109,
+    "tmdbRating": 7.564,
+    "tmdbVotes": 110,
     "trailerKey": "uapgLQveCYM",
     "videos": [
       {
@@ -86950,8 +87067,8 @@
     "imdbId": "tt13622958",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 7.505,
-    "tmdbVotes": 295,
+    "tmdbRating": 7.507,
+    "tmdbVotes": 296,
     "trailerKey": "7xidOWnzSu4",
     "videos": [
       {
@@ -87023,7 +87140,7 @@
       },
       {
         "actor": "Dichen Lachman",
-        "actorPhoto": "/ySRHqthzU1gcEhV5rt7awZCzcwd.jpg",
+        "actorPhoto": "/yLrpMHBNtuUAu3M9EjaYHnn5EEY.jpg",
         "character": "Additional Voice Talent (voice)"
       },
       {
@@ -87340,7 +87457,7 @@
     "runtimeMin": 45,
     "episodes": [],
     "posterPath": "/da2AREjdecPInHzWeZ550X1aYDU.jpg",
-    "posterTint": "#bb8f40",
+    "posterTint": "#bb8e40",
     "overviewEn": "Phineas and Ferb team up with the Avengers to save the world from Dr. Doofenshmirtz and a group of dangerous supervillains.",
     "overviewAr": null,
     "providers": {
@@ -87357,7 +87474,7 @@
     "imdbId": "tt33336639",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 6.571,
+    "tmdbRating": 6.6,
     "tmdbVotes": 210,
     "trailerKey": "stHZPQQyuJ0",
     "videos": [
@@ -88555,9 +88672,6 @@
     "overviewEn": "Follow the adventures (and misadventures) of best friends and super geniuses, Tony Stark, Riri Williams and Amadeus Cho as they work together to solve problems both big and small and protect their city.",
     "overviewAr": "يتعاون الأصدقاء العباقرة توني ستارك وريري ويليامز وأماديوس تشو لحل المشكلات وحماية مدينتهم. ويرتدون بدلاتهم الحديدية ليصبحوا آيرون مان وآيرون هارت وآيرون هالك، ويخوضوا مغامرات بمساعدة فيجن وآيرون باب.",
     "providers": {
-      "OM": [
-        "TOD"
-      ],
       "AE": [
         "STARZPLAY",
         "TOD"
@@ -89664,15 +89778,16 @@
     "imdbId": "tt53055982",
     "rtScore": null,
     "metacritic": null,
-    "tmdbRating": 3.571,
-    "tmdbVotes": 14,
+    "tmdbRating": 3.625,
+    "tmdbVotes": 16,
     "trailerKey": null,
     "videos": [],
     "posters": [
       "/8DBvNEIrieDpRiOJnHD7VIDgHIw.jpg",
       "/tzu94D0kp1rZvg1zEDx8GKZHwMf.jpg",
       "/3GZyPzRrXtEwSxtXs3YxAbmMjQY.jpg",
-      "/hnhx2vgdaPT8N2ypP8828mmAnZQ.jpg"
+      "/hnhx2vgdaPT8N2ypP8828mmAnZQ.jpg",
+      "/n07afANLzR8WmlACZ2tRKBe0hp7.jpg"
     ],
     "backdrop": "/iqEDOvhCJsdfR56UbmonUUsz868.jpg",
     "cast": [],
@@ -92102,7 +92217,7 @@
     "runtimeMin": 22,
     "episodes": [],
     "posterPath": "/auiRFbbnMhnclaIMNGcQg0Uba8Y.jpg",
-    "posterTint": "#4f4b48",
+    "posterTint": "#4f4b49",
     "overviewEn": "After speaking at the Wakanda Embassy, Black Panther fights Thanos and fends him off with the help of fellow Avengers Captain America, Thor, Iron Man, Hulk, and Black Widow. After regaining conscious, Thanos is approached by Erik Killmonger and Ulysses Klaue in a plot where they will obtain the Vibranium in Wakanda to empower Thanos. When Black Panther discovers this plot, he must work with Shuri, Okoye, and the Avengers to defeat them.",
     "overviewAr": null,
     "providers": {
@@ -93324,91 +93439,6 @@
     "genres": [
       "Animation",
       "Kids"
-    ]
-  },
-  "marvel-zombies-the-fist-of-khonshu": {
-    "tmdbId": null,
-    "tmdbType": null,
-    "releaseDate": "2028-10",
-    "runtimeMin": null,
-    "episodes": [],
-    "posterPath": null,
-    "posterTint": "#241414",
-    "overviewEn": null,
-    "overviewAr": null,
-    "providers": {},
-    "providersGlobal": [],
-    "imdbId": null,
-    "rtScore": null,
-    "metacritic": null,
-    "tmdbRating": null,
-    "tmdbVotes": null,
-    "trailerKey": null,
-    "videos": [],
-    "posters": [],
-    "backdrop": null,
-    "cast": [],
-    "authors": [],
-    "authorPhotos": [],
-    "authorRole": null,
-    "genres": []
-  },
-  "marvel-zombies-the-last-guardian": {
-    "tmdbId": null,
-    "tmdbType": null,
-    "releaseDate": "2029-10",
-    "runtimeMin": null,
-    "episodes": [],
-    "posterPath": null,
-    "posterTint": "#241414",
-    "overviewEn": null,
-    "overviewAr": null,
-    "providers": {},
-    "providersGlobal": [],
-    "imdbId": null,
-    "rtScore": null,
-    "metacritic": null,
-    "tmdbRating": null,
-    "tmdbVotes": null,
-    "trailerKey": null,
-    "videos": [],
-    "posters": [],
-    "backdrop": null,
-    "cast": [],
-    "authors": [],
-    "authorPhotos": [],
-    "authorRole": null,
-    "genres": []
-  },
-  "zodiac": {
-    "tmdbId": 337844,
-    "tmdbType": "tv",
-    "releaseDate": "2028",
-    "runtimeMin": null,
-    "episodes": [],
-    "posterPath": "/A0Q6ttr7FPG93Jmft45e8pwsPIn.jpg",
-    "posterTint": "#080707",
-    "overviewEn": "A pair of spies chase targets who have special abilities in the Marvel Cinematic Universe (MCU).",
-    "overviewAr": null,
-    "providers": {},
-    "providersGlobal": [],
-    "imdbId": "tt48452696",
-    "rtScore": null,
-    "metacritic": null,
-    "tmdbRating": null,
-    "tmdbVotes": null,
-    "trailerKey": null,
-    "videos": [],
-    "posters": [
-      "/A0Q6ttr7FPG93Jmft45e8pwsPIn.jpg"
-    ],
-    "backdrop": "/3gx3P8y0TShRVuKId6WvUacheOy.jpg",
-    "cast": [],
-    "authors": [],
-    "authorPhotos": [],
-    "authorRole": null,
-    "genres": [
-      "Drama"
     ]
   }
 }
