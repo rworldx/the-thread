@@ -325,6 +325,7 @@ export const VERSION_TIES: string[][] = [
   ],
   [
     "doctor-octopus/superior-spider-man",
+    "miles-morales/marvels-spider-man",
     "prowler/iron-spider",
   ],
   [
@@ -342,6 +343,7 @@ export const VERSION_TIES: string[][] = [
     "blade/blade-knight",
     "black-widow/claire-voyant",
     "mister-negative/marvels-spider-man",
+    "tinkerer/marvels-spider-man",
     "black-panther/ultimate-universe",
   ],
   [
@@ -465,6 +467,7 @@ export const VERSION_TIES: string[][] = [
   [
     "deadpool/headpool",
     "howard-the-duck/zombie",
+    "ganke-lee/tinkerer",
   ],
   [
     "deadpool/nicepool",

@@ -1258,6 +1258,16 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marveldatabase/images/6/6f/Anton_Miguel_Rodriquez_%28Earth-616%29_from_Sinister_War_Vol_1_2_001.jpg/revision/latest?cb=20231117151828",
   scarecrow:
     "https://static.wikia.nocookie.net/marveldatabase/images/7/7c/Ebenezer_Laughton_%28Earth-616%29_from_Danny_Ketch_Ghost_Rider_Vol_1_2_001.jpg/revision/latest?cb=20231001203711",
+  "tinkerer":
+    "https://static.wikia.nocookie.net/marveldatabase/images/4/45/Phineas_Mason_%28Earth-616%29_from_Marvel_Masterpieces_Trading_Cards_2008_001.jpg/revision/latest?cb=20160906000531",
+  "ganke-lee":
+    "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Ganke_Lee_%28Earth-1610%29_from_Miles_Morales_Spider-Man_Vol_3_1.png/revision/latest?cb=20260825195345",
+  "danika-hart":
+    "https://static.wikia.nocookie.net/marveldatabase/images/0/06/Danika_Hart_%28Earth-616%29_from_Spider-Man_Vol_2_9_001.jpg/revision/latest?cb=20161119162852",
+  "hailey-cooper":
+    "https://static.wikia.nocookie.net/marveldatabase/images/2/24/Hailey_Cooper_%28Earth-1048%29_from_Marvel%27s_Spider-Man_2_003.jpeg/revision/latest?cb=20250331202449",
+  "simon-krieger":
+    "https://static.wikia.nocookie.net/marveldatabase/images/b/b6/Simon_Krieger_%28Earth-1048%29_from_Marvel%27s_Spider-Man_Miles_Morales_001.png/revision/latest?cb=20210402232522",
   "j-jonah-jameson":
     "https://static.wikia.nocookie.net/marveldatabase/images/9/96/John_Jonah_Jameson_%28Earth-616%29_from_Marvel_Knights_Spider-Man_Vol_1_4_001.jpg/revision/latest?cb=20161214062419",
   /* Batch 16. The Marquis of Death is Clyde Wyncham Jr. on Earth-807128,

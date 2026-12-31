@@ -188,6 +188,13 @@ export const VERSION_NAMES: Record<
   kingpin: { person: ["Wilson Fisk"] },
   mysterio: { person: ["Quentin Beck"] },
   vulture: { person: ["Adrian Toomes"] },
+  /* The game keeps who its Tinkerer is for the story, so the page does too. */
+  tinkerer: { person: ["Phineas Mason", "Tinkerer"], only: { "marvels-spider-man": [], ultimate: ["Elijah Stern"] } },
+  "ganke-lee": { person: ["Ganke Lee"], also: { "marvels-spider-man": ["The Gankster"] } },
+  "danika-hart": { person: ["Danika Hart"] },
+  "simon-krieger": { person: ["Simon Krieger"] },
+  "rio-morales": { person: ["Rio Morales"] },
+  "jefferson-davis": { person: ["Jefferson Davis"] },
   scorpion: { person: ["Mac Gargan", "Scorpion"] },
   shocker: { person: ["Herman Schultz"] },
   rhino: { person: ["Aleksei Sytsevich"] },

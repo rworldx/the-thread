@@ -17,7 +17,7 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["doctor-strange", ["hulk/bruce-banner"]],
   ["miles-morales", ["thanos/infinity-war"]],
   ["groot", ["venom/films"]],
-  ["spider-man-andrew", ["groot/baby-groot"]],
+  ["spider-man-andrew", ["groot/baby-groot", "spider-man/marvels-spider-man", "miles-morales/marvels-spider-man"]],
   [
     "mary-jane-watson",
     [
@@ -809,4 +809,11 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["powers-that-be", ["skaar/green-spring"]],
   ["haazareth-three", ["legion/sentinel-one"]],
   ["natural-order", ["talos/abundant-glove"]],
+  /* The PlayStation games of 2018 to 2023, and the Tinkerers. */
+  ["jefferson-davis", ["prowler/marvels-spider-man", "tinkerer/marvels-spider-man", "rhino/marvels-spider-man"]],
+  ["rio-morales", ["j-jonah-jameson/marvels-spider-man", "rio-morales/marvels-spider-man", "jefferson-davis/marvels-spider-man"]],
+  ["ganke-lee", ["tinkerer/homecoming", "ganke-lee/spider-verse", "ganke-lee/marvels-spider-man"]],
+  ["tinkerer", ["tinkerer/spectacular-spider-man", "tinkerer/ultimate-alliance-2", "tinkerer/marvels-spider-man-2017"]],
+  ["simon-krieger", ["danika-hart/marvels-spider-man", "tinkerer/ultimate"]],
+  ["danika-hart", ["ganke-lee/tinkerer", "simon-krieger/comics"]],
 ];

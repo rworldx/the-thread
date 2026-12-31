@@ -4558,5 +4558,30 @@
     "image": "/art/boris.jpg",
     "source": "chosen",
     "matchedAs": "hand-picked"
+  },
+  "tinkerer": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/45/Phineas_Mason_%28Earth-616%29_from_Marvel_Masterpieces_Trading_Cards_2008_001.jpg/revision/latest?cb=20160906000531",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "ganke-lee": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Ganke_Lee_%28Earth-1610%29_from_Miles_Morales_Spider-Man_Vol_3_1.png/revision/latest?cb=20260825195345",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "danika-hart": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/06/Danika_Hart_%28Earth-616%29_from_Spider-Man_Vol_2_9_001.jpg/revision/latest?cb=20161119162852",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "hailey-cooper": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/24/Hailey_Cooper_%28Earth-1048%29_from_Marvel%27s_Spider-Man_2_003.jpeg/revision/latest?cb=20250331202449",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
+  },
+  "simon-krieger": {
+    "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b6/Simon_Krieger_%28Earth-1048%29_from_Marvel%27s_Spider-Man_Miles_Morales_001.png/revision/latest?cb=20210402232522",
+    "source": "chosen",
+    "matchedAs": "hand-picked"
   }
 }

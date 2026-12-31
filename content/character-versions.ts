@@ -2425,6 +2425,49 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "j-jonah-jameson": [
     {
+      "slug": "marvels-spider-man",
+      "group": "variant",
+      "affiliation": [
+        "Daily Bugle"
+      ],
+      "nameEn": "J. Jonah Jameson (Marvel's Spider-Man games)",
+      "nameAr": "ج. جونا جيمسون (ألعاب سبايدر مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/94/John_Jonah_Jameson_%28Earth-1048%29_from_Marvel%27s_Spider-Man_%28video_game%29_promo_art_002.png/revision/latest?cb=20201123102517",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "A podcast the whole city plays",
+          "ar": "بودكاست تسمعه المدينة كلها"
+        },
+        {
+          "en": "Blames Spider-Man for the weather",
+          "ar": "يلوم سبايدر مان حتى على الطقس"
+        },
+        {
+          "en": "Hangs up on any caller who disagrees",
+          "ar": "يغلق الخط في وجه من يخالفه"
+        },
+        {
+          "en": "Now has two Spider-Men to shout about",
+          "ar": "صار لديه اثنان من سبايدر مان ليصرخ عليهما"
+        }
+      ],
+      "origin": {
+        "en": "He has left the Daily Bugle for a podcast called Just the Facts, which plays over the city as you swing through it. He is sure one Spider-Man was a menace, and then a second one turns up.",
+        "ar": "ترك الديلي بيوغل ليقدّم بودكاست اسمه «الحقائق فقط»، يُسمع في أنحاء المدينة وأنت تتأرجح فيها. كان واثقًا أن سبايدر مان واحدًا خطر، ثم ظهر الثاني."
+      },
+      "titles": [],
+      "placement": {
+        "below": "vanessa-carlysle"
+      },
+      "related": [
+        {"id": "spider-man", "kind": "enemy"},
+        {"id": "miles-morales", "kind": "enemy"},
+        {"id": "danika-hart", "kind": "enemy"},
+        {"id": "man-wolf", "kind": "family"}
+      ]
+    },
+    {
       "slug": "raimi",
       "group": "variant",
       "affiliation": [
@@ -19992,6 +20035,57 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "miles-morales": [
     {
+      "slug": "marvels-spider-man",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Miles Morales (Marvel's Spider-Man games)",
+      "nameAr": "مايلز موراليس (ألعاب سبايدر مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f6/Marvel%27s_Spider-Man_Miles_Morales_Cover_Textless.jpg/revision/latest?cb=20221208113412",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Venom blasts, punches and leaps",
+          "ar": "يضرب ويقفز بكهرباء السم"
+        },
+        {
+          "en": "Drains energy straight out of machines",
+          "ar": "يسحب الطاقة من الآلات مباشرة"
+        },
+        {
+          "en": "Turns invisible for short stretches",
+          "ar": "يتخفّى عن الأنظار لوقت قصير"
+        },
+        {
+          "en": "Heals a bad beating in one night",
+          "ar": "تلتئم إصاباته الشديدة في ليلة"
+        },
+        {
+          "en": "Spider-sense, speed and wall-crawling",
+          "ar": "حاسة عنكبوتية وسرعة وتسلق للجدران"
+        }
+      ],
+      "origin": {
+        "en": "Peter Parker trained him for a year, then left the city to him over Christmas. Miles has just moved to Harlem, where an energy company and an army of masked thieves are at war on his new street, and he finds out he can do things Peter cannot.",
+        "ar": "درّبه بيتر باركر سنة، ثم ترك له المدينة في عطلة عيد الميلاد. انتقل مايلز لتوّه إلى هارلم، حيث تتحارب في شارعه الجديد شركة طاقة وجيش من اللصوص المقنّعين، ويكتشف أن لديه قدرات لا يملكها بيتر."
+      },
+      "titles": [],
+      "placement": {
+        "below": "miles-morales"
+      },
+      "related": [
+        {"id": "spider-man", "kind": "mentor"},
+        {"id": "rio-morales", "kind": "family"},
+        {"id": "jefferson-davis", "kind": "family"},
+        {"id": "prowler", "kind": "family"},
+        {"id": "ganke-lee", "kind": "friend"},
+        {"id": "hailey-cooper", "kind": "love"},
+        {"id": "danika-hart", "kind": "ally"},
+        {"id": "tinkerer", "kind": "enemy"},
+        {"id": "simon-krieger", "kind": "enemy"},
+        {"id": "rhino", "kind": "enemy"}
+      ]
+    },
+    {
       "slug": "captain-universe",
       "group": "form",
       "affiliation": [],
@@ -21001,6 +21095,46 @@ const drafts: Record<string, VersionDraft[]> = {
     },
   ],
   "prowler": [
+    {
+      "slug": "marvels-spider-man",
+      "group": "variant",
+      "affiliation": [],
+      "category": "antivillain",
+      "nameEn": "Prowler (Marvel's Spider-Man games)",
+      "nameAr": "براولر (ألعاب سبايدر مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b0/Aaron_Davis_%28Earth-1048%29_from_Marvel%27s_Spider-Man_Miles_Morales_001.png/revision/latest?cb=20201107120219",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "A cloaking suit with energy claws",
+          "ar": "بذلة تخفٍّ بمخالب طاقة"
+        },
+        {
+          "en": "An electrical engineer who built it all",
+          "ar": "مهندس كهرباء صنعها كلها"
+        },
+        {
+          "en": "Fights nose to nose with Spider-Man",
+          "ar": "يقاتل سبايدر مان وجهًا لوجه"
+        },
+        {
+          "en": "Knew Miles by the way he fights",
+          "ar": "عرف مايلز من أسلوبه في القتال"
+        }
+      ],
+      "origin": {
+        "en": "Miles's uncle was cut out of the family years ago and will not say why. Now he repairs the subway in Harlem, asks the new Spider-Man for a hand with the trains, and turns out to know exactly who is behind the mask.",
+        "ar": "أُبعد عمّ مايلز عن العائلة منذ سنوات ولا يقول لماذا. يعمل اليوم في صيانة مترو هارلم، ويطلب من سبايدر مان الجديد مساعدته في القطارات، فيتبيّن أنه يعرف تمامًا من وراء القناع."
+      },
+      "titles": [],
+      "placement": {
+        "below": "batroc"
+      },
+      "related": [
+        {"id": "miles-morales", "kind": "family"},
+        {"id": "jefferson-davis", "kind": "family"}
+      ]
+    },
     {
       "slug": "earth-42",
       "group": "other",
@@ -23668,6 +23802,58 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "spider-man": [
     {
+      "slug": "marvels-spider-man",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Spider-Man (Marvel's Spider-Man games)",
+      "nameAr": "سبايدر مان (ألعاب سبايدر مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/7/7f/Peter_Parker_%28Earth-1048%29_from_Marvel%27s_Spider-Man_2_005.jpg/revision/latest?cb=20231117033153",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Lifts cars and throws them",
+          "ar": "يرفع السيارات ويقذفها"
+        },
+        {
+          "en": "Holds a helicopter down with a web",
+          "ar": "يثبّت مروحية بشبكته"
+        },
+        {
+          "en": "Dodges gunfire by spider-sense",
+          "ar": "يتفادى الرصاص بحاسته العنكبوتية"
+        },
+        {
+          "en": "Web bombs, drones and gadgets he builds",
+          "ar": "قنابل شبكية وطائرات مسيّرة من صنعه"
+        },
+        {
+          "en": "Eight years of experience",
+          "ar": "خبرة ثماني سنوات"
+        }
+      ],
+      "origin": {
+        "en": "He has been Spider-Man for eight years when the first game starts: out of college, late on the rent, and working for a scientist he admires. In the games he passes on what he knows to Miles Morales, and New York gets two Spider-Men.",
+        "ar": "تبدأ اللعبة الأولى وقد مضت ثماني سنوات وهو سبايدر مان: تخرّج في الجامعة، وتأخّر في دفع الإيجار، ويعمل مع عالم يُعجب به. وفي الألعاب ينقل خبرته إلى مايلز موراليس، فيصير لنيويورك اثنان من سبايدر مان."
+      },
+      "titles": [],
+      "placement": {
+        "below": "spider-man-tom"
+      },
+      "related": [
+        {"id": "miles-morales", "kind": "student"},
+        {"id": "mary-jane-watson", "kind": "love"},
+        {"id": "aunt-may", "kind": "family"},
+        {"id": "doctor-octopus", "kind": "enemy"},
+        {"id": "mister-negative", "kind": "enemy"},
+        {"id": "kingpin", "kind": "enemy"},
+        {"id": "rhino", "kind": "enemy"},
+        {"id": "kraven", "kind": "enemy"},
+        {"id": "venom", "kind": "enemy"},
+        {"id": "harry-osborn", "kind": "friend"},
+        {"id": "yuri-watanabe", "kind": "ally"}
+      ]
+    },
+    {
       "slug": "spider-man-tom",
       "group": "variant",
       "existing": "spider-man-tom"
@@ -25053,6 +25239,49 @@ const drafts: Record<string, VersionDraft[]> = {
     },
   ],
   "rhino": [
+    {
+      "slug": "marvels-spider-man",
+      "group": "variant",
+      "affiliation": [
+        "Sinister Six"
+      ],
+      "nameEn": "Rhino (Marvel's Spider-Man games)",
+      "nameAr": "الكركدن (ألعاب سبايدر مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/82/Aleksei_Sytsevich_%28Earth-1048%29_from_Marvel%27s_Spider-Man_Miles_Morales_promo_001.png/revision/latest?cb=20201121094222",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Runs through buildings without slowing",
+          "ar": "يخترق المباني دون أن يبطئ"
+        },
+        {
+          "en": "Armour rebuilt stronger each time",
+          "ar": "درع يُعاد بناؤه أقوى كل مرة"
+        },
+        {
+          "en": "Took both Spider-Men to stop",
+          "ar": "احتاج إيقافه إلى الاثنين من سبايدر مان"
+        },
+        {
+          "en": "Fights on long after others drop",
+          "ar": "يواصل القتال بعد أن يسقط غيره"
+        }
+      ],
+      "origin": {
+        "en": "One of the Sinister Six in the first game. A year later the police are flying him to another prison when his cage falls on the city, and he charges through a shopping mall with two Spider-Men hanging on to him.",
+        "ar": "أحد أفراد الستة الأشرار في اللعبة الأولى. بعد عام تنقله الشرطة جوًا إلى سجن آخر، فيسقط قفصه على المدينة، ويندفع عبر مركز تسوق وعلى ظهره اثنان من سبايدر مان."
+      },
+      "titles": [],
+      "placement": {
+        "below": "strong-guy"
+      },
+      "related": [
+        {"id": "spider-man", "kind": "enemy"},
+        {"id": "miles-morales", "kind": "enemy"},
+        {"id": "scorpion", "kind": "ally"},
+        {"id": "doctor-octopus", "kind": "ally"}
+      ]
+    },
     {
       "slug": "amazing-spider-man-2",
       "group": "variant",
@@ -28574,6 +28803,545 @@ const drafts: Record<string, VersionDraft[]> = {
       "placement": {
         "below": "william-stryker"
       }
+    },
+  ],
+  "rio-morales": [
+    {
+      "slug": "marvels-spider-man",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Rio Morales (Marvel's Spider-Man games)",
+      "nameAr": "ريو موراليس (ألعاب سبايدر مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c1/Rio_Morales_%28Earth-1048%29_from_Marvel%27s_Spider-Man_2_001.jpg/revision/latest?cb=20240502200359",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Runs for the city council",
+          "ar": "تترشّح لمجلس المدينة"
+        },
+        {
+          "en": "Stands up to Roxxon in public",
+          "ar": "تواجه روكسون علنًا"
+        },
+        {
+          "en": "Gets a whole neighbourhood to listen",
+          "ar": "يصغي إليها حيّ بأكمله"
+        },
+        {
+          "en": "Dinner for everyone her son brings home",
+          "ar": "عشاء لكل من يدعوه ابنها"
+        }
+      ],
+      "origin": {
+        "en": "She moves Miles back to the Harlem flat she grew up in and runs for city council, because Roxxon knocked down part of the neighbourhood to build its tower. Her rallies are where the trouble starts.",
+        "ar": "تعود بمايلز إلى شقة هارلم التي نشأت فيها، وتترشّح لمجلس المدينة لأن روكسون هدمت جزءًا من الحي لتبني برجها. ومن تجمّعاتها الانتخابية تبدأ المتاعب."
+      },
+      "titles": [],
+      "placement": {
+        "below": "tadashi-hamada"
+      },
+      "related": [
+        {"id": "miles-morales", "kind": "family"},
+        {"id": "jefferson-davis", "kind": "love"},
+        {"id": "ganke-lee", "kind": "ally"},
+        {"id": "simon-krieger", "kind": "enemy"}
+      ]
+    },
+  ],
+  "jefferson-davis": [
+    {
+      "slug": "marvels-spider-man",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Jefferson Davis (Marvel's Spider-Man games)",
+      "nameAr": "جيفرسون ديفيس (ألعاب سبايدر مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/Jefferson_Davis_%28Earth-1048%29_from_Marvel%27s_Spider-Man_%28video_game%29_003.jpg/revision/latest?cb=20231128132810",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Rammed a truck to save Spider-Man",
+          "ar": "صدم شاحنة لينقذ سبايدر مان"
+        },
+        {
+          "en": "Decorated by the mayor for bravery",
+          "ar": "كرّمه العمدة على شجاعته"
+        },
+        {
+          "en": "A stun gun and police training",
+          "ar": "مسدس صاعق وتدريب شرطي"
+        },
+        {
+          "en": "Used to record music with his brother",
+          "ar": "كان يسجّل الموسيقى مع أخيه"
+        }
+      ],
+      "origin": {
+        "en": "A Brooklyn police officer who works a case beside Spider-Man in the first game and earns his respect in one night. Miles keeps asking himself what his father would do.",
+        "ar": "شرطي من بروكلين يعمل في قضية مع سبايدر مان في اللعبة الأولى، ويكسب احترامه في ليلة واحدة. ويظل مايلز يسأل نفسه: ماذا كان أبي سيفعل؟"
+      },
+      "titles": [],
+      "placement": {
+        "below": "adam-kane"
+      },
+      "related": [
+        {"id": "miles-morales", "kind": "family"},
+        {"id": "rio-morales", "kind": "love"},
+        {"id": "prowler", "kind": "family"},
+        {"id": "spider-man", "kind": "ally"},
+        {"id": "yuri-watanabe", "kind": "friend"}
+      ]
+    },
+  ],
+  "tinkerer": [
+    {
+      "slug": "marvels-spider-man-2017",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Tinkerer (Marvel's Spider-Man, 2017)",
+      "nameAr": "تينكرر (سبايدر مان، 2017)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ac/Phineas_Mason_%28Earth-17628%29_from_Marvel%27s_Spider-Man_%28animated_series%29_Season_2_12.png/revision/latest?cb=20200110200255",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "A high-tech wand of his own",
+          "ar": "عصا متطورة من صنعه"
+        },
+        {
+          "en": "Gadgets for any kind of cheating",
+          "ar": "أدوات لكل أنواع الغش"
+        },
+        {
+          "en": "Great inventions, small ambitions",
+          "ar": "اختراعات كبيرة وطموحات صغيرة"
+        }
+      ],
+      "origin": {
+        "en": "The cartoon's Tinkerer could build anything and spends it on fixing a baseball game, so that his team wins for once. Spider-Man happens to be in the stands.",
+        "ar": "تينكرر هذا المسلسل قادر على صنع أي شيء، فيستغل ذلك في التلاعب بمباراة بيسبول ليفوز فريقه ولو مرة. وسبايدر مان بين المتفرجين."
+      },
+      "titles": [
+        "spider-man-2017"
+      ],
+      "placement": {
+        "below": "valeria-richards"
+      },
+      "related": [
+        {"id": "spider-man", "kind": "enemy"}
+      ]
+    },
+    {
+      "slug": "ultimate-alliance-2",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Tinkerer (Ultimate Alliance 2 game)",
+      "nameAr": "تينكرر (لعبة ألتيميت ألاينس 2)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/2f/Phineas_Mason_%28Earth-6109%29_from_Marvel_Ultimate_Alliance_2_002.png/revision/latest?cb=20241006113213",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Drives a giant tank robot",
+          "ar": "يقود روبوتًا ضخمًا على هيئة دبابة"
+        },
+        {
+          "en": "Sends out cyborg soldiers",
+          "ar": "يرسل جنود سايبورغ"
+        },
+        {
+          "en": "Knows nanites better than anyone",
+          "ar": "أعلم الناس بالروبوتات النانوية"
+        },
+        {
+          "en": "Armed villains with Latveria's money",
+          "ar": "سلّح الأشرار بأموال لاتفيريا"
+        }
+      ],
+      "origin": {
+        "en": "Latveria pays him to arm the super villains of America, and Nick Fury goes to war over it. The heroes meet the Tinkerer early on, inside a tank the size of a building.",
+        "ar": "تدفع له لاتفيريا ليسلّح أشرار أمريكا الخارقين، فيشعل نيك فيوري حربًا بسبب ذلك. يواجه الأبطال تينكرر في بداية اللعبة، وهو داخل دبابة بحجم مبنى."
+      },
+      "titles": [],
+      "placement": {
+        "below": "boomerang"
+      },
+      "related": [
+        {"id": "nick-fury", "kind": "enemy"},
+        {"id": "captain-america", "kind": "enemy"},
+        {"id": "iron-man", "kind": "enemy"},
+        {"id": "wolverine", "kind": "enemy"},
+        {"id": "spider-man", "kind": "enemy"}
+      ]
+    },
+    {
+      "slug": "marvels-spider-man",
+      "group": "variant",
+      "affiliation": [],
+      "category": "antivillain",
+      "nameEn": "Tinkerer (Marvel's Spider-Man: Miles Morales)",
+      "nameAr": "تينكرر (لعبة سبايدر مان: مايلز موراليس)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/49/Phin_Mason_%28Earth-1048%29_from_Marvel%27s_Spider-Man_Miles_Morales_005.png/revision/latest?cb=20230124064319",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Matter that turns into any weapon",
+          "ar": "مادة تتحوّل إلى أي سلاح"
+        },
+        {
+          "en": "Whips, swords and claws in an instant",
+          "ar": "سياط وسيوف ومخالب في لحظة"
+        },
+        {
+          "en": "Holds up in a fight against Spider-Man",
+          "ar": "يصمد في قتال سبايدر مان"
+        },
+        {
+          "en": "Leads and arms the Underground",
+          "ar": "يقود عصابة الأندرغراوند ويسلّحها"
+        },
+        {
+          "en": "Leaps across rooftops on powered boots",
+          "ar": "يقفز بين الأسطح بحذاء نفّاث"
+        }
+      ],
+      "origin": {
+        "en": "Nobody knows who is under the mask. The Tinkerer builds the Underground's weapons out of programmable matter and leads it against one target, the energy company Roxxon. Harlem is caught in the middle, and so is Miles.",
+        "ar": "لا أحد يعرف من وراء القناع. يصنع تينكرر أسلحة عصابة الأندرغراوند من مادة قابلة للبرمجة، ويقودها نحو هدف واحد هو شركة الطاقة روكسون. وهارلم عالقة بين الطرفين، ومعها مايلز."
+      },
+      "titles": [],
+      "placement": {
+        "below": "mister-negative"
+      },
+      "related": [
+        {"id": "miles-morales", "kind": "enemy"},
+        {"id": "simon-krieger", "kind": "enemy"},
+        {"id": "rhino", "kind": "enemy"}
+      ]
+    },
+    {
+      "slug": "homecoming",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Phineas Mason (Homecoming)",
+      "nameAr": "فينياس ميسون (العودة للوطن)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/46/Phineas_Mason_%28Earth-199999%29_from_Spider-Man_Homecoming_001.jpg/revision/latest?cb=20190110073907",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Turns alien scrap into weapons",
+          "ar": "يحوّل خردة الفضائيين إلى أسلحة"
+        },
+        {
+          "en": "Built the Vulture's wings",
+          "ar": "صنع جناحي فَلتشر"
+        },
+        {
+          "en": "Made the Shocker's gauntlet",
+          "ar": "صنع قفاز شوكر"
+        },
+        {
+          "en": "A seal for robbing planes in the air",
+          "ar": "قفل لسرقة الطائرات في الجو"
+        }
+      ],
+      "origin": {
+        "en": "Adrian Toomes's salvage crew loses its contract after the Battle of New York and keeps some of the alien scrap. Mason is the one who wanted to work on it, and everything the crew sells or flies comes off his bench.",
+        "ar": "خسر فريق أدريان تومز لجمع الحطام عقده بعد معركة نيويورك، واحتفظ ببعض خردة الفضائيين. وميسون هو من كان يتوق إلى العمل عليها، وكل ما يبيعه الفريق أو يطير به خرج من ورشته."
+      },
+      "titles": [
+        "spider-man-homecoming"
+      ],
+      "placement": {
+        "below": "justin-hammer"
+      },
+      "related": [
+        {"id": "vulture", "kind": "ally"},
+        {"id": "shocker", "kind": "ally"},
+        {"id": "spider-man-tom", "kind": "enemy"}
+      ]
+    },
+    {
+      "slug": "ultimate",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Ultimate Tinkerer (Elijah Stern)",
+      "nameAr": "تينكرر ألتيميت (إلايجا ستيرن)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/12/Ultimate_Spider-Man_Vol_1_90_page_17_Elijah_Stern_%28Earth-1610%29.jpg/revision/latest?cb=20100917043753",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Close to endless power from vibranium",
+          "ar": "اقترب من طاقة لا تنفد من الفايبرانيوم"
+        },
+        {
+          "en": "Builds and repairs villains' suits",
+          "ar": "يصنع بذلات الأشرار ويصلحها"
+        },
+        {
+          "en": "Hires killers to do his revenge",
+          "ar": "يستأجر قتلة لينتقموا له"
+        },
+        {
+          "en": "Works for S.H.I.E.L.D., and on the side",
+          "ar": "يعمل لشيلد، ولغيرها في الخفاء"
+        }
+      ],
+      "origin": {
+        "en": "Roxxon fired him when he was about to turn vibranium into limitless power. He pays the Vulture, Omega Red and Killer Shrike to make the company suffer, until Nick Fury finds his workshop and offers him a job.",
+        "ar": "طردته روكسون وهو على وشك تحويل الفايبرانيوم إلى طاقة بلا حدود. فدفع لفَلتشر وأوميغا ريد وكيلر شرايك ليعذّبوا الشركة، حتى عثر نيك فيوري على ورشته وعرض عليه عملًا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "arcade"
+      },
+      "related": [
+        {"id": "vulture", "kind": "ally"},
+        {"id": "omega-red", "kind": "ally"},
+        {"id": "beetle", "kind": "ally"},
+        {"id": "nick-fury", "kind": "ally"},
+        {"id": "prowler", "kind": "enemy"},
+        {"id": "spider-man", "kind": "enemy"}
+      ]
+    },
+    {
+      "slug": "spectacular-spider-man",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Tinkerer (The Spectacular Spider-Man)",
+      "nameAr": "تينكرر (سبايدر مان المذهل)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f5/Phineas_Mason_%28Earth-26496%29_from_Spectacular_Spider-Man_%28animated_series%29_Season_2_1_001.jpg/revision/latest?cb=20180808094721",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Built most of Mysterio's tricks",
+          "ar": "صنع معظم حيل مستيريو"
+        },
+        {
+          "en": "Tech support for the Sinister Six",
+          "ar": "الدعم التقني للستة الأشرار"
+        },
+        {
+          "en": "Super-suits for the New Enforcers",
+          "ar": "بذلات خارقة للمنفّذين الجدد"
+        },
+        {
+          "en": "Second in command to the Master Planner",
+          "ar": "الرجل الثاني بعد المخطّط الأكبر"
+        }
+      ],
+      "origin": {
+        "en": "Mysterio takes the bow and the Tinkerer does the work. He goes from one boss to the next, the Chameleon, the Master Planner and Tombstone, and each of them needs a machine that only he can build.",
+        "ar": "مستيريو ينحني للتصفيق، وتينكرر هو من يعمل. ينتقل من زعيم إلى آخر، من كاميليون إلى المخطّط الأكبر إلى تومبستون، وكل منهم يحتاج آلة لا يصنعها غيره."
+      },
+      "titles": [
+        "the-spectacular-spider-man"
+      ],
+      "placement": {
+        "below": "egghead"
+      },
+      "related": [
+        {"id": "mysterio", "kind": "ally"},
+        {"id": "chameleon", "kind": "ally"},
+        {"id": "doctor-octopus", "kind": "ally"},
+        {"id": "tombstone", "kind": "ally"},
+        {"id": "spider-man", "kind": "enemy"},
+        {"id": "black-cat", "kind": "enemy"}
+      ]
+    },
+  ],
+  "ganke-lee": [
+    {
+      "slug": "marvels-spider-man",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Ganke Lee (Marvel's Spider-Man games)",
+      "nameAr": "غانكي لي (ألعاب سبايدر مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/0/0b/Ganke_Lee_%28Earth-1048%29_from_Marvel%27s_Spider-Man_2_screenshot.jpg/revision/latest?cb=20231128031626",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Built the app that calls Spider-Man",
+          "ar": "صنع التطبيق الذي يستدعي سبايدر مان"
+        },
+        {
+          "en": "Hacks anything Miles needs opened",
+          "ar": "يخترق كل ما يحتاج مايلز إلى فتحه"
+        },
+        {
+          "en": "The voice in Spider-Man's ear",
+          "ar": "الصوت في أذن سبايدر مان"
+        },
+        {
+          "en": "The Guy in the Chair, his words",
+          "ar": "الرجل على الكرسي، كما يسمّي نفسه"
+        }
+      ],
+      "origin": {
+        "en": "Miles's best friend, who learns he is Spider-Man and writes an app so that anyone in the city can ask for help. Half of the game's jobs reach Miles through it, with Ganke talking him through them.",
+        "ar": "أعز أصدقاء مايلز، يعرف أنه سبايدر مان فيبرمج تطبيقًا يطلب به أي شخص في المدينة المساعدة. نصف مهام اللعبة تصل إلى مايلز عن طريقه، وغانكي يرشده فيها بصوته."
+      },
+      "titles": [],
+      "placement": {
+        "above": "ned-leeds"
+      },
+      "related": [
+        {"id": "miles-morales", "kind": "friend"},
+        {"id": "rio-morales", "kind": "ally"},
+        {"id": "hailey-cooper", "kind": "friend"}
+      ]
+    },
+    {
+      "slug": "spider-verse",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Ganke Lee (Spider-Verse films)",
+      "nameAr": "غانكي لي (أفلام عالم العنكبوت)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d5/Ganke_Lee_%28Earth-1610B%29_from_Spider-Man_Into_the_Spider-Verse_002.jpg/revision/latest?cb=20190130185618",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Miles's roommate at Visions Academy",
+          "ar": "رفيق غرفة مايلز في أكاديمية فيجنز"
+        },
+        {
+          "en": "Knows, and would rather play his game",
+          "ar": "يعرف السر، ويفضّل إكمال لعبته"
+        },
+        {
+          "en": "Will not be the guy in the chair",
+          "ar": "يرفض أن يكون الرجل على الكرسي"
+        }
+      ],
+      "origin": {
+        "en": "He walks into his room reading a comic and finds six spider-people on the ceiling. A year later he knows who Miles is, and when Miles asks him to call the police he is busy with a game.",
+        "ar": "يدخل غرفته وهو يقرأ قصة مصورة فيجد ستة عناكب على السقف. بعد عام صار يعرف من هو مايلز، وحين يطلب منه الاتصال بالشرطة يكون مشغولًا بلعبة."
+      },
+      "titles": [
+        "spider-man-into-the-spider-verse",
+        "spider-man-across-the-spider-verse"
+      ],
+      "placement": {
+        "below": "sharon-davis"
+      },
+      "related": [
+        {"id": "miles-morales", "kind": "friend"}
+      ]
+    },
+    {
+      "slug": "tinkerer",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Ganke Lee, the Tinkerer (What If...?)",
+      "nameAr": "غانكي لي تينكرر (ماذا لو...؟)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/2/24/Ganke_Lee_%28Earth-22532%29_from_What_If..._Miles_Morales_Vol_1_1_001.jpg/revision/latest?cb=20230428041044",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Powers a gate between universes",
+          "ar": "يشغّل بوابة بين الأكوان"
+        },
+        {
+          "en": "Works with a Cosmic Cube",
+          "ar": "يعمل على مكعب كوني"
+        },
+        {
+          "en": "Degrees from MIT and Harvard",
+          "ar": "شهادات من إم آي تي وهارفارد"
+        },
+        {
+          "en": "Tracks a killer across worlds",
+          "ar": "يتعقّب قاتلًا عبر العوالم"
+        }
+      ],
+      "origin": {
+        "en": "In a world where Miles Morales became Captain America, Ganke is the Tinkerer. He was hired to open a door to other universes, and when a Prowler goes through it he helps Captain America follow.",
+        "ar": "في عالم صار فيه مايلز موراليس كابتن أمريكا، غانكي هو تينكرر. استُؤجر ليفتح بابًا إلى أكوان أخرى، وحين يعبره براولر يساعد كابتن أمريكا على ملاحقته."
+      },
+      "titles": [],
+      "placement": {
+        "below": "chase-stein"
+      },
+      "related": [
+        {"id": "miles-morales", "kind": "ally"},
+        {"id": "prowler", "kind": "enemy"}
+      ]
+    },
+  ],
+  "danika-hart": [
+    {
+      "slug": "marvels-spider-man",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Danika Hart (Marvel's Spider-Man games)",
+      "nameAr": "دانيكا هارت (ألعاب سبايدر مان)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/5/55/Danika_Hart_%28Earth-1048%29_from_Marvel%27s_Spider-Man_Miles_Morales_001.png/revision/latest?cb=20210409040336",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Third most played podcast in the city",
+          "ar": "ثالث أشهر بودكاست في المدينة"
+        },
+        {
+          "en": "Won a live debate with Jameson",
+          "ar": "غلبت جيمسون في مناظرة مباشرة"
+        },
+        {
+          "en": "Tips Spider-Man off about the city",
+          "ar": "تنبّه سبايدر مان إلى ما يحدث في المدينة"
+        }
+      ],
+      "origin": {
+        "en": "Her show, the Danikast, plays in the streets against J. Jonah Jameson's, and it is on Spider-Man's side. She came from Fuzhou at six, passed her citizenship test as a teenager, and backs Rio Morales for city council.",
+        "ar": "برنامجها «دانيكاست» يُسمع في الشوارع في مواجهة برنامج جيمسون، وهو في صف سبايدر مان. جاءت من فوتشو في السادسة، واجتازت اختبار الجنسية وهي مراهقة، وتدعم ريو موراليس لمجلس المدينة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "liz-allan"
+      },
+      "related": [
+        {"id": "miles-morales", "kind": "ally"},
+        {"id": "rio-morales", "kind": "ally"},
+        {"id": "j-jonah-jameson", "kind": "enemy"}
+      ]
+    },
+  ],
+  "simon-krieger": [
+    {
+      "slug": "comics",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Simon Krieger in the comics",
+      "nameAr": "سايمون كريغر في القصص المصوّرة",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/6e/Simon_Krieger_%28Earth-616%29_from_Iron_Man_The_Iron_Age_Vol_1_2_001.jpg/revision/latest?cb=20200918230515",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Commands the Dogs of War",
+          "ar": "يقود فريق كلاب الحرب"
+        },
+        {
+          "en": "Took a Helicarrier full of hostages",
+          "ar": "احتجز رهائن على حاملة طائرات شيلد"
+        },
+        {
+          "en": "Wore Tony Stark's face to do it",
+          "ar": "فعلها بوجه توني ستارك"
+        },
+        {
+          "en": "Vice-president of an oil company",
+          "ar": "نائب رئيس شركة نفط"
+        }
+      ],
+      "origin": {
+        "en": "A vice-president of the oil company that would become Roxxon. He wants Stark Industries, so he puts on Tony Stark's face, walks onto the new Helicarrier and asks the world for a ransom in Stark's name.",
+        "ar": "نائب رئيس شركة النفط التي ستصير روكسون. يريد الاستيلاء على صناعات ستارك، فيتنكّر في وجه توني ستارك، ويصعد إلى حاملة الطائرات الجديدة، ويطلب من العالم فدية باسم ستارك."
+      },
+      "titles": [],
+      "placement": {
+        "below": "mason-eckhart"
+      },
+      "related": [
+        {"id": "iron-man", "kind": "enemy"},
+        {"id": "happy-hogan", "kind": "enemy"}
+      ]
     },
   ],
 };

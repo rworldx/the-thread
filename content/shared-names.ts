@@ -107,6 +107,7 @@ export const SHARED_NAMES: [name: string, holders: string[]][] = [
   ["Red Skull", ["red-skull", "sin"]],
   ["Doctor Doom", ["doctor-doom", "kristoff-vernard", "doombots"]],
   ["Captain Universe", ["captain-universe", "spider-man/cosmic", "miles-morales/captain-universe"]],
+  ["Tinkerer", ["tinkerer", "ganke-lee/tinkerer"]],
   ["Lilith", ["lilith", "lilith-drake"]],
 ];
 
