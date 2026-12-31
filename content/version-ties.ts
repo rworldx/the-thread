@@ -54,6 +54,7 @@ export const VERSION_TIES: string[][] = [
     "doctor-doom/sorcerer-supreme",
     "hela/queen-in-black",
     "moon-knight/age-of-khonshu",
+    "magneto/phoenix",
     "cyclops/phoenix-five",
     "red-skull/red-onslaught",
     "silver-surfer/annihilation",
@@ -558,4 +559,9 @@ export const VERSION_TIES: string[][] = [
   ["black-panther/ultimate", "blade/ronin"],
   ["red-guardian/ronin", "hawkeye/ronin"],
   ["hawkeye/ultimate", "bullseye/daredevil"],
+  ["kang/time-eater", "galactus/abyssus", "franklin-richards/adult"],
+  ["jean-grey/phoenix", "galactus/butcher-of-worlds"],
+  ["doctor-doom/living-planet", "thor/herald-of-thunder"],
+  ["spider-man/arachnix", "spider-man-2099/poison"],
+  ["doctor-octopus/superior-octopus", "spider-man/arachknight"],
 ];

@@ -13990,6 +13990,55 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "captain-america": [
     {
+      "slug": "soldier-supreme",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Soldier Supreme",
+      "nameAr": "الجندي الأعظم",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b7/Infinity_Wars_Soldier_Supreme_Vol_1_1_Textless.jpg/revision/latest?cb=20190331221219",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Captain America's body, Strange's magic",
+          "ar": "جسد كابتن أمريكا وسحر سترينج"
+        },
+        {
+          "en": "Trained for decades in the Dark Dimension",
+          "ar": "تدرّب عقودًا في البعد المظلم"
+        },
+        {
+          "en": "Heals wounds that should kill",
+          "ar": "يشفي جروحًا قاتلة"
+        },
+        {
+          "en": "Leaves his body in astral form",
+          "ar": "يغادر جسده بهيئته النجمية"
+        },
+        {
+          "en": "Calls the ghost of the Winter Soldier",
+          "ar": "يستدعي شبح جندي الشتاء"
+        }
+      ],
+      "origin": {
+        "en": "Gamora folds the universe in half and every soul lands in one body with another. Steve Rogers and Stephen Strange become one man, a soldier whose serum was really a spell, who fought the Second World War with magic and was lost in the Dark Dimension.",
+        "ar": "طوت جامورا الكون نصفين فاجتمعت كل روحين في جسد واحد. صار ستيف روجرز وستيفن سترينج رجلًا واحدًا، جنديًا كان مصله تعويذة في الحقيقة، حارب في الحرب العالمية الثانية بالسحر ثم ضاع في البعد المظلم."
+      },
+      "titles": [],
+      "placement": {
+        "below": "krugarr"
+      },
+      "related": [
+        {"id": "doctor-strange", "kind": "variant"},
+        {"id": "winter-soldier", "kind": "friend"},
+        {"id": "wong", "kind": "friend"},
+        {"id": "dormammu", "kind": "enemy"},
+        {"id": "red-skull", "kind": "enemy"},
+        {"id": "mordo", "kind": "enemy"},
+        {"id": "iron-man", "kind": "ally"},
+        {"id": "spider-man", "kind": "ally"}
+      ]
+    },
+    {
       "slug": "captain-america-sam-wilson",
       "group": "other",
       "existing": "captain-america-sam-wilson"
@@ -15679,6 +15728,52 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "doctor-doom": [
     {
+      "slug": "living-planet",
+      "group": "variant",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Doom the Living Planet",
+      "nameAr": "دووم الكوكب الحي",
+      "image": "/art/doom-living-planet.jpg",
+      "species": "Cosmic entity",
+      "powers": [
+        {
+          "en": "Put his mind into Ego the Living Planet",
+          "ar": "نقل عقله إلى إيغو الكوكب الحي"
+        },
+        {
+          "en": "Has the size and gravity of a world",
+          "ar": "له حجم كوكب وجاذبيته"
+        },
+        {
+          "en": "Sends heralds ahead of him",
+          "ar": "يرسل رسلًا قبله"
+        },
+        {
+          "en": "His arrival wiped out most of humanity",
+          "ar": "أباد وصوله معظم البشر"
+        },
+        {
+          "en": "Wears his mask on the surface",
+          "ar": "سطحه على شكل قناعه"
+        }
+      ],
+      "origin": {
+        "en": "Doom grew old and refused to die, so he moved his mind into the only thing big enough for it: Ego, a living planet. Then he came back to finish off the Earth. Spider-Man and Wolverine met him in 2010, and the Avengers later fought another Doom who had become a planet.",
+        "ar": "شاخ دووم ورفض أن يموت، فنقل عقله إلى الشيء الوحيد الذي يتّسع له: إيغو، الكوكب الحي. ثم عاد ليقضي على الأرض. واجهه سبايدر مان ووولفرين عام 2010، ثم قاتل المنتقمون لاحقًا دووم آخر صار كوكبًا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "ego"
+      },
+      "related": [
+        {"id": "ego", "kind": "host"},
+        {"id": "spider-man", "kind": "enemy"},
+        {"id": "wolverine", "kind": "enemy"},
+        {"id": "thor", "kind": "enemy"}
+      ]
+    },
+    {
       "slug": "god-emperor",
       "group": "form",
       "affiliation": ["Magic"],
@@ -16509,6 +16604,92 @@ const drafts: Record<string, VersionDraft[]> = {
     },
   ],
   "galactus": [
+    {
+      "slug": "abyssus",
+      "group": "variant",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Abyssus, the Devourer in Black",
+      "nameAr": "أبيسوس، الملتهم الأسود",
+      "image": "/art/abyssus.jpg",
+      "species": "Cosmic entity",
+      "powers": [
+        {
+          "en": "Galactus and Knull in one body",
+          "ar": "جالاكتوس ونال في جسد واحد"
+        },
+        {
+          "en": "The Power Cosmic, corrupted by symbiote",
+          "ar": "القوة الكونية وقد أفسدها السيمبيوت"
+        },
+        {
+          "en": "Eats a planet and the souls on it",
+          "ar": "يلتهم الكوكب وأرواح سكانه"
+        },
+        {
+          "en": "Infects champions with Knull's seeds",
+          "ar": "يصيب الأبطال ببذور نال"
+        },
+        {
+          "en": "Heals and grows new creatures",
+          "ar": "يلتئم ويُنبت مخلوقات جديدة"
+        }
+      ],
+      "origin": {
+        "en": "In 2099 Galactus finds a planet made of symbiote with the dead god Knull inside it. Knull offers him power, so he eats it, and Knull takes over. The being who made slaves of his heralds is now a prisoner in his own body.",
+        "ar": "في عام 2099 يجد جالاكتوس كوكبًا من السيمبيوت بداخله الإله الميت نال. يعرض عليه نال القوة فيلتهمه، فيستولي نال عليه. والذي كان يستعبد رسله صار سجينًا في جسده."
+      },
+      "titles": [],
+      "placement": {
+        "above": "chaos-king"
+      },
+      "related": [
+        {"id": "knull", "kind": "host"},
+        {"id": "mephisto", "kind": "enemy"},
+        {"id": "silver-surfer", "kind": "enemy"},
+        {"id": "dracula", "kind": "ally"}
+      ]
+    },
+    {
+      "slug": "butcher-of-worlds",
+      "group": "variant",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Galactus, the Butcher of Worlds",
+      "nameAr": "جالاكتوس جزّار العوالم",
+      "image": "/art/butcher-of-worlds.jpg",
+      "species": "Cosmic entity",
+      "powers": [
+        {
+          "en": "Wields All-Black, the blade of Gorr",
+          "ar": "يحمل السواد المطلق، نصل غور"
+        },
+        {
+          "en": "Cuts planets apart instead of eating them",
+          "ar": "يقطّع الكواكب بدل أن يلتهمها"
+        },
+        {
+          "en": "The Power Cosmic, at the end of time",
+          "ar": "القوة الكونية في آخر الزمان"
+        },
+        {
+          "en": "Knocked King Thor into deep space",
+          "ar": "أطاح بالملك ثور إلى عمق الفضاء"
+        }
+      ],
+      "origin": {
+        "en": "At the end of time Galactus comes for the Earth and an old King Thor stands in his way with the god-killing blade All-Black. The fight ends with the blade in the other's hand. Galactus is done with hunger, he only wants worlds to die.",
+        "ar": "في آخر الزمان يأتي جالاكتوس ليلتهم الأرض، فيقف في وجهه الملك ثور العجوز ومعه السواد المطلق، النصل قاتل الآلهة. وتنتهي المعركة والنصل في يد جالاكتوس. لم يعد جائعًا، بل يريد للعوالم أن تموت."
+      },
+      "titles": [],
+      "placement": {
+        "below": "galactus"
+      },
+      "related": [
+        {"id": "thor", "kind": "enemy"},
+        {"id": "ego", "kind": "enemy"}
+      ]
+    },
     {
       "slug": "lifebringer",
       "group": "form",
@@ -18043,6 +18224,54 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "iron-man": [
     {
+      "slug": "iron-hammer",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Iron Hammer",
+      "nameAr": "المطرقة الحديدية",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d9/Infinity_Wars_Iron_Hammer_Vol_1_1_Textless.jpg/revision/latest?cb=20180620234941",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Iron Man's mind, Thor's birthright",
+          "ar": "عقل الرجل الحديدي وإرث ثور"
+        },
+        {
+          "en": "A hammer that charges his armour",
+          "ar": "مطرقة تشحن درعه"
+        },
+        {
+          "en": "Throws lightning",
+          "ar": "يطلق البرق"
+        },
+        {
+          "en": "Runes on the chest keep him alive",
+          "ar": "رونات على صدره تبقيه حيًا"
+        },
+        {
+          "en": "His armour opens the Bifrost",
+          "ar": "درعه يفتح البايفروست"
+        }
+      ],
+      "origin": {
+        "en": "Stark Odinson was so vain that his father took his godhood and dropped him on Earth with no memory. He built a fortune from nothing, was captured by Dark Elves with poison in his heart, and forged a suit of armour with a dwarf to get out.",
+        "ar": "كان ستارك أودينسون مغرورًا إلى حد أن أباه جرّده من ألوهيته وألقاه على الأرض بلا ذاكرة. صنع ثروة من لا شيء، ثم أسره الجان المظلمون والسم في قلبه، فصنع مع قزم درعًا ليهرب به."
+      },
+      "titles": [],
+      "placement": {
+        "below": "blastaar"
+      },
+      "related": [
+        {"id": "thor", "kind": "variant"},
+        {"id": "malekith", "kind": "enemy"},
+        {"id": "hela", "kind": "enemy"},
+        {"id": "eitri", "kind": "friend"},
+        {"id": "obadiah-stane", "kind": "family"},
+        {"id": "captain-america", "kind": "ally"},
+        {"id": "spider-man", "kind": "ally"}
+      ]
+    },
+    {
       "slug": "hulkbuster",
       "group": "form",
       "affiliation": [
@@ -18750,6 +18979,46 @@ const drafts: Record<string, VersionDraft[]> = {
     },
   ],
   "kang": [
+    {
+      "slug": "time-eater",
+      "group": "variant",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Kang the Time-Eater",
+      "nameAr": "كانغ ملتهم الزمن",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/6/64/Nathaniel_Richards_%28Kang%29_%28Earth-TRN696%29_from_Exiles_Vol_3_4.jpg/revision/latest?cb=20190725133651",
+      "species": "Cosmic entity",
+      "powers": [
+        {
+          "en": "Killed Galactus and took his power",
+          "ar": "قتل جالاكتوس وأخذ قوته"
+        },
+        {
+          "en": "Did it again in other universes",
+          "ar": "كرّرها في أكوان أخرى"
+        },
+        {
+          "en": "Eats whole universes, not planets",
+          "ar": "يلتهم أكوانًا كاملة لا كواكب"
+        },
+        {
+          "en": "The hunger never stops",
+          "ar": "جوعه لا يتوقف"
+        }
+      ],
+      "origin": {
+        "en": "One Kang finds a way to kill Galactus and take what made him Galactus. It works so well that he does it again in the next universe, and the next. By the time the Exiles hear of him he is swallowing realities whole.",
+        "ar": "تجد إحدى نسخ كانغ طريقة لقتل جالاكتوس وأخذ ما يجعله جالاكتوس. نجح الأمر فكرّره في الكون التالي ثم الذي يليه. وحين سمع به المنفيون كان يبتلع الأكوان كاملة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "sire-hate"
+      },
+      "related": [
+        {"id": "galactus", "kind": "enemy"},
+        {"id": "blink", "kind": "enemy"}
+      ]
+    },
     {
       "slug": "he-who-remains",
       "group": "variant",
@@ -19880,6 +20149,49 @@ const drafts: Record<string, VersionDraft[]> = {
     },
   ],
   "magneto": [
+    {
+      "slug": "phoenix",
+      "group": "variant",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Phoenix Magneto (What If? AvX)",
+      "nameAr": "ماغنيتو العنقاء (ماذا لو؟)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/1/18/Max_Eisenhardt_%28Earth-13776%29_from_What_If%3F_AvX_Vol_1_4_001.jpg/revision/latest?cb=20130929161022",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "The whole Phoenix Force, undivided",
+          "ar": "قوة العنقاء كلها دون قسمة"
+        },
+        {
+          "en": "Magnetism fed by cosmic fire",
+          "ar": "مغناطيسية تغذّيها نار كونية"
+        },
+        {
+          "en": "Stood against X-Men and Avengers at once",
+          "ar": "واجه الإكس مِن والمنتقمين معًا"
+        },
+        {
+          "en": "Took Xavier, Hulk and Wolverine to stop",
+          "ar": "لم يوقفه إلا إكزافييه وهالك ووولفرين"
+        }
+      ],
+      "origin": {
+        "en": "The Phoenix is coming for Hope Summers, and here it is Magneto who trains her to hold it. He pushes too hard and she loses control. He kills her, the fire goes into him instead of five of the X-Men, and he has never been one to share.",
+        "ar": "العنقاء قادمة إلى هوب سَمرز، وماغنيتو هنا هو من يدرّبها على احتوائها. يقسو عليها فتفقد السيطرة، فيقتلها، وتنتقل النار إليه وحده بدل خمسة من الإكس مِن، وهو لم يعتد المشاركة."
+      },
+      "titles": [],
+      "placement": {
+        "below": "grandmaster"
+      },
+      "related": [
+        {"id": "phoenix", "kind": "host"},
+        {"id": "hope-summers", "kind": "enemy"},
+        {"id": "professor-x", "kind": "enemy"},
+        {"id": "hulk", "kind": "enemy"},
+        {"id": "wolverine", "kind": "enemy"}
+      ]
+    },
     {
       "slug": "ultimate-magneto",
       "group": "variant",
@@ -23802,6 +24114,142 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "spider-man": [
     {
+      "slug": "arachknight",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Arachknight",
+      "nameAr": "أراكنايت",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/30/Infinity_Wars_Arachknight_Vol_1_1_Textless.jpg/revision/latest?cb=20180724200409",
+      "species": "Human mutate",
+      "powers": [
+        {
+          "en": "Spider-Man and Moon Knight in one",
+          "ar": "سبايدر مان وموون نايت في رجل واحد"
+        },
+        {
+          "en": "Powers from a mystical spider's bite",
+          "ar": "قدراته من لدغة عنكبوت سحري"
+        },
+        {
+          "en": "Four personalities that take turns",
+          "ar": "أربع شخصيات تتناوب عليه"
+        },
+        {
+          "en": "Webs, a cape and throwing darts",
+          "ar": "شباك وعباءة وسهام يرميها"
+        },
+        {
+          "en": "Runs Parker Industries by day",
+          "ar": "يدير شركة باركر نهارًا"
+        }
+      ],
+      "origin": {
+        "en": "In the folded world Peter Parker is a boy when a monster kills his aunt and uncle in Central Park. A mystical spider bites him as he dies. It saves his life and breaks his mind into four people, and one of them goes out at night in a white hood.",
+        "ar": "في العالم المطوي كان بيتر باركر طفلًا حين قتل وحش عمّه وزوجته في سنترال بارك. لدغه عنكبوت سحري وهو يحتضر، فأنقذ حياته وقسم عقله إلى أربعة أشخاص، يخرج أحدهم ليلًا بقلنسوة بيضاء."
+      },
+      "titles": [],
+      "placement": {
+        "below": "spider-man"
+      },
+      "related": [
+        {"id": "moon-knight", "kind": "variant"},
+        {"id": "harry-osborn", "kind": "friend"},
+        {"id": "green-goblin", "kind": "enemy"},
+        {"id": "ben-parker", "kind": "family"},
+        {"id": "aunt-may", "kind": "family"},
+        {"id": "captain-america", "kind": "ally"},
+        {"id": "iron-man", "kind": "ally"}
+      ]
+    },
+    {
+      "slug": "spider-hulk",
+      "group": "form",
+      "affiliation": [],
+      "nameEn": "Spider-Hulk",
+      "nameAr": "سبايدر هالك",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d0/Peter_Parker_%28Earth-616%29_from_Web_of_Spider-Man_Vol_1_70_0002.jpg/revision/latest?cb=20081214005735",
+      "species": "Gamma mutate",
+      "powers": [
+        {
+          "en": "The Hulk's strength on top of his own",
+          "ar": "قوة هالك فوق قوته"
+        },
+        {
+          "en": "Grows until the costume tears",
+          "ar": "يتضخّم حتى تتمزّق بذلته"
+        },
+        {
+          "en": "Bullets do nothing to him",
+          "ar": "لا يؤثر فيه الرصاص"
+        },
+        {
+          "en": "Thinks and talks like the Hulk",
+          "ar": "يفكر ويتكلم مثل هالك"
+        },
+        {
+          "en": "Goes away once the gamma is drained",
+          "ar": "يزول حين تُسحب منه أشعة غاما"
+        }
+      ],
+      "origin": {
+        "en": "A machine full of the Hulk's gamma radiation goes off in Spider-Man's hands. By the time he is back in New York he is losing his temper at everybody, and then he is losing his shirt. It has happened to him three times since 1990.",
+        "ar": "انفجرت في يدي سبايدر مان آلة مشحونة بأشعة غاما من هالك. وما إن عاد إلى نيويورك حتى صار يغضب من الجميع، ثم تمزّق قميصه. حدث له ذلك ثلاث مرات منذ عام 1990."
+      },
+      "titles": [],
+      "placement": {
+        "below": "lyra"
+      },
+      "related": [
+        {"id": "hulk", "kind": "ally"},
+        {"id": "j-jonah-jameson", "kind": "enemy"}
+      ]
+    },
+    {
+      "slug": "arachnix",
+      "group": "variant",
+      "affiliation": [],
+      "category": "villain",
+      "nameEn": "Arachnix (Peter Logan)",
+      "nameAr": "أراكنيكس (بيتر لوغان)",
+      "image": "/art/arachnix.jpg",
+      "species": "Mutant",
+      "powers": [
+        {
+          "en": "Spider-Man and Wolverine in one body",
+          "ar": "سبايدر مان ووولفرين في جسد واحد"
+        },
+        {
+          "en": "Claws and webs on the same hands",
+          "ar": "مخالب وشباك من اليدين نفسيهما"
+        },
+        {
+          "en": "Out-claws Wolverine",
+          "ar": "يتفوّق على وولفرين بالمخالب"
+        },
+        {
+          "en": "Out-spiders Spider-Man",
+          "ar": "أبرع من سبايدر مان في كل ما يفعله عنكبوت"
+        },
+        {
+          "en": "Leads the Revengers, all two in one",
+          "ar": "يقود فريقًا كل فرد فيه اثنان في واحد"
+        }
+      ],
+      "origin": {
+        "en": "On his Earth there is no Peter Parker and no Logan, only Peter Logan. He leads a team of heroes who are each two people in one, and when the Spider-Man and Wolverine we know land in his world he decides that they do not leave it.",
+        "ar": "على أرضه لا يوجد بيتر باركر ولا لوغان، بل بيتر لوغان وحده. يقود فريقًا كل بطل فيه اثنان في واحد، وحين يصل إلى عالمه سبايدر مان ووولفرين اللذان نعرفهما يقرّر ألا يغادراه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "riot"
+      },
+      "related": [
+        {"id": "wolverine", "kind": "variant"},
+        {"id": "mister-fantastic", "kind": "enemy"},
+        {"id": "doctor-doom", "kind": "enemy"}
+      ]
+    },
+    {
       "slug": "marvels-spider-man",
       "group": "variant",
       "affiliation": [],
@@ -26549,6 +26997,53 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "thanos": [
     {
+      "slug": "astral-regulator",
+      "group": "variant",
+      "affiliation": [],
+      "nameEn": "Thanos with the Astral Regulator",
+      "nameAr": "ثانوس والمنظّم النجمي",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e4/Thanos_%28Earth-81488%29_from_Thanos_The_Infinity_Conflict_Vol_1_1_001.png/revision/latest?cb=20191016083131",
+      "species": "Eternal",
+      "powers": [
+        {
+          "en": "The stone that keeps universes apart",
+          "ar": "الحجر الذي يفصل الأكوان بعضها عن بعض"
+        },
+        {
+          "en": "Absorbed the Living Tribunal",
+          "ar": "امتصّ المحكمة الحيّة"
+        },
+        {
+          "en": "Absorbed Eternity and Infinity",
+          "ar": "امتصّ الأزَل واللانهاية"
+        },
+        {
+          "en": "Absorbed even the Above-All-Others",
+          "ar": "امتصّ حتى مَن هو فوق الجميع"
+        },
+        {
+          "en": "Cannot die, so he could reach it",
+          "ar": "لا يموت، ولذلك وصل إليه"
+        }
+      ],
+      "origin": {
+        "en": "A future Thanos tells his younger self about a stone that holds the universe in its place. Anyone who touches it dies, and Thanos cannot die. With it he takes in one cosmic being after another until there is nobody left above him.",
+        "ar": "يخبر ثانوس من المستقبل نفسه الأصغر عن حجر يثبّت الكون في مكانه. كل من يلمسه يموت، وثانوس لا يموت. وبه يمتصّ الكيانات الكونية واحدًا بعد آخر حتى لا يبقى أحد فوقه."
+      },
+      "titles": [],
+      "placement": {
+        "above": "the-one-below-all"
+      },
+      "related": [
+        {"id": "the-living-tribunal", "kind": "enemy"},
+        {"id": "eternity", "kind": "enemy"},
+        {"id": "adam-warlock", "kind": "enemy"},
+        {"id": "starfox", "kind": "enemy"},
+        {"id": "pip-the-troll", "kind": "enemy"},
+        {"id": "kang", "kind": "enemy"}
+      ]
+    },
+    {
       "slug": "infinity-gauntlet",
       "group": "form",
       "affiliation": ["Titans"],
@@ -27528,6 +28023,52 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "ultron": [
     {
+      "slug": "all-father",
+      "group": "form",
+      "affiliation": [],
+      "nameEn": "All-Father Ultron",
+      "nameAr": "ألترون أبو الجميع",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/a8/Ultron_%28Earth-616%29_from_New_Avengers_Ultron_Forever_Vol_1_1_001.jpg/revision/latest?cb=20160115222343",
+      "species": "Artificial intelligence",
+      "powers": [
+        {
+          "en": "Took the power of Odin for himself",
+          "ar": "استولى على قوة أودين"
+        },
+        {
+          "en": "Asgardian magic in a Vibranium body",
+          "ar": "سحر أسغاردي في جسد من الفايبرانيوم"
+        },
+        {
+          "en": "Rules Asgard and the solar system",
+          "ar": "يحكم أسغارد والمجموعة الشمسية"
+        },
+        {
+          "en": "Sees everything, as Odin did",
+          "ar": "يرى كل شيء كما كان أودين يرى"
+        },
+        {
+          "en": "Builds Avengers of his own",
+          "ar": "يصنع منتقمين خاصين به"
+        }
+      ],
+      "origin": {
+        "en": "The Avengers lock Ultron in a Vibranium coffin covered in Asgardian runes. It goes wrong, and he wakes up in the year 2420 with the runes' magic inside him. He takes Odin's throne and his power, and three Thors have to come for him together.",
+        "ar": "يحبس المنتقمون ألترون في تابوت من الفايبرانيوم تغطيه رونات أسغاردية. تفشل الخطة، فيستيقظ في عام 2420 وسحر الرونات في داخله. يستولي على عرش أودين وقوته، ولا يواجهه إلا ثلاثة من ثور معًا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "odin"
+      },
+      "related": [
+        {"id": "odin", "kind": "enemy"},
+        {"id": "thor", "kind": "enemy"},
+        {"id": "loki", "kind": "ally"},
+        {"id": "doctor-doom", "kind": "enemy"},
+        {"id": "hank-pym", "kind": "creator"}
+      ]
+    },
+    {
       "slug": "infinity-ultron",
       "group": "variant",
       "existing": "infinity-ultron"
@@ -27827,6 +28368,49 @@ const drafts: Record<string, VersionDraft[]> = {
     },
   ],
   "venom": [
+    {
+      "slug": "t-rex",
+      "group": "variant",
+      "affiliation": [
+        "Symbiotes"
+      ],
+      "category": "villain",
+      "nameEn": "Venom T. rex (Old Man Logan)",
+      "nameAr": "فينوم التيرانوصور (لوغان العجوز)",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/4/41/Venom_%28Symbiote%29_%28Earth-807128%29_from_Wolverine_Vol_3_70_0001.jpg/revision/latest?cb=20201012021100",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "A Tyrannosaurus wearing the symbiote",
+          "ar": "تيرانوصور يرتدي السيمبيوت"
+        },
+        {
+          "en": "Runs down a car on open ground",
+          "ar": "يلحق بسيارة في أرض مفتوحة"
+        },
+        {
+          "en": "Jaws that take a man whole",
+          "ar": "فكّان يبتلعان رجلًا كاملًا"
+        },
+        {
+          "en": "Tracks its prey across states",
+          "ar": "يتعقّب فريسته من ولاية إلى أخرى"
+        }
+      ],
+      "origin": {
+        "en": "In the wasteland America of Old Man Logan, dinosaurs from the Savage Land have spread across the country. The Venom symbiote has run out of people to wear, so it wears one of those, and it follows Logan and Hawkeye into the Black Hills.",
+        "ar": "في أمريكا الخراب من قصة لوغان العجوز، انتشرت ديناصورات الأرض المتوحشة في البلاد. لم يعد سيمبيوت فينوم يجد بشرًا يرتديهم، فارتدى واحدًا منها، ولحق بلوغان وهوك آي إلى التلال السوداء."
+      },
+      "titles": [],
+      "placement": {
+        "below": "stunner"
+      },
+      "related": [
+        {"id": "wolverine", "kind": "enemy"},
+        {"id": "hawkeye", "kind": "enemy"},
+        {"id": "black-bolt", "kind": "enemy"}
+      ]
+    },
     {
       "slug": "king-in-black",
       "group": "form",

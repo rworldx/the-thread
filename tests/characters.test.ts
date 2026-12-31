@@ -60,8 +60,9 @@ describe("C. the character corpus", () => {
        909: the Doombots.
        911: the Haazareth Three and Boris.
        912: Isaiah Bradley.
-       917: the Tinkerer, and four people from the Miles Morales game. */
-    expect(authored).toHaveLength(917);
+       917: the Tinkerer, and four people from the Miles Morales game.
+       918: Weapon H. */
+    expect(authored).toHaveLength(918);
   });
 
   /**
@@ -305,7 +306,8 @@ describe("C. the character corpus", () => {
     // 295: twenty-one comics relatives, and Valeria von Doom, whose one credit
     // is held back as a surprise.
     // 295: Hailey Cooper, Simon Krieger and Danika Hart, comics and games only.
-    expect(offScreen).toHaveLength(295);
+    // 296: Weapon H.
+    expect(offScreen).toHaveLength(296);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);

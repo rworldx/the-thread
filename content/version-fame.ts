@@ -816,4 +816,8 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["tinkerer", ["tinkerer/spectacular-spider-man", "tinkerer/ultimate-alliance-2", "tinkerer/marvels-spider-man-2017"]],
   ["simon-krieger", ["danika-hart/marvels-spider-man", "tinkerer/ultimate"]],
   ["danika-hart", ["ganke-lee/tinkerer", "simon-krieger/comics"]],
+  /* Fusions, and the strongest a few of them ever were. */
+  ["lyra", ["spider-man/arachknight", "spider-man/spider-hulk", "venom/t-rex", "captain-america/soldier-supreme"]],
+  ["weapon-h", ["iron-man/iron-hammer", "doctor-doom/living-planet", "magneto/phoenix", "galactus/butcher-of-worlds"]],
+  ["simon-krieger", ["ultron/all-father", "thanos/astral-regulator", "spider-man/arachnix", "galactus/abyssus", "kang/time-eater"]],
 ];

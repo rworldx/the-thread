@@ -287,6 +287,7 @@ export const POWER_ORDER: string[] = [
   "namor",
   "amadeus-cho",
   "she-hulk",
+  "weapon-h",
   "blastaar",
   "the-thing",
   "angela",

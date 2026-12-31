@@ -154,7 +154,7 @@ export const FAME_ORDER: string[] = [
   "the-stranger", "tarantula", "menace", "rocket-racer", "ymir", "the-rose",
   "harold-meachum", "husk", "lilith-drake", "stardust", "eclipse", "zzzax",
   "spencer-smythe", "belasco", "fabian-cortez", "teefs", "mentor", "paladin",
-  "j-son", "omega-sentinel", "sun-spider", "shiklah", "nocturne", "lyra",
+  "j-son", "omega-sentinel", "sun-spider", "shiklah", "nocturne", "lyra", "weapon-h",
   "white-rabbit", "sleeper", "the-serpent", "psycho-man", "speed-demon",
   "mad-jim-jaspers", "andy-strucker", "synch", "scalphunter", "the-champion",
   "rockslide", "the-in-betweener", "blindfold", "anole", "hellion",

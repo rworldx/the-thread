@@ -262,7 +262,7 @@ export const VERSION_NAMES: Record<
   },
   "captain-america": {
     person: ["Steve Rogers", "Captain America"],
-    only: { zombie: ["Steve Rogers", "Colonel America"], "hydra-stomper": ["Steve Rogers"], skrull: ["Pitt'o Nili"] },
+    only: { "soldier-supreme": ["Stephen Rogers"], zombie: ["Steve Rogers", "Colonel America"], "hydra-stomper": ["Steve Rogers"], skrull: ["Pitt'o Nili"] },
   },
   "captain-carter": {
     person: ["Peggy Carter", "Captain Carter"],
@@ -299,7 +299,7 @@ export const VERSION_NAMES: Record<
   },
   iceman: { person: ["Bobby Drake"] },
   "iron-fist": { person: ["Danny Rand", "Iron Fist"] },
-  "iron-man": { person: ["Tony Stark", "Iron Man"] },
+  "iron-man": { person: ["Tony Stark", "Iron Man"], only: { "iron-hammer": ["Stark Odinson", "Sigurd Stark"] } },
   "jean-grey": { person: ["Jean Grey", "Phoenix"], also: { phoenix: ["Marvel Girl"] } },
   kang: {
     person: ["Nathaniel Richards", "Kang the Conqueror"],
@@ -346,7 +346,7 @@ export const VERSION_NAMES: Record<
   "she-hulk": { person: ["Jennifer Walters"] },
   "silver-surfer": { person: ["Norrin Radd"] },
   skaar: { person: [] },
-  "spider-man": { person: ["Peter Parker", "Spider-Man"] },
+  "spider-man": { person: ["Peter Parker", "Spider-Man"], only: { arachnix: ["Peter Logan"] } },
   "star-lord": { person: ["Peter Quill"] },
   talos: { person: [], only: { untamed: ["Talos the Tamed"], "abundant-glove": ["Jonathan Richards"] } },
   "spider-woman": { person: [], only: { veranke: ["Spider-Woman", "Jessica Drew"] } },
@@ -375,7 +375,8 @@ export const VERSION_NAMES: Record<
     },
   },
   ultron: { person: [], also: { "ultron-pym": ["Hank Pym"], sigma: ["Ultron Omega"] } },
-  venom: { person: ["Eddie Brock"] },
+  /* The dinosaur is nobody's other name. */
+  venom: { person: ["Eddie Brock"], only: { "t-rex": [] } },
   vision: { person: [], also: { "young-avengers": ["Jonas"] } },
   wiccan: { person: ["Billy Maximoff", "Billy Kaplan"] },
   "winter-soldier": { person: ["Bucky Barnes", "James Buchanan Barnes", "Winter Soldier"] },
@@ -429,6 +430,7 @@ export const VERSION_MAGIC_SCHOOLS: Record<string, MagicSchool[]> = {
  * symbiote, Symbiote Spider-Man wears Venom.
  */
 export const VERSION_SYMBIOTE_CLASS: Record<string, SymbioteClass> = {
+  "venom/t-rex": "lineage",
   "spider-man/spider-carnage": "lineage",
   /* The films' own Venom, and the one that fell to Earth beside Peter Parker. */
   "venom/films": "lineage",

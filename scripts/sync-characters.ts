@@ -1266,6 +1266,8 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marveldatabase/images/0/06/Danika_Hart_%28Earth-616%29_from_Spider-Man_Vol_2_9_001.jpg/revision/latest?cb=20161119162852",
   "hailey-cooper":
     "https://static.wikia.nocookie.net/marveldatabase/images/2/24/Hailey_Cooper_%28Earth-1048%29_from_Marvel%27s_Spider-Man_2_003.jpeg/revision/latest?cb=20250331202449",
+  "weapon-h":
+    "https://static.wikia.nocookie.net/marveldatabase/images/5/54/Weapon_H_Vol_1_1_Skan_Variant_Textless.jpg/revision/latest?cb=20171219204726",
   "simon-krieger":
     "https://static.wikia.nocookie.net/marveldatabase/images/b/b6/Simon_Krieger_%28Earth-1048%29_from_Marvel%27s_Spider-Man_Miles_Morales_001.png/revision/latest?cb=20210402232522",
   "j-jonah-jameson":
