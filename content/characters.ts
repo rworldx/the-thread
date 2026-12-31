@@ -34071,7 +34071,7 @@ const missingNames: CharacterDraft[] = [
     aliases: ["Jefferson Davis", "Jeff Morales", "Jefferson Morales"],
     category: "supporting",
     affiliation: [],
-    universe: ["animation"],
+    universe: ["sony", "animation"],
     species: "Human",
     powers: [
       { en: "A police officer in Brooklyn", ar: "شرطي في بروكلين" },
@@ -34096,7 +34096,7 @@ const missingNames: CharacterDraft[] = [
     aliases: ["Rio Morales"],
     category: "supporting",
     affiliation: [],
-    universe: ["animation"],
+    universe: ["sony", "animation"],
     species: "Human",
     powers: [
       { en: "A nurse who keeps her head", ar: "ممرضة لا تفقد هدوءها" },
@@ -34121,7 +34121,7 @@ const missingNames: CharacterDraft[] = [
     alsoIn: ["the-spectacular-spider-man"],
     category: "villain",
     affiliation: [],
-    universe: ["mcu", "animation"],
+    universe: ["sony", "mcu", "animation"],
     species: "Human",
     powers: [
       { en: "Builds a weapon out of any scrap", ar: "يصنع سلاحًا من أي خردة" },
@@ -34178,7 +34178,7 @@ const missingNames: CharacterDraft[] = [
     aliases: ["Danika Hart"],
     category: "supporting",
     affiliation: [],
-    universe: ["animation"],
+    universe: ["sony", "animation"],
     species: "Human",
     powers: [
       { en: "A channel that puts heroes in the news", ar: "قناة تضع الأبطال في الأخبار" },
@@ -34200,7 +34200,7 @@ const missingNames: CharacterDraft[] = [
     aliases: ["Hailey Cooper"],
     category: "supporting",
     affiliation: [],
-    universe: ["animation"],
+    universe: ["sony", "animation"],
     species: "Human",
     powers: [
       { en: "Paints murals all over Harlem", ar: "ترسم الجداريات في أنحاء هارلم" },
@@ -34225,7 +34225,7 @@ const missingNames: CharacterDraft[] = [
     aliases: ["Simon Krieger"],
     category: "villain",
     affiliation: [],
-    universe: ["animation"],
+    universe: ["sony", "animation"],
     species: "Human",
     powers: [
       { en: "Runs research at Roxxon", ar: "يدير الأبحاث في روكسون" },

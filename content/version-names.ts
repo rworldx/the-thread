@@ -408,6 +408,12 @@ export const VERSION_MUTANT_CLASS: Record<string, MutantClass | null> = {
  */
 export const VERSION_MAGIC_SCHOOLS: Record<string, MagicSchool[]> = {
   "angela/queen-of-hel": ["necromancy"],
+  /* A serum that was a spell, then decades in the Dark Dimension. */
+  "captain-america/soldier-supreme": ["eldritch"],
+  /* A mind in a planet: no spell is cast. */
+  "doctor-doom/living-planet": [],
+  /* The runes on his coffin, and Odin's own power. */
+  "ultron/all-father": ["asgardian"],
   "black-panther/king-of-the-dead": ["necromancy"],
   "black-widow/claire-voyant": ["infernal"],
   /* The first vampire, a sorcerer before and after. */
@@ -466,4 +472,7 @@ export const VERSION_SYMBIOTE_CLASS: Record<string, SymbioteClass> = {
   /* All-Black, the first one Knull forged. */
   "gorr/god-butcher": "ancient",
   "gorr/necroverse": "ancient",
+  "galactus/butcher-of-worlds": "ancient",
+  /* Knull himself, in a planet of his own matter. */
+  "galactus/abyssus": "ancient",
 };

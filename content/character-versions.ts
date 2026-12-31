@@ -13992,7 +13992,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "soldier-supreme",
       "group": "variant",
-      "affiliation": [],
+      "affiliation": ["Super-soldiers"],
       "nameEn": "Soldier Supreme",
       "nameAr": "الجندي الأعظم",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/b7/Infinity_Wars_Soldier_Supreme_Vol_1_1_Textless.jpg/revision/latest?cb=20190331221219",
@@ -16607,12 +16607,12 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "abyssus",
       "group": "variant",
-      "affiliation": [],
+      "affiliation": ["Cosmic entities", "Symbiotes"],
       "category": "villain",
       "nameEn": "Abyssus, the Devourer in Black",
       "nameAr": "أبيسوس، الملتهم الأسود",
       "image": "/art/abyssus.jpg",
-      "species": "Cosmic entity",
+      "species": "Symbiote host",
       "powers": [
         {
           "en": "Galactus and Knull in one body",
@@ -16653,12 +16653,12 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "butcher-of-worlds",
       "group": "variant",
-      "affiliation": [],
+      "affiliation": ["Cosmic entities"],
       "category": "villain",
       "nameEn": "Galactus, the Butcher of Worlds",
       "nameAr": "جالاكتوس جزّار العوالم",
       "image": "/art/butcher-of-worlds.jpg",
-      "species": "Cosmic entity",
+      "species": "Symbiote host",
       "powers": [
         {
           "en": "Wields All-Black, the blade of Gorr",
@@ -18226,7 +18226,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "iron-hammer",
       "group": "variant",
-      "affiliation": [],
+      "affiliation": ["Asgard"],
       "nameEn": "Iron Hammer",
       "nameAr": "المطرقة الحديدية",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d9/Infinity_Wars_Iron_Hammer_Vol_1_1_Textless.jpg/revision/latest?cb=20180620234941",
@@ -18982,7 +18982,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "time-eater",
       "group": "variant",
-      "affiliation": [],
+      "affiliation": ["Cosmic entities"],
       "category": "villain",
       "nameEn": "Kang the Time-Eater",
       "nameAr": "كانغ ملتهم الزمن",
@@ -20152,7 +20152,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "phoenix",
       "group": "variant",
-      "affiliation": [],
+      "affiliation": ["X-Men"],
       "category": "villain",
       "nameEn": "Phoenix Magneto (What If? AvX)",
       "nameAr": "ماغنيتو العنقاء (ماذا لو؟)",
@@ -20182,7 +20182,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "grandmaster"
+        "below": "jean-grey"
       },
       "related": [
         {"id": "phoenix", "kind": "host"},
@@ -24164,7 +24164,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "spider-hulk",
       "group": "form",
-      "affiliation": [],
+      "affiliation": ["Hulks"],
       "nameEn": "Spider-Hulk",
       "nameAr": "سبايدر هالك",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/d/d0/Peter_Parker_%28Earth-616%29_from_Web_of_Spider-Man_Vol_1_70_0002.jpg/revision/latest?cb=20081214005735",
@@ -26999,7 +26999,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "astral-regulator",
       "group": "variant",
-      "affiliation": [],
+      "affiliation": ["Titans"],
       "nameEn": "Thanos with the Astral Regulator",
       "nameAr": "ثانوس والمنظّم النجمي",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/e/e4/Thanos_%28Earth-81488%29_from_Thanos_The_Infinity_Conflict_Vol_1_1_001.png/revision/latest?cb=20191016083131",
@@ -29592,7 +29592,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "mister-negative"
+        "below": "scorpion"
       },
       "related": [
         {"id": "miles-morales", "kind": "enemy"},
