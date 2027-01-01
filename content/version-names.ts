@@ -178,6 +178,7 @@ export const VERSION_NAMES: Record<
     only: {
       "olivia-octavius": ["Liv Octavius", "Doctor Octopus"],
       "lady-octopus": ["Carolyn Trainer", "Doctor Octopus"],
+      "2099": ["Doctor Octopus"],
     },
   },
   electro: { person: ["Max Dillon"], only: { "francine-frye": ["Francine Frye"] } },
@@ -199,7 +200,7 @@ export const VERSION_NAMES: Record<
   shocker: { person: ["Herman Schultz"] },
   rhino: { person: ["Aleksei Sytsevich"] },
   "black-cat": { person: ["Felicia Hardy"] },
-  hobgoblin: { person: ["Ned Leeds"] },
+  hobgoblin: { person: ["Ned Leeds"], only: { "2099": ["Hobgoblin"] } },
   "mister-negative": { person: ["Martin Li"] },
   "the-spot": { person: ["Johnathon Ohnn"] },
   beetle: { person: ["Janice Lincoln"] },
@@ -262,7 +263,7 @@ export const VERSION_NAMES: Record<
   },
   "captain-america": {
     person: ["Steve Rogers", "Captain America"],
-    only: { "soldier-supreme": ["Stephen Rogers"], zombie: ["Steve Rogers", "Colonel America"], "hydra-stomper": ["Steve Rogers"], skrull: ["Pitt'o Nili"] },
+    only: { "soldier-supreme": ["Stephen Rogers"], "civil-warrior": ["Steve Rogers"], zombie: ["Steve Rogers", "Colonel America"], "hydra-stomper": ["Steve Rogers"], skrull: ["Pitt'o Nili"] },
   },
   "captain-carter": {
     person: ["Peggy Carter", "Captain Carter"],
@@ -437,6 +438,8 @@ export const VERSION_MAGIC_SCHOOLS: Record<string, MagicSchool[]> = {
  */
 export const VERSION_SYMBIOTE_CLASS: Record<string, SymbioteClass> = {
   "venom/t-rex": "lineage",
+  /* What was left of Venom in Peter, turned white by a cure. */
+  "spider-man/anti-venom": "anomaly",
   "spider-man/spider-carnage": "lineage",
   /* The films' own Venom, and the one that fell to Earth beside Peter Parker. */
   "venom/films": "lineage",

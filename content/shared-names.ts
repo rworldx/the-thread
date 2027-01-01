@@ -58,7 +58,7 @@ export const SHARED_NAMES: [name: string, holders: string[]][] = [
   ]],
   ["Red Goblin", ["green-goblin/red-goblin", "normie-osborn"]],
   ["Super-Adaptoid", ["super-adaptoid", "green-goblin/super-adaptoid"]],
-  ["Hobgoblin", ["hobgoblin", "hobgoblin/ned-leeds", "jack-o-lantern", "phil-urich", "harry-osborn/hobgoblin"]],
+  ["Hobgoblin", ["hobgoblin", "hobgoblin/ned-leeds", "hobgoblin/2099", "jack-o-lantern", "phil-urich", "harry-osborn/hobgoblin"]],
   ["Mysterio", ["mysterio", "gwen-stacy/mysterio"]],
   ["Captain Marvel", [
     "captain-marvel", "mar-vell", "monica-rambeau/captain-marvel", "genis-vell",
@@ -99,7 +99,7 @@ export const SHARED_NAMES: [name: string, holders: string[]][] = [
   ["Deadpool", ["deadpool", "ellie-camacho"]],
   ["Kraven the Hunter", ["kraven", "ana-kravinoff"]],
   ["Scarlet Witch", ["scarlet-witch", "natalya-maximoff"]],
-  ["Iron Fist", ["iron-fist", "davos"]],
+  ["Iron Fist", ["iron-fist", "davos", "sword-master"]],
   ["The Mandarin", ["the-mandarin", "trevor-slattery"]],
   ["Wraith", ["wraith", "yuri-watanabe"]],
   ["The Demiurge", ["the-demiurge", "wiccan/demiurge"]],

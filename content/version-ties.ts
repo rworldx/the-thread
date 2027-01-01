@@ -124,6 +124,7 @@ export const VERSION_TIES: string[][] = [
     "juggernaut/kuurth",
     "the-thing/angrir",
     "colossus/juggernaut",
+    "doctor-strange/symbiote-supreme",
   ],
   [
     "blade/varnae",
@@ -299,10 +300,6 @@ export const VERSION_TIES: string[][] = [
     "rhino/amazing-spider-man-2",
     "blob/age-of-apocalypse",
     "green-goblin/ultimate",
-  ],
-  [
-    "dylan-brock/venom",
-    "green-goblin/red-goblin",
   ],
   [
     "mary-jane-watson/carnage",

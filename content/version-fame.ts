@@ -820,4 +820,8 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["lyra", ["spider-man/arachknight", "spider-man/spider-hulk", "venom/t-rex", "captain-america/soldier-supreme"]],
   ["weapon-h", ["iron-man/iron-hammer", "doctor-doom/living-planet", "magneto/phoenix", "galactus/butcher-of-worlds"]],
   ["simon-krieger", ["ultron/all-father", "thanos/astral-regulator", "spider-man/arachnix", "galactus/abyssus", "kang/time-eater"]],
+  /* People made for the games, and the forms only a game has shown. */
+  ["doctor-voodoo", ["spider-man/anti-venom"]],
+  ["guillotine", ["doctor-strange/symbiote-supreme", "captain-america/civil-warrior"]],
+  ["spider-weaver", ["hobgoblin/2099", "doctor-octopus/2099"]],
 ];

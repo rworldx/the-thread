@@ -346,7 +346,7 @@ export async function renderCharacter(
                 <dd>{t(`characters.species_.${slug(c.species)}`)}</dd>
               </div>
             )}
-            {c.affiliation.length > 0 && (
+            {c.affiliation.some((a) => !a.includes(": ")) && (
               <div>
                 <dt>{t("characters.affiliation")}</dt>
                 <dd>

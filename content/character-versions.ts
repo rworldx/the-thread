@@ -9525,6 +9525,63 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "doctor-octopus": [
     {
+      "slug": "2099",
+      "group": "other",
+      "affiliation": [],
+      "nameEn": "Doctor Octopus 2099 (Serena Patel)",
+      "nameAr": "دكتور أوكتوبوس 2099 (سيرينا باتيل)",
+      "image": "https://static.wikia.nocookie.net/villains/images/7/7b/Serena_Patel.jpg/revision/latest?cb=20120806203124",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Six extra arms on a powered suit",
+          "ar": "ستة أذرع إضافية في بدلة معزّزة"
+        },
+        {
+          "en": "Runs machines without touching them",
+          "ar": "تشغّل الآلات دون أن تلمسها"
+        },
+        {
+          "en": "An army of robots and spliced mutants",
+          "ar": "جيش من الآليين والمسوخ المهجّنة"
+        },
+        {
+          "en": "Built Hobgoblin and hired Scorpion",
+          "ar": "صنعت الهوبغوبلن واستأجرت سكوربيون"
+        },
+        {
+          "en": "One of the best minds of 2099",
+          "ar": "من ألمع عقول عام 2099"
+        }
+      ],
+      "origin": {
+        "en": "Serena Patel runs the part of Alchemax nobody is meant to ask about. She expects Spider-Man 2099 to come for her, so she builds a suit with six arms and borrows the name of the scientist she admires most, Otto Octavius.",
+        "ar": "تدير سيرينا باتيل القسم الذي لا يُفترض أن يسأل عنه أحد في شركة ألكيماكس. وتتوقع أن يأتيها سبايدر مان 2099 يومًا، فتبني بدلة بستة أذرع وتستعير اسم أكثر عالِم تُعجب به: أوتو أوكتافيوس."
+      },
+      "titles": [],
+      "placement": {
+        "below": "dazzler"
+      },
+      "related": [
+        {
+          "id": "spider-man-2099",
+          "kind": "enemy"
+        },
+        {
+          "id": "hobgoblin",
+          "kind": "creation"
+        },
+        {
+          "id": "scorpion",
+          "kind": "ally"
+        },
+        {
+          "id": "madame-web",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
       "slug": "superior-spider-man",
       "group": "form",
       "category": "antihero",
@@ -13990,6 +14047,69 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "captain-america": [
     {
+      "slug": "civil-warrior",
+      "group": "variant",
+      "affiliation": [
+        "Super-soldiers"
+      ],
+      "nameEn": "Civil Warrior",
+      "nameAr": "محارب الحرب الأهلية",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/c/c8/Steven_Rogers_%28Earth-TRN634%29_from_Marvel_Contest_of_Champions_003.jpg/revision/latest?cb=20160704030627",
+      "species": "Enhanced human",
+      "powers": [
+        {
+          "en": "The super-soldier serum",
+          "ar": "مصل الجندي الخارق"
+        },
+        {
+          "en": "Armour built from Tony Stark's work",
+          "ar": "درع مبني من تقنية توني ستارك"
+        },
+        {
+          "en": "A shield that fires and makes force fields",
+          "ar": "درع يطلق النار ويصنع حقول قوة"
+        },
+        {
+          "en": "Repulsors in his palms and boots",
+          "ar": "قاذفات طاقة في كفّيه وحذائه"
+        },
+        {
+          "en": "Tracks radiation and breaks codes",
+          "ar": "يتتبّع الإشعاع ويفكّ الشيفرات"
+        }
+      ],
+      "origin": {
+        "en": "On his world the Civil War killed millions, and ended with Captain America and Iron Man fatally hurt side by side. Only Steve lived. He gave up his name, built Tony's technology into his own armour and swore there would never be another war like it.",
+        "ar": "في عالمه قتلت الحرب الأهلية الملايين، وانتهت بكابتن أمريكا والرجل الحديدي مصابين إصابة قاتلة جنبًا إلى جنب. نجا ستيف وحده، فتخلّى عن اسمه، وأدخل تقنية توني في درعه، وأقسم ألا تقوم حرب مثلها أبدًا."
+      },
+      "titles": [],
+      "placement": {
+        "below": "titanium-man"
+      },
+      "related": [
+        {
+          "id": "iron-man",
+          "kind": "friend"
+        },
+        {
+          "id": "wolverine",
+          "kind": "ally"
+        },
+        {
+          "id": "carnage",
+          "kind": "enemy"
+        },
+        {
+          "id": "the-collector",
+          "kind": "enemy"
+        },
+        {
+          "id": "punisher",
+          "kind": "enemy"
+        }
+      ]
+    },
+    {
       "slug": "soldier-supreme",
       "group": "variant",
       "affiliation": ["Super-soldiers"],
@@ -16017,6 +16137,63 @@ const drafts: Record<string, VersionDraft[]> = {
     }
   ],
   "doctor-strange": [
+    {
+      "slug": "symbiote-supreme",
+      "group": "variant",
+      "affiliation": [
+        "Symbiotes",
+        "Magic"
+      ],
+      "category": "villain",
+      "nameEn": "Symbiote Supreme",
+      "nameAr": "السيمبيوت الأعظم",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/39/Stephen_Strange_%28Symbiote_Supreme%29_%28Earth-517%29_and_Symbiote_Supreme_%28Symbiote%29_%28Earth-517%29_from_Marvel_Contest_of_Champions_001.jpg/revision/latest?cb=20211209114110",
+      "species": "Human",
+      "powers": [
+        {
+          "en": "Doctor Strange's spells, all of them",
+          "ar": "كل تعاويذ دكتور سترينج"
+        },
+        {
+          "en": "Conjures symbiotes with magic",
+          "ar": "يستحضر السيمبيوت بالسحر"
+        },
+        {
+          "en": "Bonds his symbiote to anyone he likes",
+          "ar": "يُلبس السيمبيوت من يشاء"
+        },
+        {
+          "en": "Shapes it into claws, wings and blades",
+          "ar": "يشكّله مخالب وأجنحة ونصالًا"
+        },
+        {
+          "en": "Took four champions to bring down",
+          "ar": "لم يسقط إلا أمام أربعة أبطال"
+        }
+      ],
+      "origin": {
+        "en": "On another world Stephen Strange joined with an especially vicious symbiote, and neither of them wanted to stop there. In the game Contest of Champions he reaches the Battlerealm and starts putting symbiotes on everyone he finds.",
+        "ar": "في عالم آخر اتّحد ستيفن سترينج بسيمبيوت شديد الشراسة، ولم يرد أي منهما أن يتوقف عند ذلك. وفي لعبة «مسابقة الأبطال» يصل إلى عالم المعارك ويبدأ بإلباس السيمبيوت كل من يصادفه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "hulk"
+      },
+      "related": [
+        {
+          "id": "guillotine",
+          "kind": "enemy"
+        },
+        {
+          "id": "venom",
+          "kind": "enemy"
+        },
+        {
+          "id": "the-collector",
+          "kind": "enemy"
+        }
+      ]
+    },
     {
       "slug": "strange-supreme",
       "group": "variant",
@@ -24114,6 +24291,74 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "spider-man": [
     {
+      "slug": "anti-venom",
+      "group": "variant-form",
+      "affiliation": [
+        "Symbiotes"
+      ],
+      "nameEn": "Spider-Man (Anti-Venom Suit)",
+      "nameAr": "سبايدر مان ببدلة أنتي-فينوم",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/f/f2/Anti-Venom_Suit_from_Marvel%27s_Spider-Man_2_002.png/revision/latest?cb=20231222210010",
+      "species": "Symbiote host",
+      "powers": [
+        {
+          "en": "A white symbiote grown from his own cure",
+          "ar": "سيمبيوت أبيض نشأ من ترياقه هو"
+        },
+        {
+          "en": "Its touch burns other symbiotes",
+          "ar": "لمسته تحرق السيمبيوت الآخر"
+        },
+        {
+          "en": "Tendrils that grab a whole crowd",
+          "ar": "مجسّات تمسك حشدًا كاملًا"
+        },
+        {
+          "en": "Heals him, and heals what was infected",
+          "ar": "يشفيه، ويشفي من أصابته العدوى"
+        },
+        {
+          "en": "All of Spider-Man's own powers",
+          "ar": "كل قدرات سبايدر مان نفسه"
+        }
+      ],
+      "origin": {
+        "en": "In the 2023 game Peter had worn the black suit and lost himself in it. What was left of it inside him met Mister Negative's power and turned white. The new suit does not whisper to him, and it burns every other symbiote it touches.",
+        "ar": "في لعبة 2023 ارتدى بيتر البدلة السوداء وفقد نفسه فيها. ثم التقى ما بقي منها في جسده بقوة مستر نيغاتيف فصار أبيض. البدلة الجديدة لا تهمس له، وتحرق كل سيمبيوت آخر تلمسه."
+      },
+      "titles": [],
+      "placement": {
+        "below": "anti-venom"
+      },
+      "related": [
+        {
+          "id": "miles-morales",
+          "kind": "friend"
+        },
+        {
+          "id": "mary-jane-watson",
+          "kind": "love"
+        },
+        {
+          "id": "mister-negative",
+          "kind": "ally"
+        },
+        {
+          "id": "venom",
+          "kind": "enemy"
+        },
+        {
+          "id": "scream",
+          "kind": "enemy"
+        },
+        {
+          "id": "kraven",
+          "kind": "enemy"
+        }
+      ],
+      "formOf": "marvels-spider-man"
+    },
+    {
       "slug": "arachknight",
       "group": "variant",
       "affiliation": [],
@@ -25086,6 +25331,59 @@ const drafts: Record<string, VersionDraft[]> = {
     },
   ],
   "hobgoblin": [
+    {
+      "slug": "2099",
+      "group": "other",
+      "affiliation": [],
+      "nameEn": "Hobgoblin 2099",
+      "nameAr": "هوبغوبلن 2099",
+      "image": "/art/hobgoblin-2099.jpg",
+      "species": "Clone",
+      "powers": [
+        {
+          "en": "Wings of living nanofibre",
+          "ar": "أجنحة من ألياف نانوية حية"
+        },
+        {
+          "en": "Puts nightmares into people's heads",
+          "ar": "يزرع الكوابيس في رؤوس الناس"
+        },
+        {
+          "en": "Lifts a grown man with one hand",
+          "ar": "يرفع رجلًا بالغًا بيد واحدة"
+        },
+        {
+          "en": "His wounds close by themselves",
+          "ar": "تلتئم جراحه من تلقاء نفسها"
+        },
+        {
+          "en": "Pumpkin bombs, of course",
+          "ar": "قنابل اليقطين طبعًا"
+        }
+      ],
+      "origin": {
+        "en": "In the game Shattered Dimensions, a secret lab in the year 2099 is said to have dug up the old goblins, mixed what it found and grown a new one with wings. They send him to fetch a piece of a magic tablet, and he decides to keep it.",
+        "ar": "في لعبة «الأبعاد المحطّمة» يُقال إن مختبرًا سريًا في عام 2099 نبش قبور الغوبلن القدامى وخلط ما وجده فيها، فصنع واحدًا جديدًا بأجنحة. يرسلونه ليأتي بقطعة من لوح سحري، فيقرّر أن يحتفظ بها."
+      },
+      "titles": [],
+      "placement": {
+        "below": "shiklah"
+      },
+      "related": [
+        {
+          "id": "spider-man-2099",
+          "kind": "enemy"
+        },
+        {
+          "id": "green-goblin",
+          "kind": "variant"
+        },
+        {
+          "id": "madame-web",
+          "kind": "enemy"
+        }
+      ]
+    },
     {
       "slug": "ned-leeds",
       "group": "other",

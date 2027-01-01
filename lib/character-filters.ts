@@ -69,6 +69,7 @@ const alien = any(
     "Centaurian",
     "Empath",
     "Engineered being",
+    "Flerken",
     "Flora colossus",
     "Human-Kree hybrid",
     "Insectivorid",

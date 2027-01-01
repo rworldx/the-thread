@@ -61,8 +61,9 @@ describe("C. the character corpus", () => {
        911: the Haazareth Three and Boris.
        912: Isaiah Bradley.
        917: the Tinkerer, and four people from the Miles Morales game.
-       918: Weapon H. */
-    expect(authored).toHaveLength(918);
+       918: Weapon H.
+       932: thirteen from the games, and Goose. */
+    expect(authored).toHaveLength(932);
   });
 
   /**
@@ -307,7 +308,8 @@ describe("C. the character corpus", () => {
     // is held back as a surprise.
     // 295: Hailey Cooper, Simon Krieger and Danika Hart, comics and games only.
     // 296: Weapon H.
-    expect(offScreen).toHaveLength(296);
+    // 306: ten of the people from the games.
+    expect(offScreen).toHaveLength(306);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);

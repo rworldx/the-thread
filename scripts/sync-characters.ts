@@ -1266,6 +1266,34 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marveldatabase/images/0/06/Danika_Hart_%28Earth-616%29_from_Spider-Man_Vol_2_9_001.jpg/revision/latest?cb=20161119162852",
   "hailey-cooper":
     "https://static.wikia.nocookie.net/marveldatabase/images/2/24/Hailey_Cooper_%28Earth-1048%29_from_Marvel%27s_Spider-Man_2_003.jpeg/revision/latest?cb=20250331202449",
+  "goose":
+    "https://static.wikia.nocookie.net/marveldatabase/images/a/a3/Captain_Marvel_%28film%29_poster_016_Textless.jpg/revision/latest?cb=20190307160108",
+  "the-hunter":
+    "https://static.wikia.nocookie.net/marveldatabase/images/6/62/Hunter_%28Earth-22145%29_from_Marvel%27s_Midnight_Suns_001.jpg/revision/latest?cb=20240227141327",
+  "danger":
+    "https://static.wikia.nocookie.net/marveldatabase/images/6/60/Danger_%28Earth-616%29_from_Wolverine_Vol_7_20_001.jpg/revision/latest?cb=20220420214506",
+  "donald-pierce":
+    "https://static.wikia.nocookie.net/marveldatabase/images/3/32/Donald_Pierce_%28Earth-17315%29_from_Logan_%28film%29_004.jpg/revision/latest?cb=20200815160820",
+  "sword-master":
+    "https://static.wikia.nocookie.net/marveldatabase/images/6/6d/Sword_Master_Vol_1_1_Hainging_Variant_Textless.jpg/revision/latest?cb=20190701200119",
+  "aero":
+    "https://static.wikia.nocookie.net/marveldatabase/images/e/ef/Aero_Vol_1_1_Lee_Variant_Textless.jpg/revision/latest?cb=20190622171957",
+  "wave":
+    "https://static.wikia.nocookie.net/marveldatabase/images/1/14/Atlantis_Attacks_Vol_1_4_Textless.jpg/revision/latest?cb=20200820111416",
+  "crescent":
+    "https://static.wikia.nocookie.net/marveldatabase/images/f/fe/Dan_Bi_%28Earth-51156%29_and_Io_%28Earth-51156%29_from_Marvel_Future_Fight_002.png.png/revision/latest?cb=20240713030939",
+  "lady-hellbender":
+    "https://static.wikia.nocookie.net/marveldatabase/images/6/63/Marguerite_Hellbender_%28Earth-21178%29_from_Marvel%27s_Guardians_of_the_Galaxy_%28video_game%29.png/revision/latest?cb=20220224170413",
+  "guillotine":
+    "https://static.wikia.nocookie.net/marveldatabase/images/3/3f/Jeannine_Sauvage_%28Earth-517%29_from_Marvel_Contest_of_Champions_001.jpg/revision/latest?cb=20160709023716",
+  "aegon":
+    "https://static.wikia.nocookie.net/marveldatabase/images/9/91/%C3%86gon_%28Earth-517%29_from_Marvel_Contest_of_Champions_001.jpg/revision/latest?cb=20200310085940",
+  "spider-weaver":
+    "https://static.wikia.nocookie.net/marveldatabase/images/4/49/Ajei_Benally_%28Earth-78149%29_from_Marvel_Strike_Force_003.jpg/revision/latest?cb=20240830232352",
+  "atrocity":
+    "https://static.wikia.nocookie.net/marveldatabase/images/8/87/Atrocity_%28Earth-96835%29_from_Spider-Man_Edge_of_Time_001.png/revision/latest?cb=20191121194715",
+  "walker-sloan":
+    "https://static.wikia.nocookie.net/marveldatabase/images/7/78/Walker_Sloan_%28Earth-TRN579%29_from_Spider-Man_Edge_of_Time_001.jpg/revision/latest?cb=20161112231234",
   "weapon-h":
     "https://static.wikia.nocookie.net/marveldatabase/images/5/54/Weapon_H_Vol_1_1_Skan_Variant_Textless.jpg/revision/latest?cb=20171219204726",
   "simon-krieger":
