@@ -144,7 +144,7 @@ describe("C27 the buttons stand in most known order", () => {
   it.each([
     ["kinds", "mutant human enhanced symbiote asgardian god magician hulks alien wakandan ai monster animal cosmic eternal inhuman talokanil"],
     ["cosmic entities", "celestial herald elder-universe abstract"],
-    ["families", "team-avengers team-spider team-mutants team-space"],
+    ["families", "team-avengers team-mutants team-spider team-space"],
     ["Avengers and allies", "avengers fantastic-four agents defenders thunderbolts illuminati young-avengers midnight-sons"],
     ["Spider-Verse", "sinister-six spider-society new-warriors spider-mans-team inheritors"],
     ["X-Men and mutants", "x-men x-force brotherhood weapon-x new-mutants hellfire x-factor marauders generation-x morlocks hellions acolytes"],

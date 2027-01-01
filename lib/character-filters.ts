@@ -602,30 +602,6 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
     ],
   },
   {
-    group: "team-spider",
-    /* Aunt May is on no team. This was a chip of its own beside the teams,
-       and the family's "All" already said the same thing. */
-    also: (c) => c.spiderVerse,
-    chips: [
-      { id: "sinister-six", match: aff("Sinister Six") },
-      { id: "sinister-six-original", parent: "sinister-six", match: aff("Sinister Six: Original six") },
-      { id: "spider-society", match: aff("Spider-Society") },
-      { id: "spider-society-film", parent: "spider-society", match: aff("Spider-Society: Across the Spider-Verse") },
-      /* Ultimate Spider-Man's team, named in seasons 3 and 4. NOT the comics roster of the same name:
-         Night Thrasher, Speedball and Namorita are a different set of people
-         and none of them are here. */
-      { id: "new-warriors", match: aff("New Warriors") },
-      /* THE ORIGINAL FIVE ARE A DIFFERENT TEAM, and filing them as New
-         Warriors was wrong. Nick Fury's five trainees — Spider-Man, White
-         Tiger, Power Man, Iron Fist and Nova — come first and are never named
-         on screen; the New Warriors are formed in season 3 around Agent Venom,
-         Iron Spider, Ka-Zar and the rest. Peter leads both, and he is the only
-         name on both chips. */
-      { id: "spider-mans-team", match: aff("Spider-Man's Team") },
-      { id: "inheritors", match: aff("Inheritors") },
-    ],
-  },
-  {
     group: "team-mutants",
     chips: [
       { id: "x-men", match: aff("X-Men") },
@@ -662,6 +638,30 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
       { id: "hellions-squad", parent: "hellions", match: aff("Hellions: Xavier Institute") },
       { id: "hellions-bedlam", parent: "hellions", match: aff("Hellions: King Bedlam's") },
       { id: "acolytes", match: aff("Acolytes") },
+    ],
+  },
+  {
+    group: "team-spider",
+    /* Aunt May is on no team. This was a chip of its own beside the teams,
+       and the family's "All" already said the same thing. */
+    also: (c) => c.spiderVerse,
+    chips: [
+      { id: "sinister-six", match: aff("Sinister Six") },
+      { id: "sinister-six-original", parent: "sinister-six", match: aff("Sinister Six: Original six") },
+      { id: "spider-society", match: aff("Spider-Society") },
+      { id: "spider-society-film", parent: "spider-society", match: aff("Spider-Society: Across the Spider-Verse") },
+      /* Ultimate Spider-Man's team, named in seasons 3 and 4. NOT the comics roster of the same name:
+         Night Thrasher, Speedball and Namorita are a different set of people
+         and none of them are here. */
+      { id: "new-warriors", match: aff("New Warriors") },
+      /* THE ORIGINAL FIVE ARE A DIFFERENT TEAM, and filing them as New
+         Warriors was wrong. Nick Fury's five trainees — Spider-Man, White
+         Tiger, Power Man, Iron Fist and Nova — come first and are never named
+         on screen; the New Warriors are formed in season 3 around Agent Venom,
+         Iron Spider, Ka-Zar and the rest. Peter leads both, and he is the only
+         name on both chips. */
+      { id: "spider-mans-team", match: aff("Spider-Man's Team") },
+      { id: "inheritors", match: aff("Inheritors") },
     ],
   },
   {
