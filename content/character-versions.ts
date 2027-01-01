@@ -163,7 +163,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "showDespiteSurprise": true,
       "placement": {
-        "below": "supergiant"
+        "below": "sui-san"
       }
     },
     {
@@ -6091,7 +6091,7 @@ const drafts: Record<string, VersionDraft[]> = {
       ],
       "titles": [],
       "placement": {
-        "below": "madame-web"
+        "below": "boastful-loki"
       }
     },
   ],
@@ -8500,7 +8500,7 @@ const drafts: Record<string, VersionDraft[]> = {
       },
       "titles": [],
       "placement": {
-        "below": "phyla-vell"
+        "below": "yukio"
       },
       "affiliation": [],
       "related": [
@@ -15690,7 +15690,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "deadpool-and-wolverine"
       ],
       "placement": {
-        "below": "phyla-vell"
+        "below": "yukio"
       },
       "affiliation": [
         "Deadpool Corps"
@@ -17873,7 +17873,7 @@ const drafts: Record<string, VersionDraft[]> = {
         "avengers-endgame"
       ],
       "placement": {
-        "below": "cull-obsidian"
+        "below": "wendigo"
       }
     },
     {
@@ -21280,9 +21280,86 @@ const drafts: Record<string, VersionDraft[]> = {
   ],
   "phyla-vell": [
     {
+      "slug": "mcu",
+      "group": "variant",
+      "affiliation": [
+        "Guardians of the Galaxy",
+        "Guardians of the Galaxy: MCU"
+      ],
+      "nameEn": "Phyla-Vell (MCU)",
+      "nameAr": "فيلا-فيل (عالم مارفل السينمائي)",
+      "image": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/62/Phyla_Infobox.png/revision/latest?cb=20230809030044",
+      "species": "Engineered being",
+      "powers": [
+        {
+          "en": "Bred by the High Evolutionary, a Star Child",
+          "ar": "استولدها المُطوِّر الأعلى، إحدى «أطفال النجوم»"
+        },
+        {
+          "en": "A mind well ahead of a child's",
+          "ar": "عقل يسبق عمر طفلة بكثير"
+        },
+        {
+          "en": "Stamina past any human's",
+          "ar": "قدرة تحمّل تفوق أي بشري"
+        },
+        {
+          "en": "Projects energy",
+          "ar": "تطلق طاقة"
+        },
+        {
+          "en": "Climbs walls",
+          "ar": "تتسلق الجدران"
+        },
+        {
+          "en": "Rides with Rocket's new Guardians",
+          "ar": "ترافق حرّاس روكيت الجدد"
+        }
+      ],
+      "origin": {
+        "en": "One of the children the High Evolutionary bred and kept, taken off his ship by people who had been kept the same way. She stays with them because there is nowhere she came from to go back to.",
+        "ar": "إحدى الأطفال الذين استولدهم المُطوِّر الأعلى واحتجزهم، أخرجها من سفينته أناس احتُجزوا بالطريقة نفسها. تبقى معهم لأنه لم يعد لها مكان تعود إليه."
+      },
+      "titles": [
+        "guardians-of-the-galaxy-vol-3"
+      ],
+      "placement": {
+        "below": "yukio"
+      },
+      "related": [
+        {
+          "id": "high-evolutionary",
+          "kind": "enemy"
+        },
+        {
+          "id": "rocket",
+          "kind": "ally"
+        },
+        {
+          "id": "star-lord",
+          "kind": "ally"
+        },
+        {
+          "id": "groot",
+          "kind": "ally"
+        },
+        {
+          "id": "cosmo",
+          "kind": "ally"
+        },
+        {
+          "id": "kraglin",
+          "kind": "ally"
+        },
+        {
+          "id": "adam-warlock",
+          "kind": "ally"
+        }
+      ]
+    },
+    {
       "slug": "quasar",
-      "group": "variant-form",
-      "formOf": "captain-marvel",
+      "group": "form",
       "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Quasar (Phyla-Vell)",
       "nameAr": "كوازار (فيلا-فيل)",
@@ -21335,7 +21412,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "captain-marvel",
-      "group": "variant",
+      "group": "form",
       "affiliation": [],
       "nameEn": "Captain Marvel (Phyla-Vell)",
       "nameAr": "كابتن مارفل (فيلا-فيل)",
@@ -21382,8 +21459,7 @@ const drafts: Record<string, VersionDraft[]> = {
     },
     {
       "slug": "martyr",
-      "group": "variant-form",
-      "formOf": "captain-marvel",
+      "group": "form",
       "affiliation": ["Guardians of the Galaxy"],
       "nameEn": "Martyr (Phyla-Vell)",
       "nameAr": "الشهيدة (فيلا-فيل)",

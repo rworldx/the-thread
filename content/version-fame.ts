@@ -824,4 +824,5 @@ export const VERSION_FAME: [after: string, versions: string[]][] = [
   ["doctor-voodoo", ["spider-man/anti-venom"]],
   ["guillotine", ["doctor-strange/symbiote-supreme", "captain-america/civil-warrior"]],
   ["spider-weaver", ["hobgoblin/2099", "doctor-octopus/2099"]],
+  ["phyla-vell", ["phyla-vell/mcu"]],
 ];

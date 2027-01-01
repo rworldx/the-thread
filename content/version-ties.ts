@@ -262,6 +262,14 @@ export const VERSION_TIES: string[][] = [
     "iron-man/iron-maniac",
   ],
   [
+    "sam-alexander/kid-spectrum",
+    "hulk/hulkbuster",
+  ],
+  [
+    "kingo/comics",
+    "starfox/mcu",
+  ],
+  [
     "starfox/what-if",
     "iron-man/ultimate",
   ],
@@ -458,6 +466,7 @@ export const VERSION_TIES: string[][] = [
     "storm/mohawk",
   ],
   [
+    "phyla-vell/mcu",
     "gwen-stacy/nightbird",
     "deadpool/kidpool",
   ],

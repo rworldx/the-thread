@@ -333,7 +333,7 @@ export const VERSION_NAMES: Record<
   namor: { person: ["Namor McKenzie", "Prince Namor"] },
   odin: { person: ["Odin Borson"] },
   "pepper-potts": { person: ["Pepper Potts", "Virginia Potts"] },
-  "phyla-vell": { person: ["Quasar", "Captain Marvel", "Martyr"] },
+  "phyla-vell": { person: ["Quasar", "Captain Marvel", "Martyr"], only: { mcu: ["Phyla"] } },
   polaris: { person: ["Lorna Dane"] },
   "professor-x": { person: ["Charles Xavier", "Professor X"] },
   punisher: { person: ["Frank Castle", "The Punisher"] },

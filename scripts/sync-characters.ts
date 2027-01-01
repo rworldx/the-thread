@@ -2141,7 +2141,7 @@ const IMAGE_OVERRIDES: Record<string, string> = {
   "phil-coulson":
     "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/98/Phil_Coulson_Infobox.jpg/revision/latest?cb=20250203215516",
   "phyla-vell":
-    "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/62/Phyla_Infobox.png/revision/latest?cb=20230809030044",
+    "https://static.wikia.nocookie.net/marveldatabase/images/e/e7/Phyla-Vell_%28Earth-18897%29_from_Captain_Marvel_Vol_11_34_001.jpg/revision/latest?cb=20220105174102",
   polaris:
     "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/523-polaris.jpg",
   "proxima-midnight":

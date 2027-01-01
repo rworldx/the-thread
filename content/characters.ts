@@ -7643,8 +7643,8 @@ const ensemble: CharacterDraft[] = [
     species: "Alien",
     powers: [
       {
-        en: "The strongest of the Black Order",
-        ar: "أقوى أفراد النظام الأسود",
+        en: "The Black Order's strongest pair of hands",
+        ar: "أقوى أفراد النظام الأسود جسديًا",
       },
       {
         en: "Skin that shrugs off almost anything",
@@ -14471,31 +14471,33 @@ const knowhere: CharacterDraft[] = [
     nameAr: "فيلا-فيل",
     aliases: ["Phyla-Vell", "Phyla"],
     category: "hero",
-    affiliation: ["Guardians of the Galaxy", "Guardians of the Galaxy: MCU"],
+    affiliation: ["Guardians of the Galaxy"],
     universe: ["mcu"],
-    species: "Engineered being",
-    /* THE FILM'S PHYLA, not the comics': a High Evolutionary Star Child
-       with no tie to Mar-Vell. The Quantum Bands, the sword and Oblivion's
-       blade are her comics forms, which are her versions. */
+    species: "Kree",
+    /* THE COMICS' PHYLA, Mar-Vell's daughter. The film's child, who has no tie
+       to him, is her version "mcu". The Quantum Bands, the Nega-Bands and
+       Oblivion's blade each have a form of their own. */
     powers: [
-      {
-        en: "Bred by the High Evolutionary, a Star Child",
-        ar: "استولدها المُطوِّر الأعلى، إحدى «أطفال النجوم»",
-      },
-      { en: "A mind well ahead of a child's", ar: "عقل يسبق عمر طفلة بكثير" },
-      { en: "Stamina past any human's", ar: "قدرة تحمّل تفوق أي بشري" },
-      { en: "Projects energy", ar: "تطلق طاقة" },
-      { en: "Climbs walls", ar: "تتسلق الجدران" },
-      { en: "Rides with Rocket's new Guardians", ar: "ترافق حرّاس روكيت الجدد" },
+      { en: "Holds her own against Carol Danvers", ar: "تصمد في القتال أمام كارول دانفرز" },
+      { en: "Flies faster than light", ar: "تطير أسرع من الضوء" },
+      { en: "A Quantum Sword made of pure energy", ar: "سيف كمّي من طاقة خالصة" },
+      { en: "Waves of force that disarm and shield", ar: "موجات قوة تنزع السلاح وتحمي" },
+      { en: "Crashes through walls without a scratch", ar: "تخترق الجدران دون خدش" },
+      { en: "Lives in open space without a suit", ar: "تعيش في الفضاء المفتوح بلا بدلة" },
     ],
     origin: {
-      en: "One of the children the High Evolutionary bred and kept, taken off his ship by people who had been kept the same way. She stays with them because there is nowhere she came from to go back to.",
-      ar: "إحدى الأطفال الذين استولدهم المُطوِّر الأعلى واحتجزهم، أخرجها من سفينته أناس احتُجزوا بالطريقة نفسها. تبقى معهم لأنه لم يعد لها مكان تعود إليه.",
+      en: "Mar-Vell's daughter, made on Titan after he died and grown to an adult at once. She has been Captain Marvel, Quasar and Martyr, and rides with the Guardians of the Galaxy beside Moondragon, the woman she loves.",
+      ar: "ابنة مار-فيل، صُنعت على تيتان بعد موته وكبرت فورًا إلى سن الرشد. حملت ألقاب كابتن مارفل وكوازار والشهيدة، وترافق حرّاس المجرّة إلى جانب موندراغون، المرأة التي تحبها.",
     },
     alsoIn: ["guardians-of-the-galaxy-vol-3"],
     related: [
-      { id: "rocket", kind: "ally" },
+      { id: "moondragon", kind: "love" },
+      { id: "mar-vell", kind: "family" },
+      { id: "genis-vell", kind: "family" },
       { id: "star-lord", kind: "ally" },
+      { id: "cosmic-ghost-rider", kind: "ally" },
+      { id: "beta-ray-bill", kind: "ally" },
+      { id: "groot", kind: "ally" },
     ],
   },
 
@@ -16852,9 +16854,7 @@ const laterHeroes: CharacterDraft[] = [
       { id: "wolverine", kind: "ally" },
     ],
   },
-  /* MOONDRAGON, comics only. Her wife is the comics' Phyla-Vell, but that
-     record is the film's child, so the tie is told in the origin and not
-     linked. The Mind Gem was lent to her, so it is not a chip. */
+  /* MOONDRAGON, comics only. Her wife is Phyla-Vell. The Mind Gem was lent to her, so it is not a chip. */
   {
     id: "moondragon",
     nameEn: "Moondragon",
