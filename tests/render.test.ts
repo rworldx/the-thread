@@ -89,6 +89,17 @@ describe.skipIf(!built)("R. build output", () => {
     }
   });
 
+  it("R1b the homepage names the site, at the bare domain", () => {
+    // Google reads a site's name from this block, for the domain root only.
+    const d = parse(readFileSync(`${OUT}${DEFAULT_LOCALE}.html`, "utf8"));
+    const site = d
+      .querySelectorAll('script[type="application/ld+json"]')
+      .map((s) => JSON.parse(s.textContent))
+      .find((x) => x["@type"] === "WebSite");
+    expect(site?.name).toBe("The Thread");
+    expect(new URL(site?.url).pathname).toBe("/");
+  });
+
   it("R2 the page renders the target title in its body", () => {
     expect(text("path/deadpool-and-wolverine")).toContain("Your path to Deadpool & Wolverine");
     expect(text("path/echo-s1")).toContain("Your path to Echo: Season 1");
