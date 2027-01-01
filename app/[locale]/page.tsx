@@ -242,14 +242,16 @@ export default async function Home({
   return (
     <main id="main" tabIndex={-1} className="home">
       {/* Names the site for Google's results ("The Thread" beside the URL)
-          and says which language this copy is in. */}
+          and says which language this copy is in. The url is the bare domain,
+          not /en: Google gives one name to a whole domain and takes it from
+          the root, never from a folder. */}
       <JsonLd
         data={{
           "@context": "https://schema.org",
           "@type": "WebSite",
           name: t("site.name"),
           description: t("site.tagline"),
-          url: absolute(`/${locale}`),
+          url: absolute("/"),
           inLanguage: locale,
         }}
       />
