@@ -79,10 +79,10 @@ const CATEGORIES = [
   "spider-verse",
   "x-men",
   "fantastic-four",
+  "animated",
   "defenders",
   "marvel-tv",
   "legacy",
-  "animated",
 ] as const;
 
 export function ProjectBrowser({

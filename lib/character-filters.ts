@@ -163,14 +163,16 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
      * own and nobody needs the word explained. Then Asgardians and gods, then
      * sorcerers, then the Hulks -- each of them a person somebody can name.
      *
-     * Then aliens, the AIs, monsters and animals, and then the peoples of
-     * Earth in the order the films made them legible: Wakandans, Eternals,
-     * Inhumans, Talokanil.
+     * Then aliens, and the Wakandans ahead of the AIs, monsters and animals,
+     * because Black Panther made them a nation people can name.
      *
-     * COSMIC CLOSES THE BAND and takes its four children with it -- Abstracts,
-     * Celestials, Elders, Heralds. It is the deep end, and a reader who wants
-     * it will scroll for it. Celestials are NOT top-level: they are a kind of
-     * cosmic entity, which is what the corpus already believed.
+     * Cosmic entities follow, for Galactus and the Celestials, with the
+     * Celestials and the Heralds (the Silver Surfer) before the Elders and the
+     * Abstracts. Celestials are NOT top-level: they are a kind of cosmic
+     * entity, which is what the corpus already believed. Eternals, Inhumans and
+     * Talokanil close the band.
+     *
+     * The mutant classes are the exception: they are a scale, Omega down.
      *
      * Families stay whole. A child chip only appears once its parent is on,
      * so a parent and its children have to remain adjacent.
@@ -428,7 +430,11 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
       { id: "kree", parent: "alien", match: kree },
       { id: "skrull", parent: "alien", match: skrull },
       { id: "shiar", parent: "alien", match: shiar },
-      /* AI SITS HERE, between the Hulks and the peoples, because Ultron and
+      /* Peoples, not teams. Wakandans sat in the team band, which said the
+         nation is something you join rather than somewhere you are from —
+         the same category error as filing Kree under teams. */
+      { id: "wakandan", match: aff("Wakandans") },
+      /* AI SITS HERE, after the aliens and the Wakandans, because Ultron and
          Vision are names anybody can produce and JARVIS is the voice from
          eight films. It takes SYNTHEZOIDS too: Vision and White Vision are
          bodies built around a mind, which is the thing this chip is for, and
@@ -455,16 +461,6 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
       { id: "monster-vampire", parent: "monster", match: vampire },
       { id: "monster-demon", parent: "monster", match: demon },
       { id: "animal", match: animal },
-      /* Peoples, not teams. Wakandans sat in the team band, which said the
-         nation is something you join rather than somewhere you are from —
-         the same category error as filing Kree under teams. */
-      { id: "wakandan", match: aff("Wakandans") },
-      { id: "eternal", match: is("Eternal") },
-      { id: "inhuman", match: (c) => is("Inhuman")(c) || aff("Inhumans")(c) },
-      {
-        id: "talokanil",
-        match: (c) => is("Talokanil")(c) || aff("Talokanil")(c),
-      },
       {
         id: "cosmic",
         match: (c) =>
@@ -485,21 +481,27 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
           aff("Elders of the Universe")(c),
       },
       {
-        id: "abstract",
-        parent: "cosmic",
-        match: is("Abstract entity", "Abstract Entity"),
-      },
-      {
         id: "celestial",
         parent: "cosmic",
         match: (c) => is("Celestial")(c) || aff("Celestials")(c),
       },
+      { id: "herald", parent: "cosmic", match: aff("Heralds of Galactus") },
       {
         id: "elder-universe",
         parent: "cosmic",
         match: aff("Elders of the Universe"),
       },
-      { id: "herald", parent: "cosmic", match: aff("Heralds of Galactus") },
+      {
+        id: "abstract",
+        parent: "cosmic",
+        match: is("Abstract entity", "Abstract Entity"),
+      },
+      { id: "eternal", match: is("Eternal") },
+      { id: "inhuman", match: (c) => is("Inhuman")(c) || aff("Inhumans")(c) },
+      {
+        id: "talokanil",
+        match: (c) => is("Talokanil")(c) || aff("Talokanil")(c),
+      },
     ],
   },
   {
@@ -564,8 +566,9 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
       { id: "avengers-unity", parent: "avengers", match: aff("Avengers Unity Division") },
       { id: "avengers-savage", parent: "avengers", match: aff("Savage Avengers") },
       { id: "fantastic-four", match: aff("Fantastic Four") },
-      { id: "fantastic-four-family", parent: "fantastic-four", match: aff("Fantastic Four: Family") },
       { id: "fantastic-four-founders", parent: "fantastic-four", match: aff("Fantastic Four: Founders") },
+      { id: "fantastic-four-family", parent: "fantastic-four", match: aff("Fantastic Four: Family") },
+      { id: "agents", match: aff("S.H.I.E.L.D.") },
       /* THREE TEAMS HAVE A SCREEN LINEUP AND A COMICS ONE that share little
          but the name. The team's own chip is everyone; the child is the one
          a series or film showed. A card names one of the two, as with the
@@ -580,7 +583,6 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
         match: aff("Defenders (Netflix)"),
       },
       { id: "thunderbolts", match: aff("Thunderbolts") },
-      { id: "agents", match: aff("S.H.I.E.L.D.") },
       /* THE OTHER multiverse team, and the two are easily confused: one
          was assembled to save every universe and the other decided which
          universes were allowed to know things. Captain Carter is on both, and
@@ -597,45 +599,6 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
       },
       { id: "young-avengers", match: aff("Young Avengers") },
       { id: "midnight-sons", match: aff("Midnight Sons") },
-    ],
-  },
-  {
-    group: "team-mutants",
-    chips: [
-      { id: "x-men", match: aff("X-Men") },
-      { id: "x-men-films", parent: "x-men", match: aff("X-Men: Fox films") },
-      { id: "x-men-original", parent: "x-men", match: aff("X-Men: Original five") },
-      {
-        id: "x-force",
-        match: (c) => aff("X-Force")(c) || aff("X-Force (Deadpool 2)")(c),
-      },
-      {
-        id: "x-force-film",
-        parent: "x-force",
-        match: aff("X-Force (Deadpool 2)"),
-      },
-      { id: "brotherhood", match: aff("Brotherhood") },
-      { id: "brotherhood-films", parent: "brotherhood", match: aff("Brotherhood: Fox films") },
-      { id: "new-mutants", match: aff("New Mutants") },
-      { id: "new-mutants-film", parent: "new-mutants", match: aff("New Mutants: 2020 film") },
-      { id: "new-mutants-founders", parent: "new-mutants", match: aff("New Mutants: Founders") },
-      { id: "weapon-x", match: aff("Weapon X") },
-      { id: "hellfire", match: aff("Hellfire Club") },
-      { id: "x-factor", match: aff("X-Factor") },
-      { id: "x-factor-investigations", parent: "x-factor", match: aff("X-Factor: Investigations") },
-      { id: "x-factor-original", parent: "x-factor", match: aff("X-Factor: Original team") },
-      { id: "x-factor-government", parent: "x-factor", match: aff("X-Factor: Government team") },
-      { id: "marauders", match: aff("Marauders") },
-      { id: "marauders-sinister", parent: "marauders", match: aff("Marauders: Sinister's") },
-      { id: "marauders-pryde", parent: "marauders", match: aff("Marauders: Kate Pryde's") },
-      { id: "generation-x", match: aff("Generation X") },
-      { id: "morlocks", match: aff("Morlocks") },
-      { id: "hellions", match: aff("Hellions") },
-      { id: "hellions-frost", parent: "hellions", match: aff("Hellions: Emma Frost's students") },
-      { id: "hellions-sinister", parent: "hellions", match: aff("Hellions: Sinister's") },
-      { id: "hellions-squad", parent: "hellions", match: aff("Hellions: Xavier Institute") },
-      { id: "hellions-bedlam", parent: "hellions", match: aff("Hellions: King Bedlam's") },
-      { id: "acolytes", match: aff("Acolytes") },
     ],
   },
   {
@@ -663,14 +626,50 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
     ],
   },
   {
+    group: "team-mutants",
+    chips: [
+      { id: "x-men", match: aff("X-Men") },
+      { id: "x-men-films", parent: "x-men", match: aff("X-Men: Fox films") },
+      { id: "x-men-original", parent: "x-men", match: aff("X-Men: Original five") },
+      {
+        id: "x-force",
+        match: (c) => aff("X-Force")(c) || aff("X-Force (Deadpool 2)")(c),
+      },
+      {
+        id: "x-force-film",
+        parent: "x-force",
+        match: aff("X-Force (Deadpool 2)"),
+      },
+      { id: "brotherhood", match: aff("Brotherhood") },
+      { id: "brotherhood-films", parent: "brotherhood", match: aff("Brotherhood: Fox films") },
+      { id: "weapon-x", match: aff("Weapon X") },
+      { id: "new-mutants", match: aff("New Mutants") },
+      { id: "new-mutants-film", parent: "new-mutants", match: aff("New Mutants: 2020 film") },
+      { id: "new-mutants-founders", parent: "new-mutants", match: aff("New Mutants: Founders") },
+      { id: "hellfire", match: aff("Hellfire Club") },
+      { id: "x-factor", match: aff("X-Factor") },
+      { id: "x-factor-investigations", parent: "x-factor", match: aff("X-Factor: Investigations") },
+      { id: "x-factor-original", parent: "x-factor", match: aff("X-Factor: Original team") },
+      { id: "x-factor-government", parent: "x-factor", match: aff("X-Factor: Government team") },
+      { id: "marauders", match: aff("Marauders") },
+      { id: "marauders-sinister", parent: "marauders", match: aff("Marauders: Sinister's") },
+      { id: "marauders-pryde", parent: "marauders", match: aff("Marauders: Kate Pryde's") },
+      { id: "generation-x", match: aff("Generation X") },
+      { id: "morlocks", match: aff("Morlocks") },
+      { id: "hellions", match: aff("Hellions") },
+      { id: "hellions-frost", parent: "hellions", match: aff("Hellions: Emma Frost's students") },
+      { id: "hellions-sinister", parent: "hellions", match: aff("Hellions: Sinister's") },
+      { id: "hellions-squad", parent: "hellions", match: aff("Hellions: Xavier Institute") },
+      { id: "hellions-bedlam", parent: "hellions", match: aff("Hellions: King Bedlam's") },
+      { id: "acolytes", match: aff("Acolytes") },
+    ],
+  },
+  {
     group: "team-space",
     chips: [
       { id: "guardians", match: aff("Guardians of the Galaxy") },
       { id: "guardians-films", parent: "guardians", match: aff("Guardians of the Galaxy: MCU") },
       { id: "guardians-original", parent: "guardians", match: aff("Guardians of the Galaxy: 31st century") },
-      /* ANOTHER TEAM, whatever Thor calls his ship in Endgame: the comics' band
-         of Asgard's misfits, led by Angela. Thor was never in it. */
-      { id: "asgardians-galaxy", match: aff("Asgardians of the Galaxy") },
       /* Thanos's five generals. The affiliation and its label already
          existed; only the chip was missing, so the team could be read off a
          card and not searched for. Five now that Supergiant is here — the
@@ -695,6 +694,9 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
         id: "guardians-multiverse",
         match: aff("Guardians of the Multiverse"),
       },
+      /* ANOTHER TEAM, whatever Thor calls his ship in Endgame: the comics' band
+         of Asgard's misfits, led by Angela. Thor was never in it. */
+      { id: "asgardians-galaxy", match: aff("Asgardians of the Galaxy") },
     ],
   },
 ];

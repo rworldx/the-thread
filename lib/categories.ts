@@ -66,14 +66,14 @@ export function categoriesOf(t: { id: string; universe: string; type: string }):
   return [...new Set([categoryOf(t), homeOf(t), ...family])];
 }
 
-/** The order the categories are offered in, wherever they are offered. */
+/** The order the categories are offered in, wherever they are offered: best known first. */
 export const CATEGORY_ORDER = [
   "mcu",
   "spider-verse",
   "x-men",
   "fantastic-four",
+  "animated",
   "defenders",
   "marvel-tv",
   "legacy",
-  "animated",
 ] as const;

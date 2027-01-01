@@ -133,3 +133,28 @@ describe("C26 the chip hierarchy", () => {
     expect(empty.sort()).toEqual(["mutant-delta", "mutant-epsilon"]);
   });
 });
+
+/**
+ * C27 BUTTONS GO BEST KNOWN FIRST. A new team was once added where it was easy
+ * to type, second in its row and ahead of the Black Order. Adding a chip now
+ * means deciding where it stands.
+ */
+describe("C27 the buttons stand in most known order", () => {
+  const ids = CHIPS.map((c) => c.id);
+  it.each([
+    ["kinds", "mutant human enhanced symbiote asgardian god magician hulks alien wakandan ai monster animal cosmic eternal inhuman talokanil"],
+    ["cosmic entities", "celestial herald elder-universe abstract"],
+    ["families", "team-avengers team-spider team-mutants team-space"],
+    ["Avengers and allies", "avengers fantastic-four agents defenders thunderbolts illuminati young-avengers midnight-sons"],
+    ["Spider-Verse", "sinister-six spider-society new-warriors spider-mans-team inheritors"],
+    ["X-Men and mutants", "x-men x-force brotherhood weapon-x new-mutants hellfire x-factor marauders generation-x morlocks hellions acolytes"],
+    ["space", "guardians black-order loki-variants ravagers revengers guardians-multiverse asgardians-galaxy"],
+  ])("%s", (_, row) => {
+    const want = row.split(" ");
+    expect(ids.filter((id) => want.includes(id))).toEqual(want);
+    /* Nothing new in a row without a place here. */
+    const parents = new Set(want.map((id) => CHIPS.find((c) => c.id === id)!.parent));
+    if (parents.size === 1 && !parents.has(undefined))
+      expect(CHIPS.filter((c) => parents.has(c.parent)).map((c) => c.id)).toEqual(want);
+  });
+});
