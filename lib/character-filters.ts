@@ -668,6 +668,9 @@ const ROWS: { group: string; chips: Chip[]; also?: Rule }[] = [
       { id: "guardians", match: aff("Guardians of the Galaxy") },
       { id: "guardians-films", parent: "guardians", match: aff("Guardians of the Galaxy: MCU") },
       { id: "guardians-original", parent: "guardians", match: aff("Guardians of the Galaxy: 31st century") },
+      /* ANOTHER TEAM, whatever Thor calls his ship in Endgame: the comics' band
+         of Asgard's misfits, led by Angela. Thor was never in it. */
+      { id: "asgardians-galaxy", match: aff("Asgardians of the Galaxy") },
       /* Thanos's five generals. The affiliation and its label already
          existed; only the chip was missing, so the team could be read off a
          card and not searched for. Five now that Supergiant is here — the

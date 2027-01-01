@@ -4489,7 +4489,7 @@ const drafts: Record<string, VersionDraft[]> = {
     {
       "slug": "brunnhilde",
       "group": "variant",
-      "affiliation": [],
+      "affiliation": ["Asgard", "Defenders", "Asgardians of the Galaxy"],
       "category": "hero",
       "nameEn": "Brunnhilde of the comics",
       "nameAr": "برونهيلده في القصص المصوّرة",

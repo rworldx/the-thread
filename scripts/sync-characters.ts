@@ -1294,6 +1294,14 @@ const IMAGE_OVERRIDES: Record<string, string> = {
     "https://static.wikia.nocookie.net/marveldatabase/images/8/87/Atrocity_%28Earth-96835%29_from_Spider-Man_Edge_of_Time_001.png/revision/latest?cb=20191121194715",
   "walker-sloan":
     "https://static.wikia.nocookie.net/marveldatabase/images/7/78/Walker_Sloan_%28Earth-TRN579%29_from_Spider-Man_Edge_of_Time_001.jpg/revision/latest?cb=20161112231234",
+  "kevin-masterson":
+    "https://static.wikia.nocookie.net/marveldatabase/images/7/76/Kevin_Masterson_%28Earth-616%29_from_Asgardians_of_the_Galaxy_Vol_1_8_cover_001.jpg/revision/latest?cb=20200201034101",
+  "annabelle-riggs":
+    "https://static.wikia.nocookie.net/marveldatabase/images/d/d7/Annabelle_Riggs_%28Earth-616%29_from_Asgardians_of_the_Galaxy_Vol_1_8_001.jpg/revision/latest?cb=20200201034041",
+  "ren-kimura":
+    "/art/ren-kimura.jpg",
+  "urzuul":
+    "https://static.wikia.nocookie.net/marveldatabase/images/c/c3/Urzuul_%28Earth-616%29_from_Asgardians_of_the_Galaxy_Vol_1_10_001.jpg/revision/latest?cb=20200716035514",
   "weapon-h":
     "https://static.wikia.nocookie.net/marveldatabase/images/5/54/Weapon_H_Vol_1_1_Skan_Variant_Textless.jpg/revision/latest?cb=20171219204726",
   "simon-krieger":

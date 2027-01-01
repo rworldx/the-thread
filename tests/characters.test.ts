@@ -62,8 +62,9 @@ describe("C. the character corpus", () => {
        912: Isaiah Bradley.
        917: the Tinkerer, and four people from the Miles Morales game.
        918: Weapon H.
-       932: thirteen from the games, and Goose. */
-    expect(authored).toHaveLength(932);
+       932: thirteen from the games, and Goose.
+       936: the rest of the Asgardians of the Galaxy. */
+    expect(authored).toHaveLength(936);
   });
 
   /**
@@ -309,7 +310,8 @@ describe("C. the character corpus", () => {
     // 295: Hailey Cooper, Simon Krieger and Danika Hart, comics and games only.
     // 296: Weapon H.
     // 306: ten of the people from the games.
-    expect(offScreen).toHaveLength(306);
+    // 310: four of the Asgardians of the Galaxy.
+    expect(offScreen).toHaveLength(310);
     /* And everyone is reachable: the browse page no longer filters anyone out,
        so an off-screen character has a page like everybody else. */
     expect(shownCharacters).toHaveLength(allCharacters.length);
