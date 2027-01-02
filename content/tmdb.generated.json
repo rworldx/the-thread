@@ -85995,6 +85995,98 @@
       "Sci-Fi & Fantasy"
     ]
   },
+  "x-men-97-s4": {
+    "tmdbId": 138502,
+    "tmdbType": "tv",
+    "releaseDate": "2024-03-20",
+    "runtimeMin": null,
+    "episodes": [],
+    "posterPath": "/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
+    "posterTint": "#516367",
+    "overviewEn": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
+    "overviewAr": "تستخدم مجموعة من المتحولين مواهبها غير الطبيعية لحماية عالم يكرههم ويخافهم.",
+    "providers": {
+      "GB": [
+        "Disney Plus"
+      ],
+      "US": [
+        "Disney Plus"
+      ]
+    },
+    "providersGlobal": [
+      "Disney+"
+    ],
+    "imdbId": "tt16026746",
+    "rtScore": null,
+    "metacritic": null,
+    "tmdbRating": 8.693,
+    "tmdbVotes": 955,
+    "trailerKey": "pv3Ss8o9gGQ",
+    "videos": [
+      {
+        "key": "pv3Ss8o9gGQ",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "publishedAt": "2024-02-15T14:00:10.000Z"
+      },
+      {
+        "key": "goKiNM8ZHWE",
+        "name": "To me, my X-Men",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2024-02-15T14:15:02.000Z"
+      },
+      {
+        "key": "dRo7IWHjcbM",
+        "name": "Astonishing 90s",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2024-03-09T17:00:24.000Z"
+      },
+      {
+        "key": "2WGm3j7R5i0",
+        "name": "Team",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2024-03-14T17:00:01.000Z"
+      },
+      {
+        "key": "klh32_q4q74",
+        "name": "Hope",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2024-03-16T16:00:29.000Z"
+      },
+      {
+        "key": "WVQmCXosHtU",
+        "name": "Power",
+        "type": "Teaser",
+        "official": true,
+        "publishedAt": "2024-03-19T17:00:32.000Z"
+      }
+    ],
+    "posters": [
+      "/qv8Sx9emtdjZygRSMdIRtLBGWsI.jpg",
+      "/383PV0WolYYQvTriH0NfvMUA28R.jpg",
+      "/9Ycz7yYRf9V4jk3YXwcZhFtbNcF.jpg",
+      "/4KUVuewdHUx2hPzBTbgehHnWpjA.jpg",
+      "/wifIJbZgM0X5HAieXGawEEG7vSO.jpg",
+      "/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
+      "/yXsRp2JgYTrZQLGvvIu4NFWtFwt.jpg",
+      "/7g6WgyLpRZiRO7L58L7ZOHQgRPL.jpg"
+    ],
+    "backdrop": "/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
+    "cast": [],
+    "authors": [],
+    "authorPhotos": [],
+    "authorRole": null,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ]
+  },
   "big-hero-6": {
     "tmdbId": 177572,
     "tmdbType": "movie",

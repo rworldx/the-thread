@@ -872,6 +872,10 @@ export const spoilerSafe: Record<string, Line> = {
     en: "The animated X-Men continue, in the same hand-drawn continuity.",
     ar: "يتواصل المسلسل الكرتوني، في الحكاية نفسها المرسومة باليد.",
   },
+  "x-men-97-s4": {
+    en: "A fourth season of the animated X-Men, picking up after the third.",
+    ar: "موسم رابع من مسلسل إكس مِن الكرتوني، يكمل من حيث ينتهي الثالث.",
+  },
   "big-hero-6": {
     en: "A boy genius, his brother's healthcare robot, and a team built from a university lab.",
     ar: "فتى عبقري، وروبوت الرعاية الصحية الذي صنعه أخوه، وفريق يولد من مختبر جامعي.",

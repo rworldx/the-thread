@@ -858,7 +858,8 @@ async function fetchOne(t: TitleSource): Promise<SyncedFields> {
   }
 
   const seriesWide = aggregate.length > flat.length ? aggregate : flat;
-  const source = seasonCast.length > 0 ? seasonCast : seriesWide;
+  const source =
+    seasonCast.length > 0 ? seasonCast : t.castUnannounced ? [] : seriesWide;
 
   /**
    * A DEEPER CAP FOR TV, and generic crew rows dropped.

@@ -3912,6 +3912,20 @@ const animation: Draft[] = [
     showId: "x-men-97",
     requires: ["x-men-97-s2"],
   },
+  {
+    id: "x-men-97-s4",
+    titleEn: "X-Men '97: Season 4",
+    titleAr: "إكس مِن '97: الموسم الرابع",
+    type: "animation",
+    universe: "animation",
+    /* In production. Brad Winderbaum, August 2026: season 3 next year, season
+       4 the year after. No month yet. */
+    releaseDate: "2028",
+    seasons: [4],
+    showId: "x-men-97",
+    castUnannounced: true,
+    requires: ["x-men-97-s3"],
+  },
   /**
    * BIG HERO 6 — MARVEL'S, AND KEPT QUIET ABOUT IT.
    *

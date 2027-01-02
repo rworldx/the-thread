@@ -31,6 +31,7 @@ export function node(id: string, over: Partial<TitleSource> = {}): TitleSource {
     seasons: [],
     specials: [],
     out: false,
+    castUnannounced: false,
     castFallback: [],
     videosFallback: [],
     showId: null,

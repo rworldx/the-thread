@@ -43,7 +43,7 @@ describe("F. regression guards on the real corpus", () => {
   });
 
   it("F1 node count is stable — adding a title is a deliberate diff", () => {
-    expect(titles).toHaveLength(267);
+    expect(titles).toHaveLength(268);
   });
 
   it("F1b universe distribution is stable", () => {
@@ -73,7 +73,7 @@ describe("F. regression guards on the real corpus", () => {
       "marvel-tv": 8,
       legacy: 31,
       /* +41: the shorts, LEGO specials and preschool series Disney+ carries. */
-      animation: 101,
+      animation: 102,
     });
   });
 
@@ -251,6 +251,7 @@ describe("F. regression guards on the real corpus", () => {
       const undatedSeasons = [
         "daredevil-born-again-s3",
         "x-men-97-s3",
+        "x-men-97-s4",
         // Announced for a year and no more.
         "zodiac",
         "avengers-mightiest-friends",

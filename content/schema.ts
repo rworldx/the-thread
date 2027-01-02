@@ -244,6 +244,13 @@ export const TitleSource = z.object({
    */
   out: z.boolean().default(false),
   /**
+   * A season far enough off that nobody has said who is in it. Without this the
+   * sync falls back to the whole show's cast, and every voice in the series
+   * would be listed in a season that has none yet. The season's own cast still
+   * comes in by itself the day TMDB has one.
+   */
+  castUnannounced: z.boolean().default(false),
+  /**
    * What TMDB is missing, from the title's own credits and its official
    * channel: the people it leaves out, and videos where it has none at all.
    * What the sync fetches wins, so these fall silent as TMDB catches up.
