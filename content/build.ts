@@ -197,7 +197,11 @@ function merge(t: TitleSource): TitleSource {
 
   return {
     ...t,
-    releaseDate: pickReleaseDate(t.releaseDate, g.releaseDate),
+    releaseDate: pickReleaseDate(
+      t.releaseDate,
+      g.releaseDate,
+      (t.tmdbType ?? g.tmdbType) === "tv",
+    ),
     /* Fetched first, always. The fallback only fills a hole the sync left. */
     runtimeMin: t.runtimeMin ?? g.runtimeMin ?? t.runtimeFallbackMin ?? null,
     tmdbId: t.tmdbId ?? g.tmdbId,
@@ -229,7 +233,11 @@ function merge(t: TitleSource): TitleSource {
  * a 1 January that only stands in for one, is a placeholder and never beats a
  * real day.
  */
-function pickReleaseDate(typed: string, fetched: string | null | undefined): string {
+function pickReleaseDate(
+  typed: string,
+  fetched: string | null | undefined,
+  isTv: boolean,
+): string {
   if (!fetched) return typed;
   /* A fetched date that only knows the year ("2027") never erases a typed one
      that already knows more ("2027-10", announced as Halloween). */
@@ -252,6 +260,10 @@ function pickReleaseDate(typed: string, fetched: string | null | undefined): str
   /* A LATER fetched date is a delay, and TMDB hears of those first: the
      typed date is the one that went stale. The nightly sync carries it. */
   if (fetched >= typed) return fetched;
+  /* A season opens everywhere on the same day, so an earlier fetched one is a
+     mistake, not a first market: Your Friendly Neighborhood Spider-Man's
+     second season came back as 11 January against Marvel's 13. */
+  if (isTv) return typed;
   const days = (Date.parse(typed) - Date.parse(fetched)) / 86_400_000;
   return days <= 30 ? fetched : typed;
 }

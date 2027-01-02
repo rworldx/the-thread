@@ -259,7 +259,8 @@ describe("F. regression guards on the real corpus", () => {
       ];
       for (const t of matched) {
         if (undatedSeasons.includes(t.id)) {
-          expect(t.releaseDate, `${t.id}`).toMatch(/^\d{4}$/);
+          // A year, or a month once Marvel has named one.
+          expect(t.releaseDate, `${t.id}`).toMatch(/^\d{4}(-\d{2})?$/);
           continue;
         }
         expect(t.releaseDate, `${t.id}`).toMatch(/^\d{4}-\d{2}-\d{2}$/);

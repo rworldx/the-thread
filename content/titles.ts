@@ -1721,9 +1721,9 @@ const phase6: Draft[] = [
     universe: "mcu",
     saga: "multiverse",
     phase: 6,
-    /* The final season, eight episodes, confirmed for 2027 with no day yet.
-       A bare year until Marvel names one; the sync picks it up then. */
-    releaseDate: "2027",
+    /* The final season, eight episodes, set for March 2027 with no day yet.
+       The month until Marvel names one; the sync picks it up then. */
+    releaseDate: "2027-03",
     // Hand-picked short path (see `essentials` in content/schema.ts).
     essentials: [
       "daredevil-s1",
